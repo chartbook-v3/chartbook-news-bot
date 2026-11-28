@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795878200,
+  "updated_at": 1795878367,
   "id_hashes": [
-    "52a217010b20beb8a9b1b03af80bb9ddbd7351ad0b7877d6997830be79aaf240",
-    "ecadb918a18b2293eadb8fc0c0f1d9852e3f0d274d2e92f0057d80ae1feb9624",
-    "42c635726ec36da69feabe63759e834fddb1597f5e363ec9a051451b99e220a4",
     "78e6c959deeac3e2507c7cb8914783730167fab812fbf9e02c05e85a228233cc",
     "8f0be9866e797a3c4a6b0bafdc7b547b1cb013c322d61ada9370580d6aec8a6d",
     "461b2102ac7e739dd65a117a74d2057df6c04e444e46bdf9de4402b59e17e138",
@@ -4000,12 +3997,12 @@
     "32d89c63bbcf2a22f296756d4396a18c5c4cf70dbc803a5869b24c221a9c82ba",
     "6257e42f765a647708a0618348a20799e2ad734f76c0d10d56a8bf74bc194765",
     "9d0c818d3d760092e0303ee1f9f286b7cfe21b3370f87aa3f9b4396dc9178667",
-    "9c7dceac9821464ddf672834cbf79e031db617d83132620cbddf9a6f4ebe138e"
+    "9c7dceac9821464ddf672834cbf79e031db617d83132620cbddf9a6f4ebe138e",
+    "5d0b8a00fd95020b584dd49d1d178a04c2f9d61f7c69ec161b68e796e6550bc6",
+    "ba0bb53ffcaf9d821e3c97a32b22a6f3e3e5a92e033bc79c39ee00880c5c31e1",
+    "6941703eee4a26ae6e3d62e6a50a30b377f2c927bbd24eccd3e600eb70d48840"
   ],
   "title_hashes": [
-    "09766d0ed98336ae8833a0d6e16b9f7ad1f4cd7c9300ac8914d004900c1b94df",
-    "ab4db98f1383fa4fb2750fe3e49e9283bad8f9ef532fdf5d0aa03829f7b14a12",
-    "809fbac517df2ff15d2b3d7b2fc62c5bbe8edc9b02b71a7c8bd8b5634f9c50d5",
     "33a6d43b3e8a70adeb8e5b46d997694c7cd41d5bf5ef34a9f619e69de90fafc7",
     "95024ed2b5a08efe45da3ce2028e8c81710ef4c8b910de70dade9eaa4fef6c93",
     "aebd07bfc4fdef31561ca821cf44ad944162582f3a595a920157e7aca2bf6702",
@@ -8002,16 +7999,12 @@
     "98df4cfe7f9480d2deb48de643e822a3dbae8fd94716f0c85bc1babe2d114567",
     "fe209baaaf8c1758d0451c94a7455e543a6c4a5da10e62066e7c76c212fa2e77",
     "ebe727f9811c59bc4650d740d2e1927ae882ceb523e23dfa0920b65c98053461",
-    "17a4e2f91c46347e5fe1b9b4d5d54e025cc75e22e2257896779b4722b0127ff8"
+    "17a4e2f91c46347e5fe1b9b4d5d54e025cc75e22e2257896779b4722b0127ff8",
+    "68566f3e4191673c47484a4374b11545dc618426df11d81ffbca5feb30e72978",
+    "a1aad88f2cb10bb4880c79990171c3e2dd6f5699e63cd0f710c187c535fa0e3b",
+    "e0d22af486e092775d0425c876352b41cf28ce6ba50f0a067a48e7a5fb53a8be"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "SK하이닉스 하루 만에 매수 1위로 돌렸다…초고수, 삼성전자은 매도[주식 초고수는 지금]",
-      "title_ko": "SK하이닉스 하루 만에 매수 1위로 돌렸다…초고수, 삼성전자은 매도[주식 초고수는 지금]",
-      "url": "https://www.mk.co.kr/news/stock/12220025",
-      "ts": 1795745699
-    },
     {
       "source": "Benzinga",
       "title_en": "Trump Wants Probe Into ‘Fake Economic Numbers’ After GDP Growth Is Revised Up to 4.3%, Defends White Hous",
@@ -11504,6 +11497,13 @@
       "title_ko": "이번 주 주목할 애널리스트 추천주: 엔비디아·마이크론·텍사스 인스트루먼트 선정",
       "url": "https://seekingalpha.com/news/4677014-notable-analyst-calls-this-week-nvidia-micron-and-texas-instruments-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1795878199
+    },
+    {
+      "source": "The Information",
+      "title_en": "Google Triggers Backlash With Changes to Agent Access for Gmail, Other Apps",
+      "title_ko": "Google, Gmail 및 기타 앱에 대한 에이전트 액세스 변경으로 반발 유발",
+      "url": "https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps",
+      "ts": 1795878366
     }
   ]
 }
