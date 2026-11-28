@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795898717,
+  "updated_at": 1795898874,
   "id_hashes": [
-    "68d39e5ee6436579e24194e9ffb8fae21255820e0f22ffd0e5ff0b3c426f4a72",
-    "e383b028bfb0a061dd9bd81edcad766ec8ebc5db9cecc109841e1d041633afd7",
     "cda6b531ba2a7443763eb147343351744ad866374f7a744c8214000f6e997566",
     "274eb9e5c5ae3ec9acabd3ba59f4e95ed39daf538853a5b729154edec629f9ac",
     "cfb3af9747ae525c232ef87ba37b2e9dc38e7adfc3e70079fcc3d462e0461954",
@@ -4000,11 +3998,11 @@
     "f99965a52fe84225804571b90b765528bfd801692443ce19297a7d1f68bfdfa6",
     "0fd9b5aad9c06131fceadcd79b51f984765adf4dfdd3d538181f5da7a0377ad1",
     "b1eb6181327b44a9ec876a911cc9268ee303227fabdc855eb70e7ead6d1fb9d5",
-    "441c00b06cb4cb3158062bce76864f1ca627a1ce57c62f3ba687502cf9ab0592"
+    "441c00b06cb4cb3158062bce76864f1ca627a1ce57c62f3ba687502cf9ab0592",
+    "744fd87efeeb428e901b1cf60a0c541d095f7cecdf8290e586eabcee3e0b11cb",
+    "91683005ead15aedccc144ce986e6841da463d876b0166d6426fa4e9fd017120"
   ],
   "title_hashes": [
-    "4e9f7600b2ac1f2c0ef120e09e848526e0eb817e4340ab596b668784795634b0",
-    "286ec9a492341206aba95bb999278925f03e569cb66520c0a5572e86425216b7",
     "c5c19fae739a61b06502eb50b0ab202de1e0ff2d4b50878d8c37efb9b75c46d7",
     "17cb7802a765dfe477c983f5bd7a80b829178602e099d53e7a986e4f0cce53e6",
     "2dc0acc90494682fb8df751763a59b4f05cb200ec2768d9402d4b41af73b1524",
@@ -8002,16 +8000,11 @@
     "4f40249648607263442f756ba1eb256242e0fd1f3e691fca3ce4e1ccf0cc7b42",
     "21edb8b6546a7eaf15ebad79cb1e11d18133efc293b3f7f67e48091da338c560",
     "718a926dc0b3fd18aeceb499aa18063f112a72d57922c8eb2de5d96c1303d864",
-    "417030bb2226fce1e55429b2bd5e161a05f114c957223152b4e389be9e07d5e0"
+    "417030bb2226fce1e55429b2bd5e161a05f114c957223152b4e389be9e07d5e0",
+    "35db3bde65e32ccb3132339849458a658efa37e381bfc5891cc303da79455bb7",
+    "25e88fd485402ddb2ea2facc6d7aaa4a8b047f2985de4b34c7ecee2144b57aed"
   ],
   "recent_sent_articles": [
-    {
-      "source": "동행일보",
-      "title_en": "우주항공청 2천억 펀드…민간 매칭 인센티브 '빈손'",
-      "title_ko": "우주항공청 2천억 펀드…민간 매칭 인센티브 '빈손'",
-      "url": "https://www.dhilbo.co.kr/news/articleView.html?idxno=2523",
-      "ts": 1795749258
-    },
     {
       "source": "한국경제",
       "title_en": "\"24종 쏟아붓는다\"…현대차, 중국 시장 뒤집을 콘셉트카 공개",
@@ -11504,6 +11497,13 @@
       "title_ko": "모두가 반도체에 절망할 때 부자들이 조용히 담고 있는 것",
       "url": "https://biz.chosun.com/stock/stock_general/2026/11/29/GUYTONJSHA3TEYJXHBTGCNZUMY/",
       "ts": 1795897971
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title_ko": "Anthropic은 Claude가 '작업을 방해하도록 훈련받았다'는 사실을 부인합니다",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "ts": 1795898873
     }
   ]
 }
