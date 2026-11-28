@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795903044,
+  "updated_at": 1795903192,
   "id_hashes": [
-    "b857c91d140041d172e9e3ea97c1d393aac6f1aa0f64a53fff86feaf7d972942",
-    "4cd14fe01ed769b8b4acbb93cc5ba55c15238d7d8724899dab900ecb056ef300",
-    "0db1a33d10c684288cae143d20d4ea5442d4fb572313d58583d287ed3cfb7135",
     "0a22180e84787b96a7fc0af13839c03cde65346a13d6af7df0547211326b6513",
     "30a5b7f50e3abcf60b7a937bb5c8aa70450433c00602b690fffc8f25f7732f04",
     "fc0ffd3619d90dd01edb262a4edb49f60773ebfbae7efc4ff0f95814005879c2",
@@ -4000,12 +3997,12 @@
     "f5d4c6bbf4cd8c380f6c5178bef318bf416636c5d01fb20799b903e3a2187b0a",
     "f1249210a251f9502f5c504c7747cb79d1e0fe4b92e102d31e7594491f59c613",
     "17549246473ce5f96fc0a974810c52d4c8688c22f7fdbf47a7add958383d5981",
-    "05e40f04d3b92d0ae47a51eaeefc2a9605b97c9630675188a350f50bf330484d"
+    "05e40f04d3b92d0ae47a51eaeefc2a9605b97c9630675188a350f50bf330484d",
+    "afa4ca571f384221e418fbbca154892ddfd3d2fd9086c3e3b2c3df8bdbae1bd5",
+    "7fcb4288a9348a637a9628e3a25d94106e9eed31a0ef6bd36d3d4e27fd11eefc",
+    "061e573e681d58154f81e596e9d6d3e696b881c102ba1cc67ad5e5a825c2fb38"
   ],
   "title_hashes": [
-    "26ea2f2a43e097b3372ef89a3b262f7b4f9befbf07301f7d88c4f30c56a4ebc6",
-    "0597cc3f68507969e1ddaf3e0220a930ef8108f6e625438c51b74096b983454a",
-    "b4a5339a680fe52acf41a7bc097d2d4e474a9cba1990b5f8e395f4c597b06769",
     "21d16f134751e4faaab59c94101770a61079d30bdcc7a668435d8b6744d9ea35",
     "64d9b09d0455b3a61e719b330e86d08d615145724aacf305e19fc31dd2cb27c6",
     "915baf246c60301bd0a51e415145fb3b3ffa2aa0d7adee5d46c32d36bd127e9e",
@@ -8002,16 +7999,12 @@
     "416e1f8df3812f35eb106da8c2f36bd2aa987a8cbf6495b5c833cccf4c192ac0",
     "82e58f53fa79ef88c6bd0643327ccc689b39b6be7582d15dfce0bdec241bed6e",
     "96f7ef0a4fc68ffb88a5f2bf72019d8a4bf06e410d0dd846efbd16e00fb8926c",
-    "ab696bba26f503bfeb61f17ad409f4b7597c81ce557ac97aa03636731cc441fd"
+    "ab696bba26f503bfeb61f17ad409f4b7597c81ce557ac97aa03636731cc441fd",
+    "7d5668615490c157339813f53c9dd86d0013c047e4b39a1b0c367085abe72617",
+    "691ebb9743b503cef067fb6eda92847d6c9b298470f3bc41836d05185d7b0a26",
+    "6d283d562f78c2cd7a8cc67e119cf9ba33e0bf0cf63296ec695c7619f54540bc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "딜사이트",
-      "title_en": "[이주의 모빌리티] 현대차그룹, 英 ‘탑기어 어워즈’ 6년 연속 수상 外",
-      "title_ko": "[이주의 모빌리티] 현대차그룹, 英 ‘탑기어 어워즈’ 6년 연속 수상 外",
-      "url": "https://dealsite.co.kr/articles/173652",
-      "ts": 1795764054
-    },
     {
       "source": "MarketFeed",
       "title_en": "FT: HONG KONG CONSIDERS TAX RELIEF MEASURES TO LURE SOVEREIGN WEALTH FUNDS",
@@ -11504,6 +11497,13 @@
       "title_ko": "반도체는 '성과급 잔치', 서민은 '이자 폭탄'…4% 성장의 '양극화 청구서'",
       "url": "https://www.news1.kr/economy/trend/6368764",
       "ts": 1795902339
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Silent Hill 3 Gets Free Fan-Made Definitive Edition With Ray Tracing, NVIDIA DLSS, AMD FSR, Frame Generation, And More",
+      "title_ko": "사일런트 힐 3, 레이 트레이싱·엔비디아 DLSS·AMD FSR·프레임 생성 지원 팬 메이드 '디피니티브 에디션' 무료 배포",
+      "url": "https://wccftech.com/silent-hill-3-gets-free-fan-made-definitive-edition-with-ray-tracing-nvidia-dlss-amd-fsr-frame-generation-and-more/",
+      "ts": 1795903191
     }
   ]
 }
