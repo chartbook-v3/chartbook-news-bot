@@ -1,12 +1,6 @@
 {
-  "updated_at": 1795907399,
+  "updated_at": 1795907551,
   "id_hashes": [
-    "5fdc36d2f8d1405c44118ca400c336d09d347bcfed173f30baa110ca26bc9881",
-    "b9c3ee4d86a7910f7d01a30c5160d87c23b83eda7eb089504390d1550009d03c",
-    "3d69e3bcd307db1cdb42d63063e5785cb3808ad3ebb46e15a33e4f05f1957ed4",
-    "9de4d241dab940c90b323a1b4ba6fab3964d0630c2291eab8e038bda240e8062",
-    "6f4c6664bea3f2ba89dbc843ade3714926ca2fa8ece4d2dfeb4f1fe3c970020a",
-    "cdd67d03b8c94006dcfc56260ea7afea46993b8bd2d5424d5622fb80239a2411",
     "493ba905667b68f838701fb1d0759a8ec9bc4a5319fb5be5c54fd3bdd6a919a1",
     "ef43598dac7f16acab1ae2b56c79fe8f4870ab6cc104091370f8c7336e502ebc",
     "e9c111612546c978d00bd0ecf8fb195ed3c6d53e37e77fe8cbffb05204ec7c49",
@@ -4000,15 +3994,15 @@
     "1fd0a59fe3addc635eedd7e76f79a849067a72fa3f197e72243f1510ce9ac654",
     "635cf943f53e8cbfe5e412e11b1c42127e153dc2ef990c8d5eec5efb7a41cbde",
     "4b455951dc23de2479c693f4ee04155bda7ae2f1e533f7794733bc02a36b14de",
-    "792d0eba7e74a192fcf0559ad8c6a1daf9418eda35d9a657546b3b009d903b8d"
+    "792d0eba7e74a192fcf0559ad8c6a1daf9418eda35d9a657546b3b009d903b8d",
+    "5970a74cc15971913b6c028dc5311fcd147c244a627a70b5e0b0e98f3a035428",
+    "fac73777a9f2fa7f16b2cc12eef176b845c70862f424fce5dd131de2bb898597",
+    "d49d7bd04455c822025cbec6008a2165a46b64fb5e4b5f60c4d0edb65b193b10",
+    "9730314eab240f665a20459e8380cff80b594497a2a29157919abdebe0a9e05d",
+    "709a8f4dbf38aa612cb1f8e98b7d674f2f1d1344f655381d8e3c3349db2a1df4",
+    "148992a501e78e4a1b3018d70e72e9b85b52e45b64dc16f2160d912a3816c37f"
   ],
   "title_hashes": [
-    "0d60c6b1c57b0a620251368bb1b5c953bb9a384c6d419797de94b6ffecc9f88d",
-    "aea5834b6799bd16f8e29d7f000ff7a59e30f2f494f5624cfe55b92041a14635",
-    "b02375519b69c2cf0da3ab2d649ecbed0c798873cd1ac809211ec248bafac684",
-    "4ed934781d75a1cfdcf38bf9e763e5b3daa44c3871a92c915db44c0cefd7aafd",
-    "2a2d3f3a2ea7161c3faa7163e7e97f5223fbf8a1b10fceb40fe1ed05c02c6ccf",
-    "11121189aa58145a7620d3404ed96a23ae662d3463a54ec825e85b1f0d610a6d",
     "841a87d07fd9989af92a2b286f6555fc3cdf062b4518d38b9626469213ea4fc2",
     "18a037a1dc8bbe00308f1fe9f8511a48117697d4425c082f08b76a21ad647402",
     "c2b704dca24d14e1a4c9297358ff86fa9f0a9f602bfcb5029563d1d30ac587c6",
@@ -8002,23 +7996,15 @@
     "076467336a23cd46a50a225232b68cbadb72a0cc2eef58a8879cbddc769d8381",
     "4704cce637746b6081aa57034c8c634dd026ba3afb8bd85f9b0930f675ff09e5",
     "416f3f5e5ce572e93ebe4b712f32ed633b3b9f91e13893033293f22703e3bd89",
-    "916b51649380492ee1e11693a4a79fb63eb1efadeeafef5746b818d811ae548b"
+    "916b51649380492ee1e11693a4a79fb63eb1efadeeafef5746b818d811ae548b",
+    "adfca1bfdc66aff3cd70679d5249ddf77b9db8415bb60532d1270792fedb5d0d",
+    "86e541eee67769d07922419a1ed0f478c4be2d6f56ad19f5bcb7fb8144cd5ac0",
+    "58c351834e8039151cafd7e8e5a068d6b25efa92dc5402e40676d5f1637e850f",
+    "7d4e672303627977bb807f9fb59903a4eb6dc98f2200d352dc6074c80a94abf3",
+    "46f6f7ad4e31bceb65ad533fda34451b7eca41fe166f032f9630a5e0022d441b",
+    "304139253c53a98c639251ee49f3769162cdc0d1cc0a2adeae49c63f8cb4e0e1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "[외환] 원/달러 환율 4.8원 내린 1,337.9원(15:30 기준가)",
-      "title_ko": "[외환] 원/달러 환율 4.8원 내린 1,337.9원(15:30 기준가)",
-      "url": "https://www.yna.co.kr/view/AKR20261127118200002",
-      "ts": 1795764175
-    },
-    {
-      "source": "한국경제",
-      "title_en": "이노보테라퓨틱스 “AI로 신약후보 발굴 기간 단축…2028년 글로벌 기술수출”",
-      "title_ko": "이노보테라퓨틱스 “AI로 신약후보 발굴 기간 단축…2028년 글로벌 기술수출”",
-      "url": "https://www.hankyung.com/article/202611274831i",
-      "ts": 1795764178
-    },
     {
       "source": "네이버 프리미엄콘텐츠",
       "title_en": "한국항공우주 | KF-21 양산 본격화, 엔진 공급 정상화가 2027년 성장의 관건",
@@ -11504,6 +11490,20 @@
       "title_ko": "반도체 '5년 계약'에 4.1% 성장 자신한 한은…긴축 셈법 달라진다",
       "url": "https://www.news1.kr/economy/trend/6368933",
       "ts": 1795906518
+    },
+    {
+      "source": "한국경제",
+      "title_en": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+      "title_ko": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+      "url": "https://www.hankyung.com/article/2026112964327",
+      "ts": 1795907548
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"사람 퇴근하면 로봇 출근\"…현대건설, AI로 건설현장 바꾼다",
+      "title_ko": "\"사람 퇴근하면 로봇 출근\"…현대건설, AI로 건설현장 바꾼다",
+      "url": "https://www.news1.kr/realestate/general/6368414",
+      "ts": 1795907550
     }
   ]
 }
