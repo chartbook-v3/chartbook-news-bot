@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795879575,
+  "updated_at": 1795879731,
   "id_hashes": [
-    "9abfb6970713109324f30c853949cd2bc55cce2290f8d0199c94054adf9b7a68",
-    "d32daebca9ee5ee75db068539d6da84a5509e1617c44f2f4dbd9658ca7c65f47",
-    "48ec0ed87fcc9abe2ba6b76a9f2eb99fa9a3e4576f58da2415603d4571749404",
-    "5d8484bd9a2bf2c8a1f2a0e3109f809e9b1775a38c1ab146b21eb5a790f4ffe5",
-    "10085ca4b536b7a0a645f745f33fb14ecc7183e90cd433f0f7ac13f5d4012457",
     "4c329da0050201af9864ba5af21cce6e4cca865eb49c8831da2899f18b1a8ab7",
     "bda412a755b10d634e87842de9c722fc2e7ffafb98fc2ea38723303037522b20",
     "ae1e60c03fcc4a197a24860d84678a7aa7268222d0b8789fad02c8a4cf31b123",
@@ -4000,14 +3995,14 @@
     "ffd93093d4ef35c7a336a30b2f3e14d290dd1f5f6664dc57e6eccf4054e498f0",
     "d14f66b58ddfd43e61685ad234ea5a374bcc5254ca03ee5c3dea9bf5b4709357",
     "c63858051103b41713010d3db2b04e1a428b882a16927745da6f79b9b6ef2a11",
-    "4e5b57bca26c5bcba849faf35ce3cb1561a458fa81751cf58adc0b5f474d16cc"
+    "4e5b57bca26c5bcba849faf35ce3cb1561a458fa81751cf58adc0b5f474d16cc",
+    "e925f1bfcfd26fa76ce08b3be505a7aa6503272117e75b21864f35b449cf7283",
+    "ccb0adb52da20335519c913d3644e91b1801d6b58c47108f712d532ba8e780ba",
+    "2cacb6dce53956b98442514e93c87e3b1e369c64492e0706da62977192b4432e",
+    "acde1df142e366e21c5d3f22e4a778bf5281e66a326b76367b764f2a9b5841cf",
+    "d640cdda48767c415e13ae24b26d71ae1e59abf0556f78abe1e29c6afd9dc057"
   ],
   "title_hashes": [
-    "0597326a812c284e2779846510772101206711f626304ac4800e0d9b01378e02",
-    "bdd0ed3cb197e7befee84309916384c58dbb969d7e4fb081c9d8642783b9edce",
-    "3a39bbe2f1305f7a055b605f034fa97f5760abbdcbe719508b116a81b169ba01",
-    "0bfbde72891345c1c6c0549d9e4a9ddebc7de92309888ccd6ebcf2ca969b44b5",
-    "2b3904469c821767daf1e78b9cb21d12ce999f11c718ae6cf130e3ab7421ccf8",
     "3f2730b9f4b1b480f4e267f950888eee1b8411e44bb71379f5a94d63b8f03fc9",
     "15d15b34b5dbbb05eb46c8bc0cf3b7a09abb531062428e1e0796cc8f05e6c4b2",
     "04731c178d00342ee4711e33945d252e0b2b45bf722a9292f7ef940851682f7f",
@@ -8002,16 +7997,14 @@
     "1ee3fabba154bb4d5e8a8ae41cbec75e5a63b740cd97e73a7d4d7140427a0ff4",
     "a154e55dace75376c8879f62321d57d9dad3924f36a47db22d1b9fc41d644c13",
     "22903e9d5ebe13c0a253b08dad156bc1ac798f48597727e8c71c8865b6fe22cf",
-    "f4687edf381621bcda0781f92f54d76d1e9fb94ba71f289b83caf22f53433fbb"
+    "f4687edf381621bcda0781f92f54d76d1e9fb94ba71f289b83caf22f53433fbb",
+    "207cf3c6d7c975bed5f8439a6f77c45db11d092b98b9729a93c689eb590eb7e2",
+    "84a04714dc8e122d6e3346f2066aeefbab6f825640dd91c176674d83f0821a49",
+    "fbf7a250a267f29339d1bc9463cd61a9f1f0009efacf03e38b95b34e1b947144",
+    "48e85d0608e41cdef41ad5b684fb48add0d1acdec7e51d8604ac800b18d3217b",
+    "750282c83e453eae506d3af2fc94f7135cd9f495bc32222e7169f18bdffd54d4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Short-Term JGB Yields Rise on Elevated Tokyo Inflation Data",
-      "title_ko": "도쿄 인플레이션 데이터 상승으로 단기 JGB 수익률 상승",
-      "url": "https://www.wsj.com/finance/investing/short-term-jgb-yields-rise-on-elevated-tokyo-inflation-data-713a900b?mod=rss_markets_main",
-      "ts": 1795745859
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "美 과잉생산 관세 추가 부담 피했지만…자동차·철강 수출 희비",
@@ -11504,6 +11497,13 @@
       "title_ko": "오산시, 보조금 334개 사업 감사…승인 없는 예산 집행 실태 확인",
       "url": "https://www.etnews.com/20261129000002",
       "ts": 1795878766
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+      "title_ko": "중국서 금지된 엔비디아 블랙웰 AI 랙 포착 — 1,400만 달러 대출 및 스파이 혐의 연루 데이터센터 확인",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
+      "ts": 1795879730
     }
   ]
 }
