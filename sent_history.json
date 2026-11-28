@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795897821,
+  "updated_at": 1795897972,
   "id_hashes": [
-    "902fc40af75f18b7c34e347dcdf9bc92a1a557d73fb31c11c6cd5c93f11c49a3",
-    "bacdb70d4cd9aa4bbb78252f891b838f81e13fd71e81859dec6c5008ff59ed98",
-    "1cb9635f204cf8c9c223b5e69f0f751fbd87c2862379ac5cf32da54f3cd07a82",
-    "d5e4c94820227da4ed460312ba7f0fbba24aee601116813c099010392c6ab9ae",
     "3da358a3780ea51a554b3dc7f2e4464d4968b26f24e854c9e519ee793d196a62",
     "59707c53e2f2ec6dce469c6ff185bf9a3a51cb8828ad12d5ab47a03b43b95435",
     "d3d4c1e5b33bf3a53db85e7ca29aa3035cc6fee8b47d983849779fdaf05fa744",
@@ -4000,13 +3996,13 @@
     "ef0293bd96220dbadfb0933e9a4e4867ab07d2b0b42a72178fc6286da3d66c27",
     "c8236feae908c26aef9db61c9f5a1c8baac3aba2308d9b655fb7b839325f531f",
     "7df4e8b4d3c40f0b5764c4e906746f8f5395533552e2e308bfb7203d663a4bf5",
-    "2ce223d9455e0523a1fe24c0374e6401b3af0f8ab03e99f242965c7dd4d87fb0"
+    "2ce223d9455e0523a1fe24c0374e6401b3af0f8ab03e99f242965c7dd4d87fb0",
+    "c08b160876cbcbc218df44c30ae9937d7f48b9910ab2fe5e760875b148d5ce12",
+    "14452da60ba25d795b82bcb4507a5e0886c6c8d79998e1bbb74565b9d754e915",
+    "3bdd3908ee57113e176f073d4ffde057efd66783829da557080d3dbfa28c116f",
+    "f6a58c2001c80f2892816eebb18aff4881d4b5ed7daf641314ed2570cd563022"
   ],
   "title_hashes": [
-    "d59a740ab85bb611f808337dc1346092b5ca343ac1c1d3d7739211f209d0bde7",
-    "05c2be3b5095d1083d305aac57cc63c86d3659a4841f4387d3312f3aca12971e",
-    "4afda7ae046a0b6a93ad68e50df893e99189dc04c4b7bd2f00e524ed616e1eab",
-    "f8e59f62efc0687a3d1ae5ddaf2a8543bd44d41519d39276d37c6c27fc08b8d4",
     "aa58d45a83f08c819278f89b45e8f805e1aac87f46d289627bb389f4d2d3b4a1",
     "916cff1f229540b51ca85ecd719bb379a8d179c0ffe8d7157f52f7a43597f5bd",
     "897725a3ef201dbead22920e1aac40b1a0c947318f2b9603154ff3be5bc3f206",
@@ -8002,16 +7998,13 @@
     "b9dae52a26967517f9c88dabcce578d8951ef9ea09621ae10e00cd449330b832",
     "bbeddfffb3b05f3dfd655d3c4855acdc2fdad3ef8edb9522fd86714b5f1a03cc",
     "da32d75ec6bfa2d65013cf08e127863274dba3c1462c65e1293a25b771e50c39",
-    "c263219a97e861a6c86bdb94b4605a12b51f2656f9dd5c7a2266249849ebf097"
+    "c263219a97e861a6c86bdb94b4605a12b51f2656f9dd5c7a2266249849ebf097",
+    "07f84c85adc6d1117ee859fc8b4d2d0dbdc3b914e2eaab6875989588ac0280cb",
+    "3e09878ac3ee38961cf28f8338fd993536de2dbfb5deafc940db649610fb9608",
+    "d9c0b0d362fbf8b2d4696501621434828446e418fe65836e8e0a48fa9f67983c",
+    "6dd8b95cd91de16a5dbc59b96076965caa50cde6e017bfc4ff4d4713084477a2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "AUD/USD CLIMBS 0.5% TO $0.6669",
-      "title_ko": "AUD/USD는 0.5% 상승하여 $0.6669로 상승",
-      "url": "https://t.me/marketfeed/1086118",
-      "ts": 1795749193
-    },
     {
       "source": "동행일보",
       "title_en": "우주항공청 2천억 펀드…민간 매칭 인센티브 '빈손'",
@@ -11504,6 +11497,13 @@
       "title_ko": "트럼프 암호화폐 벤처 토큰, 억만장자 공격 강화에 50% 급락",
       "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-crypto-venture-s-token-sinks-50-as-billionaire-ups-attack",
       "ts": 1795897539
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "모두가 반도체에 절망할 때 부자들이 조용히 담고 있는 것",
+      "title_ko": "모두가 반도체에 절망할 때 부자들이 조용히 담고 있는 것",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/11/29/GUYTONJSHA3TEYJXHBTGCNZUMY/",
+      "ts": 1795897971
     }
   ]
 }
