@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795892712,
+  "updated_at": 1795892864,
   "id_hashes": [
-    "773e786507a78f84707c9868f07556fe1c029d3d373f5346ac5e11b56ca1d374",
-    "b433bdad2e80750fd7d9819a112e99aabae1b34e654cab237a8f3f7b3f5bdf2e",
-    "f72fc373bface3e308f32b87e44c8cdf22fd06f7bf49b7e392c0528d5dc1c71c",
-    "de2cbaaf5e64c88121791c8a805e486d84e97ad637b15f03c9d018b75484ecbf",
     "d62db8204d914cd8c948a05df43f12dc63fdb593fff501afb746fc153a1be0ba",
     "ffa6eb973c2023fd86cba41c38e902c9277e28843a0d2a585f228a86c32953e9",
     "c4e86ec8b04648489a9045321879d8ea7262ceb3ae7c6fba489962193df7b547",
@@ -4000,13 +3996,13 @@
     "9dc13c06d0e66ed4175b9745ce5db2893cbb84a09588ca213a6cec8d7095a545",
     "704080270b524166bc7a1b08937deff88ee16431e6d627d6ddd2d669dc5189bf",
     "4a897f02b9f9259445bbe8cd597cec170299b843cce23315110613f0417f86b7",
-    "3bc66b23383d5d2ab6aaa1b9fe56992dd1fd51c2944dfedc762d62909e066fa1"
+    "3bc66b23383d5d2ab6aaa1b9fe56992dd1fd51c2944dfedc762d62909e066fa1",
+    "60dd149b60f96131108056e6065fdf1846bf149b9ad01c2aea7b415cc75ecd34",
+    "b86f723286a0b4bb9d743c32504f5a94291529a9c8c64a5fd61bb7edb11ec349",
+    "dcfaaca65cfac878cff4cdc93989497805ce79b008d2bfa6f000ff341b4e358d",
+    "6a04378edf542ca78aca812a4410496629d6b03ee43951735268ee51ae439f26"
   ],
   "title_hashes": [
-    "ad742ea6bab413bc8667f77cc6ef4ab83275efc271ae5d0a5cc5146353b69e79",
-    "297eefe7415e34ece59effeec0ef0476010e0bbc06fc36306a390e0c5f2a9999",
-    "22f4b4d34adaec95297eed0c5be3e1e034c6bf85b596c8f0523dd2f4aa537bad",
-    "cac9224290485ca30adac4c5b2ec0d6003850cbe4226c525dab28ec85b763a70",
     "a183023f815f0b7c0f642b1ad35eb2a4879062d00a43be351459a229aa6fb636",
     "e73ef638b6152cf978deed2d5a736d3b4b49d536c5164d97b780e04d8d86b16f",
     "1377b27807e12ccab269752e96677f0b768fc520b7a83419005838ee79802182",
@@ -8002,16 +7998,13 @@
     "f67a900f0e1794900e71171759b135782af201bbab9133fd691152e294e70690",
     "5da81824766d6008b3b514041af59c2a5667411bd6e0f2c641e709a6e4727b67",
     "6895e59140b19cfb7fc5ff4e5630c51e6f8bd89230c424170ebb6de34264ff54",
-    "167a6d73cd01151ddd9b2cf0d48abafb3d472a1896321e8c44b26a45ed1f867e"
+    "167a6d73cd01151ddd9b2cf0d48abafb3d472a1896321e8c44b26a45ed1f867e",
+    "48c1922e62aa15dd89c87e40e144c90897b131d22705d7a716487fed1ae0a944",
+    "c2af97389a09a589f00520f44993241ee8b391995d619a6ed85481f176e49227",
+    "0310f2ba2e8531f0d530e334ee12e3cf78dbd2004df834ebbb42fa151d2d3403",
+    "08d6d82dd7844df6dc4994d0cd12d03ac1aec1673e660afc2dd376bd641f0f60"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "VIETNAM PM SIGNALS TRADE DEAL WITH WASHINGTON IS IN ITS FINAL STAGES",
-      "title_ko": "베트남 총리, 워싱턴과의 무역 협상이 최종 단계에 있음을 알립니다",
-      "url": "https://t.me/marketfeed/1086114",
-      "ts": 1795748621
-    },
     {
       "source": "DigiTimes",
       "title_en": "FCS Group trims 2027 MLPC revenue target as capacitor, glass-substrate projects slip",
@@ -11504,6 +11497,13 @@
       "title_ko": "삼성전자, 이미 촬영한 사진의 각도 조절 기능 테스트 착수",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "ts": 1795892502
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇺🇸 PRESIDENT TRUMP SAYS THE SEC WILL SOON REQUIRE \"AI\" TO BE REFERRED TO AS \"SUPER INTELLIGENCE.\"",
+      "title_ko": "트럼프 대통령 \"SEC, 조만간 'AI' 명칭을 '슈퍼 인텔리전스'로 변경 요구할 것\"",
+      "url": "https://t.me/marketfeed/1086696",
+      "ts": 1795892806
     }
   ]
 }
