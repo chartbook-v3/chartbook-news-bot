@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795884810,
+  "updated_at": 1795884964,
   "id_hashes": [
-    "b55764d9e18e4c73ee92420ade75fd7d1f5b036ac25b15733f8d4a88e5dc448d",
-    "0b622b4429c424c787a469e3499e0021bf7703e916882959bcb3d88709d184ab",
-    "8560b2427723364fa7030f6fa678ebaf593f56511420b6e1079bda7d76ba1d9f",
     "4d78b7d5d97739dd3270faad44c40ed7d60e7a48c768786431674e7c665e2e43",
     "c028611e952d7f6954c5495c13bc569461f1f5f1c081558c3ce32152211e326f",
     "bb6994cc21cf962b94137a53a1f0af50aa9ce40bdb7746356eda5b776c06f0d4",
@@ -4000,12 +3997,12 @@
     "8dc713c1fefce047364a9bcabfb81a451900f16d9cb158063a9f43e36533e0ce",
     "4e288adebc223d47f9648737817674142c199b178930b79bd75c4f1d2170a200",
     "517023de0f4d69d5f5fac05ec2f9b20999898d998b32e540cf5571d29b3ce379",
-    "a14a7fc3bb31ef878262678a1ab5e0fddcf19c28bda5f6d3c0a83e455ab3f330"
+    "a14a7fc3bb31ef878262678a1ab5e0fddcf19c28bda5f6d3c0a83e455ab3f330",
+    "e3c52ead6236e91ae04513995a9942487ab8eb2135f8e0f494ec96b7aa6afd32",
+    "1af3486d8b6d86791b4540ac55cd0ee048db23c2ff1faed207418501eca459f8",
+    "4ab89be5c0c62b29424653d2b0af0fb81dec84056b1ed0ec6ec9e5956ce66f34"
   ],
   "title_hashes": [
-    "dac417917098627051b066ea053dfcfb2e4a8c7b7c2ec57454f7a850f24d608a",
-    "d36830cbf540c33b8da4c1e076c08147b1e167bab8deade7c2c097494ed55ecc",
-    "0e0449bd0a8117c6b2ef9436b7d02d892ea2ef6c29654a9e97e8830b1972be0d",
     "855371820c380201d9754e117d5083a8c2acb90330fb2d5cc9ce338d0c149431",
     "f3716cce1f6a887e45f6663473508240b24dc075d792e4d53912ab78af459b74",
     "eeb1929beed650f26b5f81809344fc309f7fbc680358e7f3870669917f498c4c",
@@ -8002,16 +7999,12 @@
     "d040f7380f4f0d970582496ca73fbd02a4786b03c50b0409c0d617d1fafff749",
     "917dce4099f1b3ef188e89b7afc2d1f7787c42e905c79ae7d26cb3061c8691b1",
     "332651ea1bc5b7324b415f54b2c82f28f77d0e8d8372bdaffb1729e43a245f80",
-    "03e2b8fb7d5c5bb48d36df09bb423331c6bb0e083ff0242eaa2f8c23d19bb151"
+    "03e2b8fb7d5c5bb48d36df09bb423331c6bb0e083ff0242eaa2f8c23d19bb151",
+    "54207766b497f7f29a3f84102e35da8f6b7a81ea40462469f7bcadb439a04a67",
+    "61a9e0db404022d7e5da4498844a7790f7f20592b380a6c91259404a0dfc9699",
+    "5444ff45a542c43b1f53fe26b0480c6bb24890380ae1bbc5f835e28352037c2b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FITCH LEAVES ZAMBIA'S CREDIT RATING UNCHANGED AT 'B-' AND OUTLOOK STABLE",
-      "title_ko": "FITCH, 잠비아의 신용 등급을 'B-'로 유지하고 전망은 안정적으로 유지",
-      "url": "https://t.me/marketfeed/1086111",
-      "ts": 1795746968
-    },
     {
       "source": "서울경제",
       "title_en": "SGC이앤씨, 용인 반도체 캠퍼스 짓는다…1200억 규모 공사 수주",
@@ -11504,6 +11497,13 @@
       "title_ko": "야이르 라피드 \"네타냐후의 총리직 순환 제안은 명백한 술수\"",
       "url": "https://t.me/marketfeed/1086684",
       "ts": 1795884296
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "CardPointers updated for iOS 27 with Siri AI, automatic offer syncing, more [Save 50%]",
+      "title_ko": "카드포인터스(CardPointers), iOS 27 업데이트…시리 AI·자동 오퍼 동기화 추가 [50% 할인]",
+      "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/?extended-comments=1",
+      "ts": 1795884963
     }
   ]
 }
