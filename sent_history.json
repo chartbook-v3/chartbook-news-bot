@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795900359,
+  "updated_at": 1795900508,
   "id_hashes": [
-    "904e67a67b6e82fce5e4a9e05768d2738c1119eff0e55c636fb9ec7e63cf2793",
-    "aff8c2148a33d459c18f7c6895ee40c953bd574c7d22bf89bfdb08e924f4e2eb",
-    "60aa6f6a890bf633c0873a17c9df831bd56bdb50e04ef29d8ec57b2d07b73014",
-    "d7f556603aa97534bd58235230d867ca93637d36ead9ab70baa45bb71b6f2a57",
     "1550ec5d0fc23d356eb7ac13069ff9a589ba86fafbcd966b3355dc7cd35d4155",
     "95da743318975217af1148dcf854a254e1915ad03e235faf3c599657d37a6a01",
     "5ef7ce4a53c4f8b6ee963a0768c871406f17cc755396cc89bfbd8949159b724f",
@@ -4000,11 +3996,13 @@
     "8e8c40f638f714af49c5fd2a5d5b1738a0cf8fb2557cbabf25ab693e31622c5e",
     "d33ec146423b2fda9c4488719a1884743da9d4fe05a43c88aab43c949efeafbd",
     "9b6ec5f332c423841a512cee44b4e8220f59b02ac339a7c07d3f3521e92b1336",
-    "c2198d12324e06fba741d4bca53743524f5fb1c008c0cdb58fff9146911ed7eb"
+    "c2198d12324e06fba741d4bca53743524f5fb1c008c0cdb58fff9146911ed7eb",
+    "b1ddd2bcd994fa3ad0eb79a4a0f012538d952513f00780277203fdc51de5ad48",
+    "de54bb1d666ea00b916ec9d112f9f27e7a638193e0623058350350c4f5e8ba3c",
+    "53b645f98e85a951dce4cac53366637a5c5bc68f9a70a86722410b521e580329",
+    "6dfedddbe23fb8c56ac99a85f7c37646e11ca910c9b2390b8cabe0b26dc8433b"
   ],
   "title_hashes": [
-    "856a19450b422abc80b0aea675eb93514e69ee77b34e733c038c64e07d80af1a",
-    "9a376a7e208ab78f61e2a3039b06014d0e874aefd27699056898acc19c01a9db",
     "1fc15bb74712b58011af68029756539e5538fb6ee31e2f4bf4b31d29442500b3",
     "8fc3f4a7672ec1001eb1896c81afcde58b7f79950d1066078a9d02f9a57d1b39",
     "00e16f3af36fc91312a82166864b86d657da094693375abb0a98ab899be6afb7",
@@ -8002,16 +8000,11 @@
     "271720569b90ca9f8a382eee8d129290c16ffd030b70b8b2357c2f1b6c3fac86",
     "459c34a99b33289b0bd301e71d95bcac34d99751f89dff65b5b0af949ab051c7",
     "ed0c221bfdc31f31fc7edbe91c69a551a83d8fc21661267a2f77c6ee2660461b",
-    "fd8e2693630d0e9cc04ac30387d45af374bc597d96abfdfca046cb655455b115"
+    "fd8e2693630d0e9cc04ac30387d45af374bc597d96abfdfca046cb655455b115",
+    "ce058893b52a073383e4a0b97b5e39c013ed4eff3f5c8aebd5eb80f14280380e",
+    "0f694e699d0c8fe677b457edf7d5ce67bbaa5718131e93a782382fe9d7c4f0db"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "INDIAN 10-YEAR GOVERNMENT BOND YIELD CLIMBS TO 7.2575% AFTER PREVIOUS CLOSE AT 7.2365%",
-      "title_ko": "인도 10년 만기 정부 채권 수익률은 이전 거래가 7.2365%로 마감된 후 7.2575%로 상승",
-      "url": "https://t.me/marketfeed/1086123",
-      "ts": 1795750633
-    },
     {
       "source": "디지털데일리",
       "title_en": "“금융사 무더기 검사·제재 줄인다”…금융당국, 감독 관행 전면 쇄신",
@@ -11504,6 +11497,13 @@
       "title_ko": "코스피 이달 이틀에 한번꼴로 '전강후약'…얕은 수급환경이 원인",
       "url": "https://www.yna.co.kr/view/AKR20261128037200008",
       "ts": 1795900304
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "'100만원 이상' 황제주, 상반기 14개→4개…하이닉스도 위태",
+      "title_ko": "'100만원 이상' 황제주, 상반기 14개→4개…하이닉스도 위태",
+      "url": "https://www.yna.co.kr/view/AKR20261127168200008",
+      "ts": 1795900506
     }
   ]
 }
