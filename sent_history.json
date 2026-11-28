@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795887722,
+  "updated_at": 1795887869,
   "id_hashes": [
-    "be5bd9a212095991416dc687af3d078fbf2eb65457a8521c0040fe772f604101",
-    "e56d118a4ea58c7ddaef386c7e5ae213d4c39863d37af3bebf7c9e6fd66afc96",
-    "cfa0acf7d2e463fe48020acd098dc8024fe743a36389c17275313daac7ccc51f",
-    "d86d9a897be86cc7ca35634fb16cba6b58723b3a52d1123bd2d32bccc1e9fcdd",
     "94ea21411424f8e1585a3cbd8f71cc34279637881b513696adb37537b461d2d2",
     "e90a2e105432a782c4c021bbfe97e7894efba966a149d7a352aa97c31468665d",
     "3e02775c4dea80070bb0880e98765b3925a9947973c93c8c802c5cb685643220",
@@ -4000,14 +3996,13 @@
     "ede2559ffcc465b030ae00fab0390475e73353ad772bed1be881499d55d20f35",
     "14c83e65bf11b7429582592ce20bc6d427859d3ba7045341179d42345e1f51e0",
     "3b953271555a3c3cc4a31568e79139d8169b0cc05c5f84210033940a12b16ad8",
-    "8c7b5b08700c8a8dcad306038fb43a05eddc811071d90736b55dd82cc64e857d"
+    "8c7b5b08700c8a8dcad306038fb43a05eddc811071d90736b55dd82cc64e857d",
+    "d7ffab1ca00537370a779c00fd69e286d560153213772d45087b05015dd86323",
+    "4952e82b0d303f75bf49330183f842be8c081b456a64708ac77ec9d3075fcc46",
+    "92c62dfa86c9bc8c594456ddc23e506698ae8c24b6daa84a39615120d74b0388",
+    "17cffa8fe2a910f0932a7626c8f736d4a41489672e3600a22bda96919ddab500"
   ],
   "title_hashes": [
-    "e96008deb2b5daa35aed21fbc6e03985eaafcea8ab543b08519accd956740015",
-    "519397289b7b04ec8db5a2f7efcc5906cbdec231e5d8da990c0ef4b22322d151",
-    "78a8d4d7baaf55e4f5997923a70283737579da8aebb51909d4d217a9cf4166ce",
-    "2d8c6e81bf62aef9e76d5890710e05e261beadcea38d75e9cdfdb581d9775769",
-    "d52d60ec42f00905048f21c441127f87a75024f2cd2aaf03b46ac83988e1d0e7",
     "5baa98c390fc56fa155d4fe3c4582cb040903714f5f26a68749615bc1d2e1f5b",
     "3eae997976d79ce9785cb2d7718d6cea12fc75986fe5e9612a99a69dd9e0af5e",
     "2b80358e4364347a86eef81f855adf62691c43d9605f7d9b2eb7423686773f70",
@@ -8002,16 +7997,14 @@
     "b37e45598b33a27e84f8c14275a49db79c400b4abc308e67e76ed215ace934f0",
     "4cf12a37f01d46f058dd7fdaa1538b632828317b32b7ebf8f5f25b7552e3675f",
     "ebb84304366e13646cc97a39f66642c2721e130b965d462b1d7b61c43bd37eef",
-    "7b4e86689ef1ab09caafa2c20119dcdbed5a55f41c8fb49114f814620defab74"
+    "7b4e86689ef1ab09caafa2c20119dcdbed5a55f41c8fb49114f814620defab74",
+    "d01a1bd36edd59dec21d4a17991833034bfae4b10be43cda435202aa29f84011",
+    "207b94ce8052792489d96bc0e232cebbb2b5e80c3cf2e7a48622ba94e9d91160",
+    "c1ce6c18fd74169ac92df325605cd512b1444d512267e5c8f1546f3fd46f3e24",
+    "b272cda48bb60f5b00dc49050d3ea04679d5c69e06b0051f52f65499d8082eb7",
+    "087872cf513ebf4f480c2b16c9bcc27e9f6157d894cc0a148dde8dc2fa1653cf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. 10-YEAR TREASURY YIELD GAINS 5 BPS TO 4.904% AS RATE-CUT FUTURES DECLINE UP TO 5 BPS",
-      "title_ko": "금리 인하 선물이 최대 5 BPS까지 하락함에 따라 미국 10년 만기 국채 수익률은 5 BPS 상승한 4.904%를 기록",
-      "url": "https://t.me/marketfeed/1086113",
-      "ts": 1795748104
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "特朗普称尚未发现伊朗镐山有实质性活动",
@@ -11504,6 +11497,13 @@
       "title_ko": "애플, 블랙프라이데이 맞아 '비츠 360' 헤드폰 할인 판매 개시",
       "url": "https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/?extended-comments=1",
       "ts": 1795886687
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$WLFI - TRUMP-BACKED CRYPTO TOKEN PLUNGES 50% OVERNIGHT",
+      "title_ko": "트럼프 연계 암호화폐 WLFI, 하룻밤 새 50% 급락",
+      "url": "https://t.me/marketfeed/1086693",
+      "ts": 1795887806
     }
   ]
 }
