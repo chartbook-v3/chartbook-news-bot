@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795894804,
+  "updated_at": 1795894956,
   "id_hashes": [
-    "06aff47b360e1359f8e389bfdd503ab73d0d1c89e6c91c951202ec081a005664",
-    "268b5c1dd7d2f22dd31fbaf2992bae2e345f6f7a87dea6d80c95716955cda059",
-    "80839fa3c43501d5ffe288175994522558e7feb279ab9369d2f237e6c8c2a67f",
-    "18d84563d82ace0bcd121f1153d96ecc2a88de0814068746f22b9f8042f59397",
-    "a9122ee234966a1054c9966319e12a642e56fadd9295f63b495c74ff4c55982a",
     "bc5e25912771a621cf32a4de9318316584fd4c8cbfbc08d899c6347db02287da",
     "4901c1fcebe40b03d39ac84ba8e6eb420000920d7213659146609b660fe90a7e",
     "727c651e3550c5c06244888d0ff31e9675aa2bb1d803e38ed330b4c3051e2a3b",
@@ -4000,14 +3995,14 @@
     "7d5a44a132da4ae61b37ff955f8888cce504277e98feb3841aefa3b7d451af91",
     "7efd9de1eb4f76e5143000426e602a6e3f07c2cb7637f3e513af6a8cf4b7418e",
     "9c1d81961013519d23eb869a6d716f293302505c2f048039cca2375206bad27e",
-    "5d86475f568e0f0c66bf1db6c14d3aa50cb3438011ad5df86b99f3840c178a56"
+    "5d86475f568e0f0c66bf1db6c14d3aa50cb3438011ad5df86b99f3840c178a56",
+    "8ad39b9a14240196771fc326c9cb99471586099f68098bfe64b0fb95ae0f4dc9",
+    "5c87f3753212a5ae02970118c29f5dc837cdb97216dc4f082349d9c4ce8699ff",
+    "37f13ad13eea4fd990597fb2b785657cf5802a9bcd0f08740063ddaf955eabd8",
+    "ec4abbd14533e96f9aecb12d00e12163c2e9e57c3e58793aec22651c54347365",
+    "b0de65dd80390872a0b806358bd2372cd3a819e34a4a53dfd3d2e4ea28a0ce7d"
   ],
   "title_hashes": [
-    "d35a65cf8290be03432b4e20e070653ca1988fe285d103bfa2e9768674291096",
-    "a71973d265a80795c94a9364521792d2ee9ddf6e390a7163e40f8b499ae55463",
-    "e679708bd25192f6e28132b81c303e2d9bd3233e7c5817fc1146f6db5b1bc656",
-    "8825d5ec4b56ae912132dba78baeadedbfd017ed41a655c9a967cdb9e6b3c60c",
-    "f4e2237ec70f702904f5a36d37c2d184ee8ebd925980b3297bb11c8ca1f09bca",
     "c399b99f38c8b7faf876846a36603d3c5aac3099494821a66aced14a33009339",
     "297fc05006895653b54fb66423c4d554a986878639fafe6aa656866dfa2a7b13",
     "aa1ac8ac6f5dce9980bcaa9e105a425f68cebddfea9c4bef1255923d9741a871",
@@ -8002,16 +7997,14 @@
     "71a713c2a0b3c852816384e7fc042645bf0da934a839e306bd4a07f72a41197e",
     "89ff76fd921fc957ea533784d9d5aff185b010929875e6221b2e8f86cbda0ff3",
     "384aa73b118e3daca1ad97324b3ec5001c9fa260002f9a4fc3f980ecde6033fe",
-    "178a654b7ca2573a5e831a26a43084799bc83be13187ff18cefd1659d20aeb8d"
+    "178a654b7ca2573a5e831a26a43084799bc83be13187ff18cefd1659d20aeb8d",
+    "6f671384b42753ab0ee7e66418de1e9b470e7b756ffa0f29b6df55fc9053af9d",
+    "455517a04525a7006d893a4876c4de613f713e1ffd9987a8164243cf2c126665",
+    "f29460bec5012aaf71253ce8e5d63da53d3d62713cb0ca609c201f9121e4379e",
+    "617db6a324b3ae741879d7491ebf5338b23375f7a70e7b7a4032f5dd15bbfdad",
+    "e9291064ac11c313078fbb29406281b9d1d29509918c88c16d91de9b16610774"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Samsung revamps memory R&D in custom HBM push",
-      "title_ko": "삼성, 맞춤형 HBM 푸시로 메모리 R&D 개편",
-      "url": "https://www.digitimes.com/news/a20261127VL206/samsung-development-hbm-lsi-design.html",
-      "ts": 1795748779
-    },
     {
       "source": "DigiTimes",
       "title_en": "Kyocera targets JPY2.6 trillion revenue by fiscal 2031, bets on AI components, solutions growth",
@@ -11504,6 +11497,13 @@
       "title_ko": "'로또급' 대박 터진 앤스로픽, 직원들 자산 관리 경쟁 치열",
       "url": "https://www.theinformation.com/articles/lotto-ticket-fortunes-scramble-manage-anthropic-employees-wealth",
       "ts": 1795894055
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+      "title_ko": "엔비디아, 젠슨 황 CEO 복귀 속 시장 주목…강세론 vs 약세론 격돌",
+      "url": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1795894955
     }
   ]
 }
