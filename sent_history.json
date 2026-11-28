@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795897521,
+  "updated_at": 1795897667,
   "id_hashes": [
-    "7559f2f63dae007ea64700433f14964f5d2346cda7821b1bea487448e74b74d5",
-    "7dd5181d9958e6e325170d89ec5236d6c3c773029d71169aabaf0198cbebc2e8",
     "08fedb0e15f0132df71eda84020c693529550b8f81a56ab7624ad09c521b06da",
     "902fc40af75f18b7c34e347dcdf9bc92a1a557d73fb31c11c6cd5c93f11c49a3",
     "bacdb70d4cd9aa4bbb78252f891b838f81e13fd71e81859dec6c5008ff59ed98",
@@ -4000,11 +3998,11 @@
     "7525cdcd9e7856621f26df29caaa67977272229a355c9d717957bcd63d4798f8",
     "f13ef195b078d70a5a91d4f093cbb8451de2c3e839e1f39ac727ecbf1021ce02",
     "cb91382135facf4297ae5c89a815a7384a16dc6b35464209b1025cb97c4162ae",
-    "ef0293bd96220dbadfb0933e9a4e4867ab07d2b0b42a72178fc6286da3d66c27"
+    "ef0293bd96220dbadfb0933e9a4e4867ab07d2b0b42a72178fc6286da3d66c27",
+    "c8236feae908c26aef9db61c9f5a1c8baac3aba2308d9b655fb7b839325f531f",
+    "7df4e8b4d3c40f0b5764c4e906746f8f5395533552e2e308bfb7203d663a4bf5"
   ],
   "title_hashes": [
-    "5f782aa109d8a5d879ec8b08154b40106d957e39e9ba4704c1bcc130777cce2a",
-    "4c69efb8766247ed2804c7f6be08b386ebe2056ce0e06e722d6cfbc530c28ec9",
     "581e3eec42f1e33d592f30e27ccd9ae9e92755b9aac612e8f88a9eeacfc14bbc",
     "d59a740ab85bb611f808337dc1346092b5ca343ac1c1d3d7739211f209d0bde7",
     "05c2be3b5095d1083d305aac57cc63c86d3659a4841f4387d3312f3aca12971e",
@@ -8002,16 +8000,11 @@
     "1051214c025faac47be2d30d735ac39f9b7531c638c56feba39ed92493fb1ded",
     "0b4291930b34b3ef13ae92fdb42bc2ea0ddd5bb9a4f848d00ff9b5a7c7eff28b",
     "949cb8a4041bc3fea8629b7c8b8cfcc19e6a067e955d41630c34f08bd775555b",
-    "b9dae52a26967517f9c88dabcce578d8951ef9ea09621ae10e00cd449330b832"
+    "b9dae52a26967517f9c88dabcce578d8951ef9ea09621ae10e00cd449330b832",
+    "bbeddfffb3b05f3dfd655d3c4855acdc2fdad3ef8edb9522fd86714b5f1a03cc",
+    "da32d75ec6bfa2d65013cf08e127863274dba3c1462c65e1293a25b771e50c39"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "AUSTRALIAN FM WONG ANNOUNCES SANCTIONS ON TWO INDIVIDUALS OVER ANTISEMITIC ATTACKS ALLEGEDLY BACKED BY IRAN'S IRGC",
-      "title_ko": "호주 FM WONG, 이란 IRGC의 지원을 받은 것으로 알려진 반유대주의 공격에 대해 두 사람에 대한 제재 발표",
-      "url": "https://t.me/marketfeed/1086116",
-      "ts": 1795749108
-    },
     {
       "source": "MarketFeed",
       "title_en": "AUD/USD CLIMBS 0.5% TO $0.6669",
@@ -11504,6 +11497,13 @@
       "title_ko": "고물가·악천후 뚫은 美 소비… 블랙프라이데이 온라인 매출 11% 급증",
       "url": "https://biz.chosun.com/international/international_economy/2026/11/29/3NNSJ6JTURGJHDC62VZRJKIDF4/",
       "ts": 1795897457
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump Crypto Venture’s Token Sinks 50% as Billionaire Ups Attack",
+      "title_ko": "트럼프 암호화폐 벤처 토큰, 억만장자 공격 강화에 50% 급락",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/trump-crypto-venture-s-token-sinks-50-as-billionaire-ups-attack",
+      "ts": 1795897539
     }
   ]
 }
