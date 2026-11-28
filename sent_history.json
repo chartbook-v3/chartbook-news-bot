@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795885142,
+  "updated_at": 1795885292,
   "id_hashes": [
-    "bb6994cc21cf962b94137a53a1f0af50aa9ce40bdb7746356eda5b776c06f0d4",
-    "d9ebd039fae5da81f10a7dff1ff16b54e298248efb1f133851ed1eff652ebcfc",
     "544b28b69ace3abff10646d52e32558fc065951ae00374073ff8509f61d88e35",
     "14473972cdf56cae40a2a3c34a581c94f83a47a59226b51c9e8b03b222b4420c",
     "f53635528519b982d3f53fc0c4454eefadbe8e0acace0161cb4dd53cdea60f78",
@@ -4000,10 +3998,11 @@
     "1af3486d8b6d86791b4540ac55cd0ee048db23c2ff1faed207418501eca459f8",
     "4ab89be5c0c62b29424653d2b0af0fb81dec84056b1ed0ec6ec9e5956ce66f34",
     "3407a546fdde0a7bc08d08427515aeb9a70246a2b199a5cdced3d2636f31e893",
-    "5f48156c9207ffb30fcc4e30b9bda6873c51ddd792aab1a79a159dc1c705fec9"
+    "5f48156c9207ffb30fcc4e30b9bda6873c51ddd792aab1a79a159dc1c705fec9",
+    "8958341159bb81e669955ee94f1d61f647a9bd59df4d19f6b7bcb60ab409b1d6",
+    "0d94174bc2dd1ad105c5825490559280c3b6f6fac6e2eb044cd1bd571eee8b32"
   ],
   "title_hashes": [
-    "eeb1929beed650f26b5f81809344fc309f7fbc680358e7f3870669917f498c4c",
     "2e74ba13aa4cc953e03be6896f7a148a85b66699e4defdad734d71995a7ce9ef",
     "c9263b421c7c4ff9e349d2ed0aaf1d5879b89b1b17a2138c9b2b280998b84876",
     "8160bfed9166a0390944be009227ac51b02e53f9d2de207055760d13b94a9a1e",
@@ -8002,16 +8001,10 @@
     "61a9e0db404022d7e5da4498844a7790f7f20592b380a6c91259404a0dfc9699",
     "5444ff45a542c43b1f53fe26b0480c6bb24890380ae1bbc5f835e28352037c2b",
     "2643d4b9c9788e63d2fef0120047cf8dbec0221c0e51ec35d4f93de86dafac07",
-    "9a913b0f1de04225b4ff4e3bdddd993eda9c4c90e1200a37a22f0489f6e3bb3f"
+    "9a913b0f1de04225b4ff4e3bdddd993eda9c4c90e1200a37a22f0489f6e3bb3f",
+    "7d248805636f43651d295b0266a1573ff739133616c98da3242590d40e00bbdb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "서울경제",
-      "title_en": "SGC이앤씨, 용인 반도체 캠퍼스 짓는다…1200억 규모 공사 수주",
-      "title_ko": "SGC이앤씨, 용인 반도체 캠퍼스 짓는다…1200억 규모 공사 수주",
-      "url": "https://www.sedaily.com/article/20119767",
-      "ts": 1795747097
-    },
     {
       "source": "서울경제",
       "title_en": "300만원하던 주식 100만원됐다…초고수, SK하이닉스 순매수 1위 [주식 초고수는 지금]",
@@ -11504,6 +11497,13 @@
       "title_ko": "카드포인터스(CardPointers), iOS 27 업데이트…시리 AI·자동 오퍼 동기화 추가 [50% 할인]",
       "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/?extended-comments=1",
       "ts": 1795884963
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Sweden's Saab lands $492 million radar order from Ukraine",
+      "title_ko": "스웨덴 사브(Saab), 우크라이나로부터 4억 9,200만 달러 규모 레이더 수주",
+      "url": "https://www.reuters.com/business/aerospace-defense/swedens-saab-lands-492-million-radar-order-ukraine-2026-11-28/",
+      "ts": 1795885167
     }
   ]
 }
