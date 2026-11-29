@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795969681,
+  "updated_at": 1795969840,
   "id_hashes": [
-    "d3a361bf9ff399514871918832eef606ef2919411555bacfe8a765f197e1bf04",
-    "920de695d0b72d79a76d14fcac2d25976c9aaaf28aae292d72d25c1fb6386312",
-    "3b267e16752a02860ffe3f210f04d020ec6b67467b84f0559d299698e10e6690",
-    "29d5eee4a6b3fb2d6450bf28a339505426501d6f67feebce990e1b0b8eb9d8c8",
     "504f1d088979f638079f9510b12b7e3c1ef553ed75b5b652e2c9210355da1223",
     "f1db60b46f1dfbfb120f8b1b747c27ec721380f1e82c8d5d2feeca7b4fb2a305",
     "4c48fb21ead5e9867ff2cd4869067888715806600e153cdb7b4e44d5878bb4a3",
@@ -4000,12 +3996,13 @@
     "4696e52a0178095a2cae873c8aa678e9fce7a02dd54486a380a62d6fe4c499b9",
     "30639913edb135960ae0b1914c4892eb33bb627cd4552f8a8c812d6f540a81a8",
     "8ae826957d5b75585cbdef4cd73b794684776d954798cf1a1e6d6d5a8988541d",
-    "b906ed8c3049fdee022225b8c193b05a2c432a19c175b8d9e4fd891b00c686ee"
+    "b906ed8c3049fdee022225b8c193b05a2c432a19c175b8d9e4fd891b00c686ee",
+    "d932fb869a7cc0c4a402edacbd5b3b1fbb244d1498876d97c7c4522b3b22fedc",
+    "f813f2441ff76d8be167e33157be83318c4bfc6feffa0f120ae0d4c623838fbd",
+    "c8b4e6f65d56cc35dc653f7a9d2e4d20315c88aba40de8d55d0311d3137e0f98",
+    "87ece6aff325dcbd088989dbe1869ebd5a39f7d6c30f0a86b8c07f84188abfb1"
   ],
   "title_hashes": [
-    "580757b019b3ee1bd3103fbee0972e3e5cb05f952dee5b433f2a930acc74a9b6",
-    "aae775df33824ec8e3975246876a61630bc947847a0e28884803cfd1c7810bc8",
-    "8a05857cfccee3ce4376c5772340863778691316441835be568f832d0a5dcd4f",
     "3ff30c7f68d35b17edfc52a66550f010a94f8f903eb4d2292ed9c17cdedf1168",
     "f2d36fc2beb86f0a33c8a0d05a47789398b3bb45c3ff4f3a73a21407b1965e95",
     "02c3ce84863fcf13fdc6baf11d5b3c6975856dbdb8a606367ee3daae57cc6142",
@@ -8002,23 +7999,12 @@
     "ce8b041ba367f61d869b5ec38070d35ff39e86fbb7693c192505bd2621ea830c",
     "55c6343e3c28769aeaca1040437e95816c50a02a6c13681d944dc0f98dd20d48",
     "e4c54e28736a845c18d877f6c4e10f11910dacd2fc4f3172312db481f0ff6001",
-    "a7fc39b7f1edf7b8bf86f4eceeee66b1479795ba2ecb7689c1bbf9627fbbb801"
+    "a7fc39b7f1edf7b8bf86f4eceeee66b1479795ba2ecb7689c1bbf9627fbbb801",
+    "f8fadd03096b95cf5bb303e7666df7e0739645c87b0df068ca1cd3d527151628",
+    "98ad6102c7d5db2bad58a8c7f28e0e7f8b5ef4bcd622e849dcf6f5f2961332a4",
+    "7c0fccf44ed3baed96a2bcc582f1a2d4e6427a229c219f1310241ec3c1ccd536"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전기신문",
-      "title_en": "월성원자력본부, 드론테러 공동대응 협의체 회의 개최 및 통합방위 유공자 감사장 수여",
-      "title_ko": "월성원자력본부, 드론테러 공동대응 협의체 회의 개최 및 통합방위 유공자 감사장 수여",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375411",
-      "ts": 1795853252
-    },
-    {
-      "source": "핀포인트뉴스",
-      "title_en": "SK하이닉스 ADR·마이크론 7% 급등…한미반도체부터 HPSP까지 K반도체 '잭팟' 터지나",
-      "title_ko": "SK하이닉스 ADR·마이크론 7% 급등…한미반도체부터 HPSP까지 K반도체 '잭팟' 터지나",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509173",
-      "ts": 1795853679
-    },
     {
       "source": "MarketFeed",
       "title_en": "WEEKEND MARKETS UPDATE: #DAX 25491 +0.03%",
@@ -11504,6 +11490,20 @@
       "title_ko": "북한, 자체 개발 AI 챗봇 '지혜의 샘' 공개…정치적 질문 차단 및 사용자 책임 명시",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
       "ts": 1795969530
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "These US states recently said ‘no’ to Apple Wallet driver’s licenses",
+      "title_ko": "미국 일부 주, 애플 월렛 운전면허증 도입 거부 결정",
+      "url": "https://9to5mac.com/2026/11/29/these-us-states-just-said-no-to-apple-wallet-drivers-licenses/",
+      "ts": 1795969830
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇨🇳 CHINESE SCIENTISTS DEVELOP NEW TECHNOLOGY TO TURN CARBON DIOXIDE INTO BREATHABLE OXYGEN FOR FUTURE MARS MISSIONS.",
+      "title_ko": "중국 과학자들, 미래 화성 탐사 위해 이산화탄소를 산소로 전환하는 신기술 개발",
+      "url": "https://t.me/marketfeed/1086890",
+      "ts": 1795969839
     }
   ]
 }
