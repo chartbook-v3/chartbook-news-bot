@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795942147,
+  "updated_at": 1795942297,
   "id_hashes": [
-    "040d5c0c05d2eb269ee9e1e735dfde57034cc5137704be6a83c4c2dbf72427db",
-    "f254f9aa8cbbfd8d5c44b4c5e5fba60f88ea439b92ca3301a8cc25dee763b986",
-    "5a8adabdb1f99251a2834e57422803b8eb3bf44fa6ccc179b62b3c2de6e07dfa",
-    "958a82f546d85f2ec424e7bbaad6a773447afe9887909b9359f4558e7db25e99",
-    "74017b85b53a27dfd4efce6a73ce544d9269d1091fef436818e0f6b409723e65",
     "e7753cfb1b6ff959cae68a88ab0ceeb4e36baaee420dc7b0a7f5d7260b509c87",
     "41e84ab026f15dad381d94b969edae191e3bd9e88529af6de9c57137bd1a4bd7",
     "032d8528eeea218b0f2a244de1a1aeeb90ce8e56484f897f5fb2095eddab0d9f",
@@ -4000,12 +3995,14 @@
     "cdab1fae01cd6995916260466ffd460f8aab5996b0f77b08e4a38c2605a122df",
     "29ae42136d0a130067a74e35cc5bb3cc8abe1b1cbcbd7f9f5cdf0ef6a1f7f236",
     "1e8be015fa391f9509c6bf23721a87073b83dde377cbcf20fd49cca944e8ef79",
-    "20a4cafaaf0eba93625a52c971ab44fda6af2776fa35416c477fe8fad4a2cbe6"
+    "20a4cafaaf0eba93625a52c971ab44fda6af2776fa35416c477fe8fad4a2cbe6",
+    "19d8f8b20e160679652351c96eb44dd3fe692642aa2731a86e622e238c891487",
+    "fa5eb8a6931cd9a58afa4628b40d920c7191f9587df311cbe82cdccfb1853c5e",
+    "06a9cceda03bfcfce772d97fc15e4419c359359309504d27401d2efddf729460",
+    "acaa096ac6eb11fcebe5a4d57ba471cc5be9c812c5a66cfda9d90c8eea39c81f",
+    "3dcaff6e255734ea30f01b58029417d6f5945d7d3e2affcbfb2e1dae21af153a"
   ],
   "title_hashes": [
-    "87c94f14b0174ef35b7c4c4d42483797cdd5b48c2a9c9974883bfb16a9df40c1",
-    "314ef33a844a0b7f568827495bf289527373f56546b53880e1de5812be6f719b",
-    "7aed775f9a7cab896bde1afe402620ec1ba08fd0e7e40d7d0b5a9b76b495ed60",
     "af4f02f796cdd340c57abd10f4b0645c92e36ef56bbb097549f4a9151c2d9ddc",
     "b7c4a7a74d5161530cf7809379a20599e15bc497d670637e130498b8566b87d4",
     "3ed27b58bdc65a5e0d4b7fa21160bc530ac2fd8b1842b995e58f3ed21f8561ec",
@@ -8002,16 +7999,12 @@
     "77e4ebb8235e448fe8039907b7619c2be65e6eb877c8e8bd4770b18207b4237d",
     "bab9d26f3c56eba87f4260b25075a95ae047b71afd2747ee14f0ad9688a664f8",
     "d227fe0df8952755a744ded052d075cd2cf09c95976ec7c3094e79da93709728",
-    "4cd83787564c54c892a8dac264a90bef4cb485719b3a13c8d70c908d2f6632dc"
+    "4cd83787564c54c892a8dac264a90bef4cb485719b3a13c8d70c908d2f6632dc",
+    "2a05839dd1e9b8023ef72702016ed97e00d2871343779af385deff21b5b6a441",
+    "7ce9a7c9ec200845da582339331030113d9a9d24c8712a3d125cd5c0f737d780",
+    "5b9f314187e335229b35694442957cd71023696c4b1e71c30cc3f9f2f2cde2e2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "CITI ADDS $3 BILLION TO MAJOR UK UNIT FOLLOWING DISCOVERY OF RISK-WEIGHTED ASSET UNDERCOUNTING",
-      "title_ko": "씨티그룹, 위험가중자산 과소 산정 적발에 영국 법인 자본 30억 달러 확충",
-      "url": "https://t.me/marketfeed/1086502",
-      "ts": 1795829869
-    },
     {
       "source": "WSJ",
       "title_en": "CITIGROUP SEES DEPARTURES OF AT LEAST TWO MANAGING DIRECTORS IN CHARGE OF REGULATORY FINANCIAL REPORTING",
@@ -11504,6 +11497,13 @@
       "title_ko": "[속보] 李대통령 \"원전 여력 있다면 추가 검토…국민 공론화 필요\"",
       "url": "https://www.news1.kr/politics/president/6369635",
       "ts": 1795942139
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "我国首个核电设计“源头工具”发布",
+      "title_ko": "중국 최초 원전 설계 '원천 도구' 공식 발표",
+      "url": "https://wallstreetcn.com/livenews/3207423",
+      "ts": 1795942174
     }
   ]
 }
