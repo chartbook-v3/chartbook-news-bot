@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795932211,
+  "updated_at": 1795932359,
   "id_hashes": [
-    "dabdf3535ccc0dda603ff10d18c6a0eb37ff0108a02345fb3b1409c81211be04",
-    "59601ed01f3e947fb7e5ab1355783279704b3a07116b1ef594435e559a181e13",
-    "cef6b0b6affd0faaebd1fc74388a7f6695b05683c74c8e8b3759d4d5907206dd",
-    "d57875887398405a081bc31f02dd55fbe07bbadf556021e3103799baedbac7cf",
-    "fb45d045227ce8bbcf378f5cf725849af174ebdac9b75dde410d594ae97fdf75",
     "4116611aeacbe1be9b24168416f3f25db1ed936c9be21ed1bb3c96201d6ea473",
     "0c84b830b340a75bdcc214985c0f342e860b9a83b1f2e957ede42fb1ce3de41f",
     "5cca044e105ae4648eb17d31d6e260324eaf216af3caa3685a1970909842e1d5",
@@ -4000,13 +3995,14 @@
     "51e873cc96c3d6ac18bc15060589f56e2acc856d323bced27acebc9a5e402ca8",
     "1382d22c0d15100649a8e328a590c748218163457658ff9d4b23dd9f50d0a7b4",
     "0d95389bd38731d8b44a1838ccff4d984ac76e11b99d8dbd79edc3f438cec967",
-    "ac809cc96d6e40eede6348f37bb0a4413553f2989666021f5dea5dda9d67c9a7"
+    "ac809cc96d6e40eede6348f37bb0a4413553f2989666021f5dea5dda9d67c9a7",
+    "45a47903cd5c224b00db2505f8e1f4be445aa38fe223f62bed6a9411a9c4c13c",
+    "870d586bff49baf9fe521a7517cd95bf2549c43f2595dc062f90712c737d3fe9",
+    "768cd0a0eda6b744fbee9e0a932f2348a10e96b715428e71a121ac9a706d3cfa",
+    "efe2ce0f782aa842fb746f46e2871483a50b074a433c46d4c738ba72e8136096",
+    "c3dfdd2cfa81ef84a89f079baa064fcecd86d51abdb9784a022043e2716ab34a"
   ],
   "title_hashes": [
-    "fecfee71a7d8e083c8c4853c1f205033041ce6f235463f3523e3704ffc4b85ff",
-    "e5b4dc3a89dacc34fef52638abd6a271695ba7070fe443e4f2afb4b55d5dad1c",
-    "8d2a9069f13d9af18083e4c3e465e820e6d35a24ceddcb71803a728cac8175a6",
-    "acc12dc3b2732791d892a920d23f0166464999ba050cbcadb2654efb4eaa1c80",
     "2cd56ab612cbc1ec402a2278d7343e77a5b3ff1034ac4bf016e16a46871c2616",
     "cf6a589281264dd38a5573c89ff6afed824a27ed0c2678738706ad12776beccc",
     "d06676feee4d3567bdbe74b49d20d630d0965e33e07757191a0e1a63256aa4ac",
@@ -8002,16 +7998,13 @@
     "a0a766781d9d3b074e22a2fc0b9f8423e51feda3c647e24a888eb41370722492",
     "86095e773b417fa9afa3ef758b1ab12c6910382c69b050ffd777cf70e2dbbf86",
     "45aa1bfbf18abaa308e950414af11c84aa7acc98cdb9bfd6c47eba24d7822cf2",
-    "3731427914df8d09212132d05576316ee0c2e7d47a82657feb6e8aeb3a7a9ffb"
+    "3731427914df8d09212132d05576316ee0c2e7d47a82657feb6e8aeb3a7a9ffb",
+    "03be79e51dab3e261f9c1e1296e23f2b962995469895e7659ffd8526d9613dce",
+    "7af081049b0951389ab1939dc8cbcdbeb336f7fd233d843438f3fd7cb9b27570",
+    "0fd4476ca381f4d387c07513a57390dbc95cdb7bc46dc245aec11df2514dbc6e",
+    "6ad95bb401920b6ff3f7ebd267583d5f8025997489b8fe6f77abb0a3a5cd024b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Verizon in talks to buy Fidium for $6B",
-      "title_ko": "버라이즌, 피디움 60억 달러에 인수 협상 착수",
-      "url": "https://www.streetinsider.com/Hot+M+and+A/Verizon+in+talks+to+buy+Fidium+for+%246B+-+FT/27408811.html",
-      "ts": 1795813443
-    },
     {
       "source": "WSJ",
       "title_en": "U.S. Natural Gas Futures Fall on Milder Near-Term Weather Outlook",
@@ -11504,6 +11497,13 @@
       "title_ko": "스카라무치는 샘 뱅크맨이 배신한 것이 트럼프를 위해 일하는 것보다 더 큰 상처를 준다고 말했다: '가장 큰 죄..",
       "url": "https://www.benzinga.com/news/26/11/63689665/scaramucci-bankman-fried-trump",
       "ts": 1795932210
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "WLFI PLUNGES TO RECORD LOW AS TRUMP-BACKED PROJECT PROPS UP LOAN ON PROTOCOL CO-FOUNDED BY ITS CTO",
+      "title_ko": "트럼프 지지 WLFI, CTO 공동 창업 프로토콜 대출 지원 속 역대 최저가 급락",
+      "url": "https://t.me/marketfeed/1086793",
+      "ts": 1795932296
     }
   ]
 }
