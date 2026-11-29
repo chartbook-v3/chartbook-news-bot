@@ -1,26 +1,6 @@
 {
-  "updated_at": 1795923176,
+  "updated_at": 1795923338,
   "id_hashes": [
-    "a805b317004cbb0cbad04189da2242c97233ff78e4fe1b07cbd94e9c2849bc24",
-    "10d3965306e94b598ea331fd6b83cfbf11ca4f3fcbd4dbc1a09d25441089acc6",
-    "9d2b89b28dfceee0c030a2d3a810aaa997147b8801d34657878ea84870e3e62b",
-    "e4ef0707a563154233dcf5952e241b01d77050db6894c9becece96618868828a",
-    "1cf1930a76838972dcd35dd3caa6d88ffbac336fb212a8815b5563f308d5c20f",
-    "d96d105ff0e43e8973a8991030a5d58411a3cdc613c9e8f877b10e0d8e00fae2",
-    "8bfac329947322ee5e25fa52359153c565b9554c32e17623e4083cf6202ee126",
-    "73bf414fee68edb3b2796efebbd5f1d8790f9db10a4b611652617bd14dfc4412",
-    "f263e162a33a6b4b499c4b3e2e28bad4a7023ff5ba8f2455a3e2d60b11736044",
-    "b2ed1ba72f6b3721fdc0113b419422eba5da474f714419ed5932f59e3a7b4481",
-    "08831e7dd0320d491306aa808f457b5034df653fdca43160f3a735e53e46d6c9",
-    "a4383e965f9ceea95aacb94f3d7a7b9f9d63c7c5eb7454d85c30c69e65daaa92",
-    "763a520665f30a348b65dc682448786d50b388d55cdbc8b8a6a6a84e6fa7d15d",
-    "ccc47cc77103bc1f3fa6c879274edfdde312fcd065ead17cd33146364494396a",
-    "3d0412f2f4a2bd2d6698ebdce4a715fc3fc5c9e4ed07557c4b7466b7a497e944",
-    "d3defc27743b3fdf27ed6f760f5506a96171259b067f03aedc967d0223ecca16",
-    "dfb06b3dfcbfca57c9b3156a514df42bce918ec6cfdd943350f9b4b825fa9189",
-    "676d2f211fedc2a66ecb014bad8a529c1f14516f5597e5d796ad60a46b9b9115",
-    "655c1d78354e5d37f87893cf76908faea164073e9dd1ba82aeef27ec161b4005",
-    "cdc832b36b095f075c7ea31ef37daab84f1959cb1f07d0cf9a92c70b3bc4898d",
     "6f3963a9cc0a4744fc8aaff263b77d51177e7f38206a09ff7ae19be0691d3bda",
     "46c53d72bf0984bb0f958cf51675cb25a8b7eb322eddb3e78e805eabb29cdd98",
     "9e56fb6f19cd8782fd1642e559f59a26233761ff9f461530c3a1c75ef2a3ebca",
@@ -4000,21 +3980,29 @@
     "9c22daeea3b2f7d01bed2c64b108aebdedcc2b28774144e720b86a56472c047e",
     "1b78c44530585b341a9ee46a4a130319fa94d5a0ef870fc1705c89112266a1e4",
     "3e3e04d5e5e010cf1f5fd387180e27ed7286d8bbdee06df44da73fe4fb6f209f",
-    "c6e7907076247aa204a5669ce05c7e58893c86bafe28e5192d414199c7413627"
+    "c6e7907076247aa204a5669ce05c7e58893c86bafe28e5192d414199c7413627",
+    "ebddc71d9b8e8be0ee427f7c47f44efc4d0c67fc416d35dfdd994d7afbf69993",
+    "4df308bef342e4aaa739cae2d5128fe23c8d17fe942c50471693311ac2100d74",
+    "029d8289141a4eaf9457dab37fb69853ff9af77a95e5dd65a713b185f1100f70",
+    "8409cd58d7331383b78190de44e418766225da24a45b99fa97fe942e7a7dda19",
+    "0eb546adc7b66276851d36f87614e5b4781574368ffadb3930089c0adf94f2c4",
+    "bc075e259169374ac5893fe70a4c0267b98bae50c414975f5669d864db94d4ab",
+    "78e13110bd7f2a339dcb2865e5d6fd20e68e7308236659da80ad2c777a132a82",
+    "9275cb1cdb0840e3742352707ac81ffa4cbeca1bbfbbf3bd1bb7ad04c1ef5d05",
+    "d696f88deb164bcceab8c371e3110a5af1a7a5e14262ac626d1993e3b2790678",
+    "77e54f994c680551c8c5071a07a9d4b8f0a9935c6ac71c797c7f770b60656402",
+    "7157bb276e0065c18d1e54aa10c5fa9f9f8736771961bb406a96c58cd0bfa95d",
+    "7038aae740a1ed5a84a3208c890734177501a368c167ff007e872bef51fa5dc9",
+    "b2cda174b47a7acf0fdadf9dbdcaf6beeff4197062a3e88a7e729dca0a7b25c2",
+    "d07289c42d5066f9d22f76cf815358dee3a286cdc76f221222f222fb923b65c1",
+    "da4a9a03f43c81ba2333f86aa4af35f3a402568c4b5e25ec2ecff5098212c37f",
+    "a8add70647fe25cead8498f184cfacc559fa0e3927840c0ad61e9182c3f796cb",
+    "63a3bacfef82d18a75a52f22b402add7c802f922a1883bd7217afa40ab11aa9e",
+    "aaaec14ff0c982cd03e096f0e739a6e1c4da5f63465611fd9e0ad621e5679fc6",
+    "98b0b28baf0e10c5c389118723a8de34b713156541aafb9863e9edb0235d0225",
+    "6a8718f693b67ddcdd3204ed0dba7d64333a9137fb0d90ae0b0aeb141741d01d"
   ],
   "title_hashes": [
-    "57afed23e21f2e5d5cd1b61d0ba8b00e49eb81f8d4aa79111934c240b2214137",
-    "6226ea1e422cd13550373ebd2c1938f82d0defa7271ccdab089411446d0e040a",
-    "3c4d768b53af19401319fc0bb44c91f7193f9452b3205ce66a62f1bf8cb30d25",
-    "4c9637769d1a8acefcf8fc50192c4be5565088992c261a875f1b3756313ccd4e",
-    "422ea482448af73aa28a1aaf939884f5d7d48554f0a162afdae7a20e97090ce2",
-    "1d89163a2e88878f14e2b5aebe5291a7a44933458fd651c226244598c11b796a",
-    "80de392d572d6ab8383d4f97ada23c51fa206fc6c809af6560842fa5b21ec700",
-    "95ccc5de3ff5f9aedf56609b9ab1c04b56e2fb93dda2e556831507b64b4602d8",
-    "6dee5e7e6ad17dfaa710836428eaf72c0974ed0d1c810e6d5027dc657991214e",
-    "cd6194aa03d87dd610965ee77bf12292c6cc13f98b6516715132b3e901af0cc5",
-    "1f2cdd6722dc1b1ec9b076a243d6ac9cd1f923e1138eabe565ad809b4d98195a",
-    "799a35247465903c89362cff8a41c51d998e590d0d76fed1c81f8bbebde12e3c",
     "88310924e885d806f3f915c88d9799f789639ea1de455788d59d2e1c748a7d25",
     "342e926ae551bfccc17fa6124465ab8417f5fcf12253a2dc5eec208ed61b55b5",
     "6cca050d45cc756c53d4c043a253c07d562575363f70a0fc5169eba4ca36280a",
@@ -8002,37 +7990,21 @@
     "fb5603884e947c398acd6ea3252343a4ac37a95de7f90e2c3dc26df42134704b",
     "5031a50240d570fbb7ea8be329c660114c0c13ee7bfc495cb465860a936471cb",
     "e317d862c505740cd37fe8d614552a15fbc8d7b88bbd9f17087a4155451089c2",
-    "fec9e3f823be53022ec481dcbf0c712280bf5e14bb5a2e5b052a3ea32e20f535"
+    "fec9e3f823be53022ec481dcbf0c712280bf5e14bb5a2e5b052a3ea32e20f535",
+    "77ff13de82889dc5ab919b403dfe129f803f49336ff119d53c08334f0af9fcff",
+    "46be88d5fd97449585cbc79eb9542495698fc57b1b0d5af53d2ae60d4e269aa7",
+    "3f174f9f6d10627216b50d8f6d35c1207ffaa1b29ad2495a0a9da54136dfd557",
+    "5ff1c7ab54a351c45fef8c1d88e129a95089dc60092179b13b7093c54b0aa8e9",
+    "2543d58f5d90eab3cc3a4dd2b3a588bcaae4fc3899ea486acdda75aea0527e73",
+    "487fcd88f82152c8e32d03605b8a43b9f6b9048f61acf072a798e0f8b9525ef5",
+    "111d16a7568409f811c2b97750dd4f53c8610a51b89b477a3b1e52cf692a5e93",
+    "0b7ac028ca47d08544e06112c842ca2c43fe04f103c735c1ae3f1a7555e6abeb",
+    "f67bcc1eb4acc0e15413fd024f21bb42af3625e56ca42c2f7d3b2bd41b2d67be",
+    "4f45acc813fe66bc7dddc8743f3611416e079d37ef342ea80b04d3840969d4e8",
+    "057ed4806652a214bbca20bdd4113b88c1a3da0690e9b630bc8091f47b51c19f",
+    "09f4cb7333af41c2be8257579475f6db3f73d7e119fe9255390a4c37651ed96f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "Intel Razor Lake-AX Targets Early 2028 Launch: MoP Chips With Up To 28 CPU, 32 GPU Cores & 96 GB Memory While MoB Expected To Scale Up To 52 Cores & 192 GB Memory",
-      "title_ko": "인텔 차세대 '레이저 레이크-AX' 2028년 초 출시 전망: 최대 52코어·192GB 메모리 탑재 등 사양 유출",
-      "url": "https://wccftech.com/intel-razor-lake-ax-2028-launch-mop-96-gb-mob-192-gb-memory-up-to-52-cores/",
-      "ts": 1795767536
-    },
-    {
-      "source": "한국경제",
-      "title_en": "LG유플, 현대차·기아 손잡고…5G 단독모드 피지컬 AI 공략",
-      "title_ko": "LG유플, 현대차·기아 손잡고…5G 단독모드 피지컬 AI 공략",
-      "url": "https://www.hankyung.com/article/2026112752781",
-      "ts": 1795767538
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "US Could Ban China-Linked Connected Cars as Bipartisan Push Gathers Steam: What It Means for Tesla, Ford and GM",
-      "title_ko": "미국, 중국산 커넥티드카 금지 추진 가속화…테슬라·포드·GM 영향 주목",
-      "url": "https://www.benzinga.com/markets/tech/26/11/63665999/us-could-ban-china-linked-connected-cars-as-bipartisan-push-gathers-steam-what-it-means-for-tesla-ford-and-gm",
-      "ts": 1795767541
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Vietnamese partners of Trump Organization plan Trump Tower in Hanoi, sources say",
-      "title_ko": "트럼프 그룹, 베트남 파트너와 하노이 '트럼프 타워' 건설 추진",
-      "url": "https://www.reuters.com/business/aerospace-defense/vietnamese-partners-trump-organization-plan-trump-tower-hanoi-sources-say-2026-11-27/",
-      "ts": 1795767657
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: BITCOIN RECLAIMS $62,000",
@@ -11504,6 +11476,34 @@
       "title_ko": "중국 \"대만 여론, 평화와 양안 교류·협력 선호\"",
       "url": "https://t.me/marketfeed/1086749",
       "ts": 1795923175
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BEIJING VOWS TO MAINTAIN ITS OPPOSITION TO FOREIGN INTERFERENCE IN TAIWAN-RELATED AFFAIRS.",
+      "title_ko": "베이징은 대만 관련 문제에 대한 외국 간섭에 반대 입장을 유지할 것을 맹세합니다",
+      "url": "https://t.me/marketfeed/1086750",
+      "ts": 1795923266
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BEIJING SAYS IT WILL MAINTAIN FIRM ACTION AGAINST FORCES SEEKING TAIWAN INDEPENDENCE.",
+      "title_ko": "베이징은 대만 독립을 추구하는 세력에 대해 단호한 조치를 유지할 것이라고 밝혀",
+      "url": "https://t.me/marketfeed/1086751",
+      "ts": 1795923274
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "title_ko": "삼성전자, 첫 휴머노이드 로봇 공개 준비 착수",
+      "url": "https://www.streetinsider.com/Reuters/Samsung+Electronics+gears+up+for+debut+of+its+first+humanoid+robot/27409632.html",
+      "ts": 1795923333
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDI-LED COALITION PLEDGES TO COUNTER ANY ATTEMPTS TO TARGET CIVILIAN POPULATIONS.",
+      "title_ko": "사우디 주도 연합군, 민간인 타깃 공격 시도에 강력 대응 천명",
+      "url": "https://t.me/marketfeed/1086752",
+      "ts": 1795923337
     }
   ]
 }
