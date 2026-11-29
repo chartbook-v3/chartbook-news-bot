@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795972098,
+  "updated_at": 1795972248,
   "id_hashes": [
-    "9dc467b58872394b13340302dc310288360851de08722d8c2f469523ec599547",
-    "b719f53ff947e22d3cd4b7eefec7da91ad5957eda7c731fdc35a8d0c12d3a437",
-    "f36af28f8c87ec32f730541a5f23113c595bdd393e337c9205c1596f430d871e",
     "0de3909c9e9a4f9fe59fffdf5490eb7443857df417a83ceaadbc1c1ece8b28b6",
     "3c2cba02ce20b98ae1b024eee1d15020621f5510197272ae5984098e7a50db2c",
     "f5e422a343038fe98a21f8bb5dffdfbb7ba6ba423b398824269eccf572362ad5",
@@ -4000,12 +3997,12 @@
     "98d33719cf9fd829c8343d5c55f1e4189475604a5848cd21753856b647cb6457",
     "2147945204daafccd9aabf7e7f63df53cb7692ca8405b7d4361e68679796e7ce",
     "339d3002813f0f84b03a3560d9882e51273723a6a9cc4cb39b2b05f983a3cf20",
-    "119011bdfec5cab3ce460455defc4e96ed07daab4750a558230da14da54eec31"
+    "119011bdfec5cab3ce460455defc4e96ed07daab4750a558230da14da54eec31",
+    "54497f9d47ddf1a0c9577e90349860a2b364cfe8eab8dfeae32a4fc1cdc3868b",
+    "7a3f7907c8f83160f41cecf1cb027a311186c1dee5e5666cd3a62ba6c9ea5aea",
+    "b71c95daee1fcd81eb37925ca2d4c7efdca85b4fdd87b4733bbfa8c1b78b2aab"
   ],
   "title_hashes": [
-    "879ed1c51613b6b323de55e61a09b0ba8e770002babc470ba6d9d4fd49ab97a2",
-    "df85bb654cde5f4519b2308da7c36e15b1df11bb400e5a8dc242c770621947fe",
-    "351b81966668d4d3c47c9974c657179bebc83300385580098884ee2a346a4fd2",
     "daea6c194cb976f721b022437965d7532259118a8efeb488cc359a672b009fe5",
     "a75136430a7e17fd6427a45e9259fb8289c24cc424a86ad73c2fb528a132f11e",
     "5ef458126ca52bbe3ba6a151a4cf9061785c4bca6ee108079f9df5f81307e50d",
@@ -8002,23 +7999,12 @@
     "d26a500cddf59096996134c58e38c74a8bb1e87306f3e2ad454899bb14e1abad",
     "c212e09cbcdbff79e484a2778ae09a9d96d4ad0da076a3724057e119a1476932",
     "aa11effb017b44808baf3110f3e5b1f3e634348256cc0276db756632816beca5",
-    "1b2022e508b4495065ada47a73163f4283ac3d4e4447162daa08fa8e77878a43"
+    "1b2022e508b4495065ada47a73163f4283ac3d4e4447162daa08fa8e77878a43",
+    "68d4d8ae69a956966d9b93b8bb009bc88ee71cf6ad8e36c59f053c4f9d824056",
+    "cf335303aa4be93af8c198524d8f80c9b7b2f098f3b3d6d42cff2e54c1a5fd04",
+    "40e9d783b8dc157b11588741a3a04541fe3629c8874880b1732d9ab922972891"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SAUDI CIVIL DEFENSE ISSUES ALERT OVER POTENTIAL DANGER IN JAZAN",
-      "title_ko": "사우디 민방위본부, 자잔 지역 잠재적 위험에 따른 경보 발령",
-      "url": "https://t.me/marketfeed/1086613",
-      "ts": 1795853935
-    },
-    {
-      "source": "전기신문",
-      "title_en": "고리원자력본부, 신고리2호기 방사능방재 합동훈련 실시",
-      "title_ko": "고리원자력본부, 신고리2호기 방사능방재 합동훈련 실시",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375413",
-      "ts": 1795854285
-    },
     {
       "source": "핀포인트뉴스",
       "title_en": "AI 데이터센터가 광통신 수요 키운다…오이솔루션·우리넷에 러브콜 봇물",
@@ -11504,6 +11490,20 @@
       "title_ko": "中 센스타임, 270억개 매개변수 로봇 AI 모델 공개",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=49858",
       "ts": 1795971518
+    },
+    {
+      "source": "WSJ",
+      "title_en": "World Liberty Crypto Token Crashes 50% In Fresh Blow to Trump Venture",
+      "title_ko": "트럼프 연계 월드 리버티 암호화폐 토큰, 50% 급락하며 악재 지속",
+      "url": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
+      "ts": 1795972182
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "White House signals tighter chip controls as Nvidia faces congressional scrutiny",
+      "title_ko": "백악관, 대중국 반도체 규제 강화 시사…엔비디아 의회 조사 직면",
+      "url": "https://seekingalpha.com/news/4677138-white-house-signals-tighter-chip-controls-as-nvidia-faces-congressional-scrutiny?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1795972247
     }
   ]
 }
