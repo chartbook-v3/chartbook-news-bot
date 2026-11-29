@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795934021,
+  "updated_at": 1795934174,
   "id_hashes": [
-    "572eac2b5a30b6cb620734098ee04ed2f8699566d03fe1b50dbf47b447704f0e",
-    "e0e1c9132e4c55188c8bb95d2454d998b4831b70def3694653e35d3e44e3731f",
     "db9f915a2e257b18431be6f195409efdaadf2190d0080f0444673be898842c0e",
     "9ea33c20d65e1b1d299fc8ac5a565b0a87e12fd718dd7959b348df3fa581cbdc",
     "d40cd2e9237f30498421124b39b093ed53f859a7066c05623200b4428f5372f3",
@@ -4000,12 +3998,11 @@
     "92e184f83de0a3990637b497d2eabcdc936d03154050c86d14f6dcb2cb93427f",
     "6096888b18331c1eb9363f316fbbb865cbe5f67969ec4c3f63d792977ca3d491",
     "dc0b849d43185502106e5520d891e9af48174c6afddcb3e0ae6d0c1cabe27f4c",
-    "fe48a6b9252268001b8eeb298049adb4f07cf39e17af60a1e42e8c2b6a4b8509"
+    "fe48a6b9252268001b8eeb298049adb4f07cf39e17af60a1e42e8c2b6a4b8509",
+    "be020d7fd7ba2050ed2e3f43984119b87b8d1a7103b5deccca66c610d58c39a5",
+    "75da07533d4a1c934420b8925b27ef4492c3c9d7b8f409b5a95099c6806d4c55"
   ],
   "title_hashes": [
-    "071da67217b15d150c7c5a80bd9a3dea416c464a7aafabcb39a079b49f25821b",
-    "78ab3a72072eb150bce931db148a6935424fb850715e9212446736f23208f3c0",
-    "cbce467b17f7fcd1747b21fc381c765956908c83350065607932ff423a7b7e8a",
     "b53b213d97e806a2fbf0e56dd53632ee85ac1394149ef8fd8f343e65778fe335",
     "bcd295fdec80129e1ab210070f591b801f72eeef5f49f49be088364b77a90bc8",
     "8c04067e74941b040a8c86d18271adcf85a9d70b54c982372745002fa05e331a",
@@ -8002,23 +7999,12 @@
     "5d06ae91d495aecc173c4156a38e2ea6662ac7650f7e4b34fa99b6d68e4707d3",
     "2ee04cdc8c05cdde9cf155af1e64cc5b3374a6ac7916f8a044715922ca8cc76f",
     "6c1fd8479a11c902f8ce15fe6698871cc532fed71d26a05e21a68f997fa7da11",
-    "7331acc76cf3844e9e1126c6ab47b02b4c1f5140ffb854252f5053fecffe1445"
+    "7331acc76cf3844e9e1126c6ab47b02b4c1f5140ffb854252f5053fecffe1445",
+    "1781528035e1ef0c7d13caef57a934d7f54e1819ecb92e52cddf51b6448c1a0a",
+    "b28a895b32ba218d0fad13cccb83b708eb0720ba831140ea05d7ec99b7542fba",
+    "f4e4e6ec887f53e3ed4e4ae11ef2d556168f392d017801678e44674749669ccf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[단독] 병원 찾아 헤매는 구급대…서울 소방 '2시간 초과 현장 체류' 4배로",
-      "title_ko": "[단독] 병원 찾아 헤매는 구급대…서울 소방 '2시간 초과 현장 체류' 4배로",
-      "url": "https://www.news1.kr/society/incident-accident/6368854",
-      "ts": 1795813957
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "普京：俄新型核潜艇“彼尔姆”号将加入太平洋舰队",
-      "title_ko": "푸틴 \"러 신형 핵잠수함 '페름'함, 태평양함대 배치 예정\"",
-      "url": "https://wallstreetcn.com/livenews/3207272",
-      "ts": 1795813960
-    },
     {
       "source": "MarketFeed",
       "title_en": "POLISH FOREIGN MINISTER SIKORSKI DESCRIBED RUSSIA AS A “SICK MAN WITH A REVOLVER,” WARNING THAT ITS CAPACITY FOR INTIMIDATION, PROVOCATIONS AND COVERT OPERATIONS REMAINS A SECURITY THREAT.",
@@ -11504,6 +11490,20 @@
       "title_ko": "코스피 폭락에 빚투도 멈췄다…신용융자 잔고 25조원, 1년 만에 최저",
       "url": "https://www.news1.kr/finance/general-stock/6369547",
       "ts": 1795933726
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "OpenAI Sues Apple Over Trade Secrets, Employee Poaching and Hardware Competition - Apple (NASDAQ:AAPL)",
+      "title_ko": "OpenAI, 영업비밀 침해·인력 빼가기 및 하드웨어 경쟁 혐의로 애플 제소",
+      "url": "https://www.benzinga.com/news/26/11/63689682/openai-sues-apple-trade-secrets-employee-poaching-dispute",
+      "ts": 1795934171
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "SAP Reportedly Plans 10,000 Job Cuts as AI Restructuring Hits Workforce - Cloudflare (NYSE:NET), SAP (NYS",
+      "title_ko": "SAP, AI 중심 구조조정 일환으로 10,000명 감원 계획",
+      "url": "https://www.benzinga.com/news/26/11/63689683/sap-plans-10000-job-cuts-ai-restructuring",
+      "ts": 1795934173
     }
   ]
 }
