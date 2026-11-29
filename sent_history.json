@@ -1,12 +1,6 @@
 {
-  "updated_at": 1795930068,
+  "updated_at": 1795930222,
   "id_hashes": [
-    "8bb42b8f34701a8b5c9d4a6af7aa39680b6c7072057795cc31bc834265e25093",
-    "1e96328373da5488c7522231e97d657d415e90dbcaf32e806f2d76aa1e980def",
-    "8103643632894e3c72723e3db0fb839f7169de26374b300f5892b4cff123afdf",
-    "d9da447833b45ee06cc69b2397219396d9897b5a4434767ebf1145253aeb58ba",
-    "823dd1afdff296f00e68ad8e888a46ebe64e78bcccc9ce41795cc4419be2a207",
-    "d1fe8dd85e43819fc8cd71274e2a2c52e2d213e888ff312d9fb1c611d43533c0",
     "2b11fa383a73b6ad83eb93bc485c291376022746ab105ebf18c5c48cc2b77b5a",
     "c10a186697cbec367bba4be4aaf5ff46ec2c2ce1c87d0a0879e90aff483cbdc4",
     "2708b6bd5b3a60701a34bf414a23f2ca7d4ce0c157c69c576fec01b680324007",
@@ -4000,13 +3994,15 @@
     "f82979487ee9c369e285ce13b1c55deb221813f567db70a6c8d65b487fcaf793",
     "5e63099a322a28878ff1548d9e006a5f2266e581f67fb86432ab98e1fecb7575",
     "3c7d42daacbc4488382ab93c2b8cec00f2a44abb6538dd8438fca82a7e86cc12",
-    "d252f20890b4fcaeb90d3d33a104445cbc1265914ce074c7cba2cdb8a60bb14c"
+    "d252f20890b4fcaeb90d3d33a104445cbc1265914ce074c7cba2cdb8a60bb14c",
+    "d8300be44302bf7495d6cdfbe225b1213de44bc12a97148bc6b450365cb27f5e",
+    "7ca48d2eaf449dcbc58c21078894997ab800a9c63ca561f8efdfe618090bb8d4",
+    "49c951507d30aed8d071ddcd02002cbab181fe2d716c07718b51a75e5153f43a",
+    "11344de0d55fb6e4ec6681cc35026a7299db74c9c11d9cfa0f5ab9d53d5201da",
+    "4439b456162ac7f24df918b6ef7d394f70f83d160cd22ba8024009b003ea24c9",
+    "a846630944f5af08311d2d419121350ad529f05dbd8a052b01dfd629bda09c39"
   ],
   "title_hashes": [
-    "5f1fb9aae032d39a16c7607ad785cf5636fa21107ed26d769a4f71eb36af50f4",
-    "db9b8a9c829063577c98386b50d0d17b07a3db6e2185fd4a04579572d1f9e648",
-    "db1d579ef13c857117c75a5aa8337de6f80c563daf11376b58607537e68db582",
-    "bef523d76550ee610b8113c9aed3bee654a0c686ead09e95f456e37b59471f8f",
     "a290fdb4b56a1b3d3ec43aeaac467af406e9d609daf9a0441251050ba80ff2ef",
     "77c8c14249e81d1e5f6ea0b0d9a782dfb1d6ab9025b094d9b7f6093ad70fa074",
     "1165cdda07119cc7752be50350efb492fbcd5b5af5bb3b905acd85127d327195",
@@ -8002,16 +7998,13 @@
     "839466b2a08aa86aeb8690356414085b0492683ffec9adecacc14f743ebd5a8e",
     "bad61a1f46c025009b0450e4c8753afe18b8b70d4a0634065680ef1bfc878382",
     "3a95c3a110e3356d9584d768827be857ff3723835e1349eaacc864fa7bb14b84",
-    "c032be4770f11955976cd7f63a518aef6d3f7a2641fa84e3473d025e51129f58"
+    "c032be4770f11955976cd7f63a518aef6d3f7a2641fa84e3473d025e51129f58",
+    "aa93c00999b5b0db87b52194c07ffe38598b6a4f879004687224890807836ec6",
+    "4a627be0d45593b33505a9999e1e7cba83755d3087611c233b4834f284b68feb",
+    "fcd96e8c6ec40910809f6cf0761ee31008d7645dffd7f92c528d210f2bb50372",
+    "52987339373fa7c7d784b9d43b212fdc91da2694e11266f8ce0ec92f3019c7b9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "OpenAI Countersues Apple In Trade Secrets Battle",
-      "title_ko": "OpenAI, 애플 상대 영업비밀 침해 맞소송 제기",
-      "url": "https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle",
-      "ts": 1795813361
-    },
     {
       "source": "Bloomberg",
       "title_en": "Bots de compras con IA amenazan el dominio de Amazon y Google",
@@ -11504,6 +11497,13 @@
       "title_ko": "일본 관광객 증가, 도쿄·오사카·홋카이도 등 주요 지역에 편중",
       "url": "https://t.me/marketfeed/1086785",
       "ts": 1795929630
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US LEGAL SECTOR'S AI DISRUPTION PUTS PRIVATE EQUITY TRANSACTIONS ON HOLD, ACCORDING TO THE FINANCIAL TIMES.",
+      "title_ko": "FT \"미 법률 시장 AI 도입 여파로 사모펀드 거래 일시 중단\"",
+      "url": "https://t.me/marketfeed/1086786",
+      "ts": 1795930158
     }
   ]
 }
