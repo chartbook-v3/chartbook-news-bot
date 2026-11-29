@@ -1,12 +1,6 @@
 {
-  "updated_at": 1795955808,
+  "updated_at": 1795955958,
   "id_hashes": [
-    "bbfeadad438d8903b36c24e2799627b5fc14e2a5ad6f809de5716a038515005a",
-    "a79ce5e3482cda2d06a66104b5b6268a03f954306b6d4cee1da07413f9620776",
-    "8b62ecdd9f70401aa7361bc42853af82ed24799714e635a78a5ee13cf6e2abe6",
-    "ed3a66ed91b6bc4f5ac32bdbafefebe047ff496ac066ed42b53c71fbf76648f2",
-    "3afc41236b4eab3aa9e5f20eadd011b16a63e698787250ba98af386a83d66eee",
-    "0e69774db3963ae0d41deae952d330cc96cae92599e459b8728f0803feee9c9d",
     "59cf768e85777fd19bc03b9d1790b964b256a12ff52f7781541483cd2a0489eb",
     "58679fe238eaa912c9fbbd3c419ee3f8f465a1dd25e3fc1a7558bf34101827af",
     "51c031302157bb64cf515a45ed99f60c2eb929f7978fc2e99c35639fedd958c6",
@@ -4000,12 +3994,15 @@
     "0da59f400eb6d30e469a61ac12fc982765e67af394eac557f5894cbb0f24762a",
     "649f413a11dc0f9fbc969d5e574e24dc3e42f69c67830253d0fdd79c36fa066d",
     "8732d09c681ea8922544bc790cca06fda676a0484f77441842be82c63435d68d",
-    "3a81525fd881632d5f9c7e7dc02763bb5583be7bf4e3eaf6ea4c4285b02615f1"
+    "3a81525fd881632d5f9c7e7dc02763bb5583be7bf4e3eaf6ea4c4285b02615f1",
+    "cf9ffc1a504493d18f9249ec8336f8e6033a979aaa610f0b7a117c7988205b32",
+    "8a3ca6632e7d17cbaa98970070a000bb350f60e15c6b28aed83745417af5c5c6",
+    "1f0a419e8cc5e84c11fa5446eaf33124d03728000fe7b384c0bbe5dfb0d3f30a",
+    "ae6ffcfb3cf4835c80f175a5a91015a821e7120960f68ab1549d4afbde86b19d",
+    "7bde5f6b8bfe8b4b6b2807b39315691ccec74b9022cf549acaca2b53ca2c78fe",
+    "5418fe5ed1222a1c9b92fcf561ab93093c8cc3f0458c13803d6ad8434cfd8c8c"
   ],
   "title_hashes": [
-    "f5c04548d32ee64cd2fa39338b72d4fa9d31991746c069fc36ca3c73bcaf154d",
-    "919ed5f8e9860595c3b86de74ad3b8effded70c42db0089e4035c38c805c22e8",
-    "fe6dfe683f27d74a66b947fd7fc23864941f8d3b3bbc9a36fca10fcc6d651859",
     "01418173dcd949518c34337b977c2ca4afab661fa1e7a605216ebf8cc00fa93f",
     "f92f0f5a73c66e200a5b3056ac9626060a3807eb3fc58b09c88ab1f6029e4545",
     "512fe97e6a63080ddbdf40cc0bee39a39b73f8ad5030efacbf0004ca5183ac98",
@@ -8002,16 +7999,12 @@
     "5f7be50bde87acf057516498cd91a8e03fb65c7d98545d800cfce0122835c07c",
     "1377fd71a65d9b373d3fa808ca570b01201a6f34046d4dd8e34a35fab6a59055",
     "1e79cc3e8457050ea450b363ac63ef2fadf5cd5ee3f3daf21de876d1d54e37b6",
-    "6396d16082b858e34ef2ebb508baf03745ee804bc27cb2db094a71acf6f39b94"
+    "6396d16082b858e34ef2ebb508baf03745ee804bc27cb2db094a71acf6f39b94",
+    "a9373f625160d3d0a4a8d2ace4e27f0b84f26cc3332a5b0e62f4ec1c9183c064",
+    "c0415fd41413f7961a4fe0ecdd5a9d41fe6d7f3e76b1fe8f6aa0e223c90763fd",
+    "9eb14c5b77919c825e5902af375dea9d92aceebcd372f18d7b73daeaab55a1bf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "핀포인트뉴스",
-      "title_en": "미 방산주 랠리 심상치 않다…한화에어로스페이스·LIG넥스원 주가 향방은?",
-      "title_ko": "미 방산주 랠리 심상치 않다…한화에어로스페이스·LIG넥스원 주가 향방은?",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509138",
-      "ts": 1795841723
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "余承东：我们电池用料太狠成本高的一塌糊涂，导致干不过别人，有时候还亏损",
@@ -11504,6 +11497,13 @@
       "title_ko": "이스라엘 채널 12: 리쿠드당·예샤당, 현 단계서 추가 회담 중단 결정",
       "url": "https://t.me/marketfeed/1086861",
       "ts": 1795955807
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ISRAEL BROADCASTING CORPORATION: EISENKOT ANNOUNCED TO THE “CHANGE BLOC” THAT HE WOULD SUPPORT THE FORMATION OF A MINORITY GOVERNMENT.",
+      "title_ko": "이스라엘 방송공사: 아이젠코트, '변화 블록' 소수 정부 구성 지지 의사 표명",
+      "url": "https://t.me/marketfeed/1086862",
+      "ts": 1795955834
     }
   ]
 }
