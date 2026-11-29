@@ -1,13 +1,6 @@
 {
-  "updated_at": 1795923338,
+  "updated_at": 1795923516,
   "id_hashes": [
-    "6f3963a9cc0a4744fc8aaff263b77d51177e7f38206a09ff7ae19be0691d3bda",
-    "46c53d72bf0984bb0f958cf51675cb25a8b7eb322eddb3e78e805eabb29cdd98",
-    "9e56fb6f19cd8782fd1642e559f59a26233761ff9f461530c3a1c75ef2a3ebca",
-    "f40e197a290861e741c447110c27f92cb738effc1c68e4a2975ea33914bd7757",
-    "8ec2ed5a3e3333402e1800b040f3ba89d8ac854a9402703328096a6bf8007028",
-    "a78e855338362b235842194a5258df4acc0ebee040ca731f725268711fc0d32b",
-    "792bc688d0bb3b63e3844cc656d439313541e17562eb6f62852b4b2d08d43866",
     "b87be232b9734fd1117f2daf07f8d8dea4d8e593052986cc8ea9a1ab01eb5cb9",
     "4381a6e6bd77529e3716e6982ac05e1b408326f30c39afe3b665efd88c068111",
     "dbe8705c0a391244628196b9bd15e89d8535e69b72f93c0fb8d3b91994fb4a63",
@@ -4000,16 +3993,16 @@
     "63a3bacfef82d18a75a52f22b402add7c802f922a1883bd7217afa40ab11aa9e",
     "aaaec14ff0c982cd03e096f0e739a6e1c4da5f63465611fd9e0ad621e5679fc6",
     "98b0b28baf0e10c5c389118723a8de34b713156541aafb9863e9edb0235d0225",
-    "6a8718f693b67ddcdd3204ed0dba7d64333a9137fb0d90ae0b0aeb141741d01d"
+    "6a8718f693b67ddcdd3204ed0dba7d64333a9137fb0d90ae0b0aeb141741d01d",
+    "fa07a2801e17f039614b0a6a42f3e443b89f9d73e86ddb678e06d3de5b28b16e",
+    "2909ddedec00ef1a426bfb409e1daf4701efcc6d8a303c2f3385ac55344b2228",
+    "90e98ed5f75b1af642bf7ecedbff2553f946b549ce1f8a2146942f0de38efa61",
+    "88e6e9936618e51972c58b9af80be205086750258848e5375a898b01a906a9ec",
+    "207f7dae13417dd3f4b88f90286aec6f823fe0512402b52e2ea468c15a6fa2c3",
+    "47d7573d1d5437fbf9da0a4c099a1743c90fde9a2e262930ecb494e02559764b",
+    "9c2d44de7090e51b58f33f87df3ddc512e1dfbab05c97b796f05766bc30003ac"
   ],
   "title_hashes": [
-    "88310924e885d806f3f915c88d9799f789639ea1de455788d59d2e1c748a7d25",
-    "342e926ae551bfccc17fa6124465ab8417f5fcf12253a2dc5eec208ed61b55b5",
-    "6cca050d45cc756c53d4c043a253c07d562575363f70a0fc5169eba4ca36280a",
-    "4e17523b0bbc9880b7b9d005b891fbf4c5ce36f7c9c297b5901a71b33a5cf952",
-    "8b8a9979ca0d6ebf28f0a16521ddfab6dcfdc505ee67b0e4d6eaa1fbfc70af9a",
-    "3f2efb004b7ca785e7aece7d129bd5dcae0fd1005c7204c8a8692ede612d1bd0",
-    "9c78a989b334842766a612c129459c2c8088e9fc2311e50161dfb6037ac14e54",
     "c2a6c2292418281675aaf5eeb6a95af023fcf67be49b461236b233a39701d6b6",
     "00b8fb3b204a9a9ac69251d80a916f97eb2e5732aeea9da815a1dce75ea4e84c",
     "0dce6f95560b26d5268085a2c0b2246943cdf5cb28be8f82e00dc6852d70c418",
@@ -8002,37 +7995,16 @@
     "f67bcc1eb4acc0e15413fd024f21bb42af3625e56ca42c2f7d3b2bd41b2d67be",
     "4f45acc813fe66bc7dddc8743f3611416e079d37ef342ea80b04d3840969d4e8",
     "057ed4806652a214bbca20bdd4113b88c1a3da0690e9b630bc8091f47b51c19f",
-    "09f4cb7333af41c2be8257579475f6db3f73d7e119fe9255390a4c37651ed96f"
+    "09f4cb7333af41c2be8257579475f6db3f73d7e119fe9255390a4c37651ed96f",
+    "079cd0cb9f637f16eb7fdbf33606eb507d0a1dc220dfd831051d27644c736dd6",
+    "fe63f4130b461f7e69f527a0589ab1e3d7576a48212f19ff5385bdc0315af4d4",
+    "efbcfee2c7ae44ae58951792b3f8c1d1868d2914821f4d1d3e1115609c4993a4",
+    "00c605c66de706ab61b432d76f5bc61903a3d964d41428c246cf59e63554269d",
+    "ef21fd08d89dd70f5070ab953956b5bbf7cc90aa404b29ba701c552ed34e96c5",
+    "a519c69f5eae227c681f765c3e477b2ef9292541fba575f2c42f19fdf8e64b54",
+    "71aaeae28675488b1dffa41fb7d74fcaf7ce27ea746b4bff50ba0681d7085eec"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: BITCOIN RECLAIMS $62,000",
-      "title_ko": "비트코인, 62,000달러선 회복",
-      "url": "https://t.me/marketfeed/1086217",
-      "ts": 1795767665
-    },
-    {
-      "source": "매일경제",
-      "title_en": "삼성전자 30조 ‘배당 잔치’…반도체株 반등 불씨 될까",
-      "title_ko": "삼성전자 30조 ‘배당 잔치’…반도체株 반등 불씨 될까",
-      "url": "https://www.mk.co.kr/news/business/12220346",
-      "ts": 1795767966
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Trump Administration Urged Venezuela and Iraq to Exit OPEC - Chevron (NYSE:CVX)",
-      "title_ko": "트럼프 행정부, 베네수엘라·이라크에 OPEC 탈퇴 촉구 - 셰브론(CVX)",
-      "url": "https://www.benzinga.com/markets/macro-economic-events/26/11/63666011/trump-administration-urged-venezuela-iraq-to-leave-opec",
-      "ts": 1795767976
-    },
-    {
-      "source": "디지털데일리",
-      "title_en": "[단독] 정부 AI 민생 프로젝트 ‘장볼지도’ 보안 사고…외부 공격자 서버 침입",
-      "title_ko": "[단독] 정부 AI 민생 프로젝트 ‘장볼지도’ 보안 사고…외부 공격자 서버 침입",
-      "url": "https://m.ddaily.co.kr/page/view/2026112717110446779",
-      "ts": 1795767980
-    },
     {
       "source": "Bloomberg",
       "title_en": "Taiwan Lifts 2027 Growth Outlook Despite Mounting AI Concern",
@@ -11504,6 +11476,34 @@
       "title_ko": "사우디 주도 연합군, 민간인 타깃 공격 시도에 강력 대응 천명",
       "url": "https://t.me/marketfeed/1086752",
       "ts": 1795923337
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ARGENTINA'S GOVERNMENT SANCTIONS FIVE MORE ENTITIES LINKED TO INVESTMENTS IN A FALKLANDS-BASED OIL COMPANY.",
+      "title_ko": "아르헨티나 정부는 포클랜드에 본사를 둔 석유 회사에 대한 투자와 관련된 5개 기관을 추가로 제재",
+      "url": "https://t.me/marketfeed/1086755",
+      "ts": 1795923437
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HOUTHIS ANNOUNCE AN ATTACK ON RIYADH AIRPORT, ACCORDING TO A STATEMENT.",
+      "title_ko": "후티 반군, 리야드 공항 공격 감행 발표",
+      "url": "https://t.me/marketfeed/1086756",
+      "ts": 1795923498
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HOUTHIS ANNOUNCE AN ATTACK AGAINST SAUDI ARABIA'S JAZAN REFINERY.",
+      "title_ko": "HOUTHIS는 사우디아라비아의 JAZAN 정유소에 대한 공격을 발표",
+      "url": "https://t.me/marketfeed/1086757",
+      "ts": 1795923506
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "YEMEN'S HOUTHI MOVEMENT CLAIMS TO HAVE STRUCK TWO POWER FACILITIES IN SOUTHERN SAUDI ARABIA.",
+      "title_ko": "예멘 후티 반군은 사우디아라비아 남부의 전력 시설 두 곳을 공격했다고 주장합니다",
+      "url": "https://t.me/marketfeed/1086758",
+      "ts": 1795923515
     }
   ]
 }
