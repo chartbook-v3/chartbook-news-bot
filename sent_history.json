@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795984195,
+  "updated_at": 1795984353,
   "id_hashes": [
-    "c80ef09270f0027a4d240704ed3737645674c3a7a82462f97849ff99ec283d0d",
-    "5d3798fa68aca23f73126351b9bb72af2d695fe8801591b030b624394bfb544e",
     "b76966338ef31d45a229a577cfc38e2ebee5079928829e4478ab8bad23252132",
     "a023109e55aae6ee9c7dcf812d049b324ebd3f2f88d7745bcb7a48de2893d503",
     "dcd47bdfd8b8442b4d8b48513e5b9853337c41633fdcc37db2da711788b7adee",
@@ -4000,11 +3998,11 @@
     "5fe547ba419b2f37e7651b5f0e075ff5bc02130e93f5140a03e0ed41ab8c463c",
     "b2eec33ae53824a7dd2c4de13e3aaddb0341ec569f15fafcfd7fe6ce572739d4",
     "d2566b7e45596c7f742fe8ca45a6981ce7e3a078f3ca58c32c767220b56214fe",
-    "06cd190a94d282615c0464cff9471f0e05773cd10d757b85622c19a90b6e7586"
+    "06cd190a94d282615c0464cff9471f0e05773cd10d757b85622c19a90b6e7586",
+    "734a9a1df956f8f0ada670762b721f1c5933f5373f655ac1ee0fb57d4395f074",
+    "fc61ad6815d070562d1c9733037bc896fdaf1a95e50fb9a0a81e6ba0e4775959"
   ],
   "title_hashes": [
-    "84d9d69a45d46f47e9b9b2d5e957d89f386b97ad7fce5fed69a8abfdaf69ce1e",
-    "5e6d29af1a96c03f4cee46cfb822d8eb136d70e0faf7f1bd972bfd5a1ca9a3c2",
     "bced24936b5e186a8846e9f3ff4db15705b4d3102e23dd8caf599e7d27e80776",
     "f8fa00b8dbdce1dd124b4d0c8367b8c70195ee1c77706669d8007b0043442054",
     "2f92024fc4460a29f091cb86a5841c1404c33ed137f1e4f769f3b64eca75e618",
@@ -8002,16 +8000,11 @@
     "2a6a9197574b222231342432e3b65f555cd512b150f79ac40cc2476a0f1b091e",
     "0134ba80d9c1d7e68ed0569f98c761dc26da012aca6ae13e9f5622ae4d0cee60",
     "24d723c5a910e270af3cfcdca4472cc5c5bd61aaa9127b3e36f27ee0f4815f3e",
-    "462826b71ef8d2a29d310322856d1cc2a75e7c2d2b81ed633760eef639f8cc16"
+    "462826b71ef8d2a29d310322856d1cc2a75e7c2d2b81ed633760eef639f8cc16",
+    "7f043d1fa25a1546269ac5bedb966c85c3b4c7ddb0426e4620fdf822ffba8ed8",
+    "366886a1fe109a345701ebfffbbcc34e9d18ee5e0505fcca95c0215d5f3e3cf7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple Cyber Monday Weekend deals: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTags 2, more",
-      "title_ko": "애플 사이버 먼데이 위크엔드 세일: 에어팟 프로 3 100달러 할인, 맥북 599달러부터, 아이패드·에어태그 2 등 포함",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0ZXT19fSkdEQXUzbmwxaWZPbGQ3RzIzMVBuTlJaT0FOYWNSQ3JraTIyLUxwRXFuODJZUEYwQkRiT0ZSOFNldkFHTEgtNTBaYXoxdXpBUUc2Zm8wc2xXc1JXY3ZydklnNzFIVWI0eWVJdEFxOEZzT1ZKLW8tYl9KZDNGb29hYV9YckNJ?oc=5",
-      "ts": 1795872664
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRAQI OFFICIAL: THE NATIONAL SECURITY ADVISER’S VISIT TO TEHRAN INCLUDES DISCUSSIONS ON THE SECURITY AGREEMENT AND BORDER SECURITY.",
@@ -11504,6 +11497,13 @@
       "title_ko": "예멘 후티 반군, 사우디 동부 가스 시설 2곳 타격 주장",
       "url": "https://t.me/marketfeed/1086918",
       "ts": 1795983891
+    },
+    {
+      "source": "The Verge",
+      "title_en": "My Samsung Frame TV died on Black Friday, so I bought a Hisense instead.",
+      "title_ko": "내 삼성 프레임 TV가 블랙 프라이데이에 사망해서 대신 Hisense를 구입",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "ts": 1795984352
     }
   ]
 }
