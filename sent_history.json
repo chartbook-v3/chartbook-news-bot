@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795990959,
+  "updated_at": 1795991116,
   "id_hashes": [
-    "e6038968782415712e7cd4e07ef04fa4abac8ec2a93149e302b1dad477ddd218",
-    "2e3b4bbb3ace465ae2c8197bcecdc66b22db6a3528f990ca03d9ad236321b9b6",
-    "c7d5fc7dd015ef891183d4a0f13d654e169183a575d990280577fea66e45e235",
-    "3a6b1eaf238105a330e78a4d948bd39b42347634f83a40dc991912f616e4c0c8",
-    "a7fb1b490525b5bf1a37bd70d52750dde9c9b8b98ec004c442cf7a9a26b09d3b",
     "ad8883de35ac20622540db7bc99bda0bde6dd1b0de090753c7c687615711baa2",
     "07b212ce9f905b8df5a37c6445d57d52249146b7deb6574268e9be937a8b45f1",
     "82b1adb179f4bf8d7a0f14654334bbf60584ab1a646c1a191d006d953ac62da5",
@@ -4000,12 +3995,14 @@
     "67530aa9d02f7336d2a395e23e66623a7147272ca60d264d45506c4a6326959f",
     "569fe5cb1bf9edeee625ea4ce7f1ec0bf2d18535488b7edf6db6d66328a03671",
     "238e1b4f69a403fb1871cb0fb99233ecfa595155ca98e7c564366ddaeeb7b639",
-    "16ec94bda22de8fb5cea25f8749e926b6e63bbd6270d404d5757329e6a5a3975"
+    "16ec94bda22de8fb5cea25f8749e926b6e63bbd6270d404d5757329e6a5a3975",
+    "cf5eef7fc204e5cedd0e98418f0e7a70f5ea64dbe6c20737f5deca9fb1f470da",
+    "b3ca48b71720cd0d3748698879ea1ca5510232f4d0e16207aa13a215dc82b6ff",
+    "9c0e7b05f1155fcbd9cfb8b171a49ed4d4455be5375decc3f975a22ef51cf94c",
+    "393e2304e233979c30c0261dbb554d7150049ea27f57e8bec681919fb7a7a2e7",
+    "35050c115faf44df5c3ff9e73f1e49e6eefa8884a432cee618fc3c75f5a04391"
   ],
   "title_hashes": [
-    "abb3f18ad70a3ecf3a6dcafddeb70ee30390735ad5ab8cd35989f8ef5d6703af",
-    "b7e0d0ad4a058e54ed3ecf5c56b9ab27922aff05cbce9099e8e5e4fe8b21e324",
-    "290f24d80f257fde85a1cdc62c89d58db43e2f05f442ac0793d1ddb73232d4a1",
     "a73c097f5b6f52e12c3d2fa4c865db67026be550a26af316c059642ae6dbf419",
     "6f167dd36adefc409998acbb8f4d86a8b0c28f5df3999882a693bc53dcc18249",
     "1d7e913b92f73d638882b53129a9f4669164fd750c1be7ec18d62ea385a1b1b8",
@@ -8002,16 +7999,12 @@
     "e94da01b46917f6a6bbd14e86bceb621483fa520ce8209acb81a47f013c6c1e5",
     "9db40225ef00117355be0360a1881ea6e578f0c7b8fd538aa224d96e873013f7",
     "31aeb618aef4e579b2305df194b867e1b0fab34368af2ab098018dc8da402b2e",
-    "41613782a5518b55c71a65b361febef1bf0785af61cc14d19c6c6ecbcca0080c"
+    "41613782a5518b55c71a65b361febef1bf0785af61cc14d19c6c6ecbcca0080c",
+    "a6a366feb5d5445841f07d43480c72902a14e1a216a73a8ea5766b539365dec2",
+    "60d19b7cb2d7b3f73f40c90e1dff3c59e73b986549fe222e21762a61aab8a0c4",
+    "5b35bd386d36e064b7bf28f135a3741584e80a1686c2d58453d9028510da50e1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "$WLFI - TRUMP-BACKED CRYPTO TOKEN PLUNGES 50% OVERNIGHT",
-      "title_ko": "트럼프 연계 암호화폐 WLFI, 하룻밤 새 50% 급락",
-      "url": "https://t.me/marketfeed/1086693",
-      "ts": 1795887806
-    },
     {
       "source": "TechCrunch",
       "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -11504,6 +11497,13 @@
       "title_ko": "첫 시험비행 아쉬움 딛고 날아오른 ‘세빛'···이노스페이스 재도전 성공",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01275926645650968&mediaCodeNo=257",
       "ts": 1795990958
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "英伟达CEO黄仁勋预计不会出席即将在美国华盛顿特区举行的英伟达2026年GPU技术大会（GTC）的公开活动。（华尔街日报）",
+      "title_ko": "엔비디아 CEO 젠슨 황, 워싱턴 D.C. 개최 2026 GTC 공개 행사 불참 전망 (WSJ)",
+      "url": "https://wallstreetcn.com/livenews/3207471",
+      "ts": 1795991115
     }
   ]
 }
