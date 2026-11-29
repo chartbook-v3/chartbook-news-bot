@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795968930,
+  "updated_at": 1795969087,
   "id_hashes": [
-    "ed47fcfd543c73e3f287abd5a22f7644644c42ec345ec1a552e3fa43958eed0b",
-    "13f6f65aa14ddf63636e75f53a3ec897264703aba26f4669be0df94947809069",
     "aa8c52a851d9b07968a91f277cf3aa6ac3d0685752f47353735d0ba9a48ff980",
     "64479715b737f3c58a1235ee76141a94fec27e9b254657cf5fd7a9d7b329b5f5",
     "c24a72fdf2dc3a53813c99673051f95be8edb5f37f3043f8b61c502530b3c822",
@@ -4000,11 +3998,11 @@
     "c7d0f725af582ea975118c58e20e19de33cd905e57f2efa5b20184128d0063a1",
     "2c7d3ea5295f32f0593ceabb011c5bf53e1ec6b7ec1524fe4eaf7159cba07f70",
     "b80cd5cfad8ee4e7885bfdc2cc35428db68fc23b061b52b4378bcdd867a20be1",
-    "c78b1bcb3ad9acef00a49a5f68a4c80ad05f57f2317282c061597e636fad8518"
+    "c78b1bcb3ad9acef00a49a5f68a4c80ad05f57f2317282c061597e636fad8518",
+    "0da402914d291f662ff171fee878eb1a1456f90a608a0ce07bef85f603f24db6",
+    "e7227fd05a5b7727d000f6a20790290ccb62d6848f3bc7c2c2987bb214300b25"
   ],
   "title_hashes": [
-    "fa20d66c8b415754e8c231659a4e3395395e391256d82cad47e9bd8d0c3112b4",
-    "5de2a97e6747f5effe333d1918411c3d7eff5b073ac226a8d804061faa2156ea",
     "42b616d366af6a4a6398f375fdedb896453f6494c9b1c78d1874d858f5acc0f9",
     "8337d24d2ec441480b52f72df86b3be50ff0d8fed59eae1c331b9564fd7f19e6",
     "3092c297cb5b0e4bb5a9067f075546cdae54ce2972cd069ba5c2c828b22c5663",
@@ -8002,16 +8000,11 @@
     "4067d0e4b1d17006a7da2a1bbf1174d35d4d3fbabc038b5da0fff0acc492e918",
     "c7572e76053c47dcfe083fa2a16b3143fb2e39b68259a2a3f0309362fb521761",
     "5fe4c21387ba70768218aa62530bf11586009a71957f87730ac773b4d4918d4c",
-    "ed465d49c1320e799a43abd8e9dc900f94170b37c85b026e404af613a850786b"
+    "ed465d49c1320e799a43abd8e9dc900f94170b37c85b026e404af613a850786b",
+    "59a215f6772b0c07d96a37d2c45205212d476093419a06f38412195fb21e8155",
+    "e4c9cfaad0e2f20c907c6e0eaa237bd292b40c2a3855fda8b08ed3cc38a0aca9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
-      "title_ko": "PCB 공급 리스크, 반도체 부족 사태 재현 우려…차세대 AI 및 IT 성장 위협 가능성",
-      "url": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
-      "ts": 1795853070
-    },
     {
       "source": "DigiTimes",
       "title_en": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
@@ -11504,6 +11497,13 @@
       "title_ko": "이란, 미국과의 전쟁에서 스타링크 사용 보도",
       "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
       "ts": 1795968630
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "title_ko": "Claude Code는 코드가 또 다른 AI 모델을 훈련할 것이라는 말을 들었을 때 최대 62% 더 많은 단계를 수행하여 연구 \"사보타주\" 논란을 촉발시켰습니다",
+      "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
+      "ts": 1795969086
     }
   ]
 }
