@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795958348,
+  "updated_at": 1795958496,
   "id_hashes": [
-    "5067ad0c162b94835a790635f4789511bbc1e39ff6fb2eb699aa1c3d921480c9",
-    "c6e574876e884966d1724fd63f120610432cdcd7d2d19a309f4c1304f28e7551",
-    "626522567cfd250593665d9ae98f81ff7a94836b70d8cf8fd0ad6adf65b4ddd3",
-    "e0fa12f4c512ad8d22781fe125d7202598bdbffffdba3b7efb18918916fb213f",
     "7c74736d831562d8f23226f89caed36905a679755118d22ddd7c9817cf3d87d3",
     "e9a5db13f0a79bd0ee6455f3881cf7f1f6569d82379b0a7c72b15ba57f9418d1",
     "835db193f1af393538a738ac2049595568e3c2500c009bea70b6ee0e0a800ab5",
@@ -4000,13 +3996,13 @@
     "3a1c3db96492d970f74943628b14bb64eeeaa1875b147d6a9a550a53c1eef94f",
     "6a1347745028dc5ddd152ea8a62b1b043a084da6b267c4416fa23dbf4cb66911",
     "e315ce779820e10f078eedb192bbd67667f99d200f2c4241a1a29538c37bbe30",
-    "88f55b66e62367effa30943ec66182783de122c97fd3ef8eb0ba8afc5b94cd50"
+    "88f55b66e62367effa30943ec66182783de122c97fd3ef8eb0ba8afc5b94cd50",
+    "97e3e12438b72b11abae45f6f81be9ff57bd0ccd00bec87852e235c716d46366",
+    "c071dc65b28ea08e55f7f094714006fb2df52af3bf8d26c01f177343dbf2a66d",
+    "6fed5893f0ddd81ff6df62ed51a2f5c240ff496093a6ef5562932c0dd3846a2e",
+    "8eae00d8eeba17d5899cd271c2e13f33eebb96d988883f4b352414e46b4b33e4"
   ],
   "title_hashes": [
-    "2d71daaa88dfb7f87ebc2e46288751d2cfdfc29b16b5e0d0d76584e35308c99b",
-    "b16f894295f75569ac772de48bb5fb2d0cc7f40b1e2a3c400a87a307022f877a",
-    "a38e8d817be6db0b72a17412ea1118f9bbda59ef16e3833fe99a91e810367e5f",
-    "c416bd94a0efffd35db094f70891b033e8b56c875b78b5d5e73b8c80c8d0b38d",
     "95cb3422b33b109f170c925d4a016cfeebd6b58ca7761e8add1a1349ff7e333f",
     "7e59cd5d786dd1ceb40cd0c34406b357ede10d8643f49f058f9ef09592e8505c",
     "d0c96e6b2c8dab194547319ffec20553d837a80db8e25f77a5576fefdcee20e7",
@@ -8002,16 +7998,13 @@
     "d410a83e1ab908612b798f9c0245d912cf5e13cc58747e6e76c95772e83ea391",
     "3923c57b0bd6bb11b9e640549d52b8e2e97d7fd60a71ab7f710ef7bf0ced49c0",
     "8c9d8883d680b2091da587e6fabe07d55e508541c5167265960b05e9672ab1e8",
-    "306b712f3e962f3158b3bba15a1b551d02e72169927550994e020464019d3a11"
+    "306b712f3e962f3158b3bba15a1b551d02e72169927550994e020464019d3a11",
+    "afcccd8ec8f8f7091782cfe28f958f6d150ff738157389f124e87a446d05e68f",
+    "6c67a2adfd9824be3b9bf423c6b78b88df784bc297f31d8ccfcd6d86735f4072",
+    "79780a579cb4b7c6ad554ef6840f1ca9447cd10568969063e6e2481a06f46c76",
+    "e9f629caffaf11c7a90e1d6501f8d2b822ba9597305d2fe99701535d5c0c4ca8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "STOCK BORROWING IN SOUTH KOREA DROPS TO LOWEST LEVEL IN 13 MONTHS AS MARKETS TURN VOLATILE - YONHAP",
-      "title_ko": "국내 증시 변동성 확대에 대차잔고 13개월 만에 최저치 기록 - 연합뉴스",
-      "url": "https://t.me/marketfeed/1086570",
-      "ts": 1795842291
-    },
     {
       "source": "FT",
       "title_en": "DRONE THREAT REPELLED BY US MILITARY AT RAF BASE",
@@ -11504,6 +11497,13 @@
       "title_ko": "테크 기업 사무실 복귀 본격화, 다시 붐비는 실리콘밸리 사무실",
       "url": "https://www.theinformation.com/articles/when-tech-workers-sit-as-far-as-the-eye-can-see?commentId=3391",
       "ts": 1795958222
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Reported Iranian use of Starlink raises oversight risks for SpaceX",
+      "title_ko": "이란의 스타링크 사용 정황 포착, 스페이스X 감독 리스크 부각",
+      "url": "https://seekingalpha.com/news/4677126-reported-iranian-use-of-starlink-raises-oversight-risks-for-spacex?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1795958495
     }
   ]
 }
