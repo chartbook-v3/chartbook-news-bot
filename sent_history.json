@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795977219,
+  "updated_at": 1795977369,
   "id_hashes": [
-    "f5721c9a3906abf74e57b74be94030e131d4db95bff8e5efc19b60207049a0a7",
-    "2efe77e25888bca8b3b9d54be41f2466b14bf977aa135c3ccd52586c1c3b0dba",
-    "180b4a55b909a8695637c9875bacd017f8c4398595f0eefcaa436b436416d603",
     "f8dc70e333aa6679d8e8c021eee25b007f61bd36665a18906021983397c2c877",
     "397a79d381303feab4acb05ec1de3989377c700104da728b8e1ca57c8f8605f5",
     "607c03b4808b023233a10391a255a654fc76fd5eff534ec9cc4e1ca6429ac528",
@@ -4000,10 +3997,12 @@
     "ee35ef8b96950b9700f01268061484f3acbb50a43d60b0465621b6d159174e3f",
     "5a55cbb926e8cdc5123982a55840e659ccfe010a5230b14f7b8698636cac1091",
     "c09e1c4e9d19accb6b94de845fa7ae6c5169095b5759cb641c67e1ae482583bb",
-    "f882a277d63cd6f0e92f815d9d7c63324ea586f1e3dbc71918d5beeb4abe5f85"
+    "f882a277d63cd6f0e92f815d9d7c63324ea586f1e3dbc71918d5beeb4abe5f85",
+    "fd3c358438c5b3c2fb65853e7cfe9873a363311c49ffc7312a0e78aa32b73105",
+    "9f2f21bec6e28e474c150b3f04dd0e82316398a0239c28f31563f4bec515684d",
+    "68443e479ed10a38a3d3eb49142f7e74af3fd92bcb4f85a7c6df4d331abc7cd7"
   ],
   "title_hashes": [
-    "c4a121c0fd0fee813d565a4af7cc4eeeca1b615be83cd1dee68b89e38e571572",
     "ae0c58f867413f5a7f1d4fe6838746d75d9f086c5ece3f6a42a8ef1ac8530a8b",
     "4a587576ce70bcff3622e65c7bf4c4b6f4f065b04686a9a6adb122ffb550b03f",
     "5a54e436db02d06d7924c5e67a6553e562113bb72e43f901e9f5112836d80bb0",
@@ -8002,16 +8001,10 @@
     "78c219388d3b4dc0143276f23fb744bd52b67505756a35800f22b1c42d9c0b21",
     "a12c267555486b0ed1e946f65cd2bfa753539d686d5f6524fcc8e1acc57a6014",
     "322e829f8f5ef4819284ed82df20d1d09b34c5fa9ac0c11a0c499b5875bd078e",
-    "8ed18791b09725bc5de99f10ee1d2a749b60f5facf5749145c7119ef503fd19f"
+    "8ed18791b09725bc5de99f10ee1d2a749b60f5facf5749145c7119ef503fd19f",
+    "c9f87f04c547d4f45bb14b02e605c9cf44aa3e359f3fc3aaec054f3b176a531a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Alibaba - TheInformation.com",
-      "title_ko": "알리바바, 더인포메이션 보도 관련 내부 검토 착수",
-      "url": "https://www.theinformation.com/topics/Alibaba",
-      "ts": 1795864783
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Adviser to Iran's supreme leader warns Iraq against becoming ‘Trump’s tool’ after border crossings closed - post on X",
@@ -11504,6 +11497,13 @@
       "title_ko": "일본 정부, 방위비 절감 위해 차세대 전투기(GCAP) 개발 분담금 축소 검토",
       "url": "https://t.me/marketfeed/1086906",
       "ts": 1795977072
+    },
+    {
+      "source": "The Verge",
+      "title_en": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "title_ko": "사이버 먼데이 게이밍 노트북 얼리 딜, 가성비 GPU 탑재 모델 대거 할인",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "ts": 1795977368
     }
   ]
 }
