@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795983131,
+  "updated_at": 1795983277,
   "id_hashes": [
-    "0a31e732cc684d452ee7625f3241da49cab2f110f9226307fea03b7a08b6a23a",
-    "e34cb10307df255af572c9d13a25394556d598224d44d7f65c64759f8bcb0ae0",
-    "89472c48525161f40b7961e24ce13ec1a0e3e3458371a0fa24653a42ec6d913b",
-    "8ccac0b891b80852e00f6438b14c8751bd920dccb95e4fcdd1a199024569fb9f",
     "5306fbd936afc7c7d5738132094d107c99172a343e0b6636319ac731e3534bc7",
     "caa288436ade209d207fece15b083bc7dd01c4e5ae395903eaaeba99b0dfa7d6",
     "1187fcf4d8257118445d1f1429237f4fae48cac2def31571b8dfe7e631079557",
@@ -4000,11 +3996,13 @@
     "39ed0a4cbf33cb0880df1914f0c7c21bc67b97d01a975a2367f6268322668710",
     "04576b94cc569d656a7e2b9aa562b895e4bd163bde922b8a9d7548539369ee40",
     "9744fcb21dc5ba9c82a629051fdaa4ee67de48bc3edf612efc712a3387ac0629",
-    "88bb6d5cc46c9feb49e3aee242099d94e49d45a52956edc7e19d426ca3cb9810"
+    "88bb6d5cc46c9feb49e3aee242099d94e49d45a52956edc7e19d426ca3cb9810",
+    "8ec95a67be75faac60e71185c7f309b9b504cd8abbe4c18fc15715a0adff3f8f",
+    "2ef10042dd6f58b8b32de7b8e1bc86c4ea5c8253490c1ea914ace85721a3194d",
+    "d012840defb5bdc6af09809cf4ba45fe7f2a817412f0cf7aa2b0c1140fc59c3f",
+    "687dbd0f9f3df965c3145f06c6dd7a8458250076f3591c27437b4a9ed9bc5c8f"
   ],
   "title_hashes": [
-    "89702662935919adceb30b19f50ef8782df080723a597779e9568c691efa9964",
-    "87d605391fe6828e843349f192e6b44881b77a3cde7e6977d8da99f324a9badf",
     "988450f9ed6edadb8f47650b8c936f60dcedcdb0550f8099f20a2ace7163cf59",
     "d647fba40f2fb32ab36ee9443667f447aa810638e856b70e3893f57732004c18",
     "1ac3540162b66be0ddb78a29b1d0641cbd0d1f846eb8399046623d96050289fd",
@@ -8002,16 +8000,11 @@
     "0e5e63a88f8b91c3b0de3c52052d8ed63dc6631fbaef001e5d645dec8f572615",
     "6c1924c038343456ab3f902e34ae50ab612706cfde3c94e7dfed10152e00ec3d",
     "07956c979005bef44be7e3ef8ec9a436cb09f95f5ad6b8de50b8313d8373188d",
-    "45483b1beb13b08ce0cd2f826d2737bb9144523fc3ea77bfeaaeb2b6f6d79f70"
+    "45483b1beb13b08ce0cd2f826d2737bb9144523fc3ea77bfeaaeb2b6f6d79f70",
+    "d2b12912b7d1c21fa44b62e40106743ebd7a26fc9ebdad3821090ce327a9b836",
+    "17daef79e21814130515d72d15459392e82341a4971ce2a9c2bdef1bf7c04ec3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "KURDISTAN DEMOCRATIC PARTY AND THE PATRIOTIC UNION OF KURDISTAN AFFIRM A UNIFIED STANCE ON CURRENT ISSUES.",
-      "title_ko": "쿠르드민주당(KDP)·쿠르드애국동맹(PUK), 현안 관련 단일 입장 확인",
-      "url": "https://t.me/marketfeed/1086636",
-      "ts": 1795872508
-    },
     {
       "source": "MarketFeed",
       "title_en": "AN IRAQI SECURITY DELEGATION DISCUSSES COUNTERTERRORISM, SMUGGLING AND BORDER CONTROL WITH IRAN IN TALKS BETWEEN BAGHDAD AND TEHRAN.",
@@ -11504,6 +11497,13 @@
       "title_ko": "종부세에 금리 인상까지…서울 아파트 매물 8만3000건 소화 '시험대'",
       "url": "https://www.news1.kr/realestate/general/6369059",
       "ts": 1795982981
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+      "title_ko": "채권 거래자들은 연준의 금리 인상 경로에 대한 단서를 찾기 위해 고용 데이터를 찾습니다",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
+      "ts": 1795983221
     }
   ]
 }
