@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795978585,
+  "updated_at": 1795978737,
   "id_hashes": [
-    "8dae3da9b3bdc1252fea54a5e514ca7b62245618b267d0b9f906f5d14394b5bc",
-    "f5c9797a2e4a78ece483d6fbc23ab9c1d1840cc0de716e4eb87e94fb69af7056",
     "7dbc74ba4a8aea74508b6da20fbbb119f7bcb1c5399cd4a1b853998d6688d137",
     "1ccf49e698707fd14bfc91ad5cd00f535d59107e7c3d6f96c8ef6f5360c45761",
     "1f80eeb0c676e96ffede306e18c35a50893c3e95d639d5b421d9d418adafbc15",
@@ -4000,11 +3998,11 @@
     "babec6722bf50f5750e1a0420573cd64ae4b3f3c8b0931dbb2c193dcf652f7f5",
     "d04aa19a2ed6fd54fff5bb6a59ef96f0170687d3c6ee933c5ba32f684c716a20",
     "d0f9eedd3c58eaf8b7966f49071c602bd1611a79cb3a14c7ef96b8903a6917e1",
-    "4a300c2b8be618d186ce1d033ebcb8da8450a9c2ddc700970d34da9a78b4ad59"
+    "4a300c2b8be618d186ce1d033ebcb8da8450a9c2ddc700970d34da9a78b4ad59",
+    "628af17a54223250fb999eb3dfed448ee025ad22da74ccb943ff252e05fde23c",
+    "a223fd284e7774b014fd31b0ad8eeca6b29a93a6da2965b0dfc380ac271ff9c2"
   ],
   "title_hashes": [
-    "9418683bdec55877b72ecc2580dc5d419225893065b4f8477ca9d4063deb6bf5",
-    "1c75b7e85ab4fc4dc83b4870e4c5fed6be5cd7e13faaed58707eb2f2b74f6254",
     "0585567273bae9b936653a0d7fdaf7512da7ad2a93a35ee87891f607782fcaea",
     "bb76733016d473e9e8590f64ac3dbc8698da181933ff9f6aee118b584512274c",
     "866f1c64d2545b418ea41e8e6136e79f4a9c1abcdd35505064efd348c4419afd",
@@ -8002,23 +8000,11 @@
     "bb69128397a3e59762e168b2780908cbafd65ff8f0d92d61df218c2d3ff4c824",
     "e8ec7009a51f22f3a53ca07c29b6f163bc5df86e7c7548331d7ff085af0e6946",
     "0a7961010a3d496a7bc5ebde8a9ccc8803729fd252e609ee3cef41e018ef5b80",
-    "9debe1e01f67f1f8cbd2a16b331e30406e14708ee7c3f42ecbf85bc8585586e1"
+    "9debe1e01f67f1f8cbd2a16b331e30406e14708ee7c3f42ecbf85bc8585586e1",
+    "a2a8a18251e4a0f67d5100ffd5659df0499678351d99361ca46775423e85eb8a",
+    "4c0305fc651365e7a55e954ddb3981ec5325d574200019b520d89e0bd25c4010"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Makita power tool battery pack adapter tested as portable laptop power solution — $44 ADP15 charges a ThinkPad at 60W and iPhone 17 Pro Max at 37W",
-      "title_ko": "Makita 전동 공구 배터리 팩 어댑터는 휴대용 노트북 전원 솔루션으로 테스트됨 - $44 ADP15는 ThinkPad를 60W로, iPhone 17 Pro Max를 37W로 충전합니다",
-      "url": "https://www.tomshardware.com/peripherals/usb/makita-power-tool-battery-pack-adapter-tested-as-portable-laptop-power-solution-usd44-adp15-charges-a-thinkpad-at-60w-and-iphone-17-pro-max-at-37w",
-      "ts": 1795865704
-    },
-    {
-      "source": "한국경제",
-      "title_en": "건물 다 지었는데 \"공사 멈춰라\" 명령…날벼락 맞은 구글",
-      "title_ko": "건물 다 지었는데 \"공사 멈춰라\" 명령…날벼락 맞은 구글",
-      "url": "https://www.hankyung.com/article/2026112862197",
-      "ts": 1795865728
-    },
     {
       "source": "웹이코노미",
       "title_en": "[KAI] 제24회 항공우주논문상 개최…국가품질경영대회 품질경쟁력 우수기업",
@@ -11504,6 +11490,20 @@
       "title_ko": "스페이스X, \"이란의 스타링크 미군 공격 활용설\" 보도 부인 및 정정 요구",
       "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
       "ts": 1795977988
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
+      "title_ko": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
+      "url": "https://www.news1.kr/society/general-society/6369456",
+      "ts": 1795978733
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Five Concerns That Have SpaceX Stock Stuck. (And Their Answers.)",
+      "title_ko": "스페이스X 주가 발목 잡는 5가지 우려와 그에 대한 해답",
+      "url": "https://www.barrons.com/articles/spacex-stock-five-concerns-answers-3cfe32fd?mod=barronsgooglenews",
+      "ts": 1795978736
     }
   ]
 }
