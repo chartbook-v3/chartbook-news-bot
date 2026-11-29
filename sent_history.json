@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795952611,
+  "updated_at": 1795952763,
   "id_hashes": [
-    "c07eae80bc66a6e9cb14ffa3360c6095ab2db9b757830f133bca4ddd9a13c05e",
-    "caa3c1f1755b64b0afde65df4431982848cca0317ea01def40ac06b5d340ab15",
     "5cbdf409eb50ab7a2a98c29c61da277520b2485d48ad30cc473906b87ac53242",
     "a98ec765e46f82d19b627e0bda22cd6a8d1d45ad2a9630b674637dc566ffc3d1",
     "d51f765d38ec5fd48c5c22d0ceb59211e669612244c33cae6d02385a31cb688e",
@@ -4000,12 +3998,11 @@
     "77fd4b147e00f77b53a0090d84bdacecb9837276337ae5210723533d68342db5",
     "0f99ca77baa0a4eab644afe407b8dd03a8997fe70e32ebdbc660fe0957c08ca0",
     "c54ad2195e29167ee1cceaafba7da822795f0c9435acf0a0462bc7c5247b429b",
-    "388451b7b3ba8837804454dc909832132fe7ed375d472b5dda0fe9547d2bea88"
+    "388451b7b3ba8837804454dc909832132fe7ed375d472b5dda0fe9547d2bea88",
+    "45cff6ed042f2089a9ad37b2342a4fad75f39d434107d95f1c46f4d8d450aa62",
+    "dde5fd5b24c41b21591f00bd71ccf3fd93e638606c0cdaa1a2348a44d4a43bcd"
   ],
   "title_hashes": [
-    "b4d2830e8c88baf5d4e3e76fac3cc105b32dc271f5911b1b250affc6cc400d0b",
-    "11d7da30861d62ee72391a5a840fcf98dec0edb56aba5b095c6283f7489c1ba6",
-    "43897366d201632fa05bb1f22d2e31d63cab71f930ae8046f3f6c68df87925d9",
     "922740e7ff8e137a0a5ae8f7036545f44d91d78c5d5b1b20d9d281e766ec3902",
     "987d741e92d7b79ba0d593b66410c7b62f49ac5cd2c8a94b3e3dc3d35bd7e2e1",
     "a2673d77ec1a9081af44f82deee30fa3da19979b1819e74bbcc61fe1ab415680",
@@ -8002,23 +7999,12 @@
     "a99d53e3d27a6b8e357e2a3a1ef15a55e07b3e1c8bde1d3fb68b797cd2c54291",
     "d7bae89ebfa6045db6fd2959b6e5ea7bbb5d10534899293fe4122c362b1cfcb0",
     "442f5acc5179e518c5bd7e14d4eb56f8fe8f88366fae09cf54bcb5b3823a6232",
-    "1cb49010954418d2609108b121a5e9ed82234606c3b6bfb482e138adef4e1574"
+    "1cb49010954418d2609108b121a5e9ed82234606c3b6bfb482e138adef4e1574",
+    "d9feac3b11a4f6c5f3084868e78b9b1d119131ecc7467f4ecc979a58ac022cf4",
+    "7c59bafe876e866e390bab741192e27acf24a26e218059e4a40180ab8027f6be",
+    "653506b08cf41e6d53f5e809c4d45b777af186c140592b7bca5db1efe48ecc1c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FT",
-      "title_en": "VERIZON EYES $6 BILLION FIDIUM DEAL TO BOOST BROADBAND COVERAGE",
-      "title_ko": "VERIZON EYES, 광대역 보장 범위 확대를 위해 60억 달러 규모의 FIDIUM 거래 체결",
-      "url": "https://t.me/marketfeed/1086551",
-      "ts": 1795837999
-    },
-    {
-      "source": "FT",
-      "title_en": "POTENTIAL VERIZON-FIDIUM TRANSACTION COULD BE FINALISED IN THE COMING WEEKS AT A VALUATION OF ABOUT $6 BILLION INCLUDING DEBT",
-      "title_ko": "잠재적인 VERIZON-FIDIUM 거래는 부채를 포함하여 약 60억 달러의 가치로 향후 몇 주 안에 마무리될 수 있어",
-      "url": "https://t.me/marketfeed/1086552",
-      "ts": 1795838007
-    },
     {
       "source": "뉴스티앤티",
       "title_en": "누리호, 6호기부터 순천서 단 조립… 나로우주센터까지 이송 절차 사전 점검",
@@ -11504,6 +11490,20 @@
       "title_ko": "우크라이나, 폭발물 제조 연루 러시아 화학 공장 타격",
       "url": "https://t.me/marketfeed/1086846",
       "ts": 1795952460
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊朗美元汇率首次突破300万里亚尔",
+      "title_ko": "이란 달러 대비 리알 환율, 사상 처음 300만 리알 돌파",
+      "url": "https://wallstreetcn.com/livenews/3207433",
+      "ts": 1795952695
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊朗海军：霍尔木兹海峡将继续保持关闭状态",
+      "title_ko": "이란 해군 \"호르무즈 해협 폐쇄 상태 유지\"",
+      "url": "https://wallstreetcn.com/livenews/3207434",
+      "ts": 1795952762
     }
   ]
 }
