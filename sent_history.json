@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795958960,
+  "updated_at": 1795959119,
   "id_hashes": [
-    "fda836c86da89edf6d8f1fdc443e31b8ad6905cad804ff9e612652cb86daa829",
-    "a8846ad39bf1ed44d6364c1c5bca464322d3c9404823c015d3213af54b5ceba8",
     "3ebb22fe755b416d12c3c542681055e287eacd79c79f2c02a9bdd3b3dd682025",
     "e4afeb190d27c33c60ea2a3570b21d02b62f68f6a7c5771205cb79dc64924c7d",
     "f01478094856801e0d5af83b5ec9f461186af077d033c34555adb5258da5f0d7",
@@ -4000,11 +3998,11 @@
     "b69168298c358d7285888a27a1a65f19947cef52dc1742ae9882640e7de57c08",
     "8eeec6d73a86df1be443a06689880a066a65cfeb0017924edec082559966fbcb",
     "2efe2279207bbd514883408f3303d9b8888bc2513a82e1d65991ffae851e4aef",
-    "b232517eed97046962ccf48562bd1332844c4832a9233f5c24b3db99ec080e81"
+    "b232517eed97046962ccf48562bd1332844c4832a9233f5c24b3db99ec080e81",
+    "b69f9aa504b5becbc298feeec63d76b0cc9fcaee3697985d342b8f4a865e52ba",
+    "5f766cd542b4e2bbddc49899d2b9ba0b48c5b1a6c8c6b780b2ecc4ce2ca7bb7e"
   ],
   "title_hashes": [
-    "20d01124b9f523b15f1534acbb4fa27a440e9b2154693159b1c97f4455bf7505",
-    "deb92ffb24114b921353c39ffa1e54c37dce2225287daf35e3638265c8c28ba9",
     "ce1a93b2e6bb20f052d30c061b97a619eee3868159e4517de6e08b50cec05b07",
     "a256595ca414739bfab1c2c9c1d484222bfb1d5e43bdab7378ce94cb153661fb",
     "f8b2822c67cb79498496020bef518234fcac2dd63aeae55ace15fdfafa092d22",
@@ -8002,23 +8000,11 @@
     "789c60805471ed6d6f8ac568a0b0ecf5fdd437f9f01e2543a878dc51561f8434",
     "8658507b90a5f6fc22f61a947116ac98ddc30f363f015d187234cec781bb972e",
     "b54c40c1de6ee3a93d9b26bb8d70c563032caba6b5cd3179e08adf6614b3fc95",
-    "a7091d64c69ed7409eae1aed3e98d1aafd4d743aa5ef3b3695db7dc0c90a84bf"
+    "a7091d64c69ed7409eae1aed3e98d1aafd4d743aa5ef3b3695db7dc0c90a84bf",
+    "94db9f0427f95b12a2a73be3eb21dd2b5ece94ea2747f638078166a97e1f396a",
+    "53f0e26e2073e599567285322a6f6ebe8379651f2862df8e7ee28be054d36adb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BISLERI WATER SAMPLE FAILS SAFETY TEST IN INDIA OVER COLIFORM BACTERIA, SECOND FINDING IN RECENT DAYS",
-      "title_ko": "BISLERI 물 샘플, 대장균에 대한 인도 안전 테스트 실패, 최근 두 번째 발견",
-      "url": "https://t.me/marketfeed/1086573",
-      "ts": 1795842671
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "INDIAN FOOD SAFETY AUTHORITY PROHIBITED SALES OF CONTAMINATED BISLERI BATCH IN AUGUST 12 NOTICE",
-      "title_ko": "인도 식품안전당국, 8월 12일 공고 통해 오염된 비슬레리 제품 판매 금지 조치",
-      "url": "https://t.me/marketfeed/1086574",
-      "ts": 1795842676
-    },
     {
       "source": "MarketFeed",
       "title_en": "BISLERI CONFIRMS BATCH RECALL FOLLOWING REGULATOR’S COLIFORM FINDING, SAYS INTERNAL TESTS SHOWED SAMPLES MET SAFETY STANDARDS",
@@ -11504,6 +11490,20 @@
       "title_ko": "스페인 내무부: 오후 2시 기준 투표율 45%…2023년 40% 대비 상승",
       "url": "https://t.me/marketfeed/1086866",
       "ts": 1795958812
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "一名代表称，OPEC+一个工作组将结束关于产量的会议。（彭博）",
+      "title_ko": "OPEC+ 실무그룹 생산량 관련 회의 종료 - 블룸버그",
+      "url": "https://wallstreetcn.com/livenews/3207444",
+      "ts": 1795959050
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Apple’s Non-Memory Suppliers Have Begun Holding Their Ground, Refusing Price Cut Demands As Company Becomes Desperate To Offset DRAM Costs",
+      "title_ko": "애플 비메모리 공급사, DRAM 비용 상쇄 위한 단가 인하 요구 거부하며 대립 본격화",
+      "url": "https://wccftech.com/apple-non-memory-suppliers-refusing-price-cut-demands-dram-costs/",
+      "ts": 1795959118
     }
   ]
 }
