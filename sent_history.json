@@ -1,12 +1,6 @@
 {
-  "updated_at": 1795959119,
+  "updated_at": 1795959270,
   "id_hashes": [
-    "3ebb22fe755b416d12c3c542681055e287eacd79c79f2c02a9bdd3b3dd682025",
-    "e4afeb190d27c33c60ea2a3570b21d02b62f68f6a7c5771205cb79dc64924c7d",
-    "f01478094856801e0d5af83b5ec9f461186af077d033c34555adb5258da5f0d7",
-    "16d5e35be69a211e04730d69ad6cfe1a6133f581a97e236def88a378b9cd2770",
-    "493362e61adb67627014769435a5ed19fbb0ff9f7ca1a18b9e82d2ee8ea5e3e7",
-    "6e3d22b3da5f8d812f0626508d60cbc00e77624a1199bad02d1eddfc21bbee1a",
     "b6602f4c15c8ab67bc835c17bd5b4064722fbf876660d0f129aec0c137ecf980",
     "2cd0e1d3cb2c812e7d659b5c6fd887d2e3bcf634e5832ffc529333f2eb2e69e1",
     "79f63c7531b7d7b968d5fcc21a327f9b6104cede74b942382b51b42aff7a10bd",
@@ -4000,10 +3994,15 @@
     "2efe2279207bbd514883408f3303d9b8888bc2513a82e1d65991ffae851e4aef",
     "b232517eed97046962ccf48562bd1332844c4832a9233f5c24b3db99ec080e81",
     "b69f9aa504b5becbc298feeec63d76b0cc9fcaee3697985d342b8f4a865e52ba",
-    "5f766cd542b4e2bbddc49899d2b9ba0b48c5b1a6c8c6b780b2ecc4ce2ca7bb7e"
+    "5f766cd542b4e2bbddc49899d2b9ba0b48c5b1a6c8c6b780b2ecc4ce2ca7bb7e",
+    "9af687953d943e512f3a00b345cbfc04481d2101865d54769027de00f4b985e0",
+    "59eac76f69b230a701a50732f84f3ecd39a0bd815301ce2161a1c6378be3345e",
+    "d13cf9f27793326883c8beee02da2fd62e35f4003e0df8e30d897fab6b63ca72",
+    "a4d717d4f59fd60451495f9f084a1ff3fa6af480663918941db0dd19e00bab8f",
+    "e01c67cb4fbda76c165d09963c3d54ddccf76cf6dcf1378410b4958313ef0567",
+    "d3e2fffb7d0a7c4eadc3d3f923589e8999f9de8eb9f6ad834f7a58b3c6e898b3"
   ],
   "title_hashes": [
-    "ce1a93b2e6bb20f052d30c061b97a619eee3868159e4517de6e08b50cec05b07",
     "a256595ca414739bfab1c2c9c1d484222bfb1d5e43bdab7378ce94cb153661fb",
     "f8b2822c67cb79498496020bef518234fcac2dd63aeae55ace15fdfafa092d22",
     "e9f08742d03ae6df00fd288fa590ed6e06f88014a6544630891f2bb40012a876",
@@ -8002,16 +8001,10 @@
     "b54c40c1de6ee3a93d9b26bb8d70c563032caba6b5cd3179e08adf6614b3fc95",
     "a7091d64c69ed7409eae1aed3e98d1aafd4d743aa5ef3b3695db7dc0c90a84bf",
     "94db9f0427f95b12a2a73be3eb21dd2b5ece94ea2747f638078166a97e1f396a",
-    "53f0e26e2073e599567285322a6f6ebe8379651f2862df8e7ee28be054d36adb"
+    "53f0e26e2073e599567285322a6f6ebe8379651f2862df8e7ee28be054d36adb",
+    "5a41a08de09c6247d02a1c2e03ca1b324acf8ff705eae8acdf9f9546059190dc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BISLERI CONFIRMS BATCH RECALL FOLLOWING REGULATOR’S COLIFORM FINDING, SAYS INTERNAL TESTS SHOWED SAMPLES MET SAFETY STANDARDS",
-      "title_ko": "비스레리, 규제 당국 대장균 검출에 따른 제품 회수 공식화…자체 검사선 안전 기준 충족 밝혀",
-      "url": "https://t.me/marketfeed/1086575",
-      "ts": 1795842772
-    },
     {
       "source": "인천타임스",
       "title_en": "한화시스템, 나토(NATO) 품질인증 획득…글로벌 수출 경쟁력 높인다",
@@ -11504,6 +11497,13 @@
       "title_ko": "애플 비메모리 공급사, DRAM 비용 상쇄 위한 단가 인하 요구 거부하며 대립 본격화",
       "url": "https://wccftech.com/apple-non-memory-suppliers-refusing-price-cut-demands-dram-costs/",
       "ts": 1795959118
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Cyber Monday 2026: Amazon, Alphabet, Shopify, Visa Could Win From AI Shopping Shift, Says Luke Lango",
+      "title_ko": "사이버먼데이 2026: AI 쇼핑 전환에 따른 아마존·알파벳·쇼피파이·비자 수혜 전망 (루크 랑고)",
+      "url": "https://www.benzinga.com/markets/equities/26/11/63690074/cyber-monday-2026-amazon-alphabet-shopify-visa-could-win-from-ai-shopping-shift-says-luke-lango",
+      "ts": 1795959269
     }
   ]
 }
