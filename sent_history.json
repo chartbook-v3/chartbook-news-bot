@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795924280,
+  "updated_at": 1795924434,
   "id_hashes": [
-    "12e007fa3207dea92a1f84898cb67bb0184e69e7feaa101b0b05f516c528d8f4",
-    "5ba711b6540ff9fe8d4ed4722eabdf8a225bb0b0bf93d639bd49361322ca43e4",
-    "fd6490e54172c59bc4622237c5f5850314cc77328bba3ba546fe78eb3f2787d6",
     "20811dfe515d5176d0fb08c66d49e3d51365182f1b062aa2fe740dd2970929c8",
     "18d5cb1bedc497d79009b1551d7f80405331f3a8a8ef17df1c402eaec7c07765",
     "a728adb63ef0be21525582945e94cb45f625774bf25d2917f83499c5ae188119",
@@ -4000,12 +3997,12 @@
     "5a26276b2b0792ca52c3a965f88d35df5c431afd1ce9d73f16845a110ee3e97d",
     "3b714162268f5ab251a56edc005ae49861efe6671bde4a918ff9ebf30d2ed096",
     "8a0bcc336cf0801efbfd822f0eb98979c776b3c7eae6e23fe413538cf3aab777",
-    "c53e16581978a7b64287ad3fe1fe182ce6bb8d64a1e574d374d06ecc72203aa4"
+    "c53e16581978a7b64287ad3fe1fe182ce6bb8d64a1e574d374d06ecc72203aa4",
+    "ed079af03df6e76744a0abdcd76630f4245d077bfe5eb9c5d364955275aa5900",
+    "bfa9a9ec825838405e52381bcfd73e52d5c67e6e31f6f9a33d6877828bb609e3",
+    "8e9454930b761abff796970d84a02cfd57f28b6af1fe62c086e606509e8e4f77"
   ],
   "title_hashes": [
-    "091530b21d1c8b4b1d856d052532806f419dce7edcb1bb6c05eaf819310b0fb3",
-    "8c03a5a5a2c3e02d20387178dd512c308ea391be1be01c71d42e2542a88f817f",
-    "8f84ab4ea52d51e2589131521b7e1560b7bd8c91049f2b1dff7e191e7ee44f80",
     "c20b3344dd61283dae8d5efd6cbf594e4090030630879454dad896aef4465b82",
     "23906c63d65e48e54259ad93e84ef5050bdc0789b84edeacec983ee63595b1ef",
     "54a60eba79a0e8011c7ff40add6a84becb909486251d7a10590e4890b7d79ff2",
@@ -8002,23 +7999,12 @@
     "842fe15a6039e3e238d8deef7f620b133749147f37abcae467d4ce246b2ff144",
     "ab0cfa6901bb18c4a47d27803a08a3b73ebc5bea1061c4d634ee96c3f0717b16",
     "c35d6b7343b36cf5e5c25b476532839a1aee40438d571af50aef4045619f7e5b",
-    "45993d049cd9690c4320f02d606109420f5b9234aa0d5caf2bb9d47d15be4872"
+    "45993d049cd9690c4320f02d606109420f5b9234aa0d5caf2bb9d47d15be4872",
+    "8b26b357bba9c46fb3fa41ca750dec7ec26d9fe7424a8a883ccee126ab1b3098",
+    "8cddd0138a66dc6cfb4ba1e1dd10cd721af1c090fd376d57b6a700fefcfc76f1",
+    "3dad4e8574b24af6eb81a3a837a160b08136f6987f6bd67ce3333376e1e0df5b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "POLAND SIGNS AGREEMENT WITH PALANTIR",
-      "title_ko": "폴란드, 팔란티어와 협력 계약 체결",
-      "url": "https://t.me/marketfeed/1086291",
-      "ts": 1795780856
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UK'S UNITE THE UNION ANNOUNCES 24-HOUR STRIKE ON APACHE PLATFORMS IN THE NORTH SEA ON NOVEMBER 29-30",
-      "title_ko": "영국 유나이트 노조, 11월 29-30일 북해 아파치 플랫폼 24시간 파업 돌입",
-      "url": "https://t.me/marketfeed/1086293",
-      "ts": 1795780862
-    },
     {
       "source": "StreetInsider",
       "title_en": "Trump backs Iraqi leader's efforts to assert more state authority",
@@ -11504,6 +11490,20 @@
       "title_ko": "사브(SAAB), 우크라이나에 지라프(GIRAFFE) 1X 시스템 공급 계약 체결",
       "url": "https://t.me/marketfeed/1086768",
       "ts": 1795923916
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[단독] “로봇, 1만번 작업하면 몇 번 실패하나”…구현모의 피지컬 AI 승부수",
+      "title_ko": "[단독] “로봇, 1만번 작업하면 몇 번 실패하나”…구현모의 피지컬 AI 승부수",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01528486645650640&mediaCodeNo=257",
+      "ts": 1795924430
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIAN OIL FACILITIES IN THREE REGIONS HIT BY UKRAINIAN MILITARY STRIKES, DEFENCE MINISTRY SAYS.",
+      "title_ko": "러시아 국방부 \"우크라이나군, 3개 지역 러시아 정유 시설 타격\"",
+      "url": "https://t.me/marketfeed/1086770",
+      "ts": 1795924433
     }
   ]
 }
