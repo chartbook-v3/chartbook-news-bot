@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795962309,
+  "updated_at": 1795962456,
   "id_hashes": [
-    "e21946409b876fba593e6895b65bf75f5bbd1214ffbe899b1c10d55a158dd8ac",
-    "30fa5c7b539988f054e7530ed20a4542153d463f9bd780af7a372b41c36889e7",
-    "e114c2e90c450bfee6d5cc1b019a1430dcb2905f11e95fdb51276b7bb2334733",
-    "3a3cdb499e40045a95b71835b33be43141311284f6e1849ba8b9ced28936f5cc",
     "730da4b0aa89d27f37e63740eed9c7e4fcdea813631fd153b51d7c89eacffc62",
     "f3e9a5a7df921cbb7040eb495200223c88b90d6a834c3cd3c589beb71c0b3fdb",
     "243a84650c804da3e3774dc0a2412f62e93ac4fe0aa66e5506588bdf162a96db",
@@ -4000,11 +3996,13 @@
     "3148c9bc07bce3942de0599d0c5978edf88380840b586cc297d1100600690739",
     "54f3b8b8fe1c628c6f5210d3bb7b3f0fdec22ccb30e0daef17b31ba9724c5da3",
     "a02ede3c1cc85e33c5c2c5022dc01050871aaecf90be5ac7c8d61161a2a4f633",
-    "7d88c43db49974a064755058f9dfb89010f30d5437299aecf1d595f39f7420d6"
+    "7d88c43db49974a064755058f9dfb89010f30d5437299aecf1d595f39f7420d6",
+    "e40a0a722434d1673046a796f502e4444edadce9ec9f6163aec332835cc2912d",
+    "1e5c86b047f925a4cea798348812dfc9c0cea27067861b9c206070c55086755f",
+    "737df0e1636b2fb385845726a0a527db7877d7aa513bf07e1c3c86d951dcd4b7",
+    "c9dd3360eb34b1b2759650cdbfed3c0092e4c5ff9010c5d3972c9f72dbe8fb85"
   ],
   "title_hashes": [
-    "537e128298975eae3c0d96e30d5f3e6e067473882b92a26e9ba5928731a3e8cc",
-    "6af86073230608b4b8df1faa388ddc53bf5f98a4d07b244f993464eab4247858",
     "b6d80140c37d753e496857facbb5a631dfacd5387628734b925492ece1b10ef6",
     "e3141a96aa2c459595c1432e817fb4284271cbad76b20b04d356403d44383a90",
     "2c26ea32e560c4e9577874e3ca901b0bc7f83d6861ef2458142e0798bb1da846",
@@ -8002,16 +8000,11 @@
     "5df6c6fe553300ece91df7845ebebd6974369de7407cc55142eaabe38514fe05",
     "ab507d113c8f88523e80ed19d87a5db6ed2c35825f6ef3af3dc8ca65a9ba7f36",
     "c3f33a59fbd6da395ccfc79074f0841eb7b87fe26fa1da2f503592aba1f27927",
-    "023b17df79b1c7eb98a790b6120e7c99523d976b4f8c1370e172bf042935acfb"
+    "023b17df79b1c7eb98a790b6120e7c99523d976b4f8c1370e172bf042935acfb",
+    "5d9bf5dab79c465161b878c2c24ca6ada8b51a2143cec12673809c4cf8ddefa6",
+    "34ac9f8ce67401c70b2cba15449fcf5b0057a063849f40e80ff76ea6d1cdfa28"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "AUSTRALIA MOVES TO RENEW ANTARCTIC LOGISTICS PARTNERSHIP WITH CHINA AS RELATIONS STABILISE - SCMP",
-      "title_ko": "호주, 관계 안정화 속 중국과 남극 물류 협력 재개 추진 - SCMP",
-      "url": "https://t.me/marketfeed/1086582",
-      "ts": 1795845191
-    },
     {
       "source": "MarketFeed",
       "title_en": "US ENVIRONMENTAL PROTECTION AGENCY CONFIRMS NO LEAD FOUND IN DRINKING WATER SOURCES AFTER IOWA DETONATION",
@@ -11504,6 +11497,13 @@
       "title_ko": "중립국 스위스, 무기수출 규제 완화 전망…국민투표 찬성 우세",
       "url": "https://biz.chosun.com/international/international_general/2026/11/29/TKDZOLO2IZFRFL2G4MJE3QFPSM/",
       "ts": 1795962308
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "OPEC+七个成员国在声明中未提及任何石油产量配额变动。",
+      "title_ko": "OPEC+ 7개 회원국, 성명서서 원유 생산 쿼터 변경 언급 없어",
+      "url": "https://wallstreetcn.com/livenews/3207455",
+      "ts": 1795962396
     }
   ]
 }
