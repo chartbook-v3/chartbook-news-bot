@@ -1,13 +1,6 @@
 {
-  "updated_at": 1795926706,
+  "updated_at": 1795926860,
   "id_hashes": [
-    "3ead673961e9a9cd30847c05fb46fdd04649274b32df08c143daec1a8e9a2478",
-    "3b44937233f72154ad6049d2e3d6cb9d928b7aed86ec18ce3788a048f53a378a",
-    "fad1b000377a812094128560cbce45ec691e411a6224780e06e25925c472cc4d",
-    "7b1ae66959bfe5ec49fb8a2b29f9e48c0ba9ce08833b645c9b8e754a5b879de6",
-    "203625779fffee48b5f24f54d6ddbad50456beddeb5cc3c5218f26e6105ee535",
-    "e0dab21da710c76557014e1879b2559312c62954f86e2a349b35eae51f60af53",
-    "c89c9dec6924a9a17832a159dc5e1c94515f0b4d882adf191d50ac4a86f71f35",
     "7aff03fee3deb0949ca4f1f4e3df511a5d803a8368fecf1b61fb3d36fc8f248f",
     "6d4cb5a0fe03d8a2cd4e79c26bf2a9731bbc39c111584accefd592058fe9d0a9",
     "c37f7e6a656fea393fb72befa46f0a8d270b62bdbb5b60bda0dc7e1ed138144c",
@@ -4000,14 +3993,16 @@
     "5d32dce50cd60d48e287ceee47d367edad0c0e9b89e682715c9c7af90f826dd6",
     "2b0a014ec4b206505d0bcfca4cd4b32c64f81e995cef10426317e528723ddca7",
     "bee62dd448f5d050b0b6df2eef98b100bfecadad7f0f8834457e1535d52f8267",
-    "c88eeaa162eeb81cf30b6247ac3e9c96a2992b3e5c5fe223e3bf754093482da1"
+    "c88eeaa162eeb81cf30b6247ac3e9c96a2992b3e5c5fe223e3bf754093482da1",
+    "f78d4f8a05a576b81caab15ffcc081b64661ffcb59e7d28132b5fad369cf7462",
+    "24cdd0e11d3db1c725fa3329b4cf4c95339548869f7692bc491f517dffe3bd29",
+    "31197ebab9fe14a7e694c7214701b1455ef82a3d806ad612225544cf62b47d9c",
+    "0961e8a96425c44de5b3be2834e1fd0af5fde88d86c6c4102dcb315bde2d186e",
+    "e1db1db053c807356d253e2d08b65d6da6d00f414a484722cbad99024b0945f9",
+    "3f0966e789509e5c9b11a6d404124ff35be618a39864d757b44edafa5787843e",
+    "1e273984ec7360d007adaa11c862f98d89783d6a4452b2e4f5623b53334fc908"
   ],
   "title_hashes": [
-    "2d6c048bc99e70025bc57dc5a21d76865f99a83e35b03ba88b201ee0233647e1",
-    "c09d3983e789c5683f1fac2aa5d4e80c4019a2146acfc94ef5cafe2d9dc9e007",
-    "75cf378fbbb1705b4cc4b0fe6a103a938ae589e074d5dbe5d2711a071af29887",
-    "cc23d34b4add83e73c35c2c69ebe0c2ee33a8ac95c24dc41bd52cea265cfadbc",
-    "2ba6b82105ff5a134ceae5ac7e5582d6ee075a88edde116274b95ae7ec0fdba6",
     "2447b78cf2b6fa877feaac0b0df550c87d0bd11c344e942788f038252c82021f",
     "35f7c3a08a95b7b090b3b42594417681fc09d72c506c39f2ce669366b9552383",
     "256170200f63d8af2753ba21e271cc4c05dbcd04df8d4f880225c72db17dea53",
@@ -8002,16 +7997,14 @@
     "a4432c08e83d4a97f8a4da971028ec70259053d6776ec9134f425d4807727e2e",
     "41f777cb4bafdf9d29d4b23dd28be5d17477a14045339c111cb494485412cedb",
     "f452759cf47637eeab3264e377b34ac7b91b1a364278553e8433d1264d322578",
-    "10b67cb68b99ca937e5c4340e459383baec69f344e2bfa7caed902ffb183f03f"
+    "10b67cb68b99ca937e5c4340e459383baec69f344e2bfa7caed902ffb183f03f",
+    "573e605100b662cbf7f8ddbd21c6c8a6e32a99eb1b67dd22c9cdcbfa687a65ea",
+    "da9ab102fa6e8f9b666674f1fab3957e68ddf30cc4fdd4897b89c9c3c538f97d",
+    "8126a7db1ff8a83314713a7935fd049ae38fa6bfa21ee635e469f2bf91197e3c",
+    "a307a7e5649b69171c404f106bef6dcb7f5a87c2d8d11ec164e7bd0bf9fd3c60",
+    "67500144d3b7ebdedccae96c315f37ea2df19f9cf3a0c5f275308f00ad28fb8e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Russia Faces Surge in Unfulfilled Advances on State Contracts",
-      "title_ko": "러시아, 국가 계약에서 이행되지 않은 진전이 급증",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/russia-faces-surge-in-unfulfilled-advances-on-state-contracts",
-      "ts": 1795780923
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "KT GAAP EPS of ₩1351.00, revenue of ₩6.99T",
@@ -11504,6 +11497,13 @@
       "title_ko": "[단독] 국민연금, 주주제안 찬성률 가장 높았다",
       "url": "https://stock.mk.co.kr/news/view/1207719",
       "ts": 1795926705
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 韓 주총 분석해보니…블랙록 ‘기업편’ JP모건 ‘거수기’",
+      "title_ko": "[단독] 韓 주총 분석해보니…블랙록 ‘기업편’ JP모건 ‘거수기’",
+      "url": "https://stock.mk.co.kr/news/view/1207722",
+      "ts": 1795926859
     }
   ]
 }
