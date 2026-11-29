@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795946828,
+  "updated_at": 1795946976,
   "id_hashes": [
-    "7cfd79c63a943ee7578fc2af52cf3fb615636505bcf0c3ec1835381cb5ea56e0",
-    "397cfb2a57d81c8e3efe96f5219ae1ab604c3cbdaa7cec2c24b5a6063bc1c3f8",
-    "04071d7732436ec21d46d5bceb36e791eb09a07909c1ef938942dbd7e192c40f",
-    "6b6d8281bcdcddaf86edf9d203e528cad14b1519a7597410caf0f3622b14ecd9",
     "5f0908098473fdff2ba5ed0d7f01a64fc283a66bac4db1b30fdfe6b4230f3107",
     "382f683d8ed5cc9f255111835daee18e1ac0fb51442e171146bde1d999d1422b",
     "a081f33e8152bee93c4f384171f7fab7699cebdcf0a369f006110dbc30fc6166",
@@ -4000,12 +3996,13 @@
     "81043fcf66a7ee61403cef1d4b35fd8184e78b4ea711d653585fe4f75e12b08e",
     "cc1608e033913cd3f9eb33a5cd01be5b9e09e673921765011401f12216cc63ab",
     "8be5dce4ba39df7e252bf9e217e9f38ba526904d2a2faf6b748db1f8a78cc64a",
-    "6d19a905f4bdbd076a93a60654711646dd2f33914e66e8560f975a9948d3734a"
+    "6d19a905f4bdbd076a93a60654711646dd2f33914e66e8560f975a9948d3734a",
+    "1052b6a31fb644d178249bd2acfd9503db1523c018758fceda2f0a7cf1d8fbb9",
+    "a168c60676fb29af6ee32e14948815af5317d9aaf4c218bab737713ad19d9eb8",
+    "1be4bbc41e565cb89c4bd4fc896f3f41b652051c6b2348045ac19a981db7fd94",
+    "dc96234244480ade87b2722e254637259771473309fb13b0b48bd216902bb0e3"
   ],
   "title_hashes": [
-    "9908cfc8f20e105cc882c9ecf2d21cf2e12f86316082bc873588d8bb89219b97",
-    "cb864c660f425d290c7ca83b574c13daff9489afdf55a35369a158bbb9b1d4c6",
-    "457b74cab41a9495161d6f2c00af63e5b6a9e76423960b8a93919c2caf1da9e4",
     "43777b06ea7f2fb414a96c9efbe8f616cc77731cbc4c65220b2b828ce90da0f8",
     "9303a03dc623e011a46e2e1e9eea73c172d6ba71688651ee97dd7c03137078a5",
     "c883800fd446f6b7111446cabd571ad134e8dca7f59a036a6ea75e805683986c",
@@ -8002,16 +7999,12 @@
     "c80b25bbd9902d92e8e6ec06cecfc76e3eff6d7d12beea97eed67a5e390a29d9",
     "252caee7e9373fa8f8988fae796192752bbb53678c840f38d4b2ba29be13f7af",
     "c9167fd31bfc20f2ac380fa0f9aca8c20334a3a7776130cdddda80065d3e5fe8",
-    "f81a3d6b74b8d1391356d2ad7ddf30871fd05885e8d4af7e5140b11485c2956b"
+    "f81a3d6b74b8d1391356d2ad7ddf30871fd05885e8d4af7e5140b11485c2956b",
+    "2c412cae26e9e53c516e69e1d04bd476254cb0b055259f79d202fd4043b9824a",
+    "3ced64ea5180557ca9f9b6ce8654c53c108666fcebbc674be0fcd1de52c187d2",
+    "6b6d93d6a1f584edaf5a1fa5101fe462a5807ad31878f452b127d657ec58f01c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "S&P WARNS THAT RELIANCE ON RUSSIAN ENERGY REMAINS A LONG-TERM VULNERABILITY FOR HUNGARY",
-      "title_ko": "S&P \"헝가리의 러시아산 에너지 의존도, 장기적 취약점\" 경고",
-      "url": "https://t.me/marketfeed/1086533",
-      "ts": 1795833843
-    },
     {
       "source": "MarketFeed",
       "title_en": "S&P CITES SOUTH AFRICA’S IMPROVING FISCAL POSITION AS GOVERNMENT HEADS FOR A FOURTH STRAIGHT ANNUAL PRIMARY SURPLUS",
@@ -11504,6 +11497,13 @@
       "title_ko": "이란 분쟁·의원 주식거래 금지·트럼프의 OPEC 행보 등 이번 주 주요 정치 이슈 정리",
       "url": "https://www.benzinga.com/news/politics/26/11/63689861/weekly-political-recap-iran-war-congress-trump-oil-politics",
       "ts": 1795946681
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "OPEC+ to Keep Oil Quotas Flat in Early 2027, Delegates Say",
+      "title_ko": "OPEC+, 2027년 초까지 산유량 쿼터 동결 유지 전망",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "ts": 1795946857
     }
   ]
 }
