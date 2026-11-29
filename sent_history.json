@@ -1,26 +1,6 @@
 {
-  "updated_at": 1795995592,
+  "updated_at": 1795995754,
   "id_hashes": [
-    "b95b0aab900af2c47214976b8b18f6eb15f7dcdbc7ffff76157d056d0a1a1edd",
-    "c79e6a0e841246ef59180f13cf224ef61ff988197b9b0140df883c1005d91e2a",
-    "c4f4131d19598b6a832daec67527e6ca313c79eb4bd0f7c521bfc589aaea8d4e",
-    "d5d362a97828b1a31aea99ddd17a8366da2e18b5ca95193a8daacbd8faf64aa7",
-    "51fa8beaeeb0006267fc20ac3f91747308f6ccb51b563ca291c5672290d430e3",
-    "49ee6566c542f323013ba2801d15ed1cee4c86b088b19029c0be692d048e166c",
-    "35e9308d8e5a2d1ccdbc5c2e1c93ffc1cc7a3836cbef96ddb3bf1902a40685d0",
-    "dbacf7f7862d60e85a97f0f226389d5f764683ace02798490581247deb3923a8",
-    "da8f73e5fa2760e76e07bc795b4b273c7946d056d16e526a29ea199c06df40a3",
-    "d8322c9912e5ad54793281bede4b5d7cb84182d5afbc60e2eb0fa9ba3ad545ba",
-    "251ca80b9f1e56fcefc0298f893e6429d8e1587bc2d8332581d987041b537ec5",
-    "6ac834e592cc37f6cfd7944dc7ca288e3b2e80328a458ac6e9a305a943ef8c7a",
-    "933a4e4aa33c43330dc877cb8d8688db661737b2f18f58b7482d1bffc8a063f3",
-    "3729666182442ddf59e24e788cda948cd954ca36111f72f98513ec5d5eefe724",
-    "ac19afbf4ac2a81a288904dbbbd95867ca109b9132022dca4aec1bbf63b54b9c",
-    "9afd41fefa92abd6343c1ec8af9e2233fc702fb757e619f50b29a5dfd86d6675",
-    "000332289aa1b263cde765071eb9e428fb042edb01e628294ee3b26770c7a0a4",
-    "b48a53010dd27aa35dc0c4ad1c11414bbbf872635086319aa20aa22933401fc3",
-    "e016dbf733aba100a141ad90c21f247e81f56bcb32febfe4b269d9d2e0f312cc",
-    "8076e2f545e43f4e6cd8aaeb1e5c36837c58a6f45a32b600233c6e48405434eb",
     "6af1f9450984d2180c6e8e921631ee50764feb1cdf6123d8fce3d9ef1e6d19a4",
     "5f098e7fd85555d4c61f33fe587ec2666f254fc83dff222c0512e427d7a9f736",
     "dd3f9ba54719bb31dfb44bc2722d7f2f9c5e31bbff402f216ee799f9200f0c3e",
@@ -4000,27 +3980,29 @@
     "2301739c93b00801dd938a50542634f69fd7c6068d73a0f14b29c9f6132853c2",
     "7a57fac9e1a8520bd537e7852bd7a7c2971c4b2c74d7e5ae475b7d01570874b8",
     "06b9f9139fd73e9526867962c53c87b53fb7b0cc15e5aaf98f0010b1a3b7ccf5",
-    "0d8daee8ac3105fac2222e14f4d1af406060791076986be1256e01c61a76b38e"
+    "0d8daee8ac3105fac2222e14f4d1af406060791076986be1256e01c61a76b38e",
+    "131cd63a5d4ba33fe2f377a9b91c71c25eca0c4d27f55444d255ed408c7b913c",
+    "15d05cd0473dd106d1690bea897970ea748d1ad57c5ccaf52a8312d8d6220e2e",
+    "67f72009b24706a52e99b2db0293dc03b0784c0adbcf34f4ab00b4f4b196a75e",
+    "8c7ccdbc421a99c8024a20786648ff27112d1a9757aa5d21e4fa5f8f51160c8b",
+    "a2c3222b95f6a2e4b82d45ae5e5d2416ae478554663697f4f51b706c1df19f09",
+    "a2b2a6f3557c203ea5a3c760c62c4cb34aa7ec05876137073db7b52d73d8393b",
+    "f4840209f3cd735cc0234b2c9fde28f30b5a2a048ebe1c6381cb25a5dd8cff8c",
+    "dc49aea6582a10aab681274618bae18242a636414a48c89e241a11852f1210c6",
+    "d7fec70bd921244bc5828a89a5d167c0ee5e441c3c18b8b8f2d42b3dd206415a",
+    "d11eb9027ed9c62e7929b5cd0c1e053fbbfaaa7d3a44a958985dc6fa316f56d3",
+    "e3d5706497a2e0e7260f83c2d940ea8780c5aded855acadf9a8d19e80244cb04",
+    "3bfbb733013029b1557f3b4e8d39597456123880c699ea26f9a1ec103fc0812b",
+    "653edab6e898822f8510d0b1ec670a97854c2f37e1c6efe7e939cf4b29469e34",
+    "82c305bf276d000aefca78230d8b39472e28be61cd279c74b08e9918a24be587",
+    "2a97869becc616e3f50e89c7c9abdb9ebe6f9d6643a1a3d598aacfe930cfe969",
+    "1c6ee5d97e197fcca6ddf504cccec24b5c804011787e98733673795a4a7b8590",
+    "892568b8e54b60293509cfa7791311f7e1265da7f645aceb224fac54ead7610a",
+    "270d51ff2b178d3b97f453e692b0b69c4e5898e00ffccf1ed8811913531f6ccd",
+    "6babb1eea31c38937ca6ce59ad53f240a6d0d3045cfd37ee84db6b68edb1d5fc",
+    "068ed922806c51c27d48ca0abd5bd02614d19694e696d745bf5cdd3142bc35b0"
   ],
   "title_hashes": [
-    "83e8dbc1f970272b57a7bbfbf0b0c204b9ac2b17856097e2241e7e2142e626bc",
-    "67f074eb0a31d4547695d3e14e07c349c4c9c6b4685869d4aae70a3fe6c51d79",
-    "cdd954d7f50020070dee6cd1c27d712f21800b844dd0670c9cf540a86f0eccde",
-    "477e74c20ddf47aee41f7699c6046e6bd03fa130fe524635933631a0275d4874",
-    "3e0d9f45a57c82753354244548cfcff8abd6f3d941defbe41eeb8c183a93c0c3",
-    "89291240af3f936bc0a3789151f0dc3cd89bf74900ecc4caabce036b6e6c6b63",
-    "88901d6ca47196fab599923645edafeb2f028071781b30d0b2564e81ea535b67",
-    "1fca4722723e7104d517b31d31db7bb64e8554754c9914de3a2d90ae1838f27b",
-    "db18c2ccf16ce87855529b9539522d6a1319bab1630159b194c84110e53c48f4",
-    "c5fba457c18dfaf69b3a48da31e3adbd284a40f735f6670cf15d55aaeadc5f99",
-    "6569fff2586b294e95851a86a9e6098eec3ea49691a99ee7fbe76c34f5e4f41d",
-    "57f16f4982bbf4a2bffe1b24414f2aa198aa7bab295daaa659efeba937f65cbd",
-    "9e9ed7fd98d4ebad252a2c8741a56bf3ddf6d46eb095f9d43b32eebcff4732b0",
-    "13944f1f831d49bd4dbd22a1e1514fd1c0d91d48341f03d96d420e7fc2dcc206",
-    "3c4deba26ce697436784ea2256e1bdd060842defbbdab5f9a610f829c9af19db",
-    "8278acc6eef69745a0ef568510365ad49d6a0d9676d23da1ca87df4c7f66ece9",
-    "cba008db44740d7490828a6cfa1ef970cd5868feb8034cbcc0500877a0b8d023",
-    "1ea62ad97d205d1d2121f769540cda5ffe864ab7ca4c8d4bbaf9809ad25d4178",
     "2f060277b5732ea5e854a1707ace412b608c5004453d0966d0b52948fcc54921",
     "28d5ca41e6401d30df53d2fdbf2a556fe005e9bc8643c9906a4a8eaad02e3f8d",
     "908cb1b7f9e4525dcbc06b569f1bb44824626a14e9fe89c9c5466b64f99f12b9",
@@ -8002,51 +7984,27 @@
     "bb27adb3044ef89bc8529f4523de4dca1f5a739c4b0ecb3cb9f95c65edf621d3",
     "81028fba2518da4b4d650f533ee9e017bf5e60de5aa205cbfdd9c640ec401d78",
     "00bff3f87b27a0c29d6fe2e997f6d21c064ae30e92a648e5d3e63b04061128b5",
-    "d8715b50b8c97926118b1814320eb145cceda4b8862e4915a0a6b23c311f8a75"
+    "d8715b50b8c97926118b1814320eb145cceda4b8862e4915a0a6b23c311f8a75",
+    "bbd35c802eda48cb71947a7b310b797de44c11b42a8677148e14020c62e8a95c",
+    "964073ab60a10e90a5f6a2c8d4c29c0c45531fb7ea753cb19d73a800951e6933",
+    "890776b490d32f0d602daee61750b05245fac193c668d71541237e393ba52cd6",
+    "d186745850234cd443700cc94d4dedcc0bddb33394cd372a57535b67af3414c9",
+    "aace1f7ec0c9d95d53ff5d989f3673d8692954e8c69a95dfb7c4682fcf9c4024",
+    "9e701d1304540ef18286b292840b9677c17d2966ceb43ef323637e9ecc672855",
+    "f16843a33139949ef937ae7032b4a1f37bca2fb7dca13945ca6a2b87d465fff0",
+    "4332dbde62a60c79f4c7f42d00a808dfcf821ce8f2678a8202886e9478ca95a9",
+    "5ac355463bd48e76dbf39ffd851b2176cf2e4b6f9463d45d34a1d28927fe1ae4",
+    "b8c1b754a95ab1d6e6d0aad43145a70f9c72fa9f367237b2c5f41602fc196bd2",
+    "37a56d20007731170e17aed54d5d10a7754356eaf48d2070f9819cfe8d8b9465",
+    "c1e2a3a93d24ea311295cd38c0b55aa92b12d36072e4f104bb87a5892fddb393",
+    "e68d85ba9ef6d573109f47c5f074d5960ccfb41a548ff19ae921e461555ab8ef",
+    "9ae13d22f3e370ed10f739fe62d1f627157f88079d23d24f85e8fcc071e3586e",
+    "1e2460e1d7fc4b04e9560aab9eb4b8060abae8fadaf1a4373ba64a676a941374",
+    "2235c7bb4611db9be1bbbaf654895f631bc3201a9f0456ad273f7a1a33f603a9",
+    "96b47d75916e2a78f06e8c6457c67084259fc717a6383c12a273f55c42a45590",
+    "630ccf587ee65cd5aec932b337cb8ea8b0be91b667f3446466a2e06b8b6a4093"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seoul Economic Daily",
-      "title_en": "U.S. Effective Tariff Rate to Hit 13.9%, Costing Households $900 a Year",
-      "title_ko": "미국 실효 관세율 13.9% 전망, 가구당 연간 900달러 비용 부담 예상",
-      "url": "https://en.sedaily.com/market/2026/11/29/us-effective-tariff-rate-to-hit-139-percent-costing",
-      "ts": 1795905879
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "DRAM ETF Heads for a Fourth Straight Month of Outflows as Memory Risks Linger",
-      "title_ko": "DRAM ETF, 메모리 업황 우려 지속에 4개월 연속 자금 유출",
-      "url": "https://www.benzinga.com/news/26/11/63689402/dram-etf-heads-for-a-fourth-straight-month-of-outflows-as-memory-risks-linger",
-      "ts": 1795906184
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "반도체 '5년 계약'에 4.1% 성장 자신한 한은…긴축 셈법 달라진다",
-      "title_ko": "반도체 '5년 계약'에 4.1% 성장 자신한 한은…긴축 셈법 달라진다",
-      "url": "https://www.news1.kr/economy/trend/6368933",
-      "ts": 1795906518
-    },
-    {
-      "source": "한국경제",
-      "title_en": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-      "title_ko": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
-      "url": "https://www.hankyung.com/article/2026112964327",
-      "ts": 1795907548
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "\"사람 퇴근하면 로봇 출근\"…현대건설, AI로 건설현장 바꾼다",
-      "title_ko": "\"사람 퇴근하면 로봇 출근\"…현대건설, AI로 건설현장 바꾼다",
-      "url": "https://www.news1.kr/realestate/general/6368414",
-      "ts": 1795907550
-    },
-    {
-      "source": "서울경제",
-      "title_en": "트럼프 ‘301조 관세’ 강행…고물가·금리인상 공포 재점화",
-      "title_ko": "트럼프 ‘301조 관세’ 강행…고물가·금리인상 공포 재점화",
-      "url": "https://www.sedaily.com/article/20120181",
-      "ts": 1795907754
-    },
     {
       "source": "전자신문",
       "title_en": "대만, '탈원전 폐기' 국민투표 가결…반도체·AI 시대 원전 부활 청신호",
@@ -11504,6 +11462,48 @@
       "title_ko": "IBK투자증권 “현대그린푸드, 1500억 메디굿파트너스 인수 합리적”",
       "url": "https://www.mk.co.kr/news/stock/12221294",
       "ts": 1795995591
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "현대차그룹, 中에 뿌린 '수소 씨앗' 싹 …첫 해외거점 'HTWO 광저우'",
+      "title_ko": "현대차그룹, 中에 뿌린 '수소 씨앗' 싹 …첫 해외거점 'HTWO 광저우'",
+      "url": "https://www.news1.kr/industry/auto-industry/6369644",
+      "ts": 1795995619
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "'반도체·자동차 주춤'…10월 생산 1년 만에 최대 폭 감소(종합)",
+      "title_ko": "'반도체·자동차 주춤'…10월 생산 1년 만에 최대 폭 감소(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261129058852002",
+      "ts": 1795995685
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "\"글로벌 경쟁사 제쳤다\" 디알텍, 유방촬영장비 36대 수주",
+      "title_ko": "\"글로벌 경쟁사 제쳤다\" 디알텍, 유방촬영장비 36대 수주",
+      "url": "https://www.fnnews.com/news/202611300834030025",
+      "ts": 1795995687
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "中, AI 데이터센터 전력도 '수소'로…2030년 수소차 10만대 보급한다",
+      "title_ko": "中, AI 데이터센터 전력도 '수소'로…2030년 수소차 10만대 보급한다",
+      "url": "https://www.news1.kr/industry/auto-industry/6369707",
+      "ts": 1795995749
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "호반건설, 3712억 규모 안산 주공4단지 재건축 수주",
+      "title_ko": "호반건설, 3712억 규모 안산 주공4단지 재건축 수주",
+      "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/11/30/55FJWFQ4N5DZXCK7MJEBUG2LNM/",
+      "ts": 1795995751
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "삼성전자서비스, 12월 1일부터 전국 센터서 디지털 결제 권장",
+      "title_ko": "삼성전자서비스, 12월 1일부터 전국 센터서 디지털 결제 권장",
+      "url": "https://biz.chosun.com/it-science/ict/2026/11/30/J3QBITIERVFMJPTLP4CHBEUR3Q/",
+      "ts": 1795995753
     }
   ]
 }
