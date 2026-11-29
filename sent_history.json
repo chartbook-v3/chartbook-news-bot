@@ -1,8 +1,6 @@
 {
-  "updated_at": 1795992190,
+  "updated_at": 1795992354,
   "id_hashes": [
-    "85eb4153b2fc139005335e8b5d78cc7e9cea660d394bd4c7cba1844fcd0f1c3a",
-    "ea5e426d42541283ea5357bf4c4f7329b803e039847ce7f2881957ccee343aca",
     "4db5fd0979a71657b9c54e8b92b8e754d99a7401e1d67bf69da7321b0b93b20a",
     "ed2516229278637983ca5c9919217b9db352f00d432faa75744817b569d7a595",
     "f019a3c8bc3588e55127d44b067e1f97fd43aa1eaa9daa30ffa9fba0983f44a0",
@@ -4000,11 +3998,11 @@
     "a864ac620c9a7d862cefccb6429b381e1a787934cbf71ea08195f89192f9af79",
     "6667e57d9d0e4dc7a7eb9371d8fd8f26ead4308952e0f9099ddb4152fc31a52f",
     "436c48b939edf92dbbb5455473e6a59455ae8408a31b265bea52ae6a15128576",
-    "38d275888bfc4ca90821312b69937cee558757b35ab50c6b273147b6fd5d908f"
+    "38d275888bfc4ca90821312b69937cee558757b35ab50c6b273147b6fd5d908f",
+    "18452d2f08a817fe2d6b38b3e5500387c684eaccde36ce1a2b857e56177aa22c",
+    "1323504f8ce760efcc7e4a28e669ef4cab5e1287fff3a6fd56d2c6b67bacc026"
   ],
   "title_hashes": [
-    "24dba5a5e5884dc0fb73461eec370036d5458949d96c26058b25cf9085f6c033",
-    "53930baa5d8d1b2e4365c7663ab5250f3c957ba1e36c589133de62b9edc45139",
     "4283b3aa8e61b56d62b73e515bf99290c4c33803580323a3008218be2f477cdd",
     "9255d80b7a92cb5aae6a96a40c3ba41d3e7b20c6e0b75e96629ec5a4a05a8b9f",
     "69f34a772bbe0625342c52e9136f4bfe9c6a92994f40e9d43c796a9eadca866b",
@@ -8002,16 +8000,11 @@
     "0e844c6310b043cb377b780de144caecb081f29106f288b83638ec26f5a2a32e",
     "d0a116c321cfa85939c6e5886afe8577df10ee4e1d2011e01e61ccba788a8e07",
     "695e1223595c40cd70241f0d3d98d6aa6474604be888390e1a7dbfb0a4115a37",
-    "39740ab8fa6c95343a82369b7aa2338fefc0bb072a0c86883a6caeeb90d942c6"
+    "39740ab8fa6c95343a82369b7aa2338fefc0bb072a0c86883a6caeeb90d942c6",
+    "71433048b299dfe2524a1fa8734a218dff92ecfe58c500af9a3d4cbd86f07562",
+    "f802ff20556cb17093cb7028b85b2e87075b05488a1ceb5452aa71361dccbd4e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Micron Stock at Risk as GF Flags 2027 DRAM Price Cuts and a Death Cross Nears",
-      "title_ko": "마이크론, GF의 2027년 D램 가격 인하 예고 및 데스크로스 임박에 주가 하락 위험 고조",
-      "url": "https://www.benzinga.com/markets/equities/26/11/63689152/micron-stock-at-risk-as-gf-flags-2027-dram-price-cuts-and-a-death-cross-nears",
-      "ts": 1795895709
-    },
     {
       "source": "Benzinga",
       "title_en": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More",
@@ -11504,6 +11497,13 @@
       "title_ko": "iM증권 “아모텍, 광통신용 MLCC 성장에도 증자·업종 밸류에이션 하락 부담…목표가 ↓”",
       "url": "https://www.etoday.co.kr/news/view/2654399?trc=main_list_news",
       "ts": 1795991883
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: ELON MUSK SAYS HE HEARD A LEADING AI LAB CRACKED RSA-2048 ENCRYPTION, WHICH IS USED TO SECURE GLOBAL FINANCIAL SYSTEMS.",
+      "title_ko": "일론 머스크 \"주요 AI 연구소, 글로벌 금융 시스템 보안인 RSA-2048 암호화 해독 확인\"",
+      "url": "https://t.me/marketfeed/1086953",
+      "ts": 1795992353
     }
   ]
 }
