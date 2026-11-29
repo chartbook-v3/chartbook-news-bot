@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795992509,
+  "updated_at": 1795992660,
   "id_hashes": [
-    "f33c3f586d01bb4955ffb6137a26a2fd012c80802615622a01e8ffc8588b4ed9",
-    "ebe849dcc5a33d2f84918252a81b10b9a11f35ea541e0cc9417185c4578bf4b9",
-    "3aeebcb4728c904caf59cac5c23fe7713d3283224649cfaf6c2af03853ce2183",
     "65a60920fd589ab683be4513d62592b9c9b48e4c10608324316a03cec59e5cbb",
     "187190f20b907ea6b14e279310b2f8fc6e0e83cdbe7f330ae654ee990e933511",
     "96b18355215fdc7d76d073734af419a75633ffdeed1cb8b6c5bb4a5e7d522341",
@@ -4000,12 +3997,12 @@
     "08d991dabda268d3a84360de0b6cdfe0dd92cd1f061a1912d45373f3018144a3",
     "343dcf3b5a90669dfcf99b8305411bf976243accbd14c3c9b09a1ea1643bf5df",
     "b756d3ae27d45175badffada7128d4791c94f970a6df128ce157eb57d135b076",
-    "81464efe39cb4c3c0020f62e9d12bb3da981c7b6d41ddcb593ab7c7fe0e03875"
+    "81464efe39cb4c3c0020f62e9d12bb3da981c7b6d41ddcb593ab7c7fe0e03875",
+    "5bfeed45321094d48704af3aadde060467f4d34b9f6b8aaee15ef1c6fd60fe1e",
+    "f9590e32d6ce2f9c4b48377f0f0d6882454eccf17dc4f991c7c9a3d9e8758601",
+    "6c5a26abed76dd005539928d1f7b8d214d88927dbdac36f98212f3a7428753cd"
   ],
   "title_hashes": [
-    "63217c31b479d33a16dd548e062e8a62cfe2d0b2bb986a870d4b0ddf107be2ce",
-    "9a236b3ae99e352036984f0a07d54f080f4389f0412fe1701cd2ad0731db31bf",
-    "bf1a24b2f756e428a0b5b18bd300c63d16e5189d9283d6ca6e0e2cfe74ddcc87",
     "b9604eeae288f964ff3af680c5198aa4a8b9704372c4575bf526e2c231532e74",
     "57a36edb5eb7b6f76126a8711b7ffc1c1b7377560b23cc44a5fcd3279019a58d",
     "31e7f440e7e3b3ae3bd59ea46e1fe0eb115c6b9e3c55bfcc4a860606145e3d74",
@@ -8002,16 +7999,12 @@
     "41ca6512bb5b01b5953e3f291d4dbeec05d3ec71a4b456282e794cba33d01fdf",
     "dbfb9f7484c03d49fec26ec84b2605f957ee34655a2d9c20286c79050efab202",
     "c555698e6233bba9e33340d8f73c96d72a2b5c97285a66f59d3d6ddc19ce015c",
-    "7da25734ff58a57170a67f3b80c8c2eec6e3f24f733a49ab775caae49cdf3863"
+    "7da25734ff58a57170a67f3b80c8c2eec6e3f24f733a49ab775caae49cdf3863",
+    "4714716ebf83baeacd1082de781b1998eff82656d47f22369fd67884fadde743",
+    "38a924b502a945c6d7aaf7c2a2ba774bc8f3609dfb3658166745fc7a1aa9f7d0",
+    "d7610fb0d85fb507faf797395766262614fc1a6b04d9768cacc4d5a22e5222ad"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15%",
-      "title_ko": "레이밴 메타 AI 글래스 25% 할인, 퀘스트 3S 블랙프라이데이 15% 인하",
-      "url": "https://www.tomshardware.com/virtual-reality/ray-ban-meta-ai-glasses-drop-25-percent-black-friday-cuts-quest-3s-by-15-percent",
-      "ts": 1795896321
-    },
     {
       "source": "Benzinga",
       "title_en": "Benzinga Bulls and Bears: Nvidia, Dell, Micron",
@@ -11504,6 +11497,13 @@
       "title_ko": "미국 자율주행 기술, 도로 넘어 농장·건설현장으로 확대",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=49862",
       "ts": 1795992508
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
+      "title_ko": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447127",
+      "ts": 1795992659
     }
   ]
 }
