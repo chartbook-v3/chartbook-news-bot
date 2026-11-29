@@ -1,13 +1,6 @@
 {
-  "updated_at": 1795986949,
+  "updated_at": 1795987106,
   "id_hashes": [
-    "e7f7c893e2e7872eb8e3e114138efa229d5ecd791a46ff0f4c296c44c5f2efea",
-    "cc3b02c90b0c644180a1c7978ca5b956212ec24bd205716105c648fa999b73e2",
-    "fa0180c130f305ed6ff79756514c7c9f6fb799cf656c33a403ded11672af0aa1",
-    "8b9a644c40b6ed938225c79fd6520b260c863748356f1976bffd7abc6e0ffd68",
-    "599478e418df21fb76a49b609cdb285993aeb54dec5169d9090ed21bb8b275b8",
-    "fd44f6f8e414a4b0a94c10ce5e329cfb5147da9cf756e72a14462c0f6f3bb1e0",
-    "3c17cbd16e7980756a5a8217cecccd9a5c745dc227064530ef07130c7408dfc5",
     "50afb4a95164602e659c8826e800e62ec702345465968655acef494250855901",
     "8be6ca7a7b3d4534a5b006ea71b7637f5e83f73ba30e945a74e6f64b0f844b27",
     "c830e1be7fcd112255a04289abf4594f8d79f5185ade545c3af49bfe7cec4310",
@@ -4000,16 +3993,16 @@
     "770998b9508df3232c5a047942f8ac8406d499457e51cbd3787fddb44c809094",
     "a6087b960369ff248bc8c66d497b1acebf6c27c532620ab043acce50633fc914",
     "cec78a18927c5aa436299fddacce6b8f42e1e7a6c85ecb964e26bbbd89584000",
-    "9632df931a888b1f091b0766f52b432f88aa35ea2e5a75c6fdedac39c67077d0"
+    "9632df931a888b1f091b0766f52b432f88aa35ea2e5a75c6fdedac39c67077d0",
+    "a8dc100ce44407729623e28164ea5ecc02075a385a416c8ec154dbb1779b9048",
+    "94a5eb76c9d06c198e16d18349645c9fdd19f0bb471902fae445e7f8445f56b7",
+    "69a383fa379c9de9d12cbe783ece1907c918b4d523405acb761c945149bab160",
+    "03cd2b3c0095493a03639675608ad1cadd0a66842e702ab80e6a7b9ab473fc00",
+    "5d63b6c5950708195faa0d28906ce7715940aa94c7bce22e513a7cd64832425a",
+    "16d25636b7ce012b99bcf48405d0be47294ab5f13a957b987450437027005ea0",
+    "91790e58c8d94121829e4040af5c48d5915338170c131318cf1394fe096dde6c"
   ],
   "title_hashes": [
-    "b8d15296901abc886974c4c1c6a3a5202221aa877a50daaa448ee1d4a5663966",
-    "dfe5671981c8e5eb8720e9060469105b340ec7bcf74f05af9746ebe18162d993",
-    "0549ded987687c0b3502fb42d417e5f00fb5f8ccb135094dac3b4fe546c6c259",
-    "a91b13244d7b0a3160610737b3540aa731bc3a957df6fbc1be789bec3b373322",
-    "7e47afc50988caec1eb1e656e85f63a7e363184cb9bd1f2e5720c8bb7a1d5412",
-    "f918a0f1ec0ac5566f6c394e88894d397c9c6e13f608efb9a42395fee443ee3d",
-    "38b7045b57512952d68ad175082b6a52d694e8c7f84523b9dc31321d1956c711",
     "810ec07089c2ad4f21de963ae8e908083f034a5bc1f1b40d9a49af6a132343ac",
     "db819e0710e9174d7acc4d2130b1710db335ce2bfa38fa573d705f135f1cb131",
     "07886d2cf662c34fa29a50e03d19c4855977240d695fa67220d4d9f2121344d3",
@@ -8002,30 +7995,16 @@
     "247f1e07cef3041674ccaf63d1c90360fb92e99359ca5f858d819434255af5a4",
     "d7937b16d43d28fa185e94f404568080342566d6071a20ea09468743405e1c51",
     "7969847063e71db18f621839d474e380d0acc676f2f73a70859a28972d832d09",
-    "fb911724313fa2bafcb1e27a53bb14cfc88ac205619bfc8e00a1084b3187c4f4"
+    "fb911724313fa2bafcb1e27a53bb14cfc88ac205619bfc8e00a1084b3187c4f4",
+    "cf585e3c672c9dd43bd00a14cebdcd02720a79c13a5c375b6946680e20fe63a5",
+    "4a19ffad16536b9b75d41f0130a5abf6db5409f5bbc478083d367e77bd747348",
+    "0198f2422bc9e750fd5335dcea2c492fba057c2d7aad4426abe3d939525bd154",
+    "de72330696279c43f39fdf059359ebcf1cb5d1af203e58137ff8a5c1448cf577",
+    "b8110aa628a13385a8adbb4b22eb06bc6b24ac36333af380bd3a689d6a0b5f8e",
+    "97fdb27b53a3ac6558e4713abc71b7fe2c81b0df1edb3a5d430b38236ae67611",
+    "f7352d8ff7178ac76b34d0905cad2868a6b7304445b6b58cf54bc1afde2648d1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Telegram issues security warning to iPhone users running older iOS versions",
-      "title_ko": "텔레그램, 구형 iOS 사용 아이폰 이용자 대상 보안 경고 발령",
-      "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/",
-      "ts": 1795877111
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Nigeria Central Bank Plans 2027 Launch of Repo and Swap Markets",
-      "title_ko": "나이지리아 중앙은행, 2027년 레포(Repo) 및 스왑 시장 출범 계획",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-      "ts": 1795877608
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "COALITION: A MISSILE LAUNCHED BY THE TERRORIST HOUTHI MILITIA TOWARD SAUDI ARABIA WAS INTERCEPTED, AND DEBRIS FELL WITHOUT CAUSING ANY INJURIES.",
-      "title_ko": "연합군 \"후티 반군이 사우디 향해 발사한 미사일 요격, 인명 피해 없음\"",
-      "url": "https://t.me/marketfeed/1086657",
-      "ts": 1795877670
-    },
     {
       "source": "MarketFeed",
       "title_en": "COALITION: ANY ATTEMPT TO TARGET CIVILIANS AND CIVILIAN OBJECTS WILL BE MET WITH A RESPONSE.",
@@ -11504,6 +11483,27 @@
       "title_ko": "수출 1조 달러 시대, 통상의 길 찾는다…'무역협회 국제 콘퍼런스 개최'",
       "url": "https://www.news1.kr/economy/idustry-trade/6369617",
       "ts": 1795986796
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+      "title_ko": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+      "url": "https://www.yna.co.kr/view/AKR20261129026800002",
+      "ts": 1795987034
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "美 에너지 퓨얼스, 희토류 가공 대신 ‘우라늄 100만 파운드’ 증산 돌입",
+      "title_ko": "美 에너지 퓨얼스, 희토류 가공 대신 ‘우라늄 100만 파운드’ 증산 돌입",
+      "url": "https://www.g-enews.com/view.php?ud=2026112920401196860c8c1c064d_1&ssk=2017011301560109486_1",
+      "ts": 1795987101
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Microchip Announces Intention to Separate Its Data Center Solutions Business Unit (DCS) into a Standalone Business, and Raises Revenue Guidance for December 2026 Quarter",
+      "title_ko": "마이크로칩, 데이터센터 솔루션(DCS) 사업부 분사 추진 및 2026년 12월 분기 매출 가이던스 상향",
+      "url": "https://www.streetinsider.com/Globe+Newswire/Microchip+Announces+Intention+to+Separate+Its+Data+Center+Solutions+Business+Unit+%28DCS%29+into+a+Standalone+Business%2C+and+Raises+Revenue+Guidance+for+December+2026+Quarter/27409725.html",
+      "ts": 1795987105
     }
   ]
 }
