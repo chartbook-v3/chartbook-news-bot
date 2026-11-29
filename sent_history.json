@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795985711,
+  "updated_at": 1795985861,
   "id_hashes": [
-    "0a9d28396aea488dc57f593b5e92aa59d4abe4009484a512953102c1f7ecffcd",
-    "163262dcfb6096949d9ea60171981cae1ec30d4aea8a7c0f812600936c39b53f",
-    "93695fa271c90a226e9515a81bf6da18c618a628b5d2eff27ee3e2743e6fc2f3",
-    "11a91ce2f847036cce9e0ca40cb0600a1eafb97e919589f6809a1f429f2dc221",
     "23e7ee6e6f7996a62bf2e2de9be546f375f965f3aba6259e1bb3090684c0f3df",
     "62b339b37ce9086a02eb8a3961c5001e58624cb992c43dfd0a29d44f67823bd3",
     "6100864cd6dfda5e4b5ea16fcd8494b57735d5fd4cd7a432420ca8247187ae57",
@@ -4000,13 +3996,13 @@
     "ae34fae582f6e189312c77aae6824b90a2e8c3ea8de4ee0e3ca6f3514041e1d1",
     "2d92845eee23e486be78d5d01a2fbccca74b028223547251219df1baf481080e",
     "1f486848a6cfcaddebaa3b5080588a7cbc3bfba8089b7ec94dd1a14278b0fb8f",
-    "49faf60d355309dfcd2ab49abc58a6d4d6b92a8df3c76b291d9efdb0d2e574b1"
+    "49faf60d355309dfcd2ab49abc58a6d4d6b92a8df3c76b291d9efdb0d2e574b1",
+    "879c6e76badef5e36b455b285cb33b76476aaf312099ee7c985f76104cca48c3",
+    "e71b29a4647b336095de6a5dfb187cf4e950090af585032e4350a4e2185624f7",
+    "8851aba2af9b7b3ebe9b0039ffd1fe4cc6c10085ce6f7874039edf366685c102",
+    "964598755a119118dad554ea7641c1da5713a9e94158d6e14fe36c926a43efe2"
   ],
   "title_hashes": [
-    "5696686e58357aa7f8c3f05d7339e73851fa81b2a14cf2119097dd51bf589371",
-    "6afed09588379b19eb81faace0478a6462836abe6a285a23a068f23b45688e5e",
-    "cb8bfff89623cdf413499548e507d2c8685e6dd48ab4515488b27d67b432ea1a",
-    "1427370d2026a40b14dc16ac294206cdb6df07e4154dc554b7c2bc67bea76a8a",
     "6578b93d70ecdd2275187b999373bc6c4ee800a6750ff3e5edefde5c98675293",
     "0ff8a1f821832ae9900ffe94f4edca6b1f1639676510e676da8cd1b77e0e6719",
     "ac0600c21dee06943c046c8b79ba3e997e4ef174453a91a83a77306f094ab05c",
@@ -8002,16 +7998,13 @@
     "a30a7221bdecec654efd10e865d9e7908a4bf8a7f2c8643707fba8ebe8790ff8",
     "b412114ea935eb3315f612819784682b854a52701b279c4ff9df3fc88e38d6fb",
     "1483d6dd2a5fe22327c952d90ea620ce54cc9711b62569f32d1796b2adbf761f",
-    "0faa60760ee712b64981244066ee2b864336d36e0afd61640936f28a880bbb9f"
+    "0faa60760ee712b64981244066ee2b864336d36e0afd61640936f28a880bbb9f",
+    "47017bb8b71db57e6e24ea08d52f4cc5f8a7f47baeb73f5ab9c90ed093033c07",
+    "2167162b9c177ee3a416ddd141ee1a9752c113edcd0be94799dc1d9553baf472",
+    "f095d2305fc323bce06f90079cdabea67fc6ae405d61ae32982612d14fe6dd19",
+    "db178fca80d6873f2c5d4a0c86a9dc3530c283d3c85358cd1957a9db39ea1c86"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Save $400 on this RTX 5070 Ti gaming laptop — MSI Vector 16 HX AI with Intel Core Ultra 7 and 16GB DDR5 RAM drops to $1,599",
-      "title_ko": "MSI 벡터 16 HX AI(코어 울트라 7·16GB RAM) 400달러 할인된 1,599달러에 판매 중",
-      "url": "https://www.tomshardware.com/pc-components/save-usd400-on-this-rtx-5070-ti-gaming-laptop-msi-vector-16-hx-ai-with-intel-core-ultra-7-and-16gb-ddr5-ram-drops-to-usd1-599",
-      "ts": 1795873436
-    },
     {
       "source": "한국경제",
       "title_en": "개미 10명 중 7명 손실 봤는데…고개 드는 '코스피 바닥론'",
@@ -11504,6 +11497,13 @@
       "title_ko": "트럼프 연계 WLFI 토큰 폭락세 지속, 1달러 페그 복구 난항",
       "url": "https://www.benzinga.com/crypto/26/11/63690458/trump-linked-wlfi-token-crash-continues-usd1-fights-to-restore-its-dollar-peg",
       "ts": 1795985564
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Marvell Technology Earnings Preview: Lumentum Bid Puts Options Market on Alert for a Big Swing",
+      "title_ko": "Marvell Technology 수익 미리 보기: Lumentum Bid로 인해 옵션 시장에 큰 변화가 일어날 가능성이 있음",
+      "url": "https://www.benzinga.com/markets/equities/26/11/63690470/marvell-technology-earnings-preview-lumentum-bid-puts-options-market-on-alert-for-a-big-swing",
+      "ts": 1795985738
     }
   ]
 }
