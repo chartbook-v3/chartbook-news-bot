@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795975410,
+  "updated_at": 1795975567,
   "id_hashes": [
-    "fbb371fb76f051973ebe4b107c63470c6e2bc13f6c2c92780ff4a54b996db716",
-    "deeec2d8fa7231eaf297011e1c9fff3e075ac4e61c7cd72853bafcde455fc537",
-    "f8ad60794c4215b0f441bf6bc76ed3f5b4892d825ffaa773353eba1fa8238c7d",
-    "b641289614d355bac58e07938f0b6f63b795b4d4f5a8172262e4d355568e76a7",
-    "cca6f8833e74c431d37b9ba835bd6f8aca4cc4aef7bb77489ba96aae94641bd4",
     "9b08251cbb7e3db01213751376c50d76d96d9e47e6163c8cd54891f80430b242",
     "93938de59b8490ed44dc0e23fcec862296b2bdf832c0197b6fba93143a905eb3",
     "871864268148ba125b440022a0ab548e8c20d37f58c3d2f4629dc1ef8875c5bb",
@@ -4000,12 +3995,14 @@
     "08dfade7c99b03d960744634f3eaade852630654be804dd2ae68e2f316db5c9e",
     "a2ddb6d10fff3023be9ffa0e9f35f7e6dfdd71a0af5aabc8bc83e1e893c76054",
     "a473c8eb97773c220c18cade4a68531860efe6209e7d9273cecd5669c9401038",
-    "4e3ece78183f94f722bbc24626a7428e31acc167116b8bf29e94d734be155c92"
+    "4e3ece78183f94f722bbc24626a7428e31acc167116b8bf29e94d734be155c92",
+    "a57ec04319890ea4fce5cfb5608e692bfb32d6897e8377259e6753315e0694c1",
+    "bf5f544504e27df206d6d8ac481ed9570543a63869336ac1cc70ce0e65c7cdc5",
+    "22a310228c2346d060c969e2a1fdca5b0e4f32e4efe24a62b2595cafed77d761",
+    "8e9dc080c01b436a7285507dcfd25bd4d767a42eecce545d48cffbb81f765dbf",
+    "27cac3d917e2b4ae9739ea2fa4e3cc28e40302ea46a29fa8352520ff3bd16d72"
   ],
   "title_hashes": [
-    "8680898cd744c65b8bf3c8db2225538c15cdcf0367bf0448a396ee6b4a6c1f75",
-    "961eb0070a47264894da8f34d1d1eadcfd90273c8024f1df137edc8050b46748",
-    "1a2d81d85654ff8ee988e9857add288ea921d2e6d61bb77232dd459df26388c3",
     "b8747ae59f3d417b1dab82119d28b7956e87a345447a36ececda87dfedb82edf",
     "618b299360e9e7659c35bbb374c4159c8d56f6513072f8d3d3639496de0e511d",
     "812ef39ffd39dd14329c36c147a53f78df3a8ca2e81e09fd6410c99c2d482857",
@@ -8002,16 +7999,12 @@
     "d8f69a63804a9cc7bff0479ad20684cd7b78fed39509640a57e6f87fccab19e5",
     "76312e672d73053e1c2234d17c643f0e83f911416d022c74da03cc05323529da",
     "0446a78bd9d6ce249fc93ec03f375bdacce2b46caa202ffd16196b74350b3e29",
-    "a0c355baf8833e730f57bcd671a4007e76da8bf18bf7bc21e714a4cc230a1004"
+    "a0c355baf8833e730f57bcd671a4007e76da8bf18bf7bc21e714a4cc230a1004",
+    "503a6273a864cc719a1475a8f25436c85c3f9bb8413340bf6ddccbbf9ba1a795",
+    "a130945b522b12966d5978af74054045ff6aadee506077dd2b3a47610f623a6a",
+    "2df0ee9f3ac4caf4096a59d0b3eaacb09835305974cff7c45b0f3108bbafff2e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "挪威主权财富基金将再次投票反对马斯克万亿美元薪酬方案",
-      "title_ko": "노르웨이 국부펀드, 머스크 560억 달러 보상안에 다시 반대 표 던질 예정",
-      "url": "https://wallstreetcn.com/livenews/3207350",
-      "ts": 1795861436
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "太空数据中心在轨技术试验平台上线",
@@ -11504,6 +11497,13 @@
       "title_ko": "황의 Nvidia 컴백 투어는 그를 적대적인 의회로 데려갑니다",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
       "ts": 1795975349
+    },
+    {
+      "source": "The Information",
+      "title_en": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
+      "title_ko": "Mercor, AI 훈련 데이터 수요 증가에 따라 아시아 확장 계획",
+      "url": "https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows",
+      "ts": 1795975566
     }
   ]
 }
