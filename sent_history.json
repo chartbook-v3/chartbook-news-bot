@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795971203,
+  "updated_at": 1795971351,
   "id_hashes": [
-    "4efb5f831827ea556bdc1976ae9385b23bd9a6b9ea6ae4116789431ab5c1cab3",
-    "77192d1934cd3d3c933b2f59fa458695742955ba3ae89a5e43605ba01d632da7",
-    "c45387f90b248658f6cf22bf10ebb8088268b2884cb1cee5e9e78d3d14dd0bab",
     "87de2c95ba5d0a7be358c51e69de3b8538fa9ab3825cb873c6348414dc941854",
     "bdf56388de48b95a9f3c8be1935375c6b89869e2f6fee75014c1987181ce7386",
     "52292999cd3ea7a4a85d039d3b796c2b421e656f1dbd3b58ba01f4700d064342",
@@ -4000,12 +3997,12 @@
     "7dc68914acea0ba8e0f37dbf7f0a4b6f824425f7212ee3e6c54ef987b43e5131",
     "b0658cd44e4096c42747a3f24028757af605f0c73a8b344b7df183845cda957e",
     "7bdda044f4e48c0421241675af74a6e85476c3737e0e80d62886f327702e25ae",
-    "bc485c50ee50e2d4218d0b7c4c15a673625dd5dba4f4cc837ce99c21df706576"
+    "bc485c50ee50e2d4218d0b7c4c15a673625dd5dba4f4cc837ce99c21df706576",
+    "4473a9fdb201ac04e35a4aee762d236ddd80806f81bb4a3342e125abb0c24b15",
+    "215ea9a0894151ce5330b1467d8cc498fa7f84d6b7e8871911e7c67bf5c14d86",
+    "a69fc5d3211afacfa15ea6c8bf04a2931bb898dee9ee48a18f265e6d88a843cd"
   ],
   "title_hashes": [
-    "db506861fadf960822f94eb7ab8e5507656663f0dc6212b407b1ef810e9653fa",
-    "697c2eb9ff0c941850573498d8667ce8aff2c0a243a85c1abcbe5715843a0e04",
-    "dcab2531bf7e4e132b5a09a3c17fdd1040cd9cdc94c1452a6b6d5cedf059447d",
     "7a9142a0ef0878051bb9f71f8f21f4fb9f6ab17e63d6d8fd2686b1d9af3ef6bc",
     "2c0b7f3ea8eb01615270193c97e553924ff555fb708d276d5c95913c4f374b3a",
     "2fa617a0919349d309b080c42a0e3d7f48b4fa11f02c73beeaa8c660f3a0bb85",
@@ -8002,16 +7999,12 @@
     "a988b4001ce7e099b1e0aefd811b59606bcc91a2add9069f4f8bfc98e2573ba9",
     "492deff41286ffff226bd038e7c8218c2bd2127b193ddf5082cabd3691c0785c",
     "99377f72ad07a467c4ad6f9bc742cae43651ab2be0351a27a70e907a687365c6",
-    "bb1db82818c7c22ce6e794b2c78f6670934c5c364ef5fd06f1a7bc28afb09a7f"
+    "bb1db82818c7c22ce6e794b2c78f6670934c5c364ef5fd06f1a7bc28afb09a7f",
+    "e28e921621a56a189fda2891344f47ee096c2730c91345c2c63e109977223dda",
+    "0347883fb8d871f830e20a661788901a5c44f122c676a0de20a76be3c93c1a29",
+    "519337f70885d13ef4e5a45191af9d281f3672b7e0b5c33049ae565fe7709090"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "WWE 스타 브론슨 리드, 경기 후 합병증으로 사망…38세 요절",
-      "title_ko": "WWE 스타 브론슨 리드, 경기 후 합병증으로 사망…38세 요절",
-      "url": "https://www.news1.kr/world/usa-canada/6369179",
-      "ts": 1795853827
-    },
     {
       "source": "Wccftech",
       "title_en": "AI Bloatware Arrives On Windows 11; Lenovo Is Shipping Select Business Laptops With ChatGPT Pre-Installed, With Businesses Getting A $100 Incentive",
@@ -11504,6 +11497,13 @@
       "title_ko": "아마존·구글·넷플릭스·페이팔 등 계정 정보 20억 건 유출…2단계 인증도 무력화 가능성",
       "url": "https://wccftech.com/massive-password-leak-exposes-nearly-2-billion-login-records-including-amazon-google-netflix-and-paypal-credentials-even-2fa-may-not-be-enough/",
       "ts": 1795970138
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 MIT, 자체 센서·컴퓨터 탑재한 초소형 비행 로봇 개발",
+      "title_ko": "美 MIT, 자체 센서·컴퓨터 탑재한 초소형 비행 로봇 개발",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49830",
+      "ts": 1795971222
     }
   ]
 }
