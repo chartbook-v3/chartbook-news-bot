@@ -1,11 +1,6 @@
 {
-  "updated_at": 1795946531,
+  "updated_at": 1795946682,
   "id_hashes": [
-    "0c52f92200f322904b7e0b873a7a5b57022e019549248a735cc21c9e15cd1d46",
-    "9142f31ce39836177a732b2122fe3101856f2ad91214b71ee025b8acc64e44a3",
-    "d8dbe688a03d71951e271002d1ce0e0107b6179a94e87abd167e4a0338c656c4",
-    "21ef0758a2505fd9e77782c4e5e078f4b95bf9294c67734aa7baf4b3d6e561a8",
-    "4da72a32838854f3276ced0e8cbe837faefbd67b5d32be744c6a5b05a216e428",
     "8f6d41114eafae8c2c2d45041d6659eb25be8dff2c14f2a287dcbd0c810227e2",
     "3e8acc040c84da935e05298e1b6a1c102222e940348cece6c45809ca4b8aa5d1",
     "c296a101651b7af4901c0e7b291122ea9bc3c12062bdd569365ee654a1a824e1",
@@ -4000,13 +3995,14 @@
     "610ce36e9b14b95e8f8208ae1de7ba9b5f457d4747b628201f88a6ffa0da0761",
     "481b400aa224ddccb057e69a650d0d3f7ee6d018b84d3f67c2e6e26f721ed936",
     "974b558a3dd425bc9e14c8a785a1cdfc8923bcabfd136fc9f078c1dad979b06b",
-    "c5e2e76d8cd0d816ff2e7376c3af02577c9f5219f60f06258af98706f186d58f"
+    "c5e2e76d8cd0d816ff2e7376c3af02577c9f5219f60f06258af98706f186d58f",
+    "c191fc580d192b2aa2a8352f7df6a5fd9c611012091d43bbd9ecf59ac1674b61",
+    "7406b19f17125d75748a9a560e38dec9a66a41910109de5f83648dcf5c2f508b",
+    "ee1eca9ac47ce73d8eadcd9a4c2c0bc89cdd10ee3e34ff94b9fb6fa3555b9b30",
+    "89d1aac1f096bb4101e55f5b73bac8df0966a0c8a540e04642d79262dcd4748f",
+    "b833af5d75e0c8488ff2a23f158626e57bf981b7315795b20be8d5c5ac6c285f"
   ],
   "title_hashes": [
-    "6d6988d0ff5bf0021ad15c6ed3eb20eac553589ab5b84ed56331aeedf745c148",
-    "8de8e7adc8084260cae447ebc2d01fbc9104f37a2978f96eeaf519c4e67ba9aa",
-    "88a69904a05d51f292ce730833eea318c4cfb4d49ecf6da042587502e5c722b7",
-    "7fe294be5cad04e2c12b1974ef4240fff8818ebad7504fc66c44bf7ef2a9b0db",
     "9aa2d07652630dca9bdac4744b94bdc534d61268240468e8b71da983dad5fe4a",
     "28a4b199c70b6ce9da25eb0cc0d6ca40f9f2545540ccac62bdf8d843003fdd8a",
     "0b8ab9ec985c512a7411642f42c1be863fb0292397582d58541ee90028661ff8",
@@ -8002,16 +7998,13 @@
     "55b588194180d0e4db17fccaa2b418fe0a45896e4562e5f229ca2ca620e5aadf",
     "3cdbde763f41fb89590fef38b3f767c7f74e104ac230139834a650fedea79853",
     "cc7414e4b1c67e258c040584e050ffa5dc773ffac3f3c04e1be7e20f15ea02a4",
-    "a4764ee6d4fbb08f180ab88e39de97f7a2119c95288a8f63d8f0b1129c3c0dfd"
+    "a4764ee6d4fbb08f180ab88e39de97f7a2119c95288a8f63d8f0b1129c3c0dfd",
+    "789d3c177da7b7b06157c91929b4a4955da943646beab81d34bab6dd5929d8a5",
+    "eafba95663204ebae74827b68bf971503dd034ddabf9d86e6dcaa50e9ce0d204",
+    "ed354d8acbedcd6bfa5bfdb1ab21a7c2f3a8b744445bacd5885b13914dc94c0b",
+    "7e9e5eabdbe8de9c93dd806b80f54dc9a93200856314ba929d2dd22717f7471f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "加拿大首份林业战略将美国关税列为关键挑战",
-      "title_ko": "캐나다 첫 임업 전략, 미국 관세를 핵심 도전 과제로 지목",
-      "url": "https://wallstreetcn.com/livenews/3207309",
-      "ts": 1795833688
-    },
     {
       "source": "MarketFeed",
       "title_en": "S&P WARNS THAT RELIANCE ON RUSSIAN ENERGY REMAINS A LONG-TERM VULNERABILITY FOR HUNGARY",
@@ -11504,6 +11497,13 @@
       "title_ko": "후티 매체 \"예멘 호데이다주 라스 이사 항구, 공습 피격\"",
       "url": "https://t.me/marketfeed/1086824",
       "ts": 1795945937
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Iran Conflict, Congressional Stock Trading Ban and Trump's OPEC Moves: Top Political Stories of the Week",
+      "title_ko": "이란 분쟁·의원 주식거래 금지·트럼프의 OPEC 행보 등 이번 주 주요 정치 이슈 정리",
+      "url": "https://www.benzinga.com/news/politics/26/11/63689861/weekly-political-recap-iran-war-congress-trump-oil-politics",
+      "ts": 1795946681
     }
   ]
 }
