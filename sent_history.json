@@ -1,9 +1,6 @@
 {
-  "updated_at": 1795913469,
+  "updated_at": 1795913620,
   "id_hashes": [
-    "d270c640b00936efe4b8bcfe7304bbcdcf5041df47026c07a319ccfa50705dec",
-    "8990f0b52e224ada22033022d04fde2e0fa45e35f90757b865da5c29426a44dd",
-    "36f6f2c35a88cfb99b7c444a03ee3efb1bb3893ee120defda291dc54ec413c52",
     "fd58cd1988b450d58edc1f80275854e0988c2544e9a6ac3efaf60feb32b01c59",
     "e784e3acd035b61cd2ba7c95d2b106e5f3fe275e64a57626ac75621ed3b79676",
     "20ffd68a4bcc14750a2516cd2fc58c5fcaee3be3fd94bb42023964ba15d22825",
@@ -4000,12 +3997,12 @@
     "2ea2ec58c75c7489a960ac2a50fb5f9290e7008811bb22fed16d1387fd9ba49b",
     "a24d77f0b443a3a9d33afe405c05ce00df104b8a0877b807f6bf7fceaef93b64",
     "dfa947a09d5c7321cf7c113383af1ad1be21885a224a7307023453dd469e46f1",
-    "c6024ef5506197a5aa196eedf9c773df0ff83d596b0c3b1a2b3457ce798f88e1"
+    "c6024ef5506197a5aa196eedf9c773df0ff83d596b0c3b1a2b3457ce798f88e1",
+    "9e68c642244254844f0594a4fda97ecf5722c6c6aaf553d1ca1aba1bc96666ba",
+    "6bddced1f96a951361586d0b8c64db4ec1715a6bb45a2ff33003e574071e8d47",
+    "13349458f7478b4779b4f707580367befbae6a534d0c52d21965ca12c365b6bd"
   ],
   "title_hashes": [
-    "719c15be5b34e5a75bb91a6b0d417d2042da2b68d76f016be66cd505f2bc9a46",
-    "f9218501604b339546f73460f2bf06927b2ae0a63cd4197982980258dadd3a29",
-    "dec1c0a0ac875c1bbdefdb5c7998821f474c0a36e44128ac896f053d9977f9a4",
     "194258a29225fd5330f5c2fd606ff3b487d7fcbecf314b12d7d709078c8fc7fd",
     "f643e655a9bce5d897b284a5f5ca4baa41642e9040f021242a11deecee980346",
     "e877a780bca11e2e988f352269894d4b76df9848d5111e0443ce79f9644b4c51",
@@ -8002,16 +7999,12 @@
     "8b0233a4983f7e7dee19fdee7e813baa2e6c4d010d3d98f95075d7322633b020",
     "a8862efd71f8e61faa388fa25ca48be71831cc4b0b7e9ab8d015ced2dbbcf078",
     "7d60a5ce51c99c8b7fa210e85e869f602a9b9251feee49a9e75684bedd30c81a",
-    "708cb4b2322c70f1c175f92f35a05caf2545d0fb78973154dce2db3cfe3235cb"
+    "708cb4b2322c70f1c175f92f35a05caf2545d0fb78973154dce2db3cfe3235cb",
+    "22e75dd81cc59994b423338ce8f5f550f8fbe75e5137a28f35edcac4f2793055",
+    "f5c6303a611064f1204dedf99434a25633fecf844ebcff664db59238680ef77a",
+    "68089238daaa0e489a9bd39955eecf903c79a9855e19b265e5c00161619fe903"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Analysis: optical makers face 2027 CPO test as FAU and EBO mass production looms",
-      "title_ko": "분석: 광학 제조업체는 FAU 및 EBO 대량 생산이 임박함에 따라 2027 CPO 테스트에 직면",
-      "url": "https://www.digitimes.com/news/a20261126PD221/cpo-largan-precision-gseo-production-2027.html",
-      "ts": 1795764254
-    },
     {
       "source": "CNBC",
       "title_en": "SpaceX shares jump on alternative trading platform after Musk says he will expand on Trump Account share donations",
@@ -11504,6 +11497,13 @@
       "title_ko": "삼성, CES 2027서 휴머노이드 첫선…'일하는 로봇 손'사업화 시동",
       "url": "https://www.etnews.com/20261129000031",
       "ts": 1795913321
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "삼성, CES서 첫 휴머노이드 공개…사람처럼 정교한 손 가졌다",
+      "title_ko": "삼성, CES서 첫 휴머노이드 공개…사람처럼 정교한 손 가졌다",
+      "url": "https://www.yna.co.kr/view/AKR20261129018800003",
+      "ts": 1795913619
     }
   ]
 }
