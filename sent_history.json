@@ -1,12 +1,6 @@
 {
-  "updated_at": 1795953804,
+  "updated_at": 1795953953,
   "id_hashes": [
-    "703b327a14978228d5e7ef961cc0a5332e261e9ddef3c438c63798919e6769a0",
-    "b21256c3b29ede7174341b9afaaf85699fa360e94a65c889e32eef334e3acefe",
-    "df36bd1bbec78f8fec3a87ab8c1cdb98a23a2d5128b378af3035e01294c42524",
-    "096ae0f83ed5da8f34a09ce82a8e3aa8367e5f341eeaebf7a4785dc28d3fbd66",
-    "293f6467dfc3d57f1f661089a9f144fb3d389f8e92f79d4057a3af4f131580aa",
-    "8963fbed87634d1974b688224bccfe52bc66ad3d6d1db0f84f1c5c9523525019",
     "07c4692f9001a8cc5b5d8e697369a796e54050946835f8f8d203d9f8b7f6dcaa",
     "095e32ca82fb9450e29447eaf639160d2fef07beb8f93120926455cfb4e15901",
     "2a005d109307e4bb9c74179ea25b54eae7b7b9dc19e48eb8e31381c6772a695e",
@@ -4000,14 +3994,15 @@
     "9aa85cac0c0b460b8a2065fedef52eab2d4a897b6e8095938cb579c67c2027be",
     "9d56e28f1cf1fd4209a13c94110738c9aff8fb8ada9baaa7ce0388c4b5b99563",
     "26e98742e37e3876e71cf74e01b8c207be550163589ffe0995f25fd662cfe0d5",
-    "abd9ade693c2370cdba0cc7f67b7673cc080c4bef4b448c1dab51a5efa141745"
+    "abd9ade693c2370cdba0cc7f67b7673cc080c4bef4b448c1dab51a5efa141745",
+    "86117276206b0c18541cb523f409dbd7be9faaf05550e3fd9570b146d13051dc",
+    "67d7d96edef3969da5accfb741b695ce4450730895aa12fb5b5178422e031508",
+    "7a41e402ab9023db8033e1f501b66028f84b6d2d3d878abad7d3b7b25b79082f",
+    "1f09bbb5136950f683ee48a445b97ba648c63249bae7b96bb7f7e07f30f752a1",
+    "b5a508b0a3e09f4c4f02e0cb9fa39ad5378ff3c4db0a7430660c0eefcb501c2f",
+    "b66840d7a8205a36179b7f191c5a196dcbf7522823d8757f05cbdefcfa2c9055"
   ],
   "title_hashes": [
-    "3145637d704104bc88b3e3ae446e1b7341d2500351436ab0ed87be917a30137e",
-    "9a1ee161e2b3072fd766b8975f67b6fe933868f8137183343cba61dbd081f6c9",
-    "9f5b61bf654939655ca7fd2fb89ef33a0258b9231adea86083f911d4eccdfb86",
-    "109515b4622459247d7ca4b49fae156ecad61c6fc19bf338a349b2ac7f8bf976",
-    "f7044b63fca5b84e731c7f14c990a060e146a19067e760b7aec8b8609b7e9b43",
     "8f9af893971259bb5a2b99d015974517eb1ff8f9e73874a67828c5fc4a93fcfd",
     "c959914fccf56e99786e08222798ed070406412476fd65ebc93da12226ac7e51",
     "a6833489c04dc800bcc98f0f32ef40e2d0ad65a600fd6f8190f053059043d52f",
@@ -8002,16 +7997,14 @@
     "4d19aedfe105f99aceaf23293b63d5943bdff6cd1e80eb42685c802f3fe66bda",
     "e65ec8b7526116863f06e34109845372c21929bd96af72164db6a1cb63773a6a",
     "e8392a883db1bf515195c67d89cf431b278b262d49204d540452dd389ffeaa88",
-    "2a5b5a902b563c49c29eeebd1b27d10185b83339707a5e6edd1743cafad22d6d"
+    "2a5b5a902b563c49c29eeebd1b27d10185b83339707a5e6edd1743cafad22d6d",
+    "803d77345b41b58010f37a1fd4a5d9503ce6b179e2dc04fe5e7f6c9d7e8b866c",
+    "3b50aa04c879331f1908c51e5a10b4f04458bb431cd890e272c4dc7312d4898a",
+    "e2b6fe6c18561e20464bc055540c9fdbd62796c3e0daa19eb9c96306caf83d98",
+    "bd18548d19006fc42c030ac9992ed8de59f7ac88d91069d50cba4bab5a3ecc67",
+    "baa62a2f2a94422256922c446a5bfb6aa2e121c8cb38f29402b9a06d3788b3d8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SHIP DISABLED AFTER LOSING PROPULSION, CIVILIAN CREW REPORTED SAFE – US MILITARY",
-      "title_ko": "미군 \"선박 추진력 상실로 운항 불능, 민간 선원 전원 안전 확인\"",
-      "url": "https://t.me/marketfeed/1086557",
-      "ts": 1795839037
-    },
     {
       "source": "MarketFeed",
       "title_en": "MILITARY AIRCRAFT STRIKE STERN OF PALAU-FLAGGED M/V PACIFIC ARCHER WITH PRECISION MUNITIONS – US MILITARY",
@@ -11504,6 +11497,13 @@
       "title_ko": "[11월 28-29일] 글로벌 증시 주요 뉴스 요약",
       "url": "https://t.me/marketfeed/1086853",
       "ts": 1795953657
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Apple's Safe-Bet Status, Telegram's Fee Fight and More: This Week in Appleverse",
+      "title_ko": "애플의 안전자산 지위와 텔레그램 수수료 분쟁 등: 이번 주 애플 주요 이슈 정리",
+      "url": "https://www.benzinga.com/markets/tech/26/11/63689958/apples-safe-bet-status-telegrams-fee-fight-and-more-this-week-in-appleverse",
+      "ts": 1795953952
     }
   ]
 }
