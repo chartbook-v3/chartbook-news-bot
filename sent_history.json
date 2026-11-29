@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795990493,
+  "updated_at": 1795990648,
   "id_hashes": [
-    "5dd925ffd5c26c47318e7f72002e8374b3435500396a6e0afe5f369fc8ff6906",
-    "4bf369b1656175f2e026615e86588a4a54d92d9764a9d4ca406fdb978ce4e017",
-    "6124853b70cc8f468ab46cd27217d8e408d849c57bb25ce7029b2e4a225fe93e",
-    "0442e4d72e37bc0a0c962d2040a0171d7b2404a1f799e98d53fab9ca09c9d626",
     "eaba12d641331eec040a2f620c01fdfc537c0289f1c231e4d2c378c01372b748",
     "6e3f608a421dab1fc369adf53a088717fb17a91ba655b9b1b54e9a756cc52249",
     "7a42b9352ea3ed4b8ff7079647fe2e57593c1b8493c42757f6bb21159b5815e1",
@@ -4000,12 +3996,13 @@
     "bbfc91d1fc0496e57572e658fabe26eced7d21e88b4ba56e1eb358fcadd1bcb2",
     "b096c7863ffad7d06726d3557fec3ac3e21e4b400110d3c81426334186f965cf",
     "76fdcd91719b2e73d27d6bf658c50721114e7588321e9398d932b2cb12dce5a9",
-    "38939982a2f5a160b9f0139742ca4516febe91687a9dc115468945a252967f75"
+    "38939982a2f5a160b9f0139742ca4516febe91687a9dc115468945a252967f75",
+    "852ad01211e03c14293f5e5f7ccc322a343db57b645e8f6e13da3da3ccd8bc66",
+    "206b2076592ac2d955359440dc3b46717dd413b330467799455f01fe3d920734",
+    "b4606152fa5e73700d0de85b11775052b9e04675733f3656b1e2f19abb8c2811",
+    "b2754878ef9e8862d7f290f7641b04d430ae53ef46b6de0bd65cf8ecba279907"
   ],
   "title_hashes": [
-    "71c81ad6582e0f31297c4e86e71b23c4cb998b3d26aaaa7d3937451efda8f9f5",
-    "26da1163d666dc877bab91472c9c591cef85d928774e279cd8c6715f9a9ec35c",
-    "f234e73b7320b3cc4f3e6c75cca62885bf095adfc6a3eba08f6b373ce78ba8a6",
     "b5ab6eb84801ed62b754fa352e419e4552b9fa6cdfcad92d3ff4ad54c457f4fa",
     "04b58a04a55bec7feaa8479cc95e610b8debf439ab9114bfe67de7730f7288af",
     "00103118ff78372fa53620d21a044f03b4232a1376c78ac75617ce248ef4dfd0",
@@ -8002,16 +7999,12 @@
     "103267c641c4b9ab0e4c37e7b53ba8b672e7d35d24949ac4f605b61a263a19a7",
     "e43f41e9e54cb1495206232e214f61464a5886f20849d92f3d49d4eadb6ae202",
     "f707a16a7b6fc2db0ffb0bf490107f0cb3f9e54c5b9c4567f22a07d7e106f91e",
-    "ed513f7a19e292e800e32bc9a5509ba9330ce1cbcbc3aa793509f5a4ea422ea6"
+    "ed513f7a19e292e800e32bc9a5509ba9330ce1cbcbc3aa793509f5a4ea422ea6",
+    "6615e8cb3879693977cf948cd0bcfe9bfacd5873abc922bfb7a8f22d288e160f",
+    "df9ccd029692b2706697a543964fad1f1de22049ddfdce3c8cd3a43103b2104c",
+    "af30a899740f38280c5e540cb7378d1e9e87042d2a0ac2ae52096c83148e5efb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Trump Account Contributions Are Coming Soon. Is Your Company on the List?",
-      "title_ko": "트럼프 캠프 기부금 명단 공개 임박, 귀사 포함 여부 주목",
-      "url": "https://www.barrons.com/articles/trump-accounts-company-contributions-micron-strategy-a92809ba",
-      "ts": 1795885766
-    },
     {
       "source": "MarketFeed",
       "title_en": "LEBANESE FOREIGN MINISTRY: THE OFFENSIVE REMARKS ABOUT BAHRAIN DURING THE BEIRUT MEETING IN NO WAY REFLECT THE POSITION OF THE LEBANESE STATE.",
@@ -11504,6 +11497,13 @@
       "title_ko": "AI주 불안 속 美 고용보고서·젠슨 황 의회 청문회 시험대[월가프리뷰]",
       "url": "https://www.news1.kr/world/international-economy/6369735",
       "ts": 1795990212
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "特朗普：英伟达即将推出两款新芯片，这将使Blackwell芯片过时。",
+      "title_ko": "트럼프 \"엔비디아, 블랙웰 능가할 신규 칩 2종 출시 임박\"",
+      "url": "https://wallstreetcn.com/livenews/3207465",
+      "ts": 1795990647
     }
   ]
 }
