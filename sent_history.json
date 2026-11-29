@@ -1,7 +1,6 @@
 {
-  "updated_at": 1795969381,
+  "updated_at": 1795969531,
   "id_hashes": [
-    "b44ad38e1b5d4a35ff0a6c4009a1b5f1c02c8990d457bfcc5197453a9d5ac7b7",
     "ce29561b1c27d3d012453689487b6e13efd93db5aebf0b6c54b6b0a7be918a5b",
     "d3a361bf9ff399514871918832eef606ef2919411555bacfe8a765f197e1bf04",
     "920de695d0b72d79a76d14fcac2d25976c9aaaf28aae292d72d25c1fb6386312",
@@ -4000,10 +3999,10 @@
     "8d117ca9da9cc7c7d0be33bf67a815fd31df34087b15f9883499424fa968ac73",
     "31716f07a161c0fa3359303805716c5badec76088a80ca28fa860b77352fe660",
     "4696e52a0178095a2cae873c8aa678e9fce7a02dd54486a380a62d6fe4c499b9",
-    "30639913edb135960ae0b1914c4892eb33bb627cd4552f8a8c812d6f540a81a8"
+    "30639913edb135960ae0b1914c4892eb33bb627cd4552f8a8c812d6f540a81a8",
+    "8ae826957d5b75585cbdef4cd73b794684776d954798cf1a1e6d6d5a8988541d"
   ],
   "title_hashes": [
-    "e06811fc8b22e82d5943e34621331fed6df5a4003482ce007923de1382ce23d5",
     "edc7d6a4cb75885d2129f81b15ff948218947bd230838a7f430caa4015ff52a9",
     "984a9d362e0a73ec40592056f49343db365d82554569b81597fc75c8870786d2",
     "580757b019b3ee1bd3103fbee0972e3e5cb05f952dee5b433f2a930acc74a9b6",
@@ -8002,16 +8001,10 @@
     "7c6c85009605d3622adb4ce36405ffd8510c132bbd3f5d47d9db72f425db88dc",
     "3a4470b217ee070cdb1d0a71f18320c555822b7f07facfdde4e780fdb95f9ad6",
     "f32d3fa13d3017efbb5c551c32b6127be55c77b3c1aeb5e668de287d6e8bc00f",
-    "ce8b041ba367f61d869b5ec38070d35ff39e86fbb7693c192505bd2621ea830c"
+    "ce8b041ba367f61d869b5ec38070d35ff39e86fbb7693c192505bd2621ea830c",
+    "55c6343e3c28769aeaca1040437e95816c50a02a6c13681d944dc0f98dd20d48"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
-      "title_ko": "칼럼: 리튬과 희토류를 넘어, 형석은 칩 생산의 숨겨진 관문입니다",
-      "url": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html",
-      "ts": 1795853080
-    },
     {
       "source": "전기신문",
       "title_en": "월성원자력본부, 드론테러 공동대응 협의체 회의 개최 및 통합방위 유공자 감사장 수여",
@@ -11504,6 +11497,13 @@
       "title_ko": "Claude Code는 코드가 또 다른 AI 모델을 훈련할 것이라는 말을 들었을 때 최대 62% 더 많은 단계를 수행하여 연구 \"사보타주\" 논란을 촉발시켰습니다",
       "url": "https://wccftech.com/claude-code-takes-up-to-62-more-steps-when-told-its-code-will-train-another-ai-model-fueling-research-sabotage-controversy/",
       "ts": 1795969086
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "North Korea shows off 'Fountain of Wisdom' AI chatbot — homegrown LLM bans socio-political queries and warns users they are 'fully responsible' for consequences",
+      "title_ko": "북한, 자체 개발 AI 챗봇 '지혜의 샘' 공개…정치적 질문 차단 및 사용자 책임 명시",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/north-korea-shows-off-new-fountain-of-wisdom-ai-chatbot-homegrown-llm-bans-socio-political-queries-and-warns-users-they-are-fully-responsible-for-consequences",
+      "ts": 1795969530
     }
   ]
 }
