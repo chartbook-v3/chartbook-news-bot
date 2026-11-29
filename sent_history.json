@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795983573,
+  "updated_at": 1795983731,
   "id_hashes": [
-    "76692e1b62db5f2eaba8f2dc3a6a104211261a393a919ec2f170bfa318ef64f8",
-    "78c606a30895c5ae9cfc0b53c44d264b6f2591af012b0b78893e7323201a63c5",
-    "a703f9ca7f1cdc5e3ae0411cb88af8a34ab56f2a040514a23e514585e54811ec",
-    "6035777fd68b2b459aa9a0fbfa40084558c6269dec31f82eedcd2ac5b54310c7",
     "d96cce86e1894d93d11d4b488ddd81468effb8b3056328647919208068ef9a8c",
     "e8322c79f58f9c1c699be52cb8b5feb332c792f77060c46cc9e8efb29c2e3f26",
     "f482cf0c92246fa38d75691c70d8968837b2c49bba461102464fc2464cfe2940",
@@ -4000,13 +3996,13 @@
     "ccb7d60b979bcb5b094627d29cafbb35ec1a6687b4f6941da0852019dafbb0a4",
     "8356234d8f58192313ab7027b679b092430181d5654b5daa401455fd5963d928",
     "a560f7d11bb4a1cf188ec74ce50940ea1fb7543bc937578b08bec4a53a5983bb",
-    "6a2d80cb5664c1f3ca1cd06aa295ebf18577f28995e984d7da603a3861788bdf"
+    "6a2d80cb5664c1f3ca1cd06aa295ebf18577f28995e984d7da603a3861788bdf",
+    "d504fd4a113a4d0edf860b72eca72f604165c7f9f9f82e85059b4a2434eeec24",
+    "35f56e0edfa01c2a13def5382639838e78926b06e4a9c55c5d971b331390776d",
+    "662e6ac32cb85bf95c1bc4e1193706b9ca392a359a15cc0d6ec9b74a77eb25c6",
+    "13cbcb9ad3a81944f69b6bc88730d8347166cffd8f86c2b127e3137b0d1c4155"
   ],
   "title_hashes": [
-    "66140ef078b6c713d46d1828fac3317148e8211cd7a66b266ba15d251c2185ba",
-    "4d5bb11c5c0bbc2fb7af7a4967fa1000dbe2d46cd707f5a451355ee8339bb13a",
-    "6d1758c5504ca4b5938bcc049247d116a2eea102525b93bda4d9b4f6c1478ce5",
-    "cc848ca904aeb7f457e188e88aeacd1cb05e2d3bb4c27754bbc3cf08f5c2cc9a",
     "50cb6a5fe6d02fe20591d36d7808763ff798f878471be849e2c3c4da7435d72d",
     "5a03c91fd863040a79107cfa17b4835ac4d0a07484048e8e2e3c072e78039188",
     "2da54ad7360230aa34af10b0da0ecace397ee6eb79ed96b80458a3949e7f5b95",
@@ -8002,16 +7998,13 @@
     "9accc3c9342b1bd21ea73ff03ce2587552f1dbef52de91bc5bb099e725585853",
     "ab0552c8f14cbda36e9319801f44388d613a41d620679e9337a2c023c117aba8",
     "5675b2325a1ac963b412968400bf2bb49e64ff6a277d263bbe4b88d5754e4e4c",
-    "63a5ed1dd1b489c53d4e206b5339db3d9dbaa441220e4526587212bff5301ec7"
+    "63a5ed1dd1b489c53d4e206b5339db3d9dbaa441220e4526587212bff5301ec7",
+    "32044ac1a7741ea51fe0ea502dacc0a3008a08d4c5aaf1c3cbcffe6eb4cd4714",
+    "3861d0f19f509796161c2d4f373f613dfeb5bc76f7d5ba4162b67141a357ad21",
+    "c27b1b1638fb8a02376f307fac1dd0b86c79a4294bf1e2b26ecee3f208f3d57c",
+    "2f54d518de4b85a410cc03675150b08a90534cc23272d12d021ae007e3a17016"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "AN IRAQI SECURITY DELEGATION DISCUSSES COUNTERTERRORISM, SMUGGLING AND BORDER CONTROL WITH IRAN IN TALKS BETWEEN BAGHDAD AND TEHRAN.",
-      "title_ko": "이라크 보안 대표단, 이란과 테러 대응·밀수·국경 통제 논의 위해 바그다드-테헤란 회담 착수",
-      "url": "https://t.me/marketfeed/1086638",
-      "ts": 1795872592
-    },
     {
       "source": "MarketFeed",
       "title_en": "AL-ZAIDI DURING A PHONE CALL WITH MACRON: WE ARE MOVING FORWARD WITH COMBATING CORRUPTION, PREVENTING SMUGGLING, AND ENSURING THAT WEAPONS ARE HELD ONLY BY THE STATE.",
@@ -11504,6 +11497,13 @@
       "title_ko": "채권 거래자들은 연준의 금리 인상 경로에 대한 단서를 찾기 위해 고용 데이터를 찾습니다",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
       "ts": 1795983221
+    },
+    {
+      "source": "CNBC",
+      "title_en": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+      "title_ko": "다음 주 젠슨 황 발언, AI 테마 향방 가를 분수령 전망",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+      "ts": 1795983730
     }
   ]
 }
