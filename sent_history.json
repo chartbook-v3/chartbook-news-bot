@@ -1,10 +1,6 @@
 {
-  "updated_at": 1795935073,
+  "updated_at": 1795935224,
   "id_hashes": [
-    "80c7f08d4f1dd896f7d60feed529a46db012cfe52f9398a4fab3b354103fba7d",
-    "aebb8dc1c8ddcec3245b60f727559cdcc443337815e2570f411d5a3f9b0d11bd",
-    "1dd2f671138b6a91fb6ace64ac5aa5ccaeb93342b7457bc868a33c7344581acd",
-    "c7c6b808dbd21004f214f45bf253d01a2c654c279db2172a3508093d76982030",
     "b7a1e9ba6e05f09c8b85534303584c3681c30aa9bc91a5fb000694d44f120d2a",
     "17b7ab39ddf2275021b6cf539b4754866d4f5617e62d681512a1fca352013939",
     "e3913b4f1e5bdd84b9be320f5106f13ea64492c6e96c104b878b07a5d8f5c98e",
@@ -4000,13 +3996,13 @@
     "a719d9204286b3d61f191f165a5dbbeba17d56660fb567bb34dc874cb4d23601",
     "34c4bc63576789b56bb69d55666a92d72bdd4ea39d422df5b2cddf77244ca952",
     "e56fc6bbc4e97959681e430377742ff5f9667eb152bf02940e127c26aaa9405f",
-    "d1d3012a9567b0be861b31c09d5f4bae44a0d6b61737459fd44d0d2c319b641c"
+    "d1d3012a9567b0be861b31c09d5f4bae44a0d6b61737459fd44d0d2c319b641c",
+    "d4e73c170787746718f269289697725e8bc9a6a735ec6257bff9cac412717ef4",
+    "672a893031362e3a29609e8022c0a76e31326bd2b4fd23c3977e8c4634b4ecad",
+    "6d3745eec42c9beeb8e0af120d6b626e69c604ed7b7845021c91bed3229a0cb0",
+    "a8d6463a1dc8138b7629f1bdd1a128e39ebf6e760c4adb04e2a26379bedb5921"
   ],
   "title_hashes": [
-    "41565f2cee9fe0cce6bff7c045343cfdf9259ee017b1209f0a800f40ecc11ca4",
-    "fdec8bb8a4cbade475d063c346688ab95d8ac70fe45c2c77ba11308ca2276913",
-    "e6d1b9dfc112d529e5199a8a9cf3510e1c55367fcd760f17a21a090d6945edf0",
-    "40a7d773265439442c59292c666f63d3c9636533c6dffe28c36f6054b9fb1454",
     "ef8aae792fb65a1f6d44d58829d6451053b62c0ffa24cbea1b938475f26dff0a",
     "b9d4cc58bc0dec97f4e145b5c976b0e7f31007a938ae20a6c612ec53e8c4ca08",
     "c1fe2a6bdf5c925f22d1d59a9c966ddbb9b1718d11f69df05ab623ea83612f42",
@@ -8002,16 +7998,13 @@
     "4f62b5f64920fa30d20f93451e25588168bc5b446b4a275fb3f95e46749fbc1a",
     "62d3a6684e11fee5a8fd9a43b4ddf271adb5600634dcab631e53914290d9f94c",
     "6c9a1e6b41a20daf47fb29989465fae34705116b285b3caae056a14eb83a3df8",
-    "2e50bfd5c543bd48f0de87e3d381af1adc769655f39d542c3ab3012cce443117"
+    "2e50bfd5c543bd48f0de87e3d381af1adc769655f39d542c3ab3012cce443117",
+    "34fa252dfee946c756271e9fd748a9c5b76d8b4066e1046c90e0fd20eac20156",
+    "191e9e8eb237b400f384011b9d5fffa123331d90bca409d2cfe145254e58a2aa",
+    "e192c2d2077d1b5dbc2e35fff7be7279e9219e886bb5b6dba9eada4b29107a72",
+    "b4a38daebcfd5677a89fae8f78d9a082039a40a51b008b0da53c0df56b8dd497"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "US Military Fires On Ship Violating Iran Blockade",
-      "title_ko": "미군, 이란 봉쇄 위반 선박에 사격 개시",
-      "url": "https://www.barrons.com/news/us-military-fires-on-ship-violating-iran-blockade-c9c43e94",
-      "ts": 1795814313
-    },
     {
       "source": "미디어펜",
       "title_en": "[美증시 특징주] 테슬라·스페이스X 동반 급등…합병 기대감에 우주데이터센터까지",
@@ -11504,6 +11497,13 @@
       "title_ko": "한국 증시 안정펀드 규모 2배 확대 논의 착수",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
       "ts": 1795934857
+    },
+    {
+      "source": "빅데이터뉴스",
+      "title_en": "한화시스템, 나토 품질보증 인증 ‘AQAP-2110’ 획득…3분기 '나토' 관심도 전년比 54.8%↑",
+      "title_ko": "한화시스템, 나토 품질보증 인증 ‘AQAP-2110’ 획득…3분기 '나토' 관심도 전년比 54.8%↑",
+      "url": "https://www.thebigdata.co.kr/view.php?ud=202611291537591661d0a8833aad_23",
+      "ts": 1795935223
     }
   ]
 }
