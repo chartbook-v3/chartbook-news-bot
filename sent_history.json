@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796044304,
+  "updated_at": 1796044452,
   "id_hashes": [
-    "422d821135f9c15ee53d04f602e6c379b80a7286d789f2d104864efe1465f3a7",
-    "19b6de15a6b1c4f2f98c7b9cd33373fc9d3c8ff439374e4771331b889060bf27",
-    "8045af395c483d028998bb0bf05f9eda7e8fde4b34c08c5d0174fd72631d4aa1",
-    "1a79d80c455f760a473f6f5c093fed1f0786e2283c4f3f733db544b09ad6564f",
     "846e529549e3b61fd64c8c20e2d4fbdf4ac398cd5401b0790fa8de3d087fe1b1",
     "c5402eb7dcd3991f6d6f94ae4023683ef59cee53187dcedc1a839516157e3ffb",
     "5e455dc922f48528ed7abe8ef7cc60f7fee03372856dce9ffbe2e9853cf256c1",
@@ -4000,11 +3996,13 @@
     "f39d04379be8f9b3a8082fca2f9c342742c9730067f6c5aaaf64a290b2a0223b",
     "a6fa25835badc9c834069cb10ea0fcb4ac858737fa4192ef406ba0dd0dd7063b",
     "3a9a31b2fcc6a87337de8bbe672a6c8d5052ba1d2157f0054df89d99c812e696",
-    "8ade86f5a6fec093115997a71155639959cad53e13329174bb5e2bf6a51570c1"
+    "8ade86f5a6fec093115997a71155639959cad53e13329174bb5e2bf6a51570c1",
+    "33db47dc75f26b094df8989377cb601c9b7b52acfaa63710d61af6d8aa9e8be0",
+    "18b384d2780ca9562e8fb84da4b716f2532bdda1f23c9a65fc9dddd988e24973",
+    "c267ff976fa786cd7f9e25fb9c6a424f8e97780dc7be3a7b5b1b5047a1867646",
+    "15968be3abc7b0e8d548d3e745fdcce65997b7d1a9e11c6b9ca514d30eff9681"
   ],
   "title_hashes": [
-    "d211a4782e6ae3170708732f29c18f67e5186c1fb446a32e22547c3122319acd",
-    "3fb38e6af9c2dbf141c73bd2bb65d16ecf412ae53dbbef1c7845716bc2b88dd5",
     "2555ad27b6b12cae7141c2a7deae1e98b6e37632e7f740eb150888dcae4d11b0",
     "dee9de6d446f7d2bf5d486ae5ead4b6ed2ff8746da133830641b3a0d625f1162",
     "3ea72ceafec0334e58be144a364318f7b6bc34a7e30fac771a4ca84de37e1f72",
@@ -8002,7 +8000,9 @@
     "8ae739ebc369ef1fe64a3f53a63e35d7c88ec3ddd0c9cdf6c6fed7ad9940d04e",
     "ac0f5899cd4e1a9e9e7d3521fb0931bfe9d725acc58469d9b4b5e6db227a7a22",
     "5060d5dc2674f7092ab8a20745b4767c57d850f1055064119f9a11fce31c308b",
-    "161390fb1b2278cb06474cf47054c0758c335c280a140719c38c60109171968a"
+    "161390fb1b2278cb06474cf47054c0758c335c280a140719c38c60109171968a",
+    "c5230cc5d426c76ac649d93c2a1f21363cb63e77d8c081c79023ad0dd1d75538",
+    "c764cd59bd76a5af52d72f8d71eaa3179a575796d2c503e67c3338ce6b58c968"
   ],
   "recent_sent_articles": [
     {
@@ -12848,6 +12848,13 @@
       "title_ko": "베이징 궈안 풋볼 클럽은 성명을 발표했습니다: 부채 해결, 기업 인수 및 기타 정보는 사실이 아닙니다",
       "url": "https://wallstreetcn.com/livenews/3207994",
       "ts": 1796044303
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SWEDISH PARLIAMENT APPROVES MODERATES PARTY LEADER ULF KRISTERSSON AS PRIME MINISTER FOR A SECOND TERM",
+      "title_ko": "스웨덴 의회, 울프 크리스테르손 총리 연임 승인",
+      "url": "https://t.me/marketfeed/1087352",
+      "ts": 1796044325
     }
   ]
 }
