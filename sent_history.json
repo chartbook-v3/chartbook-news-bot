@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796062780,
+  "updated_at": 1796062938,
   "id_hashes": [
-    "6e15fdb22cd69b2f0dc174576b07bfafbba44f1578b09101a1d680077efbcb28",
-    "dd24b092069848ed0a9a63e649c3a20a82a099c72b6ac6ccd3fe0fa070285460",
-    "cbf3909e672fa031d494d85466f98a39b7ea977748a84b37516c16b5f390e444",
-    "eeb9e2d229b603bc50c3dd5c9645ffb5fd55ef439db3e7c3c24dbbfc5c986e8c",
-    "74430c828549eec3faec52daaaa3b27535a420cc31b3eebbc91ab439f4effb10",
-    "07826c9ce23f9786691f6ecf5fe28700f0b2f2efbb5c7a4ac9280528571ef7da",
-    "2afd6c0d7e11b4673eb223f2ea15c5c264d857235d235a3c3ed1256dc5cf05cb",
     "feb6f58b88854807855319a4ee69a8b96dd16ae6202dd5f0905e9fc76bd18b7f",
     "8b4a39cdd5c56569700f1a068cc6a11f0a459a05cb09ef1dbf2b6d7e67486423",
     "4fd46be02f3d3bb7d4856ba0b2f816302b7ed4a514686c3fd56f9a3e1ad60fd0",
@@ -4000,14 +3993,16 @@
     "407b3720b5f804c0e649baa0d1e1ff9b4386020d521d967ffbf886a1c4ff3784",
     "1e0b590abc2a040152b832f1697dc9e9bcd46e5c14acc6f3d834c43430f52b9e",
     "745fa28586e8bb7c1e607a1cc3ddd1b9ec2a157b2da335261c20b469cd9e81ce",
-    "9cb5eceaba87c62390f2599a4e1399acaf6b4cd040bb86ce684c1bd938a7b3ca"
+    "9cb5eceaba87c62390f2599a4e1399acaf6b4cd040bb86ce684c1bd938a7b3ca",
+    "18423d7bd7adaf52b28bc4c1891f1814bc688e4097f7eca66948449e6de0ebf8",
+    "3b1e8ea80940aad26fc0ca481a6f47eed46f43bbf936166b4d23d810b667a83c",
+    "b5dfe14d61fdbfb4b0f9de0b741c3c9e6e51bb283f6989be46e343e32d299ef6",
+    "8904290f836731e3dff3b07727d52a5ab4588f1dfffde57284f81dc915e0df6c",
+    "bdd0c7b8659488ba8bda7fa57093346fad1b9fb33d51aed462e32006886994cb",
+    "efc383ef861ac30aae97a561e55729c9baa0193d02170cdf8b34457811c77314",
+    "244aec01f67c8767c43f3aa9f251a9143d5aad7e2de0c640af9b3f2b0fb2a421"
   ],
   "title_hashes": [
-    "b9fcfe4a77e229e830c15f1a8642cf1ad7a4c311e3c78b77ba5bf83da2878113",
-    "f3503f286add9dce40c34a759e9a60c81a783cd5bc5b0945c05ef9d641d80e44",
-    "9dfbc026842d2302264d4e901b8a1b18b6ce175b0ae26ce703d20b56facdf789",
-    "3d91afe37c3075c1c14061b7a68a6a5849cd5ef63e35b5eb9a2065ff1c28e91c",
-    "0ba8e99101f5c7f197d41019529972e0218e267ef8b468a75e228517d7df5a89",
     "f26a1775bd6fb40dbcf06a85b0a056f51c53b0ef443cf747a17341c33eebd33d",
     "407b4fbc82574848956cd43e2707f5038fa805588a33a02871add6ec3b9ad947",
     "61155dbe698032e06fc322bddbab6f19ca718e1994b340e1b81351a656d38f6d",
@@ -8002,23 +7997,14 @@
     "c403974484009c8170755fa5a90710bf244900386992a4085c6ab7afb51668dd",
     "faf42d7306a2f96c5d47492eb844a3e6d4ba5a116c5a9d3230dbc11b96033a86",
     "ff2bbd6ddd6c8234f156a8cabd6213c79e9bd826ab781181b4ef91ecb689f43c",
-    "cfe6b58468b3d1f6dea25938a3172ab7afb3da3360c47e6e0ce20e4b15d1fc62"
+    "cfe6b58468b3d1f6dea25938a3172ab7afb3da3360c47e6e0ce20e4b15d1fc62",
+    "9a44d03070cd4f780a6eb4d3a365915ad856b0b3f01356e766a1a52561d992c0",
+    "13ff67a7eae43fd3b8b338ef0978623ff293bff91cacb9c8f7de45688e780564",
+    "22a9a67e0b101abf15df8bf3a7a8f1ca6d4a9f7b2262447ce8f907b48d977dfd",
+    "7a7a2240e605eee499076eaf76aa9c3d9cd46e45c4c30824bd9336e8a8bab1dc",
+    "a34382bf80bc0f113f8679ddf5c7753c9392c1b595cf7d3f0ab5aeeba8fe35d2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
-      "title_ko": "마이크론 이익 전망 -0.41%…\"AI 밸류체인 첫 균열\"",
-      "url": "https://www.hankyung.com/article/202611308322i",
-      "ts": 1796005167
-    },
-    {
-      "source": "전기신문",
-      "title_en": "한전원자력연료, UAE 원전에 6주기 추가 공급 따냈다",
-      "title_ko": "한전원자력연료, UAE 원전에 6주기 추가 공급 따냈다",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375460",
-      "ts": 1796005171
-    },
     {
       "source": "이데일리",
       "title_en": "[속보]증안펀드, 오늘부터 납입자금 신속 개시…금융위 \"규모 추가 확대\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "ACEMAGIC의 Panther Lake 미니 PC는 Amazon에서 260달러 할인을 받습니다. 데스크톱에는 Intel의 Arc B390 iGPU를 X7 칩과 32GB RAM에 1,039.99달러에 포장합니다",
       "url": "https://www.tomshardware.com/desktops/mini-pcs/panther-lake-mini-pc-gets-usd260-discount-on-amazon-acemagic-desktop-packs-intels-arc-b390-igpu-in-x7-chip-32gb-ram-and-1tb-ssd-for-usd1-039-99",
       "ts": 1796062779
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "루마니아 외무장관, 러시아 하이브리드 위협에 나토 공동 정보체계 촉구",
+      "title_ko": "루마니아 외무장관, 러시아 하이브리드 위협에 나토 공동 정보체계 촉구",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/20261201031406598720990b2dc5_1",
+      "ts": 1796062932
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "AI로 기후변화 해법 찾는다…AWS, 글로벌 스타트업 10곳 지원",
+      "title_ko": "AI로 기후변화 해법 찾는다…AWS, 글로벌 스타트업 10곳 지원",
+      "url": "https://zdnet.co.kr/view/?no=20261201031914",
+      "ts": 1796062937
     }
   ]
 }
