@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796072004,
+  "updated_at": 1796072155,
   "id_hashes": [
-    "62ec6e4b6e0ccfed3b6b32b4d95e5bd36dee40782f65fdb94fb8505661537eef",
-    "f7010cc88a01921f9c5b0fb3dcd5bf3256ebe911ea515cafd3eed7e7f516613f",
     "66ca32caa40ff230070d4121ee464d69d53d04910f38160fc4072f2d40929c7c",
     "1a2994e210bff65e68378875a65c4e1134b01aaa3e29887adb843bd68b0ad293",
     "14153c8c58bf3cd98276fe14f30960200f686241cd4214be8f8d6695e2a7f41e",
@@ -4000,10 +3998,11 @@
     "a8293b0244011e8545cf55c7af507895d1017b284d53120f2ab14083afda5a6c",
     "5512d067b5e875bceafdd6fb0dec1cc394c6c0a9af9a0b88040f63416f2941c3",
     "0b9c586521847a94b66d8204a8f6567cf56bb136d3d798441e9c609e144fc1ee",
-    "c6b7fdbfbb6053055a90bff97c2141bb80d25eefab4f9cd5bcd9c8dd0413bc35"
+    "c6b7fdbfbb6053055a90bff97c2141bb80d25eefab4f9cd5bcd9c8dd0413bc35",
+    "fb5de241ecc9522e16525a5bb346bcc42f9b801d7b8fa853b882bca6febbbcd9",
+    "e6328cf4ee3cc8b00bb9f13e1f7abc1bccc9ff1118672214b86e50bd470547d9"
   ],
   "title_hashes": [
-    "7e73597ded48991db4d9ff730220b0c3f9b662b90b678a1da864552006753b5f",
     "cba1aad502c0952a8079391a793a7af60aafd681b1d0030c83bd0083609c40f0",
     "5243e104c9ace28d2ffbd7d1aae2d9d6a906ef0dc3efcaf43ad4dc6d9d179b69",
     "2f2ed991f93a08a53900b5df707176df03e0d8941fb41af2bc50b08af76250b7",
@@ -8002,16 +8001,10 @@
     "c89364eda783af6047dc38996db1ef428b993a423515a2a6d615838790c71bf4",
     "3f67c474cd0bafc7704c555a4c64b76cc8a2f875f268977ab8de45e70098062e",
     "18685b4cdeeb17a434a417aab6c3ee26188daa604b5513b5a857932d616f80ff",
-    "46af999652b7101d7e5baea9aaac45644703210d9df673484e578973026110c9"
+    "46af999652b7101d7e5baea9aaac45644703210d9df673484e578973026110c9",
+    "80012de18625545a7e00a0bd694874f61c17728bd1a85c77d237a8c0bcde7c08"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Elon Musk Accuses USAID of Funding COVID-19 Research In Wuhan, Says It 'Killed Millions of People' and Sh",
-      "title_ko": "엘론 머스크는 USAID가 우한에서 코로나19 연구에 자금을 지원했다고 비난하며 '수백만 명의 사람을 죽였다'고 전해",
-      "url": "https://www.benzinga.com/news/politics/26/11/63691455/elon-musk-accuses-usaid-of-funding-covid-19-research-in-wuhan-says-it-killed-millions-of-people-and-shut-down-the-world",
-      "ts": 1796013995
-    },
     {
       "source": "MarketFeed",
       "title_en": "BOJ’S UEDA HIGHLIGHTS JUNE AND SEPTEMBER RATE INCREASES DESPITE SHARP STOCK MARKET DECLINE",
@@ -15004,6 +14997,13 @@
       "title_ko": "Spacex, 대규모 텍사스 데이터 센터에서 BLOOM 에너지 시스템 사용",
       "url": "https://t.me/marketfeed/1087674",
       "ts": 1796072002
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "白宫官员：特朗普将于周二在白宫会见阿塞拜疆总统阿利耶夫，举行双边会谈及签字仪式。\n\n特朗普与阿利耶夫将签署全面战略伙伴关系宪章，以扩大政治、国防和经济合作。",
+      "title_ko": "백악관 관계자: 트럼프 대통령은 화요일 백악관에서 알리예프 아제르바이잔 대통령과 만나 양자 회담과 서명식을 가질 예정입니다. 트럼프와 알리예프는 정치, 국방, 경제 협력을 확대하기 위한 포괄적인 전략적 파트너십 헌장에 서명할 예정이다",
+      "url": "https://wallstreetcn.com/livenews/3208183",
+      "ts": 1796072154
     }
   ]
 }
