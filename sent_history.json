@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796033763,
+  "updated_at": 1796033912,
   "id_hashes": [
-    "3e88c3c0bd280b50d16840422d5d968fccc397c45a8dacae99e25f3540053f28",
-    "156ccb7cc7c599164358eae9d693f629ddf18729206d5d10b9e0bad98197498c",
-    "933cebe9695d6ba488a77357ffa1c863799b6e5713eccaa4e0523521c85f18e5",
-    "e7913d639bdd8ec8f88ff0fb3fb3d6e0bfe3bfabdd421ebab415db6203f45829",
     "d943efd07cf689c63dd76c357d1b08db074d01cdc8394d9e9cc40fcbabc8f904",
     "e182c3ea5be41ba03603774306db01b4c2599827eb74bbb6a14d00dfb47fd943",
     "d65243cca4d12aa0d40da5332a69d39bd69cab5b4a81801cefae4d873397861c",
@@ -4000,13 +3996,13 @@
     "13165c75210b18111bd614aa42bfe901d27528eec6867e053e8e4ce89704e6c3",
     "6c675277536ead3d0be6332cb4aafdb2cc4738e536c707c69463533d212233a1",
     "8d4a014a84ede12bb9b97a0eeb984d997f94398c46ffda0441f0ae18c92a1334",
-    "e56da0e33fa3ad2df8e64d3bec1d2a3bb52331b35bde9b41f7236ecd2ea03e73"
+    "e56da0e33fa3ad2df8e64d3bec1d2a3bb52331b35bde9b41f7236ecd2ea03e73",
+    "13325ba06230245c9c64277a914ad5348f2a356e61529c6c92f8a04f789d6b82",
+    "1a4eb21a0b1e57c76285c21c0630515eacb0bbe71a8b6c82f19a632462547621",
+    "92bc6c985e89c487876bbae5ae584930144be22bc419d77c8acf2ec944740daf",
+    "93dba98de3c2a352a3b5c032ce44e219ad1338255d2fe8c1d33cc9db8c121b5d"
   ],
   "title_hashes": [
-    "c6fa17973da32a1b9db66bdabd71245e8cd65df86d510499d7fb1425f8d58341",
-    "d46a64871c6e821f9a0fe81aa976c11f54f7f110f399303c0e2c9625bb152255",
-    "a98e59056fd762ce39206f6c869f37491da9fdfccaf6f5acb57f99885da78bea",
-    "38e4cc3c14d676a48bd99f42c5e3acafbd9bbed1d93696c50f3e8bef934e70a0",
     "0d1b6bc9c38296d23d1599d82b7fe4a9117a5a17342735c591923c025380ab39",
     "8e6b28f8d6fa355953bf908fdbe1f7590c97e471ce168bbed7afbde674c57d05",
     "c0ccf67f5ca4819609969e9ac500d7ecd23a8d6de49f9cbcdb4d9dd402f44ac5",
@@ -8002,7 +7998,11 @@
     "f3fd19a17b7f629d52b02e6d9712bdbaf04558eb07cb5eb7a832a003703b9141",
     "b378c5df38c663ce4a4b1bba85fe7263e2204af875f02b27abdeff48d3aaa7f6",
     "1a7c0929aa1a19730a0743322ceead4ea8e59714d20edfdbd51704c10bf6fc0f",
-    "a5f20f7e685f0a32cd128173b61623bf88c425d9c2504636c0030546438f8bcc"
+    "a5f20f7e685f0a32cd128173b61623bf88c425d9c2504636c0030546438f8bcc",
+    "2f8474da8f3aca585004e438c26fd1ee3897c84db327979cee9d69316048a284",
+    "9ef2872745f16f588bb78f05d08a88e4c1d9df0150cc7238724934cf6be986e5",
+    "5873f8adcfce7be93b1cab98ba100d5a69628380998424665810cbab85268fd4",
+    "3dc23035910c66f1ed44cddc243f78a9058e3d5fdd4e95d1185dd483563f609e"
   ],
   "recent_sent_articles": [
     {
@@ -11875,6 +11875,13 @@
       "title_ko": "이탈리아 인플레이션, 유럽 주요국 중 최고치 유지",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/italian-inflation-stays-at-highest-among-top-european-economies",
       "ts": 1796033702
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇭🇰 BINANCE TO LAUNCH 24/7 TRADING OF TOKENIZED HONG KONG STOCKS AND ETFS USING $USDC ON DECEMBER 1ST.",
+      "title_ko": "바이낸스, 12월 1일 $USDC 기반 홍콩 토큰화 주식 및 ETF 24/7 거래 개시",
+      "url": "https://t.me/marketfeed/1087284",
+      "ts": 1796033785
     }
   ]
 }
