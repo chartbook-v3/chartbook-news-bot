@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796079599,
+  "updated_at": 1796079757,
   "id_hashes": [
-    "0265cb8665ffa5457dd589aca539aaf899f419762008b81f813f4df5a0555a46",
-    "a464149bb618cd0a39fb5a24b45b3cf5222f4dff63c6d7a5fcfdc9b006d8024f",
-    "a704409379e60896c5733451dc3073535f0e6c1eab9ced62adabe4393543131b",
-    "c06366a0b2d40dffacff10b0d65e2f7ccf335dffeb1f43bfea74b2e56b4b86b6",
-    "4f15b1161a8e9eacf3a815b70df8a76e53165d9969c751bddb2b6077f3f05959",
-    "51ec65d49dcbd54aa09aedb38ec03d0ffcd116a8a616da25dccf849628530de1",
-    "8498dead94bfd5fe23bd6f8c30ef7c0aae8c0165f281cc4284309ce40f0266f4",
-    "46e8a971e2a1ab5e5ae69b888be9278f6f34dfeafba9a155ee372a20c8a04225",
-    "67ff74d6d82c3f56e74d22400f6e401621e5906867546646742475a1d9c147a1",
-    "3a77402a21ca4e071db7f96170016e54c02e5d2c35d6c4de9cb4ad1109b93c72",
-    "6a801ce06b2d887f9dee816b8130573a7e3fb8a18efa87cacf12097a6fa28bbf",
-    "d4d3a94856377bf09d041871cb3101feb0bf8438c8301aa595b8b57bd6b5b8b7",
-    "20993f3d487e6bad3d3fb630bf2e47330819735757d552576ace86ee460a51db",
     "8e9abf89ba7d73104b032151756527ff79bc3997db0005894fcb7f2ae57cb923",
     "f465ae0fba81030aae7011f9776f7f17f0e91292d0461c02e87965863e77c4d1",
     "31970a6776fb63a9282d0837e76f1ffbb4e4e3e9cfadb45204262a16f34e6141",
@@ -4000,20 +3987,22 @@
     "27b87ede06b7930036497b6458022c9a3f02d3d285990ae3348d61278d719dd7",
     "0d2b8c2f3c67ab110a4676c0adf38a9b9acbe7e3d923134852e7504335c1b984",
     "3de724e00206661d2c1bdaa6fb087350315f92cf1fec7577232a83300646db10",
-    "48ac1e9258a08fee613a5965780d716f082a027adb936688aaf3f63a88a250bf"
+    "48ac1e9258a08fee613a5965780d716f082a027adb936688aaf3f63a88a250bf",
+    "bfa2ea00bcf27b0f6f847e33e3606e4945d2487f77038aefb339266beffed596",
+    "332bf4a8ff7cbf89dd0d632e517a85fa326e510a2d1d3b3f369dfbbcf6b5914c",
+    "29be5813285f512bcf7699e008d51fdfe312c5004ee29770f72692505b5243e0",
+    "3dc480841c19fabc248578c52ff68af88e190612bcd79f90aa48adc26cc32a79",
+    "6385ce9dc81443246a1a9b7cb0d094a29c792a32c8f751734139ad536da57c30",
+    "4d2c6c42f3727ea6a111710a53bc7b424f696a0f8b4422552d9aea3652682c39",
+    "0e5cadada0dd21efe8b07f13ee20b539dd0c7230061649a5a827236b5309c090",
+    "e49fb0a20784057fa2c2ca14cbf350f20002e37eb54f5cbb373f6fc92a66acd9",
+    "27d9df916ce1203b058ed02fb3d31ab7adb9e5823d310ebba7f605017c156f99",
+    "f9b6fb25a50b65071efc3100d549c15c29af874dea19bcd8138765fd1d899d6c",
+    "0a3d425c1bfec61715df8db0560bb489834049b773c7e21210cf25a95f168cb7",
+    "6599b73d779dd9a6f83578985428b44972d28e30a370ff14beca6654fda88d24",
+    "160b45073b228d27d731039ee719acb3059ed4f8e2041880f25c503bafb90b21"
   ],
   "title_hashes": [
-    "9cfa780b9032e8a6e2667ddefd3b9daf248075146fad881ccfe3a8d0a437143f",
-    "68a1e2e0eb53ed638089b475692cbf1a02fbe1be445c674a26bd8b8521cbed83",
-    "4999685e5a17b607ca1ff8b1221e64e70324506698a1a02db17561e29ede5b34",
-    "12a9d4341769c3552968af700c9e4440864a52cdb680b01c64549af42ad022a1",
-    "771497815425c08c49493f8875e0171cec01129d703897b612b5fead272940f2",
-    "85968f88345596b0c07992b2c57b29786ebb9ca17911ccb6c7896e73279445c5",
-    "fd0513158dab32589e846dd7f387c878ff1360ef34c6356018a0a3ff9db0ec9a",
-    "e92844462e8adcd818dc1baf621265e0523343c57f25995dc5baa920d31ca275",
-    "a80ef2785aa929e7daedbbe8c6de311b4cdbf0df612eddd3d3f48c7de4471bd0",
-    "b4ed7c5bd8d613dfdb440203df78845f92df7dc56c3661f49eceaf67ff2929bc",
-    "4c5619ae1ca1731afdce11632d7d2dbbff790f8f837633859bc9e622416fd166",
     "03c4304f7e55ea253a6d91b0c243cd599fdd422df09a2cc28519affce975e90d",
     "fc452c02eb3a4dd627c7468cd420c737d18b96a8f1de6069f54d6c4f59da7f78",
     "05aae96a968af077a97b93ab7478d5b7de7c66b3a268bd0307a31cd8a47f3fe3",
@@ -8002,30 +7991,20 @@
     "06a63f35b123e0d02b7e3e3d69ca1317c1abb6880c6dd025f3c32554c0e5639e",
     "4a3420bee9fa0e57a49fecb0acece97a7a941ece846d6f138bf41d5ce617345d",
     "b58500e0e9e5edc12045f8f2373afcc6d2f9500dd8c330d449134d6ee554aaf6",
-    "19529bdae7b8e1f2161a295245681882500a93e78a9eefeb2afe39439a3a343a"
+    "19529bdae7b8e1f2161a295245681882500a93e78a9eefeb2afe39439a3a343a",
+    "48b7fb50e27e8fc76ca6513713c70dcac32fed3c1ca1f186a99c1523770c8fdf",
+    "8a6122dccb0a6f8b2a88e2063a9f65cf432c87165648b0dcd1630e3bbc58d0e6",
+    "3e3cb9d350a986df8d545883f8555af9d6fd7a5e315bcba0d38f9cf1e86cde8f",
+    "a03e763ace468b2b10724402ea3aa2a4b2280e23802bd5643d13d6832abdc40c",
+    "2e4516fc7b17f50f3332ea37377fba1fb8a39052d17b05213721f3ba58415507",
+    "490eb70473f77eeb30c58e874a33268e3a86f89098e7a8f44acecacec7f94f41",
+    "9aa64a00bdb408de2e28ec1520b122920034794fbfbef47f453703123649923e",
+    "8f6f4b13647bfb810e6e9fb23f4d72fa02e57a210dfc8195283bcf675d378155",
+    "7ed1e84d512cf483d3e235e375326ba26093ed82cf4c4ad19953307617e8c4a6",
+    "11c45d5e103785164b1e9d379a6222b018be758b6aff499813c8767bc7e15114",
+    "42f46476102b9e7c81a85b049a17bc871693236c7896ae3cb22769772f18e395"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "[마켓뷰] 돌아온 외국인·증안펀드 확대 기대… 코스피, 5220선 회복",
-      "title_ko": "[마켓뷰] 돌아온 외국인·증안펀드 확대 기대… 코스피, 5220선 회복",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/11/30/4JC2EC4NFZF7NB5ED3QPGUL2DU/",
-      "ts": 1796021971
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "German Real Retail Sales MoM Actual 0.5% (Forecast 1.5%, Previous -2.0%)",
-      "title_ko": "독일 실질 소매판매(MoM) 실제 0.5%(예측 1.5%, 이전 -2.0%)",
-      "url": "https://www.financialjuice.com/News/9872329/German-Real-Retail-Sales-MoM-Actual-05-Forecast-15-Previous--20.aspx?xy=rss",
-      "ts": 1796022066
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "商品期货收盘，沪锡、沪银主力合约涨超5%，聚乙烯、多晶硅、氧化铝涨超3%，甲醇涨近3%。苹果跌超2%，集运欧线、焦煤、PTA跌超1%。",
-      "title_ko": "원자재 선물 마감 시 상하이 주석과 상하이 은의 주요 계약은 5% 이상 상승했고, 폴리에틸렌, 폴리실리콘, 알루미나는 3% 이상, 메탄올은 거의 3% 상승했습니다. 애플은 2% 이상 하락했고, 컨테이너 라인 유럽과 원료탄, PTA도 1% 이상 하락했다",
-      "url": "https://wallstreetcn.com/livenews/3207700",
-      "ts": 1796022069
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "商务部：对日美韩马进口聚苯硫醚继续征收反倾销税5年",
@@ -15004,6 +14983,27 @@
       "title_ko": "미국 은행들은 월말 자금 조달 압박으로 인해 650억 달러에 연준 레포 시설을 이용합니다",
       "url": "https://www.reuters.com/business/finance/us-banks-tap-fed-repo-facility-65-billion-month-end-funding-pressure-weighs-2026-11-30/",
       "ts": 1796079598
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 \"이스라엘 새 정부 구성 전 이란 공격 안돼\" 네타냐후 제동(종합)",
+      "title_ko": "트럼프 \"이스라엘 새 정부 구성 전 이란 공격 안돼\" 네타냐후 제동(종합)",
+      "url": "https://www.news1.kr/world/usa-canada/6371203",
+      "ts": 1796079623
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "[1201개장체크] 美 증시, AI·반도체주 저가 매수세 유입 및 바닥론 부상",
+      "title_ko": "[1201개장체크] 美 증시, AI·반도체주 저가 매수세 유입 및 바닥론 부상",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219180",
+      "ts": 1796079753
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Here are the major earnings before the open Tuesday",
+      "title_ko": "화요일 개장 전 주요 수익은 다음과 같습니다",
+      "url": "https://seekingalpha.com/news/4677265-here-are-the-major-earnings-before-the-open-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796079756
     }
   ]
 }
