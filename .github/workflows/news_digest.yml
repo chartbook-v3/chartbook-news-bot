@@ -1,0 +1,54 @@
+name: ChartBook 3-Hour News Digest Bot
+
+on:
+  workflow_dispatch:
+    inputs:
+      style:
+        description: '출력 양식 선택 (all: 시안 A/B/C 테스트 일괄 발송, A/B/C: 단일 발송)'
+        required: false
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - A
+          - B
+          - C
+      hours:
+        description: '요약 대상 시간(시간 단위, 기본 3)'
+        required: false
+        default: '3'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: chartbook-news-digest
+  cancel-in-progress: false
+
+jobs:
+  run-news-digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: 1. 저장소 코드 및 발송 이력 체크아웃
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: 2. Python 3.11 환경 설정
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 3. 필수 라이브러리 설치
+        run: pip install -r requirements.txt
+
+      - name: 4. 3시간 주요 뉴스 요약 생성 및 텔레그램(@Chartbooknews) 발송
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: '@Chartbooknews'
+        run: |
+          python news_digest.py --style "${{ inputs.style || 'all' }}" --hours "${{ inputs.hours || '3' }}"

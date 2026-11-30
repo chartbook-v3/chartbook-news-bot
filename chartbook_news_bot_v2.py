@@ -939,7 +939,7 @@ class HistoryStore:
             self.title_hashes = set(self.title_hashes_list)
             self.recent_sent_articles = [
                 it for it in data.get("recent_sent_articles", []) if it.get("ts", 0) >= cutoff
-            ][-500:]
+            ][-1000:]
         except Exception as e:
             logger.warning(f"히스토리 JSON 로드 예외: {e}")
 
@@ -947,7 +947,7 @@ class HistoryStore:
         cutoff = int(time.time()) - (HISTORY_RETENTION_DAYS * 86400)
         self.recent_sent_articles = [
             it for it in self.recent_sent_articles if it.get("ts", 0) >= cutoff
-        ][-500:]
+        ][-1000:]
         self.id_hashes_list = self.id_hashes_list[-4000:]
         self.title_hashes_list = self.title_hashes_list[-4000:]
         self.id_hashes = set(self.id_hashes_list)
