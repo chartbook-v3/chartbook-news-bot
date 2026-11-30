@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796053938,
+  "updated_at": 1796054088,
   "id_hashes": [
-    "adfc47e4ff4158a5e9c309f495acf6d380eb28151ce7e010506d54a39d16fede",
-    "9469754d162e77498a231705dbd52de95177f511e65f5021445da37157f122d4",
-    "ecc9ddbae64ad5beabe7ebbe2acaa9fd935b0ea55e73f406ac01e12c9af9b93a",
-    "5813dc1236301b9b2056a3fc8a6014baa26a6b124ddbaa6c5d2feb0f2ae11390",
-    "9f89162bd79a634001dafaca2859e872e55b8efaff965241d1792bf56de57a98",
-    "0f2923eadb340cc09ae12d9ddaf69ab0568d20758c0ce7e57639146555d78375",
-    "210feb0b45a0aac635a7f0a76093837bcc62bd4cefcf323acd3e11093ea2666b",
     "67753dade4e7283ed64b1804f7b7bab784bb417367950fbbbae90201ff47c960",
     "d86b6f1d5b729efa16e358186399bf2c09cdad48ebff6caf760b548606afe7c5",
     "399d3f2967df336c508c0311f8e3bcf2ae887b24a751292b4423f25de03885c5",
@@ -4000,15 +3993,16 @@
     "b04f084794ebd9273c49e44eff6c9bade37f5eb6876baeca3dbb7e2e35747821",
     "0f610c8fdb5960c5675ac879b973a4ba2ca6567adc6fadb1eee314ac5e278697",
     "7a7993311a9ad5885d8b15fa6e772671d6aea04f7525a9062c2caf267cb43a25",
-    "a02e1abfcbf2b988e4e09fcc11b821356f0c6c29a83d42da6a42136aed79ae9f"
+    "a02e1abfcbf2b988e4e09fcc11b821356f0c6c29a83d42da6a42136aed79ae9f",
+    "96bd1191350aa4d1885a16a5495689177a97eb8e50857b62b3b7c3ee4b2cf71d",
+    "0527de4bffca37c09afc9e33cc16ba26375d1900d14d74c1209e7fc289cf9bfe",
+    "06e7cd09adc51d3aa79eeab5e17719e101f196669fd65ef715c5129933d548ef",
+    "3f986da3517aa1847e8cb4f955503eece24c75471d7487bf6a8897f9d94a4b0d",
+    "decf2efe61ee8f4f49096d04c802ee2d18bfb112539fdad365d68188efb33d88",
+    "301f5c49153080dbf94b41393a80a9760fae398c07e5e9fe9fa7a42594dc149f",
+    "a1b244b0e3d197a4f334a3fa8ae698478d8b89f5b58ebd671205eb094898880c"
   ],
   "title_hashes": [
-    "f5c6142a79577e0ed5aa7fb649bbf26a340df47fa35050aca2785cb469d25a29",
-    "0b3b38f7b91b320e5b22160db18e7a8bbaf91b6c11d9483b0eac192ad11e81e0",
-    "198845d4db1d72317c822f18e5f2a8a25d07f91f57b5c7860cefb0ab3fb63743",
-    "18c645c0e2452cf950870dfd2da463bc30c23c1e0c9a19f1c12298b9c3cd36c3",
-    "61e2d8821afc49953de26f57e64b118c59968fcd909bb664ab81b3d0fa13f195",
-    "dc13ba0204b6643e67fd12b05f45bcad3248a3e3f7212a3b63a6dbaa67a246eb",
     "b5e8a18b3486c7c482598dbefff4f5f64c9cc33ab2d7fc8416000a2869dfc88f",
     "c0f4a883d67ec7d146890ec0761942453f93f768559461004573d9e4e4dd30f6",
     "690c27a41d921ed43c91341190ffb3b3f23693ce8bf4fdb48ec18fb518c78a22",
@@ -8002,7 +7996,13 @@
     "d4bca7d6f30624e616de4f7ac5657cb1daa8640d5444d939b1e17be1a7fd36a5",
     "ee6d68bbddf123282aa29d0b4d4d645f2eb51665ecbef32a24cb65e7045a6ef2",
     "33a8ad4f06e9c3ab91d740a601effd9c6996215f686046a2468688759bc6965b",
-    "180c5aa4bf2145c8b3513ec4269f6055e22e5411c839f1a102cf937c68c3c276"
+    "180c5aa4bf2145c8b3513ec4269f6055e22e5411c839f1a102cf937c68c3c276",
+    "52b5876ca6d3a511b4745c708fbe003a5e6b4d02e68cf12975a328447d32940e",
+    "8954de1e8589fefd00edaaa6ca3945b074834e645af5f3136903300ce26c04f0",
+    "62908505f6658c96e35459e0c2dc27a877a6b5863a6b4dc452c137933ca6879d",
+    "48203c8225b1397222067d64d51b379f67cc7dae4d405238fd5e2cf124c156cd",
+    "7e6fe2fca841bcf7026fbe9f0d7d35449ed40d3efcd826151026502df8330906",
+    "6ce1c5115b79eced4bfc0a39d4fe24d877080fef392c5538919a837ee2bf9a33"
   ],
   "recent_sent_articles": [
     {
@@ -14388,6 +14388,27 @@
       "title_ko": "지난 10년 동안 일관된 주식을 소유했다면 얼마나 벌었을지 알아보겠습니다",
       "url": "https://www.benzinga.com/news/26/11/63706994/here-s-how-much-you-would-have-made-owning-coherent-stock-last-10-years",
       "ts": 1796053937
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Nvidia expands chip tracking and security leadership before congressional hearings",
+      "title_ko": "엔비디아, 의회 청문회 전에 칩 추적 및 보안 리더십 확장",
+      "url": "https://www.streetinsider.com/General+News/Nvidia+expands+chip+tracking+and+security+leadership+before+congressional+hearings/27412656.html",
+      "ts": 1796054031
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MOODY'S RATINGS AFFIRMS THE BOEING COMPANY'S BAA3 SENIOR UNSECURED RATING; OUTLOOK CHANGED TO POSITIVE FROM STABLE",
+      "title_ko": "무디스, 보잉 신용등급 'Baa3' 유지…전망 '안정적'에서 '긍정적'으로 상향",
+      "url": "https://t.me/marketfeed/1087509",
+      "ts": 1796054036
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🇫🇷 FRANCE'S LARGEST COMPANIES ARE BORROWING MORE CHEAPLY THAN THE GOVERNMENT",
+      "title_ko": "프랑스 대기업들, 정부보다 낮은 금리로 자금 조달 중",
+      "url": "https://t.me/marketfeed/1087510",
+      "ts": 1796054087
     }
   ]
 }
