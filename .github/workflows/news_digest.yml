@@ -1,6 +1,9 @@
 name: ChartBook 3-Hour News Digest Bot
 
 on:
+  schedule:
+    # 매 3시간 정시 자동 실행 (UTC 00/03/06/09/12/15/18/21 = KST 09/12/15/18/21/00/03/06시)
+    - cron: '0 */3 * * *'
   workflow_dispatch:
     inputs:
       hours:
@@ -9,13 +12,14 @@ on:
         default: '3'
         type: string
       exact_slot:
-        description: '정시 시간대 표기 여부 (예: 15:00~18:00 KST)'
+        description: '정시 시간대 표기 및 중복 방지 활성화 여부'
         required: false
         default: false
         type: boolean
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: chartbook-news-digest
@@ -45,9 +49,11 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: '@Chartbooknews'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
-          if [ "${{ inputs.exact_slot }}" = "true" ]; then
-            python news_digest.py --hours "${{ inputs.hours || '3' }}" --exact-slot
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.exact_slot }}" = "true" ]; then
+            python news_digest.py --hours "${{ inputs.hours || '3' }}" --exact-slot --skip-if-slot-sent
           else
             python news_digest.py --hours "${{ inputs.hours || '3' }}"
           fi

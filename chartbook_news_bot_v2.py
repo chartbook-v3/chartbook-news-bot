@@ -2096,6 +2096,52 @@ def ensure_companion_bots_running(headers: dict):
             logger.debug(f"{label} 연동 체크 예외: {e}")
 
 
+def ensure_3h_news_digest_running(headers: dict):
+    """매 3시간 정시(00/03/06/09/12/15/18/21시 KST) 도래 시 지체 없이 3시간 브리핑 워크플로우를 실행합니다."""
+    try:
+        now_kst = datetime.now(KST)
+        slot_h = (now_kst.hour // 3) * 3
+        slot_start_kst = now_kst.replace(hour=slot_h, minute=0, second=0, microsecond=0)
+        elapsed_in_slot = (now_kst - slot_start_kst).total_seconds()
+        # 정시 직후 25분 이내 구간에서만 정시 브리핑 트리거 점검
+        if not (0 <= elapsed_in_slot <= 1500):
+            return
+
+        slot_start_utc = slot_start_kst.astimezone(timezone.utc)
+        cutoff_utc = slot_start_utc - timedelta(seconds=120)
+
+        r_chk = requests.get(
+            f"https://api.github.com/repos/{RELAY_REPO}/actions/workflows/news_digest.yml/runs?per_page=5",
+            headers=headers,
+            verify=False,
+            timeout=(4, 6),
+        )
+        if r_chk.status_code != 200:
+            return
+        for run in r_chk.json().get("workflow_runs", []):
+            ca = run.get("created_at") or ""
+            if not ca:
+                continue
+            try:
+                ca_dt = datetime.fromisoformat(ca.replace("Z", "+00:00"))
+                if ca_dt >= cutoff_utc:
+                    return
+            except Exception:
+                pass
+
+        r_disp = requests.post(
+            f"https://api.github.com/repos/{RELAY_REPO}/actions/workflows/news_digest.yml/dispatches",
+            headers=headers,
+            json={"ref": "main", "inputs": {"hours": "3", "exact_slot": "true"}},
+            verify=False,
+            timeout=(4, 8),
+        )
+        if r_disp.status_code == 204:
+            logger.info(f"⚡ [3시간 브리핑] {slot_h:02d}:00 KST Chart Book News Brief 정시 실행 트리거 완료 (HTTP 204)")
+    except Exception as e:
+        logger.debug(f"3시간 브리핑 정시 체크 예외: {e}")
+
+
 def trigger_next_github_workflow():
     if not TELEGRAM_BOT_TOKEN:
         return
@@ -2114,16 +2160,31 @@ def trigger_next_github_workflow():
             "X-GitHub-Api-Version": "2022-11-28",
         }
         ensure_companion_bots_running(headers)
+        ensure_3h_news_digest_running(headers)
         try:
             r_chk = requests.get(
-                f"https://api.github.com/repos/{RELAY_REPO}/actions/runs?status=queued&per_page=2",
+                f"https://api.github.com/repos/{RELAY_REPO}/actions/workflows/{RELAY_WORKFLOW_ID}/runs?status=queued&per_page=5",
                 headers=headers,
                 verify=False,
                 timeout=(4, 6),
             )
-            if r_chk.status_code == 200 and r_chk.json().get("total_count", 0) > 0:
-                logger.info("이미 대기 중인 워크플로우(queued)가 존재하여 추가 릴레이 호출 생략")
-                return
+            if r_chk.status_code == 200:
+                now_utc = datetime.now(timezone.utc)
+                has_fresh_queued = False
+                for q_run in r_chk.json().get("workflow_runs", []):
+                    ca = q_run.get("created_at") or ""
+                    if not ca:
+                        continue
+                    try:
+                        ca_dt = datetime.fromisoformat(ca.replace("Z", "+00:00"))
+                        if (now_utc - ca_dt).total_seconds() < 600:
+                            has_fresh_queued = True
+                            break
+                    except Exception:
+                        pass
+                if has_fresh_queued:
+                    logger.info("이미 대기 중인 워크플로우(queued)가 존재하여 추가 릴레이 호출 생략")
+                    return
         except Exception as e:
             logger.debug(f"대기 워크플로우 조회 예외 (계속 릴레이 시도): {e}")
 

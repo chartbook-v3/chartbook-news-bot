@@ -524,12 +524,67 @@ def send_telegram_html(msg: str, dry_run: bool = False) -> bool:
     return False
 
 
+def _is_current_slot_already_handled() -> bool:
+    """동일 3시간 KST 정시 슬롯(00/03/06/09/12/15/18/21시)에 이미 발송·실행 중인 다른 런이 있는지 확인합니다."""
+    now_kst = datetime.now(KST)
+    slot_h = (now_kst.hour // 3) * 3
+    slot_start_utc = now_kst.replace(hour=slot_h, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+    cutoff_utc = slot_start_utc - timedelta(seconds=120)
+
+    cur_run_id = os.getenv("GITHUB_RUN_ID", "").strip()
+    gh_token = os.getenv("GITHUB_TOKEN", "").strip()
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    if gh_token:
+        headers["Authorization"] = f"Bearer {gh_token}"
+
+    try:
+        r = requests.get(
+            "https://api.github.com/repos/chartbook-v3/chartbook-news-bot/actions/workflows/news_digest.yml/runs?per_page=10",
+            headers=headers,
+            verify=False,
+            timeout=(4, 8),
+        )
+        if r.status_code != 200:
+            return False
+        for run in r.json().get("workflow_runs", []):
+            rid = str(run.get("id", ""))
+            if cur_run_id and rid == cur_run_id:
+                continue
+            ca = run.get("created_at") or ""
+            if not ca:
+                continue
+            try:
+                ca_dt = datetime.fromisoformat(ca.replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if ca_dt < cutoff_utc:
+                continue
+            st = (run.get("status") or "").lower()
+            conc = (run.get("conclusion") or "").lower()
+            if st in ("in_progress", "queued") or (st == "completed" and conc == "success"):
+                print(
+                    f"[SKIP] Slot {now_kst.strftime('%Y-%m-%d')} {slot_h:02d}:00 KST already handled "
+                    f"by run {rid} (status={st}, conclusion={conc})."
+                )
+                return True
+    except Exception as e:
+        print(f"[WARN] Slot dedup check failed (continuing): {e}")
+    return False
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Chart Book News Brief (3-Hour Dynamic Digest)")
     parser.add_argument("--hours", type=float, default=3.0, help="요약 대상 시간 범위(시간)")
     parser.add_argument("--exact-slot", action="store_true", help="3시간 정시 슬롯 표기(예: 16:00~19:00 KST)")
+    parser.add_argument("--skip-if-slot-sent", action="store_true", help="동일 3시간 정시 슬롯 기발송 시 중복 발송 생략")
     parser.add_argument("--dry-run", action="store_true", help="텔레그램 미발송, 콘솔 출력만 수행")
     args = parser.parse_args()
+
+    if args.skip_if_slot_sent and _is_current_slot_already_handled():
+        return
 
     articles, news_cnt, excl_cnt = collect_recent_articles(hours=args.hours)
     excl_in_clusters = sum(1 for a in articles if a.get("is_exclusive"))
