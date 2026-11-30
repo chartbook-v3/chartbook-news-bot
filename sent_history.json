@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796012756,
+  "updated_at": 1796012903,
   "id_hashes": [
-    "b3563bb444d636522efe15d6349b5a9fda73099d2f1a04da31db54ca62c93bec",
-    "410935da1e685b762907f9c8c3113f46de1cc8d8641aebd644f5767049ca67f1",
-    "c187ce1976e872f493f11ab30b679de242c7e91ee1dcdf4f49660c62bd8f8283",
-    "9af6e2ddc11a3a8f1a5edea52c1ed7c729359f29392cefdd47de2bbd32a4a8cd",
-    "330e2d4656dbdaff8b65810717801682b04108172f084d8bfa0febf1230aaad8",
-    "764c1542004b960fd16c56a8df1577d7f403667c75423070ef2a65deb4ddfacf",
     "fd0fda94b6972e6e89cd9bc519bcbe447aec87df33848ca83b9142f8e465eb52",
     "e960318f6bf3501fe3d7e70a38aafaeb627a93d4ec1d9dffd8c67cb92bfc7800",
     "b40c1624047a6058deb46a851761f7e82e04b7b0a8f2222102a8a50abc041f32",
@@ -4000,15 +3994,15 @@
     "cd54988a4c14030ffcb21697f6792438d515aa04baee768920af7149317def84",
     "7818c08c518393c8d78d8d87a0e1ab129dc22519642e406c6dc6fad6a2ec5758",
     "9371dcb5e35ebf3a36c40c32721f602c679961c0a5bc1b5ec1736f0bdc3b99f6",
-    "8e3c859d32dc466d7814fe9985b1430505311178aef0ed8c1e36e332656f4168"
+    "8e3c859d32dc466d7814fe9985b1430505311178aef0ed8c1e36e332656f4168",
+    "c6291e1c494f34cc6e9dee316ea8e87ca10dd018a7295cb6749d2deab4950b75",
+    "ce28182b6e25fc4f7bad757979ad5f4374ea68bafeb47b8d658ad4f7f842d6f5",
+    "a8b4acdba46a2a60380d272a396faa6a533f38fdcb1a611f05dd3f4da400b3a3",
+    "c8e1bec1633bc45525832dbccf42f29f2d0d68c5989dae5afc015a5820c9c92d",
+    "3684cea5ba370111817a4fce9cf21b99d7db9b8ffc999f714e75f32da94f62bd",
+    "157c777637ae80eb25d123dea830552b8b272f5fd4a1e47975ab671dbc512db9"
   ],
   "title_hashes": [
-    "92cacbf749cad61e4d0096fdadd396cf9e3e4c866e22ba0874bc2f11abeab61d",
-    "01f6aa05560045beb354757ac7711783e2dccfb0a47c850433658db2942f7bfd",
-    "1667cd3f23a19b72b1126d22e75132f908c2d4c06861d6049a5f4cf354b49a01",
-    "cf252f95e7aec17598a25483b015455a4fbde81dfec32dd9b1b398a7ea036f0a",
-    "8961ba065ad24c8cc8b54cb1c2c0536f5353243e1b7164fee696ce81a2c89455",
-    "1e8b267ae25b3b0f0d46015e30d38da78b1c7f94a62f8ab8dde6ab967f1435ad",
     "7ca0e7260fed36f7ef29d4b38cfbed413e2d23145518f8a448b3d0feca6c3110",
     "8d4002751bc0c40c134c17fb079c9d3df8e2c1cdd92352cfb2b8080ef18b75ee",
     "d0328c7f5b551a695b3ae2a5da351299129b9ab0b48c9c9f4425284d6593a1c1",
@@ -8002,16 +7996,15 @@
     "3a263fe673e36f2969d6dc5174b5f059e3d8668b7341cafee56719f264bbb036",
     "eca601d86c360785031fb6ebf41a62947d70612a1c88a77aca3e6ca25f2ffbdd",
     "9aba1dee92cdf612299d77f53da628d66953b275df157d26bb7bc7f6742560aa",
-    "00785b90cb14b86b6ace65c8f9506e83f8a91b529e56b67d396dd854be140883"
+    "00785b90cb14b86b6ace65c8f9506e83f8a91b529e56b67d396dd854be140883",
+    "c67a9bd929ca051d292d5fe060c067b409ab217bef3ae023da68e4015018324c",
+    "51560c265ab9e57efd484e8f4447eb78739606654d687ee996b1c5b0611bce77",
+    "c9105950e55f309c5f9e566b4972917de2294a378caab3466c7ae8dd5381e68f",
+    "345df8c221f72dcb82b5462510167b8558e1b7b4acc5aca0a0a6144f4ab666b0",
+    "09af2ee298a8f8e484b6207d8c10bba851f6530f68f383489c09ffd2fa341bfa",
+    "795ce0acefa5f46dee2d28aa42085efca18a0104cabbcc68c609d6ed19a6d71c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "NVIDIA’s Shoddy GPU Drivers Caused “NVContainer” Process To Write 27TB On A User’s SSD In Just 5 Months, Prompting Him To Disable All Services",
-      "title_ko": "엔비디아 GPU 드라이버 결함으로 'NVContainer' 프로세스가 5개월간 SSD에 27TB 데이터 쓰기 발생, 사용자 서비스 전면 중단 조치",
-      "url": "https://wccftech.com/nvidia-gpu-drivers-nvcontainer-27tb-ssd-writes-disable-services/",
-      "ts": 1795973913
-    },
     {
       "source": "The Verge",
       "title_en": "Musk refused to see the results of his feeding USAID to “the wood chipper.”",
@@ -11504,6 +11497,13 @@
       "title_ko": "드론이 러시아 칼루가의 산업 현장을 공격해 한 명이 사망했습니다: 러시아 뉴스와이어 주지사 인용문",
       "url": "https://www.financialjuice.com/News/9872155/Drones-strike-industrial-site-in-Russias-Kaluga-one-person-dead-Russian-newswires-quote-governor.aspx?xy=rss",
       "ts": 1796012605
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US ISSUES TSUNAMI ADVISORY FOR STRETCH OF ALEUTIAN ISLANDS FROM SAMALGA PASS TO ATTU",
+      "title_ko": "미국, 알류샨 열도 사말가 패스-아투 구간 쓰나미 경보 발령",
+      "url": "https://t.me/marketfeed/1087120",
+      "ts": 1796012777
     }
   ]
 }
