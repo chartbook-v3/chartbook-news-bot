@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796015441,
+  "updated_at": 1796015601,
   "id_hashes": [
-    "964836fe0d60c24270c721e07dbac2cb37d2d06016efa99b203be16a14b930d2",
-    "f05df5db35417f03d43e9c58d815cdee732047ed63a5c7692c6dba6b1a021c20",
-    "959a50e7d31ee97d9cba1cbde4cad3126d723187278df39dc8c8072d12108008",
-    "bfbc23f31c16ce07c5cb7886151d2ce018f245d61259a6ea350ccb671ad79590",
     "e59d857531702fdff6d5bf403bf7ca8c3f3b9639293421c237a1816d904eb66a",
     "7251c9c39609fd7b06e23c7fc58d569b86f731ad18dace2b8a1bd78b92e7fa18",
     "0130b773c9d1119cc9947d064ec3a0f0e2ccc9963340b68d38f7c5280cc5b791",
@@ -4000,13 +3996,13 @@
     "c52ebab642c45b335dada6290dd1c9d9e39ce66c3eae1337fc069e3a2b52c304",
     "06a4dff15760eea4ee11cd2ebc62fb736493154cfed1976c0310fc669c252a03",
     "1cbaf2b0285f649dce4c71e6e480bb0050bda2e0837c6d92aaacd051f0fc1150",
-    "d9a40cb785ffa62d84a86621f0686ddc81f0c176618987324f193821d3540ca2"
+    "d9a40cb785ffa62d84a86621f0686ddc81f0c176618987324f193821d3540ca2",
+    "0b8eebd6ba4b89cf768cbae6b1baa065d4f5916e1d8c0e21402cc1b900fc1f5c",
+    "395fb78960aa8cafa30133184c3b35e6d3f0d18b7a28ad8ebabb504feb45b66b",
+    "2a1bdc1b7c7987d35c776e658159e3dc5e52a4aea6facb4a87ab67a8dd730a60",
+    "5899f9d42fe28036ce4138fc6179e8b3d98fff72255135601704b5dcd82289d6"
   ],
   "title_hashes": [
-    "bcc30cff3a7feea00980449c453085d7075cb091dd33b103e2f86b19ff6336d1",
-    "875b5bdcc148e2dff5cb5761c435a6f1a23a187097449cbe8c868f4875e0705c",
-    "d7e80bf5fa6a17a012a6c616a866c4ba6e34f490a1bb89e43f5ef5d9e3836d12",
-    "32257a9f90e74bf6550695b9edfc0b8d903b439605273eb09ce5fb056e20053a",
     "ac4b90f81c6cf0d7649a8c71cb26a2e9bf9e570a52f82e8d25896eb005eb3162",
     "48f0c1940ed0fa683d03f9d9c14247c9ef9fafeb97a02f162e6329a112296d59",
     "b83e3387cfa4d82cff20321a39e703fbb98ae8acbebd40ac56a23664ce8d5353",
@@ -8002,23 +7998,13 @@
     "4d27eb9b48c343154e8aa5f230f32a7b8fa935269990b76d67cc1712e9484636",
     "7cbf230543ee973dd39688d1b26247e7ebc6acc5425e201337a993600204e892",
     "db3a9cd7161970506e9789192b1811ebe6d64631a22c75c78847bc2d802b9bd4",
-    "cad6c2b87c2a1070425b483159c868691f0415336ea839411c40f75b2c3b6ba6"
+    "cad6c2b87c2a1070425b483159c868691f0415336ea839411c40f75b2c3b6ba6",
+    "d846f4a56a662cf46ed456c697858a4d854346f21c984ac9f16be458681058ba",
+    "201608ab3120b242b2aeea625e6461d1a9248f844300d034ca88805c8bdf9252",
+    "716bdf377b0978cdc26ae5bfc381a20aab6c43be9f18f230bbd5b5fc07594010",
+    "9fed5f0d98b828ee56c9c5c6db2d57fd421b892297748e29fd0098406c436a56"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "AI 에이전트 시대로…글로벌 클라우드 축제 'AWS 리인벤트' 개막",
-      "title_ko": "AI 에이전트 시대로…글로벌 클라우드 축제 'AWS 리인벤트' 개막",
-      "url": "https://www.yna.co.kr/view/AKR20261129009300017",
-      "ts": 1795987963
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "SPANISH CONSERVATIVES DECLARE ELECTION VICTORY",
-      "title_ko": "스페인 보수당, 총선 승리 선언",
-      "url": "https://t.me/marketfeed/1086922",
-      "ts": 1795988034
-    },
     {
       "source": "MarketFeed",
       "title_en": "MICROCHIP SAYS IT WILL SPIN OFF ITS DATA CENTRE UNIT AS PMC SOLUTIONS, WITH STANDALONE OPERATIONS TO BEGIN APRIL 1, 2027, AND PLANS AN IPO WITHIN 12-18 MONTHS, RETAINING AT LEAST AN 80% STAKE AFTER THE IPO",
@@ -11504,6 +11490,20 @@
       "title_ko": "한국원자력환경공단, 자율주행 로봇 모베드 도입",
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6370514",
       "ts": 1796015383
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "IPARK현대산업개발, 광주 산수·서울 방화서 잇달아 수주",
+      "title_ko": "IPARK현대산업개발, 광주 산수·서울 방화서 잇달아 수주",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447247",
+      "ts": 1796015474
+    },
+    {
+      "source": "뉴스톱",
+      "title_en": "HB인베스트, 루미르서 82억 회수…잔여 지분도 수익 구간",
+      "title_ko": "HB인베스트, 루미르서 82억 회수…잔여 지분도 수익 구간",
+      "url": "https://www.newstopkorea.com/ko-kr/articles/49392",
+      "ts": 1796015538
     }
   ]
 }
