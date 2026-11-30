@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796057594,
+  "updated_at": 1796057757,
   "id_hashes": [
-    "59fc32712c4b9632320441c366683f6e29c387820933fc7d82daaf67bef87888",
-    "e7e5aeb383e2855320ab874ee1d33bf45838fe848d580d496c4ea226464779c9",
-    "0afe3bbd05350905b908107f496c6f5425f1c4addc88e2400f8f6b97d9748a6d",
-    "7265da4605cac7e94e4e847cba30f5f849cc498775c57a2893fc38fff8bada72",
-    "c95053a0a929a29b84ab06983d115881e31a7f3a44c02d31f4a5ccd52c8985a8",
-    "c4b17de1b8275abdacbf51ae27dfd5ecefde84b1db37bf9b86bad3b6c4171b72",
-    "f494644da9f4d966cb0fdb6726aff3a825cbcf81ecc17f6626ff836ad22b9675",
-    "fca8d3d00c19546c7f8127da8293832afed55a49ec3be59cf403f4235a5618ad",
-    "5969ffcd69081c77418f29e2230641b04f3efeb6a8b90edd4cc85558684f5e93",
-    "fd4e2246924b1c37345b48f576197d0834541da1d3fff5f8764993ae5c435671",
-    "b59f0b7cb646fda860ac4f6766b69e08af40313c458ce0ba70f178a702a70b4e",
-    "8e8cb38f707861d739a9ee99be13905a93507b9dc9821db32bb27b12b9f0d8f2",
-    "48f2ed499f6bdec3f692613a5133e5e671f3dc388bf22a499e4036a6a4a1f63d",
-    "ced4f9149f60e7c744c329528fe841330886354b02f67cc759ccd7275f71d5e9",
     "e65504237ce8edef68205fb5afa93f411c6fed4b1f3ee3641ea5394f91ec3400",
     "d46812649790cec5756e0110a86d1b952b07c71631fe9b33b9123f0c65a37673",
     "97e66db3a5675cb055bf5cf66400b23545a24917973cb8bae7e73ef0eab354e0",
@@ -4000,22 +3986,23 @@
     "dc234488e48dc8c6a09cedf34c90955091491fb7f89d4c0011e83b3326c29ee4",
     "179cd3c6e8aeee82f42e2b39247d9cf9e279cab10402e0c9ca58ba06785ade63",
     "3fa7263a0199d836902ff3b20f8ba16f830225f34d37d8d30b684d74dc272dd4",
-    "4ec8742af9a3b6f91cdefabfa03abb2d25155175f7a9d8b0935ba1714311a9ce"
+    "4ec8742af9a3b6f91cdefabfa03abb2d25155175f7a9d8b0935ba1714311a9ce",
+    "3d5ec63623f988bd2a7d7030909972e6f4ad9e97e8b411f370f101b111ca5be4",
+    "8d69b25bd3d5970674f69332e0548b51d33e8ca2583aff2d0cc1c0d65b7a5c36",
+    "bd32c741c107fa9ab24117773403f25ebea0ab9ec9bb9392227a39d69588532c",
+    "2c7a18f3d8ffbc4cb9f57cf8035b2711051e65ddce5f2d79c632610b12b91278",
+    "5890db46cce3662be95746c4ae75b31909176adb48abc36c863e3da7ac02702e",
+    "631e3a276afe023bf2289302e06d4d2d2dc488925a0da78657a3f755aae8658c",
+    "acfb27a2b4f42cbe9224e1a97e206b2ff8f1f61fc3fdcdcd761769d1f28e2503",
+    "a55bd6c96ca9fb41d3c1ea404091cb292be9f9007888ab33127c9f2ce0cf5894",
+    "7c4f468118cf8dea9625969f1eea253ea72a5fcbfc65bf68c5d07da9300f78f0",
+    "7d3ef3f5f13cc299b215a4af1bb1d382895e193b7674596abeb4b59c26d4a3d4",
+    "17320f06e7cf5fac6c64d71f2c5a58f12c53bb9d1833e71483aec45fc8e0283d",
+    "bf4afea6bd7ec90f46a6085efedf33ab595d1991d82d06851af915d1387f9a80",
+    "d6bdb12a5f8d5e8ec44f8eacee67acb6226a007b5288836d1f506f5d0f86ecd6",
+    "91cd1179e59e49fa600cf35583b658e9c96925cfe9ddb1b2e19de8ec600ca1ae"
   ],
   "title_hashes": [
-    "2d7347d518a29767b7a17f369afa7604b90d0aefe13d42fc997cb4c92f72f6ea",
-    "df58589851836d7a682d7a43dc55cf0479671f8cc7c9b8b6af610fe0bb3f75e4",
-    "3c6491404c5af783d4476254475709edf34a0288f8c0eb6bf9bac1527f77b292",
-    "3faa4c4b699fcc6ba84d44809c588d3d0b2927d85351cf9739b4c01664054669",
-    "f5ae3c255b04f455895523b772297481cb1227d20ed89350d21613952cebf73d",
-    "3144b7255039f4bfafaa5acb727c72de05fb73b2e70385aecf028c7dc85ae3fa",
-    "b5605215cb0e946c9a1957a9c66e73aaf09d9595e6ce0dfdc8c9bb7f2a68f841",
-    "78132a54b30e9a398cc31ddc37122caac16d33bdb69b8df8e6c1ddb272334747",
-    "a1e0d6b5fac85c2dacb1d3c14fb9b977b7f4051e7c6e1087ee5a17b640bcefd6",
-    "0eb0340659a8ba0c1ab3962c8b35c33b69550a227f1be2014843d20a64f005d3",
-    "689ca75716e5f70b99943905216db8fe4d31d766c1e1ecd07907e6288f9415c7",
-    "c86fa99d1e58d8c96d21f09780bde89ee1142c9db9314609c6738966cde2803b",
-    "1784e61a8ca38021fd555feae1522e34bc0602d1183930070bdd99d0682d8b09",
     "454b046ded7ce190c03926f0b411bc088fe08fb61ede56c29bb4b718cc062296",
     "997dd76e2410ebe12e7e2e391a89257da953449b5be401544db4608042177239",
     "6b696a24404d32703f0293ee1dc639441b0ccf31802a49aa0c72fd01d272ce4b",
@@ -8002,7 +7989,20 @@
     "d520fef7a01bd52aa64b1cbec19ad43afcc713b13d5e2da85a9836c03402b8c6",
     "52fef334963bc0d44f0e227f938f1b7038bd76ec72a4f21d8d446395c0493724",
     "d557620cbc238edbb5caea5888b485975d8637c18826ac1af1aaa2ebbf893683",
-    "d6a67fe6c6d5ac848c22048df51b8aaf231a8cd45528e1a1ceca4ec7cbfa5932"
+    "d6a67fe6c6d5ac848c22048df51b8aaf231a8cd45528e1a1ceca4ec7cbfa5932",
+    "df8ebac91ffcac2bee80a81d981b87f6016df3da585cd1ae619d680c22fe456c",
+    "58738ab63913010fa4dfe6fbca9599cb4a8081c3c4daf2050fb94046ac35d175",
+    "589396cef3717f84b4ad4fcbd02a0ad3d69c1afd593c7a10f9759195752adf59",
+    "19d48e9a2bc758f1ff6045f82d176b57b5c5478d1f0efb11330d7014734d2d72",
+    "180fe0fa0fc7dd65cf772c8e4bd492453058f4bcdff0366b45114ec9463079aa",
+    "df3e953f2cd6451524b7167247317251e040aad5aa1035ce3918126fdf5fc010",
+    "6b5dab4bd548d23ecddefccacfd07347421352f090eb302e8bd0f5f950ba5a32",
+    "71813de663c1f1672b870c1db0a50e83e61a393850ffc73dfa95b9103bfc465c",
+    "41ebce233919158ba17a49f966ec9298b811fa24703f240f35dc7412c0d7dbe0",
+    "d080600812f8e62ce28dc496754923998725dcac679e7dc3c1608a22f0403af3",
+    "a615910f459a47766315725d30c0fe596a94f14736733bc8a105a61440b3a383",
+    "00843d0afa1c1e19d82e44e96d8c302494c21d8e9dece48371964ae3cfbe1291",
+    "684f2e36378e076da052860c20d0da1ab8c7010283f3bfb23279c17699c84bfa"
   ],
   "recent_sent_articles": [
     {
@@ -14948,6 +14948,48 @@
       "title_ko": "JAPAN PLANS TO EXTEND AUTONOMOUS VEHICLE RECALLS TO SOFTWARE DEVELOPERS",
       "url": "https://t.me/marketfeed/1087567",
       "ts": 1796057444
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "BRODSKY & SMITH SHAREHOLDER UPDATE: Notifying Investors of the Following Investigations: Ashland Inc. (NYSE – ASH), Insmed Incorporated (Nasdaq – INSM), Kinetik Holdings Inc. (NYSE – KNTK), Zsca",
+      "title_ko": "BRODSKY & SMITH 주주 업데이트: 다음 조사에 대해 투자자에게 통보: Ashland Inc.(NYSE – ASH), Insmed Incorporated(Nasdaq – INSM), Kinetik Holdings Inc.(NYSE – KNTK), Zsca",
+      "url": "https://www.streetinsider.com/Globe+Newswire/BRODSKY+%26+SMITH+SHAREHOLDER+UPDATE%3A+Notifying+Investors+of+the+Following+Investigations%3A+Ashland+Inc.+%28NYSE+%E2%80%93+ASH%29%2C+Insmed+Incorporated+%28Nasdaq+%E2%80%93+INSM%29%2C+Kinetik+Holdings+Inc.+%28NYSE+%E2%80%93+KNTK%29%2C+Zsca/27413206.html",
+      "ts": 1796057624
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "AMUNDI URGES PATIENCE AS AI SELLOFF SHAKES GLOBAL MARKETS",
+      "title_ko": "AMUNDI, AI 매도가 글로벌 시장을 뒤흔들 때 인내심을 촉구",
+      "url": "https://t.me/marketfeed/1087568",
+      "ts": 1796057682
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Fed Expected To Continue Raising Rates, Shining Spotlight On Xtrackers’ T-Bill ETF TRSY",
+      "title_ko": "연준은 계속해서 금리를 인상할 것으로 예상되며 Xtrackers의 T-Bill ETF TRSY에 주목을 받을 것입니다",
+      "url": "https://www.benzinga.com/partner/etfs/specialty-etfs/26/11/63712129/fed-expected-continue-raising-rates-shining-spotlight-xtrackers-t-bill-etf-trsy",
+      "ts": 1796057749
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "EU Warns Greer That Bill to Curb ASML Exports Would Hurt Economy",
+      "title_ko": "EU, ASML 수출을 억제하는 법안이 경제에 해를 끼칠 것이라고 Greer에게 경고",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/eu-warns-greer-that-bill-to-curb-asml-exports-would-hurt-economy",
+      "ts": 1796057751
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: SPOT BITCOIN ETFS RECORD OVER $5,700,000,000 WORTH OF NET $BTC OUTFLOWS IN NOVEMBER.",
+      "title_ko": "JUST IN: 현물 비트코인 ​​ETF가 11월에 순 $BTC 유출액 중 $5,700,000,000 이상의 가치를 기록",
+      "url": "https://t.me/marketfeed/1087569",
+      "ts": 1796057753
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Amazon Connect to add agentic customer service features. $AMZN",
+      "title_ko": "상담원 고객 서비스 기능을 추가하는 Amazon Connect. $AMZN",
+      "url": "https://www.financialjuice.com/News/9873146/Amazon-Connect-to-add-agentic-customer-service-features-AMZN.aspx?xy=rss",
+      "ts": 1796057756
     }
   ]
 }
