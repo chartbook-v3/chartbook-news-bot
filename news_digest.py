@@ -114,10 +114,17 @@ def strip_emojis(text: str) -> str:
     return cleaned.strip()
 
 
-def _get_gemini_api_key() -> str | None:
-    api_key = os.getenv("GEMINI_API_KEY", "").strip()
-    if api_key:
-        return api_key
+def _get_gemini_api_keys() -> list[tuple[str, str]]:
+    """요약 전용 키(DIGEST_GEMINI_API_KEY)를 최우선으로 두고, 백업 키까지 순서대로 반환합니다."""
+    keys: list[tuple[str, str]] = []
+    seen: set[str] = set()
+
+    for env_name in ("DIGEST_GEMINI_API_KEY", "GEMINI_API_KEY"):
+        val = os.getenv(env_name, "").strip()
+        if val and val not in seen:
+            keys.append((env_name, val))
+            seen.add(val)
+
     if TELEGRAM_BOT_TOKEN:
         try:
             tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
@@ -126,10 +133,13 @@ def _get_gemini_api_key() -> str | None:
                 + hashlib.sha256(tg_bytes + b"::chartbook_gemini_v2").digest()
             )
             enc_bytes = bytes.fromhex(GEMINI_CIPHERTEXT_HEX)
-            return bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8")
+            dec = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8").strip()
+            if dec and dec not in seen:
+                keys.append(("FALLBACK_SHARED_KEY", dec))
+                seen.add(dec)
         except Exception:
             pass
-    return None
+    return keys
 
 
 def is_quiet_hours_kst(now_kst: datetime | None = None) -> bool:
@@ -300,9 +310,9 @@ def _parse_json_response(raw_text: str) -> dict | None:
 
 
 def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | None:
-    api_key = _get_gemini_api_key()
-    if not api_key:
-        print("[ERROR] GEMINI_API_KEY not found.")
+    api_keys = _get_gemini_api_keys()
+    if not api_keys:
+        print("[ERROR] No Gemini API key found.")
         return None
 
     lines = []
@@ -357,6 +367,7 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
     models = [
         "gemini-3-flash-preview",
         "gemini-3.1-flash-lite",
+        "gemini-3.1-flash-lite-preview",
         "gemini-flash-lite-latest",
     ]
     payload_fast = {
@@ -384,33 +395,54 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
         },
     }
 
-    for model in models:
-        try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-            resp = requests.post(url, json=payload_fast, verify=False, timeout=(6, 35))
-            if resp.status_code == 400:
-                resp = requests.post(url, json=payload_fallback, verify=False, timeout=(6, 35))
-            if resp.status_code == 400:
-                resp = requests.post(url, json=payload_plain, verify=False, timeout=(6, 35))
+    for key_label, api_key in api_keys:
+        for model in models:
+            try:
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+                resp = requests.post(url, json=payload_fast, verify=False, timeout=(6, 35))
+                if resp.status_code == 400:
+                    resp = requests.post(url, json=payload_fallback, verify=False, timeout=(6, 35))
+                if resp.status_code == 400:
+                    resp = requests.post(url, json=payload_plain, verify=False, timeout=(6, 35))
 
-            if resp.status_code == 200:
-                data = resp.json()
-                cands = data.get("candidates") or []
-                if not cands:
-                    continue
-                parts = cands[0].get("content", {}).get("parts") or []
-                raw_text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
-                parsed = _parse_json_response(raw_text)
-                if parsed and parsed.get("sectors"):
-                    print(f"[INFO] Brief generated via {model}")
-                    return parsed
-                print(f"[WARN] {model} returned unparseable JSON.")
-            else:
-                print(f"[WARN] {model} HTTP {resp.status_code}: {resp.text[:160]}")
-        except Exception as e:
-            print(f"[WARN] {model} exception: {e}")
+                if resp.status_code == 200:
+                    data = resp.json()
+                    cands = data.get("candidates") or []
+                    if not cands:
+                        continue
+                    parts = cands[0].get("content", {}).get("parts") or []
+                    raw_text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
+                    parsed = _parse_json_response(raw_text)
+                    if parsed and parsed.get("sectors"):
+                        print(f"[INFO] Brief generated via {model} ({key_label})")
+                        return parsed
+                    print(f"[WARN] {model} ({key_label}) returned unparseable JSON.")
+                else:
+                    print(f"[WARN] {model} ({key_label}) HTTP {resp.status_code}: {resp.text[:160]}")
+            except Exception as e:
+                print(f"[WARN] {model} ({key_label}) exception: {e}")
 
     return None
+
+
+def build_fallback_brief(articles: list[dict]) -> dict:
+    """모든 AI 모델이 일시 장애/한도 초과일 때 화제도 상위 기사 기반으로 비상 브리핑을 구성합니다."""
+    regular_items = []
+    excl_items = []
+    for idx, art in enumerate(articles, start=1):
+        entry = {"id": idx, "headline": art["title_ko"]}
+        if art.get("is_exclusive"):
+            if len(excl_items) < 4:
+                excl_items.append(entry)
+        else:
+            if len(regular_items) < 8:
+                regular_items.append(entry)
+    sectors = []
+    if regular_items:
+        sectors.append({"name": "주요 인기 뉴스", "items": regular_items[:5]})
+    if excl_items:
+        sectors.append({"name": "단독", "items": excl_items})
+    return {"sectors": sectors}
 
 
 def _fmt_source_link(art: dict) -> str:
@@ -599,8 +631,8 @@ def main() -> None:
     id_map = {idx: art for idx, art in enumerate(articles, start=1)}
     digest = generate_dynamic_brief(articles, hours=args.hours)
     if not digest:
-        print("[ERROR] Failed to generate brief data from Gemini.")
-        sys.exit(1)
+        print("[WARN] All Gemini models failed; falling back to rule-based top brief.")
+        digest = build_fallback_brief(articles)
 
     window_label = _time_window_label(args.hours, exact_slot=args.exact_slot)
     msg, selected_cnt = render_brief(digest, id_map, window_label)
