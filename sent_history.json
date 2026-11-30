@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796066601,
+  "updated_at": 1796066749,
   "id_hashes": [
-    "277b4181aaf9afcebcfb1e820a3ab756f087362545234b0a392a87b9e7136350",
-    "c20768066a00875c82bd8006bb3b48cafd4f7f52336fdfbbe5cfd2651783f8a9",
-    "37f0dd66df9ebd4096d198eca13b27784d0230194d929d27213d746c2928e92e",
-    "181c555bd6e4fa89208445ea6bdaf842a14fa9d1d2784d091893a4a3bd96709a",
     "4eb14f7ee549537e9f8945f1ceaadd08f2c924f5d024cdcc4ea8d58b4a17831c",
     "e5dd0332b5565d5150306ea00bdf91a26c0274cd874ac8114d995ac26c74b1b3",
     "334c31053b5a51a93aafa0d44d9dd776a07084610828959e96b9e117f94d0430",
@@ -4000,12 +3996,13 @@
     "e503d34ab0cc6336a3069de1735a842cf476f26e16b4e9b02106a07a4e5e686f",
     "6b87f90b7e46c4fde0351aa139bb40072cf293a5c45a2ed2c47c71c6dc472231",
     "4d352dbf3c73f14d26218b133d63cefdfe4d480efe2449bb9ad1c11f6f6913da",
-    "e69471c861cf93d37b00eecc9cafa67e7efaf984ecf7d274819592bf82dee25a"
+    "e69471c861cf93d37b00eecc9cafa67e7efaf984ecf7d274819592bf82dee25a",
+    "ec0cf37cd9e219527e5f2e0a1b45016a0d62c814a83229a8a4ee980db4d9b590",
+    "b01a92c69d4b672aaa97e4b97e9b324448dca1a9912871c3f0bc84589bc2e540",
+    "61d9d1d4227bb12588229fba100a8c4042a64eb7b18c1afd627be1265355ef4f",
+    "241fff4529210f79af97f7a5e45069c5480ea86552ee032085c4091e00b3a7cb"
   ],
   "title_hashes": [
-    "6c14d48bc539aaaf1716945f96e9c1beabe9ad19d76d9b83e192f93e1bdb6b34",
-    "1268eddfacd0609d19468450064ac1d4633c23236d39b3d8eb68c55eba5d6fd7",
-    "356c1b911c2cbca4696626cca8a138c400cdbd0ea6676130dc7305426ad33d72",
     "8b966f9ddd285c33b288854815af94cc311adb725d393c58c33ed456da3b4fd4",
     "5a24f12d3affd4f184de08743668035bac54c3e939808051760a3162dbef44e2",
     "163c5edd9dc7b3f4f90b3fb67ce6d1ff9f4051995d3919b1ccc44f834e815259",
@@ -8002,23 +7999,12 @@
     "672232401449dd647d7378f6cf83c1466913e49a0c6cf9b526fd1f43fde4dcde",
     "d69575191b3a9cf6ee4c7546cc814671008188c4c28a04f84a487b15d5e2f7e4",
     "321671f7598b3908628f208a85d4086ab975f20de8e70ba58341f0698a04c715",
-    "5bcdea541f4e066879397fb1fd0c72cb87ef5d19ca05d64445c63bea7c23e448"
+    "5bcdea541f4e066879397fb1fd0c72cb87ef5d19ca05d64445c63bea7c23e448",
+    "8ab005b6d27141ff5c51e189c7fcec8441bf0fc50c6a0320caae2af0d3703256",
+    "9959f3655a50e79dacf7fc092b08acb41cf8219b4dd6d93a7de1d5216f806164",
+    "4a9e269cf61756b728603244b8e8b9318328c54818b970ae0d2ab0e8ca18d917"
   ],
   "recent_sent_articles": [
-    {
-      "source": "딜사이트",
-      "title_en": "中 광통신에 3조원 추가 투자…韓 기업 기회이자 위협",
-      "title_ko": "中 광통신에 3조원 추가 투자…韓 기업 기회이자 위협",
-      "url": "https://dealsite.co.kr/articles/173746",
-      "ts": 1796008454
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "\"K-반도체 '변곡점', 미래 경쟁력 위기감…새 성장 기회 고민해야\"",
-      "title_ko": "\"K-반도체 '변곡점', 미래 경쟁력 위기감…새 성장 기회 고민해야\"",
-      "url": "https://www.news1.kr/industry/general-industry/6368737",
-      "ts": 1796008458
-    },
     {
       "source": "뉴스1",
       "title_en": "유튜브 보험광고 첫 제재…상담 전화번호·카카오톡 안내도 '광고'",
@@ -15004,6 +14990,20 @@
       "title_ko": "세 소식통에 따르면 러시아 독점 화물선이 이집트 해안에서 침몰했을 가능성이 있다",
       "url": "https://www.streetinsider.com/Reuters/Exclusive-Russian+cargo+ship+possibly+sank+off+Egypts+coast%2C+three+sources+say/27413956.html",
       "ts": 1796066600
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Audioboom Announces Acquisition of Sonoro Global Media Corp., the Leading Spanish-Language Podcast Network",
+      "title_ko": "Audioboom, 최고의 스페인어 팟캐스트 네트워크인 Sonoro Global Media Corp. 인수 발표",
+      "url": "https://www.streetinsider.com/PRNewswire/Audioboom+Announces+Acquisition+of+Sonoro+Global+Media+Corp.%2C+the+Leading+Spanish-Language+Podcast+Network/27413958.html",
+      "ts": 1796066622
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDI-LED COALITION: A GAS FACILITY AT KHAMIS MUSHAIT CAME UNDER A DRONE ATTACK BY YEMEN'S HOUTHIS",
+      "title_ko": "사우디 주도 연합: 카미스 무샤트의 가스 시설이 예멘 후티 반군의 드론 공격을 받았습니다",
+      "url": "https://t.me/marketfeed/1087617",
+      "ts": 1796066685
     }
   ]
 }
