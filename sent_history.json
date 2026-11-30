@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796035970,
+  "updated_at": 1796036124,
   "id_hashes": [
-    "7c10c139c456b39861bec5e2befd2cce40727df9123d959b37fce918e6d996fc",
-    "0935be1671db60bfbcc37b902c0148e6c4f7d437e074afe09f948470b85b1281",
-    "7750f53ee4ea380b109973208ba3c3b0d339619e6fc150ba581a18a959108d6b",
-    "cecca77e942ccefa8a8a7284c8116f8a1bdb7b71124d90268f0f66c31a149b48",
-    "d8511975bc64996d255aee23bd409d5f0f47555ba1ad074183a93e5f79de6580",
-    "5d4bcd0d1c45e5d17e1ae09bb2496e19a48bf7fbae1a7d1b5c6d558cf2ed7339",
     "76bd1355ba40e3347c694a437e9de8d47d410d486f94070b8cad08e80ef15faf",
     "b8463131b2fbc905dd2340e6271e82dd9bb819f73b664602ba5e4c68caf527e6",
     "25b66f537af39d9f0bb7483f756195265a8a37ee128c3601753d8d98cd2d0a74",
@@ -4000,14 +3994,15 @@
     "fadb35f691cc75e809eeeca1537ce65b7729496df2bcb8e74665fc763802028b",
     "63c676ef26f507bda4799741ea3717dee8987a09c8d8cdca0d63d6723881b33f",
     "7a4748c7a6657576852f610f709274da60fef49d642dd5de79f45a315eba575e",
-    "dc17161380997189ab51df9f82fcd09f1d600cc94f7510c603ada5c562805757"
+    "dc17161380997189ab51df9f82fcd09f1d600cc94f7510c603ada5c562805757",
+    "baf91ad77c41f8e5f4f42a10d0a79f6224009f31f41b782feaefef6be20f12a9",
+    "1e29d36680121a1ec12f6bfb230687af604ec22ca945ed2f85d96a643b2be7a1",
+    "e79cfcee593b58ed4fcdc277fe42b7ea3c3a65371653a53d39fc1b73c10df219",
+    "15c5449b5e16900b56d038d0d18331dbb130937baed42f2325c5f94fe45f736e",
+    "551fb953277a68f1b6880676a4e2f27457342c19b822a28665d50d143721fa88",
+    "18b3d16a6a00920015f8f62400a8cdbc59d61bb5ed917f9dacca89239c2ebdc5"
   ],
   "title_hashes": [
-    "412428f5668f3dbd3670eb7d4dbe1ae52291ec7ee24ab11b28da834762e4d254",
-    "587686a55d81ae369f8422d437ee236b6eafac4030aa0686db14b305d59c0c84",
-    "9c0c6b35ef629cd45835da5c812f82b3f0e262c93d2be9e66ff1c7b7737346ed",
-    "b3cca9d3ea6f1965bb1b9b8b2e58f24e835e8f3aaa3fd3ad82c22945d17ded89",
-    "131df5a2fd77dbf51daa3ab6d40162f47479b4cf10c2d8de8f2477be3b31c6da",
     "cc31f66698b99e9fab9cd343612b470e3f2df5355f2fd62fdcda555f071a2d14",
     "b743a39ac38a24c82f73e1a516813b1c8614555fac8575a70617f2094efe0c7b",
     "68a787469bef71226667d74d984f74fb2370692b56e525a9b9e1934627cb64b9",
@@ -8002,7 +7997,12 @@
     "6c0a8fe61c6715131495384a95c48a6018077b9fa79d992b8cc5bc54a41fe646",
     "3df296e1a274e337da2244b6542cbee2b4bece8e6091eacdd025d416c5537907",
     "31e338769ab8f73461128a2e92206996263d8d98a4424a1e7862f07eb0fe4016",
-    "431ffd67cb5c7c5ea243eb5f70feb80aed6c56ca193a1bbebbad23a164310801"
+    "431ffd67cb5c7c5ea243eb5f70feb80aed6c56ca193a1bbebbad23a164310801",
+    "24d8e054d8099da4b436f92a6a8daeb2a5682c14df1e0e72f82115cd8f682972",
+    "58fbd1b8a55ee6d4820cd7f855948722f746bb5768e078509e0b6d0b01adc5c4",
+    "83f42bbeaf14c2f6bd6723b9e586a8a330b096bfb4e591035cda4257c66bdd7f",
+    "1bed05a81b1560a473582624fab8b203f2afbe313db5c0447343f2a6ad3c1905",
+    "9fbc8cb6e2e725db5a5f5fce3277698b9c323d6ab2039d1ec31d8ad963e024c0"
   ],
   "recent_sent_articles": [
     {
@@ -12043,6 +12043,20 @@
       "title_ko": "트럼프, 이란의 화학무기 위협에 의구심 표명 (Axios)",
       "url": "https://wallstreetcn.com/livenews/3207918",
       "ts": 1796035908
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "UKMTO REPORTS TANKER STRUCK BY UNKNOWN PROJECTILE IN HORMUZ NOV 28",
+      "title_ko": "영국 해사무역기구(UKMTO): 11월 28일 호르무즈 해협서 유조선 미상 물체 피격",
+      "url": "https://t.me/marketfeed/1087291",
+      "ts": 1796036060
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "NVIDIA (NVDA) call put ratio 1.6 calls to 1 put amid headlines",
+      "title_ko": "엔비디아(NVDA), 관련 뉴스 속 콜·풋 옵션 비율 1.6대 1 기록",
+      "url": "https://www.streetinsider.com/Options/NVIDIA+%28NVDA%29+call+put+ratio+1.6+calls+to+1+put+amid+headlines/27410267.html",
+      "ts": 1796036123
     }
   ]
 }
