@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796068736,
+  "updated_at": 1796068888,
   "id_hashes": [
-    "d12de52c61253aef997c036d3a6b8c4d792221a8954d4b5df09af3d8e11c6b71",
-    "a9c32de5f22c5fd02acd706bae32ff3be4bac0d52e3b5142240d0044d076dc89",
-    "f75ad084013dc5f2b0987f55e1ea1244bf08ccecb5cbd828964da1e8e4947f79",
     "d119214897550ebc4b33c49b1cf83ecd07efbee1559e25d71c2c08721145947c",
     "111ea285178a88e220450a4adda16ea007720de6d493ff28adeda45727110ffe",
     "9836bd34193698ec9c83ce2a7236e534991bbb64bae664b3537e1f76dad055ea",
@@ -4000,11 +3997,12 @@
     "12129265b839f8a9cee873206da043e3bc9460bbc1dd3af60ae78118c7c27e6d",
     "2ed67737c6b9d95d356aab4bc0ceb0bce551ea2627ba1141dd65e94097bc29c5",
     "1c28e27337a648515b1405d20e4c0a29b9bf98144ba2398736d4a26737ed0669",
-    "323d6740a88cc19294d3ce8acfc97d5b82a8178cee7fdefbe6b8b53a324b228b"
+    "323d6740a88cc19294d3ce8acfc97d5b82a8178cee7fdefbe6b8b53a324b228b",
+    "776d3ae840ac7083f26cd143ac78c746b165d1e2e58576afad6033d002a6b737",
+    "a5f70763c43896e238de04fafec01d17184ab7396a3707c56027976a7bf0f1ae",
+    "3b1175839d3f7b2943f31292a147c09252288c9b8449de92d468f085fb783424"
   ],
   "title_hashes": [
-    "c56b1cdd63d04f3dc1547f73e0a0fc6bcb3b26929b5628411d2a0ee6a158ebbe",
-    "6d6b68a3058c6515bb1a4de90db241401ac52a39ecaddac24b01c62a2994cfa0",
     "02765db59854bff4a581f3430b14a2ceddc0a5a14b4983a6c79aba6959d2ff9b",
     "6e7a4b2ec5026355624f9a88b3d778aa08ffd0d58710606711e546d922e9870e",
     "de7d38a758f5ea51d3f6a761af7d2d0a68f2b5d37a1fc3086ba7e48905c66ff8",
@@ -8002,16 +8000,11 @@
     "30569407de84e4ddda53a16417595e3b8924ea7834e00c5008f3fe7bb682cf33",
     "a1547eff436f590fd39ec05ceba6d6ac501b19a1943239ac972f09129e190faa",
     "3c630a5d0240dbd5c2407a54b7a415fa70bfe0b46ae644fbbdd5ec2e1b25706a",
-    "0431db0933b0265cda0f6af74008c2e733baa56620d09c1e265aac538e6b21b9"
+    "0431db0933b0265cda0f6af74008c2e733baa56620d09c1e265aac538e6b21b9",
+    "4a776c9a4858ed6640377428bb8735db568e6458df71bdf045e0e43183fca3fc",
+    "8a0be900f2527b2b275f93034eb25549f2452a287641c72a3c48c2fa5f46bee1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전기신문",
-      "title_en": "사업체 고용 증가세 이어졌지만…임시일용직 중심으로 늘어",
-      "title_ko": "사업체 고용 증가세 이어졌지만…임시일용직 중심으로 늘어",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375473",
-      "ts": 1796009873
-    },
     {
       "source": "MarketFeed",
       "title_en": "WTI CRUDE RISES OVER 1%, REACHING SESSION HIGH OF $84.06/BARREL",
@@ -15004,6 +14997,13 @@
       "title_ko": "테슬라(TSLA) 콜풋 비율 1.8콜 대 1풋 비율 주가 2.9% 상승",
       "url": "https://www.streetinsider.com/Options/Tesla+%28TSLA%29+call+put+ratio+1.8+calls+to+1+put+as+share+price+up+2.9%25/27414051.html",
       "ts": 1796068735
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia CEO Jensen Huang Can't Be Sidelined, Says Rep. Issa",
+      "title_ko": "엔비디아 CEO 젠슨 황(Jensen Huang)은 외면할 수 없다고 의원 Issa가 전해",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-30/jensen-huang-can-t-be-sidelined-says-rep-issa-video",
+      "ts": 1796068887
     }
   ]
 }
