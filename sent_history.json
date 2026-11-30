@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796075803,
+  "updated_at": 1796075954,
   "id_hashes": [
-    "ee3ac0328209f680be1c821a8c974f7814c242ce413a7b743f7a232f933587d9",
-    "599ff578db9fda3ec6f24f2718836a83f47d659f7d20ee4d0dc71c70367124e1",
-    "f4600f79efded810f01215d60ee6f959fdeb2834de440ce4d0121160e061eb11",
     "ce5c812a2db2311280b738c9fe12afaeae0f690148025ba37e0c95c46839ce59",
     "246926c7e0bf0c18d17b4f8e86b823922ea452fd71d00114fd670419581d4ed3",
     "6860f86b7d8643638b62c9963e5da337138d467afcf784239c72d5dae0fa75ab",
@@ -4000,12 +3997,12 @@
     "23723afc316c0a1bf8155d587f3f2154e3fa5c159a64a91e9eb827438a16f10d",
     "207e53cf4f56824fe288f95d4b80a62c795ea860a9f007fe93f4ee7b2428fc67",
     "824dccef3ae24dfb4ff441efbfc039edf792d96a18ff47018582c0860c2032ba",
-    "672db782b0b4eaf8f765aeedd70fd1ec56fed76558fd398c95fe6d3093094ae1"
+    "672db782b0b4eaf8f765aeedd70fd1ec56fed76558fd398c95fe6d3093094ae1",
+    "14345c96ae82c6883badd7f409fb1b52580f51cfa33b9c543297c6e4b992efed",
+    "ef7def381c2f356730a9b1767d0d2ab0e0285eb73cbfd90116097a11f6ec13c5",
+    "0dc42b750f1becf0a41c95f300425b2d9e00db44d4dbf7a5cea5a8353f406822"
   ],
   "title_hashes": [
-    "f0a4771a4cbe1658ef3db7739584728d334bb4e131f103701c740169892d8390",
-    "944b2677608330f6c7d80ff2adf1a65550495162c8504a382832ae976fce1359",
-    "95cf04fbdd1ebb609dbeced277f2c4ca510e31abc2656a1739bd152ad12645a7",
     "85b60081f2122481d81e32eaf7c296f7bca7e6fe78592adf34a17f270baaf0b2",
     "ef63c2ff86370036b1a9e89d2293f771da166e7bf5a91b0fc8ddd1080a9ff86e",
     "696c6ac8103cc2180bff03a41448be7ffc141be3c7f9e8586344aedae7830450",
@@ -8002,23 +7999,12 @@
     "6900665b715eb691d53e87a63fc9fbb1ce7740d35c51b560603001e2fa76f5bc",
     "300c227fa098c12639e1a94bf9d700d218f9666efa41c5072526f143ec51a476",
     "751f3ab2548d7a704aa75a735c374053ce14d6e1119e8471a88819d5f3bf27ed",
-    "43459e8f2fda54927e2d88f6f2bd6f47a6d9457be8d65700a3a31233c7425879"
+    "43459e8f2fda54927e2d88f6f2bd6f47a6d9457be8d65700a3a31233c7425879",
+    "a1c01724bebb90b1da3bbcfa66fb7459ea08227522a456753b1643cd8f248bd0",
+    "5658c47cff914097c3f0f2717fd8979acf55fe7eaa6a35cf2f1fc93c4c7abddb",
+    "85549c8f73ecfb880398b6bcc067e7c5d2cfc6dd37dd1eb99618ab4607e125c3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "잡포스트",
-      "title_en": "한화시스템 5만7500원…3분기 영업이익 전년보다 60.5% 증가",
-      "title_ko": "한화시스템 5만7500원…3분기 영업이익 전년보다 60.5% 증가",
-      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241876",
-      "ts": 1796017776
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "트럼프가 못 만난 김정은 부른 시진핑…대미 협상 지렛대 과시",
-      "title_ko": "트럼프가 못 만난 김정은 부른 시진핑…대미 협상 지렛대 과시",
-      "url": "https://www.news1.kr/world/northeast-asia/6370559",
-      "ts": 1796017778
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "今年贸促会审批出国展览计划同比增长7.8%",
@@ -15004,6 +14990,20 @@
       "title_ko": "이제 macOS 27.3 베타 3을 사용할 수 있습니다. 앞으로 나올 내용은 다음과 같습니다",
       "url": "https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming/",
       "ts": 1796075802
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "泽连斯基与北约和欧盟代表讨论对乌安全保障问题",
+      "title_ko": "Zelensky는 NATO 및 EU 대표와 우크라이나와의 안보 문제를 논의합니다",
+      "url": "https://wallstreetcn.com/livenews/3208205",
+      "ts": 1796075889
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Bloom Energy Stock Soars. SpaceX Could Be Its Next Big Customer.",
+      "title_ko": "블룸에너지 주가 급등. SpaceX는 다음 큰 고객이 될 수 있어",
+      "url": "https://www.barrons.com/articles/bloom-energy-stock-spacex-ai-data-center-b7d231e8",
+      "ts": 1796075953
     }
   ]
 }
