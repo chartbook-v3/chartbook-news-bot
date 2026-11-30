@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796053620,
+  "updated_at": 1796053781,
   "id_hashes": [
-    "e07a8604f808c6c0ed7fcf500b14e0c5fef9d67c1c95c4a1270959f21cb2cb03",
-    "db91a2604e3f982762aac7de38b0f76f299229df967b6f81956aea6962bb85a8",
-    "e514c9ee6a9ae40dab4fc58479b091af071a56159b83827737d0362fbc036548",
-    "839d327cf6dd7da8c3c4a1ad2c60a9b085d5efdaef91680a8f7f92901b3a8abd",
-    "96f734f3bec336de463acd443e1b9e6a0fe8b748c5936df1a49f42a9a9d5169e",
-    "02735387f82911620a81189da077e5af392acac48cce413148fc2816492a42e1",
     "eec68c37c20edec8bf33c8fa550023c2d7e46ec2e59f3a1cb319c9c24a8013b8",
     "f82fd78d925e0097d30a4b2da37a6af9b1e7f3f936ed439db4e9214b18bef9d1",
     "e6365dc2fc24002b59b032cde2d8690848b4ac360aee6976556e8abd93d10412",
@@ -4000,15 +3994,15 @@
     "266b04150e4e16caa6289b22f22fc5679952fbf34d65489eaae6c3709d3b0af3",
     "1798f6cd5864307a0517084c7a0de73443cea1804ac722defbcf41c8e0404b4c",
     "ddabcf66f35bb0555074cd917e03c60945d7431f6685b61c6ec81a004ff1cb46",
-    "cf7bfa75dcdf0a1ceb205841e6e202ac1514d847e878dc2b66e86986e17465a0"
+    "cf7bfa75dcdf0a1ceb205841e6e202ac1514d847e878dc2b66e86986e17465a0",
+    "dcb1b47e288993ea3f6f9734096358f98ed2befa837a0d1a853bc6c1113dbf06",
+    "fd7685c8f7ff19c5c20bdeefd610deeea02c92495483c011927084c7da3d6160",
+    "073616a2bfdf6ada92a5b97dea9c6b140f1347d5a83e7d4acead9d34e5efc008",
+    "94bad9cef6383a2aadb84f3dac09b8b9fc4b18fe648b3f629dc43ae462bc52fb",
+    "8b92d92d1de580c81d454c151bcb32f624a242090ad07fcf01777b60d05a2ec6",
+    "da531713244a2849e88d95b1a8a2a086244aa3be0c95ca2321d66eab97eadc07"
   ],
   "title_hashes": [
-    "6f21fddc978e41a26944ef45c49cfaf5a6bcd68a1e47b142ad862e68a849aa90",
-    "d0e64637cfcb45502db0297a5360ec2e332a95e3ff4a6eaaf70340b306fb5864",
-    "11614ac2759bc6ba88d87767408decc9363c360ecd71eca8ed31950b88a8077e",
-    "da362c7557650dd943bfb5864abbd79486aaf19a10c6bf120073022a523571d9",
-    "177b92728a440b18a1483dd1135c7e6c3766336dd744630a68f2dff668278ecd",
-    "75b716b34e233b954e28bd365f2432dd2ce4a22602c601ecdd9b0b36b2d7a9d0",
     "6e080fb71b3b39e4a1292bea8f73b5f55c30d1f3ec0d5c4012237375d92bf157",
     "d80f8e1d51823558c40475af0ec8ec55b2ce4c735b2a58e5be78d8f22957db48",
     "24aa91cdeb8c408c91677904a3b905474d2e428d35ba15a7554e80fbc7b85e74",
@@ -8002,7 +7996,13 @@
     "bc54a007a62150ef4fa652993e7b2b59c02beccb053f79988ece4e68d87858a8",
     "c44542dda72112cb51643c81ec36cd99fe3c5ea654dad35f05bbd54fa5f05b3b",
     "91a52c6da6a10592261542bf44843279a42c23044a6a8d8189931468ec22c394",
-    "5ca83c7c1fa1ac38063f114659c58d88b7aeff8f7487d6a6e1584958b18f5764"
+    "5ca83c7c1fa1ac38063f114659c58d88b7aeff8f7487d6a6e1584958b18f5764",
+    "9457a7e06de6fd31ce18c6b2ededc4b5afa61bbc7bc32c34ab6c1f80292d485c",
+    "ffee51e528361b4c6fd53a192b077f424a34bf6490c852f8007c521cd3c64bbd",
+    "ef80fc39d9bcc877b0d1faf107801da5ca7eb47f7d97d0878625dafeb0e21478",
+    "857f82c7579d21779a0d23c482c3b83e0697a495c1d1cc70f67f3706e89b23fd",
+    "acaade51675dbaf69462bd3b02915b5a1e32d5c5251a1d1e0b470dca95a284d9",
+    "8f761e86e24727c24b5469c15706d7cbd0414282888677dac99882a10b74564e"
   ],
   "recent_sent_articles": [
     {
@@ -14353,6 +14353,20 @@
       "title_ko": "다이컴 광케이블 사업 성장세 둔화…스타링크가 악재로 작용할 전망",
       "url": "https://www.barrons.com/articles/dycom-stock-fiber-optics-spacex-starlink-60b03d6d",
       "ts": 1796053493
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "뉴욕증시, AI 관련주 반등에 상승 출발… 엔비디아는 하락",
+      "title_ko": "뉴욕증시, AI 관련주 반등에 상승 출발… 엔비디아는 하락",
+      "url": "https://biz.chosun.com/topics/law_firm/2026/12/01/NCJ4FZZ7O5AX5NS2MW3BMA6JLM/",
+      "ts": 1796053776
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP TO MEET BOARD OF PEACE OFFICIALS ON GAZA PLAN ON MONDAY -PERSON BRIEFED ON MEETING",
+      "title_ko": "트럼프, 월요일 가자지구 평화 계획 관련 관계자들과 회동 예정",
+      "url": "https://t.me/marketfeed/1087508",
+      "ts": 1796053780
     }
   ]
 }
