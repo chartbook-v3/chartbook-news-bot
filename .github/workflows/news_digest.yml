@@ -3,21 +3,16 @@ name: ChartBook 3-Hour News Digest Bot
 on:
   workflow_dispatch:
     inputs:
-      style:
-        description: '출력 양식 선택 (all: 시안 A/B/C 테스트 일괄 발송, A/B/C: 단일 발송)'
-        required: false
-        default: 'all'
-        type: choice
-        options:
-          - all
-          - A
-          - B
-          - C
       hours:
         description: '요약 대상 시간(시간 단위, 기본 3)'
         required: false
         default: '3'
         type: string
+      exact_slot:
+        description: '정시 시간대 표기 여부 (예: 15:00~18:00 KST)'
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -46,9 +41,13 @@ jobs:
       - name: 3. 필수 라이브러리 설치
         run: pip install -r requirements.txt
 
-      - name: 4. 3시간 주요 뉴스 요약 생성 및 텔레그램(@Chartbooknews) 발송
+      - name: 4. Chart Book News Brief 생성 및 텔레그램(@Chartbooknews) 발송
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: '@Chartbooknews'
         run: |
-          python news_digest.py --style "${{ inputs.style || 'all' }}" --hours "${{ inputs.hours || '3' }}"
+          if [ "${{ inputs.exact_slot }}" = "true" ]; then
+            python news_digest.py --hours "${{ inputs.hours || '3' }}" --exact-slot
+          else
+            python news_digest.py --hours "${{ inputs.hours || '3' }}"
+          fi
