@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796040314,
+  "updated_at": 1796040492,
   "id_hashes": [
-    "fea8767fda410b0fc7569c7a8c1912ce148b7a76088bfca88df29c1b964d8f38",
-    "8061d3999ca6fcf89c3b23881ab6efe264cc8db06b34620014e3ee3bab107927",
-    "2c25857754175ba4645569ae46f9b62fa9ae830d374f643ae52036490aecf47f",
-    "2a68dfbb481cd5eca37ceb67ac72d52771f0801f2054e68f0ff34f60dff3830b",
     "b15c6830b8cee04841805704d356eb1f1423d1aa9b5e018e0e4940050b9f68f8",
     "b0ffc864572ce15313f83e67055631b6e6e5ff5792be0cbf569da2da7bf83449",
     "f23525a29fb1e2c1c51653fd36158a31950de4f48e3bc4efe43638640b40fdc3",
@@ -4000,13 +3996,13 @@
     "291d01db7412ec21b932aa54a7d5c5d3c1d6bffa815324582f74cc527ccf1c3b",
     "28494875eccdc329e182bad02c23ee94eb28c8c005a141a8143b5130f7f9c229",
     "e3f520aa2337f158fe491421ad4c80a7e2d0f78a8a707225a9b1ab6ab021657b",
-    "d1059b6ae8a625b0ccaeefaac02c380c485689ea95b17041e483cece84ce21df"
+    "d1059b6ae8a625b0ccaeefaac02c380c485689ea95b17041e483cece84ce21df",
+    "5e1609445033d8cf244ac4cf24c4e1e5d793b8d598cc284c37732c6c4e003823",
+    "26374b85dbe353efb2051854b33515f6dd95280be10429c7b4ecc1275c78fd2a",
+    "4f3ea20377e9473052056d5f041c15878c9a9765904093e94b140cd9de075f9c",
+    "3b34c53bff82eb8b854b6970ea38e8b3e207bc5c294a372a385acaab16f6e658"
   ],
   "title_hashes": [
-    "a0b407c45b981b7fdd7592cc56ec4f73da220c5244c520acceff902398a3bb2a",
-    "658c8f477c11db7d3b40225d9deb8ba0bc0385cf7c4903aeaa13e1e62dedf306",
-    "2ad606fa2fe8c2e5f793bd54b5963567a3c2a195f92128325100728f156d4573",
-    "82037ab1553e3c2465a35d1b2715c5dc9d3fab05de8a0cdb4da5e58dfa5ec91f",
     "67a41a79ab54f73a2b0ed483d22bc17df6ee8b8538b985fe8126c0ce0498adb6",
     "da0f78f7ed106663f54dd696974782c37870f7b8e848f6dcca5b6380470d76ee",
     "7d41535ed417666e4f81b740ae00219b09db3665b1be73cab7b5d44369deb2a0",
@@ -8002,7 +7998,11 @@
     "0987c1bb8397087545703534ec0204e4544ee98ebd39337a46dc9e37b064907b",
     "e180eaabcac96b014cfff45dde4077811108d8da397519d21b966c990226c6b2",
     "ac6bb4a5c938a1db38d85799ac079a55a00b3aa152d680b059e88fbe1ccdc87c",
-    "2e68512ee32c4c25fa4d027d750948848a150dae0f025051f30e25384181db02"
+    "2e68512ee32c4c25fa4d027d750948848a150dae0f025051f30e25384181db02",
+    "0e2b10c51c3cb611c28e26d1426eaaaec42a1994c6368a970aff63416ee733a8",
+    "d137623b04fa55bbf40ba8a83deac6b413b380a81d97e997deb39e5cd878f261",
+    "5034960397ac18fda39997b087826bde08a99b47c4849fd206e3f6ba7d89166c",
+    "3fd16f851446f7ba54ce773922f0288c0fcc333ef5703f4fc2d5cf43ebbcbe5f"
   ],
   "recent_sent_articles": [
     {
@@ -12393,6 +12393,13 @@
       "title_ko": "Corsair는 Nvidia RTX PRO 서버 플랫폼에서 FlexGrid VisionStream을 검증",
       "url": "https://www.streetinsider.com/Corporate+News/Corsair+validates+FlexGrid+VisionStream+on+Nvidia+RTX+PRO+Server+platform/27410832.html",
       "ts": 1796040313
+    },
+    {
+      "source": "Semafor",
+      "title_en": "U.S. OFFICIALS FEAR ISRAEL COULD LAUNCH NEW STRIKES ON IRAN",
+      "title_ko": "미 당국, 이스라엘의 대이란 추가 공습 가능성 우려",
+      "url": "https://t.me/marketfeed/1087313",
+      "ts": 1796040431
     }
   ]
 }
