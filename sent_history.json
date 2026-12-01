@@ -1,29 +1,6 @@
 {
-  "updated_at": 1796084032,
+  "updated_at": 1796084198,
   "id_hashes": [
-    "1aac94f14047cbeb2992be403216b15bb643b39cb8d04a37ccfb85b8920665e7",
-    "cb583a7ecdd19e15e6343b5c6ecf03af1983bc47f5629ac04917948cff5f7d4b",
-    "e56a01d615fb8066f0fcb3569bccc25e8e96afabd67e40b8429ed43d340625f5",
-    "532dbf1b3952b4239b90ad6dd68ff5bd3d26340326c3e6d84a78b2bec65d2c54",
-    "456b5ba3d72876462442d3e4f9bc3367b6e7dce039547e6eb66560e7ed2ad26f",
-    "9806615f89b4810fe02928087d4c4648bc70fb279f9123c1e49f0b3994ae5dd0",
-    "528d9b93b64e765ee778ea1a641712a976ba0198649c9b2512b5ed78073b21d1",
-    "7f5de8c175f29cb1245c5c585193734d607ae0742d55619f016634db4da6ad59",
-    "55762049a3ea535b3452ec6f097f54092aeddc700b4855b9c8ecd2f31395d789",
-    "070ddcd2a50eefaa2dad4ee96cafa8cc9365de257f157535a4797aca07512542",
-    "f08b39ca0cff89c33a07cf8038df9ff311164046f157acc279fefb8faa17ad45",
-    "5c5a827cb3762ae3685a17129c47d2afc2bae28a68c4f97f87f2e68b56d755bb",
-    "d13a3f1b418bf7cce5c1ecd1de9f761b52061d10479b6abe38841c1aff404c6f",
-    "858484e2ae1f127183759d8779f8d6f559bbb7c83d74a0542b49ccb41cd0b2cb",
-    "025eb112dcd06b2fede829802a99480b009cab664f974ecf69d06c7e8c5cf689",
-    "0adc697c1f0915df71ae3360fb67f6dfafd53ca19e47ac74f12b6a336813356d",
-    "183b451b77dfe915af9aac017837b941290c3a46c7e9da57dc180a9c50e429df",
-    "b8ec8308ace239cef54b1b80f1bb0f96f90018759cafdf2c7af8718f97fb8eb0",
-    "318180577ac41ea7fe6c4666a2eb937541711c70b7cf3c8faac670c785c54963",
-    "8c8cd5765ff7453b0409d3554552a402d386846b24aeb6d7dfa48da1618141ec",
-    "7a32fa379aa5976d622e9aa5e59824109a8d07e864a3501d2d96bb36d51a774a",
-    "1ca9507121eca5e795ba1eb329a73f4bc4f37aa165f733b2e4f66d82c184cd55",
-    "8501dcb74b1274612c3e8a55db6d9bfa7981d56150d5ef46021a69fc993af698",
     "97973403e0c26c2da4e8919542d8c9e4c19e86b77de87dd829da658c5998536f",
     "f49c0b6983226eb387a4216fab239ab4c9d9e9277ad0734db022d37723fc33e1",
     "bd5eca0b48539e64ac0fb35daa1bf6bd6acc477eaf0fb26ff7d7d214e9a88b42",
@@ -4000,30 +3977,32 @@
     "e723ca4275f2caf45ce13d8647f297972177141b49416f3638cd76898803cc82",
     "7bae7fa0796cdad3a42ea5b6890a6ca498e43bd7d32bb20a433d88d808f45a11",
     "9e29cb36bcfe484a477a14f294b52c95578dcb61f3ed8cda7ebeb086feea1a9e",
-    "f00c2380cd3656c1a9cfb36aa14a891b37f48c01ccb7733febbc67d444bfbf1e"
+    "f00c2380cd3656c1a9cfb36aa14a891b37f48c01ccb7733febbc67d444bfbf1e",
+    "15abf362a1500439972fe17b23f89d3c9a01e9c8e53b9c69a100ccda7f96242e",
+    "f4ec07ae8413ea1408832bb22ac823cc32aa9615c734492da2fa809b2fca1175",
+    "9bf69308905a76fdb86fdd9b7069fb62086e3a1ecc8fc825fc7926a59ae87833",
+    "95f5da00775a573599b2234f462e4396895853268a76c449f45896913ae5ebd0",
+    "a835aec94edc6f0be1cef560a0e2577708cdb84d0596f29cccefa8e40d5dd4e0",
+    "749ddd04363c53b59bdfd6cf37e53b023d936edfad3c29a855d7f5ebf9cc4d68",
+    "319b4ee065fd0bcf0edb0f986badc355ae0fd62c69334af81482fda0e9b5da53",
+    "ffe6733402b005555f8c0183f7268faafcd1ebd9b1e671ec1766409800d1d160",
+    "70b073612f5d370fb1bdd07cdc0be3be41e1a0358af13ac8bbed488bd400482d",
+    "6cc8aad80783addc872c1f3ba014fa0dbb8a150a81e15738e075df51419636e2",
+    "72f3ac721bcbf2e8d7914ea0745f4e42d0501e86d4b91546b040d55fa6c424b5",
+    "fb05443992c77c32b5c56991bfd3039a79d52cf87c0af3877e6ed39e654cacf8",
+    "ac6587b7699cc0107872b84e53d6474b9d24f0009f5ec66fd1944586b10cfd3f",
+    "a035b2cb818919b07942262e2c4e314b405b4b3ff7fd0b0761ffa61d6b0ab6d2",
+    "4e30f0195a22a80e10f930f9c0addd85a0cee39f60cd882463a1d0a0bd7d9b32",
+    "5740cbaa49e1636d3cb02ff07569d121f54271d1cf18fbde42305985b8d12d73",
+    "56504a96b1dbfb9b996ba8d90a8d9fbad59f06c0fcc7a53a5889fb6b1b375a48",
+    "86a910337e861cf56ab24bc3ac754aebfa8cecd5d9401e77fea1f6cfd1f1aced",
+    "236376a2f90b8e8c4a21cdd22bde366f5f1b127d02fa887610b8fe0f94ef5c5b",
+    "14a8e7b237e6718b7452dbef5944680f2eb6d00208f4df46216bc7203c8dd6c2",
+    "a951e3a227c5693c2205135a4a66db50c3262e76a41baf8c340bbe55553f39fa",
+    "185f803b243f58e03efa5846efc0bb82440292de093e0c54d5c15cfff4f37b2b",
+    "4bb8ef63be845de3bf9069787f1fe68ab4012a71d96e180b33ee423391109957"
   ],
   "title_hashes": [
-    "2b559942a842c7f99eb724984a9f0b7d33bfa570c70bfc4798748ba7d710413b",
-    "0eb34b031918dc3344496d6b081f01a798cff6d744ec2bd7eb4753b07eec13d5",
-    "91ebdffdf3d5333826a2f1253a139c0825dd58e7eb1a336f76a85a716ec0e6d7",
-    "95d231d4a4bf5a3a682d57ed3103332a13505684aa930d92680b6348a1df6dbd",
-    "1ed155bb28807223686057a439fa7e9d32693c7c79c92c9d5e557458030f1f79",
-    "56944f03196e59559af037deee19e82b538c78ffa2b8022468d380567b2e9141",
-    "4c9a1b8fbd579ba6707efc739ac97bae5c88d1927bc76ea6fb44df29c7036858",
-    "a2b64e8e807282e4fcf74423bcbee9259f53d2d45b85ef5247e3deed81da54ef",
-    "8ff829fe8b786db7eb3ae11da785cf921707a3526d5b3ea6f8f19d47008ca764",
-    "c855cdd4a60c9c5f45a845c814bd0f755d34469ed1abc5dfeb9209ff878e8e42",
-    "c3d36858589812455abedc2f0108d17d2f1f41b6abe23a164da08c910754cc0a",
-    "09522b95aa7038b7cf2ff1e7f539f5dd4b796091ab5a684aef76ac07255ce602",
-    "360df4bba68e9233dda3578d5a2c1503f436d17a25692d06d658f6a985d6f429",
-    "cb4f399d6e1d840da21d85ad965883fcbfd815ba55e101e7453973f2c4fd5491",
-    "ad38314f0a8b36dc5752798437064671533f0ea1d28e357c8c836b053d17cf7f",
-    "5a71d9b9f3741427f63064dfbb8bb41047580248e89ce450f1107144a073be10",
-    "2a4040722d981f4cd452cae9e2da0dc462ab73b6d05fe398c95d3281747a49d4",
-    "106514c1ad41ff6654289823f6149ec299b73e7f9355ddf851a2602c8ff7f5e3",
-    "ff3d74c5e87866a85189c68263122585f4f3c9d77e6034414bc61642a015208e",
-    "4082d1ce28132f18962f7978491ed1a89a9ed966f99e01250bb766384ed14a4d",
-    "fdfba25aa24bf96771596c3c0a6c1cd04d0b4f2d72bded4dcb4b9a018c4a628e",
     "4f904ee4b7eccb8750a6b87bc8e9f401c561852c6d3697057d94aba4facdc073",
     "42c660ababe73963f4e003f5fa548a0f3e76878f5eac1b52089943c997f8f724",
     "1b49dc2e04f946d3fd651faaa57c53282895e400ee6f7f18d61b9d37acae82c0",
@@ -8002,51 +7981,30 @@
     "1261d5b34bf2758b7638519ef93f6c0e05ca9a07c8ead5df4eb925fab97fd646",
     "94b80028596cf096c520198d60df22b50f4163fa9590ecd03f7a1704e23500af",
     "1eee662783b0a56ceae0f3f953cd61134279fa0374f46ac34bdfca237b2b8ef1",
-    "d1f3d80bd49d52071f5f5b657a5dbfcb77883e55e17dce11dffb542cd1241c3f"
+    "d1f3d80bd49d52071f5f5b657a5dbfcb77883e55e17dce11dffb542cd1241c3f",
+    "7360ec8301774ad7d54333e4b1957bf621dabbe9cdb5a09f9f7602a6afac04be",
+    "a8ae5466e1e79d5d4eed55ed4b603e136daffbaa65e1adf552f5208dad2f2f6e",
+    "8c16f2543747f9f0629bf0932fdcdcab3eae28eeb941c47215ea6196f37c9062",
+    "123d522c74abf7460b4dabcd4e4a09550a929b8b7a70993f47df507c35f02302",
+    "4dc2afde01c1e67e3cadafe08b37f48803eea6245cc04e09bf3363a9a344dfa5",
+    "b20aa29e182c8293d68ee14e9c85c1068e804872c4cb9f2a4d079dba252cdfd3",
+    "fa007e5ecc61f7c4b2a82269261e472398e50f8d730e0dc6512f3a1088f14676",
+    "c2fc218433071f727a8830d4c6a622a0191544f33ab446192526cc55cdde8377",
+    "e759f354fe05a65aee549fd1d6aaea17ffbdff4c203cc0248c498116c3869369",
+    "c2b26d679cfd570f8f63745ed5744cac80d76c2877716c05eae0a519e7f1160f",
+    "6e3b2359ab240c8354736580130b5852b2ffcf88ad838abaefd0059d201c0329",
+    "38c2a328f7295f494120ab6e34a187a8709a7c9fec19ff14a573e9ebfe9e98d6",
+    "553288453d74356920e5785238d71e6c286311457279d37a5228b1faa2a2103b",
+    "9ae6bf3fec397b30e173ebbc840665755e5ba7821b60025064a7ed71cdd2127c",
+    "4a6573ee44fc65c09d95e92518cc838f11b051304e8705e9adb010de9ac26684",
+    "d36e2ffa8ff8dbec8a39d2977b7b4762debc03cdce05c90519ff553663328528",
+    "61136b0665889b0e7ce42266f3253f380663fac9944a6556ef04f5c240277435",
+    "c5a21e9678520845022751a0a31e5a7aed259a0bbc1ce5713c2db554ac802457",
+    "478ffc6bf3443c51f1c727e794c8b451c59c8cfb495aecb829ba97af4159540c",
+    "efb9dd88e69b3853d824e1051d7ce51f025734aa4924932fbc30790f56ecb853",
+    "a27da7abc75b84c8e8ffd931bbc1af204b600a7b2972b1fffaf1172417210799"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Samsung reportedly starts building second Texas chip fab",
-      "title_ko": "삼성전자, 미국 텍사스 제2 파운드리 공장 건설 착수",
-      "url": "https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html",
-      "ts": 1796029480
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "DeepSeek at 10% of the cost: Kai-Fu Lee says efficiency won't beat OpenAI's talent edge",
-      "title_ko": "리 카이푸 \"딥시크, 비용 10% 수준이나 오픈AI의 인재 경쟁력 넘어서기 어려워\"",
-      "url": "https://www.digitimes.com/news/a20261130VL215/deepseek-cost-talent-efficiency-openai.html?chid=10",
-      "ts": 1796029507
-    },
-    {
-      "source": "한국경제",
-      "title_en": "살리려 맞은 주사가 문제?…이스텍바이오, 강아지 전용 신약 만든다",
-      "title_ko": "살리려 맞은 주사가 문제?…이스텍바이오, 강아지 전용 신약 만든다",
-      "url": "https://www.hankyung.com/article/202611308925H",
-      "ts": 1796029567
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Ubtech targets industrial automation with Walker S3's 2,070-TOPS humanoid robot platform",
-      "title_ko": "유비테크, 2,070 TOPS 성능의 휴머노이드 로봇 플랫폼 '워커 S3'로 산업 자동화 공략",
-      "url": "https://www.digitimes.com/news/a20261130VL216/humanoid-robot-commercial-industrial-demand.html",
-      "ts": 1796029725
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Bain, GIC-Backed WHI Downsizes Japan’s Biggest IPO of 2026",
-      "title_ko": "베인·GIC 투자 WHI, 2026년 일본 최대 IPO 규모 축소",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bain-gic-backed-whi-downsizes-japan-s-biggest-ipo-of-2026",
-      "ts": 1796029785
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "West Red Lake Gold Mines Non-GAAP EPS of C$0.01, revenue of C$45.8M; on track to achieve revised 2026 gold production guidance",
-      "title_ko": "웨스트 레드 레이크 골드 마인즈, 비GAAP 주당순이익(EPS) C$0.01·매출 C$45.8M 기록…2026년 수정 금 생산 가이던스 달성 순항",
-      "url": "https://seekingalpha.com/news/4677193-west-red-lake-gold-mines-non-gaap-eps-of-c001-revenue-of-c458m-on-track-to-achieve-revised-2026-gold-production-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796029813
-    },
     {
       "source": "MarketFeed",
       "title_en": "LME ALUMINUM ALLOY INVENTORY UNCHANGED AT 1,500 TONS",
@@ -15004,6 +14962,48 @@
       "title_ko": "샤오펑 \"3-5년 내 로봇이 자동차보다 더 벌 것\"",
       "url": "https://zdnet.co.kr/view/?no=20261201085352",
       "ts": 1796084031
+    },
+    {
+      "source": "한국경제",
+      "title_en": "에이비엘바이오, '그랩바디-B' AOC 확장성 공개…BBB 투과 데이터 발표",
+      "title_ko": "에이비엘바이오, '그랩바디-B' AOC 확장성 공개…BBB 투과 데이터 발표",
+      "url": "https://www.hankyung.com/article/202612010760i",
+      "ts": 1796084054
+    },
+    {
+      "source": "WSJ",
+      "title_en": "He Was Jensen Huang’s ‘Pit Bull’ in D.C. Now He’s Playing Defense.",
+      "title_ko": "그는 D.C.에서 Jensen Huang의 'Pit Bull'이었습니다. 이제 그는 수비를 맡고 있어",
+      "url": "https://www.wsj.com/tech/he-was-jensen-huangs-pit-bull-in-d-c-now-hes-playing-defense-9c504366?mod=rss_Technology",
+      "ts": 1796084057
+    },
+    {
+      "source": "데이터투자",
+      "title_en": "SNT에너지, 한국남부발전과 645억원 규모 공급계약",
+      "title_ko": "SNT에너지, 한국남부발전과 645억원 규모 공급계약",
+      "url": "https://www.datatooza.com/article/20261201085431236452ef3e0936_80",
+      "ts": 1796084186
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "LS일렉트릭, 제13회 '수중사진 공모전 시상식' 개최",
+      "title_ko": "LS일렉트릭, 제13회 '수중사진 공모전 시상식' 개최",
+      "url": "https://www.news1.kr/industry/general-industry/6371368",
+      "ts": 1796084188
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "[특징주] 삼전·닉스, 장초반 2∼3%대 상승…4거래일 연속 강세",
+      "title_ko": "[특징주] 삼전·닉스, 장초반 2∼3%대 상승…4거래일 연속 강세",
+      "url": "https://www.yna.co.kr/view/AKR20261201039800008",
+      "ts": 1796084191
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "고객마다 다른 가격?…아마존·월마트, 감시 가격제 반대",
+      "title_ko": "고객마다 다른 가격?…아마존·월마트, 감시 가격제 반대",
+      "url": "https://zdnet.co.kr/view/?no=20261201084212",
+      "ts": 1796084197
     }
   ]
 }
