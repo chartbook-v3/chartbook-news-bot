@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796150685,
+  "updated_at": 1796150839,
   "id_hashes": [
-    "bcb0f0ebef738539b228caff5383afa25c9cad4e3b03ef489c83bb44b31f111a",
-    "d3481b394a23d64169cc363c8df8cbc5a79d673c2fed75e1a9d0f234b00ccebc",
-    "d19c8cdeec7562073a9d87710969d556892d683f68f89475b4915c31c48b61ef",
-    "7215178a86302270d0340c0f6c8f59f502be445ee611431489ecfabd89eb37f7",
-    "04c9fd10bd11196ce61d7a7fee49fa19cbc3119107060a6114479fb2ccf92e77",
     "844f8578766e1dc4531d6d339f3ef117b1abfd1bb6e1471ef730689c2af75c6f",
     "34a79715c3443ca87a1c7b5d172412fb8ed7729977aa5418aac8b4082f78ce1f",
     "d081ed8ff3a98fa796c03d560e97d973db90c59f4452f4470663a460c91cba78",
@@ -4000,13 +3995,14 @@
     "abad4e4598760560e8588cc098572f44e9847fb6d96d2e68ae41540c44ee67a1",
     "4f3556dbdf8bddc78b2688f1e4f1375eaefe2bf08626d2c72c8c25f4148e6971",
     "8810376b55c098519c1e3bc8bbe64006ae47f461f2e9ecbd3bb24b9056bf988c",
-    "bcfee08b265cd9fa2e980a668264057a09809816e897447a9962befde4921d78"
+    "bcfee08b265cd9fa2e980a668264057a09809816e897447a9962befde4921d78",
+    "43aa411e54b32f683cce616ed58c25bb0bc04ffb5a1b8dfc49e8759609114df1",
+    "c3984f5e56c0066da1755460ff701d91a0f2fece16664c2536b6d660f4f22157",
+    "2f2f3113100677ceb920f2fa15a09c356148bb114bda82c21cc787987a429156",
+    "2c6794b74e26c5e641aeeca8a41c73230dd957cc5af56cfc4b6f66e8fe6337a6",
+    "44ad3b541599ce5fe02a445bbca345c4856753ec3399e5e4d6c2b279bb5491ee"
   ],
   "title_hashes": [
-    "46a4b8cd48d6368a6877a4a14b397f0a5eb5e3cdd8c653fea49198dda3951f79",
-    "63ea11c5d973ef813ab79b88238ca69f813f4225f0effd0f67106e5ddfdee0c9",
-    "58e26fe8e69d849cb0531193a9e0e06140805ed4fd0e0ac8b4ae6906b0ac55c1",
-    "15538a1e145e8b3d11d025ad5709f71f74a6c824040a3d8426e04356782b089f",
     "98aed0657f0e2ecc12e4fff556b3b2d588d3c04c9a3ad58b02c068fe9012f430",
     "25e98cce218052651f881a1bb188849696850c60c367d1b732795ec9fc32c55d",
     "016aef1666111d6587beac5c1faff749f882f358015b265708e52a0033981111",
@@ -8002,16 +7998,13 @@
     "08579c388553073d9e03bbd55c4941b4b0f1efe8ccfdc6b3aa41e8c0e7cf4c80",
     "dcdde06c6b45dd811e7e25e5c8226c5ad06cdefb36e749e3c3f0f00055c0b54b",
     "7bfdee07a19a6c3611684cca8c85fe21c55c5a5681dc0bc43aa48286faf63ebd",
-    "1020d2798e22b8c2a305ee7c53e3d34a0024eb2e30dcb2ef8c28dcfcaffa8746"
+    "1020d2798e22b8c2a305ee7c53e3d34a0024eb2e30dcb2ef8c28dcfcaffa8746",
+    "33c0e8e581eb11f6c419148fe80c43af3af59006bcc2044b0a17d5c25c7af165",
+    "929137f30420ab0133bc3897b8c91974926babf64f4181c1359ba0cac71e28b7",
+    "2c9bc5378453e107daa92157cc08d2901a7ee7b6f2acf8b8398c65c1954d337d",
+    "dc7a5abbd6b75fd259f573c55445ba56df2d081ad5f7f0fdf9718e0ffd59910a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "나흘 연속 오른 코스피, 5284.58 마감…코스닥 0.66%↓(2보)",
-      "title_ko": "나흘 연속 오른 코스피, 5284.58 마감…코스닥 0.66%↓(2보)",
-      "url": "https://www.news1.kr/finance/market-exr/6372180",
-      "ts": 1796107491
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "廖岷与英国财政部国际金融事务总司长怀特举行视频通话",
@@ -15004,6 +14997,13 @@
       "title_ko": "Cathie Wood의 Cerebras 베팅이 Nvidia의 반전을 가져옴 - NVIDIA(NASDAQ:NVDA), Cerebras Systems(NASDAQ:CBRS)",
       "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63763939/cathie-wood-cerebras-nvidia",
       "ts": 1796150684
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FRENCH PM: 2027 GROWTH WILL MISS 1% ABSENT OIL PRICE REVERSAL - LES ECHOS",
+      "title_ko": "프랑스 총리: 2027년 성장은 1%의 유가 반전을 놓칠 것입니다 - LES ECHOS",
+      "url": "https://t.me/marketfeed/1088418",
+      "ts": 1796150838
     }
   ]
 }
