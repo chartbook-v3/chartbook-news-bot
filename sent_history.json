@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796119638,
+  "updated_at": 1796119796,
   "id_hashes": [
-    "ab33218355e2e8657b22f9730db96a04dcd61198dcbb1c781386c90c959616d3",
-    "b2f1d2f8fe1814c7826a8edea524d6797bce223328580c792b2bedf01ec22ad2",
-    "bcfaa8db0bab169fd5fb247b5abb470f182fa051c6cfe993c55f61e11f8a9f48",
-    "c675fe71bc83455432dc0f4fb64f79e970eed47639ae28b37742a850fe10a4a0",
-    "18fa68201a71c51505f8b9fb99c1041642988a2f932e6c75670ce0302dc2eb1c",
-    "f41349eace66e7b5a7e8a8822d85dfef00da8db1f56ad2c6b752112ebb120f3b",
-    "5f5a2e730a1b872d5949eaa94413fe6a664da110671ad0dfb4d35a97c326f726",
-    "7b23a2e11b9e24ea0b234d9fb00bd1d9733fbb121fc3cc76a06dfbc3f92c5228",
-    "a5da763ba2b183611097f17a786e064ebc0df125081a8235191f42a4c2f6db73",
-    "dfe8f3b87d4a082ea320066024a076647d835b3c3bad58319b555886adf7f8f9",
-    "533a740a05ce05c765583f9a4979bcd2a3e5a477fff77abdf7c47238e9d7d950",
-    "d8f1aaeebc2ff69b7663dc75d4ed0df27d0182c8945ffa80f42144e1b9c99b7c",
-    "713f810ea242c7f57d2a72b51f75c8126ce183c5eb0ee7106054ad46c4d7b760",
-    "e6bb05bde80cb1c5cba069f87bcea6e87f1b434c2c72c0e47aa6159ad5c45ccd",
-    "d9240fcefc1a690f5d3fb6d6558ce5212816fe93bf1a59e18d33ef5fb7f97676",
-    "f770fb49eb201cfe49350acc348284cd867301aa9a160112a0270ac41f6bf45c",
-    "6b062f66f72ff9b2bf770c0732d93c54f78ce1c4261e65868a024759eecb9aae",
-    "53056f6b78f7d659cdfc09dbe9b260bc6ee5e41d868575cb067adc25cf2f21bc",
-    "546c6d65f7f2f6037a530bdd774fe71d8ffc5840f767702eede823fcc19905de",
-    "8fc60067056d34aa3511b5c17986f38915cb759edefab019ab87cf5d80c89521",
     "c61f54997912ab1be6408f616dcf6c2fed07bb797f18982a9a79eadfe04431e6",
     "b15eff20e59f09182884fcb91570fb806139060edf0704ff6ee07b4a9e87bd3b",
     "6af3896ef5c9095ac614df6da5025e261022f5d32517ed47fc3c9c524cd40829",
@@ -4000,26 +3980,29 @@
     "c2aa144090a87b406a0f7b4c1b8f8caa06f389cc4fd5fa0ed4f1c421e673df89",
     "65030acf1e55b61ea8b5d498ba3d8ab6ecf9fa990819c6e963ab145330ffc6e7",
     "303c4ee9f5c233b247687c5b2249a1fa3c2b0b437e27a887d895ea6edc2deee6",
-    "ae0bb06faafa63f713236ea55d9b4df6531ca7b983473dd9497e05fcd9ad8782"
+    "ae0bb06faafa63f713236ea55d9b4df6531ca7b983473dd9497e05fcd9ad8782",
+    "6071498456758c49b67ca5631b68f12f38d5257b6d695b2bca1ec169b63821fa",
+    "411acc84ed04d6bd75e2693ff92150c0563616a346eb8ada625cff08502f2fc3",
+    "ae1faca8153e59cb64bd8c9a5ebe36cfca5ca7eb4f9304916e1ee64daba5cb53",
+    "15f985a932d4fb6e9ca29a6055c4a6724307472e538cd0bcf349fc445cf4adbe",
+    "b3f42d9aec30c34158d5a1da8e0468e65cbdb355cbcecd22365e88fb67b93cf3",
+    "ae8eee5c682e94acce4e1b74c37b55acf44ad31ad71fc4e768e281e58181b012",
+    "b361bbb296e4bf05b0c6168c18d0bf2f4a7006c5f490ed85cdc690818ce41b03",
+    "ace56c24db25fe4af65ee0defbcf634b2b0e754584683d9b49b1c3b88eea41cd",
+    "2f40d564875188b2868775f6e076cfdef630d075ad8c7faf8109a0f400357f8a",
+    "72d4ce32b8d847c775b1aa2713dcd48c9382051292cf17b41b2da3c34d29f9e5",
+    "6506554448300988ba14e2304824b25b1878bf5d05945801244c3c9948e9ae32",
+    "c391f7ca27f2234c3f294de37883b6cf8d120fc3abfe3901ce32281f295f46da",
+    "c4107e40b827dff95f12841af56f47d38fbb77095d07dd64f3ea8dc9176b1753",
+    "770fbda8ea2da6fbb2c745d584fb275ddbd62e8101708a3afaf5bb4e4331f456",
+    "ced168ca9fdbca77e16865f9900f3450d017170862fa0e2c07abf3668c6b2ebe",
+    "dba808f6d30fff7b93aee5be00a3130dbf1180561456baacf8aa6cc9d9196c63",
+    "8b0ee425d98b246bec26cf95d749278a4549549f7eb14ae100e64bea5bd0af47",
+    "d541673e60d99f7f2d238cf76718a316db0da0d5ddc8656a90c6b98b36502d07",
+    "9add4b5a892b8c8b4b3c16a4b035daac6fc2d0b6a29d50cff48c86f9ee1b4ea6",
+    "e683e68c40decf0a68676063c4cada1307dd1a5913f75e2d562b792fc5972d3e"
   ],
   "title_hashes": [
-    "20888ff1e68309c91c0f2e4a72369842909d01f98974a7d5079977ba0e78b07e",
-    "e13286341a7df297c6071f103648f66821ca9a0dd305ba5b1fc7fad1efe6c686",
-    "076ac18d062f0f3f940ebe3fc518ee3fc58db077b057044357299ff3c9762382",
-    "caa7c3f30f8f4120c93edce59f45d9b8d408e24bbe2a1988308cb7a68f60c6a8",
-    "c2e96104011b83194fae5fd48b62670991154fd3dee30e6b62ede0e3feae8bee",
-    "27d9046395958e391d557a07d35959923d6acf55e9aac72d6ea40afc21e1fa0f",
-    "7c64e2224d2fce19e361c3ff8868c13fff1d29115d4ba5828965caf330807dd0",
-    "2839ea8471f083dc0fb3dec2770c870c42b9b43bb271ed34b807ed99dc2569ae",
-    "8d47d68610b40d1e770b59702c810bf3caea203b8d26724e0879a3ffda18aec9",
-    "f1ee1cc8463840629abaf9b2e32658ec9dc117b49465c45c2c9399e87b5ff497",
-    "cea49f43dd56e7342abb60f5280a5c043b8e65602a5903af163197929aa87ad1",
-    "3fb3e44cc52fc42326045ceedc86c9ea3308a3c31216c782a44630520a808217",
-    "a7f4b9efdeea46f427b4a825cef6dc3a2c385b7fb0f1b6fe0c4e40427b0e0acb",
-    "dc4e64b51a68110741d38b2e1437aded69e00fcfdfde14303334fb6d634ab8db",
-    "dc057149255f88105fcac86dbe368fdd3d54cf67c619e1399a2364a03bb38f59",
-    "07b9a0a4a1257237421b4488d72e8e7af337eac167e055df3244aa72e0c17cd0",
-    "a7ae24090cdaa30f9ae46e664a08eae0962ec8908b29319938f69668f335b961",
     "60d92e6cc2533601c251f66c3d2875ff9bd899494ff6473307112190cfb6aba9",
     "c14c5bcc7a6162870faee0eb3e6f7103e700247d06ef761c2397c9e15856ed52",
     "a5341234db2451f59eb92e268bb9f6698653bc4466e8a8c7547c5491f29ad1c8",
@@ -8002,44 +7985,26 @@
     "b965a6d1a384b909c3f28f1005b6769e383f0b06d06217dab4d46427beed1972",
     "5c0fae94f89f2a6c10b402173ffd600601053f373c06b26ec83a67c2a7b0c28e",
     "0c3ad9238a454c19b069f198a0c64901e565303a8ccae6ed976a118481061a23",
-    "bc30233a27230cc78fbc7ef0b3e529f02973443d1f675d3da68ae14836ccaa3b"
+    "bc30233a27230cc78fbc7ef0b3e529f02973443d1f675d3da68ae14836ccaa3b",
+    "3a8afa43bc869a939c1141ef11ded8afd5d18cd175acaa729e0b19430495e542",
+    "db6634fb1aee220dd511ba336c172ad704c3e10b7e46bc21395ef429d7d21777",
+    "97a6b78925e0e2a926a55eacae33d49eba802ef5d4219c3076d173cc37c8ea4b",
+    "401613d4c1ead37ae4e92be4e5162f494d8bb572daa92b62e8482997951e0189",
+    "7144512c1f0702ffece7e3f118a1fa8bf9a81dc8ce61d43e4c6b44ea80d42438",
+    "e964a43a35cfa0883761f0d2de953ad88efdb0994cc24d85e8ac8fe77ea0b1e5",
+    "1ef8bbdd00d75cf312a2fb0094309b785ffa0e2a54de382b8ab4b68abda5ed80",
+    "2060f4124506dd43f19a741b999142498a4189304e834ce775a202b85ffa9230",
+    "40c9ab9972942f006e3918332ad59ae256122cc435d8944cbc7ea34e306dbb28",
+    "277dd16cf40706fcd86b97c3fc4e933134c2890f31d0fcba264960ed095fa33b",
+    "cd8fc32970e32332e1cfad3dcf0041a9c13733453b44e7cc40cc7b455799f92b",
+    "f1f3410ea68c1e7f1c19439906a107ed8b6b671d604efc615572f35f722e598e",
+    "0618207cbc66cec40f4b51a39ce8d91f8337a02ea276419a993f6028b5c5699b",
+    "df92ba8f45818d62364e5f0ca4a661dc8a2a79e4c1687382b3cf6cd913c1e777",
+    "7c2f0a882e65373c375b6d3dce101bd28aafcb5e29aa4ad823b0c6d73a4e8fdd",
+    "27c8bf7266ac1891ddf6900359521fc6f8b23f12e53660bd6262a3b0667f0210",
+    "85711b6355ad3faeba18f99c30b6c0ae2ad4f36da8cd4aca06b2fa8f0dea8a00"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "比特币市值在11月份蒸发3500亿美元，创2022年以来最差单月表现。",
-      "title_ko": "비트코인의 시장 가치는 11월에 3,500억 달러 증발해 2022년 이후 월간 실적이 최악이었습니다",
-      "url": "https://wallstreetcn.com/livenews/3208200",
-      "ts": 1796074091
-    },
-    {
-      "source": "서울경제",
-      "title_en": "낸드 가격 하락에 키옥시아 실적 둔화 우려…엔비디아 협업 묘수되나 [마켓무버]",
-      "title_ko": "낸드 가격 하락에 키옥시아 실적 둔화 우려…엔비디아 협업 묘수되나 [마켓무버]",
-      "url": "https://www.sedaily.com/article/20120921",
-      "ts": 1796074144
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "신약 개발 '가속페달' 밟는 대웅제약…항암·비만·난치질환 성과 잇따라",
-      "title_ko": "신약 개발 '가속페달' 밟는 대웅제약…항암·비만·난치질환 성과 잇따라",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6370761",
-      "ts": 1796074208
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Zelenskyy Meets US European Command Chief to Seek Security Assurances",
-      "title_ko": "Zelenskyy는 미국 유럽 사령부 사령관을 만나 보안 보장을 모색합니다",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/top-us-general-in-europe-visits-kyiv-to-talk-security-guarantees-with-zelenskyy",
-      "ts": 1796074211
-    },
-    {
-      "source": "MarketWatch",
-      "title_en": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-      "title_ko": "SpaceX-Tesla 합병으로 마침내 Elon Musk가 원하는 통제권을 갖게 될 것입니다",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=62da2977-c706-4cd6-bfaf-24494f97aa3c&mod=mw_rss_bulletins",
-      "ts": 1796074214
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "중국, 한국 등 4개국산 PPS 반덤핑 관세 5년 연장…한국 최대 46.8%",
@@ -15004,6 +14969,41 @@
       "title_ko": "엔비디아, CEO 조사 속 우주 데이터센터용 슈퍼컴퓨터 공개",
       "url": "https://www.streetinsider.com/Reuters/Nvidia+debuts+supercomputer+for+space+data+centers+amid+lawmakers+scrutiny+of+CEO/27416672.html",
       "ts": 1796119633
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "BAE Systems wins US$6 billion NATO vehicle deal as Europe boosts defense spending",
+      "title_ko": "BAE시스템즈, 유럽 국방비 증액 속 60억 달러 규모 나토(NATO) 차량 공급 계약 체결",
+      "url": "https://www.digitimes.com/news/a20261201PD235/vehicle-equipment-finland-ukraine-training.html",
+      "ts": 1796119668
+    },
+    {
+      "source": "NYT",
+      "title_en": "Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose",
+      "title_ko": "엔비디아, 중국 반도체 밀수 우려 고조에도 경고 신호 무시",
+      "url": "https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html",
+      "ts": 1796119670
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Synopsys shows AI and simulation gains with Nvidia at GTC DC",
+      "title_ko": "시놉시스, GTC서 엔비디아와 AI 및 시뮬레이션 협력 성과 공개",
+      "url": "https://www.streetinsider.com/Corporate+News/Synopsys+shows+AI+and+simulation+gains+with+Nvidia+at+GTC+DC/27416661.html",
+      "ts": 1796119675
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "CrowdStrike and NVIDIA Bring High-Performance AI Inference to Falcon Guardian",
+      "title_ko": "크라우드스트라이크-엔비디아, '팔콘 가디언'에 고성능 AI 추론 기능 도입",
+      "url": "https://www.streetinsider.com/Business+Wire/CrowdStrike+and+NVIDIA+Bring+High-Performance+AI+Inference+to+Falcon+Guardian/27416676.html",
+      "ts": 1796119681
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Stock Futures Hold on to Gains as Nvidia CEO Readies for Congress",
+      "title_ko": "엔비디아 CEO 의회 증언 앞두고 미 주가지수 선물 상승세 유지",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main",
+      "ts": 1796119795
     }
   ]
 }
