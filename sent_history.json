@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796136496,
+  "updated_at": 1796136654,
   "id_hashes": [
-    "9fdabba146d4ab96a4ec5427f360e07051fe70930bea4a2303cec99bba7b2542",
-    "baa9d35c7bc969ba72dc0206041851ef0581cfb5b9ac05f4e44cd9d321e0504e",
-    "47d6610de8e95a2a0e60bec89f04ca6d73fe60b09fa1e26f9d40ce358ce88f84",
-    "933de7bf079ad5b28d692098abad07f284b93b0ae675978bd7d2c83b98ab8767",
-    "49c250ebe64401302008cfa69f687151c450b9579e1e7094abe4cefcd8120546",
-    "9996a03dc08fd0db42639f41e4d6b86dd3c5d34885ef62f68bc8e5b34e59636c",
-    "71692ab59fb37061fff343a3895590d06e5ce8129fb8b65d15bb3f29bd823206",
-    "98e9b81ffe44c05a76fedf37e503fc621d5bfd27b3b52466bdb6875b527ec7a9",
-    "f670dad02ea9729c36b4d1925f40867b4c7d73229397871f0bf63754aa5d5e34",
-    "d079004089598880012286f1e2c46ee92aee2a5e3bd5788241e3853aee7644e3",
-    "9c3e78db0b75e7d7bc897cbd5976ba0c861402b4797539f0d6eebac8834289a5",
-    "fc147046c46f1642f0ae39ecbda6aded4834b11031e02a334ef7459e424f7c6d",
-    "d670c159261304b6346073017cf633538dfd5ad744dc67b5abb092a64f41b70c",
-    "e3cb36f19bacd9ee1d7711ad0d1656ac751ec648c9c59b303d386df9744dc72e",
     "4e975b4e287dd65845ae90e992546903cc959fb9086bdc8068e6842ff6d07493",
     "6e37e09b90663cdcfa7759474628d3ffc7e211c22813bd9d03dd019fa612d2e8",
     "5e29b45820365f46282b37fe701f7fac8ac52ecd7a48a3d78498336038f33bd1",
@@ -4000,21 +3986,23 @@
     "6e882bb3d3716d4b1d2cec2e58c3b2eff412441d0ad7a05511dea464503c286e",
     "811a7a95267c63d0e19147deff6a6df4305d4da7414aabdab2a1179487d6aeee",
     "266dc877812e909c354f855a4da258403f2b42095df2e5d463755040bb66e30a",
-    "68f945fe1c4665958eb883cd585e1d719798596dab92c64cbba5193adc03acfb"
+    "68f945fe1c4665958eb883cd585e1d719798596dab92c64cbba5193adc03acfb",
+    "549b171f64b859f9b069ceaec2adf7b620403d4043a92a31db5c3da8b040ab37",
+    "0122b1fbcd84d037e644ffe8294a1338932e28de725f0cce218f7b57bc44a2b8",
+    "c92607841fc51725060586ddf1b24deda3f02b911fc18a281e0eb9b729a68a6f",
+    "9f0859ad555147303a219e056d20791d6d000c55985e98c018d66ad42a8c3a27",
+    "695d24dbae429ef96ffccaf7e640b24a7f6a8b11b06b427ade31d571287e1c77",
+    "1055d1aaee380b12ff6de94ed66aaabb40fe052abf17c39c1f5cfbd1b58e868b",
+    "2fbe975520e0aa25f1efd8ce7cfcad831148c682d3ff06d0633cbce6031f1208",
+    "15678a8703983d2b8042a3e0330cffb998cd588ab59c4b81766105f4ee60a229",
+    "f67c84c14f5720c2101548c8e2dbe7a0dd6d08bce98f7a62c74424dcccbe14e0",
+    "7a27c9f084fd1bbe4e843df2feb415328e119c50d2486d179174ed326470046c",
+    "dd10d4558fbc48e2378d2ec162e1221807b0b90f8a1fb20b82be05d8aee15c5f",
+    "b343077f22b5adee9b87a1ef1cc67398003fb0132051714db22fbe2fc0a356c2",
+    "64a49a6b34641f601dd6bb82055e7ccc3cd91385d330cf8466312d59eb90af83",
+    "0528c1965090812b4bd25bf0a7693e0e977b92954d3b2d5765942e1fa8ed7665"
   ],
   "title_hashes": [
-    "97ae6bb09cc43f3ae2c0a90b1f5dd83247a8408de20143e11ef5b71b80f73cc7",
-    "63e45d6182d3fe0ed2a266a4db6cdcdb2a22b064079b2401315131a369250f20",
-    "465b7edb04d9ef94dc69e158771686f32087bdf45e57174838ac2e8a72acb36f",
-    "4d7b7e4b292ba8c48423d90e231af3876c7742055b129475bfffefbc37856a8e",
-    "391783a10a4c04e0837fb64c6f67491474136867be55a87ce0d71c34a5c0ae55",
-    "dec3a506604c0877939fb57108b7b6560704a63dca6b0b3f3271e5d196a9b9c0",
-    "b5ebe5a34588ccc10cbb4c4991fa65df1a197f1ad4f00f2ebc49207d14765db8",
-    "495a74d255aeca83ee5010b32e0601c2e31bae6707e17323292c01671690e022",
-    "d9e1fe441d7e90980c8f2cee5602f140b7f025de90df7bd3bf4e3babab263a3d",
-    "383f0eacebc63490527e191fb4e0a4623b4615916c125ca4b1632ff6841cb887",
-    "2ea126de29bcd2d3385d4dfe9b5806d960f8df81d1693d017094b60512fcb68b",
-    "d65808e27bda2da1520b8a2b3de8197f06af735f55ad68b2f24619577ef53476",
     "7ec7d488d66568335cdf2cc43fa1b8c6dc47eefbf7554780d6cb1266aedc5678",
     "76f93c4a9c448d2b781d1315193e5ca370655826184d08992096c6e205477048",
     "ee2b8d5a0045307625132e2ce715239c670665b5163d290184e28b1c3bd6682f",
@@ -8002,30 +7990,21 @@
     "6e668939ca747cef84278230a4ca1571ae0c3b4a0d9d1527b4cdb44d3c3e204c",
     "73ada2e302db1e52cd58af65371a4954698b0f4286ca15187eb4ea27c20b9b8a",
     "4be44e88159177a6fcd3df116dea16bd3cd62e7b4619f36cd2ac7c08fd1a6b97",
-    "b8c5e35f652c3fc81019be81e53650446cf151b164592f5da1f981c7f5b1db14"
+    "b8c5e35f652c3fc81019be81e53650446cf151b164592f5da1f981c7f5b1db14",
+    "e0abda13ad2def15a4f7d1478e8418fb99943d9ac2755d78a506457df4b29dc0",
+    "ecfadff08f736970a4fba56b08779e5b4dae54f9253465ae34a2de72f4a059d7",
+    "66999834aa5549f008e6bca12fd228296ca8aedcc41a31e89a51a1af54a29789",
+    "739ddcc65b1b4e84c52e2fcd23a1c5d7bc5e878cbcfaf7c1f9bb86fe3bd1306f",
+    "e693f9bc458dd94c579764f168155a4fba0dde5bd77ed6594eff6edf5a18e6a6",
+    "7be5e93a45c953158f28418521134652579d8cd847c4ae1909061dbaee9e1939",
+    "bff4d661fc93e44287af7f39db3cb3f488fe8f91443c12d16b19d473bcee5eb9",
+    "cb23ac6f2b68ae03c189c181bf656b458ec10e46d99c683034eea09d32c3c86c",
+    "409aca551c6ddb2188e7aaff8695754233fda55df3b58ac89759595f40cfa7da",
+    "1cca5e9ccc04ac8478dda778995ee8129cba6072636251a778559a36be230a70",
+    "984c25c0424a65fc50552fbeaae094dcf192548cd92c9aca1631983102f6f7e2",
+    "5efe7486c38ecd7bcaea25e5d4e32f1ef0f5bffecfed85b0752f1197709f134d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ALPHABET LEADS GAINS ON WALL STREET AS AI STOCKS CONTINUE REBOUND, LIFTING U.S. MARKETS HIGHER",
-      "title_ko": "AI 주식이 계속 반등하면서 ALPHABET이 월스트리트에서 상승세를 이어가며 미국 시장을 끌어올리고 있어",
-      "url": "https://t.me/marketfeed/1087818",
-      "ts": 1796087314
-    },
-    {
-      "source": "The Information",
-      "title_en": "Anthropic Delays Model as Google Edges Forward",
-      "title_ko": "Google Edges Forward로서의 인류 지연 모델",
-      "url": "https://www.theinformation.com/newsletters/the-briefing/anthropic-delays-model-google-edges-forward",
-      "ts": 1796087372
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "협력사 위해 9천억 쏘는 SK하이닉스…분석 센터 이어 테스트베드도 구축",
-      "title_ko": "협력사 위해 9천억 쏘는 SK하이닉스…분석 센터 이어 테스트베드도 구축",
-      "url": "https://zdnet.co.kr/view/?no=20261201090818",
-      "ts": 1796087376
-    },
     {
       "source": "MarketFeed",
       "title_en": "MOSCOW OFFERS TEMPORARY TRUCE TO FACILITATE POWER LINE REPAIRS AT ZAPORIZHZHIA PLANT",
@@ -15004,6 +14983,27 @@
       "title_ko": "러시아 VK, 애완동물 앱으로 위장해 앱스토어 복귀",
       "url": "https://9to5mac.com/2026/12/01/russias-vk-returns-to-the-app-store-disguised-as-a-pet-app/",
       "ts": 1796136495
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "NVIDIA CFO: Our competitive position hasn't weakened.",
+      "title_ko": "NVIDIA CFO: 우리의 경쟁적 위치는 약화되지 않았습니다",
+      "url": "https://www.financialjuice.com/News/9874728/NVIDIA-CFO-Our-competitive-position-hasnt-weakened.aspx?xy=rss",
+      "ts": 1796136584
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "U.S. Manufacturing PMI revised lower in November's final reading",
+      "title_ko": "11월 최종 수치에서 미국 제조업 PMI가 하향 조정되었습니다",
+      "url": "https://seekingalpha.com/news/4677952-us-manufacturing-pmi-revised-lower-in-novembers-final-reading?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796136650
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "提醒：北京时间23:00，将发布美国11月ISM制造业指数，10月JOLTS职位空缺，10月营建支出。",
+      "title_ko": "알림: 베이징 시간 23:00에 11월, 10월 JOLTS 일자리 및 10월 건설 지출에 대한 미국 ISM 제조업 지수가 발표됩니다",
+      "url": "https://wallstreetcn.com/livenews/3208756",
+      "ts": 1796136653
     }
   ]
 }
