@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796126693,
+  "updated_at": 1796126845,
   "id_hashes": [
-    "92f6d34f7942f8146bd9e9053eb0ad7cae5f5a75add40e786cd9bc7a951c7ab5",
-    "e4af9505a7b82498c7eb0e51a7b287fba9bfd3e91a0a65ef0e0b2c536626eb1e",
-    "8f1a737a9e6e86bbd279d23430309dfeee7f0683e87b78a55093e34b01ed8a4b",
-    "ff8c65c6b3bfdbecd8afb689e56fdfb9ee04894213d55514146f7115cfc87b7c",
-    "15314fc2420307b2ec53531345df0deafea5b5c112dc735e6379ba43d69756b9",
-    "ef04c129ed55a100bd81b7e9b3caa1cb89e257eb45a7a9cdb3c0028e113c2063",
-    "8178af7ac7c6d2d0c21f607b17eb293d6182449f50304929860f1251aad09b21",
-    "2dd3ad55e2e2bc5495e241344db845356e963c285e472d896cb180be229d72b9",
-    "d1b2ef37623e42a2b9214cc106b2070ad61dc4fa880e042a39c4bd0dcf3a3365",
-    "c0abc5723cceb977844b938aee9c50e48704b88acc3523576dd758d87dd43551",
-    "1f5d467c80a1ebb5821497637bcb08cebbc4f8eee6d97e20e90b3c970c70cb27",
-    "334f324944f71366f80f25052890f55ecc6829dec671c4bcc20be280f83d3c0e",
     "13781cebd64bfca77bf563a1e188da5ffc11ddfb275dedf032d8cf87a115b9e2",
     "e4779043f6637eac2d5f16f49314afdfce32f599279adfb495e0ff6cc470e408",
     "5b8cbb2a0fbf52125d0501c49881c455236cddacb27c4a826631aff4b288ae53",
@@ -4000,20 +3988,21 @@
     "26122ec4c551f2dbd74df1df7ef72a6d2b44ef7084d9e6480e3667b8fc58b64c",
     "44d8d536673deff86b28c2044e08db3f9f6fefd1f5b6b25b5376bf112f4af2f4",
     "42794f70cb3cc8d1d23cea781c8deaa7919ce4be67960f9d630f979ec1f31f01",
-    "0a9dce8841c20bf1247c9e1f364f5ec8aa90877f131986b2f6925f0dde715ade"
+    "0a9dce8841c20bf1247c9e1f364f5ec8aa90877f131986b2f6925f0dde715ade",
+    "3918b5ae357f27161500a9a816e0b7a4ec8a7bba3a0677880a99aab62635b079",
+    "fb4e10c2d08c330174a51000868faf63fe859a821a26a35bae06e4d6af7f06af",
+    "6468da995af6b12188fb4df185f361e92d307eb7693200df1183813d31e9fba1",
+    "aca592e8570ebeb31eb9a0fee2a1357bd829916ba438403c82e9f5a44b455fea",
+    "38d0e5045227abfc1a31108d726529886d137d8399524f9099928b758c884a10",
+    "c8bf8a7ff067ca1126ec45db028aa2cd6e48a166efae4d056661ac9889575432",
+    "0d12eb03112b93972ff12282ce21cdddd252305d4bb438638e27ad90f7b234c9",
+    "7156404503eaaf7beb7ae6e3d416c5f89aeaae72a76b5c261e1106faf3854b70",
+    "a3cfdc1f6cfb13c4c85ed068d3438cd344c83b291ef963f63d74bfe948721e7e",
+    "739032a2cfcd7a8c682acc9dd7dfae68c73411dc1afa9cd9dbf6a0a51567cd7f",
+    "b0f8614e2d727558b5414faf225547b5187803682d82d519ee226b67c2f5e98f",
+    "43182e591a9f05d771456c717cfb3a8eb6c72452d9b7ee70600feb6ea34d2f64"
   ],
   "title_hashes": [
-    "734af54d3b85ddff5eb9b49e6f1d90c6a0c0f5c2dee4c1af05235bc22e14fd80",
-    "e4192a62a38437c10a674203802f493b1512f7dd03f0b49cfffef0fc28667546",
-    "7374f673d809ae1e9a2da08a3d03a4b01a69dc4d8f661adda08206b80d92d15e",
-    "f259c3b10207886ab848374d0014fff300b7d68af44531d74ce3b86ec23a6fd1",
-    "fff3354368aa4d24a629756ccd9ffefc47a9d922c97dc4a03979606b3c8c348b",
-    "091b538490172ae29db8b781c1397b6a2fa0b8eea869b187d5f42075e8f3050c",
-    "355dcfb6a69c02bd96335a01df883a08f8c43de6b9e66f6726f2f401e7ec6d78",
-    "01cc132c30a7cb0e5854fed4d7a1e281ca390cf65a4f4101a99055c31da18fba",
-    "5bc12ebc5574da06f758fa6318fa2f9f5512441aeac89f9450d2c9d3da54d0c7",
-    "0520ee58678fd69b8d76a97aab497c0d359b4013169385fb1fb31222ff6f6b74",
-    "dac2edef0439d2c44c2c74182ea11e1bd3abb47e7b2e09813c00055611dfc8fb",
     "ad8efd0fdd9700d7ad9cd6dec06b8e853b67bcf4a8646c047ac8f3f111189c19",
     "e97b54fb74211e73bff6de5da7e8add2f4bbb7d8b6b72caf8814645e1e419d10",
     "b320c6c9e10e3354fb71ba1db6def81b221adaf9b15a6f2497a4846ffff8038f",
@@ -8002,44 +7991,20 @@
     "894a7a799f6e2030983c1a63156b47c0f984057d01b96e49427a7d03ad0b1f84",
     "295d1197529101c7cc2e09e7d50f34abe60581cfefeba25c495b34b66a4507b7",
     "44d963886abf36225c65ea1825a336e998237e059439a5a45514c21b8607aa46",
-    "9bd24de206d8b7dcc946ee21ce456d001305f0c6e9beaf05840a73734b81a541"
+    "9bd24de206d8b7dcc946ee21ce456d001305f0c6e9beaf05840a73734b81a541",
+    "b7598eaaa20a071ecd37eaaa776b91976da80464cfad5d1216db3aa747352c7d",
+    "3489354984df0ec9d08e81bfcc79e5b4c1f365d6e3410ef5d55123c9c17ae21e",
+    "47223ce23dd6db016ea037da6c08b9df10751d1c8752d9f5dade63b6bdf9c524",
+    "3271366a5dfaeddcce03b5f1d1831df0b00570c14ea2ebea1361a125d5b98b45",
+    "58dea423c2e43fbb68f3616da80ca78bf0117bda923d895c93d2ccc3d98a828d",
+    "93018c8cf2e6ae3dd040a5a1e773acc4cec64554ce5bc94172e35fcc8dd376a9",
+    "cc3450e2e0111086ad03e1a02a6ed28eb2d2faf05c2947c4a1a51b0989c152f6",
+    "f406b8aec3fdf95aae3ecece7b77d74da77738776f18842076bb153533ce7118",
+    "5de79d33833e64c386cf9a38445178cd7dc3f1b7eda0435a98a7ef3d44c6d596",
+    "1cc5ae4a3d41df3364a1e191eb9eb6b15cf5289dcf247d6b96fdae90731590e7",
+    "1c9e2e6ba5f3ff32926b50e24d7803e561739048751add9b131c67d42cf4388a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Here are the major earnings before the open Tuesday",
-      "title_ko": "화요일 개장 전 주요 수익은 다음과 같습니다",
-      "url": "https://seekingalpha.com/news/4677265-here-are-the-major-earnings-before-the-open-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796079756
-    },
-    {
-      "source": "디일렉",
-      "title_en": "우리넷, 대구시 자가통신망에 국산 광전송장비 공급",
-      "title_ko": "우리넷, 대구시 자가통신망에 국산 광전송장비 공급",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66100",
-      "ts": 1796079777
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Opinion | Iran’s Currency Hits the Skids",
-      "title_ko": "의견 | 이란 통화가 폭락하다",
-      "url": "https://www.wsj.com/opinion/iran-rial-currency-falls-3-million-be8529fa?mod=rss_markets_main",
-      "ts": 1796079781
-    },
-    {
-      "source": "Reuters",
-      "title_en": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
-      "title_ko": "트럼프 관련 암호화폐 토큰 급락으로 투자자 손실 18억 달러 기록",
-      "url": "https://www.reuters.com/business/finance/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-2026-11-30/",
-      "ts": 1796079910
-    },
-    {
-      "source": "The Information",
-      "title_en": "OpenAI tells researchers to avoid cryptography-breaking math",
-      "title_ko": "OpenAI는 연구원들에게 암호 해독 수학을 피하라고 지시합니다",
-      "url": "https://www.financialjuice.com/News/9873523/OpenAI-tells-researchers-to-avoid-cryptography-breaking-math---The-Information.aspx?xy=rss",
-      "ts": 1796079913
-    },
     {
       "source": "MarketFeed",
       "title_en": "ANTHROPIC SAYS RELEASED THEORETICAL PAPERS ON CRYPTOGRAPHY / ANTHROPIC SAYS RESULTS DO NOT HAVE REAL-WORLD CONSEQUENCES",
@@ -15004,6 +14969,41 @@
       "title_ko": "중국 국가에너지국, 후난성 방문해 에너지 신질생산력 육성 및 전력망 방재·감재 작업 점검",
       "url": "https://wallstreetcn.com/livenews/3208662",
       "ts": 1796126692
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "South Africa Central Bank Chief Flags Potential Upgrade Gains",
+      "title_ko": "남아공 중앙은행 총재, 국가 신용등급 상향 가능성 시사",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-africa-central-bank-chief-flags-potential-upgrade-gains",
+      "ts": 1796126714
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Formosa Petrochemical expects strong diesel margins despite rising refinery competition",
+      "title_ko": "포모사석유화학, 정유사 경쟁 심화에도 디젤 마진 강세 전망",
+      "url": "https://www.digitimes.com/news/a20261201PD236/competition-2026-revenue-capacity-2027.html",
+      "ts": 1796126717
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "iShares U.S. Treasury Bond ETF declares monthly distribution of $0.0765",
+      "title_ko": "iShares 미국 국채 ETF, 월 분배금 0.0765달러 결정",
+      "url": "https://seekingalpha.com/news/4677825-ishares-us-treasury-bond-etf-declares-monthly-distribution-of-00765?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796126719
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Amazon announces proposed offering of $13 billion convertible senior notes $AMZN",
+      "title_ko": "아마존, 130억 달러 규모 전환우선주(Convertible Senior Notes) 발행 추진 $AMZN",
+      "url": "https://www.financialjuice.com/News/9874430/Amazon-announces-proposed-offering-of-13-billion-convertible-senior-notes-AMZN.aspx?xy=rss",
+      "ts": 1796126728
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Megaspeed Recorded Billions in Restricted Nvidia AI Chip Contracts, Including Alibaba-Linked Deal: Report",
+      "title_ko": "메가스피드, 알리바바 연계 계약 포함 수십억 달러 규모 엔비디아 AI 칩 제한 계약 체결 보도",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63737348/megaspeed-recorded-billions-in-restricted-nvidia-ai-chip-contracts-including-alibaba-linked-deal-report",
+      "ts": 1796126844
     }
   ]
 }
