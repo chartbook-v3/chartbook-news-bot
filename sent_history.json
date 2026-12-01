@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796136813,
+  "updated_at": 1796136980,
   "id_hashes": [
-    "a3bd912dcffb6e50ac925d784023f4645567ba69f1915e48dd3d0e77fb95dcbf",
-    "eca81d99320f659de204991d042fdfc11ccf15336b4d7c46b29865cac26ac1f9",
-    "f002bbb00028a8ffef2e1336db7e1e78edd9b083e46a231be099410d1b05f633",
-    "4dae9f0106fa32ca26371a7c4bacd379eb3291bf8ef81ffb61897525a3ab6b86",
-    "6c695f01e3ac150f53810a2c419200ad81e0c5e2def4deed79015a9d843d7774",
-    "c5a5c3d075ce6de82e9a24e2f9151ac5610524ead147a9867ea80b74e79e27c6",
-    "e2e98d80fa432931db0faf9daaf464dd4003d24cce31e0d17d0cbd542be017a1",
-    "e26f14f833dc8774b32ce3c59d4f88351c4966201ff13a59da1876f2aeb68550",
-    "24adc2ba4aa4bc179dd9a53a0bd0a8ddeda04a76c3ba09d06acbbb117ce0d5fd",
-    "e0031cf1504846bea87f637b16c8d14331c8bee3461a0b41915e1e036161fbe1",
-    "b546a74d36358bfd0a9fa9fcb3abcdd8eb30fcfb3a0e39dff4585454ccff456f",
-    "a033ac9c3088f13144137191da2c7878e72fe8563381ac124edf5440949d1e6d",
-    "4c7dec04dd3ac9629ab6e3d5e4ed012a94ba0ebbbc22fd7e4dee1f317a48f490",
-    "1a30ccd419e405741e22846b89eefc9c34079007b1d7e912900d88ced9a52785",
-    "74837441e3dc3285eb5266812a85e2af01ea3660283597affc38d72b4e4a2d7b",
-    "967bfd28694b933afd80c9ea7c997b4934d6d74c497419955a59797a5cffab76",
-    "79efb6ca4314f3ac86088aceb29d3033ebb7c943a5a254ef1b8a7b98ebcd5c47",
-    "64da7e0d48c5806a6efad1497cc3b019743c15c02557ac53eb4f2e72a0847d32",
-    "fbc997628e6f606acebb1667996d7f0fafcee105ba5ee90721c03e8f168920ff",
-    "de8da2575a2e3bb4772a5b0c8d7c2c24c4d9823a251ba5ec116681f1e18065ac",
     "72e2565cfaf272fdf2b4a80715c11138a5166e2a991525c77c58dd81116b2907",
     "54940dfe839f73a5b937e2faf97e6c976f50b54fcde38f68011bdaa933e4826c",
     "32ab011503f33627acb1cf8c9af88f15fc7d5c97b0fe298c0a520234187c73c7",
@@ -4000,27 +3980,29 @@
     "c9d53dc55bf25cba5acd10a7bf3400992c9cdaa5070e59aa25c38af10f143f5b",
     "4965fbc27f30ddccf22aafa24c5d303607c92c2206c4bc63f8a66089054751de",
     "cb465f557f2be3d2b5f7936882af5cc840c59763872633d9e2fd5e46a39ecdf4",
-    "005293c72e3b7b7f1c03dd4373f203c0a3e673abd6f7685e811e5d01d6b9bffb"
+    "005293c72e3b7b7f1c03dd4373f203c0a3e673abd6f7685e811e5d01d6b9bffb",
+    "19614b759c70fd175ed49d9dbe15d9331455fe61d4ec2973f6ca16dbdda4cf1f",
+    "651afea4c3e0c2dd9ce3ce186651131304928d790d15bd75081374a8b5bae824",
+    "1af03a89690ce7c80fa6cc8f11754f536aec427c1d32bd140c5e7b0784b22e09",
+    "655f29d2778f40e32e36cd9c0717be69fa1fa628bd0c3f6ca913c3b9745454fa",
+    "d70233e891110a08aa0f806c3c2891e0a6af0025fe8e7ede733ead1a0cc6e30f",
+    "742c52ee1ebbabdc6e3eff97262312173369cdaed1bceb28a83f55b2dc5e2414",
+    "1c1fa65ef356310a25dd1d171f9032f30cdc5a50bb80a510f033ef43b8ce9fef",
+    "1a56b86059630f51566e7558675b1eedefeb7fcdcb2c1bc6e28dbbf74c12a988",
+    "77f0cecca3cb57bcfb102850e8673b45f4d395fae6f12c0d0dbd8673daf835d0",
+    "96dc8a56dba52eaae3f5d5ed087c7ce9fae0c53bd8e8afb03dddb01af6e14e7d",
+    "8118f20310675b4ff2ed0f003ea67e981b6e4e2d303006b5ee47c70b86030a01",
+    "0e8f64e9abf1cd36504e97d0230b9c94cca33b8d18321c92d032ed1185603dd1",
+    "325de28f09e44eefe5992469f0a7b9876305dd5f530a053764950a69f105b9ad",
+    "a64568f9df6e967e618368b1183ded9eab7e6b589aa84ee047d098be1a73ecc3",
+    "48b4a86e483f6707c308daee794ec9f66bb0bf880d23288132eb2434d6bde126",
+    "e3e33794b9b1b1130e28f4c8df9283ab4a35383fd17883e345f69f901ddf10ac",
+    "87862f067650a193e0f539260f5a51c202746577f33bcc791409fb28d4411d40",
+    "6152f8821ffecbcd6c2cec2b67f656691a727049bff68669fe0c15a6fe2b475c",
+    "e3fd3a7265620dda86966bb10149a60d387a714a4b7febae38f68fa63c2414a0",
+    "1be249104d69247c32197d0554fe3b62f5b9013563f01eaf35504f9cd5ad068a"
   ],
   "title_hashes": [
-    "724a96963cab833be1894ae1e5369195a3de45cece9e37c81e3d84864c6921bb",
-    "6cfef3ed96b2f5a0f1a2652753cb2a3cfff801e8256665336e4965f83693724a",
-    "31304fd2ca9462b643a1deeca322f3744df2a99aec5d508b0bcfab78500252cb",
-    "89de2eba68b808289e0a51079622f019ad937621352eddbefe4112a0a0a9b071",
-    "20a263c011f8e8bd62fd713b4899dbbfddf32328957039468997401428df8937",
-    "492867d4d88be11d5c68dcf850edf12d0a03e9be57178dd315d8d1fc2c9d504a",
-    "7d8add947f74d44840127ea395cc02100ed6222bb36fa2a3ac7fb9749d4bd527",
-    "4849d1410db057e0262860c58180143b955a6744ac414f08be9d260cda0c654a",
-    "f34a71a3418af14426dcff1d044a2c61775ef6f72d309a9ace01262eee4fdcca",
-    "d334f2308d277fa9b1f8ce5306722dca6419e177c6f37869a56f81cb983b39f0",
-    "5a673f1bfb0f87638adae795229f5898f5bc6261460879d850fe54859e3ad866",
-    "c416d7f1514405552c3d40a656167b246583f0f55163f1e15cb94e63585a6ce1",
-    "2025944e4d07115972168b0613de0c36a6214e41ab5ce05ca9c99391aa804e41",
-    "31b4590f530e10cfa9de7e4aabfa660ed1595bc9cee6b1f76d800bad603df73a",
-    "fa77bee4104c7c9b5b6e98d3634d2d7ecc7ab990bbfd1cd1df55de6de9a2f120",
-    "4f1348323139c676b1f24dc1a5bda3a0e99f83bbd33268ad820a0fec54de3763",
-    "8b85a8eede3563e651cdd96e55d4c146b0f4b1f55f8101289d5473da36d95df9",
-    "71efeb97613f644c751b078fffc58f76ca5392c35e2f3d0079854ca5009208be",
     "6dd6fca121af3fc09ce322ce4184aa916ec6bf5811d42bd19110c950eee35a9e",
     "b720ea87e20cb1e8b66a443265e32fd08313e21644c41a2f7a07a14bdce38d28",
     "4dee0bea12d697078b29d2be069adf2b564556b780a833dbad2f65ffc6858629",
@@ -8002,44 +7984,27 @@
     "0c53d443aba584a18f5c32d0d2e6dc7306d9010204313b4db5e386c1d8e28a5f",
     "09ac9e37bb18bbb8104fadb20bd5a1ea46faffce04cf6b14058935620719e1b0",
     "b375b0410805cab79edb0d1c3bbd89489bc1ff6c34e0881b613e5b31dcb8ff15",
-    "95737034c779afcd58194c1e254d9a4785d0b5678060a1751f31c65677e1c42c"
+    "95737034c779afcd58194c1e254d9a4785d0b5678060a1751f31c65677e1c42c",
+    "91cb0e0389d0fac74a2a8caaa2d973ecaef78357dcbe976c7e541795cb727e30",
+    "a02da3f4a7b13e4a562f22252680335f762bbe13c46e3ba2067b2044eede2b32",
+    "bb8bd0062815bb96c656094f0be038ff91bfcde5535b65fec81c690250182291",
+    "288cc0e4d1410d85a1f4b9ebb63190da46b69dd7d3be6becc28ec2aa416d313a",
+    "e443ab7ef411afaa6c083ba67a5909ba13e70b29ee488dba1d88d7683028b0f4",
+    "ccf771482e8043acd668cfa7775d4a67bf07b5ae84f419db8e94c6a063d743b1",
+    "b9c2210c8b54432cbc3b3436891d3d6862deba59ec271fa0fe8012ca32685455",
+    "60ab368edb30c40836c9e2a98690c6dbea66de1c5ed7332a65d7821c0275b0c4",
+    "e3da5a6462de28e9114ec8e5e916ce83536e01be32b1076212c66b2e73f38a4a",
+    "bf5fcb808bd6ff639f1c96b93dd6f4905bbe87b6bce4edbb5a35df103da4676d",
+    "a6614f67ed7c5402b3405153870f8bba4ef29a97b7c9480d9ccd8739e57a3b00",
+    "3b5c6be42a438bcb8e764e849235b95153531361918f9f609234938d4867c264",
+    "84f1e23e8f7e04a5cc69a2c28384e7d25f44fa31f7b994b55f18b67b4f91a110",
+    "fac63c9bba2d5fe5b783567df5947d53374a809b750694b2c142ace6b0bdcd8e",
+    "c61cfcb5706395588eddf2d3de937bdd9ceb611219ff61b2e3e688f3d627454d",
+    "676a9491981dfd3d0e83e4043519d4572d1fb66c227449025bcad7391111e74c",
+    "3d65689ec5235dca29ac4a40acd03bcb38c69c4df9064e2f9de855278893aa15",
+    "66e62ee49669d479e105949860bbac4783e4a64452c16bb846121c7a64a25f85"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "HONG KONG'S PLANNED DATA BREACH RULES SPARK COST CONCERNS AMONG SMES - SCMP",
-      "title_ko": "홍콩의 계획된 데이터 침해 규정으로 인해 중소기업 사이에서 비용 문제가 촉발되었습니다 - SCMP",
-      "url": "https://t.me/marketfeed/1087820",
-      "ts": 1796087721
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "KUSHNER SAYS SHARED UNDERSTANDING EMERGING ON UKRAINE'S POSTWAR SECURITY AND STABILITY",
-      "title_ko": "쿠슈너는 우크라이나의 전후 안보와 안정에 대한 공동의 이해가 부상하고 있다고 전해",
-      "url": "https://t.me/marketfeed/1087821",
-      "ts": 1796087785
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "WhatsApp drops support for older iOS and iPadOS versions starting today",
-      "title_ko": "WhatsApp은 오늘부터 이전 iOS 및 iPadOS 버전에 대한 지원을 중단합니다",
-      "url": "https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today/",
-      "ts": 1796087850
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "세미파이브, 데이터센터용 시스템반도체 개발 계약...280억",
-      "title_ko": "세미파이브, 데이터센터용 시스템반도체 개발 계약...280억",
-      "url": "https://zdnet.co.kr/view/?no=20261201100008",
-      "ts": 1796087854
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "부산은행·경남은행 합병설 또 모락모락…걸림돌도 많아",
-      "title_ko": "부산은행·경남은행 합병설 또 모락모락…걸림돌도 많아",
-      "url": "https://www.yna.co.kr/view/AKR20261201059700051",
-      "ts": 1796087954
-    },
     {
       "source": "Bloomberg",
       "title_en": "India Rebound Sets IPO Market on Course for Record December Rush",
@@ -15004,6 +14969,41 @@
       "title_ko": "나이지리아 단고테 정유공장 주가는 상장 첫날 30% 급등하며 아프리카 최대 기업공개(IPO) 기록을 세웠다",
       "url": "https://wallstreetcn.com/livenews/3208758",
       "ts": 1796136812
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Iraq Signals to Oil Majors It Wants Output Boost Amid OPEC Spat",
+      "title_ko": "이라크, OPEC 내 갈등 속 주요 석유 기업들에 원유 증산 의사 타진",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/iraq-signals-to-oil-majors-it-wants-output-boost-amid-opec-spat",
+      "ts": 1796136852
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "U.S. stocks in the green as Wall Street cautiously awaits Huang's Congress hearing",
+      "title_ko": "월스트리트가 황의 의회 청문회를 조심스럽게 기다리는 동안 미국 주식은 녹색입니다",
+      "url": "https://seekingalpha.com/news/4677955-dow-jones-sp500-nasdaq-stock-market-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796136921
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump expects Eisenkot's commitment to US partnership against Iran to be at least as strong as Netanyahu's - Israel's N12 News:",
+      "title_ko": "트럼프는 이란에 대한 미국의 파트너십에 대한 아이젠콧의 약속이 적어도 네타냐후의 약속만큼 강력할 것으로 기대합니다. - 이스라엘 N12 뉴스:",
+      "url": "https://www.financialjuice.com/News/9874731/Trump-expects-Eisenkots-commitment-to-US-partnership-against-Iran-to-be-at-least-as-strong-as-Netanyahus---Israels-N12-News.aspx?xy=rss",
+      "ts": 1796136929
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump to Eisenkot: Netanyahu is tough on Iran, but I hear you are even tougher - Israel's N12 News",
+      "title_ko": "트럼프, 아이젠코트에게: 네타냐후는 이란에 강경하지만 당신은 훨씬 더 강하다고 들었습니다 - 이스라엘 N12 뉴스",
+      "url": "https://www.financialjuice.com/News/9874732/Trump-to-Eisenkot-Netanyahu-is-tough-on-Iran-but-I-hear-you-are-even-tougher---Israels-N12-News.aspx?xy=rss",
+      "ts": 1796136932
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia CFO: US data-center power availability largely on track for 2027, with some capacity in place for early 2028, but further work needed $NVDA",
+      "title_ko": "Nvidia CFO: 미국 데이터 센터 전력 가용성은 2027년에 대체로 순조롭게 진행되고 2028년 초에 일부 용량이 확보되지만 추가 작업이 필요함 Nvidia",
+      "url": "https://www.financialjuice.com/News/9874733/Nvidia-CFO-US-data-center-power-availability-largely-on-track-for-2027-with-some-capacity-in-place-for-early-2028-but-further-work-needed-NVDA.aspx?xy=rss",
+      "ts": 1796136979
     }
   ]
 }
