@@ -1,34 +1,6 @@
 {
-  "updated_at": 1796119275,
+  "updated_at": 1796119444,
   "id_hashes": [
-    "c91ad6cd5c2ae49226f25fdc625898c706af1cd9b414b7ad8792fd11d8c2f04a",
-    "1d2c7f1d2aacb95c259777581ffa373f014a183dfd8ea2e3b2ed71f007a71859",
-    "a635e8eef1695c442cfe94c3e1ff284f68bf6ba45ce81287607288687157972b",
-    "c3f8faa5c10615483f06e469757779fce2d616780c09db120f2cf1875783153f",
-    "45f7ae1cfdfee1f9bb13c1fec79c2518a1dcc968727b0cb8a5a41abb15866444",
-    "2bb6b624eaea39ffe837a4ef7709e92a171deb99cfa4993da460820403b565ea",
-    "b8387687a0df351ebc86d934666706d5cc4099527c5b9a8905c29800d62ba873",
-    "7e061d1aba0c21ad25b5d3793a339d0197efaf55ed573c582fb9674677948768",
-    "0fca7ca4a90bb8a3384dc3552503909925c444cd9bf346e8a360df1ae4a11d32",
-    "92c7e000a87532d8db5f17351f175461193b16cd51f2c50d341698bd327bf6cb",
-    "ab7d719c19fd6e6865d7e2da595f4ccb910b224b44a17fbd49e400e114e23e00",
-    "10a29f87a6fa52a361272193e47b91bc129e13c56d9d2c281292eaa9ea08ed47",
-    "c2e6911bba9128bc14561dcf69b3c5bf7741c1446aa51fea745a1d8fb222513b",
-    "833bca88b18351f5ff85bc3e8dc8d3e5fbc5c59e5f86692feff5a1078e60f64b",
-    "1e782f5728d5c7e9e9b19cb005abb524b00892a56aa47ee74028bb574b37413f",
-    "5434df54b00b89505328bdf9bc47c52666fb45fd9b4a450a735e0e28392dca70",
-    "f5fdcbeba274ced2bf21a005557b91257785c9c18b69f268206d61d5df4fb80e",
-    "b609bc848af9c183865f0730dad54d06d27c8ef9bebc920e767c83aa0bc4d1d6",
-    "c0516398e0e1c3a936fb01a10098889e4139d398ecc381d293328492deb0af88",
-    "fbbd72319e95685996e683da8d17fd80e16bca6cd21d674bda033d9e54267838",
-    "1c95302460621173832c69232c71cfe2aa393e1ca85ad8836c39eb0ff0749674",
-    "3ee106cd5046da71ea12acd821198cd97d852bfef909092436121838df666074",
-    "3bbeb01cd334dbc9a551599ff6edea5ae93af65b88604b6002de4ea187a79fbd",
-    "3c795e8af5d0cf166ec2942622e563a5c30de05ed3bfc7488078db969f99fde7",
-    "727d42b878a3b7b4243cfcba0eb97fed80fe278266c6f6b8d10f8bf54761c3f5",
-    "cacb3644598fc41b1909153504f4bc31ac8e6091a1ac2c84da448e0990b32401",
-    "563078070a3c82d91c851308130962dd592de2e6e24fac69ef821f369067dd9d",
-    "dc7b15a6cb0617da598946c96501cd6548bc1811ef832da17fb83ccaa3b5d9ab",
     "f654f7a8e8c290446ef2b2358a283f080c0babc03048eca9d61d886cc39904ab",
     "0970141c39bc3de1aef37313a691b3ec40b8993b376ffd4e9d6f5b29064af41f",
     "b4794431d66c054d793e360146cc58759f52db918863e0f5e455373de00e6449",
@@ -4000,32 +3972,37 @@
     "c6799b5e4b872f4213d265b75307135eb766964be2472b94b334cada432b291c",
     "6d32d707736fbff037d6c889f38e673e3bddeeb94467bde89057a8f68a8822f3",
     "67d25ee9a4116f108e6705825998f8d4205ed5d11cdd41b1189593bed1c58b72",
-    "994b4a9907ef82f7bac3c296c7f72c34ec05b7991c538c6c60534d9a3052db93"
+    "994b4a9907ef82f7bac3c296c7f72c34ec05b7991c538c6c60534d9a3052db93",
+    "0694abf34f11d853939d84ce833b9f602870ee713a690dc3d2e0e682c8946ae0",
+    "9fc5d0cc730aa7829bd778bdac3c418126526fa4c3dd3b59e4276800577fb6e2",
+    "a5207d8f00c138b730e04f1c6a0ea698c48526185680a33cd74c40c177adc70d",
+    "20b07a58e65dc5895a89adb9f11abee5befc8967ae7b401e9997603ffc363de7",
+    "99b8eab0b479e22891abd275d3e0fa10e13221ae321ab4b6d5b9c41cfa29299e",
+    "957cb5e8a1ef0b13620432b617443a623c03abfa783ad5f94834e8b13fb64638",
+    "507a9bf5c8d32e7cf01d38baced9a6ebf37e613080bd51095967c562ff4f00a8",
+    "47d1df66032c93acd5aa090a4e863138bb52236145eb8416bc8b2f5ebc0afa3d",
+    "a9616354c0eb19868d429a0659ba0313d84fa3b925c0465b701a115f6bcf89e8",
+    "e4f8fe821c527db231fe12638374a20fe43058ad45e65939fdad307a7069c6b5",
+    "46fdbaab86781f35bd6567e4716fee6d4658bd160d475d12aab0cc0bbb31f57a",
+    "402650bff949d7b86855f6421f19e36a011945806385e27337b32adecaa6ce0d",
+    "9807f6a423af9900773f4922719df86fac27709d1e369e1d9dcceb64ddc7dda2",
+    "0423909076e35ffe8a2c54a7512229050420369dff4edaccce8b4b9f29131362",
+    "18936b6d86c5159a4018cd639cbb146f3dc7823cef454f7ab4d3961d177d9491",
+    "3bf147ea4eb958cbc7dcbe7875aeff8e74d9ce76cf7bac3f94dc0082709a7b4c",
+    "9dd1d600012a5220fd21d7a000239d1883e3e4986d35bc5fc431d349a4ecd450",
+    "70a242a479529f215cf233c743b2852bc3df744f22565c9e66bdcaf1f4a4ef6a",
+    "4f5fa388580d826714075ced944ece2134665c4f5d88fcf66d16d0effeb2d4e1",
+    "e358b362639217f94e433638a0cd08457f0f319948fb68212caa308828cb4aba",
+    "03811aa9f73385d65e080ffc15e79acfe3035598f1efcb12d7249326d231b996",
+    "c35e9cf49ac51452855dbbc47b59e3a285545deb51b251c130fde93a146ac092",
+    "7e124c7801c6efaea21467b2e7fbe334eceb0719cb03fec10346e57e0ce0ecfb",
+    "6a812c48a213b2e6d0cbad8246dfda701af12a344ba88b8733b63cdd86cec36e",
+    "a95ce7fec21eeebc89ad3ae34ae9d5247d1589b5a52d6a4b5ee888966788cdbf",
+    "106229d85a6646c7b18b61aa778c32d5a807865281bf5126a2fddd8165a08a90",
+    "32496b66040cd637073a6c5a6fc72724c81ea95c15807acc1b1ec7e7eb4b7288",
+    "f10b87cc45659bc6d0378a49e98e868cc92aeebced0f17f82a590d507baba9f4"
   ],
   "title_hashes": [
-    "6a9a04c86b3901df08d050eefe1fe563d6db62cf4f45ae785e0072516978b9ba",
-    "9f4bf0d5aa85f2abb9231ebb420f94172ae2a12f33d9d4588b71a02600d25bfa",
-    "67fb6179650f24cebae5a9a2ce67d655105a142302756eca5793964242f21cfc",
-    "8792b87968ecfdec63b41ce9ff83edd2777676fbf22dd6cc26b12723782d9f69",
-    "0ddd713ee3fcabcc13d971e8343289a511f22b976d14c837c2b484ccfdbc2411",
-    "f19c93ecde1fc9af101992dcb6b87c19ff3aa8508ceaa64286256d53bbac7d38",
-    "4bd341ec3660cfa04d53f4bf7d87ae5881ef604ccab4be1b22ebd24c5fd47c5f",
-    "4ce0e7ab3ba1a7cf807a7019ad226e3f865e751263ae021dc97f5ea61fe7a979",
-    "2ae15321a06d121e7727588136db47169cbce436342f780fffc35d2930b5b6e7",
-    "8c095602d89bc387c4f256264ef010fde0c67d4a72bb0cbd546583787892eeae",
-    "a1f86ba3049f3231d3ed52fcb3819322811250dd4d4e5783d4858fd02a7d445e",
-    "b5472877031943b1d0705a3d91b57468e7ca5024d575ff412c374e5e75cd84bf",
-    "06c8fdd92572014243e487c83257f39daeae5df2fd32816bf2d26917832ea937",
-    "7eeba98133a140ac8ebd4ce5ad5cf234386e8ebfe78afbc971f2d00a0f06aba8",
-    "06d2752ab90d2586947cff3e6d105c7a5f92ff4878725911ff6de76f52ebade6",
-    "21d665f602bcc4582bcb27fd8cb08edb2dd7168892c103f701eaaeb044062c96",
-    "7282b11d583a9aa91a9e9394cddcfc9315232e0f6d887b68935ea50a585720b7",
-    "657174294bd0b94e1d4c6bf3f6dfec25eabcd71215583ea884ffa6c889d30707",
-    "519135219fe843674c053be6ffc7f45b35415fbc149e0aa44e842700352bb0da",
-    "89591c28d45d259baef07e4aec7647a6cb6551e628fadc38c44c228946125017",
-    "09c12c2469e058b49e6e2c089e7900dfc5a489b3c1cd6031d9c4229753453127",
-    "633d88e243a9f28990c16c7d970c2314153edd54e007864ac2777eb9df644af6",
-    "4ce25e2ff1e2173b9aee7066772408b88c1aad5a567d54aa64cd0a0059365f45",
     "6c1d4e448a7c9ac9cf4ee44e496158ae5ee60e9c57d35c94765a1ecb6a051eea",
     "8903d5ae1b5f969031f495be345c177e487a42c1fb142eec55bc213fa20f3523",
     "a0d421943aee9fb579ac0a77a3f01652b5b34348d0ec7f04cc4bd17e9bdae50d",
@@ -8002,86 +7979,32 @@
     "c77441735e3889bc1f9d2d505fd3e55bf7d726e835720b6470f1e9527d735823",
     "2810165c7f5b8c7ec421ff59f146545301079ade473ac5870e5ed1ffd077358a",
     "b20d712b2ecb0f0617d3a48aa02f238a4a00d844970dc49139ee56b2b71e4af7",
-    "f560bbfb448672cf06bf0778806726e4ff0d2f255949fde79a81ba0e4e92df3a"
+    "f560bbfb448672cf06bf0778806726e4ff0d2f255949fde79a81ba0e4e92df3a",
+    "b0da12ee2b089e330fe67b503e895c92f089214463751beb8ed37c862bf5b6f6",
+    "4d41b9220a4e844a9bd4f47d34c09017ed8953bebbaf126361ba66f47b931c30",
+    "f061ef27f4f829c676a053da8778ac53c060e334d79f6cac8e9ebf15bea94b6b",
+    "5b1ec73b17ed6d43ae761c6fe1cf88f0966eec3e904ca30abc2c8410e3bd3f74",
+    "5dcbd9cf689ade4d71d68e4f10aa625268675f92ac2be8a9c44740154ab3f739",
+    "c0e3ebbfdec90c557e9ce93cec8fcf5dafa46265755baac004123c826af2baf3",
+    "db05e3af324c0ad3d42c18521fc20044bfb2afb9973ace5ddd05fbfe00a6ce0a",
+    "0e4b0721a5f03cebf141ae4967966e084c8e44569c14cb7c914687776116ccc3",
+    "0415f42f13ac5292ba7bd3f3b92e70899ab91029b4ea92bafc5ea4164d19462d",
+    "0215bbd3b7e0cbd1d61dfdbd245a6b6152686d768e51649de19f0fe48b7b8d35",
+    "4e450d5bfed5b371a8b8a9cbc8651322071ac7c68bd4d7ed08cfb78bf24e6e67",
+    "a157a819b9a6cc708b520019a25280943bb0290819cc2e6f7554e23c9dc98e75",
+    "9566b7f7915ed273173c0250cb63edfea856f139eae6126f1afc4599375530fa",
+    "68a29e752e8a44bdabdc35d3d6f19b5995d68feb1dd5f2ad870f4f3356925a82",
+    "be11fe1db256215249954cbf2f0bd48d582c97c5ccacbbb4032c82549c2b0a5c",
+    "cb963e2d70ed961ba6d6c4d85f2b34eaaca517688629c64bd7206c24260cbb51",
+    "8acc5f2de67600039c741a5e2f66cf375523917c4f7ee2132d1e2e9d53d05d08",
+    "6e4d89e5e056cf6220a9a5eb3b308fb3bc62ca01377bf916f07c2d0e394fef44",
+    "52b3c9bce7de4502d4f1b9260565705da939d7c79aad4c50bf1ae785a9ba2a2a",
+    "ed13cfc3f7d3e888a1201c8f4d3f8e15bf9f27bb4b390652f13c7a3808da2bfd",
+    "2f7878cf3ac44c4c99a5481e810ef0c14713a791fa9c5e585ab8bf5dd1a75254",
+    "5ecadee3b36a23488c696157d7f13a519051f6a95be1fd3ef5aab572e822b6eb",
+    "cc38cabb989c32d52d1c14e1a79357ffee60801f51c519280e66928d3ce615e5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[속보] 美 반도체주 랠리…마이크론 6.73%·SK하닉 ADR 6.66% 급등",
-      "title_ko": "[속보] 美 반도체주 랠리…마이크론 6.73%·SK하닉 ADR 6.66% 급등",
-      "url": "https://www.news1.kr/world/usa-canada/6371174",
-      "ts": 1796073275
-    },
-    {
-      "source": "MarketWatch",
-      "title_en": "Dow logs modest gain Monday; S&P 500, Nasdaq mark worst Novembers since 2008",
-      "title_ko": "다우지수 소폭 상승 마감, S&P500·나스닥 2008년 이후 최악의 11월 기록",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=d4497cb4-0951-49a4-aae7-d7c69b030136&mod=mw_rss_bulletins",
-      "ts": 1796073279
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Nasdaq ends +1.5%, Wall Street rises on AI trade bounce",
-      "title_ko": "나스닥은 +1.5% 마감, 월스트리트는 AI 거래 반등으로 상승",
-      "url": "https://seekingalpha.com/news/4677516-nasdaq-ends-15-wall-street-rises-on-ai-trade-bounce?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796073367
-    },
-    {
-      "source": "이데일리",
-      "title_en": "[단독] 고득점자 늘어난 공무원시험도 공정성 의문…'AI 커닝'은 3년간 無",
-      "title_ko": "[단독] 고득점자 늘어난 공무원시험도 공정성 의문…'AI 커닝'은 3년간 無",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01312006645674256&mediaCodeNo=257",
-      "ts": 1796073434
-    },
-    {
-      "source": "데이터투자",
-      "title_en": "웹툰 엔터테인먼트, RI 게임즈 홀딩스 2차 지분 인수 완료…지분 약 60% 확보",
-      "title_ko": "웹툰 엔터테인먼트, RI 게임즈 홀딩스 2차 지분 인수 완료…지분 약 60% 확보",
-      "url": "https://www.datatooza.com/article/20261201061411906752ef3d0bee_80",
-      "ts": 1796073438
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Trump Media Completes Repurchase of All $883.5 Million in Outstanding Convertible Notes",
-      "title_ko": "Trump Media, 8억 8,350만 달러 상당의 전환사채 전체 환매 완료",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Trump+Media+Completes+Repurchase+of+All+%24883.5+Million+in+Outstanding+Convertible+Notes/27414976.html",
-      "ts": 1796073461
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "ONE Gas issues 2027 financial guidance, raises long-term EPS growth",
-      "title_ko": "ONE Gas는 2027년 재무 지침을 발표하고 장기 EPS 성장을 높입니다",
-      "url": "https://www.streetinsider.com/Corporate+News/ONE+Gas+issues+2027+financial+guidance%2C+raises+long-term+EPS+growth/27414963.html",
-      "ts": 1796073588
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "S&P 500’s technical bounce could see a renewed selloff, says SA analyst",
-      "title_ko": "SA 분석가는 S&P 500의 기술적 반등으로 인해 다시 매도세가 나타날 수 있다고 말합니다",
-      "url": "https://seekingalpha.com/news/4677538-s-and-p-500-s-technical-bounce-could-see-a-renewed-selloff-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796073675
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "AUSTRALIA'S ABARES FORECASTS 2026/27 BARLEY PRODUCTION AT 20.5 MLN TONS, UP 21% VERSUS 2025/26 AND A RECORD HIGH, LENTIL PRODUCTION AT 2.6 MLN TONS, UP 23% AND ALSO A RECORD HIGH, CANOLA AT 8.6 MLN TONS, UP 12%, AND RICE AT 207,000 TONS, UP 16%",
-      "title_ko": "호주의 ABARES 예측에 따르면 2026/27년 보리 생산량은 20.5백만 톤으로 2025/26년에 비해 21% 증가했으며, 렌즈콩 생산량은 2.6백만 톤으로 23% 증가했으며 또한 기록적인 최고치를 기록했습니다. 카놀라 생산량은 860만 톤, 12% 증가했습니다. 쌀 207,000톤, 16% 증가",
-      "url": "https://t.me/marketfeed/1087684",
-      "ts": 1796073678
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: ROBINHOOD $HOOD TO LAUNCH STOCK AND ETF TRADING ON WEEKENDS STARTING IN JANUARY 2027.",
-      "title_ko": "출시: ROBINHOOD $HOOD가 2027년 1월부터 주말에 주식 및 ETF 거래를 시작합니다",
-      "url": "https://t.me/marketfeed/1087686",
-      "ts": 1796073894
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Iberdrola's Scottish Power submits £10.4 billion grid upgrade plan",
-      "title_ko": "Iberdrola의 Scottish Power, 104억 파운드 규모의 그리드 업그레이드 계획 제출",
-      "url": "https://www.reuters.com/business/energy/iberdrolas-scottish-power-submits-104-billion-grid-upgrade-plan-2026-11-30/",
-      "ts": 1796073921
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Palantir in focus as Bernstein sees potential for $100B in ARR",
@@ -15004,6 +14927,83 @@
       "title_ko": "유로존 11월 CPI 전년비 3.7%로 예상치(3.8%) 및 전월치(4%) 하회",
       "url": "https://wallstreetcn.com/livenews/3208554",
       "ts": 1796119267
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia to Tout Space Computers, US Production at Washington Expo",
+      "title_ko": "엔비디아, 워싱턴 엑스포에서 우주 컴퓨터 미국 생산 선전",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
+      "ts": 1796119306
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP SERIOUS ABOUT NVIDIA STAKE AS WHITE HOUSE MONITORS HUANG -",
+      "title_ko": "트럼프, 엔비디아 지분 보유 진지하게 검토…백악관, 젠슨 황 주시",
+      "url": "https://t.me/marketfeed/1088021",
+      "ts": 1796119314
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
+      "title_ko": "당고테 정유, IPO 앞두고 15억 달러 규모 특별 배당 실시 예정",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo",
+      "ts": 1796119369
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Nvidia Stock: 3 Big Things to Watch as Huang Goes to Washington",
+      "title_ko": "엔비디아, 젠슨 황 워싱턴 방문 앞두고 주목해야 할 3가지 핵심 포인트",
+      "url": "https://www.barrons.com/articles/nvidia-stock-price-huang-kress-289a27a5?mod=barronsgooglenews",
+      "ts": 1796119377
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Serve Robotics, NVIDIA, T-Mobile, and Nokia Demonstrate Real-Time Conversational AI in 5G AI-RAN Field Trial",
+      "title_ko": "Serve Robotics, NVIDIA, T-Mobile 및 Nokia가 5G AI-RAN 현장 시험에서 실시간 대화 AI 시연",
+      "url": "https://www.streetinsider.com/Globe+Newswire/Serve+Robotics%2C+NVIDIA%2C+T-Mobile%2C+and+Nokia+Demonstrate+Real-Time+Conversational+AI+in+5G+AI-RAN+Field+Trial/27416654.html",
+      "ts": 1796119387
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "HPE Advances Agentic AI with NVIDIA to Give Enterprises Control Over AI Agents, Data, and Token Costs",
+      "title_ko": "HPE, 엔비디아와 손잡고 기업용 에이전트 AI 솔루션 공개…데이터·비용 통제권 강화",
+      "url": "https://www.streetinsider.com/Business+Wire/HPE+Advances+Agentic+AI+with+NVIDIA+to+Give+Enterprises+Control+Over+AI+Agents%2C+Data%2C+and+Token+Costs/27416644.html",
+      "ts": 1796119393
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Synopsys Showcases Engineering and Design Achievements on Anniversary of Strategic Partnership with NVIDIA",
+      "title_ko": "시놉시스, 엔비디아와 전략적 파트너십 1주년 맞아 엔지니어링 및 설계 성과 공개",
+      "url": "https://www.streetinsider.com/PRNewswire/Synopsys+Showcases+Engineering+and+Design+Achievements+on+Anniversary+of+Strategic+Partnership+with+NVIDIA/27416660.html",
+      "ts": 1796119400
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "title_ko": "엔비디아, 기업 및 산업용 오픈 모델 라인업 확대 발표",
+      "url": "https://www.streetinsider.com/Globe+Newswire/NVIDIA+Open+Models+Advance+Frontier+for+Enterprises+and+Industries/27416649.html",
+      "ts": 1796119407
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Nebius expands enterprise access to its AI Cloud through global partner ecosystem",
+      "title_ko": "Nebius는 글로벌 파트너 생태계를 통해 AI 클라우드에 대한 기업의 액세스를 확장합니다",
+      "url": "https://www.streetinsider.com/Business+Wire/Nebius+expands+enterprise+access+to+its+AI+Cloud+through+global+partner+ecosystem/27416642.html",
+      "ts": 1796119415
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "CrowdStrike Brings the AI Kill Switch to OpenShell with NVIDIA",
+      "title_ko": "크라우드스트라이크, 엔비디아와 손잡고 오픈쉘에 AI 킬 스위치 도입",
+      "url": "https://www.streetinsider.com/Business+Wire/CrowdStrike+Brings+the+AI+Kill+Switch+to+OpenShell+with+NVIDIA/27416646.html",
+      "ts": 1796119421
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "英伟达及其合作伙伴计划在美国建设高达5000亿美元的计算基础设施。",
+      "title_ko": "엔비디아 및 파트너사, 미국 내 5000억 달러 규모 컴퓨팅 인프라 구축 계획",
+      "url": "https://wallstreetcn.com/livenews/3208560",
+      "ts": 1796119443
     }
   ]
 }
