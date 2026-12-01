@@ -281,10 +281,10 @@ def collect_recent_articles(hours: float = 3.0) -> tuple[list[dict], int, int]:
             clusters.append(art)
             cluster_tokens.append(toks)
 
-    # 화제도(언급 횟수) + 매체 공신력 + 최신순으로 정렬해 상위 220건 선별
+    # 화제도(언급 횟수) + 매체 공신력 + 최신순으로 정렬해 상위 120건 선별 (입력 토큰 약 45% 절감)
     clusters.sort(key=lambda x: (x["mentions"], _source_priority(x), x["ts"]), reverse=True)
-    if len(clusters) > 220:
-        clusters = clusters[:220]
+    if len(clusters) > 120:
+        clusters = clusters[:120]
     return clusters, len(news_items), len(excl_items)
 
 
@@ -386,17 +386,11 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
             "thinkingConfig": {"thinkingBudget": 0},
         },
     }
-    payload_fallback = {
+    payload_minimal_plain = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
             "maxOutputTokens": 3000,
-            "responseMimeType": "application/json",
-        },
-    }
-    payload_plain = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "maxOutputTokens": 3000,
+            "thinkingConfig": {"thinkingLevel": "minimal"},
         },
     }
 
@@ -407,10 +401,8 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
                 resp = requests.post(url, json=payload_fast, verify=False, timeout=(6, 45))
                 if resp.status_code == 400 and "thinking" in resp.text.lower():
                     resp = requests.post(url, json=payload_budget0, verify=False, timeout=(6, 45))
-                if resp.status_code == 400:
-                    resp = requests.post(url, json=payload_fallback, verify=False, timeout=(6, 45))
-                if resp.status_code == 400:
-                    resp = requests.post(url, json=payload_plain, verify=False, timeout=(6, 45))
+                elif resp.status_code == 400:
+                    resp = requests.post(url, json=payload_minimal_plain, verify=False, timeout=(6, 45))
 
                 if resp.status_code == 200:
                     data = resp.json()
