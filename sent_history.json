@@ -1,17 +1,6 @@
 {
-  "updated_at": 1796139734,
+  "updated_at": 1796139890,
   "id_hashes": [
-    "7543df63fdbb91f9b9563332cd027277daef97ab20a445f95e139e6cfb272954",
-    "dc8331336834ed09a7a6365523b860834eeccc959e7acdc593802501849ab5f9",
-    "d3f74337d4135d15c39b26ff1b25c5acdf8b93df635ce9a8ae1497ec7eab5d82",
-    "fba59550980c9cf9ca06eaf8f26e075589dab5b7db3108e42689639c3c7cdc90",
-    "0eda2e43ac795e370ecd3fcb9bc278f8e762b183ffc8bff64d2045a102ef0280",
-    "693c4070ba2ee1a2475a347478a159b8138b9c00c244de61bae93a460b4ea5a5",
-    "f3c39f21aa4defc2edfae0431b020c45f84b87d6d99b0bd5e014ae5e20096c59",
-    "b4a5151074c76ee4522335c99515786aa0f981e6114be8c4676d09d555676054",
-    "360b3632859abb91e536e308dabcf27c90680c97acaee30cc1eddb57da04034d",
-    "8877ef5ec051601fa22c35ac8890aea90fc033dc3557d584caf73daf2c610ba2",
-    "af1eeabad8216d7c4085e21e89ed9e344828385acde184b778b85e44f5c00833",
     "af6dd30af6aa688c3c2947775b523a24aacecfb4d17d07325dc2244d45274148",
     "a2864a776c9b31c308968266cb8c134508f9979e600f0f55732302a2d33f6765",
     "e5e16e73c299c4c02e6897c6e388960cde38e84cb12cf3fa772716626eab4788",
@@ -4000,18 +3989,20 @@
     "3aa55317ec1d6bb5193450234916079c98e7fa7e5358ac06c4290d2a08b40c59",
     "6915e85e13c9c49b9b1d7f358feccc6913deacdc7a9529cbc168339928eabb2a",
     "476e966defc1c9e4c5dcf2be85b4619bb06bc04dc340c0609d46299cdfb9adc1",
-    "b4f5bf4520036e0b1f295c0766d9b8c63dd6111d92952ecf30d6d5852a76f713"
+    "b4f5bf4520036e0b1f295c0766d9b8c63dd6111d92952ecf30d6d5852a76f713",
+    "c11f12a09af88a75d381c355e5ccd566d67ea4bfbc2a534aed549f79c35af42c",
+    "5c69f5ecea6508c58d12694ab87a4928ce7ac3eba01dbbf64d4868553056fdba",
+    "9bcbbf6ac716e9f87fd6fa9d7b0e2a6544a179ae84013279a82529944103a67c",
+    "e1d9094eeaac4afd61b3bb50af2e65042f042154ad7186c58eb163ec4a70e656",
+    "5f2bb894770f65c99ce7dd6d50b67447dd4a47ca48ae769f57e6e8bb45b878bb",
+    "849966437bae6a397fce7e453bf4a1ab1ce79bb44b093fcf836b043a2dcde15b",
+    "0e20f91eb71d79b2f0922486433414b253e0fd69a4af4a66242510fa1947402f",
+    "ab06f1c018a9611721e5572cb1ea68803dfe932d93640d9ad9bacce52215fb9d",
+    "036b497056090a7d1f921b916cf4fd85a266bad8a62ca7c47ed6d60cf4292aa5",
+    "ce809737e3960dae454b826161357e827530d1dd08b06329e8b76371cce0126b",
+    "ed17d7b4c85ad7a777b8ac9ce959e8d4ccc5ea0f537ea147064292bf5f2983b5"
   ],
   "title_hashes": [
-    "0a701bb1bfcc279976a0c45c95299f027c4bfae28c2d605ebb5f5be16184c0b8",
-    "84062edf8cdb3c66efb7b11997aff3be049ae064076e12b945b2d8073c062552",
-    "a40d9d667ad39305adb968c18d0b6d11f5860a1c9fddb1ca6c12d16bc0ea40aa",
-    "6c58ad7062e1542509f3254e988e364ab94953fbb0a7bb78527b90961c602933",
-    "e69f639a5c66146180fa8bb76da156f70d6a12413394739f4a5ee521d61d98b5",
-    "f999b1aab406cdc0c7cd863769949b70bba496ac53cbf9b114688ad2760bf11f",
-    "b46d811ab4ebfcb642275964598a4a623f68d779e22aec2d2020e0116cda9c9f",
-    "763147afb292da8901145de15cff796a6a13618ec72c1a243eabab78dbb95d90",
-    "5d4105c280d0b7508cda19f1968daede618dc3fc565ca444df80b6785efdab9c",
     "a7b26f36260e56e1947d16251913c9909c52853dac18b02f1b22c0cbc8e1a12a",
     "0524a441cfc21b91af2e51bbe1485d650cad4cd500abe930c48ef649281c7e26",
     "d906906e2c4c8e15d4d003ab64f69e59874b4ebd92b59182750ad33be2d726f1",
@@ -8002,44 +7993,18 @@
     "6f2eaa459882c3e9973bcce34374214462ca7b2a027a25876ca5c4e4741e2648",
     "a6ffd0ad0b9d957f5a579c2318bd065e16333b1ab91627cffaeb93e4c122b309",
     "473fdbcd4453db3cf356b941c0dd3841a2e8f6ebf47839a80bc95a9dd664dbf5",
-    "ee66804f857ac7eef142859000188ec67a12730e7374802199216af9be2daffa"
+    "ee66804f857ac7eef142859000188ec67a12730e7374802199216af9be2daffa",
+    "cd69e4d1e8772a423a31e02c69ea744816a490bde89dd33e6f8da920500e63dc",
+    "7aa5e8209b0fae2b155aed589aae96fb3cfba45ba2a3d2e7ce201e0bd873aeee",
+    "1818afa622ce51851be4b3a96d63ae50f7bab6a5ce3aa2289449eee4988b82a1",
+    "5690811df176b35ebe6e62f1cfdd3199dafd472e2b4cc3c45ee8c1a202047038",
+    "3ad5316ea6e9a7bf6a36eaeecddf92e1bd6521ff3d82bb570199dbea5fa45cfc",
+    "8b1856321b6fdeb2a666f7c648d1392ba04371ce73cdaad2d6faabb699afe5bb",
+    "f2ac6e9a704a2c7ba35bf0879391658bf2ab3072a8833eeaae9db0126a3ea173",
+    "657f23d082caac7d6dde98e2e3a1659448ccffe6c9e48f5ad7f719ea38973754",
+    "5b54c911a60fa36a5db838bf1dbaf53db4f9a513e5be9755bd22010f7868d832"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "외국인 매수세에 코스피, 2%대 상승세…5330선",
-      "title_ko": "외국인 매수세에 코스피, 2%대 상승세…5330선",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/01/OHY4BZDFAZCULERWDOIPXKDD6I/",
-      "ts": 1796091885
-    },
-    {
-      "source": "전기신문",
-      "title_en": "상선 기자재에서 함정 부품까지…동남권 기업, 방산시장 문 두드린다",
-      "title_ko": "상선 기자재에서 함정 부품까지…동남권 기업, 방산시장 문 두드린다",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375419",
-      "ts": 1796091954
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Did Anthropic Just Find A Way to Break the Internet’s Encryption? Cryptographers Reveal What AI’s Latest",
-      "title_ko": "Anthropic은 인터넷 암호화를 해독할 방법을 찾았나요? 암호학자들이 AI의 최신 내용을 공개합니다",
-      "url": "https://www.benzinga.com/markets/tech/26/11/63732487/anthropic-cryptography-quantum-encryption",
-      "ts": 1796091957
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "LIG D&A, 해성·해궁·신궁 나토 품질보증시스템 인증 획득",
-      "title_ko": "LIG D&A, 해성·해궁·신궁 나토 품질보증시스템 인증 획득",
-      "url": "https://www.news1.kr/industry/general-industry/6371721",
-      "ts": 1796091979
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "코스피, 장중 상승폭 확대해 2%대 강세…5,300대 회복",
-      "title_ko": "코스피, 장중 상승폭 확대해 2%대 강세…5,300대 회복",
-      "url": "https://www.yna.co.kr/view/AKR20261201088400008",
-      "ts": 1796092108
-    },
     {
       "source": "전기신문",
       "title_en": "태양광 개발·금융·자산매각 한 흐름에...‘REC 이후 한국 태양광 산업은 어디로 가는가’ 출간",
@@ -15004,6 +14969,41 @@
       "title_ko": "Palantir는 제약 제조에 AI를 도입하기 위해 FIS와 5년 계약을 체결",
       "url": "https://seekingalpha.com/news/4678010-palantir-signs-five-year-deal-with-fis-to-bring-ai-to-pharmaceutical-manufacturing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796139733
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Important Notice to Long-Term Shareholders of Lincoln Educational Services Corporation (NASDAQ: LINC); Planet Fitness, Inc. (NYSE: PLNT); The Simply Good Foods Company (NASDAQ: SMPL); and Unicycive Th",
+      "title_ko": "Lincoln Educational Services Corporation(NASDAQ: LINC)의 장기 주주를 위한 중요 공지; 플래닛 피트니스(NYSE: PLNT); Simply Good Foods Company(나스닥: SMPL); 그리고 유니사이클릭 Th",
+      "url": "https://www.streetinsider.com/Globe+Newswire/Important+Notice+to+Long-Term+Shareholders+of+Lincoln+Educational+Services+Corporation+%28NASDAQ%3A+LINC%29%3B+Planet+Fitness%2C+Inc.+%28NYSE%3A+PLNT%29%3B+The+Simply+Good+Foods+Company+%28NASDAQ%3A+SMPL%29%3B+and+Unicycive+Th/27419753.html",
+      "ts": 1796139758
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "航运数据显示，一艘载有俄罗斯柴油的油轮正驶离美国海岸",
+      "title_ko": "선적 데이터에 따르면 러시아 디젤을 실은 유조선이 미국 해안으로 향하고 있어",
+      "url": "https://wallstreetcn.com/livenews/3208790",
+      "ts": 1796139821
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "This Retail Biotech Penny Stock Is Soaring - Here's Why - Tempest Therapeutics (NASDAQ:TPST)",
+      "title_ko": "이 소매 생명공학 페니 주식이 급등하고 있습니다 - 그 이유는 다음과 같습니다 - Tempest Therapeutics(NASDAQ:TPST)",
+      "url": "https://www.benzinga.com/markets/penny-stocks/26/12/63750090/promising-early-response-rates-boost-outlook-for-tempest-therapeutics-myeloma-therapy?utm_source=googlefinance",
+      "ts": 1796139884
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US DALLAS DED SERVICES ACTIVITY NOW: -2.1 (PREV 4.0)",
+      "title_ko": "현재 미국 달라스 DED 서비스 활동: -2.1(이전 4.0)",
+      "url": "https://t.me/marketfeed/1088257",
+      "ts": 1796139887
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "VALE SEES SEABORNE IRON ORE DEMAND DOWN TO 1.58 BLN TONS BY 2030",
+      "title_ko": "Vale에서는 2030년까지 해상 철광석 수요가 158억 톤으로 감소할 것으로 예상합니다",
+      "url": "https://t.me/marketfeed/1088258",
+      "ts": 1796139889
     }
   ]
 }
