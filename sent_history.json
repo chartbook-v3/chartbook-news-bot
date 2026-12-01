@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796104088,
+  "updated_at": 1796104246,
   "id_hashes": [
-    "3c82bd0e3ec36ab5736d9b1e7b168e62325c12673d1fb97653f01bb1fa052cf6",
-    "7c5e4333cfe9c4ba5856f26c92177b7f52bc513a5ce079615195b9ae3f10aa21",
-    "62028b3720b3c771e6bbb546663468feaa77670936b3ba245763377116293ec5",
-    "bb6a0b4c0a205443258f0d2795aeab0b24ab219bce877453ef9b68915ab387ea",
-    "09762837dbd7abcb7737284c1052e3611d5e3a068aaf71e4e70a7281abf44cf8",
-    "3ec060101696377017ec0b9ded406c12e7e82326019aa0c0f04de11898469da3",
-    "e31422e1ec5cf5c6de973920dac16924daef3ba76bcf06054e3096d393193738",
-    "f6045be404e7d59b9692904c631b2b0c8fe630da3eff37f1a3cb76a2b5c1770a",
-    "e8096de3025f7d346baab1ee9addabc9e1a0ebd448a213739fdffad1a1dd8103",
-    "ce50399e19263f3f31a448863d8f03fb86392297f4591a8d9370b41c54711a79",
-    "9ede0f25d3d81e327ce28eca0a34e4e0f35318a2bcd8b5589a7d3a2de5ed989c",
-    "503d2984bd0540ccffe8b5024e887ccaef8552701a24270aa5d595a57baad62d",
-    "447163c5e641561d9880d2b24f0964705fea95b2884a9cd8a787a935da8e64e9",
-    "41105dcacac5da773536931f8c69c2993975fcec0dd0ecef015555f9363d2282",
-    "94ed0272279ebb4b40b6bd3ce2b60756ffa2893c3a057929d9dd075e462ae1a2",
-    "0d835615477fe9fa55f3639b61a2db659102ce18212120a4ec673d5d267a2b8c",
-    "c565cb73b9068be0c498933e7758525cef162b4c7066152dd57971322b6311d7",
-    "0097dda5f22385ea505e0efdb6475a93188d5642afd03f825ff027d42b6bdf1b",
-    "8719ad868e803537ea28d3fe4a1c642c5abf2a04bb9964b0f3227f875182e76c",
-    "a6fbc98e82288662a8ac96761f86795b02576e354755c82d8ea8e2849f2492a9",
     "b0ff7e9baa7f673cda4d04fbbbbe1fd30b60b258d9f93643706df86c33b3e335",
     "9d08b23e8eccfbdfe51317ead94ba2b35bec72fda8b9fe118d6aa23d7fc5665e",
     "0aed80a770622395e6884423588017df922e853ae6b536d60159c589f375268e",
@@ -4000,27 +3980,29 @@
     "6c695f01e3ac150f53810a2c419200ad81e0c5e2def4deed79015a9d843d7774",
     "c5a5c3d075ce6de82e9a24e2f9151ac5610524ead147a9867ea80b74e79e27c6",
     "e2e98d80fa432931db0faf9daaf464dd4003d24cce31e0d17d0cbd542be017a1",
-    "e26f14f833dc8774b32ce3c59d4f88351c4966201ff13a59da1876f2aeb68550"
+    "e26f14f833dc8774b32ce3c59d4f88351c4966201ff13a59da1876f2aeb68550",
+    "24adc2ba4aa4bc179dd9a53a0bd0a8ddeda04a76c3ba09d06acbbb117ce0d5fd",
+    "e0031cf1504846bea87f637b16c8d14331c8bee3461a0b41915e1e036161fbe1",
+    "b546a74d36358bfd0a9fa9fcb3abcdd8eb30fcfb3a0e39dff4585454ccff456f",
+    "a033ac9c3088f13144137191da2c7878e72fe8563381ac124edf5440949d1e6d",
+    "4c7dec04dd3ac9629ab6e3d5e4ed012a94ba0ebbbc22fd7e4dee1f317a48f490",
+    "1a30ccd419e405741e22846b89eefc9c34079007b1d7e912900d88ced9a52785",
+    "74837441e3dc3285eb5266812a85e2af01ea3660283597affc38d72b4e4a2d7b",
+    "967bfd28694b933afd80c9ea7c997b4934d6d74c497419955a59797a5cffab76",
+    "79efb6ca4314f3ac86088aceb29d3033ebb7c943a5a254ef1b8a7b98ebcd5c47",
+    "64da7e0d48c5806a6efad1497cc3b019743c15c02557ac53eb4f2e72a0847d32",
+    "fbc997628e6f606acebb1667996d7f0fafcee105ba5ee90721c03e8f168920ff",
+    "de8da2575a2e3bb4772a5b0c8d7c2c24c4d9823a251ba5ec116681f1e18065ac",
+    "72e2565cfaf272fdf2b4a80715c11138a5166e2a991525c77c58dd81116b2907",
+    "54940dfe839f73a5b937e2faf97e6c976f50b54fcde38f68011bdaa933e4826c",
+    "32ab011503f33627acb1cf8c9af88f15fc7d5c97b0fe298c0a520234187c73c7",
+    "3dd41dd6cf616dce986edaddb3db651df9a7cbba89b4bb054ccbe64898de9db8",
+    "54a265331c2f6f84d8abe02046ad9c490228eca2db3fb6b775530e0a8f95b2f2",
+    "b422e32e49ef7225f289a1edd530b574c720f91dc99b2547ca61b9a57d92572f",
+    "ef8b2566e09015253454e83291afb6b9c3be784213b95386b39146794fe0d04d",
+    "532004c36060a01e8a4cc837a6757d29acaac4def5904133d30f473feea225bd"
   ],
   "title_hashes": [
-    "e05cb73082ef461864e97b5d4c89d9bb7ad9a1fa5ee2547b03e1b4f08688666b",
-    "902f7f69c63a6525bd10cf0f74849536d5f4efab2b30dc81bd358c6af1d09a78",
-    "5db7502decbaa9400aad84488b08383409a34f42ac69691a437817440113fb14",
-    "460297fb7e01334ff7bff1bd9bf33c0b1ac10deeea0a12723069ef003a286764",
-    "b1de8923b83ac9bdac9c479cc644e1a6082db02510c42b68ddac6c41602e3b92",
-    "e8e82e09d9e2bc5b62f8dea580583a501150b36c1a6f4fede85a291a90684beb",
-    "1808766e89c88379932084ca2072c7853d4970e7370a12760159cf6896645295",
-    "18c072c1b0716be168a3aedc6d0707dbf55ef58c70aa495e99cf8bafae7632fd",
-    "801f73140186fc9550dc5c79e4bc850243f4cd449cebbeed31a800a2e10d04e9",
-    "b22593ad46c4fea949240a6aed4a1f6620a2ed3065fd65ee590afc67121ea519",
-    "07e0b3f24e4f72cb36f3bbfe2aa97b1dde8ae8a0f295fb541a6f37494373a2a5",
-    "84ceea997c3914b6d92078515f939418caa234e3226d4922e97e322ec4407c16",
-    "91d2d4319cfa4ecdeb5ec7cad74546a82728c66e6cfcb01170bc03218c510b3a",
-    "ded7f64a9bcdaceefc72977e3437c91bf3b61cf1f0e2f5dc100747d38e36d76e",
-    "8e9b00fc42d4b21afa7bde86f6bbfbf11a219b6cda97ec1c73e34695f1c83577",
-    "b84e04bc16787c2901a5b13c9e346351c4b2f9b3eb3dd184dc9180ab677e692b",
-    "e7a859f4db98e39902a63b071c256a627140b6ecc21f385f62e0f0b9490d3249",
-    "9f64b8da004b8c02c1cc0391e49b23a1a0e91efa01674a7049b92c5702032922",
     "df116c4f37ddfc24f6d4d2f33ba17e1327c3e05af072ecd00efcfa8c745ea859",
     "30569407de84e4ddda53a16417595e3b8924ea7834e00c5008f3fe7bb682cf33",
     "a1547eff436f590fd39ec05ceba6d6ac501b19a1943239ac972f09129e190faa",
@@ -8002,37 +7984,27 @@
     "447145b564f89755d3df83fb1fc27efd46d25d432d287901c708dc519278f406",
     "e70d249e835f9a9db76f793fb512b91ceccc9e3888382475b9d11b4cf1c338ee",
     "a225a8d1ca736e85b6fa7989d4ccb7ad8638da4b8cb321ae59f8bb9cc166014d",
-    "b0389fcb0fdce6b9994a6e79a0195beefc28041b223e6aa35fe5b46eb03c2d8c"
+    "b0389fcb0fdce6b9994a6e79a0195beefc28041b223e6aa35fe5b46eb03c2d8c",
+    "c710cc58202ebcaab99425ff6368cc212e9d6e455e6f19421c60d69246008bec",
+    "5cf1bd824ec4d6c2deedddba4661dc548327a1e969e98492562742698ecd6678",
+    "0ff7bb57e0e8d15e66ad16bedebfc26d2043c74c245fffc22e6fc38568e51fe1",
+    "de69921d22d0be219734ef7210e248d5856dcbd77778882222fe5b2afece070d",
+    "f0849619b675ae1b5c1beb78c2a00dc0285af674d31b9f852834cde0aa3c4438",
+    "5b683283c203e5a4f91c0b1c638bf460c87faafeca05478cbd1fff5a55f94e59",
+    "d85215b562142c48a77770d8f103c3e42f524cee64baa11fd010b072b17f7fb6",
+    "723f3c340db5ee8c4465156ebb1ab27f8570a95c91d24f8e816c128e0a2c767c",
+    "ccb9a1da4f20699de2a4ac65e436d5bf70c163424685bb9e43b0dc6e6718a62d",
+    "a006e859840563b5b2bcdee5d40e6080274b13e8d075145f5aea2f5e26eb94c9",
+    "b6fc48bce04fc394fd9422b34287762de204527c602f6e1200672912ab3ee1d4",
+    "7ddf5892bbb972f48a67962352940e28883b8da4b84646284ecd2172f51f3a95",
+    "171a63136d4effe70293989a6050b1b74937c11386352c867be5a01548382b40",
+    "9a24397087b94a5a3fc877f77a8d2948becc8c0c2474adf733657337224727a2",
+    "980016b1bac74619520ccfe2ce90e503fb6253df910345aa5fcab4129495437b",
+    "5bc71a1b50de3858325cc7c85823740aa1f7b93e92caf3087eecac4de7a25613",
+    "7bec15cb2ec48c3451d8a8e2cea1b7c52d356591ddf33ab691ec25e6a3df70f3",
+    "904615c489abda54d1c73799a87986a88e2f26c0d00e84c9e48d5ea8159f0f78"
   ],
   "recent_sent_articles": [
-    {
-      "source": "TechCrunch",
-      "title_en": "Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard",
-      "title_ko": "애플뮤직, '리플레이 2026' 출시 및 '리플레이 올 타임' 대시보드 공개",
-      "url": "https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/",
-      "ts": 1796052855
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "이노스페이스, 준궤도 로켓 ‘세빛’ 시험 비행 성공",
-      "title_ko": "이노스페이스, 준궤도 로켓 ‘세빛’ 시험 비행 성공",
-      "url": "https://biz.chosun.com/science-chosun/science/2026/12/01/GU4WGM3BMEYTIYRZMI3GENBZGU/",
-      "ts": 1796052918
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LAGARDE: HOPE TO PASS ON AN ECB ABLE TO TACKLE CHALLENGES",
-      "title_ko": "라가르드: 난제를 해결할 수 있는 ECB의 통과를 희망",
-      "url": "https://t.me/marketfeed/1087501",
-      "ts": 1796052920
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "PSA: Apple’s Black Friday Shopping Event ends tonight",
-      "title_ko": "공익 광고: Apple의 블랙 프라이데이 쇼핑 이벤트가 오늘 밤 종료됩니다",
-      "url": "https://9to5mac.com/2026/11/30/psa-apples-black-friday-shopping-event-ends-tonight/?extended-comments=1",
-      "ts": 1796053001
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Candel Therapeutics collapses 58% amid FDA concerns over prostate cancer filing",
@@ -15004,6 +14976,34 @@
       "title_ko": "충남콘진원, 게임·메타버스 아카데미 성과 공유…222명 수료",
       "url": "https://zdnet.co.kr/view/?no=20261201141927",
       "ts": 1796104087
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Anthropic finds cryptography flaws, says no immediate threat",
+      "title_ko": "Anthropic은 암호화 결함을 발견했지만 즉각적인 위협은 없다고 전해",
+      "url": "https://seekingalpha.com/news/4677588-anthropic-finds-cryptography-flaws-says-no-immediate-threat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796104110
+    },
+    {
+      "source": "동방일보",
+      "title_en": "[경제] 60초마다 폐차 1대 해체·폐배터리서 리튬 추출...中, 순환경제 생태계 구축 가속화",
+      "title_ko": "[경제] 60초마다 폐차 1대 해체·폐배터리서 리튬 추출...中, 순환경제 생태계 구축 가속화",
+      "url": "https://www.dongbangilbo.co.kr/news/articleView.html?idxno=116228",
+      "ts": 1796104241
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "전남광주 시민단체, 개혁신당 '호남 반도체 재검토' 발언 규탄",
+      "title_ko": "전남광주 시민단체, 개혁신당 '호남 반도체 재검토' 발언 규탄",
+      "url": "https://www.news1.kr/local/gwangju-jeonnam/6372040",
+      "ts": 1796104243
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "코스피 835개사 지배구조 공시…신규 공시기업 준수율 29.2%",
+      "title_ko": "코스피 835개사 지배구조 공시…신규 공시기업 준수율 29.2%",
+      "url": "https://www.news1.kr/finance/general-stock/6371986",
+      "ts": 1796104245
     }
   ]
 }
