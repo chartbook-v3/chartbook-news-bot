@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796148792,
+  "updated_at": 1796148950,
   "id_hashes": [
-    "89ebcd9c13796602e2277e1e39b6fe49eddd0abcfdb1672219588f8a7c4af219",
-    "02c16a41b67711bd1023469a71f11bd305978fc61f5c0257ca3723679a3e8b14",
-    "87af71631a52f28ea1adb0b9ab180fbee93ac6f3a10534801369a09d6f4774e5",
-    "f525747ffab0b87fee6ab2efa7a507e34af4ceeb8e5d9da9eead0058b746364b",
-    "360422586c7f3207d1470c4c11f7d0a0459482461e5b84309aba552ada564d8d",
-    "043cc46081d3e7a497673b085949e37cf573e22dc5e224361aaf185ff7f8de34",
     "b7f58c057aa90f43ad9e2f2b6a3244ef0f05e96bd99e616f870b03cd04f443d6",
     "54341c8691b60f7a962a1e8fa63e1f5fd013936aeca2818268b17a9e5c7e43ab",
     "68b9f34e39ac8eaf94b0ded8411bd38f19d033aede1b3406300072ceb3e7f9e4",
@@ -4000,16 +3994,15 @@
     "563ab46e0d27caeb0363a59b103e7cf5c9d9d2cf66f5c8561a90e655b23bffca",
     "ea7d4b285ba148c4682c4d5e37a0b883491670229e1b93d5f6f6a93395ac8c0e",
     "6b2c0e4cde24a21addd94d84df024a33b0ac5b4356a53bf91278ec5eca18b1d6",
-    "5ad8ce86d019106ee70952076a34a111c8f37d7b99b6a08661d3e3135a308854"
+    "5ad8ce86d019106ee70952076a34a111c8f37d7b99b6a08661d3e3135a308854",
+    "d4a51f147f8f8eaf0d8b2c29a0a4ea6d92030add73481ea3ae511b5d1cfee6a9",
+    "b07decbed762345255d8ec8d792d0385af6332ceaf576ca1636cac712dca7ea1",
+    "ea949d5059a32c2400bcbef20204de026d7aa250296ae96191d8adf56423ec14",
+    "320c13c34d4f4fe62567dd9d78fa8ce2dc3c8261afa9e46a59a199e032550407",
+    "e140ed02c8bb562ba3590b4b9ac0f447b68379be877dc92ae269cc79ec483bac",
+    "56aef698b2dca3863bf6a44c4d1dafbb6b3ae47c888a6939a63060f8f01ea865"
   ],
   "title_hashes": [
-    "6f70fb83d0061204a81f872d9a30dde5a428555f7e13719e6df700231fdd98e5",
-    "5c9d2b791f1d1b50d0e057f53f66d092bd53e1fc5f09470bf750f6b484416e91",
-    "1c96d023ac94b2bd80b3e09ee7fbb22e259e5204e00fdda676eeceefd792f680",
-    "8c84c16723d8d996951ce88bf51ba584839bc5d886ed9046518e26e7245dc4d0",
-    "a0bad32192d8754d2a75cc92491ba5c02cfaa3dc14b38e93ea5776006da94a60",
-    "0e9ae65f8ebccf4cb30cfe97e22723744f7478a4d2e5fa35a0dc5cf693924fd6",
-    "92183f93b8d7b18985f8b6a743e6e5c1a5fb5204dc4eaf58e3d58f5ff38c5408",
     "3386ef69badcc5fb2b8d70ac9380163bd31006678a5ccacb4b747276f8bcd449",
     "ecb3269e7112f3293a8955dfb9fe7e964a584bff4bf88d6ab2747e62fca0563b",
     "ebb59f1315af362fd031e26b4e3e879bab345614da134c4d08512c1ff61356d8",
@@ -8002,23 +7995,16 @@
     "38dfebdeddd939afc73f0b4229f45f23a14511dee5e2f6e6f471dd3da5c0105f",
     "6dc2ca492f1199dbe12ceecb9b06cdb62d8b95f7227dfa475086e6945db30dd5",
     "8ebeb5fad033715a2461a5eec958f9ab3520e1dc84cf3e857871a868ef8e4d18",
-    "100ebcf771ef4bdeb104379d951b5b5313c75a86c0da223c463d2076abbad7b4"
+    "100ebcf771ef4bdeb104379d951b5b5313c75a86c0da223c463d2076abbad7b4",
+    "9a9f82346362739d323114bd9cb2d759eeceab9d68fdd81c974b7328c245c806",
+    "a583b9d1b8ca07a3bae7706e4424f85a3fd89f6eec8558730a08a23add389bb8",
+    "a962cc66bb1f9efc5e395cf286368dde5f4a1fe3cf428f88dcac610c3fa7ff68",
+    "102685ff8694663d2272c8194eb6f7ea70b4f5083879c880e9a76154917fd57c",
+    "ba7db37624355e4ab73a3caf2479dd96c8eaa7c30cf66f39fb2518f46ba850aa",
+    "1b5658aa9fad7b0c36038624fe0fd23024a0bde5d40366b77b651905542bef91",
+    "3169e695458e74aea3a88108df1bf725b2652363bb6f62f8a04c304c4661706f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "DUTCH RETAIL SALES YOY ACTUAL 3.4% (FORECAST -, PREVIOUS 3.7%) $MACRO",
-      "title_ko": "네덜란드 소매 판매 YOY 실제 3.4%(예측 -, 이전 3.7%) $MACRO",
-      "url": "https://t.me/marketfeed/1087915",
-      "ts": 1796105637
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "이통 3사, 12월부터 더 저렴한 요금제 안내… 부정 개통 제재 강화",
-      "title_ko": "이통 3사, 12월부터 더 저렴한 요금제 안내… 부정 개통 제재 강화",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/01/4ZXHDFQHJFAFPKXLW3BY7MMUEU/",
-      "ts": 1796105721
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Amazon's AWS unveils Project C2 bugfinder after finding ~800 open-source bugs",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프 계정은 주요 기부자로부터 수십억 달러를 받지만 대부분의 어린이는 여전히 자금을 청구하지 않았습니다",
       "url": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
       "ts": 1796148791
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Scott Galloway Says 'Technology Is the Closest Thing We Have to Magic,' and Elon Musk Has Become the New",
+      "title_ko": "Scott Galloway는 '기술은 우리가 마술에 가장 가까운 것'이라고 말하며 Elon Musk는 새로운 기술이 되었습니다",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63762011/scott-galloway-says-technology-is-the-closest-thing-we-have-to-magic-and-elon-musk-has-become-the-new-jesus",
+      "ts": 1796148823
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "11月特斯拉在欧洲各地的注册量上升，挪威却逆势而行",
+      "title_ko": "11월 유럽 전역에서 Tesla 등록이 증가했지만 노르웨이는 추세를 유지",
+      "url": "https://wallstreetcn.com/livenews/3208865",
+      "ts": 1796148889
     }
   ]
 }
