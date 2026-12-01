@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796111925,
+  "updated_at": 1796112094,
   "id_hashes": [
-    "f00c2380cd3656c1a9cfb36aa14a891b37f48c01ccb7733febbc67d444bfbf1e",
-    "15abf362a1500439972fe17b23f89d3c9a01e9c8e53b9c69a100ccda7f96242e",
-    "f4ec07ae8413ea1408832bb22ac823cc32aa9615c734492da2fa809b2fca1175",
-    "9bf69308905a76fdb86fdd9b7069fb62086e3a1ecc8fc825fc7926a59ae87833",
-    "95f5da00775a573599b2234f462e4396895853268a76c449f45896913ae5ebd0",
-    "a835aec94edc6f0be1cef560a0e2577708cdb84d0596f29cccefa8e40d5dd4e0",
-    "749ddd04363c53b59bdfd6cf37e53b023d936edfad3c29a855d7f5ebf9cc4d68",
-    "319b4ee065fd0bcf0edb0f986badc355ae0fd62c69334af81482fda0e9b5da53",
-    "ffe6733402b005555f8c0183f7268faafcd1ebd9b1e671ec1766409800d1d160",
-    "70b073612f5d370fb1bdd07cdc0be3be41e1a0358af13ac8bbed488bd400482d",
-    "6cc8aad80783addc872c1f3ba014fa0dbb8a150a81e15738e075df51419636e2",
-    "72f3ac721bcbf2e8d7914ea0745f4e42d0501e86d4b91546b040d55fa6c424b5",
-    "fb05443992c77c32b5c56991bfd3039a79d52cf87c0af3877e6ed39e654cacf8",
     "ac6587b7699cc0107872b84e53d6474b9d24f0009f5ec66fd1944586b10cfd3f",
     "a035b2cb818919b07942262e2c4e314b405b4b3ff7fd0b0761ffa61d6b0ab6d2",
     "4e30f0195a22a80e10f930f9c0addd85a0cee39f60cd882463a1d0a0bd7d9b32",
@@ -4000,22 +3987,22 @@
     "5baa755545799f555d478fd7f80712d8e48d163b234cf1fa3cd7afa408ef2868",
     "d2df136a710565c9704383aca31777df2050ca27f695832ba7c0d67aea6a4eaa",
     "a1ce46281da513fd764712e3e4a6601f336595291d47e08671c68674d4dda9aa",
-    "027d39cb17ce2247a61b6d816611380283163373b836e3f35132526f4401d258"
+    "027d39cb17ce2247a61b6d816611380283163373b836e3f35132526f4401d258",
+    "a5c3d3222ba126afaebe0d2e5585b54144e26d37ca8d6aa8f5a4ec317915e25d",
+    "2300a344ca7944ad710168c44e7c730bff6f86dcf75601601e0bcfd79139cec2",
+    "a1e740e18bb57a2f5cf1ebf31beaeab4fd77fa167faf6cf9dc25c8c3ed76934b",
+    "c140edf1c7e496af0d82421547e904c54722677b57a685f2280e0fddd31f9996",
+    "4e5587b271694d8ab27a92406d946da18ed1a6fcdd5e3e87eb0334d6214ac3a3",
+    "c6e2bc31cdde9435f2cfa0b03f540da3761b3bd53684f8687f1ce9628d07df1d",
+    "9d6345247bf9b48cc63a999107cf6a8b5dbb9ccca3e55c711bf9a28302d78570",
+    "48e50da0073689ce9560c028d08aab052d8a9af5fe9e91651cc8db2f27e4ea44",
+    "d9eb45a63e38d3b998e397b43beac6c126ce1825101671f109c309da8dfd12fd",
+    "eb34ba1e6ac4223f6ae65dd3d2e767dd6ad9da335339162c5fc9fd2606473e62",
+    "f89c55899818c205868c33f3c7571931331879d6f0982a40a3ca8529ebdb84e0",
+    "54e07473bb928b769abeba0673597c4654167e459083205d3c988d51ad0c59fd",
+    "651762709182f0d5164109cc1e66a171350186b3f98ac07abfb66749173a78f7"
   ],
   "title_hashes": [
-    "45718bb35c8eb5f017c68ba8e19888a10a8c22d5c98ef30f973af04c1d252922",
-    "8991e9979ec25f38a896fa3df25fa041a6694f25b1d61a57424e626a9cf5d311",
-    "88dff12330f625e52ad1b995fd2624d1f705a2b4a04fbae1629f21e771359bc5",
-    "9e83abc01d59077fee3b7c979e8d196559f7ef9c00ba872c7a3fa393996f9303",
-    "f249140b37e16f459dfb021906c45a6720e9ef55a93c119e0a1ebf4a729ff984",
-    "127e8e0c4ddbbb2283d49e148882fb307d74061a640dd0e44950cabad888d1d7",
-    "763b501ff83ad4992bed5fcc3427cdddb2edfee78a4b8394e5a614e39bb6d258",
-    "d7ceb76153976a681eda1203f12e5cbc986eb35e74c0e1f056cfc07843148aaa",
-    "bf7ff17ef50c207a24ce4f6841886d0efb24fb87689d9a8753619177c077d602",
-    "5bf12efa726d0e510ce64dc5252a427d45f899c92deeab86990b73460d429702",
-    "bc781c2d7c22241f5844311e5d3f3f614d85744a4e7a703e81a928511d7a620a",
-    "dfd55e6eee5eed1c3de49563b86d73f44e5f49cee8c3220fc1c05ebb4ae7bc36",
-    "21a345655dcbe0953620c6185cad7ec50e16009334855bcad86b5e14095b2c68",
     "5d46c008468b7e4f01621fc840bd12bc088578307fd72986e56db9971f1e7000",
     "ac4e0f4c030444753de0c28ae8cbef416d4e001e4e8906591cb3a985758cdba9",
     "fb13c23367e7cb1d0baad79880465182aae95c83388177944e4497d86b724d6a",
@@ -8002,23 +7989,22 @@
     "07f6e96b08a7adbe2f9e27aa9f7093d2332c8b9f8de3e0a15e4c6cc625a7ca5c",
     "fcc7b7b56ec55a18a558fd59bf0d98f3b8ef5c65d99a00fb486fc0ca60396459",
     "f52561d079381f69f73116f8bd82762f391c26435868b03e78203837811277fb",
-    "50fc47e5cb91bfeea2afd399a597c726ae594f0d2df0fb8ab2e57efc634b4e42"
+    "50fc47e5cb91bfeea2afd399a597c726ae594f0d2df0fb8ab2e57efc634b4e42",
+    "fd1f1e16798c6690169549e78a9dcf56d20662453672f298cb514a54803b53c6",
+    "fdc09c4485566216a79516f6f6422b4be7c34ef79533f99d823c2f35ad8d16c9",
+    "35c11c91b41845b831821459af59051d07f143a7c163e7bfef2d421274c29dff",
+    "c90172e3fdc2fdc6604bce16a628b52d9b4faf71f21d8c001cfffd1a2aca7b28",
+    "c027b29fbed3b5a077e0182b5928a9a95f377a3c8ba61dec439ae924081f3a69",
+    "d7af6b169c9a7c24b6c834c1428c222e94215b3bfcb0142c91f6911b4a3aa5a3",
+    "75e29ec33db0feda87ba5aa490da1786f09110da079e6978ce3adea13c532051",
+    "67cbf741072dd472fa64b5c1c34676d2c1ad32c118422c487d9aaad4f0165b5f",
+    "f491cf9db62b97aa07073bff25c04a5da652d0a30e1c139a36c8d0cbb7eb2921",
+    "df22fcc22575759717a38a749b2561de00031af5a5919b1f1087479934565460",
+    "d6d06e7ac5351ac53253ff1c5f7488924e66e6b189aadfa358dbb0d164ffab9a",
+    "aca741b3ef2da4fc049997ce32de7864792a2b57c6a268f4bb48c9e7de27142b",
+    "cd84f48495da4e061a29966008aa6de9fcbb01f42b1af0cdf924b29247402650"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "아마존 CTO가 내다본 2027년…스스로 학습하고 방어하는 컴퓨터 온다",
-      "title_ko": "아마존 CTO가 내다본 2027년…스스로 학습하고 방어하는 컴퓨터 온다",
-      "url": "https://zdnet.co.kr/view/?no=20261201024532",
-      "ts": 1796062467
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "德国执政联盟就可再生能源补贴改革达成共识",
-      "title_ko": "독일 여당 연합, 재생에너지 보조금 개혁에 대한 합의에 도달",
-      "url": "https://wallstreetcn.com/livenews/3208141",
-      "ts": 1796062469
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "据i24记者：内塔尼亚胡在内阁会议上谈及特朗普与伊朗议题时表示，只要特朗普一天不做出打击伊朗的决定，实际上就等于做出了不打击的决定，原因是1月将宣誓就职的是民主党掌控的国会。",
@@ -15004,6 +14990,20 @@
       "title_ko": "Hydreight Technologies GAAP EPS C$0.11, 매출 C$37.2M",
       "url": "https://seekingalpha.com/news/4677686-hydreight-technologies-gaap-eps-of-c011-revenue-of-c372m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796111924
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "SK하이닉스 \"美오하이오 D램 팹 연내 착공 추진 사실아냐\"",
+      "title_ko": "SK하이닉스 \"美오하이오 D램 팹 연내 착공 추진 사실아냐\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOb2dBbUhuRHFyR2tfYmZtRDMwQ1QtYlgzRnExajQ5cWFLaVJOcmtUeFJ5NTdGOXF3eHdVZXhUTXNmWTdFcTBFMUJPcTRFZC1HUlpjOVhWbHY4aEQ2UmZGWnllMTZwcU10ZUt4aFFFVVQ?oc=5",
+      "ts": 1796112090
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump Media Retires $883 Million Debt With Bitcoin-Backed Financing, Eyes Cash From Crypto Holdings",
+      "title_ko": "트럼프 미디어, 비트코인 담보 조달로 8억 8,300만 달러 부채 상환 완료 및 암호화폐 보유분 현금화 검토",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63733904/trump-media-bitcoin-cash-debt-djt",
+      "ts": 1796112093
     }
   ]
 }
