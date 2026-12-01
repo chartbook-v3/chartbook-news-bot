@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796153351,
+  "updated_at": 1796153510,
   "id_hashes": [
-    "82b2d9f5421775abfedec53a46438398a821da05b8ca02a406ee4240b2baf8e5",
-    "3bc0999ca483da917333ad2c19d9d93ca7a025a26f18dd90d1251ef2cc303027",
-    "07dce400a5a4ac87e04fc0542fc9947b0e3f1c7dc0da502d4241820d2d168bb9",
-    "4e7a5f151a292dcfce09285d3a055e9a5e45c4e109827bee1cc6271b69c8e8f6",
-    "f05a82dcb5c6614d93481bb9b3275ab341d6901ee9dd39ad964862f2ae77ba2d",
     "b97a10e6620758d45e25858911cc7ecbac2181cd4bb6abfa0d818220feaf43aa",
     "de054ea5287ca1b6909a191a38869a57b0e642a4943d71d4ae31fe835f3ac937",
     "32298cfa0ebf40de4bac4b5d54edaacc863b7b91ef19cbf9c88e9ae2ed3a7321",
@@ -4000,14 +3995,14 @@
     "08adc0003694456b433687bb4f364a74ade9cace771cc36195ce4a085f093de2",
     "112b01189e237fe9659eab0bbfa8e5117aae3690f3fdf0c7330a158aed3f025d",
     "21a53139d4aecd209b41416f6e28f964e8fe28411690a3fee6c1c386bbaff897",
-    "ed8a639f1b75f49da7571341b1d0bd44d7716112c5dc7e5a2d04f8a341281349"
+    "ed8a639f1b75f49da7571341b1d0bd44d7716112c5dc7e5a2d04f8a341281349",
+    "f09fd4b57c4dfe88d2b637e8f5dec0fd0ccd37c58c0dfb4c362cd902b5d24fea",
+    "6ab5d89f4af75a98c06030bc071933bf64a249623597c5ce9057538845fdef64",
+    "03e07273ada4942445b079a87a6b00d1e7e25c11e638de13b7dd649d1b0379fa",
+    "ae2150f94bdd38e53beadf7441e116b128a0df3c9fb4fbf6f9253eab3867c4d6",
+    "a7d4ed24c8bf3f691985badf659de6f6e7a6f94a0af807878f22260673eab768"
   ],
   "title_hashes": [
-    "50a0ea701e14964203e32a8ce115c5c5559660545c2cccb6b7104a06a4cee7d9",
-    "88fd20fdeaf9bcb90d7be061f6bb6b1495d5376b9385b215a15775175d3470ba",
-    "0c02be87306728ce3d03f61c3dc6a8d7412b07cd017321922019d8a0d8b41984",
-    "cfa39d8713c4ae01616c890de2537c7801f2b9716e197ee0c4e577f20008381e",
-    "a817387e0e4d1a7563947b2b40dca820e548923ee4cca6678fc7ff8e5cd7fd72",
     "a506cf101ffcea9246baa92cfd9064b5294831a4a465825b5dbc84502ff393bf",
     "ed256c21ad1d562c8ac3c2c69b6a2d93ef6ee3aa255cc27480a87cd2dcb91789",
     "e123fd0c2e5c9d3fa7a8e016aac12fdce0cad353b0d2edb70f7925f7dff60d11",
@@ -8002,16 +7997,14 @@
     "4efef032da6f6482f944fe3e4860a4614ab0776b8a5ca24cbe05d1bde893d33b",
     "79e31e38d35279cc219e89854ff58ae54e2244f9e6db33fafe8e13ad1b5f1a39",
     "735a7b246ab0043f3bede77b1825d0441b4f40093d226a161a3772a63d7f54e1",
-    "efdcd5c1183f73a45664f9118355e4601dd047841f0923ae292dc8dc0b82626f"
+    "efdcd5c1183f73a45664f9118355e4601dd047841f0923ae292dc8dc0b82626f",
+    "ab8c7e41ab74397dc9a77f96d92738d8eb01ca8da1719de4b1286e3786dd200a",
+    "8ed7e773866652e87dbd0f15e21e51470099722693e77a0cd3cdc9face4653b5",
+    "22360d0546d9e936654f973fd90e676c0b1813cc5289eb37fdd682b174d17e18",
+    "29aa1c122a2c5d872ac2bacdc61f4d82d36047def0a0d7f671a6bbb298d02a89",
+    "3e72722c8d37f6ab4cffb0f7140d5748fa8b7198a52f684e72416de41a406295"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "ASIA MARKETS TURN MIXED AFTER CALLS FOR SLOWER AI PROGRESS COOL TECH OPTIMISM",
-      "title_ko": "느린 AI 발전에 대한 요구로 인해 아시아 시장이 혼조세를 보이고 있습니다. 멋진 기술 낙관론",
-      "url": "https://t.me/marketfeed/1087925",
-      "ts": 1796108439
-    },
     {
       "source": "연합인포맥스",
       "title_en": "\"엔비디아 사태에 美 대중국 반도체 규제 강화…AI 연산능력까지 통제\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "Nvidia CFO의 승인으로 CoreWeave 및 Nebius 주가 급등",
       "url": "https://www.barrons.com/articles/coreweave-nebius-stocks-soaring-nvidia-2f053a2e?mod=wsj_quote_article_pos1",
       "ts": 1796153197
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "WTI 1月原油期货收涨4.01美元，涨幅4.87%，报86.41美元/桶。\n\nNYMEX 1月天然气期货收报3.4850美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.5338美元/加仑，NYMEX 1月取暖油...",
+      "title_ko": "WTI 1월 원유 선물은 배럴당 $86.41로 $4.01, 즉 4.87% 상승했습니다. NYMEX 1월 천연가스 선물은 $3.4850/백만 영국 열량 단위로 마감되었습니다. NYMEX 1월 휘발유 선물은 갤런당 $2.5338로 마감되었으며, NYMEX 1월 난방유는..",
+      "url": "https://wallstreetcn.com/livenews/3208893",
+      "ts": 1796153509
     }
   ]
 }
