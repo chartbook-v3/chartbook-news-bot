@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796118926,
+  "updated_at": 1796119079,
   "id_hashes": [
-    "8da034110c2dea61854bdce79db498cb39198ac76d028a6fb0fa763bfe88bbee",
-    "fa9d052c991409d0568dc2b0af116c6d978e0f708e8bfad37b8c3ac0902d2adf",
-    "b424c958a124f2cc9e2e1c9fe303f51fb9843c3a7fc587373f343e1ee19ba396",
-    "211b88bb13cd8e690cc5f97e98c64ccf80a11a764726b8f22b9b1dd52abc4875",
-    "4c03e35b8d271d234c1d0c12044468b4ecacdcda334ed78531e937b295f1eeba",
-    "77ce4e29cba7bfbc6c0767022e48c0f721523c4c98bda40c25d3df091ecac082",
     "5c2b55256eae5e7133510e4ae291d5cd29ab09ee8c8bcb8f127bae6d1eddbf39",
     "82c62335de938148d58dc6889519d0cdd056eb4f15f9fbe8569b3e6e53502924",
     "0e451517d010ab43c1ce268fb2ae44ca0fc0f73550430159b928e9972d25bab9",
@@ -4000,15 +3994,15 @@
     "c5528b00dabff6868cb4cbd567da2a1c8cba3ceb6af6acaf716a93d5d3ac1325",
     "fd2d8df6da367ac34de67a325588da5a8de8f5731a21d343686c801080b7b625",
     "17b349316597ce5f17bef2a058ac063a5ad88685632dc48a0af8118f6c396c4b",
-    "734af462b77d557f3f0be4eba6dd203feaebd8097e0af34040837d43c9a13920"
+    "734af462b77d557f3f0be4eba6dd203feaebd8097e0af34040837d43c9a13920",
+    "b0452f4fbdd20c60e85d01e1654b7d98b691f81784d3178175e1551c3684fb4e",
+    "cfc53982bcd2dff306bfa78d9b2c5d95cf596c4a3368b1abf312baf4b75506c2",
+    "b3a73649c30965895e8ced6832d65a138baf84639d4cd6948d4ac5b910322f49",
+    "9963e21ecae4ffb94562b99ee1990050cd1dbaf81263571ca21e62d130e5c8c3",
+    "f495c54cb9bc5235a78ee84a5cf2418b6126031cb440ba04cdf5e7fc6f12bd66",
+    "9f88ffc12e39638f37f0b55f21ddbab5c6ec7dc3457043eee8a708100d2ae675"
   ],
   "title_hashes": [
-    "131169582f75b976427805ed08933116340b5f8f2db0bcc3a07e58548feb4c0e",
-    "890b8e1c3428a7de28e3c84086855b8a1a4cbe3c80c9e2ab1b688117201e4052",
-    "b93fbe46dc7a7e79a2968735004bbeb9d77be8c43ba03f8714dc6c484e5146d8",
-    "e1b706e8e03205607e1df5d88c1d10efefe31d86972bf53b233edb420521c72d",
-    "8b5b065b3c58b5e48d0cb360607f6aeac7dbf03132f14a4a9781cd6b72b6e77f",
-    "84f929782be52cef5f40eacb4c837cfc632d13f6e578b8911d2d8adc35c51a12",
     "cd5bc60283cc894b5711472a1255e0c00aab91120c0ce19ef71220f1623083eb",
     "5eb819e2a81a67c95733d3bdf4ea0930734079fa98a2c9fbe1e4ce6bb35782ba",
     "3acbea1526e3d288c58495f9951ce6d0797eacffec74626dcd4102a1872afa27",
@@ -8002,16 +7996,15 @@
     "48ad512a7d37481939dc099f0caf21f640b97328ecb1d36725d6098a6bc5b3dd",
     "1b29df0ed8804e08782d7bba92babf606780ba2c787d7f766017177349ecd6aa",
     "80cbd94b92bb3693348688c5d6266d66113bcea75f6f02fc792818cf2afc6aa5",
-    "a97a4c009d7780744f01be2c0f3ed5e8abe7550ec575dcfb4f29be1d084a8de6"
+    "a97a4c009d7780744f01be2c0f3ed5e8abe7550ec575dcfb4f29be1d084a8de6",
+    "8b9ffdb98f788df09f2cfeefe18fd9d62047a8b14ca102dd877e73e0e378d86d",
+    "5bdf5102cb69657970a2f6cf856d7f9a2e4380bff49c21fa1504fe0ff3eb9340",
+    "ea269ac1bd1ea7ba22e66b75cf68be9a70457e0b6176577987842856a4fa5d3f",
+    "ae02efce807101ad66f0490336915d4d346662e2a401945c252dd1fadebb859d",
+    "c5f2ea3f40ee78523ee0e4293cfc1ac3981737745b719a9fc669713036b6607a",
+    "9b9b124a0047452e3adad947a3e0d37197c4d2341302c27e3b2d5c8088917dce"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "RUBRIK 3Q TOTAL REV. $461.5M, EST. $430.4M / RUBRIK 3Q SUBSCRIPTION ARR $1.78B, EST. $1.76B",
-      "title_ko": "루브릭 3Q 총계 REV. $4억 6150만(동부 표준시) $430.4M / RUBRIK 3분기 구독 도달 $17.8B, EST. $17.6B",
-      "url": "https://t.me/marketfeed/1087681",
-      "ts": 1796072824
-    },
     {
       "source": "Benzinga",
       "title_en": "Musk Says SpaceX GPU Rents Are Rising Despite Price Cuts - SpaceX (NASDAQ:SPCX)",
@@ -15004,6 +14997,13 @@
       "title_ko": "포드, 2028년 독일 쾰른 공장 자동차 생산 중단 예정",
       "url": "https://t.me/marketfeed/1088018",
       "ts": 1796118925
+    },
+    {
+      "source": "Politico",
+      "title_en": "NVIDIA won't lobby against US chip export restrictions",
+      "title_ko": "엔비디아, 미 반도체 수출 규제 반대 로비 안 한다",
+      "url": "https://www.financialjuice.com/News/9874265/NVIDIA-wont-lobby-against-US-chip-export-restrictions---Politico.aspx?xy=rss",
+      "ts": 1796119078
     }
   ]
 }
