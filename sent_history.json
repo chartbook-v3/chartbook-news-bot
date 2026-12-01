@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796101120,
+  "updated_at": 1796101286,
   "id_hashes": [
-    "e7babfc8df8a8181d9c7d77cf47a1a8bc6d017a7f7dd5750997fd69fbeb7cede",
-    "579df6f4492fe58b927a5a257b9e90a588e4038165bfb0f5e1fd2e1a9915f7f5",
-    "3d9b02f64302b756da41418dddd52c2898dfcd083e5f2ad241ea076b4622505f",
-    "b8b729cd0acb64d68bbe4589cbb3e9fddd9c215a4d3a9818d30fc176d0245dfb",
-    "b8d1f58fd8b390ce4060e174ff2dd34c9ed3414d79f22af259c4db7d793940ee",
-    "30fc83edce20415e392c2ea722ea9a3787c7044ac09a1604de8a786844b8b696",
-    "fe45f1415f30082a6c7d57b83a2c70d47dd0bede92157eb15d3a166979cd5919",
-    "dec6506ef5da05b67fdc81b42cc194cf61fdb12ff5c1f4f1a9f3a0cb2157b01d",
-    "3344502011c0079500263e85f7ac1f52b652bda1dfa5036ff26474d0368a74f1",
-    "e668018fbab700820514e72b370d2a5be46e090a684ffbe12bf251bf398beb04",
-    "5037c61a2e305041b9335a2b66fc438ba73c7d3aea49bfeb9bfbf2a5ebadb0a4",
-    "100f98b18bea0012c867f1f353594c360979287366dd750eaef340fd57cce085",
-    "7765733b46beb0ba08779bffee870e8fe3274e06ba2ae78dda20701e38507be1",
-    "bddf165a2739822e7dad0777cb42918e6675924e81c4c11306bdb223e20f26f7",
-    "6519028b8b0942b873a7d28796ae4f42910352ad45ccfc7d7bff4c13ce3ccd62",
-    "2280ca6d3360c9d9f114482f93a7c0831cb628ec90b1b50ae794dd7ee8bd0ff3",
-    "45b6d1107ad415ad900ebb69df56e6e6206e9c97fcc1b13f237460128f7fac6d",
-    "24817926685aff07bfc99376c16afc29f583c30cc0181b966ca5d0e8a00933ab",
-    "fff70e8a4c4573457fcde66adbd6e26702ec1aea1667982754c768b982593595",
-    "c136d45c4974183b88bd1fab683c94a616359173851e360beab02d081f38b726",
-    "f2c1cc316bc30fb65dc8ad2732b8f23c338bf38d47b05a64034213ce9259333e",
-    "908815d11a22b9879b13c4692a302989809fa6dbd117f93d7c773dfe2cc7f9f3",
     "1de6dfa90adc86c627f436ba5a051bfeeaa6c97296bdb6f44c1f1e766c488cf8",
     "a1a13293358df20f858caee370dc5adc0372e052a3275677a66fd89af00424d2",
     "03c7dfa94c0087ed529d061f3d9f068a9822478bdd9ff4819caf7e633473a6a6",
@@ -4000,29 +3978,31 @@
     "98a50933ed4ca09bd7142fe80167e0e77ffaa4799e951d51bf08d69d9a7fd7f4",
     "ab57e6ac33d603215c3740887398c677b77e74f4073749a28cdbf2fc558b3bb5",
     "13e07792454cdc99582a2c3de8d2fbe9d41debb5bb9295b95d9c4f4d5ad4d55d",
-    "24dab5d79fcd382e7de52d963a71392f8cc2e9aaa6533b02f6bc28185119d290"
+    "24dab5d79fcd382e7de52d963a71392f8cc2e9aaa6533b02f6bc28185119d290",
+    "430fa66d358002649f20023aef17f653632dafdb701c8442b9bac01c53a4fa22",
+    "561727cb2f9063b9ccbc696ddbb2effbd3b60e88cc82665ec3db37d8b3fbb331",
+    "b22614c8b75177887c9f397fdcac6d11c00ac7bf863df50f789fa1a914028d0f",
+    "a05157c09358db9f8521cc25044c1f125b06aa8706981642f2d14ddde07bf44f",
+    "1d7e3ba4ec91317e69b3a08940009cb4b16f894b1fbf0750c4de0cf9d0265320",
+    "b633efdd675505962b7759004c266972e1ef7387991382f6880e46a1a6f3995d",
+    "b6351d6515b9791f30712b063af13aea8f91fa0a5965aec022a82bfee229c0ae",
+    "5646a9694f1976fab1c9de61f26af91ea369f0f01ea55377cbd75f4852863d87",
+    "bd41d7bf7d0f4176bdf484af0258228eee9c84a7f7333efeebed2a2350b0142d",
+    "5092f19c4b731f4a6925de078f2b2ab6a33200bd7670547e45ddffc73f405076",
+    "395ac0084b2029fb2b12a519a70336e17339632dfdc43f3b7e6ca2330f098862",
+    "7b3019943142b4e2238f71e028d4641960f4b1d2f5c8c38b9bdc5600ab906602",
+    "2c92fcb4d82a72b609b163c10ff325a39badb182a512d761b9aa44e3a51e308e",
+    "f8fe6c5dd76bc492ef6984f1f6f981bf0103673385546fa51d63cf0c985d3811",
+    "7a9b13e19f1bbc3e3675ad7d799cac3ab7ce1198a4858902979e15ba7bfe7bf3",
+    "161ced8e9dd151be97c42ddc12a65f21f8d8dbac0b82d312bf74fb036b6d867e",
+    "903c683189ab87cebba7baa37cced1bb40159f000556060c2ca8a4ddda091bd8",
+    "8020845012477a68f95f1f48c202ddca8303c153b5b024a2555105ec25210c27",
+    "98c236860adc498584b050c77a179e8f2eb0261fa56b4b9874c4c6523cd1d3ea",
+    "db24e786dcbaf9fbe94a41fc093c175d1eb04da44554388697f41c84bfa7cfcd",
+    "7bb6d6fae789d2809f2d40fa0f5f87018459cde0610d5ed53352482557a23543",
+    "b2f68c0f7e0a813573b2ea6146a766a7768f0ed7a7bf943e4e7a3e2e66ef7988"
   ],
   "title_hashes": [
-    "48ec5d2a9c4ffe037dede4919a2d36fed2f4a5dcfc21de9640adcf1194bbd1a0",
-    "9c896606bd49c92066a946ef444b5ef88e82ac692a59beefeaa9fcc65410d5ad",
-    "d5cf15b2648793921e1a9e15ab311bb2ac4f3f35685d5023c7e46f8158b2acd6",
-    "9ec8dde9754c32debeb6267b74d20b333c2233d8fe9a13684e3f52ea5e9b0526",
-    "01f69af7c09baac2299b123cbf062a5c960be830a62205c9bf2a2e4e18f24cc0",
-    "c507716ecec74983facd3958014caed1ff8b7fc8d82d3feb4f84b1a1634ef166",
-    "2f195c62bc64436612b48468184b3f69d8a0ab815bb6e0645c723dde76bfe151",
-    "05204da8b2268aa80e0c5df6c4f9eecf6fb98b9181e6f2e1f66eff944d5f6c8f",
-    "3732728ab8534f9e5d58a6ce57144f32ba2a120ab0abc6c31ae3dbae2c42da08",
-    "c8b637dc7549c549a1a921a95b6c4abf5393d96df6ca002e8d37718cd751ce90",
-    "9db8cd174ef104960fdf4bf96a98b2e9e3aef5c3af4476142f49c9ca49984efd",
-    "5fcb0c2469a2653aa2f6da9e9ecfa27846159353026d8c9698a05ba098c1994f",
-    "e5d2ce932e9efc52f5622b1fc67f45a08a3822c8580ca876a05dd97b26ac5c41",
-    "8692858098f42ee5c5326feeb94ed852481267caaa4d3c711e9924e87726612f",
-    "5c2542871e4082da92da2ea764f04f704b65d1e3f4f324bc1a2e6c93d5f44b93",
-    "adc6059be96cc762253bad381020e04282d0f65bba6fd399c82817955e6fcaa5",
-    "76743741172713cef8f35e0cab937dad5d66343f89900421317016236af9faaa",
-    "df489ac3e295cd7eb674f678abfb541dccfc08e01006c3dc1581f486f4f19588",
-    "ad078f33f7d430298483fc27c16b8d0f91d9ac82c72b6e0c5c99553d962a56de",
-    "33a97fbb2dcd8f81527c4ed79bdc63868e55633321af7ab16d1df14f9ac910d4",
     "126c8044cc43f46a5b3dda4c523f31cbe8d566818679a40bd7b52c3ceb14fded",
     "d4a55c9dac2dc58de32847cf9e683c66664c7ad2f0e685b7d057c2828ae37cce",
     "b2754e75fcfc09fed3c628eeda00f3c495a9a938aaa41c003cf8b84a8ed305cb",
@@ -8002,58 +7982,29 @@
     "a2c3571b20f3ab5da2e9a76d5d7a2c9b57c54308a6eb9af9b0f74c04ddc4297a",
     "35707def6a5cc6dee281e736b111565a41c3828aa7eedea9e825909708b34238",
     "266aa67e09c700cc4868e276e1f15eb4f470788435ca28effb021f08443f4bb8",
-    "4f5f5c9277175be3d16f15e8c6831fd278b90d6cd6d69bfd0cd12f3a5d84610e"
+    "4f5f5c9277175be3d16f15e8c6831fd278b90d6cd6d69bfd0cd12f3a5d84610e",
+    "2c68b6182972a2b471c37deee8a451b67fed1486922c9b07fc6060b2815b1ff1",
+    "9bf6ff5fe34291b227f5abf212af3cfa1dd7bf600c27dd9fd67e6e5bda597205",
+    "401a688ac18290e93d2f64fe8b73bf0a455d83f64e93524f5b02dd8b90b750d5",
+    "5c6a5c658bb8ea8be90cb4ecb971c94ff2bab1a9d2977be4553930ae49dd3ff1",
+    "09a79ab4be31f65839c5ce18f0c309c5d5aa35c38b995c4bcec833b3d54a0bf3",
+    "b77a275027a2e64d2e68f1257b3adf9144510369c22272d3849912e332d7e4d3",
+    "030d5d8000d2dde9e54d1282a4afecf4325c7dfcb096ac7b3f37994dca62cd46",
+    "b6cb00cc3e0e304b207b40a3e4c045243aac064e837bb9a8852a0d304b59764d",
+    "791c407c51206454fff2378a2733ee9e6dcb2ade30f937c375bb82624cb120ac",
+    "cf88d348b1b6465bddfcb312bb34157ef5a6b9e29039f35626a4693abed71068",
+    "8daa1da4c56fbd8e633c5370af43e7907bfe62af581bdfb38a5232e2da828401",
+    "4d68d5f12055d920affcbeaff179ed48d4679c7fc26b713c0e850d6894e8630a",
+    "2cf8ee0cfc9a62becacd076268b4f5f534d9ff794543a3a8e779f29ff4c4f847",
+    "1ad6f4793c864577665c100d0d701f3fb49c6a913d8865c513b6e1221ad11a5a",
+    "6141234960e73260b1adcb3d0454d25a384853f413f31972593a7c533bbe4d90",
+    "608f43a379b70a9d8acc1b7a68a10224aa0b53ccfecbf5c0f93c662f64bc41a3",
+    "eb1a1f98dacab9a61169957b5e9efa16234481a4833a49ed905bfd7a9e74666c",
+    "319378c7d79ade3b2ac6fdbe25165007297417cf655abdc35992cf035fb927e9",
+    "e0d22ad2f54f1b5359e52a2e22bf3f2b9d4ad2d6820c473207d177fbf9c370d2",
+    "2bacda194a171de08e63268643808bbed1b6a74790e720e51831091fb54fc7ce"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHICAGO PMI NOVEMBER INDEX 57.4 (CONSENSUS 55.1)",
-      "title_ko": "시카고 PMI 11월 지수 57.4 (컨센서스 55.1)",
-      "url": "https://t.me/marketfeed/1087454",
-      "ts": 1796050098
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UK PM BURNHAM: RECEIVED LETTER FROM AI SECURITY INSTITUTE WARNING AI COULD START DEVELOPING ITS OWN AI TOOLS",
-      "title_ko": "번햄 영국 총리: AI 보안 연구소로부터 AI가 자체 AI 도구 개발을 시작할 수 있다는 경고 편지를 받았습니다",
-      "url": "https://t.me/marketfeed/1087456",
-      "ts": 1796050107
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 $4 TRILLION GOLDMAN SACHS SAYS HEDGE FUNDS ARE BUYING STOCKS AGAIN.",
-      "title_ko": "골드만삭스 \"헤지펀드, 주식 매수세 재개\"",
-      "url": "https://t.me/marketfeed/1087457",
-      "ts": 1796050130
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UK PM BURNHAM: AIMS TO GET G20 TO SIGN UP TO A COMPACT ON AI DURING UK’S LEADERSHIP",
-      "title_ko": "영국 총리, 영국 의장국 기간 중 G20 AI 협약 체결 추진 밝혀",
-      "url": "https://t.me/marketfeed/1087459",
-      "ts": 1796050192
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Li Auto’s Losses Narrow and a Weak Sales Outlook Isn’t Spoiling the Stock’s Rally",
-      "title_ko": "Li Auto의 손실 폭이 좁고 판매 전망이 약해도 주가 상승을 망치지는 않습니다",
-      "url": "https://www.barrons.com/articles/li-auto-earnings-stock-price-tesla-nio-1fac7658",
-      "ts": 1796050264
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Anthropic’s Claude expands cyber defense reach to U.S. public sector security teams",
-      "title_ko": "앤스로픽, 클로드 사이버 보안 기능 미국 공공 부문으로 확대",
-      "url": "https://seekingalpha.com/news/4677350-anthropics-claude-expands-cyber-defense-reach-to-us-public-sector-security-teams?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796050290
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Sidus Space receives Nasdaq notice regarding late filing of Form 10-Q",
-      "title_ko": "사이더스 스페이스, 나스닥으로부터 10-Q 보고서 지연 제출 관련 통지 수령",
-      "url": "https://seekingalpha.com/news/4677324-sidus-space-receives-nasdaq-notice-regarding-late-filing-of-form-10-q?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796050293
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Morgan Stanley, Mitsubishi UFJ begin syndicating $4.3B loan for CoreWeave",
@@ -15004,6 +14955,55 @@
       "title_ko": "Nvidia CEO Jensen Huang의 조사는 하원 정보위원회가 폐쇄됨에 따라 정치적 전환을 가져옵니다 — 민주당",
       "url": "https://www.benzinga.com/news/politics/26/11/63733008/nvidia-ceo-jensen-huangs-probe-takes-political-turn-as-house-intelligence-panel-gets-shut-out-democrats-slam-gop-say-it-may-delay-getting-to-the-truth",
       "ts": 1796100969
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "가천대 길병원, 인천 첫 단일공 후방접근 전립선암 로봇수술 성공",
+      "title_ko": "가천대 길병원, 인천 첫 단일공 후방접근 전립선암 로봇수술 성공",
+      "url": "https://www.news1.kr/local/incheon/6371914",
+      "ts": 1796101144
+    },
+    {
+      "source": "FT",
+      "title_en": "SOUTH KOREA’S EXPORTS HIT RECORD $1 TRILLION AS AI DEMAND FUELS GROWTH",
+      "title_ko": "AI 수요가 성장을 촉진하면서 한국의 수출이 1조 달러 기록을 세웠습니다",
+      "url": "https://t.me/marketfeed/1087889",
+      "ts": 1796101210
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "印度11月制造业PMI终值 55.7，初值 56。",
+      "title_ko": "인도의 11월 제조업 PMI 최종 수치는 55.7이었으며 초기 수치는 56이었습니다",
+      "url": "https://wallstreetcn.com/livenews/3208371",
+      "ts": 1796101213
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Tata Sons Said to Approve Going Public Amid Tata Trusts Lawsuit",
+      "title_ko": "Tata Sons는 Tata Trusts의 소송 속에서 상장을 승인했다고 밝혀",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjRQaVBxZXpsQmRiUm4xcmg1amdpaFh1cXZscnVlcDE0Wm1NUW9uQWYtbERkMUZ5X01GVWhmWG90dHJYbElHWFBNbm5ycHpBTGNGOHQtZncyZjBYZVNLTm4wQnF0S0JsY0F1NzhpS0VCUHdIRk9YM01heExBRDZiT3h5eFc4SDZCSWJkLU90WUNmOXR5Um45SWRtRDh1ZWNyUk41UlhSMU9rYUhaVkVkZmNpNkk?oc=5",
+      "ts": 1796101274
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Roger Mukanranko Bardales Advocates for Indigenous Rights and Amazon Rainforest Protection",
+      "title_ko": "Roger Mukanranko Bardales는 원주민 권리와 아마존 열대우림 보호를 옹호합니다",
+      "url": "https://www.streetinsider.com/GetNews/Roger+Mukanranko+Bardales+Advocates+for+Indigenous+Rights+and+Amazon+Rainforest+Protection/27416272.html",
+      "ts": 1796101276
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "“증권업 몸집 키운다”…유진그룹, 다올투자증권 인수 우선협상대상자 선정",
+      "title_ko": "“증권업 몸집 키운다”…유진그룹, 다올투자증권 인수 우선협상대상자 선정",
+      "url": "https://www.ddaily.co.kr/page/view/2026120113521243772",
+      "ts": 1796101283
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "India HSBC and S&P Global November final manufacturing PMI at 55.7, above forecast 55.3",
+      "title_ko": "인도 HSBC 및 S&P Global 11월 최종 제조업 PMI는 전망치 55.3보다 높은 55.7입니다",
+      "url": "https://www.financialjuice.com/News/9873912/India-HSBC-and-SP-Global-November-final-manufacturing-PMI-at-557-above-forecast-553.aspx?xy=rss",
+      "ts": 1796101285
     }
   ]
 }
