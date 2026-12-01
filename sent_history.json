@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796122009,
+  "updated_at": 1796122166,
   "id_hashes": [
-    "593b6e2fc7813f67b2dca2afeba72792d30ada3b8d6c4cb76535c28319a09125",
-    "eab79460714d470f05745b692b025daf9e0875c9ddfb26ec203d2fb1326be384",
-    "7ea3bfa06ef04684ce1ae1a523e3760c73aca5811524286bbeb69df8f378eefa",
-    "d95ddaeee0dfb7d82bdedfe604a059ae65461b57f63e9cfcf4a743c5cd49c10f",
-    "af6385342611a2797a8d29e863c69f006071319694c6e1525068b3c60c8fd044",
     "8a671a0b5f7ec9b9d87f7a6fa5c2addaf4315f17222acdc6937996a123226ea5",
     "d7df46a478029de3af94af9216d56abf38e57f28d6526f503035a4917747c19b",
     "57ed075c19c91a5bc13319b41a5be766361fb036319154058219c41ccbd67778",
@@ -4000,14 +3995,14 @@
     "c358d1550c232624c642aa4629300175de6c1d7b7902b45a6329333a816fbd5b",
     "bc8c6270920abfa1b0f3db23e1a118d10dba33142db9c3982d526046b5d3dd0d",
     "2c57c7236153b226a1872fc4faae017441cef316cf16a7037abda959aee20d7d",
-    "da36931666fa343ea0ae0a8474c82b8d0b1520d51662f053114bfdbd1b987342"
+    "da36931666fa343ea0ae0a8474c82b8d0b1520d51662f053114bfdbd1b987342",
+    "69609f502c0a8bf4d7b1ccdc7fac1485ce4dc22c19195a5e6b73823f30cdbb17",
+    "e5aa37876dce67d2a3e6e361b2569959ecd4cb65a5bd2b91cb91286e2b357072",
+    "f4f6b0f889748cc7803195fc3ef5cc4e4dbadb1357fd528e0ff534ad013667d7",
+    "883ca883cffa224a23a25c12e64fb766df693abfe45612fa3ea03b7fd1d8eb0a",
+    "963b8efe3fa707ae415ced2cf29fb04a4b1f779956694fecfd275df3b67409e3"
   ],
   "title_hashes": [
-    "a14c7a1b68a6ad624405020455bf9bee9942cdf0cf5dd0db88137ec04331effb",
-    "0da475c381a850384ddc76178440bdadf155b2b90e5a59c7cfd90a6fe719aeb7",
-    "c51990cb64d3fa56a4f42be9eca7cca0aa5c81f328e326a4c509030d7bd00c69",
-    "a833c0fd9bd88ac5b88e1e11da753b6cfc416538dbdd40dce95b22b9cdd11faf",
-    "d585477cfaaf6e3b33608bfc6d83f313eac9eeaa9533d2b1f5ed89cdbfa948c8",
     "9a9fa943bcecd7f3b695081a9bc3ff97d64abb6a65f2cbbb0ee206f9860fa6b4",
     "e086cf2e176a0ee0f20d002a841eac54b2d736e5368424bd8d352aca7cc3af5c",
     "549cfc419f1bab31c58997d398da3b7f707f6ba6c557eb5a462a292fe18a2e37",
@@ -8002,16 +7997,14 @@
     "30939f97b2fb77eaf4e7d0cd0a7ce60f948270842ec2e5087ff8de0df6359ddf",
     "499a85522240e9c7543105887aab0b78b31ce3facffc4ae20b220906fa60478f",
     "2943dd498041dd3f302c76cec5f7ef56139ee3c05e64a1130bc2cd4aee93ac04",
-    "7408ee6f6aa7aa8f04db154e86bc8c04520e9e031584cedd43a653f95c62e46e"
+    "7408ee6f6aa7aa8f04db154e86bc8c04520e9e031584cedd43a653f95c62e46e",
+    "bb072f57e8c861021e99e6031c5d6743e4af429f1454ca4d04ba4d14ca6f6767",
+    "96266437511db2702d07f647704d6708e890b97bcd98b96c4c01810f181a6044",
+    "f87d206ddbf1b4d91cd4c9eb3129c6138f3b9009b31bebef7c6d6bd77242b008",
+    "cf5142c512a8def6d57ca9682001af483acc5635c69c6c19044893438b43a11f",
+    "fecfffb66980c10fb7c054bd9517b7be2d6e7bd4b1750f5a76190ee23771b99f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "뉴욕증시, AI·반도체·보안주 반등에 나스닥 1.5%↑…앤트로픽 16% 급등",
-      "title_ko": "뉴욕증시, AI·반도체·보안주 반등에 나스닥 1.5%↑…앤트로픽 16% 급등",
-      "url": "https://www.ddaily.co.kr/page/view/2026120106395199857",
-      "ts": 1796075027
-    },
     {
       "source": "MarketFeed",
       "title_en": "US MARKETS: TECH STOCKS LEAD RALLY",
@@ -15004,6 +14997,13 @@
       "title_ko": "노스이스턴대학교와 엔비디아, 6G 슈퍼컴퓨팅 테스트 플랫폼 구축을 위해 협력할 계획",
       "url": "https://wallstreetcn.com/livenews/3208608",
       "ts": 1796121861
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊朗方面声称，周二第三艘油轮在霍尔木兹海峡阿曼附近海域触雷。（法尔斯通讯社）",
+      "title_ko": "이란은 화요일 세 번째 유조선이 오만 인근 호르무즈 해협의 기뢰를 공격했다고 주장했습니다. (파르스 통신사)",
+      "url": "https://wallstreetcn.com/livenews/3208620",
+      "ts": 1796122165
     }
   ]
 }
