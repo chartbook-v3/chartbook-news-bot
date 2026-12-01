@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796150221,
+  "updated_at": 1796150374,
   "id_hashes": [
-    "5f6d5b643eb3c2cbf288b1104aef7a1ef457926b1c3d9f19f0c86123a3e4bf69",
-    "07a610c9435c3ff3e9963109a6ce453db6fca5e70d2741109d67b70650e7f790",
-    "37a788c77a03c7c4b94d95b711a42e9b197ecfcdc1ba7ab8de103f12da0ce2f5",
-    "f557f688ffb27fe7635a2de566b071217ff1334f9481554a9971a205a233443d",
-    "c15327f9c17484a85344c031aa34bfd299875b1f9526aa3d57b94a0c66a69070",
-    "37c63db5d1bde30487b7e85b0c27f2e0ce498ec744084217fbc48b4c69fab2c9",
-    "767a4b30625006b1f0781d6ad82dcc7157be2675542251f13ef098d9f05ec082",
-    "ca8a9601a702b553c0cfd4d96075995e26e587cda14bccb49d511d7e708f99c0",
-    "83796bd14f3e2533b9cca499266f0450bf62aed88853ca3fde2323fe419e9239",
-    "ee49f92d03ea55d2f632ebe71233ed34d90575f252de6e438826e592526caf84",
-    "4021613a0dd6e372dcdad8cf3cbd0c042254d27c121d9722045801477b5ebc46",
-    "be015e9f46753c15cf95500d74054bb002e3998980b85de33e471de8dd1454f4",
-    "01a1ad601f94233d467def27ae7aac04719d7cdd8e85d5a12713584f6fd94e6f",
-    "03379f57f3332f40c83fc22b99301cecb3e30e44524eaabb042c61a6bf7bb040",
     "934e7f4a1b57b9b8a56a5088740e15fbfe141dc008d946d6a3f254e6299a2510",
     "541533f407f2235ad8390c92f3044a25948af07af4b5943b3d36c23c64ad564f",
     "2f56e6f298913cfbcc0d9ab526411ee0b82fcff61f95a1963a944524fe674113",
@@ -4000,22 +3986,23 @@
     "f6f0135776f8cf76fee29a347e13c74da7c2c32bfd945a7d1dab8674da84be16",
     "d6bc70e03f655604c231e1c71cc01876107980847337eb06778a687e2833aac8",
     "1fb3899f9fee30fdb641d7cf01b24e09b8d7de667dbef2f07a7427ffafd224ad",
-    "ce5ba4e69fbeddc0ad07f9762ded142d5fe053cae94ecaf2ffac38ce84313454"
+    "ce5ba4e69fbeddc0ad07f9762ded142d5fe053cae94ecaf2ffac38ce84313454",
+    "3b7cda0698ec5ac074986a3128b492401b57d6ba2db8495734f9bbb596f81449",
+    "b51d742ccfc456303765c9a39417d98402be9f99034a178787413f6abb1c6612",
+    "8d73100442734901fbe23e034ac65e023d4998160126fcf85f2cbfdd04b34a65",
+    "32f97e8c1c95712c49d497fe324cd17954b4d19a1a7bc9b65e90de24e0ccda58",
+    "da929eacd5968a866ffdb3c2d03af3d659d9cbc57267b3100de97845f5ab3c1e",
+    "c6d9e56b59edfecfd4f8a304060eb14d4c60e18b288fc06a7f399af86eda9cd4",
+    "ce7f2e842b7eea01b85571d98136ba50ee2a49878d8f262936bc383e2cdcd39e",
+    "19fd153c22e1aaca295ad8dde37f9deb187549c591c3c2623ebac64fff1bb809",
+    "15e30eb5361067cac63f9dceb7931c9bde145f4e9a6f220e6b15a03ae9b43fbe",
+    "94376304caf0f405f3e65056d261717cd79b3a711309a17d445ca88c6d7ea154",
+    "474de22f288f942fc81ba40f2cba05b2ac916bf4efe75f5851aec6f8cc83e9a0",
+    "49dfee5a941869c7ccb7d271089b079647b56f5703762d8d8fd88eee1e5da60f",
+    "05dfb58cecdeb9c9a02c8ee143ffe923e83ec8373174c2d7a7ea577b0bf5d5f2",
+    "c0c794433dc9d09c5f47609261aa2f5d66d897393503313023b6886e25b92e53"
   ],
   "title_hashes": [
-    "f6488daf9823b9530f66c54a9787541b6248318cb36b9b3dcb15d9e3e49fce9d",
-    "e295d284b19ca268e16bf3a23d1991ea2fdf96044b6175a0c214069b093c9212",
-    "4fd14d0ede485b922a496fd46a25719514ba8740dd34ae925a097e5dacd76374",
-    "28817c0e594023686316c1a0c36fb162263995f56356c75d498fc73176bf216d",
-    "c7595bab828d54803abe91df90a805c350f8221121258bb2239e860357fb205c",
-    "990b9b6434e0df89ffd4809a2f366fbe0f979192d96d5d935c1b67487fb8c218",
-    "d4d0fc919a8abd77e82155f1bf619e5906ff06999a58b46d032a212f6151c6b8",
-    "73c15218341a42c3bf844b0d1bce3dfbc474cc4d937a356940f882315750bfa8",
-    "3c0168728ef167dbb7f645f438020a5e284cd91f3ddf825d0412df5e1ba62020",
-    "bb710a5aa43421e8c5c0f00dfe5f6ea3a084ede17236266819b6d36c40f1593f",
-    "5d1a31c40906fc2cf1f5c2230e77a68b061d55468179d65bbc4c10c0fe4fde77",
-    "bc9966644be7f6593f2125fcf32b2311e1eb0722024ebc9da133a1e491cfe54e",
-    "c9a01651b1a4991594c098f5219ceb2f4f8cff3d82354550dd1d8afa389e71db",
     "bc56473fe07b36f76e87663d1b26bd84f737201e645f7a84c3ca52e5065f0aa5",
     "3f5f31a67bf041e47183235d2671a668b15ca3c0d67e19b6a86eb2d06b360211",
     "2f0c063b29ed255e0c842d2628a4577f16c2cb79885ecf13f36ea728bbbe7be8",
@@ -8002,37 +7989,22 @@
     "a1ddb529ddf0f76ee70ae32afce29427352572171944c7da68b32398dc2baf73",
     "2939e37b788fd2ee2826269f71b83c443df627d7988844bf30826cfe8a12f26a",
     "0b6d89bf16e510d48c1c7fbd6e19558b56c9d81bbc26685df9dbc9fae69aded5",
-    "1741c88c1b25b226f08bede5a050bdb2694585ed47b10c926f6ceddfff690550"
+    "1741c88c1b25b226f08bede5a050bdb2694585ed47b10c926f6ceddfff690550",
+    "a3350dc8c57ab38b129c7589bd16379a995d90dc4a235aff71e44eb9724b832b",
+    "1ec2a1950f615f13655024bd089339eb52528e19d799d97e6ac045562e4789f5",
+    "01415b18ae71492750e959f9998afc62e06d8ece33c937c3636c88af6c3f6fba",
+    "3540f550e7b955a00b28b9dad685c75fddc1f00e3f75978018d4b31945585377",
+    "9c742f9092dcd394d39d6ada436b4a8a97a0121ec073e880e8a0ea42b0d936ea",
+    "45301ff437c83bf5716571b67ad1ff7f56138142760c640cd0e10cd6f3a51f94",
+    "5c28167c16c495a7f2393b6f7d0d2a9c268652af60c7982100febbd556188316",
+    "5bf6c433722ea5d45d7c63c40480bc5cc8f7d71d234fe429369d20860f9c3e03",
+    "b9712db1dce0aa2c223a09f66be7dcdd5731b969a5bce362a0e8705aacb1c544",
+    "c5e918e1bb079135764ec4d421128557047e2f8ce41cdb293ae36ba52a04e2b3",
+    "f1c1eb9f03da17bb4f36e7d03915cdcb3aca2fe366bd4f34f6bdf238f0c51d9e",
+    "77fc43e1a64b206248607a879b6596af753e28fb1f132b823aa993070fa8a113",
+    "df2ab790bcd70466f70789126539a304d3a6adffc55fbd88934e54ce7125710d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "대한조선, 또 원유운반선 수주..年목표 200% 달성",
-      "title_ko": "대한조선, 또 원유운반선 수주..年목표 200% 달성",
-      "url": "https://www.fnnews.com/news/202612011528515175",
-      "ts": 1796106876
-    },
-    {
-      "source": "디지털투데이",
-      "title_en": "한국항공우주산업 조진수 독립이사, 소유 주식 수량 1300주 증가",
-      "title_ko": "한국항공우주산업 조진수 독립이사, 소유 주식 수량 1300주 증가",
-      "url": "https://www.digitaltoday.co.kr/disclosure/articleView.html?idxno=719647",
-      "ts": 1796107050
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "MORNING ALL!: - APAC STOCKS WERE MOSTLY FIRMER FOLLOWING THE CONTINUED TECH REBOUND ON WALL STREET; KOSPI OUTPERFORMED, WHILE CHINESE MARKETS LAGGED.",
-      "title_ko": "모두 아침입니다!: - APAC 주식은 월스트리트의 지속적인 기술 반등 이후 대부분 강세를 보였습니다. KOSPI는 우수한 성과를 보인 반면 중국 시장은 부진",
-      "url": "https://t.me/marketfeed/1087920",
-      "ts": 1796107115
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "에이비엘바이오, CNS 서밋서 BBB 셔틀 기술 공개…AOC 확장 모색",
-      "title_ko": "에이비엘바이오, CNS 서밋서 BBB 셔틀 기술 공개…AOC 확장 모색",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6372161",
-      "ts": 1796107179
-    },
     {
       "source": "라이센스뉴스",
       "title_en": "[건설 Pick] GS건설·현대엔지니어링, 건설로봇 공동 실증과 전기차 충전 통합 사업",
@@ -15004,6 +14976,34 @@
       "title_ko": "11월 베네수엘라의 미국으로의 석유 수출은 454,000 BPD로 거의 변동이 없었으며, 인도로의 수출은 320,000 BPD로 증가했고, 유럽으로의 수출은 46,000 BPD로 감소했습니다 - 운송 데이터",
       "url": "https://t.me/marketfeed/1088407",
       "ts": 1796150218
+    },
+    {
+      "source": "The Information",
+      "title_en": "Amazon Plans $13 Billion Convertible Debt Sale",
+      "title_ko": "아마존, 130억 달러 규모의 전환사채 매각 계획",
+      "url": "https://www.theinformation.com/briefings/amazon-plans-13-billion-convertible-debt-sale",
+      "ts": 1796150244
+    },
+    {
+      "source": "The Information",
+      "title_en": "OpenAI expects cash burn to surge to $45b this year",
+      "title_ko": "OpenAI는 올해 현금 소모량이 450억 달러로 급증할 것으로 예상합니다",
+      "url": "https://www.financialjuice.com/News/9875056/OpenAI-expects-cash-burn-to-surge-to-45b-this-year---The-Information.aspx?xy=rss",
+      "ts": 1796150305
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Fed Could Be Making Big Mistake with Another Rate Hike, Says Apollo Expert - Apollo Global Management (NY",
+      "title_ko": "연준은 또 다른 금리 인상으로 큰 실수를 할 수 있다고 Apollo 전문가는 말합니다 - Apollo Global Management (NY)",
+      "url": "https://www.benzinga.com/markets/private-markets/26/12/63763553/fed-could-be-making-big-mistake-with-another-rate-hike-apollos-chief-economist-says",
+      "ts": 1796150371
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Trump says Turkey agrees to drop Russian systems, opening path to F-35 sales",
+      "title_ko": "트럼프 \"터키, 러시아 시스템 폐기에 동의해 F-35 판매 길 열어\"",
+      "url": "https://seekingalpha.com/news/4678272-trump-says-turkey-agrees-to-drop-russian-systems-opening-path-to-fminus-35-sales?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796150373
     }
   ]
 }
