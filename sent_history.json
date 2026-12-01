@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796096615,
+  "updated_at": 1796096767,
   "id_hashes": [
-    "f4f12ef25d59888b9bff8ad8aaa9b00aebb9e6006b5b0d6cf16fbcb4757daaa9",
-    "75a51da100c289781a88b5b4c19feb559f782dc74d51f247ef11bf4059b8f331",
-    "75f415c88fa6df933f3a087e4d177d99eaa74493e6347a1d3d20bd4c2046658f",
     "f52084bc3ada999937eaaae7825c4333e9726ceb967db63b79abaa97185e8acb",
     "8a0daf9e1f92f330bd1ce8e82a38b8046e3beca2652a05d3e4b308727e035b2a",
     "4b8988b3d527627c1bf17041c4ccf4e835c62446f44d8f558f15db4d14691455",
@@ -4000,13 +3997,12 @@
     "f228db60d2c6d7ce1f87f6e3f776abdc6268ba6a6717591c328aef2ae45e93d8",
     "14d727380ceb19063b38aa7ec459d5c02241b885e5766f3dec788a533ed63287",
     "98d4ba09ab7eb2b8aa1be9c30079a8eeee1ecde71cc308e2a39a0b9a4c1b4242",
-    "6b72659d5c5134fdfc2332f65ffc3391218d4712f721eb66ff6955f965aeca0b"
+    "6b72659d5c5134fdfc2332f65ffc3391218d4712f721eb66ff6955f965aeca0b",
+    "0750a0454aa739652314b109186d720a499600549b9832d2e348f0749bf5249c",
+    "98c1b385ebfc1001b494f2370d09043b002ef326f958626537e85966a3c1a922",
+    "98bf94d363b59dc256633241ccc3064f2daa72057fac950691a9735c1b3c1481"
   ],
   "title_hashes": [
-    "d0e9d022f0de47a53214e91cd86d61e518ddea65b6b3f22814830270df736a27",
-    "4a02c1e5da356801fc80fc59926a360f757a5ba4bd747197a21361f320e80457",
-    "4982c6910ebae8782bec01a7a2cd69e07c666e53045ca16974b4ebd6c9befaa9",
-    "228ab13216c3f654f0a8cdc1c8ee1cd75f9bc0d336107121e0c8ff0302a3b8de",
     "322ee127c3d4c8d0270efa7b80728475563b9f3742cb4061fd6d77c557a21727",
     "153eb17826991fc78609c7acb13a6bdb3b5066a92dd4c7d0779b6724cf3203b2",
     "f07817e431500ea6c18adf39360f5a3f4414c8703fd6cf491b3453cba3ced792",
@@ -8002,23 +7998,13 @@
     "afdb41b5edca2ebad86070a22eaebe4b7b81465ab54416a67934aa4d7bbd92e9",
     "125e728f9d6f953ac9ebe2d426f04c288b50a0a6946bfe3202fd376b45dfeec0",
     "7e25859170f0c7dcdc58c9012c2a5284ef759bccba3f7d778f6e58d7e0041726",
-    "bffe7dfda44bc1ced3e02004a13286d649eb00f91f37146b51afc38ba421aa32"
+    "bffe7dfda44bc1ced3e02004a13286d649eb00f91f37146b51afc38ba421aa32",
+    "3c060073a269671282da1da3de89e1d280dd405ad670498b87b3a71e80c43303",
+    "19a8416cda35fbc996d669ab1f102afce2ca4413d313221b9942386bbdb99e6e",
+    "53a2be279e3fe8be8fa97da5e7f11d7677465485821d77b1d32426a993f2a666",
+    "e3884a0349e8be652dec72aea4cf4dccd971cb37acacd382afdb0beb58598953"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Alphabet Short Interest Falls After October Peak",
-      "title_ko": "알파벳 공매도 잔고, 10월 고점 이후 감소",
-      "url": "https://www.benzinga.com/trading-ideas/short-ideas/26/11/63698367/alphabet-short-interest-falls-after-october-peak?utm_source=googlefinance",
-      "ts": 1796047678
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US AIR TRAVELERS ON SUNDAY TOPPED 3 MILLION ON SINGLE DAY FOR FIRST TIME SINCE NOVEMBER 2025 -- TSA",
-      "title_ko": "미국 일일 항공 여행객, 2025년 11월 이후 처음으로 300만 명 돌파 (TSA)",
-      "url": "https://t.me/marketfeed/1087408",
-      "ts": 1796047811
-    },
     {
       "source": "StreetInsider",
       "title_en": "QTREX Chooses Not to Grant a Leading Quantum Computing Company Preferential Rights to Acquire QTREX",
@@ -15004,6 +14990,20 @@
       "title_ko": "영국 소매업체, 식품 가격 상승으로 가격 인상",
       "url": "https://t.me/marketfeed/1087871",
       "ts": 1796096552
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SCOTIABANK RAISES RUBRIK PRICE TARGET TO $125 FROM $120",
+      "title_ko": "SCOTIABANK, 루브릭 목표 가격을 120달러에서 125달러로 인상",
+      "url": "https://t.me/marketfeed/1087872",
+      "ts": 1796096701
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CANADA SUSPECTS MALICIOUS GROUPS ARE RESPONSIBLE FOR CYBERATTACKS, FOREIGN MINISTER SAYS",
+      "title_ko": "캐나다 외무부 장관은 악의적인 집단이 사이버 공격에 책임이 있다고 의심한다고 밝혀",
+      "url": "https://t.me/marketfeed/1087873",
+      "ts": 1796096766
     }
   ]
 }
