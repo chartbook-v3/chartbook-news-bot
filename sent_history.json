@@ -1,7 +1,6 @@
 {
-  "updated_at": 1796096014,
+  "updated_at": 1796096166,
   "id_hashes": [
-    "93882ca135705eddd4b12c68f3f6b6e32420e08e83c53c144fbb3e389bfdd3d3",
     "41a438df06dc0104671e6b68965262c9d066967b4fb963704f50c77127cfe7f3",
     "83c1d0510d39c9d4b3c07db00923677718f7b4b26cfc138fb9284711da85ae8f",
     "c85e29d41166619c458c5a320808334203ba24874f5b350b4992c0302f28dc74",
@@ -4000,11 +3999,10 @@
     "dcfd08fad7a738edaae7a512107310731ed0886d580e45d7dcbb035928824940",
     "22ed1383f2c27b3735649978db1abdfc50c423c1f7b72d485805991a08147af3",
     "6d6ab70183cea2f1adb4526f2ca7ecc69c6a06dd3133d1e4fb39fa264f02c5a9",
-    "23cb997670fb8b8f1eeb6616b6e2c5568c5a73c97350ce2205fdee9eceadc180"
+    "23cb997670fb8b8f1eeb6616b6e2c5568c5a73c97350ce2205fdee9eceadc180",
+    "ed7ab632525837587eb1c095f72c60addc638bf88ee1f2a149c101b2a0e560ed"
   ],
   "title_hashes": [
-    "8954de1e8589fefd00edaaa6ca3945b074834e645af5f3136903300ce26c04f0",
-    "62908505f6658c96e35459e0c2dc27a877a6b5863a6b4dc452c137933ca6879d",
     "48203c8225b1397222067d64d51b379f67cc7dae4d405238fd5e2cf124c156cd",
     "7e6fe2fca841bcf7026fbe9f0d7d35449ed40d3efcd826151026502df8330906",
     "6ce1c5115b79eced4bfc0a39d4fe24d877080fef392c5538919a837ee2bf9a33",
@@ -8002,16 +8000,11 @@
     "7b4b27dadb009f8407a2fac91adda3c80b462a5e6aee00b924994e1922b19fba",
     "92d75f33a63875c4421274df220b6d207b1e05df46761b03941d36e7df439341",
     "c7de5e1d5912abb4c38782d18ccd858d4e7e999e28e384d94cf2e9286104cfe3",
-    "cd598610a5336715b7a7979399628d10529dff897a967b4e41e448b2cdae1f33"
+    "cd598610a5336715b7a7979399628d10529dff897a967b4e41e448b2cdae1f33",
+    "441903ecb4e1cd2aeecb1db9f0b0d407b9bfae80acad32569c057e72fb3b0a34",
+    "77b70bee7bef91a52f85067b2616fdfb5d2221f9696ff0d3e478271a110c6235"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NVIDIA ANNOUNCES EXPANDED NATIONAL SECURITY AND EXPORT CONTROLS COMPLIANCE PROGRAMS",
-      "title_ko": "NVIDIA, 확대된 국가 보안 및 수출 통제 규정 준수 프로그램 발표",
-      "url": "https://t.me/marketfeed/1087403",
-      "ts": 1796047627
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Nvidia: Working with administration to establish appropriate limits, including which chips can be exported to countries of concern and in what quantities. $NVDA",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국 원유 선물은 $1 상승하여 배럴당 $83.40에 거래됩니다",
       "url": "https://t.me/marketfeed/1087870",
       "ts": 1796096013
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "Jensen Huang is back. What now for Nvidia?",
+      "title_ko": "젠슨황이 돌아왔습니다. 엔비디아는 이제 어떻게 되나요?",
+      "url": "https://asia.nikkei.com/spotlight/podcasts/podcast-tech-latest/jensen-huang-is-back.-what-now-for-nvidia",
+      "ts": 1796096165
     }
   ]
 }
