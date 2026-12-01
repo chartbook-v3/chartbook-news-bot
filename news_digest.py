@@ -365,15 +365,22 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
 """
 
     models = [
-        "gemini-3-flash-preview",
+        "gemini-3.6-flash",
+        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
-        "gemini-3.1-flash-lite-preview",
-        "gemini-flash-lite-latest",
+        "gemini-3-flash-preview",
     ]
     payload_fast = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.2,
+            "maxOutputTokens": 3000,
+            "responseMimeType": "application/json",
+            "thinkingConfig": {"thinkingLevel": "minimal"},
+        },
+    }
+    payload_budget0 = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
             "maxOutputTokens": 3000,
             "responseMimeType": "application/json",
             "thinkingConfig": {"thinkingBudget": 0},
@@ -382,7 +389,6 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
     payload_fallback = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.2,
             "maxOutputTokens": 3000,
             "responseMimeType": "application/json",
         },
@@ -390,7 +396,6 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
     payload_plain = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "temperature": 0.2,
             "maxOutputTokens": 3000,
         },
     }
@@ -399,11 +404,13 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
         for model in models:
             try:
                 url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-                resp = requests.post(url, json=payload_fast, verify=False, timeout=(6, 35))
+                resp = requests.post(url, json=payload_fast, verify=False, timeout=(6, 45))
+                if resp.status_code == 400 and "thinking" in resp.text.lower():
+                    resp = requests.post(url, json=payload_budget0, verify=False, timeout=(6, 45))
                 if resp.status_code == 400:
-                    resp = requests.post(url, json=payload_fallback, verify=False, timeout=(6, 35))
+                    resp = requests.post(url, json=payload_fallback, verify=False, timeout=(6, 45))
                 if resp.status_code == 400:
-                    resp = requests.post(url, json=payload_plain, verify=False, timeout=(6, 35))
+                    resp = requests.post(url, json=payload_plain, verify=False, timeout=(6, 45))
 
                 if resp.status_code == 200:
                     data = resp.json()
