@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796118609,
+  "updated_at": 1796118761,
   "id_hashes": [
-    "e227265bd67080e261317956a188efd6811f5fd3a891cf046f644b55a6daa8fe",
-    "ca99fca0d6fc2257fe9c021563136bf7bdaaf786261d4b64d7aee59a9712524f",
-    "857919b3c7f35428fb1cfc54d863dee36336155c0065f1b652ae7bb8e9c36413",
-    "6a3c3feb754285a5318ffc37620b52510be6f8bc7654fabf63829fcdbbbc76a4",
-    "794c5ffa77ec0e69f3de90d9c23ea5400977bbf5caf0eaab6235b877d0c5b8d9",
-    "0772768e5062482b848cdea5d019f97ecf163a2ec090941721f82dc2934d5412",
-    "2be8046d05393721f6611e70880c8103c958ab966baf689c9234b69028d7f645",
     "82b740bb81d33c4800b42af5a49663f3c1a39c7e7d6ceb0109bdbff7af174fab",
     "6af32a049fcd7f46e5d8a3803e19a332d0893a4888697f7dff0670658d490bc9",
     "4795e03af212b1d78185c54f94a1b907fadbca6eb146fc537b557fa4419525a1",
@@ -4000,15 +3993,16 @@
     "178a4eaabd4b385f6e52be3dcfe0a4ba9a2db5a38f514c152b5c774dcd054ce2",
     "5b3cbbbc5e01d434be482f2764573cea9bc9e5690e30445910bcfdca647fbaee",
     "4cf1604dcdab398c390b1f7574aa2a3229a5d35b9e77df146d9dd90d5db311e2",
-    "86cc77c980c858d01d466b24e95d38ec27dcc360d42f95898838410f5fe97a4c"
+    "86cc77c980c858d01d466b24e95d38ec27dcc360d42f95898838410f5fe97a4c",
+    "c08a7dfd5a8d809f3c79f638dff61077c22b9791cdd3379d91f939c6af3b4ccb",
+    "b1734e18e72ef1da97cd33bc7dfecb688d1f3949e6ca04d6be7f60b2a952b1c0",
+    "f5245eefaeb10f09dbb7e8a12c068a021fd4befe6898bb78f2944c62bcd547c4",
+    "141940a005f2e9a349498fd917427591a0bfa17111e7e49690ba72d258d7bca5",
+    "a044f7f21ad657d21526914c1489238835356ce97924b7a8e3faa4fcc5d1dccb",
+    "fe590893b2fe5854df34790fe8b5dd44e0016250e7c3814716545ec73fc65e9b",
+    "2cd7d99b37c641b2a35040c71fd18eba576c6e5dfcab1b3f0379035a7c3a02ed"
   ],
   "title_hashes": [
-    "dfd3f5795450698f75fc6d61e455d4e4aa3034827e73067c5b2d6243e0b98c44",
-    "4397070a8199d142c49b502adf247cec8def193f4363c1a9cddde31eb978323b",
-    "3ba4668ad558e4d17e69dc21f25a3cfe0e436b2d55ac2a4cb4edae5a7252f569",
-    "b7e201827a4d2516ada06305e8a1025647a9b8aa2961f98aa737416b72e2c8a5",
-    "ea8da8abb94604c7db6c1286ab03fd5fe667ca7a93b5d74fd9afe2df674bb2a2",
-    "deefd2fe2be5450bbf7093da2b475436bf7f7190dd79a7b997b2a0ca9544fd72",
     "2bd9e31c8de84e455fee29e55371e385f0c89cd050ac8c427f994bd8332cb562",
     "0ab37c79da57ef2ae9713a2891ad4b24824a2912a9c2c823e2145c42c604117b",
     "60e3160da27d692d500ac37ddcb1cde32cdd90a8eab6a5b38c15dbb109764562",
@@ -8002,16 +7996,15 @@
     "71225ebd87bf84a7f4fb2c4daab18281edc2c7bee779a57cde5e5f3cc014683d",
     "b5a961893aabb9c9f62fbd2d1dd22527bafb4188c4fe2510194d4f9920e74a6a",
     "8f7665bca2a1c186e10cec9015ae2aed77658421dca054a60a9a84f5f3dbf9a6",
-    "a764b69144cdb143e438991098a77bca5da596e16337c99b03a5b70f2d266bf1"
+    "a764b69144cdb143e438991098a77bca5da596e16337c99b03a5b70f2d266bf1",
+    "9bd3e4d020ac0a65ab843ae392be0d3cb25c05d1ea4a60dbf7634c4ece137554",
+    "9be312e04a1918de4e6422b5ee299e41e67da57ae456c78a74829f229215fa5e",
+    "166aad04a824a292f2414c74bc229dac541e857aff5ba20d47317ee3a8cadeda",
+    "bdfc27db8835c4f621b6011a0212866d271771831ec1beac14cc7e77d8cede9b",
+    "c4060f7770113ec0df3ce437898ccbadf7e511e38bc5c88cecfb1d1546b4fc7b",
+    "90299729c3321ed6250407488bc9c1bfe8fdaa4ae2da05d1b6825b844bb2f59e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NVIDIA IS CONSIDERING SWEEPING CHANGES TO ITS BOARD, INCLUDING POTENTIALLY EXPANDING ITS MEMBERSHIP OR REPLACING EXISTING DIRECTORS - SEMAFOR, CITING PEOPLE FAMILIAR",
-      "title_ko": "NVIDIA는 잠재적으로 멤버십을 확장하거나 기존 이사를 교체하는 등 이사회에 대한 대대적인 변화를 고려하고 있습니다 - SEMAFOR, 친숙한 사람들 인용",
-      "url": "https://t.me/marketfeed/1087679",
-      "ts": 1796072785
-    },
     {
       "source": "MarketFeed",
       "title_en": "NO FORMAL PROCESS HAS BEEN INITIATED, WITH DISCUSSIONS REMAINING FLUID AS THE COMPANY CONSIDERS WAYS TO IMPROVE BOARD EFFECTIVENESS AND OPERATIONS - SEMAFOR, CITING PEOPLE FAMILIAR",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 당국, 증시 급락 후 주요 펀드에 대규모 매도 자제 경고",
       "url": "https://t.me/marketfeed/1088017",
       "ts": 1796118547
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "IRS 금리 상승…한산한 장세 속 베어 플래트닝 흐름",
+      "title_ko": "IRS 금리 상승…한산한 장세 속 베어 플래트닝 흐름",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447497",
+      "ts": 1796118760
     }
   ]
 }
