@@ -1,29 +1,6 @@
 {
-  "updated_at": 1796097690,
+  "updated_at": 1796097859,
   "id_hashes": [
-    "15ca9229d9d9cefd85696ceca99d4d8be7cb96ad69d5a9196790527e6e0230c9",
-    "30cfe7384862a3b66ea5464ac48d630b0aad59d424bafb8a4dba7fb326b7e1e0",
-    "0667891d47e6f02e54580ce3b25278403cbde258d9eb3e8cb6aa23f6f9b507f9",
-    "d487abd40b18a3ac1a593d2a9f37328e75434e773214e2fdbcf950ccb8d01184",
-    "e8ba3fcf9465078c14fc1862a6be2a96c386dde215b468d61818c8861381c754",
-    "5c76592541d431ad2b349dd4bacca103549720fdccdbe5d18522844212f434f4",
-    "7726b17d1fe7ee3e9da0e0653e64a0853ff0017f2cc0fc89a42bced69b39fae8",
-    "3e61a105b63d2bbb436f670645bf65533eba63dc98a127a4a5c1eb2a420ee9d5",
-    "a634cac0273120853b5b6840b70fd89132b0484426eaec359abd3050b476b43c",
-    "405435e2bea19e37eaea335009e4df00cd8427ded9764cd7ada22521e710ca81",
-    "455fd8d1734b80bbf8c85f6decd69a6a49974d8a736721b2424a022579d230f8",
-    "2aee05a2e5ead5b7d0c41cba5175c8fc9b3da9b7287b48890b28c1c93416143f",
-    "c3b7f834c3aa535dc83f9455fee183e53bc60d4b648e457c084a3bfee0517708",
-    "e7ac690293a99e35115fbaba83f6aeaa7ce765d7827758b25315538db77e5f9e",
-    "4f7c1a1aa602a57a855c52dffd7012e8014d9efb4db78914aea5c072653f76bd",
-    "8e53f33def693c61d6504327745594f1d795cf03d2edbdbe6678bc1f0c7b5343",
-    "bfa8704ea053765e2c62a31ac164b1ba4bd62a46522ea73dc85841f11511281a",
-    "b3de5e93a0361c2778721fe2287c41e68f9741c758c3bb4c027f1e4b24702cea",
-    "85a2ce762f6b4cba482ade0367ca3a07b598b0f3747eb973845e0e7f474218c3",
-    "ef31c7b0e8a3c5cb46cf9301f8a3a81ddf5bfbde145406b519ea280cf1b38d80",
-    "cc40477d1929ebe8c79cb3ab879e098b6815cdf368c98f91468a4608e12618b2",
-    "4a723d210aec6b51a4fcc88f6136c12973c3edbfb83dfb2583ebc5d0c76ffa87",
-    "60eaaeb04f98f38ac3dbbf22bb3da8f4e60ddfa7ebadceb4f1f2b2e49946a44f",
     "bdad3a6c4e79380f544a5d547712cf561c3f92fd1726b6b6e517ae2ac8852ec2",
     "70c48180de0868cd92a79057d19aa859ae88410676c15e1c309e43c888dbb678",
     "a3929516d9f604b7042b6e89f8437621184f8051f482b27f4718702d5741a84b",
@@ -4000,28 +3977,32 @@
     "4ff9800ac2a432930db617d5be77d6d77ec8a393db54f50827d11d7482b7da08",
     "dfa792c2523f6a924f62f9c0c5346e73c241847b5bd1662c3ceb4ad7c2687053",
     "726a2003b7a98f2fedf4bd29c2edf8f0296cc51e3f8a72cb95a382e6c450b7de",
-    "2a2f8c1c885653c9f3143c3bcf08e74780a443eead4db02f882f2ea986368b6b"
+    "2a2f8c1c885653c9f3143c3bcf08e74780a443eead4db02f882f2ea986368b6b",
+    "d73a348b3eaeb545971899ef4cd8d38fcff654df488ec617f2a1292e4381874d",
+    "eb5c380f37b0f8fcd5ffb74bb72ba4a97b6bbf1ad0f8120ab480b638c5ac3515",
+    "d081b63568ebf32a08aa215ce63950597469580cc09003e022da6a90fd1777f2",
+    "a976eedec6990f4074df3cc709840b0cdfad9da1cb832e30b1b427ba7cced043",
+    "1dd7cea715d3f49ca6db8c98ce953ee5a2a439c2eec4abd69d77b2263da0e7f9",
+    "2376c812e9cdf9e39be935113877ce106eb8830f8c8bda6952c2b96be2919d71",
+    "b60dae2af93a9b62ddadeec8141e2bad3b19b33f6149e0cc7635f0b6629479b8",
+    "925b65a01564f5088bdc3e1553b638a090ad24b0c3164b6ca78c595fa79de6e9",
+    "82b08a56d11c393af6f8fd428fc3c98d34efc0b81bca4fdff83eef2fba600be3",
+    "9b6cbb145aa939d9b3d87dc13d577a2338d6ed66694cb5945a64f21bebd8d2c3",
+    "b8f9cfabe9fc123112a99c8cb85bc06fbf9f4ef4d10bcf4add82f73c2bcca6c3",
+    "405906f9523334be9906ad02ab5feff141b7e8a255e801bae430adfd349ec068",
+    "7984eb1bc5e0ec16cf5a25bd09d57511e11e91fbdbae34cd2aa600912c9d440e",
+    "99c863418894a2278a873dc3d157cfdcd003e6ff3789e4b67706fa6be51cf588",
+    "6e0e09d2665841538de2a81d78e6cfaebcc0a1f6b95b2da3a580c1e2fb9adc4e",
+    "5414406c4a7865eb5aaad21a47bc960e082dafc52302f6853bf7e2af40d57ff3",
+    "809fecbbed2df8b52445b5d99a872aa9e4c1336f8dc9b3a15e70042eac6ad5eb",
+    "0b3d02feaa7f94a87b58149ca9565b480e187f02fecf31950b1a556483313021",
+    "bffb234441de6078769a7af1301d51b3f58166259c6b8e99df11d64382f091ee",
+    "f9c6d725dfd59150fa64ec130a9617021802ed36b542fd7de84d3221c8f5fbe2",
+    "511aac478fa4328fc96b922671363497d75b21294e93e22007a8db724a79d6e9",
+    "0bd3c81d6394b2a0eebdd83bc4f8e7653ee14a7a9c7e3db37281723cdac21c01",
+    "73fbf22f5a247d3065d9b38b28365e934cf3ddf72c5fec595355fbc65a021ed7"
   ],
   "title_hashes": [
-    "15120405d9aacaeb73a58671cc1e53760d5092a37516613dcb8beb5221b29d2e",
-    "d53b5e83b1221e7616bb2f44bb9662ccabbac24e383fedbe8357bd842d3d0be9",
-    "3186291235c3fb9b1c7c24ad8b3fe75969a05ad6c6fc7a906c2e498df89ef8c5",
-    "af9837e8e955810d51a44045ec7eb78ca0825e5e6831c30775d6af25f78545df",
-    "55ea057790ce9cc92a2371f2240d2f4ed97573fab36db7dbcd6f79aa723792d4",
-    "1061b63766b15e1624cd58a2fa14275d0c8896777d39e97dd6f73d47603e3f05",
-    "633eb8d2473629dea150db774b4c680a0430bb29daa5849e717238336d686633",
-    "7d7fd81d0b5ded2f2632d70e9eb2f92d129b31f59f577d1d24d0fe012f9c1806",
-    "9ef8da642df11d750b3ca9fdec0e0a21b54b7b6e27547e0b76b6e7470949ba9a",
-    "9498b07464b6c9f5a1bcd6627a9cb7089dbf0ab7a3ae6411ddbb6aa3715affc0",
-    "77b305bc6916b66134c31b9368ace412cb8f84e811e9147e3a3df075317c43cb",
-    "847f16ae2dad98d2aaaf3ece851cc9fc50354a290f58cde70c4291a3c5e6f75e",
-    "7920a1f10939d2c4b3cecf596ad837ef26769fc2714bc588973cb5b166c786e8",
-    "84bf355ad60a354715906530bb5b3039e0290f3e7d82f3f823a2f3129224719d",
-    "2dd45c958c9a6ee525b573e38cdec5c60f3bf4007a7947c8c9ffb613c8f66e80",
-    "126f33faceae4f089d284032c40834947414a0d8d2d57150ed735c00f1032970",
-    "fb6a59de7996f431214fae059463e890c63c1747bdb3edd2a26c8614d3b36e3b",
-    "78a38cee872f026eb0e02868e86fa11d69e39739686346a3794833ed129fc513",
-    "453041ab34d891c6c5d56233a05538d8c22b234effb6646778e97ec9619b8cc6",
     "dc17767fecae29501c9707e111b76615b716fa169275639d067d30aa2cfaf597",
     "0360458ad324bb212fdf4046ed4e69b10b9af25bd8cd4516bd854d04d5534057",
     "01f3ac98840a1c4c3d040c2a1b8136da9a45c993ba147972c67d81674fa961f3",
@@ -8002,58 +7983,28 @@
     "4dbecfe0c58986c89e6958225f6fbacb68a77ead125bd40dfdc77b1fdb8b4bc2",
     "776dc7def995c01c00235c7c182bda72580bbbb743813b8f371bbc3480421c87",
     "03de25165b8cd2f36e8b62616da5300fe418915a6b406ff40cb76237543576de",
-    "42c34c105e9f10d56115aec1826343e9cf909d8a25f127256153361dfd90785b"
+    "42c34c105e9f10d56115aec1826343e9cf909d8a25f127256153361dfd90785b",
+    "1ffea8e94b4d2fd3cf62cfc0061451648301ba2f864d35fdc0bfc59fc9294605",
+    "e2f230840362d221fc42f1ca0265ef1513367d40842bd72dd4c1b9c3504225f5",
+    "477e1b859cc6cecdd05d491e462c0e66159b086f23004a005b6691daf0d07196",
+    "b10ed7a7501f88edc90fc96a6df09feedb66572b094d14f0461733ef0af954de",
+    "25756302cd029797c49f235f1bea310b69e439e32e4b810ec7779a8a15a46327",
+    "25c63346e01d4a6247a820654f5107db23e3fed4c39d057a3ac9e11e87476f2a",
+    "7805e446253b3a4fe3044bf4433d1ef32fe58d22b9932bb3b6473555438f72e6",
+    "f3058c5ecbb3722d13f1aa17eca2f2cfa1854017c731df896860a6173ae52a95",
+    "a4979ac8beb659490513f2b4591889963b4d0afdece83f8237d5fac854351cb7",
+    "505ada605e3943f4f58370f4c91566013e8dbc7e38c475f7b3f192c7df63a914",
+    "5d3fea3b37a892c7060d661b10825786e360cc17ed0a01255905e7135e01f8fa",
+    "c4e41e1eb3a6b93803f233eb2a2323186c57c85970e9125b9dc58696e4ac1c94",
+    "2ded5d04799a67666a87e21267d6d6e0210e6521b0458c7a761881ec1e988ee1",
+    "7b12a6167226b4d36684d695124e0d99684ff9639523978ebbddc4cb93bf68f6",
+    "fbb0304036c8d55bde49e183d67c9cf8ad0c9715af99e76671e24b48bb189a5f",
+    "48596ef9cf1d3ac1ff0e9723bb9455a79c5782dedfe636a7e375da5d34ec5341",
+    "9c85dccae1fb17e748aad691e5a6ab130eb8c43dd977205f4e4b935864347d95",
+    "5b88caceb050a9b3a177f3a25ef582e99a1f4b4408b14061796498e90cf652ab",
+    "6c4165bbd59b11a74dfacf28601b73c3e50afae091d99c9827d5beec3af3c53d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "젤렌스키, '러 공격 따른 핵심 기반시설 피해 상황' 언론 공개 금지",
-      "title_ko": "젤렌스키, '러 공격 따른 핵심 기반시설 피해 상황' 언론 공개 금지",
-      "url": "https://www.news1.kr/world/europe/6371144",
-      "ts": 1796048129
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Vertical Data subsidiary sells 95% stake in Hamre Industrial Park data center project",
-      "title_ko": "Vertical Data 자회사, Hamre 산업단지 데이터센터 프로젝트 지분 95% 매각",
-      "url": "https://seekingalpha.com/news/4677333-vertical-data-subsidiary-sells-95-stake-in-hamre-industrial-park-data-center-project?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796048160
-    },
-    {
-      "source": "The Verge",
-      "title_en": "The iPod Nano from 2012 can now run iOS, if you’ve got a lot of patience.",
-      "title_ko": "인내심이 많다면 2012년 출시된 iPod Nano는 이제 iOS를 실행할 수 있어",
-      "url": "https://www.theverge.com/tech/1046391/apple-iosonipodnano-iphone-ios-ipod-nano",
-      "ts": 1796048294
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple announces Siri AI upgrade to integrate news from many publishers",
-      "title_ko": "Apple, 많은 출판사의 뉴스를 통합하기 위한 Siri AI 업그레이드 발표",
-      "url": "https://9to5mac.com/2026/11/30/apple-announces-siri-ai-upgrade-to-integrate-news-from-many-publishers/",
-      "ts": 1796048300
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "宇树科技拓展机器人应用场景，联合昆仑制造、奕境汽车取得新进展",
-      "title_ko": "유니트리(Unitree), 쿤룬제조·이징자동차와 로봇 적용 분야 확대 협력 성과",
-      "url": "https://wallstreetcn.com/livenews/3208034",
-      "ts": 1796048304
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Treasury Yields Rise Ahead of Labor Data",
-      "title_ko": "미 국채 금리이 노동 데이터보다 앞서 상승",
-      "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
-      "ts": 1796048333
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "ING: Dollar Expected to Stay Firm as Fed Hike Pricing Remains Intact - FJElite",
-      "title_ko": "ING: 연준의 인상 가격이 그대로 유지됨에 따라 달러는 확고하게 유지될 것으로 예상됨 - FJElite",
-      "url": "https://www.financialjuice.com/News/9872898/ING-Dollar-Expected-to-Stay-Firm-as-Fed-Hike-Pricing-Remains-Intact---FJElite.aspx?xy=rss",
-      "ts": 1796048394
-    },
     {
       "source": "WSJ",
       "title_en": "U.S. Natural Gas Futures Extend Losses on Weather Outlook",
@@ -15004,6 +14955,55 @@
       "title_ko": "하나증권 \"내년 기업이익 전망치 20% 깎아도 코스피 상단 8500\"",
       "url": "https://www.hankyung.com/article/2026120115616",
       "ts": 1796097561
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ASX 200 CLIMBS 1% TO 9,018 POINTS, REACHING MID-NOVEMBER HIGH",
+      "title_ko": "ASX 200은 1% 상승해 9,018포인트를 기록하며 11월 중순 최고치를 기록",
+      "url": "https://t.me/marketfeed/1087875",
+      "ts": 1796097778
+    },
+    {
+      "source": "Reuters",
+      "title_en": "AMAZON'S AWS UNVEILS NEW SOFTWARE BUGFINDER AT ANNUAL CONFERENCE",
+      "title_ko": "Amazon의 AWS, 연례 컨퍼런스에서 새로운 소프트웨어 버그 파인더 공개",
+      "url": "https://t.me/marketfeed/1087876",
+      "ts": 1796097780
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Semtek eyes advanced packaging cleaning boom ahead of December 1 ESB debut",
+      "title_ko": "Semtek, 12월 1일 ESB 데뷔를 앞두고 첨단 포장 청소 붐을 노린다",
+      "url": "https://www.digitimes.com/news/a20261130PD232/packaging-revenue-capacity-demand-2026.html",
+      "ts": 1796097845
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Tesla eyes EMAG acquisition to scale humanoid robot production",
+      "title_ko": "Tesla, 휴머노이드 로봇 생산 규모 확대를 위해 EMAG 인수 고려",
+      "url": "https://www.digitimes.com/news/a20261201PD206/tesla-acquisition-humanoid-robot-manufacturing.html",
+      "ts": 1796097848
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Bigger chips, bigger bets: Ibiden's JPY2 trillion ambition raises the stakes in Asia's AI substrate race",
+      "title_ko": "더 큰 칩, 더 큰 베팅: Ibiden의 2조엔 야망으로 아시아 AI 기판 경쟁의 지분이 높아집니다",
+      "url": "https://www.digitimes.com/news/a20261130VL212/substrate-manufacturing-ibiden-asia-chips.html?chid=10",
+      "ts": 1796097852
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Acer Medical partners with Singapore institutions to assess AI osteoporosis screening",
+      "title_ko": "Acer Medical, 싱가포르 기관과 협력하여 AI 골다공증 검사 평가",
+      "url": "https://www.digitimes.com/news/a20261130PD235/acer-medical-medical-healthcare-performance-data.html?chid=10",
+      "ts": 1796097856
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "White House Asks Republicans to ‘Go, Go, Go’ in Lame-Duck Sprint",
+      "title_ko": "백악관, 공화당에 레임덕 스프린트(Lame-Duck Sprint)에서 '가, 가, 가' 요청",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/white-house-asks-republicans-to-go-go-go-in-lame-duck-sprint",
+      "ts": 1796097858
     }
   ]
 }
