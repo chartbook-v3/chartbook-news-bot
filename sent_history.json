@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796240201,
+  "updated_at": 1796240357,
   "id_hashes": [
-    "feb782a61fcc01d1b98808b13c5bd199c1c7a033439250b66de6c02e7299e636",
-    "f5adeb37a7710da24096e5fb7f2dbcb7cd3105e65d246867c48d2030b1ec57b6",
-    "4c9d76a25e2602b7b7bec67c1e7cf913ffc2ecd504614140072116e2be48d020",
-    "33569e710fc2d2b86709c8df14c25daa1647fe01024a625f5ac4c93616af2f8b",
-    "e8edac5506013c3f643542a0388127eae8a2e2517e695f450c896b16484641e3",
     "8b5d7bb13d26cf9690c4ba854831babff79b8376a06b97db0cfc8cb659cbb521",
     "fbd263852405b6ce430dcb8c2a37e7752a526e769559b74ede12b7a2c94030e1",
     "aa6273d6dc1b53ae704d5c444e76e95f6ee75802ad947602902d0335501c89a8",
@@ -4000,14 +3995,14 @@
     "4e752e53602ed547dd490fe3d5e380fa61307d9b0879a14a519327f948503d1e",
     "5aed7f6e1b95427a7661b3cef40322e5d5166120c405b0a0c12a88f8b0f6bebb",
     "48f8c8ca9ed6f5bcc8e51500b84ee1144b74d57225ea9c52c2a8a8cf91559132",
-    "18c1cae5b28a5e182252ff47114c92b04dd7c5bad8d7dafcd1e83344184f7167"
+    "18c1cae5b28a5e182252ff47114c92b04dd7c5bad8d7dafcd1e83344184f7167",
+    "01ba761c85f6510639914da242416843c4b69e2eb6134a8f30c18ddcd3b816fb",
+    "b3b134fb736c20753add12034b4fadffc435310f5e182cbaf3fdad927a0e612a",
+    "0c00932b768496939d5353691dca90edaea2ef2f9c2661341703b2873465736c",
+    "6cf7200c155d8c35f8b65680e445199b03b6d39bccf8b25608e17544c2dc236c",
+    "ed6465ec461e70248b182c6ac20667f611875ac477572c0c0935eed6396caabf"
   ],
   "title_hashes": [
-    "142f7c28159b848c6c47b65be66db7d85019d54526a769c3e081bd659031f4e1",
-    "243c0dd02cad0e10c614644f6140c1dd139df257787a6c4e53f99dfa4231f4ed",
-    "cb9c93cb0a48dade75e03dcfdd837e2920c48e8180a8df30aacfa574a855fc5a",
-    "e32a3cba9b3f4cd60d3e90270c59690d345753c870c307c7964c7ba6dddfa8a8",
-    "cfa965f6dc0618450c58e020cd7d344928b602664318ffe7aa2ba88293fd2988",
     "6a330c77cb452abae9603adb9af09d43a3431484cbbe5689ff76f7abb593b56a",
     "1489484d26fcb591758612234076663a9792e9f5a5f903a9d101c8d3a029f938",
     "f5054c2e1e632f99b28af64f7c6328ed629557a6af034520833c012ebede712a",
@@ -8002,23 +7997,14 @@
     "486cdc541d90d400aafc6618d7514880b64271dab5a8ea49e12e3f99844735c5",
     "f30845b536bb7862aa73a4bb4d2539f61b76e170e42d5248ee5c91a54c0234bb",
     "9fdfe5dde37c80bc6a53188ebd527448d05a0f14f33c43bd2e6ebed3724a9fdd",
-    "4171c737ea4705943050269e7c5265bf7aaac157ff257f6acd55797ab200a839"
+    "4171c737ea4705943050269e7c5265bf7aaac157ff257f6acd55797ab200a839",
+    "ab9fb507221e7750569dbe9282c9f9d293f7ae9e0ce6f843dd27f3d577b33d47",
+    "13c02aa57cc0c624c2b57b0d2cedeca2843bddb089d5b8f2e7bb0399311ea9b2",
+    "9dc09cbd904d53ae452f480d975562f06f6650764a1a948fc7e5039cec120f0d",
+    "e3e527c9c69f69e3296569313bae3b648e12a084675f24cc0a13d0122ebceda5",
+    "c3a8dc4809cea6d42b350b550d55c81c4daa3bb21896a5771c7ed9505e5002da"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Imran Aijazuddin",
-      "title_ko": "임란 아이자주딘",
-      "url": "https://www.theinformation.com/u/imranaijazuddin86v4wp",
-      "ts": 1796191578
-    },
-    {
-      "source": "The Information",
-      "title_en": "Madeleine Fitzgerald",
-      "title_ko": "마들렌 피츠제럴드",
-      "url": "https://www.theinformation.com/u/madeleinefitzgerald7jr93r",
-      "ts": 1796191580
-    },
     {
       "source": "The Information",
       "title_en": "Michael J Carr Jr",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프, 의회에 1조 5천억 달러 규모의 군사적 요청을 삭감하지 말라고 촉구, 중국 지출 언급 - TSL",
       "url": "https://t.me/marketfeed/1089233",
       "ts": 1796240200
+    },
+    {
+      "source": "EE Times",
+      "title_en": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
+      "title_ko": "비밀 소스: Amazon이 Decart에 75억 달러를 지불하는 이유",
+      "url": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
+      "ts": 1796240235
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Oracle Fails to Get Suit Alleging It Misled Bondholders Tossed",
+      "title_ko": "오라클, 채권 보유자가 오해를 받았다고 주장하는 소송을 제기하지 못함",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/oracle-fails-to-get-suit-alleging-it-misled-bondholders-tossed",
+      "ts": 1796240356
     }
   ]
 }
