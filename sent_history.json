@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796229641,
+  "updated_at": 1796229793,
   "id_hashes": [
-    "2a3ad914ca1997b41304fe8ea8d01121f54c35d48d7fe5ae036b0aa6a8f1981a",
-    "1e749ecd645f640b01d275a0b8aa4411e5d81025e1da28a56e8ef9251d8a62aa",
-    "ace7ced4e3c7afe46d2a16c1c0e35a00c0106e8ec46940e1e7668e6898d11b9f",
-    "3ae06857a0dd04e666dbf6d2ff96776f35413771bbe5ae3494e44e0eb85cec58",
-    "4b32ade76ab2b4927093a7e8f11e2378c6e7fb4e3bbf450c11a431bfc5fb5e77",
     "fea8f4216838e3f920b42cf1a11dc82c444d705dbd63301968ffa50dd7ba3156",
     "dce37a8a1db8400501de00c78d5dacf8f192098404733b38a63a0fba5ebadfa8",
     "6a14c49250895b3c87460856f54bf9b08033056815599040e665a4dcb4355ccc",
@@ -4000,14 +3995,14 @@
     "5574d223dbf8646b5bd9b4d2b8dfbe287cb787326eacf9ccb28fe4c7a02b6dc2",
     "82ac166f94cd5e1868a4c11a8125d1fd981f61b9d2d8e6b460854e41ff184bb5",
     "eff33e31d47ec2d51b668302f1728accd7945aea53a5bae77553b78f1ce475cf",
-    "48860f9e0cf59785b4fdd1c5219ac7e693ce5314b80b15b80f7eba567d3580b0"
+    "48860f9e0cf59785b4fdd1c5219ac7e693ce5314b80b15b80f7eba567d3580b0",
+    "6dd2ff61e9b0341ffb19a59a2a1ffe4eb6304b7a4bcff9516008f062ab8314a9",
+    "6ac68c81e3db2ae9a68abc290ef067fe8ce81d94cb63c7124c02828286a48b3a",
+    "90996aa76797d1420251d13d58d96d358c45c5d387fde90b61eec9201a63b4eb",
+    "38eada7991700a2135b9c23d24c63450d9f298fe31378986c1c464c395823e28",
+    "04cd9ae6697a3b48cd8737d53b7cb8714cc162ca3a5129bac1c748a7491b28d3"
   ],
   "title_hashes": [
-    "cadb61dde08cd1c7d957efaeff94d8fb274e7d3b104d4b57b4b609c8b240b94e",
-    "d2f3c143e2cd675be0f387acd568a66dc903d47220be12910473a1dd5627da3c",
-    "62247fe1b8c3c8fe8bee233bfd99090934e29329ac7b3418cd4c075b8b1200e7",
-    "a436e96105cf3aa6693c5584129b7ee2aead2c01aba8dcec89d8bc4262112190",
-    "e674693c77ae563f41c90f3cad849a028995b5d8d9a4118832d5695c0e753848",
     "c03f08ab3d90b788a754039d5c87cd6eb9b259511d4867317662fe3b13f73839",
     "d6755a787b98aca9affcafb56d0199ed70bbdacfe8e69e7e7f245008ccc2f1ce",
     "c5d1520b136e11386974f3490c42b53bda9aa12b7c5e58217be67377f4387e90",
@@ -8002,16 +7997,14 @@
     "bc0b026b3cf36734f7b061edf87c28a306a8aad131bf0aeb712f0c1539678b60",
     "b21616f8d9ed659d55c90be58e586767d4cc2ef360c8e15944b14bd0db71d360",
     "6c34de78886adb1f8b366805c8c3b4edd101c9f775c9c853e6c0d49de8aeb20e",
-    "de9e4fda195d8f62c846522c150e4c07205b4b6a664fec053ca61e7bc61821f4"
+    "de9e4fda195d8f62c846522c150e4c07205b4b6a664fec053ca61e7bc61821f4",
+    "d45322521c7f0ea41ef44c1f6fdf67a229cdf92e15519a56d85b5f50f9df8518",
+    "1f7ad10b3a61d769bbba6c8da3b0b095c0adb91deae1da0a64d1f55a3ca3c978",
+    "53b3e5aa00410fd6cd466472ea9c428ed3899b5c89de367d1478b8e856b0a537",
+    "57d10d10cf8fe17105ccea6cc4107f8a53870b51fdedb0da60ac070af20bde58",
+    "cec7400365570b4648481c9d9c0b0b1ceb53f6f2bcac924736baf9224f0f0b74"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet",
-      "title_ko": "TSMC, Wistron 및 Foxconn이 Nvidia의 5000억 달러 'Made in America' 투자를 결정짓는 방법",
-      "url": "https://www.digitimes.com/news/a20261202VL205/nvidia-foxconn-wistron-manufacturing-gtc.html",
-      "ts": 1796180823
-    },
     {
       "source": "DigiTimes",
       "title_en": "Tech Forum 2027: Huawei ships more homegrown server CPUs overseas",
@@ -15004,6 +14997,13 @@
       "title_ko": "최근 출시: POLYMARKET은 AI 거인이 공개되기 전에 사용자가 롱 또는 숏 거래를 할 수 있도록 데이터브릭에 대한 사전 IPO 거래를 시작",
       "url": "https://t.me/marketfeed/1089164",
       "ts": 1796229640
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
+      "title_ko": "러시아 공습에 키이우 최소 8명 사망·27명 부상…독일대사관도 피해",
+      "url": "https://www.news1.kr/world/europe/6374143",
+      "ts": 1796229792
     }
   ]
 }
