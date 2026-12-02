@@ -1,29 +1,6 @@
 {
-  "updated_at": 1796214658,
+  "updated_at": 1796214820,
   "id_hashes": [
-    "a021ba24c45ffe640c534fb8cfe50a27547d9e683ed81a15f414867dae01c4a5",
-    "8e8ec80f2895f5213bc565f812a263f457ca41333cdf440d2784b345280bf31a",
-    "69b957e4bd3360daa8140da6cd63e9730106a5095f428ba8bc160ad66c9f3286",
-    "025c6b1e2b6e6221523798cac9bd607e4bd8a7b163d05f228b07ac162413d071",
-    "04cede00b43dabec86f162256c35ff0856b5f7b58f6d74cef5f362831328cd09",
-    "f51741658750228a2985073a6511214bed95520ae1db65b68fc7a8df6b88c49b",
-    "fb96697d995f8a9456b601fcf79babcf36a25de2ec42ac257f1f1fa21abccced",
-    "ea74f621260f25f6cef7acb71baeb9fc2e5970754fbab2588c368ef50bd6cb9c",
-    "8858e49fab3e7c38efd38153686f75dd66ad255f6eb0f40fcf301bda69ca4cb1",
-    "779c8002f9f7db7079d57e1a86cf8f1fa576e267ae4b08feeeb648b41dfc4e88",
-    "41d8042fe35852f7b4fbd1fd90429c8f06967089ef05289936cdff642bd9b201",
-    "432b1a04ff29eef2add7d63e3341053ed65e9c39a63dc671b9673fe4bc971cbb",
-    "d4aab337939c4be22262d8eeaf78c7e30216981b397701dd50c1489e8849b029",
-    "17b348b888cd3be07aa20e9f91f327e878b3e663f6d44c108d94e708eee20677",
-    "3f26d5dbfff82f0b6665eaf7f4056629e4c54c7828d3580e029e2972de25c35e",
-    "c3cb1317aab0ceee7096d7e5ff5e5d37ed93640b4d89978ffcd781c83850d01a",
-    "c2515d589f9c62e86a6558ecf05da5eeb0f80d85f3a44f2f7aee5c080f94bfc2",
-    "2c11f693008333a9c5ace37aba5c0074347c71376a53494679d9e50e967838fc",
-    "d18eedbede25da1ebd5e46f59becad549f51380036bbcf57c691861a80882602",
-    "04ff94ca75e275f67fcb646908712d5c6e52edd5b98336caf17be924d7d65f40",
-    "81d407374929b9495aa47c60dbac44f583e9ecd247c34e8b0ec26d8d448cf4c0",
-    "f61daa0bf0b7cc608d41a0158b242de5960bb01b6cdfba848a654a2a27a9970d",
-    "a5f063034e8f2b79e39154d4711f0da269ad452323cfd03bb93c699366b2af51",
     "bec317316182394bdb3e2122ac6b6e1b433252f7c743f95acd14573aab45c939",
     "a8fc859c5291a67f26a3dda831cb1312acca2d3964471d74a5997eb0c95329bd",
     "860b3870def446fb493cb7d30f22b8332e8a59d6273cbd67cfb7d6369d72b514",
@@ -4000,30 +3977,32 @@
     "de32d061aba2d4a2db9e63b212599a131194f644b7adb5324cba841adf04d640",
     "8f9480a3002d88f7ac719911c64b0d8a0785a4b8d789a1e3b33c97c3cb7bb7f8",
     "b0762ace366f936487032065035abdc10e600b08a5119d042a17e6b93185c4b8",
-    "06e88db41e8c5ff39d356c66cc564ef00cbaeb6855f7c3ceaf2c9c372089ae06"
+    "06e88db41e8c5ff39d356c66cc564ef00cbaeb6855f7c3ceaf2c9c372089ae06",
+    "6d8d854892bb897db9ac8e15b25ed34459e4f39a9136f15dd2aece8bc5b3db70",
+    "d32c7ad47455dfd7b7a7d4784cc82a0a1ca6b4eab6e04e9baeeaecbb00ca9f2e",
+    "ea661af5133604d9b90650190f12bb8793dfb65803aca2c069a8a8220b0bc7de",
+    "383e4ffb99b7d77ba2f599e641cc62d0994c3871a9fa0f0788776ea2c8dbaa28",
+    "1c0da73360859fe39eb6a161e18f211b03627c2a339be89dd001d50421330af4",
+    "1fb645df9fe8dd941afbdccde736e4d53c46e2fcc8895a5ebd4de4b95883e5e9",
+    "7752e95a3e6faf7bb94b1dcd69ad15b17cbd6641796e86167e407665ea9a8865",
+    "2ebd32f69cf899248b8468bf43586b10e0fd397ebed5956611043f91b8a57c07",
+    "d212ad6485cb323affd72de733f222df18b900a8e70e742e9f386929256902b9",
+    "6a53fd2b3cc0f9e1969d22f9b7bc2ab67b0ae43e27d03249e64ba30a33d5e213",
+    "bd6fcd32941f455c4e12bd59e28b370ea59b9cd1e296d92e34762257a8ee5fc6",
+    "cd3ecdbcf8e49a7fd216f591fff4b4dce20310bb8b4b4777a774fcfce32bd93f",
+    "b75387b6062171ee06ac70267218a6539d313caa0b3d669e7ebb73d079801936",
+    "f9f7e93b90a3e181bd03cca5343a9c6ccbf5cfc804f5cd9205cf2ca7da6fe495",
+    "4b61556e484364b06ee6225fab1f9dad633fc846c6b77f070a0b43f7052da28a",
+    "4df3a0645a0af85383247f56dff17793c27564b3f4671ab1c4ac431976c8faec",
+    "b587f3e31250a23da3bb50b860218dbd5996a39f868ffebd5278516fe7727c8d",
+    "ef85c53f61636e8c403c6f898847aa37d8001c7b6dcaf949753a2a4176726441",
+    "cffed40318fffd8a9cd97d96c8a3ebf7339653395063def142669e3c09108a9b",
+    "4b2ddc584eca1cb89b964848b4517a173c7d2e6e4312246f96309de55035e35f",
+    "8e6775c4aa34478d5ba4a0d1d0fc55ae8e2f1b0393231038246db6c6ce79c936",
+    "9fc4c36894d5341d25ecd66101fc0ce232b02889f0e13c44ecdc81fa17ef07b5",
+    "e6f7ed95d6cfbb5b0de305baf3ed77b87fe40c35482b1af9ce53649b49c21e73"
   ],
   "title_hashes": [
-    "b571e6875489e3b91352b2fbb72d86a5fb17961893ebcb5fb683f8e4b911bb8b",
-    "df620fcbe118bf0019d48da6f935255c948743ca94acb4d0d414838d71137715",
-    "fa8eb2c82266f06befa5856c75a4d9bc6e4c833ccda1c994099054ec01780d95",
-    "38d63225e3e7694cce7b489feb90afb5dbbb29418f7fb055eb83dc52badb5744",
-    "5c0213b444dfd199e243f1913f921f1cb95e9c0dac8bcf262f976eb8b12b692c",
-    "fb91ee5db7bab919a1bf91748cc4d90d4bd2f4fe837e26b1e2174745c2676813",
-    "db88886af961d536e863d8888108fda195e0ef9b88a381da675b7b7c462282fc",
-    "542dc971db103cd72f6fc49519a3cc9c67bb0e3e3a67dca3a2ad2eed52392a22",
-    "1aaa7e6edf464abeeb574e099373af01990f86bf4838f5414d5940305c8f5fea",
-    "fdf1ef28b469cdec4608fd3dfa3fd6ace39e696df101139acb7b2a82e47b066c",
-    "cdc5739bac67b1ba447d65bb347ae342eab9c61c2ef5ba6d95f0bee0531d3f57",
-    "905f6ad5d23e5336dfc04645af3037f4624bba79386f2f7c4e6e5189a9a0ce4c",
-    "c519ad0775ad71f4d4c7762391d8cbb48e933b654fb9ae7e3fa499ed82d5c112",
-    "dd980382f1e6576058abe4d4a36e95a00818fcc9494c28de37dfbdc47fa7c268",
-    "a5ff920d8e555b83e746c99dfe988a863ef5218492cd153620363ccab83ed991",
-    "f0b23878b4da1cf1c62fc7c55d7b611116bd53219777d67c4c92fa6701877349",
-    "a1999107516222bef8442139b5d2c227a8d4f659391d0804d444f630a8f936c2",
-    "aa4db63f690232bd7e94bfcd914b994663e00fe4070b8ef0226e00eb7f273f7e",
-    "00f04fd90390d76503a9126075cefb8713b325f05daca8b7c28f6b7a27b12930",
-    "3087cb1659417b2f29f247555579d8be6893b10e8c30accbd6b880408988a292",
-    "a78c935b26f8cf4b40da5ba6f74c4ce0aaced63ff21d30dcfa2bd384872ed665",
     "6c3f3f929306cc38886d944f1a6d69687348e48545970938667102425756447c",
     "8563a237e76481a9b4b8102b006df49e5312b6f1d027bdf9f5972d9a1d7e9780",
     "05a575859785010566491aa79c3003e64bc354eaeb8d3fe8c91886a9ea1dde3d",
@@ -8002,65 +7981,30 @@
     "4b0bb2306f25b709cbc965d05c70ec3564b32a475b5565689799592c13f1496d",
     "45a577f9d46d444437f2cef1c96546498d8f73cf460cde560b8e5a0031b9363b",
     "68b43bbbfff57f86e52fcf5294e3c28a1cc8184864d2b3f2a7876e3bc734444c",
-    "fc6f5bd87d57cd77f7ca5c95dd5c241465fcc42ca244ae4fb4226061a2e18065"
+    "fc6f5bd87d57cd77f7ca5c95dd5c241465fcc42ca244ae4fb4226061a2e18065",
+    "2733ad98af820bbf0c775baab40c164976880c4a7dbc855135d25d94058dca91",
+    "214afa55d7ad237873c3ee7a86ef8262a1ed45a4a8b320760c6367fb1bb9faae",
+    "b5befa8790c506c61725635461955c4f0d7b733528a53e74848edc7b6050dbbd",
+    "edcbff1435a8c0f13d259e5c202ca25789c916dbf07ba2a6ce9c0cf6552c91d9",
+    "69f4aef0a90a408294477b9a3547887d57e6d73a6686eb4a6d6c1f8a5888edbb",
+    "a7538427ba77734c8b6ad1a297b33b5ac3d201ad9963fc9d3689314ab7483674",
+    "1f69c8ceaa86a64de0c993c2ef358f9225e652b66031706ace1bc92b3839bfd5",
+    "4ad6e51b4d93eeba6f1ddc4e4314c4077a1ee4249e3349d96b97e5264e06909a",
+    "893efaa0c178aede4927da9b5d8ac30a484fdbd845b48d7b52bd0962a015d0b3",
+    "7d66049ce316f083e8675185539563df800157ae18fa20ecf816257e77e39fdf",
+    "c14aab2e8a6b442ec981a0f10335368a8279fe63ea09776c180b048c2a60c11a",
+    "552d12914fd071bbecb76a2cccf1878af0bf3663879d7e000325bacd172879c1",
+    "394e116741edead92117a49aeec9205c1fb3fdda46f7a41d49a2bfd6ad613129",
+    "3c7a321c04cdaca22a91ae05ab49c38ffbea7b18cc95cc2300e22789cf57ef1c",
+    "bad883f1915ac4ebf79f3a4eceafea29a4de6a8f491a187cc5621b663844dcdc",
+    "34130ce79b3fd1357a4a24e799ccc8b0875d93f26b6ce2f06975fe6f3564e44c",
+    "be242093608d134d342485bbf60d96e70e1de97fb12feebdfd77527ddb755fc8",
+    "315e933cf6f657419b01ff687ff0338fb45536a7291bf26db6e0d18ec6d67af0",
+    "a9381eeefb93ba3b8f87517903faf4d291d16f3c57c2132b3594978a4488a93e",
+    "37d36b0727098428b200a04c3843cd1043a0923f049ac5c2ff16e190933d5afc",
+    "4d06f108cecc096b0b93a6a58dc06b0fdbffe8cb972ab1bf5959fcf5016ccd64"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "세븐일레븐, 14찬 도시락·왕김밥 출시…고물가 속 간편식 강화",
-      "title_ko": "세븐일레븐, 14찬 도시락·왕김밥 출시…고물가 속 간편식 강화",
-      "url": "https://www.news1.kr/industry/distribution/6372710",
-      "ts": 1796167735
-    },
-    {
-      "source": "TechCrunch",
-      "title_en": "You can now use Claude by talking to your Apple Watch",
-      "title_ko": "이제 Apple Watch와 대화하여 Claude를 사용할 수 있어",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "ts": 1796167738
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "테슬라보다 먼저 ‘흡입 팬 전기차’ 생산…英 맥머트리 5대 조립",
-      "title_ko": "테슬라보다 먼저 ‘흡입 팬 전기차’ 생산…英 맥머트리 5대 조립",
-      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612020818117119a1f309431_1",
-      "ts": 1796167870
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "도요타, 2027년 미국산 배터리 첫 탑재…전기차 현지 생산 확대",
-      "title_ko": "도요타, 2027년 미국산 배터리 첫 탑재…전기차 현지 생산 확대",
-      "url": "https://www.news1.kr/world/northeast-asia/6372699",
-      "ts": 1796167872
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "장동혁 \"대한민국 세계에 로봇 파는 나라로…불필요 규제 개혁\"",
-      "title_ko": "장동혁 \"대한민국 세계에 로봇 파는 나라로…불필요 규제 개혁\"",
-      "url": "https://www.news1.kr/politics/assembly/6372731",
-      "ts": 1796167874
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "테슬라 주가 5개월 만에 최고…스페이스X 합병 기대에 이틀째 상승",
-      "title_ko": "테슬라 주가 5개월 만에 최고…스페이스X 합병 기대에 이틀째 상승",
-      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120208232361159a1f309431_1",
-      "ts": 1796167878
-    },
-    {
-      "source": "전자신문",
-      "title_en": "[단독] 여신협회, 카드사와 'AI 에이전트 피클' 대책 논의한다",
-      "title_ko": "[단독] 여신협회, 카드사와 'AI 에이전트 피클' 대책 논의한다",
-      "url": "https://www.etnews.com/20261202000009",
-      "ts": 1796168037
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "전기차·핵심부품 생산세액공제…배터리 리스제 도입",
-      "title_ko": "전기차·핵심부품 생산세액공제…배터리 리스제 도입",
-      "url": "https://www.yna.co.kr/view/AKR20261201187000002",
-      "ts": 1796168043
-    },
     {
       "source": "연합뉴스",
       "title_en": "배터리 구독에 세액공제까지…국산 전기차 가격 부담 줄어드나",
@@ -15004,6 +14948,62 @@
       "title_ko": "Apple, 5억 2백만 달러의 특허 수수료를 뒤집은 영국 최고 법원 소송에서 승리",
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/apple-wins-uk-top-court-case-overturning-502-million-patent-fee",
       "ts": 1796214538
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Stocks making the biggest moves premarket: Marvell Technology, Okta, Asana, Astera Labs & more",
+      "title_ko": "시판 전 가장 큰 움직임을 보이는 주식: Marvell Technology, Okta, Asana, Astera Labs 등",
+      "url": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796214749
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Where are the brides? Signet falls sharply after issuing soft guidance",
+      "title_ko": "시그넷 주얼러스, 실적 가이던스 하향에 주가 급락",
+      "url": "https://seekingalpha.com/news/4678588-where-are-the-brides-signet-falls-sharply-after-issuing-soft-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796214753
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Ozona CCS Announces Acquisition of Trinity CO₂ Pipeline System, Establishing Strategic Permian Carbon Infrastructure Platform",
+      "title_ko": "Ozona CCS, Trinity CO2 파이프라인 시스템 인수를 발표하여 전략적 페름기 탄소 인프라 플랫폼 구축",
+      "url": "https://www.streetinsider.com/Business+Wire/Ozona+CCS+Announces+Acquisition+of+Trinity+CO%E2%82%82+Pipeline+System%2C+Establishing+Strategic+Permian+Carbon+Infrastructure+Platform/27424743.html",
+      "ts": 1796214763
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Nvidia shares fall premarket as lawmakers accuse Huang of \"willful blindness\"",
+      "title_ko": "국회의원들이 Huang을 \"의도적인 맹목\"으로 비난함에 따라 Nvidia는 가을 프리마켓을 공유합니다",
+      "url": "https://www.streetinsider.com/General+News/Nvidia+shares+fall+premarket+as+lawmakers+accuse+Huang+of+%22willful+blindness%22/27424725.html",
+      "ts": 1796214771
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Goldman Raises $6.2 Billion for Fund Holding Anthropic, Revolut",
+      "title_ko": "골드만삭스, 앤스로픽·레볼루트 보유 펀드 62억 달러 모집 완료",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/goldman-raises-6-2-billion-for-fund-holding-anthropic-revolut",
+      "ts": 1796214808
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+      "title_ko": "Google을 사용하면 검색, 탐색, AI 모드에서 즐겨찾는 웹사이트를 더 쉽게 찾을 수 있어",
+      "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+      "ts": 1796214812
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Gene Munster Says Open AI Models Could Favor Nvidia Over Custom Chips as Agents Drive Vera Rubin Demand",
+      "title_ko": "진 먼스터 \"AI 에이전트 확산에 따른 수요 급증으로 오픈형 AI 모델, 커스텀 칩보다 엔비디아 선호할 것\"",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63783600/gene-munster-says-open-ai-models-could-favor-nvidia-over-custom-chips-as-agents-drive-vera-rubin-demand",
+      "ts": 1796214815
+    },
+    {
+      "source": "Barron's",
+      "title_en": "How a Single Line in an Anthropic Blog Post Sparked a 12% Rally—and a Software Downturn",
+      "title_ko": "앤스로픽 블로그 게시물 속 한 줄에 엔비디아 12% 급등 및 소프트웨어주 하락세 전환",
+      "url": "https://www.barrons.com/articles/anthropic-claude-in-house-software-stocks-c41a215a",
+      "ts": 1796214819
     }
   ]
 }
