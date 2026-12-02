@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796229476,
+  "updated_at": 1796229641,
   "id_hashes": [
-    "7f7023724a5318e29189db397d8bfd9498f29fb65dcead797ef44c9b47297f3f",
-    "59979d79893e0cb820eaa508dad1038e865592aa1f58270c4de7ac25364c9298",
-    "c05fed9aa7a181b60c6ecca8075a8878c421fe00f01dae681b1a2c5149ca7b6e",
-    "16dd380670ccb6c8bffec354366eb24fa9d82e4034c8f5c1b90a982c4e85bf53",
-    "9a3564af899e38db71189b36bbda5ef725fc71d521475481fb7229926588b01a",
-    "d9dec2a121276a4a41408e89dfcdd074c2b5ca54161b0085475d82ffef767b25",
-    "6881cfda07291d6c2ca93f8a8d1b507f91f782391ecdb12dee523459660ba994",
-    "260f75f212527b509fda1b556929a88d3e110b251e05910b95e37e9f7d75edd1",
-    "c435998525c4d07b6b3415241ca5cce8461aba29c5ba08735d805c46bd7104ce",
-    "273d805dceb285954dab5157ac46bc64ff0587153601ead1adfcbb1d040d4fd6",
-    "343982eb82abbdd2f1e5c237a0ac40e167d43cb2a4eaf58a0c0681775ff89bcf",
-    "7a39659e82ba0b44daebb0c6f25ba74cc6104eaec7a1e4c249909302f9b3ae7c",
-    "99d3642d7103b1d24035a9b165e76da35709f32c3805278e42c9a5372d698cf5",
-    "7285ffc7227c9bba6ef44beed55607c2bf2b42c86ed16f388da836bbb8708576",
-    "028e847f2a83f41500b672628b23bd3ab071943c7ad0b6cf754439674de80e7f",
-    "493df2fe248fec727425b4c3d427c48bc31994d2ae9dfc7cc9cccc5bc78ac55c",
-    "d53da4265c386da2e9aa2a59ab563bb23253e49124eff84b6416a6a8e9482fe4",
-    "b11524196730ecb25af63d8a8e51791fcf4795297f44d88714e1320efbddb22b",
-    "53323a1005e253edbd843ad684c6911ecb9dc23278d6753abd8b315594692087",
-    "327cdfa82a3fbbf5845c5f249b2dde308e4a406958c7262273f20dcafc4bc8fa",
-    "7ffe594a235b0b6e445290f5fb3051aa9d2b619c77f02ba697ff5314b5f70744",
     "2a3ad914ca1997b41304fe8ea8d01121f54c35d48d7fe5ae036b0aa6a8f1981a",
     "1e749ecd645f640b01d275a0b8aa4411e5d81025e1da28a56e8ef9251d8a62aa",
     "ace7ced4e3c7afe46d2a16c1c0e35a00c0106e8ec46940e1e7668e6898d11b9f",
@@ -4000,25 +3979,30 @@
     "195dd278021ac29e0fc922dbc52b1809bf4d64384f6d8ffef4e0deb7fe256340",
     "c050df6dcf17f1578de340ca9a0349d2179ceb4737004a916d4e87ea0d2ee3cf",
     "d30b019f290390e8af978eb49b7ed04b815633dd4e034d3c26baf8da38bc89f5",
-    "d4104e2b3557a05e1a9d21eab59819bd78bb872b3169427944b4cef484b174df"
+    "d4104e2b3557a05e1a9d21eab59819bd78bb872b3169427944b4cef484b174df",
+    "de7a08a9c2f83125f272984f18d09344c8ce1f751d8fda0d163cc5f0ef0aaad4",
+    "6e72eaf1b4c3989d858ad8995fe91446b431ae5af0da4faaf27f635c8c012888",
+    "6aa1a227ed99e30294b1e684fe63e7df26d57c593f38762a2f4a0692500a188c",
+    "6798cd6fe949c089ba6c60a51dec00bf64d2f4d4119db8586a71a11f82a44fae",
+    "ed9b49550184add4831da455a42baacdf15b06f6ced15818050e9a12f080befd",
+    "cfd22c61eb7317839c63b2b462b4fcb860ce1a794d3a04d306ac0ef7bc7c74ec",
+    "57c71355542548d775e017d67ba80eec70c18ae1577b2ac79aa0c2356cdee356",
+    "20e91451636e7e6aad05813c051aeb604b3d79ad8f3cbe243bc2087afc4a80ed",
+    "f11fd736358273b8a1578657d495a751e7ca198b503c3e307d28c96e737e1a18",
+    "f6bb228fdb6a860a93f7a1e9a9c0a3cc9a4f699a900fd96933c792267db0e123",
+    "d0beadb83d4bf626548e26203e1b545c69899bb71510f8466bee286abe5a0852",
+    "d3395ba5ca9333f8c84bf951d2f6071b8a312768ae9bc319a5d5a8db9e3413e0",
+    "316f83a8362278ece6c07d9969af58e9e03ceb2e7d0849c36c4bcb44403a89ce",
+    "6a9d902c0c95859f2327410b5e85761efe152bcfbcaac84d9590b0fc47b18a68",
+    "ef734fb2c28d6da85ad0a744ab6a31f37d64b744ecf58b1bb6ffbfda77949ab7",
+    "ad8093cb2319218fea990d9d77d5289c85ffc846f766610eda891ab82a64d4ad",
+    "f64f74c35c924e3965a1c7d0b96cc158aa27373429c3f0dbb7dbfe87716381c5",
+    "5574d223dbf8646b5bd9b4d2b8dfbe287cb787326eacf9ccb28fe4c7a02b6dc2",
+    "82ac166f94cd5e1868a4c11a8125d1fd981f61b9d2d8e6b460854e41ff184bb5",
+    "eff33e31d47ec2d51b668302f1728accd7945aea53a5bae77553b78f1ce475cf",
+    "48860f9e0cf59785b4fdd1c5219ac7e693ce5314b80b15b80f7eba567d3580b0"
   ],
   "title_hashes": [
-    "eb4f63ce16fde00d3e1f725e010930a9d16dd51652f91795816d768f2df9d251",
-    "78d6d512ef79f347debdb6a0a89ee3dd4ae4bb32a038372aa95824c520cae73b",
-    "0d55414a92a89bd8433f752774f0b9c772360c6ab880f8ffd3c461ad89014153",
-    "550f5a69f6546fdc8a675ac4b0c686b26a93c9e388401549118f2fa0350f9ed7",
-    "d79386cc871d959c609abeaf53fe6e798daf1bfa68548e63f54d4142c8430eb0",
-    "711273c0aea013801b3568812a36931b2dfd96087ea3f7e9e332ab229dc34804",
-    "5c41d82209c96025f9545e316ac5e1139302d4b2c7d4e0a31145adb768636c55",
-    "d32a0dffb59a1b5f6df471eb4a1ebbf4d95677539a481d00f3bd007055f44eb6",
-    "d18a809c5771f81d9e4b35b654a93cd9fa0dbdc9e97a6b54356b7a2ba3e3d5af",
-    "69d2ef3c44a1463780342012c4595c92e0cafd328b9450d55e36cb579f7bbc61",
-    "9df4cff9e095d4ca2997c475eed8b34e0b1d56fdc8a5caf77cf5a70379bd27a8",
-    "018e854a5fa5c0e152538022916a39cde0a668d3f8cbb19e88e00741708059d9",
-    "5a527d496b324a2de2399af5cf2b132852ace74946a263fff9a82a65e35cc5fb",
-    "8b774b65016428753e41ce5e8278b1d34fcd21e0e526d9f9134c4ad4665c7655",
-    "dc1f3cafcc7e70268cd956e63ab1824ac636dec774650ee4ff2bd9229855bfd2",
-    "d6d33de26a16433560401b9cc9d3587e74c0e9683bbd3594a795e377d22cef7e",
     "cadb61dde08cd1c7d957efaeff94d8fb274e7d3b104d4b57b4b609c8b240b94e",
     "d2f3c143e2cd675be0f387acd568a66dc903d47220be12910473a1dd5627da3c",
     "62247fe1b8c3c8fe8bee233bfd99090934e29329ac7b3418cd4c075b8b1200e7",
@@ -8002,44 +7986,25 @@
     "55145c5a529ed94983c86ebb0a1c2ee5c9300471dad83e7e367017a2a331b655",
     "e64d15aa07756ce121d395831a88774cd890b479c2bf9966b234f3684b4a1094",
     "79febac606128ab58a77d2b282d617d7d8c178c49c20e27833f81d7b65979896",
-    "5cbba836fbc7e3381ef4cefe6926a8df1dbf33b28cdb6cde09e5385570e34ab1"
+    "5cbba836fbc7e3381ef4cefe6926a8df1dbf33b28cdb6cde09e5385570e34ab1",
+    "7b2cfcd996645be0a0b8edf5d0cc78be156b952e51b7c2c6cdc1e90fef3584ef",
+    "c6c861bb44d08ba3752f9c663010429179a7a4140b552108a9420a6ae8dcf5f1",
+    "07d56e91c495f1dda6438b95482f7c486585fa2c8283fea4951e15466ca946f7",
+    "7989c044437d41bab9514dfe1be7c0c60043fcca78033a0f5480f7a47c1472d4",
+    "62524048de5f9c97604e3131feed9cfb9826303069be3b5141c52182e7825b47",
+    "0607be9e36c7ce44c9a231d6239bb87ddec9e2b72fe20e98feb63d20e5b76f0b",
+    "4cfd2822403859ec781bbda052f275df06f6a1a436ed999a2ce5b13e3c9a9220",
+    "f5e983e02963c3a309e196b57ee8b09aeb41486e7a77554c22a359ae81c743bc",
+    "9c4672fffa586dd7dde1a6f719f2b4f3d0b9dad6af15b5e5f51fda3df254df01",
+    "efa34c3cff20d831aa717306bad7a4451ddc8fa6f5c0491597de9d1c23fbbeb4",
+    "e9b7dd8df62d840d04ef56ff7cd9cd5c3e1ed252f95dc4c77a929cb687759dcf",
+    "31f3bbed3e7d1a36fa11ab0f4a0385bcd1da8acd0dc04850d51d0423cfb9045f",
+    "bc0b026b3cf36734f7b061edf87c28a306a8aad131bf0aeb712f0c1539678b60",
+    "b21616f8d9ed659d55c90be58e586767d4cc2ef360c8e15944b14bd0db71d360",
+    "6c34de78886adb1f8b366805c8c3b4edd101c9f775c9c853e6c0d49de8aeb20e",
+    "de9e4fda195d8f62c846522c150e4c07205b4b6a664fec053ca61e7bc61821f4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NORTH KOREA AND CHINA PLEDGE CLOSER STRATEGIC COORDINATION TO SAFEGUARD SOVEREIGNTY AND SECURITY",
-      "title_ko": "북한과 중국, 주권과 안보 수호를 위한 긴밀한 전략적 협력 약속",
-      "url": "https://t.me/marketfeed/1088656",
-      "ts": 1796180605
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "호남반도체에 '정치적 운명' 건 대통령…지역은 '상생'으로 화답",
-      "title_ko": "호남반도체에 '정치적 운명' 건 대통령…지역은 '상생'으로 화답",
-      "url": "https://www.yna.co.kr/view/AKR20261202049000054",
-      "ts": 1796180665
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Vietnam steers foreign chip investment toward design, packaging, data centers",
-      "title_ko": "베트남, 디자인, 패키징, 데이터 센터에 대한 외국 칩 투자 유도",
-      "url": "https://www.digitimes.com/news/a20261202VL209/design-packaging-data-investment-testing.html?chid=10",
-      "ts": 1796180691
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Marvell projects fiscal 2028 revenue over $22B as it targets closing Lumentum deal by end of calendar 2027",
-      "title_ko": "Marvell은 2027년 말까지 Lumentum 거래를 마무리하는 것을 목표로 2028 회계연도 매출을 220억 달러 이상으로 예상합니다",
-      "url": "https://seekingalpha.com/news/4678446-marvell-projects-fiscal-2028-revenue-over-22b-as-it-targets-closing-lumentum-deal-by-end-of?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796180753
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "EU curbs on Chinese inverters split up all-in-one storage, hitting Central and Eastern Europe hardest",
-      "title_ko": "중국 인버터에 대한 EU의 규제로 인해 올인원 스토리지가 분리되어 중부 및 동부 유럽에 가장 큰 타격을 입혔습니다",
-      "url": "https://www.digitimes.com/news/a20261202PD218/eu-solar-europe-capacity-funding.html?chid=10",
-      "ts": 1796180819
-    },
     {
       "source": "DigiTimes",
       "title_en": "How TSMC, Wistron and Foxconn anchor Nvidia's US$500 billion 'Made in America' bet",
@@ -15004,6 +14969,41 @@
       "title_ko": "tvOS 27.3은 Apple TV 4K에 세 가지 새로운 기능을 추가합니다",
       "url": "https://9to5mac.com/2026/12/02/tvos-27-3-adds-three-new-features-to-your-apple-tv-4k/?extended-comments=1",
       "ts": 1796229475
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Putin Meets Armenia’s Pashinyan to Discuss His Nation’s EU Pivot",
+      "title_ko": "푸틴, 아르메니아의 파시니안을 만나 자국의 EU 중심축 논의",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/putin-meets-armenia-s-pashinyan-to-discuss-his-nation-s-eu-pivot",
+      "ts": 1796229627
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Why One Major Bank Is Growing Wary of AI Data Center Debt - Oracle (NYSE:ORCL), Applied Digital (NASDAQ:A",
+      "title_ko": "한 주요 은행이 AI 데이터 센터 부채를 경계하는 이유 - Oracle(NYSE:ORCL), Applied Digital(NASDAQ:A)",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63749271/ai-data-center-loans",
+      "ts": 1796229630
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple exploring ways to sell its products through AI agents, per report",
+      "title_ko": "보고서에 따르면 Apple은 AI 에이전트를 통해 제품을 판매하는 방법을 모색하고 있어",
+      "url": "https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/?extended-comments=1",
+      "ts": 1796229634
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Microsoft Analysis - Is MSFT Going Lower? - Microsoft (NASDAQ:MSFT)",
+      "title_ko": "Microsoft 분석 - MSFT가 하락하고 있습니까? - 마이크로소프트(나스닥:MSFT)",
+      "url": "https://www.benzinga.com/trading-ideas/technicals/26/12/63798763/stock-of-the-day-will-microsoft-break-down-and-fill-the-gap",
+      "ts": 1796229637
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: POLYMARKET LAUNCHES PRE-IPO TRADING FOR DATABRICKS, ALLOWING USERS TO LONG OR SHORT BEFORE THE AI GIANT GOES PUBLIC.",
+      "title_ko": "최근 출시: POLYMARKET은 AI 거인이 공개되기 전에 사용자가 롱 또는 숏 거래를 할 수 있도록 데이터브릭에 대한 사전 IPO 거래를 시작",
+      "url": "https://t.me/marketfeed/1089164",
+      "ts": 1796229640
     }
   ]
 }
