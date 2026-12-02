@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796212194,
+  "updated_at": 1796212340,
   "id_hashes": [
-    "6d9e45e100b0b2d493e718ddffbbb187adef6abd1356239f97814701f3400260",
-    "eaa1884151aa13c5d4bcc53134064d5e23a6be6666b0cffbe6383dbf54c7c3b1",
-    "7dbca838ca75fe75d2374951079cb83137822d11e553962ec6d3e23f73a6809d",
-    "ff683794e8631afb1e2c5112c610098097ea22dda89634b843ff98d390dc6cf8",
     "085dc3ddde36cea0b6940a04a09181eb8118f5d7514d6c61269cdc976b0b347e",
     "b20b6a973bc6b965d1f3f0c282b2a86af33f75c097bfd544b7e25462ce9c43b4",
     "e9b888a1e5fb19a2ff4185dea74106f7cf390bfa5274c084a51c204bd6847810",
@@ -4000,12 +3996,13 @@
     "3cfddd9b775090d6feb535479dd23ac8f2ee9d9feff2155d19488f986a2f176f",
     "f3b9ab1bffb611fe43fb49d98218087041f8923062ac9038407105879b96bf44",
     "8a12c87b411d54734831089cc627964bc4a13cc68ddcd347f8448e4191c42bae",
-    "d15bff52f94dcbb6e153f18f46328c3c59461d4663a46780ee718b865a88b3fd"
+    "d15bff52f94dcbb6e153f18f46328c3c59461d4663a46780ee718b865a88b3fd",
+    "a8e521225564fdf76499a6c8006cc490b92370756cea16ab0920a27f96978a63",
+    "b99c951b73065a25f7b64864cf7f66df7ecfb56ae91a8008100836d914781205",
+    "60853c1526e479d48e4512952c0d547760a8305f8410d4de9d48cc68aae7534b",
+    "634264a6a021fe73a4b4054bd525d15b0a50d5dd3978d06fdcb7dbf74b9c0e4e"
   ],
   "title_hashes": [
-    "091e5790b3fca70034d1a5030a01425e9c11dc43a979b0cf1aa66af4b47e21f5",
-    "6a34d7acf158794717e8d8a07be351590ea20a4f5c3269233fdddb40cfe28fb4",
-    "829fc8af34b6e65d8652fd2ceef07c9e42c74316678354184f1719d35ee71795",
     "22ad71ab024134b0f9c1df170856058ca2e611f0a91a00400ef37f437e550bdd",
     "17dd062ed57e4d30e1fb25b486b7ca6b032d636094b0c25c54250642ceceed67",
     "a6477a060f092fd22187b227c8a0d0ad9729f355101efb3602055742973652cd",
@@ -8002,23 +7999,12 @@
     "8ce773b9e35649738e5385a0ebee7f7489be184c0c87dd8de308883343e7fdcd",
     "a182e1f427cc67fc9d79f09fc147e9be0ccad3f401925c986619bf2f11341b0c",
     "e819793570ea9207799c31fec7929e7a4f8104984a8117cb97564277f0c2e3a3",
-    "697300c4906af2328fefc5850fcd3d1c912e4ba6aee41f70f9c0d9b77d1168e2"
+    "697300c4906af2328fefc5850fcd3d1c912e4ba6aee41f70f9c0d9b77d1168e2",
+    "26d79c505c59dec1e0aeff85e6ae6a30bd79032da2c560640a2b28969346da85",
+    "c65335b0b2163665c10c4d88e34c9d14ee4f14b38600ce6fe7911f003b896f92",
+    "26139eae398a145d5941568954099041c648dbc7d987ca680b9cf3d9bf50de35"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "엔비디아, 경쟁사 세레브라스와 '분리형 AI 추론' 협력 발표",
-      "title_ko": "엔비디아, 경쟁사 세레브라스와 '분리형 AI 추론' 협력 발표",
-      "url": "https://www.etnews.com/20261202000005",
-      "ts": 1796165937
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "#OOTT | BP SIGNS OIL EXPLORATION LICENSE FOR OFFSHORE VENEZUELA FIELD",
-      "title_ko": "#OOTT | BP, 베네수엘라 해양 유전 탐사 허가에 서명",
-      "url": "https://t.me/marketfeed/1088517",
-      "ts": 1796165940
-    },
     {
       "source": "연합인포맥스",
       "title_en": "월가 전문가 \"다음 주 FOMC, 사이클 마지막 금리 인상될 것\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "지라드 샤프 법무법인, 보잉-스피릿 에어로시스템즈 합병 관련 보잉 주식 취득 투자자 대상 조사 착수",
       "url": "https://www.streetinsider.com/Globe+Newswire/INVESTIGATION+NOTICE%3A+Girard+Sharp+Law+Firm+Encourages+Former+Spirit+AeroSystems+Investors+Who+Received+Shares+of+The+Boeing+Company+%28NYSE%3A+BA%29+in+Connection+with+The+Boeing+Company%E2%80%99s+Merger+with+Sp/27424448.html",
       "ts": 1796212193
+    },
+    {
+      "source": "한국경제",
+      "title_en": "엔비디아 막히자 화웨이로…中기술기업들,AI투자 '비상'",
+      "title_ko": "엔비디아 막히자 화웨이로…中기술기업들,AI투자 '비상'",
+      "url": "https://www.hankyung.com/article/202612025718i",
+      "ts": 1796212213
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Scotiabank Quarterly Earnings Rise With Fall in Credit-Loss Provision",
+      "title_ko": "Scotiabank 분기별 수익은 신용 손실 충당금 감소로 증가",
+      "url": "https://www.wsj.com/finance/banking/scotiabank-quarterly-earnings-rise-with-fall-in-credit-loss-provision-65ebbedb?mod=rss_markets_main",
+      "ts": 1796212282
     }
   ]
 }
