@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796190348,
+  "updated_at": 1796190502,
   "id_hashes": [
-    "3481329855924500bd2f3943f99724e8978044b6a082da49de9f1cd9447fbd0d",
-    "15256b33caf28b863b126b3170663008cd840b599fba9c2490e9b970dccea4d3",
-    "8e74bc7d6a93bbae6c57ca3beeb2f987d30d33986b69b132e0695c0d783f5dc0",
-    "7f462aad85171f48eafa902d840283730e7c333df6d5134db1842b2bca1f0d4f",
-    "68d576dd915e1fa1dd888099d37cc09daebe5df4077fbbad66268b65bced4d1b",
-    "ebd107920bfb105117017240e15869456bd04f09494d014ba7037a4e15f81fb4",
-    "79583e9b05877fe13a74c9a1832a9e65bffe0e0d7a6e0b909c39b6ce509e024c",
-    "ec70da46de0c9d5a33dcd8317bcd76f73832ac2b5186174328ce04d96ab56ebc",
-    "2d6199720146ff849b930f5e330ef9f03e8b032a9205de85dc34c473455e2970",
-    "5c92287b2c2b8b48b5862fad414826bdd7476ca32cdecc0be1fd7f4492a6a6f6",
-    "5efa6f55743e08939e9ba69c2f14e5d0774bbc390db66dad3803db8d69d828fd",
-    "a06fedc032738f4fd5a3fa2e84bbbc79775d313178fa9a57b8b98a01c710d63f",
-    "29a0e66444abaf3914151fe15e86cf1e88debb9301e05cf47871eca14ac2250c",
-    "30d7831c46cb3ce1d2da7bffdd2971bd5bbb567997198e838a6d68db508c088b",
     "d809e72f84dbb251f95b75380bbd24e4b643bd3b0e30bc1c6a2b743cd28e3fa1",
     "6507d76afdbc6879a6f9f59a1fac35aeaf01599a8c353407c0b5cbbf746967c9",
     "12474e77bdcbb31f405359c9b0c2d1d7f3f252fcf25220426de3c778806149e7",
@@ -4000,21 +3986,23 @@
     "de2da1f4cb740945758201a72bb69b21c16c0c0ff99ed64e0078e9e18aa8b0b8",
     "34c2928abf922d618ce18138efecc0af30a11d9f413714f46ba087cf56847972",
     "da2fcf1cdb1fd254316038a32a5a029888b16e4b32ea4c551cfd0182f77053eb",
-    "aa0314fb2c5192fb5ffb9fe0a5981940390610a50785adc4f4d20edffe44dba4"
+    "aa0314fb2c5192fb5ffb9fe0a5981940390610a50785adc4f4d20edffe44dba4",
+    "7d62fdf8a9b56de0c193d91d1b1936dbeac8a71352528ae49147b36456c2846a",
+    "82ad38426074b49c5e9efbb0f4b004bce20abfbb86b9d8e02217835483f07370",
+    "9a05cfb74db39cff251801b0d63c6a528c84971974f54b32aa7e697d94242769",
+    "950db7dc64a15a46ff769f7f47dee24e5aa96e6dbee1b451c2a86b16c01b9fbe",
+    "7ba923cbd47838afcc53fb9543679102c32d8a4899621c1805e8344380d5ed7f",
+    "101a92ccd130ebe213255028e4fb350393c93189b69b1a06b21738b0f43645b3",
+    "afec57556b0919e638d17f76a765efc8e4a6028f2dac36e8ccaebf37593768da",
+    "120d375336d028bf80627aa9cc04b186b73590013d20a51a0b5a29486bc0ab8b",
+    "51d9cb97ebb04d364dc678bfde7aa03c529a06de463acc962aefd5352c7b28cb",
+    "8661e87cb8549adab1c18aa11269cbfd62911b062542e48321163b22c9bdf29f",
+    "db59fcd057c839615e27a3e096c7452ae63015c72c128018c6cc0515f9387641",
+    "c13055414fac63ca37419088fb17d6d30637eb8abe3b1ad3e347be336caab2fd",
+    "8516500470e8a0324bd5fc57426c4cf02fe4a15ba1ac7da008c36c0889d76352",
+    "cd9fc5adf4d9343ba9b61bf8c1a7206cfc1cd43dbb344fd0c8686e13476e1e15"
   ],
   "title_hashes": [
-    "246ae8b50c993eb931642da1d586cc96c45e5853360abcdeb777b9c0cb975efa",
-    "2d6387e8f442a26dd5f0bed400f620bbfb1c4af58540a9fa8baad4a35a7227aa",
-    "a51ae0c973c492976b36b79be3fce316432503cb9153aabe94fe2b96b6987a4e",
-    "5a4725e8f750975273440f01bbfcfbf646b903f4ba6121927e83b61619103698",
-    "08180d70fe1902ff80c91bb2966bf5649d5681d8e0e601ef05c1ec9a981930e7",
-    "6b83ad4e7baaebf18dac10b060e436b7c1324e4a05d6b9c6fcc59672ecc4d1d0",
-    "da8dfce843aea2a315408c2f52819f575657357d84cb1928ce95a5e4fed8d377",
-    "cbcad5f4d11433afde424783056de488614925995ae188982e08f6c2bd99b431",
-    "60fb2e746b5464ce2bff170fdb453a2f872cbbb3279eec4782c362f1f28a90be",
-    "d0f00fa1deda44ae67b2185000e86bfd219ac0963daaecea4c541e62887e59bd",
-    "ff89b1242cbf8039dda27f7a2b03770d86611e0f2caf501a46e40d816a2e9a49",
-    "55a8d5d0ba76e363dabbbccff2136792308abd9e8a16d89407847b6807662b8b",
     "6a9e4b4fd0aa0c4f7da8a034cd406a213b45ab442bd5fcb5542c3a318ead5592",
     "c8206137cd6254f28e3d0f3ebba57a8ab6886eaaa722895cbda514631b3e93de",
     "6efac9d9c72dd65d5b08f2250d20a44698e2b2d9c14570f16cda588cc2aae8d0",
@@ -8002,23 +7990,21 @@
     "8cd84fb8f636b9c29d5bae7e366afcc9cdd173a40d907bbd45983049167bc3ad",
     "235b6533b6aac7ea48c3f201fee9d0dae9e2c0d955ac4204c8af262e4f0ca893",
     "062ba5f9156d5af70a665d2d8a99686581135a7306b49f4ecc0f16c0a0371e06",
-    "f300969aa9bd2337babba9ce76913da13e3304a7aec615b7a721fd008bad4fb5"
+    "f300969aa9bd2337babba9ce76913da13e3304a7aec615b7a721fd008bad4fb5",
+    "ee399073650e869b70e34a263d550577e6657481fa72292bfe5cf8e7bffcee20",
+    "ce0b81a54c5b92a6c9560b5512871d3d35c9ee6fb5debb152b8ca30013cee549",
+    "c24f415c1da74e207d0482a838458cb68eba257dbd1b209c4dca491025aa3f7a",
+    "46602e96825e8c0853373261ee4c23e4a01f3ad171d3721ada0a33a8c3980755",
+    "887e4daa159248dd2b785c76ce137e07e5004118072cd8b0934d20733f9c58fb",
+    "084a566bbbd8bfe050009d9ac3cb76237efc3237feedb5c97e135dc908b58a9c",
+    "aa39c0d3cc9b9c3a4e7794872e5518a9bfb8d3d8467439f2b46f92a6046ae58f",
+    "ab93c990ae6f967048d0db1d84e00efa20ae582921e876379b25fa5ee8da78b2",
+    "03511765830863d5d48ca51283931c0d21774e915d5f82ff1d630e34b5887ea1",
+    "70f695ae6cd0ff7f478094918a435fcb53eb5fbf2aae5ccee090ab1e8eb5e507",
+    "aa345a2de37ab3471da5244c4401bb8332fbff6a6174c1a0dc2b327f0cbbe64b",
+    "6d8b2b3f4907d43d7697fed868197080cc6d5fd6aa93530661244572b8d15652"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Micron sees memory shortages deepening through 2028 as AI demand reshapes industry",
-      "title_ko": "Micron은 AI 수요가 산업을 재편하면서 2028년까지 메모리 부족이 심화될 것으로 보고 있어",
-      "url": "https://www.streetinsider.com/General+News/Micron+sees+memory+shortages+deepening+through+2028+as+AI+demand+reshapes+industry/27420051.html",
-      "ts": 1796142490
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump on Iran: We want to end it long term.",
-      "title_ko": "트럼프: 이란을 장기적으로 끝내고 싶다",
-      "url": "https://www.financialjuice.com/News/9874886/Trump-on-Iran-We-want-to-end-it-long-term.aspx?xy=rss",
-      "ts": 1796142498
-    },
     {
       "source": "MarketFeed",
       "title_en": "CBOE VOLATILITY INDEX HITS ONE-WEEK LOW; LAST DOWN 2.08 POINTS AT 19.88",
@@ -15004,6 +14990,20 @@
       "title_ko": "Sony의 플래그십 WH-1000XM6 소음 제거 무선 헤드폰은 $ 111.99 할인 상태로 유지됩니다. Amazon에서 6가지 색상 모두 $348에 한 켤레 구매하세요",
       "url": "https://wccftech.com/save-111-sony-wh-1000xm6-noise-cancelling-headphones/",
       "ts": 1796190347
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "와이엠티, 中서 대면적 유리기판 공개…AI 서버용 도금 시장 공략",
+      "title_ko": "와이엠티, 中서 대면적 유리기판 공개…AI 서버용 도금 시장 공략",
+      "url": "https://www.fnnews.com/news/202612021442544536",
+      "ts": 1796190497
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
+      "title_ko": "분석-일본은행은 매파적인 연준의 메시지, 금리 인상 계획, 달러 강세에 대한 압박에 직면해 있어",
+      "url": "https://www.streetinsider.com/Reuters/Analysis-Bank+of+Japan+faces+pressure+on+messaging%2C+rate-hike+plans+from+hawkish+Fed+and+strong+dollar/27423393.html",
+      "ts": 1796190500
     }
   ]
 }
