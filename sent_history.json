@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796183808,
+  "updated_at": 1796183963,
   "id_hashes": [
-    "983574430a61059d4f54e87eb4bab45cde0c4e4cde9b14cf666cf59619ff4c8f",
-    "03cffb241c7d065e1e33f091c01d145d70892af512f6b3a8215a75ea577f9cb1",
-    "fff0fb6405e3198cdc320bdc4b8159448cc5dcc51d43ab5e1dd9a9b8f7394b8b",
     "f3abb79e55d7ee09cb93285585aa2bd78028b71d5ff7f67c9f9ec183dacacbe1",
     "394f12dd2486718ce412fc3ff60aeaf3f26c299711dd8548e680df5231d15b46",
     "6251e921ae84712324658a54cd9b7b3a58ba7f0d868369ca7332b463c17a1040",
@@ -4000,12 +3997,12 @@
     "896438ac047073ce01b8170bc3d0ad82562e629764eede7cc76d9aa8621fd5f5",
     "491f4c48fa694426de14993da370f441ff639233c48b7ab12123d4ba54fe00c0",
     "c94368e5d39fd0195714ce83f0f91f2c43f8fa6d7e7949eafa5bef0421ef4d0a",
-    "50efb424750937f265d06747e389a872a758dc7b1719a551f0933d35ea23cfce"
+    "50efb424750937f265d06747e389a872a758dc7b1719a551f0933d35ea23cfce",
+    "427a561ea5129629327fac68114a05ff5270623e421dfa38513e6c2d7e2364b3",
+    "cbba6f4ce4a0c7542bcdd1db76b94ed4d775c6cf4a81bf56e1bb714b581aff82",
+    "8e9a6be3df2020b6d812798a1ec2b8ce9bed207a93f2f3185262910c11e069de"
   ],
   "title_hashes": [
-    "690baf7693d95b093b0c202226dbe140d067ed8bb879be8304918207e2ae9084",
-    "6d1b3b88c2abb6d4bf974811f17b677bb96780791eb8ef1a49ab4cc6179b4c59",
-    "8f27dd278e56772b28d3f5336046ec997735a07fbfd9ffec0fe5d0a6c6c1e380",
     "3b47acb36c81aed6dcb1c6b45d95b2de475c23a84f860c1e60bb31de230e7e09",
     "feba29b6d458ebd32915ba191999d5c8a7b3139aa3f289786375c82cf164751d",
     "9ba97379891a5c4b15490c0a7bcc0e52e5aba724ab7a9a3e7c38a0488a045278",
@@ -8002,16 +7999,12 @@
     "e5c9747bde188748d7d159f3e6940c1a421fc2f083dcdcdadcc887b6beb66cd5",
     "1a2c06abe38abc683970a456f91651daafca97491ad3306d8e08a38fd86914fd",
     "0a639108da26ff69193fcb54f68875bf4ebd02bfed9dcf791567fe38ee68ee8c",
-    "01f14aff6f2cc048b6437fcf070cfe9bad22fe60d639732bc3e26edc0b774e9f"
+    "01f14aff6f2cc048b6437fcf070cfe9bad22fe60d639732bc3e26edc0b774e9f",
+    "8998758270d909e51356dc1d2c67dd7a582cfbd8655c90d85e3c9dbf2608dff7",
+    "5c32a2130bf392ea7ee79473f32389a31f6d2676ad72cf4819e150f1ee937dd7",
+    "beaced86d3c469f6f959c9ae2bf650932a6c718dc7e6c92350d4e407236145bf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "엔비디아 주가, 상승 출발…트럼프 '지분인수' 거론에 영향",
-      "title_ko": "엔비디아 주가, 상승 출발…트럼프 '지분인수' 거론에 영향",
-      "url": "https://www.hankyung.com/article/202612023065i",
-      "ts": 1796138703
-    },
     {
       "source": "CNBC",
       "title_en": "China restricts exports of humanoid robots — and underlying tech",
@@ -15004,6 +14997,13 @@
       "title_ko": "삼성바이오로직스, 수자원 재활용 '엄지 척'…2년 연속 최고 등급",
       "url": "https://www.hankyung.com/article/202612024335i",
       "ts": 1796183807
+    },
+    {
+      "source": "보안뉴스",
+      "title_en": "우주항공청, 재난 감시·긴급통신 위한 성층권 태양광 무인기 개발 착수",
+      "title_ko": "우주항공청, 재난 감시·긴급통신 위한 성층권 태양광 무인기 개발 착수",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=147702",
+      "ts": 1796183838
     }
   ]
 }
