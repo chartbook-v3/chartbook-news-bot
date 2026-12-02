@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796238293,
+  "updated_at": 1796238454,
   "id_hashes": [
-    "358cb6b657d79d4b85a34bf86288131d66760f7642b2393a180dcef94634e998",
-    "7951fc6b6d17c4c878d780a5a6b6d88bb0c6a8202883177692b8ff44cd70b4ab",
-    "865e53b76c6c21621a3a25b17ed12a2c6d93375af13ddd51a136639e87e76ed2",
-    "b3fb6b3f0a397bbbe9ac59f5b26d69cf54febca745191da380b545db67e24139",
-    "cdb309445f9c7a751951483a6cdf06fa5798273b5a2e2093ed4e9200ebf4a493",
-    "016955ad05a56c6ece3639181be08177c586e2e5fe77114ced679a08d5802a9d",
     "5d4f6dcfb900b90713410966f34f683ff57a2dd13da1e294bd211617a0c92ef6",
     "e3cd909f387ee2dabcad4df7cd2488337f6b1f261e05337a0a1798fa1dfced1e",
     "e6d84aab824cca302a1714480515a2862b52a68630e75710c7e1d4365221424a",
@@ -4000,13 +3994,15 @@
     "498f4f6bcd5d30937746f98dbc2358beea006471bdc6f19185aea4d492c9ab67",
     "e1b7fe5618f363c341ad11f95d5a438b744fc80cb77424cef3146c1341bba117",
     "6907b9a1671de256fbe7ad27f999f989bc6e80bc2cdae76b771ece1aa86becc5",
-    "5c3b601a59d4d7a54b56fdaafc0a78b047b3c083a8cf79d734d2ddbbd2a0571c"
+    "5c3b601a59d4d7a54b56fdaafc0a78b047b3c083a8cf79d734d2ddbbd2a0571c",
+    "ad731c388336c3b03265fbeb463dde4549d392205283f273ca610ec48d80a727",
+    "6ef39d9c01dab69435fdf3e0b6622e6b7e982eb54385249324a0421e9749c097",
+    "198312e744165bb566953468d8f321c84b35bea17c9a8e95fb6fdd0c811d5383",
+    "4b438ce6ed3fda1ee0b70fbd44ae9ccd4d61d309160fa3dfcf3aecf80982b439",
+    "ca668807a64044192a7722d3523d890d3d93730b354f7a4f051c498dcff0b85c",
+    "b8ef5f4b9544fdbc12aaaadedd249a53eb8b5cdf1b8f4088aa3a63509f2ebfcf"
   ],
   "title_hashes": [
-    "e6fd7cac9cf8cbe71467d5c47a0dac10980d75b2a048aa9500daf03401c78cf0",
-    "b5836b6d71b41dc1846821f752951a6999f10c65b8f838b4b4badfb8ba520144",
-    "cf1ea9a2e5898996fb5cb5180f0edc514d13ca1d4ad30bc70ca70e3b967ab717",
-    "4fa0c12186ea35c90508a40ad44d6eb77c2ed7bc0ca14227ed360f0025aeaa60",
     "87dce4151a04948b3ebf0e69b88c23ef0855b515454bc7b6e8eb84a4d2ac47db",
     "c6ffa59e31b249acf2c73c488543bc7da82d0e3ce332c847af5c062c4e054560",
     "2d9acaaa8b710c36cfa5663b33edcc90b30b0cb987ff941eb792aeaa6c9dd286",
@@ -8002,16 +7998,13 @@
     "a89015c2bced12c3a4984699a02e3448defe783537faf5dd1af55ef286faef63",
     "bea169d60de5b5ef0b830eed69fbb81f507355640fb8a8be58884909c894c725",
     "bd5f7b842125789a1eb64b63bcd9270b6c6648ff1cfa66e3cae9ff12e57f0bd4",
-    "cad82495c006cffb14464d28235e3359aeaca359026cab87215e221c5166f22d"
+    "cad82495c006cffb14464d28235e3359aeaca359026cab87215e221c5166f22d",
+    "6aaec08095f735e63a9587e797d4cbfc1f3c67228bbab302c0dd467c2a3ee7e0",
+    "22e00c1e106ce5ecb162da53f421349cef22501bb0b1ba3f0f1677531ef01e6c",
+    "86894bccaa16f63e6c4da6242e67abcaeeba7aebdf1616d7583fb66375f4ec5a",
+    "e8f9062518a09c374ac5b92f3a3e25aa05a85d7508534b9f21f0fd585bbc4b19"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "와이엠티, 中서 대면적 유리기판 공개…AI 서버용 도금 시장 공략",
-      "title_ko": "와이엠티, 中서 대면적 유리기판 공개…AI 서버용 도금 시장 공략",
-      "url": "https://www.fnnews.com/news/202612021442544536",
-      "ts": 1796190497
-    },
     {
       "source": "StreetInsider",
       "title_en": "Analysis-Bank of Japan faces pressure on messaging, rate-hike plans from hawkish Fed and strong dollar",
@@ -15004,6 +14997,13 @@
       "title_ko": "Zoltan Pozsar, AI 붐이 자체 붕괴 자금을 조달하고 있다고 경고 - Amazon.com (NASDAQ:AMZN)",
       "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63807315/zoltan-pozsar-ai-debt-collapse",
       "ts": 1796238291
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Meta nears multibillion-dollar deal to lease chips from Crux AI; also close to clinching capacity deal with Google Cloud. $META $GOOGL",
+      "title_ko": "Meta는 Crux AI로부터 칩을 임대하는 수십억 달러 계약에 가까워졌습니다. 또한 Google Cloud와의 용량 계약 성사에 가까워졌습니다. $메타 $GOGL",
+      "url": "https://www.financialjuice.com/News/9876862/Meta-nears-multibillion-dollar-deal-to-lease-chips-from-Crux-AI-also-close-to-clinching-capacity-deal-with-Google-Cloud-META-GOOGL.aspx?xy=rss",
+      "ts": 1796238450
     }
   ]
 }
