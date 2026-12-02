@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796188179,
+  "updated_at": 1796188345,
   "id_hashes": [
-    "f32556f402d20f0a4ae36eeb9fd377d2ef1a472e3c62e05e68ac50ce23355aa4",
-    "38687218a353524cb820d01d8806e1edfb84eca32efb07bd0756cf8ee9c30ad0",
-    "e04a89a9d726e4e48cd08a903a85a418dce7efae78529b1e8c8b6d503a248b90",
-    "5991845b485fe20a7bfae374ff4f512a29b48d4ab67c5b8f10d43d30b09e123a",
-    "17c4252901ec8383da279dfeb96d97154a466f8ea1b677e263fad29e92b3812c",
-    "83a1da24139e3a0afa7725b3fb055b0ae5c68719edba1f39fda33708ccdb045c",
-    "31d57b79d657fbe8c9238d3f86864dc71a5ff8710f65e55b4aa04a206bcc5dc0",
-    "348642ad84a63256c647332fb867b51348a265585fe9ea29c3e9603bde921822",
-    "8491cb6e258932b6c979e083bfe70f3af79f0735477080f4f8f65c6bf4d57ccb",
-    "00014d33278cef7f14d47d5453e0e49c836b1d54a72bb3e2dfc98042199692fa",
-    "3f57880a55508ea4c221d636b96270798d5e53985e9188a9cec93518e12877fa",
-    "61fd428334e282bd76d460e0f49af8b812db1bd6d0e0987ad449ce5645b9e807",
-    "2fc0729893881603550bb6eae70dfb8a5238751da949dddcee44a215584b079e",
-    "4f28a888c52fc1516f5cd2cc450cd626cf6f4c4e47b236f041f3ab940b1c5cdd",
-    "c925ee116dc7517ad3575c5fe7bf508e7af416035d8e386cccb6d7314415d021",
-    "5bf3126974d698a82d42767e5d8553de809070feaf1b6e5ec6f0d22ee054c523",
-    "264801a1f4f34b07278f001f48de7bd4f85b86e089c0475de845e700edf1f06b",
-    "02722e73307af88a8326b54aa9341a4dd8092e1538e5404bb0b8f5a6eb3cc8fd",
-    "1edbffd2a41431dbbac28ba813f4b84ce92f636a0cd4034bf2d9643ec46bcf5b",
-    "59bb8c1d3810f839c9cbc5638169434ce5729e624383a7addccf057b0e055787",
     "3d03fc33875c8ff62925e941cd69a3a8fb2b05ee336834dea4b32df37cb65524",
     "e6016bf3e0053b7b47525b594171cd36a11e9070e8e82d56b57fa4cce62a0430",
     "d36846b4d50b527105983d0a10ce67514d8c8944d53a704af4104372568e645a",
@@ -4000,32 +3980,29 @@
     "96da3f3089a1a013c2f653a258901079867d1daeceea65784f369893e816559c",
     "4cdbeeb8dd45d54300625d0de8dffcb51e5c53299a6d907872b5a368d2376726",
     "3259589951f0c069ed04670ba0614714d71b28c28bd9a6a4a05a4019e5d59fde",
-    "94088c9a883f390452825997eab1a1611cdd41a8ad5f147377d0a01d4a4b4fec"
+    "94088c9a883f390452825997eab1a1611cdd41a8ad5f147377d0a01d4a4b4fec",
+    "27302e27f939dd60e25ee1c06523597ad3cd99cefc60bf457ae94ade56d2a112",
+    "9417e25cb9153344609dce466ab75a69d3f7fdcadab1133f6321e481d8a0a505",
+    "bb72b15a17a37afd3249c322ad477814c79178fd36f2c7b2cf7381c706c771ea",
+    "060cf5cf704344801fa911ca59140f47872b0bd2f98ab104abe60f84c1f67653",
+    "c63f677d5723395aab1f7eb30b2804f2d8ad8598deb5b4ea430d6c977f20de25",
+    "c6fb00e07a8ee343a79b9eee3e2410efb1e63098310782af457ac292da2aa9b6",
+    "ed0b9044cc132f959c0ba641272e1f4109af53f934c4fbc25b21df5bee0b8e2d",
+    "ccb323cf87fd1b7bd08196adb497eca9c99b4e92910287716921c1473c348f0f",
+    "d13a613099f3ab6fedc4825ef1646c086be3d4f6da990dbc1c260253270f508d",
+    "affc635869ebf78afb23cc546adda3324207c61a3c8a3cd049da548f6c83d695",
+    "20b5d8f7a8e17a2d44b50ff98dc7d4d3976fa154182ae1e93f38a93d38d0ba32",
+    "b577736c63363f8305fae34fc511cad70c6ebdff700b6485ab81fc54c85ef03f",
+    "cb329a02aabb000fab75bffcf56d5326cf67153f6c0d402ea56cba1102d5effd",
+    "9a013b571883fa7ee7250371f04594ec22cc32c51678d251831d3a9d6c86d965",
+    "f231233ebc0b9df83ad1891d68233a69c3b5d0a8e8f881861b062d653f9db9b6",
+    "c2111c9302ccfcb4111a37fe4a14e539bbc8d4f06aa5ee0c5c75aedb68b3e24f",
+    "2a61173a1c7ff79189e6058eee4a87a4a1619c8a7e43649f05fe0092b153cc17",
+    "803bbc4ba746ef94574ddf4ce3819f5a3cb3c12a49771cb476376f74ea701441",
+    "4641efdaea272a31cd4935a24f1a7224e7a61aa0459d41b67192ec6b195ba823",
+    "7eda205696375e493130a9e4f14fcb698033603d4a0592d1c296f99cdb393219"
   ],
   "title_hashes": [
-    "bdde90159b507f5a9a7b8723009c7e01f89582c7fdd84c2bb35af5fd36818d77",
-    "16e510448c2613b06e039bb1ebf022d105758c39f5ebcbf21e3e1b8e1fb36d62",
-    "ba464b06d623340a7823c54b8a1a8bd83895a2962e132aa9ddaf20264426fab9",
-    "a66a6e832db28b071e8c870a887dfd4b8413ae227fac2c94cb2986936707b964",
-    "84b2859f54ee74b826b5aa594017fdd0b5a12640f091d426d749fc46107a7c15",
-    "995235659b5a1459ea76cbb78f991190b7b8408e1f4b1f951d3cc49a0bb98a36",
-    "5909c060c0ed88ee7653f6564e9ab28de4608a884dcf11e1c2c579ba11b6cfe8",
-    "a5f2d7a15a8b26aa1f42cdc9024884922d17bbaa77c67da374e888b954ef1de5",
-    "6b427d3263f85155cbad017eeb28e23e17774f2e854933a30e34918a921efb89",
-    "23a1f3f37e5b93eb0dd360e4b4a65186cf22c2fa42273a9e5940905993ebf2b3",
-    "e982e1f7ea50c5c7a6c972becc0fd522859c7e165f8ae16921a60901e29d74b6",
-    "0ed7418e09a33022e545ec4cb55760d0ce2bffd5ba8f3e75d82dc8cd65319b81",
-    "6dd36d87f2d8ecff69ecf768303bcdbc12ae97540c2a48fd0e2fa8cf7d82dccf",
-    "3e78fc447bfdab1d64b037200260c809d7d9d1c41d0f28b2e5c7d6ad5f6d895b",
-    "a1e7308576a49ed002a201aede5d618363141f309f06b81b95a57142bb17d20e",
-    "0faeae3f759a49a01cf189ab1ece0567584ebc04c008a739209706af95398355",
-    "1b03d40b4478b76c233099797aab435600c8d2ce2130743d3688c6d7bb66011e",
-    "2bbbc51ccc45ed9208d0157a7995ce31ef7e38dca33583da64518f9f69239ef6",
-    "a7635b54e7add560b92ed7013ea9eab97844243e4a67820d8657eb2784c02eef",
-    "52789e7e53a73c805d86c3b6d94810267e1c27f76d8417777f387a7a416b9f09",
-    "917bf52d34db323993d2e129b9cdf373d348dc5e343d8756dd70750923e75cfb",
-    "edd27de15e80d888c8afb82c2ab6eaa8bff1e7b22adc7fa4056079abfbc3ad5a",
-    "4880622d294ea3c5ac69ee1893e9e3f857b52d127d854b4e58d24752482a2c41",
     "5715a523e17ab5de6eff699dd1af22a5c77da6df989fc01809d5489f733b2b0b",
     "2bba6a724f12fe0f897d5f42ef9e08e8ec7f3b720687c518a46f2fafb899fdb3",
     "ae37f192d6567b2940c244af74aa73a6c98aad27d064bfb6fbaed3d054677694",
@@ -8002,51 +7979,32 @@
     "2fe95e936300af6a82db40674c586e63c0d9195902c091eb2bb54096c7c2899e",
     "31bb57949f4248b728d64405c16583f33fc994b0b0e802ea9f685219c4825825",
     "6952bea886b6b6b1fb6a1cdbe82d3a4f22d9f7fc113fc67937572caadc892fca",
-    "97506305335926ad822eeba5531dbeece56ceb3a3e07dd3d5fc6a6bab355536a"
+    "97506305335926ad822eeba5531dbeece56ceb3a3e07dd3d5fc6a6bab355536a",
+    "9cff1d7fa9d2761d00205937ff6c1e5890a1ffad7e745192b2a17a491ddd2d04",
+    "d565af37be14cbcf055cac596627e5000509104cf90f5d69f4749be9517fa479",
+    "c9d7006689b27ffefa0110ceb1e317b61b95d7b80b93d3749899e3a2e00db5f6",
+    "76b7688de22ff6bec0a0370a77c0acffefa23286ed76bc816e76cbefbb5a00d6",
+    "edcf820725a8031056606abe90d6cfa40f11af9529aef9b3077f5a2f5e8a8896",
+    "5e725cbdb9d0a148e64876b664152ab3e26e4ce57591be1442c02920da7f5b82",
+    "77df27f5dfe1ad8d6cde680733a041defa5702f19f44b59ad7351f2bfe48aabc",
+    "da2ec030e70eb92a9df781aaf1ba16cfc5df6496a438b64ffe0d928686edce42",
+    "40c46121696308a57e84f95e399648df71f7f867c21ae0fdd5c51ee05c1bccd0",
+    "78f2dd5c940ab7158074763c9bf0175bdea60128790e0c2ea084966b5654e76f",
+    "50ccbdc5193819a61ca774d4637fc1c290df96b91cee625e481a63d146f2572e",
+    "6c3b593f89e696e34faab26d2c1ec8e980e0acc5cf2f0ad731daadf880256765",
+    "f8f65248d039d3846ebb29d29b4f962b9d2bad110af3fe15a0fdfa30e678cfba",
+    "23d3fbd212058fd8816bbac438b3ba5e0866f9c51571c02e46dbeb74c503954a",
+    "cfc34da331900a4672fc7308bc171fcfb4cfa61f864dcb781434a8f23daf524f",
+    "9d6563fedc20442e3276e25822fb27b8b784907505101a09cbfe076f28092caa",
+    "318e9b163a9003930c113a63956731274f71e30bfa7705ef1f3ebd6ac608daf7",
+    "df01bdc5262e083e738bdb3a6f58e05738b4754103213595fc166dd18a09b13e",
+    "9ce55079659615844dc8d23ba40b2eac7babbccda6df4fac5948c8846d51c747",
+    "3adb79241035af1f6a12ec1217599ae26c42ab577b01597a9147b2ac77095fff",
+    "a8edd5f0e2e4e8c0b439a6bec81ef227eb22086e5f4a36443ff40c8e664ceb81",
+    "73c7d78a72f80d27d289afc06c23ac529313e35b28db213d4e29a689bdc1ddc2",
+    "04c974a3b56db2bbd6b67eec4b332c436515c3dd3949b0a7ae2d92aa4d0fc832"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "시그마 리튬, 1억달러 담보채 전액 상환..금리 11.45%→7%",
-      "title_ko": "시그마 리튬, 1억달러 담보채 전액 상환..금리 11.45%→7%",
-      "url": "https://stock.mk.co.kr/news/view/1209384",
-      "ts": 1796141062
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Snowflake Q3 earnings: What to expect",
-      "title_ko": "Snowflake 3분기 실적: 무엇을 기대할 것인가?",
-      "url": "https://seekingalpha.com/news/4678059-snowflake-q3-earnings-what-to-expect?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796141064
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA REPORTEDLY TESTED NEW SPACE WEAPON IN EARTH'S ORBIT",
-      "title_ko": "중국이 지구 궤도에서 새로운 우주 무기를 테스트한 것으로 알려졌습니다",
-      "url": "https://t.me/marketfeed/1088275",
-      "ts": 1796141119
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国五年期国债收益率涨10个基点，报4.88%。",
-      "title_ko": "미국 5년 만기 국채수익률은 10bp 오른 4.88%를 기록했다",
-      "url": "https://wallstreetcn.com/livenews/3208803",
-      "ts": 1796141121
-    },
-    {
-      "source": "CNBC",
-      "title_en": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "title_ko": "블랙 프라이데이와 사이버 먼데이 지출은 인플레이션에도 불구하고 계속 강세를 보이고 있어",
-      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "ts": 1796141186
-    },
-    {
-      "source": "TechCrunch",
-      "title_en": "Google expands its tools for publishers as search traffic dries up",
-      "title_ko": "Google은 검색 트래픽이 줄어들면서 게시자를 위한 도구를 확장합니다",
-      "url": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-      "ts": 1796141213
-    },
     {
       "source": "Bloomberg",
       "title_en": "Dangote Makes History With Africa’s Biggest IPO Debut (Video)",
@@ -15004,6 +14962,48 @@
       "title_ko": "OCI, SK실트론에 반도체용 폴리실리콘 8065억원 공급",
       "url": "https://zdnet.co.kr/view/?no=20261202140555",
       "ts": 1796188178
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "오픈AI 최신 모델, 사람 도움 없이 기업망 해킹… “사이버 공격 역량 급진전”",
+      "title_ko": "오픈AI 최신 모델, 사람 도움 없이 기업망 해킹… “사이버 공격 역량 급진전”",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/02/JEKOSZZSO5GLTNPYUOW673O57I/",
+      "ts": 1796188270
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "코스피, 5400선 터치 후 뒷걸음질…개인·기관 동반 '팔자'[fn오후시황]",
+      "title_ko": "코스피, 5400선 터치 후 뒷걸음질…개인·기관 동반 '팔자'[fn오후시황]",
+      "url": "https://www.fnnews.com/news/202612021409451965",
+      "ts": 1796188272
+    },
+    {
+      "source": "잡포스트",
+      "title_en": "비츠로테크 23.68% 상승…장중 1만원 넘어",
+      "title_ko": "비츠로테크 23.68% 상승…장중 1만원 넘어",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=242464",
+      "ts": 1796188334
+    },
+    {
+      "source": "시사포커스",
+      "title_en": "구미 방산기업협의회, 정기총회·세미나 개최…협력 강화",
+      "title_ko": "구미 방산기업협의회, 정기총회·세미나 개최…협력 강화",
+      "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368341",
+      "ts": 1796188337
+    },
+    {
+      "source": "TrendForce",
+      "title_en": "AWS Breaks Ground in Indiana. 69 GW of Hyperscaler Capacity Still Left to Build",
+      "title_ko": "AWS가 인디애나에서 착공했습니다. 69GW의 하이퍼스케일러 용량 구축이 아직 남아 있음",
+      "url": "https://insights.trendforce.com/p/data-center-tracker-003",
+      "ts": 1796188341
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "特斯拉宣布，特斯拉赛博无人驾驶电动车将于12月10日登陆迈阿密。",
+      "title_ko": "테슬라는 테슬라 사이버 자율주행 전기자동차가 12월 10일 마이애미에 상륙할 것이라고 발표했다",
+      "url": "https://wallstreetcn.com/livenews/3209140",
+      "ts": 1796188344
     }
   ]
 }
