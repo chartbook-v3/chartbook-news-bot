@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796230257,
+  "updated_at": 1796230422,
   "id_hashes": [
-    "cbddf115f1d62bf94a0b53a224486becda8d352eaa1e8c5c911ec191f4809870",
-    "c51de7fb02ea82fcf3e374aaf3cc179d7a6a1339bea3f9e5e5c511ad83bf948a",
-    "ba78eb0bdb1772ed22d4ad3d370a358d85eaa1a3466a1737310bfb8620d1e5cb",
-    "d2ac6f3e2010b41a72ad1f4c7b76017f50b40b87238b3207363da72f0ea63eae",
-    "8a84fa333b01da3126f5dad1258dd5e33b468f3f5e0026a30fe37850214fc435",
-    "6a88c98a5115ae9fbb83a8b48f70fdee4d4f9517b1ead0353ddfe6c340c6b4b2",
-    "1b5990f963c9ddb40dfefbd8c3993b52f7100b1a92d7dc6b4cddcd6de18528b4",
-    "1ffbe889a09d6d2fd4a51eed741457168e5fb803ba8ad38747cddc157839fd9d",
-    "dadb133896320c3c5a205819b8b303edf2c2f7724d97b66e0d70a766d9c74986",
-    "ffb5a30570c8d31580396d452ff306d01b5c46079cde3b706ebe7fb5d4c96b47",
-    "60d4b378b8c74043240ddc6d8026ee5783ea27e9b70eced10a32b7485373f6f0",
-    "0babeb11b5bc92cc306c8cd51ce7b1e31c4bef8d1e2b0f17a60265ff60f874fa",
-    "3294955cc999fb6e436b2b939fac2195ab0efc4b2006c185f6f2278d8c23a714",
     "f511fcf614d89ed12622cb2f53e484899519ea3203cba1cec5114855efc975e8",
     "b16eede1f570adc6163282a5541280235057f49f1a3ba7cdf995afc01a96f878",
     "20cbc0a3040e9dbdac71c2655659265439116e09dba5ecf4c138f57f104fae2b",
@@ -4000,21 +3987,22 @@
     "1009f64e79cd3a148a5b8b8f6307959148851823cb53193ec45b9b74d9aac83c",
     "c435998525c4d07b6b3415241ca5cce8461aba29c5ba08735d805c46bd7104ce",
     "8fe8cf74802c648858f2be63d254b33a6176cbb85f6b7213ae83adf5e98a0bf5",
-    "e18194fec5c6e4fa9f6f4d7264027556c174cd294769482eb787d59ca2bf24a3"
+    "e18194fec5c6e4fa9f6f4d7264027556c174cd294769482eb787d59ca2bf24a3",
+    "bac92ac43f8a010c6371affe4b1f7f0fe5a6f2caeda4a6b876adbfb7da9c7b5e",
+    "67eead26e72bdae2bf24d1655fb0be3f4aeb0fcb1e58dd5b6dd7e744e035bf1c",
+    "e4a83b0f362e90b4fa4288d73656c816d9bf5c90428c5ad16cd1114900e2611b",
+    "49548261d8e13bf804fd9b3461c36409a5dc4d66bff015ea870a845503ebdf25",
+    "69b76437b83858ee52bb140d58699fc8289d16d0f51ad48630057a36051c5eb7",
+    "05b8be84a03ea20766b20b1120a838ce7cb466b1fe49300dc64e6a82e985af8d",
+    "7734ee896b548dfbf37bbbd962e834235884b30ea97b4e2d0e80556fb79959a5",
+    "32aa5701ea1a831acc4137054f01f05483393de689357bb872d27b584443dd5b",
+    "5afa59117879ddfbdcf1c95fa1d5f69f4a25e08abb3f992c09813b624c72a222",
+    "51d8e7a1bd2fee6e87c23221cf077e355cb085e1ce66237e0b506b49f98ae54f",
+    "a244e3d6d948a58fae79739b683e0b63d3d77693dc9c04d3f0a5eb4ec504165e",
+    "ce0effd90c426784a29847118585a15a7fc4ddfbc99bd3347278e3f06d7c35c2",
+    "3ddeffd440340276325e8809f24268fcc701a29e7eb7e0250fcf13f297db2287"
   ],
   "title_hashes": [
-    "ba0607848d35b8b63786fa75207c42fdf044e90835a8bd4f704e8ba90e4fc5b4",
-    "be8240d435dd7a6754e375d6bbc58bcf145ba49ce5cde4359a4dfaca965095ff",
-    "59b7e0c1cb443555e435a56957856ed7ed31cfdddadee0a28b97d6540b255001",
-    "b4d9ea08da1b100238c4a549f6e16c713727589c5959a71712dfe976b9f79549",
-    "d3519e0b56826f5e780ec418f8e0381ccae8e9652c29ba7ee8ed30cb2af1e636",
-    "250355c619ebec9ec1721adeabb619316363fbf70b2d710c2ed3c7e6f450c760",
-    "1c91b03f55cb7936f011ff8bf5ce49b629f188d86f2c144a019d14b0e7a24dfb",
-    "b00bb85240f4fe064547a54ea79947c23a60cb85ec9c9b40feb74da0e770847a",
-    "922173ae28258c2171e07232823df191a0158f851ba359a28dcf23ddd11ec6a6",
-    "68889a4c50399bd57aa2be06bbe4a87247baadc88289a80194f27f0aea78c74a",
-    "9211c0c51d1e442e5066ec8d6c86550a0b0fb60290ebe006a11f61a2de4e6d78",
-    "0764f49d0cfc23c512c8a4882c11a5da16fcad9b5dbb4a2fef966cf80cd09f2f",
     "a483cb56115448b1741c7c490ab35d967d40abe672dea04bebebf724388b9a0e",
     "4e12c918c487de4b84c43fe38391e5f5b4f4e2a1d664306c89378696ec58294d",
     "ba09092a6a352ea831e07029dbf11532a4229426b18d55ad186f38e064c1db59",
@@ -8002,44 +7990,21 @@
     "599f934134debb18620eb88416621172330c4d7cec48c3ca7726832070d5f44e",
     "8a752db9070958f27b7f2aed68999b463820ed06498a9a578ed811dcea747a3d",
     "2cd03c6c4bd01a93879cc45198ec019fcc63888c26b6bb63249342e5d5fc5cdb",
-    "6c1e0681a7ade8bfe562a12105b6ff9454e74955488fd6dc279bba4cfdfa206c"
+    "6c1e0681a7ade8bfe562a12105b6ff9454e74955488fd6dc279bba4cfdfa206c",
+    "d5ff811fa78d13ba42cb78d0fc3903df38bf20077fbd7f52adea2ae7ef85c973",
+    "48211a04938ce44a4ff151c2b915407dbf9ff912c5738d6fc95a7ab52a0813d7",
+    "f6a5370f6f77d7d4ff0a6c7a4c2874d8753fc53a8349ef48f5b2aaa33a2d9097",
+    "3ca09f83bd992fc13e600d697ae01bacb2af4f3fe2ebbdab91314de0bdbc961b",
+    "1c85724415b666fdf45907c49df9f0b17e7750003a82ca58b7adbb0a7bd7900a",
+    "a60ac7ef29a7c21f93d708a9dc71a69acdd760fe168b1b4f00af0d3e9ef44bd6",
+    "d7dbdffc5613219a64e879ccf2762f2bfd1514dec4b7fe11d6a91f5b41d35150",
+    "12a57ee6deb0c229dc78244af71f806d83f198da7754b405577a45d47bff132f",
+    "e73434d2e63f6e181670b877686bd912731cabe63a322f2ec37fa84fdd77b3e4",
+    "8900517cafdd0768d06e5ecb653e06ed197af6ea1fa1babbca19d05562ab00d4",
+    "e7f1489789e5aaf6b07f3d78759eaf7c9098f9d8efeb5e540d1091ba3e2c371d",
+    "b0795ef820cc95831f5a7b158ec7469607a416b16bd17b40b0c5735964d18fec"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "현대차, 구교환·도경수와 연말연시 캠페인…'현대 위시 테일' 진행",
-      "title_ko": "현대차, 구교환·도경수와 연말연시 캠페인…'현대 위시 테일' 진행",
-      "url": "https://www.news1.kr/industry/auto-industry/6373309",
-      "ts": 1796180875
-    },
-    {
-      "source": "Reuters",
-      "title_en": "South Korea central bank sees 2026-2028 potential economic growth rate at 2.4% on AI boom",
-      "title_ko": "한국 중앙은행, AI 붐에 2026-2028년 잠재 경제성장률 2.4%로 전망",
-      "url": "https://www.reuters.com/markets/asia/south-korea-central-bank-sees-2026-2028-potential-economic-growth-rate-24-ai-2026-12-02/",
-      "ts": 1796180878
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "전작권 환수 협상 변곡점 G20…李대통령-트럼프 '톱다운 협의' 주목",
-      "title_ko": "전작권 환수 협상 변곡점 G20…李대통령-트럼프 '톱다운 협의' 주목",
-      "url": "https://www.news1.kr/politics/president/6373274",
-      "ts": 1796181152
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "KATAYAMA REAFFIRMS JAPAN'S READINESS TO TAKE DECISIVE ACTION WHEN NECESSARY - FX",
-      "title_ko": "KATAYAMA, 필요할 때 일본이 결정적인 조치를 취할 준비가 되어 있음을 재확인 - FX",
-      "url": "https://t.me/marketfeed/1088658",
-      "ts": 1796181175
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "곽동신 회장, 한미반도체 주식 100억 원 추가 매수",
-      "title_ko": "곽동신 회장, 한미반도체 주식 100억 원 추가 매수",
-      "url": "https://www.news1.kr/industry/general-industry/6373303",
-      "ts": 1796181333
-    },
     {
       "source": "매일경제",
       "title_en": "엔비디아, 메가스피드 거래 금지해놓고도 최신 칩 공급",
@@ -15004,6 +14969,41 @@
       "title_ko": "Gitlab의 수익 상승; Outlook의 Okta 폭포 | 주식 발동기",
       "url": "https://www.bloomberg.com/news/videos/2026-12-02/gitlab-rises-on-earnings-okta-falls-on-outlook-video",
       "ts": 1796230256
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "US subpoenas Nvidia in chip smuggling investigations: reports",
+      "title_ko": "미국, 칩 밀수 조사에 엔비디아 소환: 보고서",
+      "url": "https://seekingalpha.com/news/4678786-us-subpoenas-nvidia-in-chip-smuggling-investigations-reports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796230347
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Frustrated over Huang’s evasiveness, lawmakers question Nvidia’s top lawyer",
+      "title_ko": "황의 회피에 좌절한 국회의원들은 엔비디아의 최고 변호사를 심문한다",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=121380d7-3a63-4608-869e-fac4c49316fa&mod=mw_rss_bulletins",
+      "ts": 1796230349
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Russian Strikes On Ukraine Leave 17 Dead, With Germany Embassy Hit",
+      "title_ko": "러시아, 우크라이나 공습으로 17명 사망, 독일 대사관 공격",
+      "url": "https://www.barrons.com/news/russian-strikes-on-ukraine-leave-17-dead-with-germany-embassy-hit-4483425c?refsec=topics_afp-news",
+      "ts": 1796230412
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Can the Tech Sector Keep Rallying Without Nvidia Stock?",
+      "title_ko": "Nvidia 주식 없이 기술 부문이 계속해서 상승할 수 있습니까?",
+      "url": "https://www.barrons.com/articles/nvidia-broadcom-tech-chip-ai-stock-76604ffe",
+      "ts": 1796230417
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
+      "title_ko": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
+      "url": "https://zdnet.co.kr/view/?no=20261203014241",
+      "ts": 1796230421
     }
   ]
 }
