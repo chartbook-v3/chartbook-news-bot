@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796183167,
+  "updated_at": 1796183315,
   "id_hashes": [
-    "e140ed02c8bb562ba3590b4b9ac0f447b68379be877dc92ae269cc79ec483bac",
-    "56aef698b2dca3863bf6a44c4d1dafbb6b3ae47c888a6939a63060f8f01ea865",
-    "839a3c91535a5e596aac31e808bde952052f44c017faf01672c24c32811deb49",
-    "101fac7a2a27a48d554dbd89a85b7054dca25390fe05f36641a681fa8b400f44",
-    "779ffae9320a0c7350b24c69ac3e6a3bd50286d6def472a4a9d463a98743959c",
-    "3bf35aab63b66e41251a7bb4ba17226eee071d722f3bbe64a5f7ae0eff08dd51",
-    "fe2607ab8321e075c53d8e1074c931614e4dde4d7b67101777e62985071b75e7",
     "42ed9c533b1d73646b3832f4929cc532e928c360a2f5deada281414d69a511c9",
     "9216395b3df3be4abc99c38d75df647df8b05af37e92b119d79f4a65b99142b7",
     "09d0e8b5f27d07ac1f690b01cd34b24f34a3a5c76ac9aaeee9448ef08627dbd5",
@@ -4000,15 +3993,16 @@
     "c4736444d815c14c2f3b935acf18f5da6fbed4cb915a661a055571a9a7806cba",
     "6432ab22060af50cc54ca2abc3254fe820eb7e9e1ec75c3d78b556f8affd92e9",
     "f12eca7ef1f609eaa8426a3c67c67e7407b3f6908e819b2d5872847b0c7b27bd",
-    "e0e1c864c92d9e3f46bc154d4e17b79cc01154fc721965c70473ca47b7887d52"
+    "e0e1c864c92d9e3f46bc154d4e17b79cc01154fc721965c70473ca47b7887d52",
+    "d28cdb9c3883b4a65d8a462fdba37dd9eeb6ceff3326b5fcde023a8095e78d8b",
+    "915f04ed01aff306be58112e7c0743dee73dd981685fd154d23a97a3c7c45a07",
+    "0fb192478e3f9214aba195ad73197ddd4d5f3db9584aae8e1f8abcc02f9bc1c7",
+    "c19257338260e0d7b45f0bf706bf0c69c6c48a5c3d27a46b9039217e70d57eae",
+    "5d7d5e189cb8820238e4987481e4399cdb1e38f4233c60fc4a1c3d88255f2c36",
+    "3caf1e1725e5d08464473b87688a875394c8b07aa209496607a05336e77ed5f7",
+    "3b58bf11008c96a49a67b666e648b6db16043ba9f8b7c59676676a975a6783c1"
   ],
   "title_hashes": [
-    "253e72b9313951dcb66133f596b1fedc9f63a556361060ed78eb41a814accd13",
-    "38c69ba50356c6dc38c3c90d8851f5fc6f5b820d340492fe57b6a2e1668dfa44",
-    "1df7d026eefda442f478fde46e6142462d01fc16f94c2796c0dfb55a56cd79d6",
-    "45b31dd85ce2af8c8743fcce4fb8b12f219e3ea1bc2628d0b6cafc609d304f95",
-    "68cf7d3e8ae451b1ddccdc9cb47ea6c44047624bc26d8ffeaa09967abd1be24e",
-    "e279e0107142636bf9e5d8e49babf3380fc69d9d796346412f43b7608917aca1",
     "da841bde0c0e67801daeea8a00a9eca876c1115e70e6f10be3a5b07cbd99e61e",
     "f77a7b3372e9625cc9a57c55fbf67264f78b561b18e5b88869c28385a2d0b840",
     "34bef0076b105263a7e15a5cd58580194617c6fecfa06c46500aa5720a0d4180",
@@ -8002,16 +7996,15 @@
     "726db2e05cff32c7ec12e4d18bac161182478abc83ebaca1f8f0a9462eba84e5",
     "254858a070780d8bc53c57623727be90f94ce190231684e4b180eb1cd84c61ea",
     "dca0dd1e8e9e390f6032c5fd7380f8a11305c27e833a3ad8b89ada8d5fcdbb80",
-    "51d740f3592f6c8fdab6845ffd6bdd60e4741e84725caf186042dab93d38989c"
+    "51d740f3592f6c8fdab6845ffd6bdd60e4741e84725caf186042dab93d38989c",
+    "2f9b322e34308819295e7459882041c3e3beeb97f0a8d1c800668725a1b50e1a",
+    "7836f589f297dc2048c1599f9252758b329116e88f02810c257699fb25b3b27d",
+    "98605de0157cc5b3f01957886e2056e2dc339ba19f643e3233cd8e56c9852bc3",
+    "93e759056381732d96ed965f75b4dcd90b465d9dacd85de6db14e82e2610eec0",
+    "2cf454a5964440f626678e6179e6d19d20b625b70d318505993334f3daa3c30a",
+    "65a38dbbf58d4e111263932ab08c9739600fe88d88aa4efef3328561772aefa6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "What the Latest Manufacturing and Job Openings Data Mean for the Fed",
-      "title_ko": "What the Latest Manufacturing and Job Openings Data Mean for the Fed",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/what-ism-manufacturing-job-openings-data-mean-for-fed-video",
-      "ts": 1796138447
-    },
     {
       "source": "Bloomberg",
       "title_en": "We’re Closer to a Recession Than I Thought",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 재정부는 260억 위안 규모의 30년 만기 국채를 발행했다. 발행이자율은 2.0488%로, 2.0400%로 예상된다. 입찰배수는 6.82배, 한계배수는 1.31배였다",
       "url": "https://wallstreetcn.com/livenews/3209116",
       "ts": 1796183105
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "2027 Tech Outlook",
+      "title_ko": "2027년 기술 전망",
+      "url": "https://www.digitimes.com/topic/2027_tech_outlook/a001747.html?dt_ref=featured",
+      "ts": 1796183191
     }
   ]
 }
