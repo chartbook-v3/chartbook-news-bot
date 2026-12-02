@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796207799,
+  "updated_at": 1796207990,
   "id_hashes": [
-    "21c1deb79205d507c7a533f097b525dbdf037289b4a1f6e694698eae5dfb4e5d",
-    "fe42f4432d19e3d59ff0499c0a2fc289c6ed0505735fde55d26c7c5a9f5cfd28",
-    "bdb3268652cd0253d72bd8fa13733f5c97af0df127b7ff98050f53dbe3ba053c",
-    "44fe1c61344f8e1ca247e025089ef2a800b8cb476bbe79849eddb45623bf6e34",
-    "db37fc509366398c90c25161f60b5610b63dced81820552e5993cd81fc866941",
-    "2a64221151519597bd2f153ef500910765d30df7ea41954f589ebc35a22385da",
-    "6da123cb89847820de0d0e1068cd899654378859c50c903d992fe10946a001c9",
-    "48f6048c3921b43aa51af369e047c61f68422def2e649bcce23aeabfc165c75c",
-    "6798f09b15f1391b3bcb5278902f04c41064dd87f17d5fc47c14cfc1dad86dd2",
-    "c13539670910d52a00d470299841b1d1976810564617ecb386d893ab0b00838e",
-    "7ca749c88be328cb0b9b7b1da76be45daec9be704968154d8728d6ca13f85a5f",
-    "f9a71be158b208209877b30b2395729a2324e4917b787457e4283479be501fd1",
-    "7dd494978a0dee5cf0a7d2fd17cc37c92cc5df540ad94fdd188bbf98b3ff2553",
-    "77891ae75999e3785805003dcc525b8037ce02855bc74732e3709e99187dd2f1",
-    "6a196b22660ea21c601635ae9b89dad31b5772df6951081919a8585f97215073",
-    "49655719c04cc079b2fd752adb7ed5e2001f3230f684a497d11f7a7b79b2ce80",
-    "3c038feadae9506cde0807916ac5907184901c83f890a76b101836299be7998f",
-    "9e76443ab3a46769e5d95e0dcc0cc574ba05274b7de2ef17e3fb5edcb7c71dcd",
-    "6d1f2450865228ccd91bb2961083882b1dbee2481fb5779cab7353148e24b549",
-    "6ed665bbdd6154a47e9ff5999baba7e27dd2ffd552aadca6a574b47628391e38",
-    "7a7dc06fd532b448684b1882656bb17dfe33bf9b5d3388e5f9ec8f723c28be97",
     "f9162c0aef068eac064fc5e3451895a02680a7e68d41012f1a098bdbd3e3e84b",
     "98ae2d305184f518d73a992dce397c7b44b0d523e5aaedbf426f6d3f04e91b09",
     "0733c5c61df4f060921a37e051c67e5585c809df407129849f6f5a4393576d33",
@@ -4000,29 +3979,30 @@
     "6d380d7f370cba920d660bceb69ccf6001158d0ea70fa2d7e7985b48dd77ece0",
     "084ddf3a314ef3fc57c9c22c7d35c60036b6b2570503d4c8e89fc892775527b1",
     "66d1779df30e9d62f05e8cd17436ccfbf4f3d3735c871cc914ee924f59d35759",
-    "5420cc4d1ee72c8ce06e4533bec335b08609b72a8875183a23f9cd9d72b65468"
+    "5420cc4d1ee72c8ce06e4533bec335b08609b72a8875183a23f9cd9d72b65468",
+    "f66d2a40beebf962295b4bd57736f5a7ded2db1be8907201997b7236f81ec90c",
+    "387cc938ca1526066ce0c75c8a4493ee5d697b29e0efa28ae2f9af54f8b1c791",
+    "252205476c6d5e287cb75d8f07986a586e96b4bd7f94519ee12d1d933bb8a100",
+    "345e5c834483debdb4d79cfad14e023d99e71db9124836ffc738841fe86be8c7",
+    "4c874e027be6e6ddd97e2ce3a0f759e2c8e003d6df32cd688a43e95ebfd93267",
+    "310d52630d2cd3176de5975c4f6ca39721648502046628aad696077b3f41388a",
+    "deb4e8f5f4d40239d735c4457e891a11737251399a048ae5780d8d799e4e9f26",
+    "cf19af08548388657fa89b3b17653cd5217fcfc18234b3fee92f7b7b165364aa",
+    "2bd3c2ae061eb29888e3f4331298950ab373655a73f406b1dcd7ac7cb45d18af",
+    "88887ce5cbb4240acf67dc38f425646a07ef12b61e0b9d57ef2c9efdc88d3a27",
+    "14708dcebdfd7acd71fe24c521c9c2789dc980086d9a1484550469315a501230",
+    "14aa97c93b00beb4c66dea8ad84b5f7696aa1fddccee02bb269e7dd5fc5c6653",
+    "18d5703b99215deab97a7f26283536a1473879c828b731c04d5548d0ec411047",
+    "94649e1f5237dfe3428cf389736437cf32392164be7f1bec97dc15d8c82b27a1",
+    "eba8e871535c85a03afa3728b5ef22e01dc49d85d37460b62e67e123c01b6ff0",
+    "f901070e20a5ca7c5faf19256df94eff610614b7df8a315f452fc18291f9b919",
+    "9db5f6fb8acaf7ff7f89c4d2bf920a40f898e63591a879b7760eb20dd46252bb",
+    "1663ae1ffc9a1945358b8272d17e0558bee68df008c9402e41091ce409ac25bc",
+    "0874a468f53139b1b53082ad0883f8d06c20c2a24436d77dd9155d7cdbf99e5f",
+    "4143948229d1e0410e3054268835f9def98de3ef9d15e6173725c78d66a6720d",
+    "70df54923762469f3357cad0b00fea848c841056e73129e3786e8f3abf59e0cc"
   ],
   "title_hashes": [
-    "07d58382c86a3ea2b8f9ccac6c3840d74748873b4992289924a9b0235ad80998",
-    "ef69ec5d21c7b3073c495a89c013334fd4b38475225440c3d2ae12a485241498",
-    "cf890575f333b4ec25fcf81d836277fb91c56affbe1739b6fd851518b997c2b6",
-    "0d002a8063df20099facfe396ff9ef93c976afd302548b91a003958a2c653032",
-    "5ce8fe6e905a4c5eeb2655963f8e89b77f026e990308aa185d2c65e5fbf27adb",
-    "6f8680dcce52ba0f9d5cbbde56f188252b336e18bfe5b52fa27ae06f1c8045d0",
-    "e9e2eed733e1e001fcae95e126b0b5975814bcc42587266ef5ed7b54ea1c1222",
-    "60381081cbf5905b14c20c3d118d3fd3589ec68cdef40c60160b8d526b4f7f08",
-    "fa52299a6beda68d614526d6050386b7f592ec73ef69b8836f44dbd3f8af2a8d",
-    "291cbf2058c61dc196a389a771dfa832a04cff9aac13eebbfd8dca2db343b7f4",
-    "f4c34f1f55b6ab918a19d235e7ffc9a090b4052dd56c7b1878c69e0d7b267211",
-    "038b3a0059b6982e4f1bfd6a147cef70526748ef67c95cdc9a684f6ceb9e5b35",
-    "0261da674b43889214f948b2f88c18c94732e32172746cf8b4e113d2299d9e32",
-    "e69e698243a721c0aa404b7d804f7d0a2ea993dc281d87d03da31c8689e69652",
-    "71ffe9cbac14d607118ac716a1b911b777def61ce34f42e7b2b0d6e36703eb91",
-    "2940093aba2e079ad7e61168bcc231d13762bb2b94d5d2ffaca26afe75b88eef",
-    "edd67cbf4f3c8a6fa138278b16e18ed6073e848eda96790cfc76d1e4f32107a7",
-    "3e21add8a4f5e046b4cd93d34dc742783d5348405c6b34a735228dfe60f481dc",
-    "2f2bfb80e12c668bcd464c3124dbf8a2ffb0a04e3336f31e5052c063bcbadb28",
-    "29563c22713b2c11c5e576ab5aab767040b78f731aa21317bb425168ca2e1d7c",
     "47b699bdb0d0095a0cce2c9a1bd773448ac43b9555a6f99b30f4bd60ae764fc9",
     "aaa72baa312c565e730c9723113fa185bd43c556fe32dd18474347a8b3f583b8",
     "5cf893836bfdb58c3c87f9c21a27361999c8122289bb0c08a57624450b51a54d",
@@ -8002,44 +7982,29 @@
     "49c27236785e9ad3ef23506add5b7290926c640d73b1d2b894bd60ec3d3bd986",
     "fa1121e19ce13ed08f65e434f7a80bc1a37fe125d392fd1fb62fa2e29c1ca918",
     "05d6d9c165684290b2821d86e9f9e6d4e049146368316eb414edceeb3511b1f5",
-    "097db06cdb9fed65478c484d423d7b80eb0e59a7eca46c93728ccd7252b6acab"
+    "097db06cdb9fed65478c484d423d7b80eb0e59a7eca46c93728ccd7252b6acab",
+    "07e9c9203a5b7e394f99b5957e9792d1a819bae0b3e0b31c969bf95106eff247",
+    "7008743a14b289798d210b17f9b5478c583584a980d310fda0d68af85e950ae3",
+    "bbaafe6b7c5a85597eb35df31868bb63e175f72f362c6d403162652028367bd8",
+    "b9e46f33bc8d0e05d46e96b47a15ec3dfe26d27df32503cacda5706edee445a0",
+    "5019e20c304b5ab50858e4e52bfa07931809e30852e051d71e52453a3fdf2235",
+    "f02b31ac9d2ba842ad67aefec92eb849c4ba9eb7e4c4e5ea62d9063964e585ec",
+    "2733f73a178c6dbf52773f0bde99727be9e8b879c89278b6efa7e33f4247aba9",
+    "26e8a62e107ca17e2130fa894141a72a64890bc9ccae5743c4d5d4cbd4f21d73",
+    "94ab845c0c475504823f7734575cbcadb4f53dd758c8f2b0328fb1b3dfd50801",
+    "fccf1877572f04edf31a867e5aa1b327878185a49ed57bcbff0f477dc94dc620",
+    "2cb890f1f41e52ade971d750ebeb8f6d2cb2636ced71fcbfa128c26c8c42bbb0",
+    "0f845a2ebe4604d10dc10f96ab18039d20fbb0d765ba6cfdf18c406cf736dfbe",
+    "f89f35921c8b450bf52ac7f0923dede6fdc8f8ceb72c032047ee74ca0b784c7d",
+    "335b97d203ed1f771d71be967a4cb0d5262e00543ad525166aee28e19912a0a0",
+    "eff7d9bf583c227032fcb91b1cb9ce2072343225fdb6768a68ec6a7a03b1fcfc",
+    "56242b86b231c9fe483c769e5ea52c5f2e23e4de74a0cd45e6cd0df6447832c9",
+    "c7e0ad689ce638bd1ee123197de9823f669caa838fd5039b2d0e0cf5e8503ff2",
+    "ee772c97967f3c80c1e4da844743752fac0156a718f6acd2b42d2f70811ec0f4",
+    "e1c1e7a053302d1488bff5a1dc03c03053e8ed8d991c0b85bb12995b941e5819",
+    "8a7cdb40e10750610ea1375e2614ed16d7170326f9340a28011f1d18433b2e94"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NEW ZEALAND TERMS OF TRADE INDEX (Q/Q) Q3: 0.2% (EST 3.6%; PREV -9.0%)",
-      "title_ko": "뉴질랜드 교역조건 지수(Q/Q) 3분기: 0.2%(EST 3.6%; 이전 -9.0%)",
-      "url": "https://t.me/marketfeed/1088503",
-      "ts": 1796161638
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "트럼프 “한·중·일에서 생산하면 막대한 관세”… 중간선거 패배에도 관세 옹호",
-      "title_ko": "트럼프 “한·중·일에서 생산하면 막대한 관세”… 중간선거 패배에도 관세 옹호",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/02/YJOYOGSRTBHSZAXMNHYBOGFIMA/",
-      "ts": 1796161698
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Enhanced Group Reaffirms Leadership Continuity and Upgrade with Extension of Co-Founder and CEO Maximilian Martin’s Contract, Appointment of Tobias Buck as President and Chief Investment Officer, an",
-      "title_ko": "Enhanced Group Reaffirms Leadership Continuity and Upgrade with Extension of Co-Founder and CEO Maximilian Martin’s Contract, Appointment of Tobias Buck as President and Chief Investment Officer, an",
-      "url": "https://www.streetinsider.com/Business+Wire/Enhanced+Group+Reaffirms+Leadership+Continuity+and+Upgrade+with+Extension+of+Co-Founder+and+CEO+Maximilian+Martin%E2%80%99s+Contract%2C+Appointment+of+Tobias+Buck+as+President+and+Chief+Investment+Officer%2C+an/27422516.html",
-      "ts": 1796161727
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US API CUSHING STOCK CHANGE ACTUAL 1.6M (FORECAST -, PREVIOUS -0.666M) $MACRO",
-      "title_ko": "US API CUSHING STOCK CHANGE ACTUAL 1.6M (FORECAST -, PREVIOUS -0.666M) $MACRO",
-      "url": "https://t.me/marketfeed/1088504",
-      "ts": 1796161856
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "[뉴욕증시] 엔비디아 3% 오르며 3대 지수 상승 지속…'속슬' 15% 폭등",
-      "title_ko": "[뉴욕증시] 엔비디아 3% 오르며 3대 지수 상승 지속…'속슬' 15% 폭등",
-      "url": "https://www.fnnews.com/news/202612020625538287",
-      "ts": 1796161882
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Commerce Secretary Lutnick won't testify at Nvidia hearing next week -report",
@@ -15004,6 +14969,41 @@
       "title_ko": "중국, 2026년 경제 성장 목표 달성 자신 - 신화통신",
       "url": "https://t.me/marketfeed/1088825",
       "ts": 1796207798
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Wells Fargo Reiterates Overweight Rating on NVIDIA (NVDA)",
+      "title_ko": "Wells Fargo, NVIDIA(NVDA)에 대한 비중확대 등급 유지",
+      "url": "https://www.streetinsider.com/Analyst+Comments/Wells+Fargo+Reiterates+Overweight+Rating+on+NVIDIA+%28NVDA%29/27423847.html",
+      "ts": 1796207958
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FRENCH CABINET AUTHORIZES GOVT TO USE ARTICLE 49.3 TO PASS BUDGET - FRANCEINFO",
+      "title_ko": "프랑스 정부, 예산안 처리에 헌법 49조 3항 발동 승인",
+      "url": "https://t.me/marketfeed/1088827",
+      "ts": 1796207965
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Rubio on Iran: We retain the right to address any imminent threats to our forces in the region",
+      "title_ko": "이란에 대한 루비오: 우리는 이 지역에서 우리 군대에 대한 임박한 위협에 대처할 권리를 보유합니다",
+      "url": "https://www.financialjuice.com/News/9876107/Rubio-on-Iran-We-retain-the-right-to-address-any-imminent-threats-to-our-forces-in-the-region.aspx?xy=rss",
+      "ts": 1796207976
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Secretary of State Rubio: Iran’s economy is in a tremendous amount of trouble, and it's getting worse every week",
+      "title_ko": "루비오 미 국무장관 \"이란 경제는 엄청난 어려움에 처해 있고 매주 악화되고 있다\"",
+      "url": "https://www.financialjuice.com/News/9876108/US-Secretary-of-State-Rubio-Irans-economy-is-in-a-tremendous-amount-of-trouble-and-its-getting-worse-every-week.aspx?xy=rss",
+      "ts": 1796207985
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Secretary of State Rubio: Trump open to meeting Kim Jong Un",
+      "title_ko": "루비오 미 국무장관 \"트럼프, 김정은과 회담 가능성 열려 있어\"",
+      "url": "https://www.financialjuice.com/News/9876109/US-Secretary-of-State-Rubio-Trump-open-to-meeting-Kim-Jong-Un.aspx?xy=rss",
+      "ts": 1796207989
     }
   ]
 }
