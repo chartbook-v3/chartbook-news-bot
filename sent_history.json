@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796248485,
+  "updated_at": 1796248640,
   "id_hashes": [
-    "3bf4f7267c566112f964dc6fd921d7a6a01e466466a77bcc96ead16de0943bf6",
-    "a8a5cd233a8087d46c488271711dd78fe609924cd9590013c084ce69d79b7377",
-    "1e418421d0bc2c0f507321121df81a11ba68b4701233e52ab6f64f5e57255ef0",
-    "2f182c79b1e102ace33f29668cbdfdfe6817128f18982f0aa07ca31cf0ec84fa",
-    "8c0cd6bfd5c72f9615013d96729df28b15cda4ee38bbf4f1d4b293702f71efb1",
-    "eacd229ca59bb91c9c65114d22590a4fd6ede2bb4ae3a628bf970a2bf9decbef",
-    "f9522ddf309d788e4212673eaa5797e33ec5bd3ee5006a4b668a3005b5230b9d",
-    "ed088fdee40b0ddf9936edbaa9bc57adaa33e6a09747008762e93c44e79a558e",
-    "366ab24167274f023308aeb5e103c2266f1bd4ed7dfc2b4a1a372ee59d8a0224",
-    "bde20a66c130df64d7daf10dad7f95f0efdcba982e4516a3fa84ef66d4ed7581",
-    "06cb5c770d818725ec48dc1c722a949ca27a2a0e84d16bbc3244caa03bf0e18c",
-    "8142b6dcfc5c86acea693277f7c29228881048db3eccf5e44342a7226eea82fe",
-    "da70a167ef23b0869fc61fa3bdcca8a537f57e258f6db772d840a3ee69e8dffb",
-    "7a67eb14d86cdaa51f98bb92401c0efed2d63bf47a86cc9198a1926d44c3c716",
     "0967b78485188ac2123d6859eaf98d6483c699e7595759677d1253ecf7879d52",
     "dbf22d4eb0ca284fff1ce7424627817f6ff4848710d8ab29fb4aadc5d028dff6",
     "bf065d2e4c9322da160c67412ca48e8ffd6e1120d6e2c4115140086fca179ae4",
@@ -4000,21 +3986,23 @@
     "d28d12d2b229b055583a17f0ee04821072514bf40309c7fee4353a727830737b",
     "8a3a6baeaf4da173a643145b57656172bb4d728028427623aad7ddd223dd89b8",
     "bdbe3965678c83382705a773885ab6904dbd6e3bc8124a9c2bbd08d1bea9c458",
-    "6cd0a428a38d6651d76c949a32190d87e7fc5affbf03854274c4647861f6bd76"
+    "6cd0a428a38d6651d76c949a32190d87e7fc5affbf03854274c4647861f6bd76",
+    "adcae7d405426ed52f90701b81b43f27a77747f525d5145bc717c97c4610dad3",
+    "2b5621b8f1e0f2faf7f276ea1dce4126a646f994a98127b6cbddaa5a93458c89",
+    "78ae01d163b4375f9311597ccd9b60b4ee53ebbe53ecba78ad07539d751d5307",
+    "5659e74d9498fec2d647c66917947f5faeb7cd5193162ef9ea6df94cc160d6ac",
+    "91be0c6a8f882eff4a85855f53c6dc1f98f4cf222aef6b7ff353ac6060aafe31",
+    "17e44739614249283741b4648f0f232f193b60ffc43daef4e050ac1755b04769",
+    "0fd3601671c34039e41c62a4f78941aef4680090cee324d4892130defa7c1558",
+    "7889445478a502b0ae3d2d76eba2ee72fb61ac6e1ad6a307e5a4e8916c64612e",
+    "873a925d37f1d901a91c9545eddc86fc67f6ed72af27aad863582081bdd4d3f6",
+    "dae04681eb7b1a8645c242d40a5e4ffd7fba24f6221c311d30bf6ac2427eb178",
+    "864abe0857e650f570c642c95ac020df8ca7b952303c16e2effdb5879bd1a32a",
+    "776344dc6ff0023ed15f4ab3b3ab75067aaf7c9fe4abe4a01ed0755a8bde8227",
+    "ac1ce04fdade35af291c44695a662f88db015c67dbd0c9b7751bf4a46d921630",
+    "dcfcdefb18c91920f1db1c5a92a7756712fb38de658778ab7bab3ad8de7ec9f0"
   ],
   "title_hashes": [
-    "124ef084f82c37a7ce09c6ff3625e53e0b4eb394b52afc3cc41be296ba0ac158",
-    "d707401bf2398ab75a4f45d5ecbc03205f89a52b3e802e12ac61cc4c46235c76",
-    "0a52da74a6c8ed481a7ede07d00449676d65314da1b3d26eb4be53ddf0fcfd77",
-    "621c8c7e545dca1bd2b1c4cbe257b846083fa0d077e142cb618c751682b5b920",
-    "8b8b50ea55a73c443c654ae5fea3125ddb55826051f3dd6210b497c36cbc8f1d",
-    "b00801df45ea31b8532ece19cbe90352b63b7037c44bb7ec30e4d118d5e1e2e9",
-    "1e73f170e502b34c93dc134302dfb967f7b4aaa1172c01503306fb80a431c580",
-    "55338bfad99ea06e2c00dc66c2bf7cd7ef18efb16118e9a79631c87682264f02",
-    "8e7b5908f996e490df20ff33579565908bdfb6e69546a167ad1a4a00e29b13de",
-    "6e042d76e09473b033dc821eb0fd8593b01529d2d8ac67f0eb025155596973eb",
-    "bc99d92f2077a661c3965e2f10586aaae70a361228b440d2b513a89727399b6e",
-    "a7cebf91c81ccf2ff5359b3f98b6d9f87cd37e41bfe2cc2e46b0dee6f04981c5",
     "701ff1d069413170e3c9548b0fbf7e4c4e4a1172ce43fdb97e27357fd397808f",
     "db463062b3b618ca751066f28ad61f051d41834fedf1bd84a581dde30dce351e",
     "fdd95bc27cdf5b2a008470cc28ff286127331ef57b9df533f7467e73b49c10b2",
@@ -8002,23 +7990,21 @@
     "18bd504788bcaa2e76ec119dd133f6206d9ab7916c9b447e008a3193fdada0ac",
     "1f34f568fdf47c35f7523c7af2c8334fad38209e6a16890e077dab743e31ac2e",
     "190ea80bb4123d3b1239fe9105d391da4d37fa74a0ae1ab7d94492b2e88e2be0",
-    "e47797c2de62ecd8f5f30de59a0e6c1bd29251da3b4e6d6c49d02798037ecc2b"
+    "e47797c2de62ecd8f5f30de59a0e6c1bd29251da3b4e6d6c49d02798037ecc2b",
+    "2f76c483c7ab30d45f02114abd5d51daebe3bad803841c0309cac1f9b6f455a9",
+    "45e51b403202cc39130b3930ee4d9abd26ea16b50b4ab2cf477ab601e7b359b5",
+    "4233a775e0ae0a072bb230cd0891e87236bb2dbd310bde2657db705950a14580",
+    "fa39f9d6e0fbb6b9b20a924a1e627ea182823e439f21971fd59fce34ff4cba8c",
+    "312cddbbf01f418294388a6e7b6c6e896f11286395d89ae4da3780b73179d6a8",
+    "efd6abbc3c61520ea675c0fd97b72f00baadabec222203f0a0ac0d773170501f",
+    "9fd3aff16b7e588ad2f5c002d689ae992ce406ccd49b25877c46e43b04129fe3",
+    "358051002272b0c07699e50802f3226220c38acaf185f4478e4dee6395dabac0",
+    "7c3356f60388d0ca080225ababa0510fba414451589ae52cc2af9b4f333269e4",
+    "07d4205768fc5b965021f7c058ba93abbc88d7e131ab45dafd9eda0ac9c066a1",
+    "9910dc7b6461089fced685c19c32c1057c48c3a7de8d1ede1e3c5c342d668882",
+    "4164ff7a0e4e12e1cd756f256bd0d466d3d87e5b1b2d35c73440eb13d1fd2491"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Signet Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-      "title_ko": "시그넷 실적 발표 임박, 주요 애널리스트들 실적 전망치 수정",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63779918/signet-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call",
-      "ts": 1796199259
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "IRAN CLAIMS TANKER HIT MINE IN EASTERN HORMUZ WEDNESDAY- TASNIM",
-      "title_ko": "이란 \"수요일 호르무즈 동부서 유조선 기뢰 접촉\" 주장 - 타스님통신",
-      "url": "https://t.me/marketfeed/1088747",
-      "ts": 1796199330
-    },
     {
       "source": "MarketFeed",
       "title_en": "SPAIN NOVEMBER UNEMPLOYED FALLS 4,234 M/M",
@@ -15004,6 +14990,20 @@
       "title_ko": "Consilio의 CFR에 대한 Moody's 등급은 강력한 결과, 성숙도 연장으로 B3에서 B2로 상향 조정되었습니다. 전망은 안정적",
       "url": "https://www.financialjuice.com/News/9877053/Moodys-rating-boost-for-Consilios-CFR-to-B2-from-B3-on-strong-results-maturity-extension-outlook-stable.aspx?xy=rss",
       "ts": 1796248484
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Netskope stock climbs on earnings beat and strong guidance",
+      "title_ko": "Netskope 주가는 실적 개선과 강력한 지침으로 상승",
+      "url": "https://www.streetinsider.com/General+News/Netskope+stock+climbs+on+earnings+beat+and+strong+guidance/27428995.html",
+      "ts": 1796248578
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Blue Bird stock sinks amid 2027 \"investment year\" outlook",
+      "title_ko": "2027년 '투자 연도' 전망에 블루버드 주가 하락",
+      "url": "https://www.streetinsider.com/General+News/Blue+Bird+stock+sinks+amid+2027+%22investment+year%22+outlook/27428993.html",
+      "ts": 1796248582
     }
   ]
 }
