@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796239076,
+  "updated_at": 1796239227,
   "id_hashes": [
-    "5c747ef828c2abb23c88492324eaa81a9fb65cc9e189b00055dba8eef718fac8",
-    "ed7cb8c81a6a2a55d4f30b8550121f8215bbe118bcb1725252a8e4b0fa325a71",
-    "f0f57ffcbd56bfd196b2f2f08435e9536008d6f0386a8e60236950d97c6a4b2e",
-    "00afdbf6f9b7b03f8e4bdaf90fbf3c5261aa065a6a519549da8a54cde754e8ed",
-    "07761a805d66eba536c49cb1278535f9bacc7d1a613dadff452146a79b0cce48",
-    "f3102d336c9e646a445fd22c64d51a2bd47a95c2894a936daf41a30438fa8e44",
-    "7095322a2140295d63844b95532f0d920d76ead432771ac64e30b2aedf74868a",
     "3b16455c5b5ddff10ab1a953830e7e123a4e011845c1ee35ae66d9e72f7817b9",
     "4742a10828d5c9607c3c4c19b20dedcd5c9e732e5065aa0c3984bfa4b1591243",
     "42b18d848839fdfc6c7d0859f030cc8a05f2a44010d271dcd316a7b1cc9080d3",
@@ -4000,15 +3993,16 @@
     "13cbe71d0dfa0bba5fcb864155f3b2bbafa894b5ca8c56de802d43580e067d9d",
     "927ef6db999eca6ab9084683164fae44ae33fb8521078a8d250095c72e99aead",
     "d175d5520b586c113425c7dabdf1bd77b6f999c85f2ed9ea3c958d29f85dbb87",
-    "50f7d051b4af5b2e8ea90e36b59a7dd52157749585b17f5788d1b71b602b435b"
+    "50f7d051b4af5b2e8ea90e36b59a7dd52157749585b17f5788d1b71b602b435b",
+    "40a2d53911d5b671b2397c487a3a44516926d21a27d46101d941607daad2eb2e",
+    "07f45835222d6df7c483aef631aafa98e25d2fbd2e3e951532ab7ec796f67e11",
+    "23330f43f0b5b5ea25978340bf13bea01ed698101695fd41be25d0fd2ddb253b",
+    "401f88c563d052f6b5843e895656bfe5b2aee1b735537fc1ec292038fccc3772",
+    "0195a044aaaf7d53fec5cd4a8d4ebb42fd4c0d41337cfbe3a413b3e1f28bce5e",
+    "51a26161673399371ccb3933ad57c03d2033fec312d0646296bf0c2ef53ed442",
+    "936045cf942dd031d56bc2aa421dea47a0e5ba61e186e9c794713bcf854a570a"
   ],
   "title_hashes": [
-    "436b9d6a917e205accf812e3b65b9df07d7bc71b1ff1febe1fd969e4f4136545",
-    "d6a5674cfb96c0f81a0eb439fa5ac0316b80a8354f2a7034ca42f72d6b924f2b",
-    "7b19079e197b42f2b2abf466e8dcb4072065e2b45df047cd0b415be1a2e2e042",
-    "638222ec08e7aaf333a9a951e3f521ff273f18244e0683ac725b8a11969992cc",
-    "787b0532058f6901d4b6b705e280fb0282264f09b4234bc300df5bf3cb658a87",
-    "b17927a40052fa6e1e8c10db2cb0c1ffd522e95dc2be9ca3174e934b7a6d61c6",
     "60bb2911540a210c03635be11993d13385c482312dcbba95e2f53997b158fad3",
     "b7577ae96d116b5887eebd14bec8f339286eaca21753017bd1dfcfcf30ddb64b",
     "94d7ee2525504a35adbb522b77c1250c36273178f69c768834854fd87e6551ff",
@@ -8002,30 +7996,15 @@
     "ec671c1abedca77dcfbbbe087b4b76a7edc6b8afa98192a874d2ab2672ad4c79",
     "7682614ec1a90f5e940421eea59d8942b796be950a37fe6b979eab819f9a261d",
     "fe639135956f2b347d0e5b45c1ee59ffe0863e6fc0fb2c8a52c1b9a29798745a",
-    "6409a15a4fefd465c998f5add777baf6a8e57a24727e0329e3c77376c7436771"
+    "6409a15a4fefd465c998f5add777baf6a8e57a24727e0329e3c77376c7436771",
+    "c7e5aad3f8a2ba36e7cd4659605e258ce8bbeb346f13b0fc0b97904ac96a6af3",
+    "607d9715e658df29d900f2b934b837b6cf85356c37b471ebe7a3715b2cc44f31",
+    "74f5a403e2b95e94315f3416e8cf117eab1417852787f6f3149f6e8e07e73f6f",
+    "186bf31b973f76cd316b0d2b7fcf815fb26a08b8c81caeeeeafef2d7619a6233",
+    "11423acd799a9d492da58141548cc3a5af5e64c4985f41ad577fd91ef4381ee4",
+    "cbf2d23f274962d179e9037bd1d40fb1c9fc21dbacf24cafae1f16481a940fe6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "RBC RAISES NIKE'S PRICE TARGET TO $40 FROM $39",
-      "title_ko": "RBC, 나이키의 목표 가격을 39달러에서 40달러로 인상",
-      "url": "https://t.me/marketfeed/1088703",
-      "ts": 1796190893
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "\"김정은 국빈 방중 다음날 김덕훈 北 제1부총리 러시아행\"",
-      "title_ko": "\"김정은 국빈 방중 다음날 김덕훈 北 제1부총리 러시아행\"",
-      "url": "https://www.news1.kr/world/northeast-asia/6373516",
-      "ts": 1796190958
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "용인반도체클러스터 동일하이빌 파크밸리 2단지, 4일 견본주택 개관",
-      "title_ko": "용인반도체클러스터 동일하이빌 파크밸리 2단지, 4일 견본주택 개관",
-      "url": "https://www.news1.kr/local/gyeonggi/6373527",
-      "ts": 1796191256
-    },
     {
       "source": "연합뉴스",
       "title_en": "[속보] 시진핑·김정은, 중난하이서 부부 동반 차담·오찬",
@@ -15004,6 +14983,27 @@
       "title_ko": "청문회 사이에 Huang은 Nvidia 무대로 복귀합니다",
       "url": "https://www.barrons.com/news/between-hearings-huang-makes-return-to-nvidia-stage-b9f1b1a1",
       "ts": 1796239075
+    },
+    {
+      "source": "NYT",
+      "title_en": "The Most Glaring Contradiction in Jensen Huang’s Testimony",
+      "title_ko": "Jensen Huang의 증언에서 가장 눈에 띄는 모순",
+      "url": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html",
+      "ts": 1796239101
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$XOM - EXXON INSPECTS MAJOR VENEZUELAN OIL PROJECT IN POTENTIAL RETURN",
+      "title_ko": "$XOM - EXXON, 잠재적 수익 창출을 위한 주요 베네수엘라 석유 프로젝트 검사",
+      "url": "https://t.me/marketfeed/1089227",
+      "ts": 1796239165
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "报道：埃克森美孚正在对一个俄罗斯持有股份的委内瑞拉大型石油项目进行考察",
+      "title_ko": "보고서: 엑슨모빌은 러시아가 지분을 갖고 있는 베네수엘라의 주요 석유 프로젝트를 조사하고 있어",
+      "url": "https://wallstreetcn.com/livenews/3209590",
+      "ts": 1796239172
     }
   ]
 }
