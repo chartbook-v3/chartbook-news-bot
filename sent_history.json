@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796241768,
+  "updated_at": 1796241925,
   "id_hashes": [
-    "7fb984e13ab6b2cd2f41777e9155b6f05afcb69190f09620e607b5e599bff4f1",
-    "be928b24c6416b298808d0f938689bf4476f6b62c108a2ecbfa942d998fb5a45",
-    "c3138eacd3835d3a04f0ce298ffc927826273ac0398d9bd8e53a087a632eaf10",
-    "30e9c7975a6f1789c60dd54728f6d822012a957375026423c20d487662e60800",
-    "6f981ad1d8470c5ae728a8adc5b3f3d6404aaaab86cdf0e38f27975f5a47d2f2",
-    "a07874d97b4e7ae6b4c5380c6ba76387eaef132122e56bbcace81e95824f86dc",
-    "e5abd6cbe3b6158251742dabfeab75e9d0ef4fd0d12c1aa8e869bb439fef86b9",
-    "f17f72f50c57915a77ea85537b2a72ed6cb7f6e386a2eb867403b9c003e73456",
-    "4effcbed236baead07380a6fc1109136b63e5392b02f548a4e244e1e36987d39",
-    "4afbe35c7c13f631c17965aa1897512a20e76c48ac20079f53fc02d3eb0ddd27",
-    "25544bd3fc28e9e0aef13a5c06cc775eac3942f18245b9e9f9bd9d50629be158",
-    "28e7b8837dbd7da9a551da0221decf315af0bd1ee782bb8a54e1dedc672a2c15",
-    "5d04b308a6bae266c5d6a0020505ef0ba0336cfefdccd7c0d053866f777c04d8",
-    "e3b5066a10ede20e66f62f075a0e0f19010ae50e3858e61330b79f1d72da0872",
     "0cf5ac58a2cc837f01550d79756f0bff6d9af7bfcec749b77aa0634b0817de14",
     "d451ba28752ecbfe1dc8a887ae82437deae9964d80b32fb0fb2270f6d31338b7",
     "b852ec23773959f1a7e6a078960ce3a8302532f2c19886dae6544e6843ecd41d",
@@ -4000,21 +3986,23 @@
     "e2737e7c060b311ce5077d60876b13f6ea719757723ec938ce8615676b4d344d",
     "93ec9a34249603e81d0034f9b146694eb08ebf1ab330218bfc2dafbfd9432d22",
     "5d52415873f27675199ff8b104aa3b0359a814f95057bbf196c584c4df0aecb5",
-    "85d4c2cf65c9a129d23949d45923662360a00daaec5cf13f2896e367f2c63340"
+    "85d4c2cf65c9a129d23949d45923662360a00daaec5cf13f2896e367f2c63340",
+    "9b52443564ed625d53f0d826fa39e4f880764169168528ff6fb379bf67ba230b",
+    "d5049415853ea28f75bacb70eae758b2734eaf18041a0f2894425b89697ee841",
+    "ab73d6f8523323e60bd4f92d50b25e995c5d2947d6a95eb72a82486d32669d7e",
+    "acb137c5abc34e238b54178fb599738d60b8518cbb030d182b70ad84d29d8d16",
+    "6185f402e0394ec27ea67375fdf6f05c464d220efede7d603ea51033c720ee46",
+    "03d2ff83addaf56fdbbddeb086bf828a6d2e333149ff3a7e923a1502e2c5ca9e",
+    "0a64e427b569eed98e4a78aebb9895cda0a99b0db7cf21677bb7c437821646b7",
+    "c7ca9f60f54f90504cfb6e71aa6c605ec03defc0c539cc8080a565622beaac2a",
+    "c976e13dfabae075594a636830010bdb0e0557ff58e437f4ca3bead2b1172dc7",
+    "dd8255cf52c90139d1aff17415479f84753d85945c121a8943807c937de3e8fb",
+    "ebdb5b4399b844932c482a9f5c3facf36f827eb405764310cd8f2fcee759b643",
+    "c4685891da0139f810fe7294f09a2d66556d9c451964ec14bd08d2d684f60a5e",
+    "039f81bde8a773ac915d35f13f937208fcea96d3455caafce6aa8923712e7f16",
+    "5822130803065cdf3c87c54fbd1b6885cfcdf27755393b69613096f8ebfc3217"
   ],
   "title_hashes": [
-    "90399a6847dd49f141bd9a19606f2fa199d4d57c3fb3cfae3b153e5b6e346470",
-    "161bb1bcdd238da10598dfab01771a1d683218b273d17e07f97afa12d1cba84b",
-    "61a17b3b8a3fa129dbd2306c4edfe66d997d6e3d64a616634efb865fe71261d7",
-    "5840690be04e73f4a52ca690a5a3576f3d071ad82ae9847a721c8a43d8ca768e",
-    "7dcbca42140874a778dffe23c0ecf61b9a52db6c61d6e67c49c4ff4da11190c1",
-    "5320db21beb2fcc4e33a6aa6c1a77acb7650709b4c3ec245b6ee01343beb354b",
-    "56892a324f5be468c4ec235736239ec3ffb283b9e5960ce6e588434fe4c3afe2",
-    "379918a27f03f7d8c971c208894dd690e7eb0a1c1c3faf24d747eddecf3decc6",
-    "2c2cb76375e5b128108dd28670d56014aeb992c42d1ea52f3a798ae9a5764b03",
-    "76fe4758a6a3becfdac0e5b8b73dded6c3fc4299ae08b2009217857bb323b112",
-    "a2306f49c2ae5f69f891d8abff7e81dd569e269ff2e1c0d1ebfcf8025d48e545",
-    "e66ea2257fc40de88da9b7d42349af64b5acfc4c715bae70bc68bbe60f5d71e8",
     "50066c6c35517151d1ffc160970cd298eeddd133fd4773ac30e3a9d6d2ff46fe",
     "9df5af55ce995667fe347adf3441a317fbec3ad0225dce467b087d613488d2f3",
     "243b0f5a2b2769d2f14c7c5a06b86117f9f6c44a72fab6821f193cd7ceda5b72",
@@ -8002,30 +7990,21 @@
     "b32acf7a28fa225de0067577a9d63e4915eedb85069748819902d93f38e45111",
     "c8bcdcbdbb9127cfc7b3b862a1b562cc86cced3459d2fd140552711ac6ca36ca",
     "53289cc873181261c8aa821ecf846481f106c66c8f59b38f19b4b1b4e3a26b16",
-    "d6c62a29ef70fcbab773b439959e9d4f3a5d73cfdd4a799216b85baa41947f38"
+    "d6c62a29ef70fcbab773b439959e9d4f3a5d73cfdd4a799216b85baa41947f38",
+    "1b24aaedcf14a42ef5e65655af24713e94221853dbc703b17f45f16e7d2d1067",
+    "fb5f73af0fdab76a484084e2bf718f91e90031cc1143c1176e85a6b052c18a9f",
+    "6d494b7e6edff6212b91bc25f4baaa7aca95242902af9b0d66244e076b0120e9",
+    "273a75af1d1897905ecb5bb675e2b025343246474adff95e61f542a928276d80",
+    "1284f48d5bb0629d9159d6f24a5449251d65132ce681ee8356842209cc7f15e0",
+    "31452fb075e9032c426a2337ad4d975b36471a935512509bf2121d7528fb4603",
+    "4e3dabffc3a24d0b5818f5ada60cf53f0cbfdd4f1f9a430427c39a8a58ea0d4b",
+    "33e4c12c99cd1701095159e5a2e53451ef886b9dc1aaf381be8c09ba7e5f9a87",
+    "7222ebfb679151a6badcf394a4c37ca3d7fffa6fa7a7c2caf640c3d6c2fe867f",
+    "82db6df64ad135ff9a7e39de4e67fce8af553071d0f1a081de438729394fa461",
+    "0b18e517c8b3431db7b1a5fb02c2a17e614b7a097c5e33d5c9efd6408f264b69",
+    "a819d4e7f6c44e03273a32d5bb1b8ec74c8abd0c294140a723437084b4fc318d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "이례적이었던 코스피 '반토막' 조정…\"12월은 반등 본격화\"",
-      "title_ko": "이례적이었던 코스피 '반토막' 조정…\"12월은 반등 본격화\"",
-      "url": "https://www.hankyung.com/article/202612024103i",
-      "ts": 1796192321
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "\"젠슨황 불륜녀 연관 中기업, 엔비디아 첨단칩 서버 400대 확보\"",
-      "title_ko": "\"젠슨황 불륜녀 연관 中기업, 엔비디아 첨단칩 서버 400대 확보\"",
-      "url": "https://www.news1.kr/world/usa-canada/6373584",
-      "ts": 1796192387
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "고영, ‘스타링크’ 공급망서 추가 수주… “4분기 산업용 매출 사상 최대”",
-      "title_ko": "고영, ‘스타링크’ 공급망서 추가 수주… “4분기 산업용 매출 사상 최대”",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/02/5XYXHE5WBRCXTHVULBDZXGCVTM/",
-      "ts": 1796192473
-    },
     {
       "source": "조선비즈",
       "title_en": "금융위, 가상자산 시세 조정 핀플루언서 수사기관 통보",
@@ -15004,6 +14983,27 @@
       "title_ko": "https://x.com/MarketNews_Feed",
       "url": "https://t.me/marketfeed/1089250",
       "ts": 1796241707
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Incoming ECB Leaders Unsure How Transformative AI Shapes Economy",
+      "title_ko": "차기 ECB 지도자들은 혁신적인 AI가 경제를 어떻게 형성하는지 확신하지 못합니다",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/incoming-ecb-leaders-unsure-how-transformative-ai-shapes-economy",
+      "ts": 1796241857
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"금리라는 칼날은 모두를 벨 것\"…고금리 시대 내 집 마련 '비관론' 눈길",
+      "title_ko": "\"금리라는 칼날은 모두를 벨 것\"…고금리 시대 내 집 마련 '비관론' 눈길",
+      "url": "https://www.news1.kr/realestate/general/6373797",
+      "ts": 1796241919
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "물가·금리 공포 덮은 은행·원자재와 방산…영국 증시 2주 만에 최고",
+      "title_ko": "물가·금리 공포 덮은 은행·원자재와 방산…영국 증시 2주 만에 최고",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/202612030034101077fda4f5ab74_1",
+      "ts": 1796241924
     }
   ]
 }
