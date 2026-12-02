@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796231800,
+  "updated_at": 1796231953,
   "id_hashes": [
-    "ac3e726873730a493e4bbee543e5aa5ab1351eae2fc94b6bd1a051f4927cc4fd",
-    "bf1fc62884f776c831fe29f3cd98ecab90424bdf1da72eab391846ee394a0f7a",
-    "9b08758021dec5381984dcd5afa9aeefa3e6c6aefd34a35a2f29083b225c87d4",
-    "2f23d58aeba5e1f3548282247251ae87cb052e38716f03d564f3b772c1762f8a",
-    "a2d4c12f9f4bcaf9b2bd183193c1ed66b415adc9aab9a15c94a5faa139ad2e97",
-    "ff551c0aba8841fcf1392b79293f3c13569e17665ee9f5427893117deb1a264e",
-    "01e3cb9fcb7731b1bc439c9ee1a210c39635cb69438c48e387a8434b7134526e",
-    "d97aca4b9efefbac35085ede4492db41105fc75def26f8362c33c5b458e3494c",
-    "0580a1dc985e6069605df87cd000be34742804d1ad37af0844fbd9fd727af9b5",
-    "76c81e5d363f862b4f7cfe5eaf36cc51b53767ae38253e8c7e6863b9fdb54c8b",
-    "1c6424423be9e98a1d403ba2b5f670bd563e84e667ab43af2f6f43105e800b79",
-    "d59b0ce1a528a5d137d5a807032fbe72e3299d5c11e1cd80c2a1c2cb0848a1af",
-    "af47fec6dc457c20caf7f95098fc93717899453ef73b6992f911e63c665fbeac",
     "79f0b3e770c162e08c822354e4a393ea404de742b5a155fcbae29ef9953aace1",
     "e6b88cfb293c248c2eb33e505bc2c53637eeb451ead71f9510795e4a2227fcd2",
     "92fcb66101fd9099ac353fb071728bf4ba681eae49ada8f79b877c814f4f239c",
@@ -4000,22 +3987,22 @@
     "c80fe3592af36c4301297beb59263b5404f1c17394e66272d4be4db684ecc7e8",
     "e47f229edf33087f385599703b4aa84e2928e9c6564ffb49e3bb22034f9ace49",
     "29df184c39fa62dcdb3a32531d0a68785e856b63474d9a5323d3a044e4f2f0e5",
-    "59fbf6784031cd8fc8d9c578d231898cebb94b77894b08cb56e45e4edc46583d"
+    "59fbf6784031cd8fc8d9c578d231898cebb94b77894b08cb56e45e4edc46583d",
+    "68d9c2426c9e48287184ff2f621297951cede584ee42522b626aef677d2640fc",
+    "50deeb717e2f3388f535ccac37b5893261bd2fec5c97e37f4443be56bf479553",
+    "82a25830aecf5b7a6d103ad76c8a892365199b28db65acf3c61dba52ea48d14f",
+    "5ce33521c3fe6e2c87101bdddf545b39d12304f8eee45e911dce1afdc7cf4849",
+    "449f580eb7391a8b9aab71084dda1a4fd0e5464d057f764b796e2848e69012b1",
+    "569db2f22ec166613f13340f0d0329886844864efb474fb721d508121cccdd5e",
+    "c2cb26ba8fe7a917674e7a2ab4b4240b9d2946acc6c370ed1ac4c2a587207591",
+    "b08b0109ad42b69d8b488e2a086f79aa63b1be9605dc998f277c764248e907c0",
+    "82767cd57122b2d368d2f692ff8918535b9e559bbb74e987d461940e1e8dd481",
+    "3b3d14bd56788a6072c4bccf69305bfde0d309d6a0997969cdd4d01545339fbe",
+    "345c834301fe3b75b98bc028b75ccf4a2e0f28b1a1c5d125fce3b26084a026bb",
+    "bc719880416be9ac8531d3fee02b5268227f296c2200176f97cdb55cfda72a8f",
+    "f7f890a10964dbdc8e6f579297e2798d8d04734f2f821b3463aad46102158219"
   ],
   "title_hashes": [
-    "51ae644fc5a83d2d8338e85f6774f2e650536e2af8ff567e89389ab5c4fe1554",
-    "3d73c7a748ca56d38aa8e71201558a27cf26b534768258346291fe2001ae86f4",
-    "bf444661447b4b34c73e5160752e16c377561d0a6c0d1397e1f89c72b3e1f825",
-    "276a9d6b4d44001ae343e1ee971aca13f80beb156af40304138189260444fa26",
-    "14f7b4b16bcfefca2f692edb4e7a9e3c229098946c421fc8c7b2d53357af2c92",
-    "373e56cdf4c5a50746c10cf2936571b247000f8893687d7a1171ff560faeb3fa",
-    "f5da321d339113e998408fbd4ed8c9383902ad09dd4d9e419e0622d8c8c520ca",
-    "160fbcad4a388d39777353255df3466b06a421db4bbdfad13ee6e569407f7270",
-    "91edf0fc95c58882ebed07baee8cf661438932205df462d28fa8f03ce4421143",
-    "9809530fe23c328bcb597f02b50692790830a02f8c5127177b483abe0af42f39",
-    "310181fc2be6ac07a7f6b43669a521ad7d2d643d84a06e4e41e3d5db521e7f0f",
-    "c49c8d3bef8be7f5cd99601dcf5ab9015028852acc8add590f30667fa5019d5d",
-    "3e00989356ab9a16a7a2f7c29768ae400ac70e72a7e7bd38d72e0d6a3a46914f",
     "b3a0c8832a4f32b015e95d9bc3111e1e8177084f2ead7ca8f6b70255a05d82a5",
     "ef611caa217accdbd28df1b8ffe2a263afe02d38ee613b53cca5775e62ea4ac9",
     "076dd687c7e5d5904ed3fa20bc3f4b91cc4b9a8a86e339f6f9a7acf57285d9bc",
@@ -8002,23 +7989,22 @@
     "e5e3612ec4a07b9e5d3d2a43d3811e3a3b2be1b1cbd5c772e56d2113fc5067ad",
     "295f78049ba3eaac770b25cb39b5081a31c04da1f6b3d446c7699c93b4086eab",
     "a648a5443542035b1b451be89b06ba410afea5e99e5ce9e134dc91ccc2b51cdc",
-    "d7c0bf0161574d9003eae7c587b88cb80103bed33880f966d48e3cec81a85c10"
+    "d7c0bf0161574d9003eae7c587b88cb80103bed33880f966d48e3cec81a85c10",
+    "299d7d7ff2947a88c9ae664e0a471285cdc7f9c974b851dc57b71994b858988f",
+    "284cfb0ff7d6c372adc908b4362dedc3053ebcc2317edcd4b0146a742535ef0a",
+    "a563e071716440bceac4499113a302ce79fd811f3d88f9bf4597986d10fd3074",
+    "e7d53208e79caa1a244afb9a3bd757653726f7c415998cc9c58027e68742b6e2",
+    "f9b8e8e1dc8f0112128e2a715120be55f7b70547d35bf4e2a3516c65ad856f29",
+    "d85164c74e92755490add4a454352ddc4eed1a1f8bfab7af369a27ff020d8660",
+    "0dcd322c0c6d17806921bd0df6834a85b3cdb53e1236671e386ad883309c690d",
+    "4c5a610a7f258af2b0ef7e6528be314f4f45e817a07933fd7d8c715d69989249",
+    "b863d3993d2854c58c1ae5f12b2c8927dd2cdfbaf5db1d1e4e380019bbc9d23d",
+    "8b51eedffdb55496e4e046bd90ddc05efbd8ebf9cb5e5e746928064231acbedb",
+    "665e6faedaedb08c7988f81872be7efcdd55011f609fbaa1df929687e5c1617e",
+    "2734e3f3861376244f8653c6ec1b042c008d610b5a13d643b7e76c391c97341e",
+    "c26bb8ed762074e0982b46327017a51cbf02ec057fa232c3c1514251cdf2c26e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Tech Forum 2027: AI server boom to continue in 2027 despite US political risks",
-      "title_ko": "기술 포럼 2027: 미국의 정치적 위험에도 불구하고 AI 서버 붐은 2027년에도 지속될 것",
-      "url": "https://www.digitimes.com/news/a20261202PD220/shipments-2027-ai-server-high-end-demand.html",
-      "ts": 1796182855
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "北京：加快具身智能商业落地 打造国家级人形机器人数据训练场和具身数据开源平台",
-      "title_ko": "베이징: 구현 지능 사업 구현을 가속화하고 국가 수준의 휴머노이드 로봇 데이터 교육장 및 구현 데이터 오픈 소스 플랫폼을 구축합니다",
-      "url": "https://wallstreetcn.com/livenews/3209114",
-      "ts": 1796183017
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "中国财政部发行30年期债券，规模260亿元，发行利率2.0488%，预期2.0400%，投标倍数6.82倍，边际倍数1.31倍。",
@@ -15004,6 +14990,20 @@
       "title_ko": "유럽은 군사 AI에 '심각하게 뒤떨어져 있다': 우크라이나 전 국방장관",
       "url": "https://www.barrons.com/news/europe-seriously-lagging-on-military-ai-ukraine-s-ex-defence-chief-83a4f3a1",
       "ts": 1796231799
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Credo's earnings overshadowed by customer concentration and margins, analysts say",
+      "title_ko": "분석가들은 고객 집중도와 마진으로 인해 Credo의 수익이 가려졌다고 말합니다",
+      "url": "https://seekingalpha.com/news/4678808-credos-earnings-overshadowed-by-customer-concentration-and-margins-analysts-say?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796231888
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "NetApp's Earnings Beat Reflects Pricing Cycle More Than Lasting Growth, Analyst Says",
+      "title_ko": "NetApp의 실적 개선은 지속적인 성장보다는 가격 주기를 반영한다고 분석가는 말합니다",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63801480/netapps-earnings-beat-reflects-pricing-cycle-more-than-lasting-growth-analyst-says",
+      "ts": 1796231952
     }
   ]
 }
