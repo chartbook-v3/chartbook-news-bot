@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796227707,
+  "updated_at": 1796227864,
   "id_hashes": [
-    "cec4c5e563080fb05267ac35d9e137e63dec7a86f3f0e2414654bf1778a940ca",
-    "3ce5e18b9b43c1a975836674489487caa8b53c3586f097fd6d6a7ecb359aaa98",
-    "e0ea2bd2596bd8ab8a80b3bca83c882535962e97889da5d205d607d97723c458",
-    "acf2811be2feeb0f53a98d6ee20e779e05e07a39c9a3706bdb8b894a10d688c4",
-    "84f766adf396fd440fe18f21514b548e0685bcd7d30a773af058a00f8494ce99",
-    "7ff8d8fad1155d08d86c20b49339744488210f08dddc5cff59566a77ec9bcb38",
-    "b1c6cc193d9b105bc5840f324a7ca82727d7a9371583b0d4192c4d59773cac52",
-    "1e20e69b151d9a51aa2dc68c52c0387969e8955c66d48bd8da1ce133af945f87",
-    "5e3c62fd1854e19c39626636c9df7bc4c5a3c1dbfeb3ec1e76b52a62f0a0f2aa",
-    "2d24b9cfdc8261c69f2afe6b45d8fda2d388bd71e22d91063a065165f487e3b8",
-    "b0b5c55e17c8b7b3b56ecb94a4ee5c6aab12eb3e909e6758cba1b5d09a2cee17",
-    "2f1f99e500a78389235e428a49e2f9a57a67792b4ef41ff4e49b9ef3793f79db",
     "0cd9e26d746f14a3cd1c395f26b3b466c76bb6a8ed76fa9f8c1e4ccfb314418e",
     "5f44e73a5b77521f098c90765dc76c5c5f129d924ee2a4fab50796faeb84f0a4",
     "d34bca131ab308bc5deb90fd9de04c86f4915633410f7a2245fd3eceb3198b88",
@@ -4000,23 +3988,21 @@
     "3d9af6ee22622b7984290e9eefd5d1875da92a5c36af06370a8e9771b278d171",
     "d5eeafaf9366b614e10a1a344f02a80403ec9b8b1d8a606bf350ceee2db2d9f2",
     "fe676ddac4c8d25d04f41c933df738775e12694a647883bdab6f875c25849982",
-    "7998c791d0dd40b1e5e26c29fee4036f59970ef1de483f442c4462e39e570f71"
+    "7998c791d0dd40b1e5e26c29fee4036f59970ef1de483f442c4462e39e570f71",
+    "2a5441353185a82eef4f0c8590963d9d4d06a701025940fd7749a26912d689e2",
+    "8854182994e4d9a211177f3a90d5c4d865e09ea2a06b4d29c1607ab58c49b975",
+    "c65adbd75af2649cdf31b2b1e357f7d2289fd99e28fec44f3415a0ce7004addf",
+    "7f415bc8a56b3fdfe9cad62d838d23361056e2350bd6080a84987b1b47987f84",
+    "e8b97584f9581e6b69b78af3086265dec2d4f719eed38b7c629e0996105884b4",
+    "50aefda02dd82b464dd4b39a2fc0219638a0089ce320b84441eb14fad7c2a7fa",
+    "2c5db7687f66d7b7e414fd77a8c7270d8830c424da430dc5b4f38d86aaec9cf0",
+    "1c93c7bf916cd13d2f9532bca0023a993cb1c69184064f7567fff38ab3f1f731",
+    "032d60de8bbc7907ac8cee33bdec09c952eeb7378fc48310034eaf15bc4fa33a",
+    "49564c2e9212b82a02e7e3d058e76c4f65a02180b1aebfe291b579e79eedfd0c",
+    "39a38143df47eb4235a2e875eb200c31fb62279acd8f9265280f39f830b9b413",
+    "73e619c12d7ace1dc154947f48079dc6d32da2adad5943ad807457808d5fc614"
   ],
   "title_hashes": [
-    "02be2644172bb3795674eee639f76bc5fd383e588da01ab1f77194d659f97227",
-    "75484e493dc863f94510b620f6d4c3e3fb51fa7bad00725828742742c9ca4834",
-    "0953435a9e6057c2a5ee04b5ba3f2b7e8cf941a7669e91392d9d49f6efe3b449",
-    "bc192b415676c8c2a8fbebb8051158e40ef0a58fbda29b1d3300c0eceb2fbbde",
-    "d9135d9fd658ce03d90adf861cdd9c5cf7778b2767806feceb5848504120287f",
-    "8254651837d7b3bd297109bf87666f58be3c926570c6aaf406e805c26750a34c",
-    "ede0c99d07e86d89d1fdcbc6055a5c967e30df96b738745843f81bfdea7793d0",
-    "ef4c9be4829405c24a0dcf919f0429646743056ceb2e55818bbd7b8023c5d38c",
-    "aad835e182364db74e99a0d924ad9c7240e66d2a00c2cd29b13d9328812fa443",
-    "0a83ff1063a29e8d798652ca59cfa5bd1d945aefca4cc89568ef9b4cf283be75",
-    "40a6bf50cec3fe53b2b622fd149da49e1ff5a1d3818ea8d33562455b95a23db9",
-    "7eaa3b870d94eddc589d58d1e45aa63e8825bba9dcfb3965c18d2d8e29fdc763",
-    "ce7649082ea5ddc629e3341a42ede13b3534b820f97c45faa8370c375ee89f19",
-    "73257cba637e514aeeb1af95993c85bbd6f2eac2698084a37a6509cdbf30d275",
     "7f009c2622f312ecd6c05550cc8704aac8d235597ff911ce4bc55f374df84150",
     "19fe6306ada40be2af6927792940511e69cd01d8108b84664a154b5f34e7a5de",
     "44bb090a907bcb97ee897c7e49490e0de058f09a2c728792e80d883732227fa8",
@@ -8002,44 +7988,23 @@
     "a5f6961aba9772242815783d36e2c6cf59a9403f6d575166a8c8037b8cc83889",
     "bd0bcd79a55d4a68dfc592d1ce60f86d7745eea9788e08118b5ba3983a5f8444",
     "e648ba676fd1c62f9ee24529ae0f583203f299c733f341c452b9dbfb0364e18d",
-    "5af0c15b2d3b5b5591f04263045526494bd1cb2ed2471cfc637711397e652157"
+    "5af0c15b2d3b5b5591f04263045526494bd1cb2ed2471cfc637711397e652157",
+    "47930a87aa32bd1933db4328b6e8dc274f002be30f04fc49e85466b7d2fd2754",
+    "50585956f1d9c384053648a090672380e249d621992510ecd25919ec10ac0bc0",
+    "7dea638814e4f4a5c67840e1a6117083900ec8e59cab009d2046a0466372bb82",
+    "f4384a2bfda637dc913899fef16ec36067211c2802d49622a22dae1ac292de9f",
+    "74c7dfe945fa22678742d861260bdfa7ac8bafded8fe8e4bb202b1cc9627f47b",
+    "1f65d305eda6e71ecef160ba923dc260678a6d286184232dcb1ad569af9f0270",
+    "9e839e1b2d7d79696a6753380356dd0f1083c1e5584161de20787308aa00f021",
+    "0285ba59aeb7fc668755a20f6384a1f08851d55e350ccf264fb27364cd6c7831",
+    "16204be9792e03fd15ca8662980241500e60e6e2e8c85a98425b8a93d4f5b2af",
+    "c07e826e8c7ffcbc7f94699f93add73bb8430274cc1a57d998a07721e66ec4bc",
+    "454017ebda02fa2b9432c723425b981ac318b9c1dd9606c79a261fea2f786270",
+    "97564eea6ab89d80c12f2dc11b46c878f8764283e55d129f1460af6c8573022d",
+    "f5ccc5f05e0ec55a980b09e3e34a27f44a5edd4c48a6f7fea159bbf9082b5359",
+    "2269cd2738157aad215f82cb9390caba16c98acac8b3973410a43a1597910b01"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Meeks: Did not say Nvidia chips were rerouted to China",
-      "title_ko": "Meeks: Nvidia 칩이 중국으로 재배치되었다고 말하지 않았습니다",
-      "url": "https://www.financialjuice.com/News/9875620/Meeks-Did-not-say-Nvidia-chips-were-rerouted-to-China.aspx?xy=rss",
-      "ts": 1796178956
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "미·중에 뒤진 자율주행…한국, 택시·버스 영상 AI 학습에 쓴다",
-      "title_ko": "미·중에 뒤진 자율주행…한국, 택시·버스 영상 AI 학습에 쓴다",
-      "url": "https://www.yna.co.kr/view/AKR20261202087500003",
-      "ts": 1796179045
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86650元/吨，较上日16:30价格上涨1750元/吨。",
-      "title_ko": "상하이철강연맹이 발표한 자료에 따르면 오늘 MMLC 배터리급 탄산리튬(조기 거래)의 중심 가격은 86,650위안/톤으로 전날 16시 30분 가격보다 1,750위안/톤 상승했다",
-      "url": "https://wallstreetcn.com/livenews/3209081",
-      "ts": 1796179048
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Meeks: May seek to question certain members of Nvidia board",
-      "title_ko": "Meeks: Nvidia 이사회의 특정 구성원에게 질문을 제기할 수 있음",
-      "url": "https://www.financialjuice.com/News/9875638/Meeks-May-seek-to-question-certain-members-of-Nvidia-board.aspx?xy=rss",
-      "ts": 1796179128
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "MEEKS: HUANG SAID SOME CONVERSATIONS WITH TRUMP WERE ERASED",
-      "title_ko": "MEEKS: 황이 트럼프 대통령과의 대화 일부가 지워졌다고 전해",
-      "url": "https://t.me/marketfeed/1088647",
-      "ts": 1796179191
-    },
     {
       "source": "드론매거진 뉴스",
       "title_en": "한화시스템, 국방 초거대 AI 개발 본격화…드론·위성·레이더 정보 통합해 지휘결심 지원",
@@ -15004,6 +14969,41 @@
       "title_ko": "MICROSOFT: 교사연맹과 AI 안전 협약 체결",
       "url": "https://t.me/marketfeed/1089134",
       "ts": 1796227705
+    },
+    {
+      "source": "전자신문",
+      "title_en": "우주항공청이 2일 경남 사천시 우주청에서 '임무수요기반 성층권 태양광 무인기 실증 플랫폼 개발사업' 착수 회의를 개최했다. 참석자들이 파이팅을 외쳤다.(사진=우주항공청)",
+      "title_ko": "우주항공청이 2일 경남 사천시 우주청에서 '임무수요기반 성층권 태양광 무인기 실증 플랫폼 개발사업' 착수 회의를 개최했다. 참석자들이 파이팅을 외쳤다.(사진=우주항공청)",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUIyZmxGdEF3RHFxVmNpU1JOKzZ3a24xRkZhQlYxRHV6YWE2dncrczNqaTZnWk0ybUUrSjN6anVDRzd2L3pRdElOamQxMGp0OW1IVmJDT0NYcUt3REJFL1ZFNElkNUZDMWhZSVNYU0dQWWQxK2o2em8rQnErdUszejRUa0ozRzhVRU9QYVFveVFNbk5KWkt3Q0wwSEtvRkdtUXM4SHNKTGRBTmt2aUVlWjQ3NTdUTlNqNEZhM2J2cDBIdkY2SDRXdENsWi9hMmpad3BmNVRsdFlLTmkxZUtxTThWVkk0MHBQTldTZURQUDN6dENvMGZGaTV0OWVtaGdNR3VBOXB6TmRUbU0rd1pialRNNTg0ZlFkOE9nOEx4bUl6OEE2LzFVdmN0c3l0c2ZjU1RzbVF2NXBwUXZIYW5KTHQ5MXo5a25sbzVtQkNEbEJENFl5eDlnZE5SakRPSlNMMzliL2pNazJ1UWpyU3Q5OXhTSWJUa1RVYWdFL0w2VGhmL1RLRVNXei9JTmhYd0tTWFR4WDNBVW14YkZpaTdhMDBMNFlvWkxKMDlnb3dmdDV6MWczOFN1Ynk2UHJVZm0xNEhZRGhyOTVrZE9uQk5mQ29XM2IyQmE4cjRkZkxGRmRKWVlwWEFnM3J3NjlDT1RYVXZ1SWJYTmJyY2NMK1hzUVRnVVBkdlZPOUlRdW94MVFFWVNvS2FwNldETTVCRHR5UytJWEhPYllraWp3TTBkd2lVelpjL2JLeWQ3YU9rSVdSei9ERXdVT084Y3BFcGxKTFhGZEZXeWxrOEZjeTB0MHNiOFRHNWhZZTlCb1FGUm15OVVzNEc4ZTB5TFhJQ290RXJBM1kzdVpLZ3dJbTR4eUhZa0YrdXpSejJ4MG04QnZHR0ZYNjZYZ05Ya1YzTXV1VmJBSG8ycEQ5TVZRcWZLOFR0S2lmWE81UT09",
+      "ts": 1796227732
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Elon Musk’s Terafab Weighs A Stunning $40 Billion ASML Order — With Intel On Standby",
+      "title_ko": "일론 머스크 테라팹, 400억 달러 규모 ASML 장비 발주 검토…인텔 대기 중",
+      "url": "https://wccftech.com/elon-musks-terafab-weighs-a-stunning-40-billion-asml-order-with-intel-on-standby/",
+      "ts": 1796227745
+    },
+    {
+      "source": "StorageReview",
+      "title_en": "Dell PowerSwitch Z9864F-ON 실험실 테스트: 2U 크기에 Broadcom Tomahawk 5개 및 64개 포트를 탑재한 800GbE 장비",
+      "title_ko": "Dell PowerSwitch Z9864F-ON 실험실 테스트: 2U 크기에 Broadcom Tomahawk 5개 및 64개 포트를 탑재한 800GbE 장비",
+      "url": "https://www.storagereview.com/ko/review/dell-powerswitch-z9864f-on-800gbe-lab-report",
+      "ts": 1796227747
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "美국무장관, “트럼프, 김정은 만날 의향 있지만 간절히 원하진 않아”",
+      "title_ko": "美국무장관, “트럼프, 김정은 만날 의향 있지만 간절히 원하진 않아”",
+      "url": "https://biz.chosun.com/international/international_general/2026/12/03/PAE5CAW25BAFFDQUZSZRLMJEXM/",
+      "ts": 1796227794
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "Pakistan plans to send first cargo train to Russia in January",
+      "title_ko": "파키스탄, 1월 러시아에 첫 화물열차 보낼 계획",
+      "url": "https://asia.nikkei.com/politics/international-relations/pakistan-plans-to-send-first-cargo-train-to-russia-in-january",
+      "ts": 1796227863
     }
   ]
 }
