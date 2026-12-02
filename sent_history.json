@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796183315,
+  "updated_at": 1796183468,
   "id_hashes": [
-    "42ed9c533b1d73646b3832f4929cc532e928c360a2f5deada281414d69a511c9",
-    "9216395b3df3be4abc99c38d75df647df8b05af37e92b119d79f4a65b99142b7",
-    "09d0e8b5f27d07ac1f690b01cd34b24f34a3a5c76ac9aaeee9448ef08627dbd5",
     "3ca44620d8d42972cb01294cc8675dd231099edce38f8df2e4595968b3f9380f",
     "104a008f2dd57f1b9791b294b61db5520781a54b8a0ae18785cde3c6ed64950c",
     "e3f2209e10897486ba725ed61370068dc881023f4375ccef3d5af0aa43eb1943",
@@ -4000,12 +3997,12 @@
     "c19257338260e0d7b45f0bf706bf0c69c6c48a5c3d27a46b9039217e70d57eae",
     "5d7d5e189cb8820238e4987481e4399cdb1e38f4233c60fc4a1c3d88255f2c36",
     "3caf1e1725e5d08464473b87688a875394c8b07aa209496607a05336e77ed5f7",
-    "3b58bf11008c96a49a67b666e648b6db16043ba9f8b7c59676676a975a6783c1"
+    "3b58bf11008c96a49a67b666e648b6db16043ba9f8b7c59676676a975a6783c1",
+    "522a4c17c49b8f13b69fd0ec35ab867e63f48570e8e6f4d4c0321c18a0d59f2c",
+    "54bedec089f0c3b92013b2bd851eb5501409d2bfc668b67567b18fd9a8e1f1c5",
+    "d32c5e79a4a3cbb4461b51e47e1e8c254e5c9bfecf2790bdce48ddc4474408da"
   ],
   "title_hashes": [
-    "da841bde0c0e67801daeea8a00a9eca876c1115e70e6f10be3a5b07cbd99e61e",
-    "f77a7b3372e9625cc9a57c55fbf67264f78b561b18e5b88869c28385a2d0b840",
-    "34bef0076b105263a7e15a5cd58580194617c6fecfa06c46500aa5720a0d4180",
     "80466190ef392912183b39495f088e15783bc8b45670e92dc0596fc95d326451",
     "87fa3c848ee31681bff5fa9018b7acf4a752edf1cf9b56c8954ed79b512b8eaa",
     "8bbeeb77c1da5e0754be58d426947ef75bdc377a99537f30c75fa74f59b5916f",
@@ -8002,16 +7999,12 @@
     "98605de0157cc5b3f01957886e2056e2dc339ba19f643e3233cd8e56c9852bc3",
     "93e759056381732d96ed965f75b4dcd90b465d9dacd85de6db14e82e2610eec0",
     "2cf454a5964440f626678e6179e6d19d20b625b70d318505993334f3daa3c30a",
-    "65a38dbbf58d4e111263932ab08c9739600fe88d88aa4efef3328561772aefa6"
+    "65a38dbbf58d4e111263932ab08c9739600fe88d88aa4efef3328561772aefa6",
+    "cfafb5f459f7122eb00c3e5a8a2f971388a91ed3a8a8b52c09b035a8fa036ca0",
+    "e9a5e1159195c6e12a0d1fef41226741273bd234bc56afed5c6c036680d3a031",
+    "460262536619988d680904ab78086b87af0184400e2f37fa6a27fcf39ec945b9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "We’re Closer to a Recession Than I Thought",
-      "title_ko": "생각보다 경기 침체에 가까워졌다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/we-re-closer-to-a-recession-than-i-thought",
-      "ts": 1796138535
-    },
     {
       "source": "StreetInsider",
       "title_en": "NVIDIA (NVDA) call put ratio 2.1 calls to 1 put as share price down 2.7%",
@@ -15004,6 +14997,13 @@
       "title_ko": "2027년 기술 전망",
       "url": "https://www.digitimes.com/topic/2027_tech_outlook/a001747.html?dt_ref=featured",
       "ts": 1796183191
+    },
+    {
+      "source": "TrendForce",
+      "title_en": "Micron Echoes Analyst’s View of 2–3-Node DRAM Lead Over China; Construction to Near Half of FY27 CapEx",
+      "title_ko": "Micron은 중국에서 2-3노드 DRAM 선두에 대한 분석가의 견해를 반영합니다. FY27 CapEx의 거의 절반에 달하는 건설",
+      "url": "https://www.trendforce.com/news/2026/12/02/news-micron-claims-2-3-node-dram-and-nand-lead-over-chinese-rivals-construction-to-near-half-of-fy27-capex/",
+      "ts": 1796183467
     }
   ]
 }
