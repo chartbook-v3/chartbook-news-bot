@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796238922,
+  "updated_at": 1796239076,
   "id_hashes": [
-    "0a24c35cdfe4030da1843a28f468dd87107521a64207d3466d92442c7c2e1f83",
-    "043248ef7c4956b1fd771659de8b8b93ae3f8324a366cbdac748478bf4623ead",
-    "645b67b193e5690363e23eb7405f1c85b379e40df427679b9de6806990d146ca",
-    "03ce83c4979e4823858bf03bcde2364a38a7d522ebd048252deb227f54b6d437",
     "5c747ef828c2abb23c88492324eaa81a9fb65cc9e189b00055dba8eef718fac8",
     "ed7cb8c81a6a2a55d4f30b8550121f8215bbe118bcb1725252a8e4b0fa325a71",
     "f0f57ffcbd56bfd196b2f2f08435e9536008d6f0386a8e60236950d97c6a4b2e",
@@ -4000,12 +3996,13 @@
     "dbf951824726635fe49e68cee7fa84005279eda7fbcacfc13648e482205d605f",
     "ce670c189404fc13e0662ffab86499acb64549004d401325c5fd257a3c5f8c2d",
     "f258475c446df8f10c22485befac39173432e49e90e2c13fc6190da410deb5ea",
-    "ba8d1112aa40aae4a70fdc08b823a5fcd51ef347518d9a1be65dd29d6d3ce938"
+    "ba8d1112aa40aae4a70fdc08b823a5fcd51ef347518d9a1be65dd29d6d3ce938",
+    "13cbe71d0dfa0bba5fcb864155f3b2bbafa894b5ca8c56de802d43580e067d9d",
+    "927ef6db999eca6ab9084683164fae44ae33fb8521078a8d250095c72e99aead",
+    "d175d5520b586c113425c7dabdf1bd77b6f999c85f2ed9ea3c958d29f85dbb87",
+    "50f7d051b4af5b2e8ea90e36b59a7dd52157749585b17f5788d1b71b602b435b"
   ],
   "title_hashes": [
-    "6962a922c63751f58860b79fed6b34df768abb0c6b85cab8744c106717252aeb",
-    "e3d88dbff11b40bd91db4aca363e45cb9861939590142690c7e0c7162367008c",
-    "405c7f5c67cddf53bb5489cd9f6a098155bfd0fb49daf9c292a38a732d22a594",
     "436b9d6a917e205accf812e3b65b9df07d7bc71b1ff1febe1fd969e4f4136545",
     "d6a5674cfb96c0f81a0eb439fa5ac0316b80a8354f2a7034ca42f72d6b924f2b",
     "7b19079e197b42f2b2abf466e8dcb4072065e2b45df047cd0b415be1a2e2e042",
@@ -8002,16 +7999,12 @@
     "f4d64c7a5c7c84d538469ee2f1eb04fa8ec19b276946607bec7fea3f14149ad1",
     "7d747a54e92026546ff5fa611f6b67c5c13d9136af352c9109c84936aba90070",
     "cdda3509795c9328fc7169d5a6ec1cd2f67fef9f1d4093b0a24c9c250e865dda",
-    "ec671c1abedca77dcfbbbe087b4b76a7edc6b8afa98192a874d2ab2672ad4c79"
+    "ec671c1abedca77dcfbbbe087b4b76a7edc6b8afa98192a874d2ab2672ad4c79",
+    "7682614ec1a90f5e940421eea59d8942b796be950a37fe6b979eab819f9a261d",
+    "fe639135956f2b347d0e5b45c1ee59ffe0863e6fc0fb2c8a52c1b9a29798745a",
+    "6409a15a4fefd465c998f5add777baf6a8e57a24727e0329e3c77376c7436771"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "XI AND KIM HOST TEA MEETING WITH PENG LIYUAN AND KIM'S WIFE ALSO PRESENT: XINHUA",
-      "title_ko": "시 주석과 김 위원장이 펑리위안(Peng Liyuan), 김 위원장의 부인과 함께 다과회를 주최했습니다. XINHUA",
-      "url": "https://t.me/marketfeed/1088702",
-      "ts": 1796190810
-    },
     {
       "source": "MarketFeed",
       "title_en": "RBC RAISES NIKE'S PRICE TARGET TO $40 FROM $39",
@@ -15004,6 +14997,13 @@
       "title_ko": "美법무 \"반도체 불법 판매 여러 건 수사…엔비디아는 포함 안 돼\"",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447745",
       "ts": 1796238921
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Between Hearings, Huang Makes Return To Nvidia Stage",
+      "title_ko": "청문회 사이에 Huang은 Nvidia 무대로 복귀합니다",
+      "url": "https://www.barrons.com/news/between-hearings-huang-makes-return-to-nvidia-stage-b9f1b1a1",
+      "ts": 1796239075
     }
   ]
 }
