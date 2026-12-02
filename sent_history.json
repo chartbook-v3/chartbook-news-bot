@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796183018,
+  "updated_at": 1796183167,
   "id_hashes": [
-    "b07decbed762345255d8ec8d792d0385af6332ceaf576ca1636cac712dca7ea1",
-    "ea949d5059a32c2400bcbef20204de026d7aa250296ae96191d8adf56423ec14",
-    "320c13c34d4f4fe62567dd9d78fa8ce2dc3c8261afa9e46a59a199e032550407",
     "e140ed02c8bb562ba3590b4b9ac0f447b68379be877dc92ae269cc79ec483bac",
     "56aef698b2dca3863bf6a44c4d1dafbb6b3ae47c888a6939a63060f8f01ea865",
     "839a3c91535a5e596aac31e808bde952052f44c017faf01672c24c32811deb49",
@@ -4000,14 +3997,12 @@
     "db6fa529b3cc98dc95ae9dd355b3cdc948fb1da21a32d3a77aa335899b8685e9",
     "df24e0307c04e97dba973301865c2d9e42d4d073c1ef779161f67dac98ec8d9b",
     "3a45935e8506cbb2b4dd33092c53ce8ce40671c2c681da24b62b43138cc97f68",
-    "c4736444d815c14c2f3b935acf18f5da6fbed4cb915a661a055571a9a7806cba"
+    "c4736444d815c14c2f3b935acf18f5da6fbed4cb915a661a055571a9a7806cba",
+    "6432ab22060af50cc54ca2abc3254fe820eb7e9e1ec75c3d78b556f8affd92e9",
+    "f12eca7ef1f609eaa8426a3c67c67e7407b3f6908e819b2d5872847b0c7b27bd",
+    "e0e1c864c92d9e3f46bc154d4e17b79cc01154fc721965c70473ca47b7887d52"
   ],
   "title_hashes": [
-    "6542c189512fa4748626120f7dfed0a002d60b652148185f9a065bd9dd68469c",
-    "cdd20dd68c084eda5b9894ddc097cac5132e4aa8642c1e3bc6e6d6a883083b53",
-    "ecf2cf0f6457be8185dfcb5d9697302dab878ec4e8ac2aae10d01f0a286bad6b",
-    "ebf3a7a5cd3069dda86699a5c3bfbef6544d82593c94e327e2ab63f3a5e947b1",
-    "5dfefaaaec91fbadc4fbcc9e4ad81d8e275cbc30ac65c7f12effe767ec4d6ac1",
     "253e72b9313951dcb66133f596b1fedc9f63a556361060ed78eb41a814accd13",
     "38c69ba50356c6dc38c3c90d8851f5fc6f5b820d340492fe57b6a2e1668dfa44",
     "1df7d026eefda442f478fde46e6142462d01fc16f94c2796c0dfb55a56cd79d6",
@@ -8002,16 +7997,14 @@
     "73afe1aafd96e6bbb3bf97df159bbe2872efd5995329e4e2227d3d5f95582104",
     "7dc89ed5df3c93b9d99bc8fe4faff41effe85b3c38b381c66801326e9a7fa227",
     "04faab20508d5ff2b2e8e3c4055af8de60649a7720f15be21d3e0fbcb67d6644",
-    "eff7fc739124b44925bbee8625fd0cd0d8e2cf0b5650412683af9a349e2b40fd"
+    "eff7fc739124b44925bbee8625fd0cd0d8e2cf0b5650412683af9a349e2b40fd",
+    "7863ca77ee1e2baabf9a6958b650236731bfdf0ba74c8497684154f94bd44077",
+    "726db2e05cff32c7ec12e4d18bac161182478abc83ebaca1f8f0a9462eba84e5",
+    "254858a070780d8bc53c57623727be90f94ce190231684e4b180eb1cd84c61ea",
+    "dca0dd1e8e9e390f6032c5fd7380f8a11305c27e833a3ad8b89ada8d5fcdbb80",
+    "51d740f3592f6c8fdab6845ffd6bdd60e4741e84725caf186042dab93d38989c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Cerebras Systems surges 25% amid NVIDIA AI agent inference collaboration",
-      "title_ko": "Cerebras Systems surges 25% amid NVIDIA AI agent inference collaboration",
-      "url": "https://seekingalpha.com/news/4677994-cerebras-systems-surges-25-amid-nvidia-ai-agent-inference-collaboration?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796138382
-    },
     {
       "source": "Bloomberg",
       "title_en": "What the Latest Manufacturing and Job Openings Data Mean for the Fed",
@@ -15004,6 +14997,13 @@
       "title_ko": "베이징: 구현 지능 사업 구현을 가속화하고 국가 수준의 휴머노이드 로봇 데이터 교육장 및 구현 데이터 오픈 소스 플랫폼을 구축합니다",
       "url": "https://wallstreetcn.com/livenews/3209114",
       "ts": 1796183017
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "中国财政部发行30年期债券，规模260亿元，发行利率2.0488%，预期2.0400%，投标倍数6.82倍，边际倍数1.31倍。",
+      "title_ko": "중국 재정부는 260억 위안 규모의 30년 만기 국채를 발행했다. 발행이자율은 2.0488%로, 2.0400%로 예상된다. 입찰배수는 6.82배, 한계배수는 1.31배였다",
+      "url": "https://wallstreetcn.com/livenews/3209116",
+      "ts": 1796183105
     }
   ]
 }
