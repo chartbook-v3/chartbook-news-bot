@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796174410,
+  "updated_at": 1796174565,
   "id_hashes": [
-    "e668eed26028214c4547b7fa6611355a92b24bdd4d1b854f98522cffcb3908ae",
-    "620a3b64e8856ca2c83fd6e650a6e97def162cc6da1c4ac28906604c9044cbd4",
-    "2c8b50a6898c66b204c3472f19e3f78f71ef0127a2f0e5dde61e01e6ad1329b4",
-    "ab8a34235332dff84f2cb61464d65f9d86cdedfe95bf297b7cdd67f6972a2d97",
-    "ed55205f01b96d0d1cec89e2c1e9f17471a121ac8f889491d60868ce597d32b9",
-    "58d932e87d85ad2480565b6f65819c8503f0d52f6700cabe796a3ee9c97e4a3d",
-    "3e8a57b5de43220e0706c139281405569ff8aa76d3a166c171b12509a76fa999",
-    "966068c0123d84dd996f7a3a71fb22251a739c9f032d5f3339455fefedb63c6e",
-    "fbaf6eea408d14dc168f23910c240f055baee57957eefddd484443d343f9f74d",
-    "e54a871445193e4657e5d94d5e88f7a06d0786a12dd9d0b8ae448a3015a29268",
-    "772487fda0d2a2060ab7948cdf80c6a16091ec972c815f8efd78bdd57fd4c6ac",
-    "72265ae12ff91792d3e714a66f47caa38df7748b1e1e6d4f65b1a9a943f73f2f",
-    "e2d9f9d083dcaca87a4f8fd602c240fc56ec4024bdac7a0c7a9a0ff5ebc235cc",
     "121e6d7eae7bfbae0bf75e1a49e8717ec7aa5b3977569dc572bd21ceeb2131c1",
     "a791367073807c15a23486f188acfa15bcd5eb665537ea0fa7be84d160ad4f34",
     "0dbf2db59b412287155a724f50f79d2cfbd1316b3120844d4995523e3e70bcac",
@@ -4000,22 +3987,22 @@
     "01af4393cfb46ba93a3a868faf4a7c2ef87077f5ca17a664b8749c748dd49fcc",
     "2b01f36cf25207b0fa2bb5ba72b75a659164414008d87b96bd187822ff8a1603",
     "0a1757a50da18c9a922921b7b0a4c5298cdae56d4ca2f942ad58d1a066e17e1d",
-    "5168cadeeca82e6788280847d5a7d51366a3ec6f4febeb284da02e0cb9840760"
+    "5168cadeeca82e6788280847d5a7d51366a3ec6f4febeb284da02e0cb9840760",
+    "0c8b35a8cc2a963088824bd4a5631b0cac072462ac9eae41f83375a288b7ea14",
+    "60225480d6a0990d121cdeb44c74d422f32fd496019d33470e88dce9813efeaa",
+    "c614b6ed1cd87bb19595f9b26a18c0e1a4a9e19254d96f5e58b8c322bb424492",
+    "ca30e59ed535dd7f3c29e5bc3cb81eb2ca1c0a68d0d7e630edf55fca99ecd226",
+    "1a1564d2392d1dbf508568455e3a3cdac5283cb67ddb11eddf006137e646d580",
+    "fe67751c9364bb939d289159e9a5eefc232534bfac09e65068feafa2a0ab1042",
+    "105dd5269ed90f2b2722d1526b7b1b74cedbe9ba80d8ae7ddd990f5b5faa2b41",
+    "ca41cbeab10b061829427ec0798f4b677e5db46e39cd534601a402f19165ceef",
+    "0d2f3b846aac8a878c4085b5da9eb86b4b4d0edd1c64bc4a31a8e40dcea97efe",
+    "75d1477e38a9fa5de6f917c5f8536d33524d5ce0ac70dd6e042218ac49bb3cbd",
+    "e4376f45206c54c04f60f25a85fb2538b98880f379622181ba96de7dbd9ff134",
+    "93dad5d4305f9112e5c0a4584e281aca4e8845ca3cc6de0333837a547e015f00",
+    "0021e3e9765dc559fd563a1a2dee0d9400402ed481dc7ae65b3fed1bf2927cd6"
   ],
   "title_hashes": [
-    "fc48691f143f5ec5b0883e34596452b460ddc51248d558ce82fcf9f056c97bdb",
-    "cb92a40912d448ad5bed43278d10dcd643766a847b50888bb76fcfea162a64f1",
-    "c105af788a770d0cf3272ed3fdaac6ffc41a79a28aaceee6c83a6ec1d7809eb4",
-    "f3e48e9cb0012e58ca4608aa24f2fb4347a2acd44a7f5cfe0f1b8b69c06f8240",
-    "34355b5eeeef8a81fdf99f6f5759a72561d499cc48477aa3c4efc0140ee37b6f",
-    "e0478de16fad9a7c7767caa0abf2f864f4b69d4967f1d836c2dc4f8d635d8b97",
-    "1055cfc54e446670b617d3d438c7380068280a623c4d4a6e3dc9b431ed539596",
-    "ec2ba4b51ac2db90d08f2f7571b00cc1c7db948d0b63dfc29c4aa536f66f78ae",
-    "618dc11b43338507568a376d52c1a682a504a7938542aca6533919c316d2c3d4",
-    "f01e0962d073091cc123df29b38310aabe0c5cf2c896df6df7dd0f9634ff6ae6",
-    "8088a89798fd4f31aab28da76bb747c541aebf06600526fb8ca7e0af62eb3381",
-    "1921f23e159de4e0b4e7fa3f89830e0ddeef5671282eb2218a4eff5866eff376",
-    "c3e750d30606c9b599a553427d4072fc314251dacce8a420de03257d9d5e1828",
     "e19716197df0f51e2888f353daaf1f34ed9f864a60b15ab4a865213f73ef6278",
     "f2d5ba7c93db5712b0a13b1777202aa6a95c2a5ceac3f2b8eb3fe70fc7007abd",
     "b689cc02886e4d9b87016f0db79e95ec4a837b50905ee2726090fcdd6312cdd4",
@@ -8002,37 +7989,22 @@
     "6002cfe961fcc2f2ee102ccad27148cac9b760021fb03ef2c182dd15c5f5920b",
     "5543ac56b275686f71a4f4603b4f029ce8c63c46c40f872d2c2a08e8e9a97cf8",
     "878587d60d62dc030b19f74b6ea2956c24e06192614e900e758dfc3226e8464b",
-    "49ffe5c15bcc4889bc79f698d8c2a3d0cebd475aa9e72d7b595adccefc353f2b"
+    "49ffe5c15bcc4889bc79f698d8c2a3d0cebd475aa9e72d7b595adccefc353f2b",
+    "5314905d38beab539178a058c3b2b733eb09de359e8867e8c9940f2783b9061a",
+    "b59585f334f761e9eed76d0f31bd1d4292ead9d70eeca7e2d991500b10db4f94",
+    "730be0460bd792d34cf293fca364cddbf04a5be9a02afeff0e1209ba274415cc",
+    "4d3374d8e166484d34378bb2edf4cdb26e3b7316122882e7394a94c625c8ba1a",
+    "ee34071544d1e03376d4dec0d4b496f0e05029c2c79f634431bf0a202f71fcfc",
+    "c105af788a770d0cf3272ed3fdaac6ffc41a79a28aaceee6c83a6ec1d7809eb4",
+    "76bd35280af5ad29212ae81d677e7f66b8887084c5596076ef292af4862c381f",
+    "74c7fd53c5cd32580943d8468d2da6950b6bc9bb6ca2ed2d197ddd1dddb0eff3",
+    "b0de165b6ef781c253956c7d4984219ee1317d1913d788962c0626daafae2108",
+    "6f7dbdd995dea2f2d5a2569f46ea6de14827ee47a1b43154cc1f02b47806ca87",
+    "d5d037e31e9c773556183c1a6187a47760752ce8a27928138a4aad755097ed64",
+    "98da71c65681398638edc4599021b9990376ed1bc7da7038ea746b022ba072ea",
+    "5deecaa79843b3e38079b64b76f229375e2938d1f82762110bea5a03d268f169"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Estonia Shuts Bridge to Russia as Europe Tightens Border (Video)",
-      "title_ko": "에스토니아, 유럽 국경 통제 강화 속 러시아 연결 교량 폐쇄",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-01/estonia-shuts-bridge-to-russia-as-europe-tightens-border-video",
-      "ts": 1796132049
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "WTI原油日内涨幅达3.0%，报84.94美元/桶。",
-      "title_ko": "WTI 원유는 장중 3.0% 상승한 배럴당 84.94달러를 기록",
-      "url": "https://wallstreetcn.com/livenews/3208715",
-      "ts": 1796132058
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Cerebras shares jump on Nvidia tie-up to speed up AI agents",
-      "title_ko": "세레브라스, 엔비디아와 AI 에이전트 가속화 협력 소식에 급등",
-      "url": "https://www.streetinsider.com/Reuters/Cerebras+shares+jump+on+Nvidia+tie-up+to+speed+up+AI+agents/27418409.html",
-      "ts": 1796132061
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "ReMix Therapeutics Corporate Event Calendar | NASDAQ:RMTX",
-      "title_ko": "리믹스 테라퓨틱스(RMTX), 기업 이벤트 캘린더 발표",
-      "url": "https://www.benzinga.com/quote/RMTX/events",
-      "ts": 1796132086
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "日本一核电站抗震数据造假被定为“最严重”级别",
@@ -15004,6 +14976,34 @@
       "title_ko": "JPMORGAN CEO JAMIE DIMON은 워렌 버핏의 사망 소식에 대해 “특별한” 존경심을 갖고 있다고 전해",
       "url": "https://t.me/marketfeed/1088579",
       "ts": 1796174409
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "知情人士透露，阿联酋最大银行阿布扎比第一银行考虑首次在中国境内发行人民币计价债券，拟发行规模约为30亿元至50亿元人民币。（彭博）",
+      "title_ko": "소식통에 따르면 아랍에미리트 최대 은행인 퍼스트아부다비은행은 중국에서 처음으로 위안화 표시 채권 발행을 검토하고 있으며 발행 규모는 약 30억-50억 위안에 달할 것으로 예상된다. (블룸버그)",
+      "url": "https://wallstreetcn.com/livenews/3209028",
+      "ts": 1796174439
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FAA FACES RISK OF MORE OUTAGES WITHOUT URGENT TECHNOLOGY MODERNIZATION, US TRANSPORTATION SECRETARY TO TELL CONGRESS.",
+      "title_ko": "FAA는 긴급한 기술 현대화 없이는 더 많은 정전이 발생할 위험에 직면해 있다고 미국 교통부 장관이 의회에 알렸습니다",
+      "url": "https://t.me/marketfeed/1088580",
+      "ts": 1796174500
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "China central bank injects 706 billion yuan via overnight reverse repos at 1.25%: statement",
+      "title_ko": "중국 중앙은행, 익일 역RP로 1.25% 금리로 7060억 위안 투입",
+      "url": "https://www.financialjuice.com/News/9875487/China-central-bank-injects-706-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss",
+      "ts": 1796174503
+    },
+    {
+      "source": "파이낸셜포스트",
+      "title_en": "한화솔루션 '태양광 올인', 재무부담 딜레마…핵심 자회사 매각 관건",
+      "title_ko": "한화솔루션 '태양광 올인', 재무부담 딜레마…핵심 자회사 매각 관건",
+      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304478",
+      "ts": 1796174564
     }
   ]
 }
