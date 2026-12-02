@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796247374,
+  "updated_at": 1796247539,
   "id_hashes": [
-    "961c5b6cff3777f916a51909cbc912d5c8b46e64abf7119f32d26fa1eaffe6de",
-    "1673dd00e6fd23c1da281fa6f311bf56580338aab91d95ce5898055a508c95ef",
-    "04f8de9aa60276f5d2f7e322533085b5bb06ea6e7d5b94c7436e6221ba6366da",
-    "783600f1cf1e30bf856e61a0591a7404c9a990c3ae641a4e78946ac08d60dbe0",
-    "05c362094ec42c8fbcb3e78824f9645060fab07f7a5793e83238828089e5eb5e",
-    "3939f04761d879da0550c8c35bce1d137d76f1ad6e7a09a7fd7f97e82ff3f5c1",
-    "94d462881b106d8044ec76f974763df7bf9e20f8d5f76ecf925f45ebbc6d8a01",
-    "ad626b0b4aaf99298a752a2baae5fc51b785b884aeed0ca03e7e05b36a404a60",
-    "c8c576997cd3a4dea48868d3f374fea4a4cb34f47e99764044474f964e3632ed",
-    "1646b1a409b177d79dc85d154b5fcea5103c6670e9f983521f6ba5dec6006667",
-    "8c5b31c5978f6779d196041da3ef3e41ac1a4d0f9c2c04ea7b44a7516e80b65e",
-    "f624d8e0bbf2cf908e9c2a83f59a68b308e3d7e499f85900043558e1ff9a6fea",
-    "c565e8da19473127e2ba04d10cb078351418990b3c4e4fac441f13456e10faba",
-    "6a582eeab4c1ab8cfea80d46b0b85afd06c233ff149fed0c77b3ebdce3a77a12",
-    "a511b38f2c7d2379b6d3f2d81d7fdff7aba54297d1c7d388c6fa25a75abb0291",
-    "21e6b080c2b8a3c98a699816274d1a1ea79243f2dc6b18e9430fdddc1e9810ae",
-    "4ad3fb3d6d5ddc8a8539d9988b2f01b45369eab13cc4c5b01f3da08751d14c6b",
-    "d973dfbc169226d4aaed365dd9fa1db462ca69969191b37a581c51d76f42e554",
-    "b19c264a881ab40c22782ff40a8f2d9e71820bb59f6e461dad1689ffebfd8c6c",
-    "6bc649835624bd7eb33fee51a95f0b4be066547009e71651d5d6390d0e25e3b9",
-    "a647d6f73494821b7779f71cceebf10837ff0595616081a239997692136d8b74",
     "a97ebc8253900d28a553bfff4f61544cf1427564fc3df62dc190bfb482c64e24",
     "f96bda12cea609c9ef61bd8c63ab6723c108f664eefb651e562eeacc8984c495",
     "c10faf569f79ffef9f54bacd39cba5538415ef83389d8755898daf231ea88713",
@@ -4000,28 +3979,30 @@
     "ac5c1dae88862c248a610509de264ffc0f10be9ac035fc87da2cad28e4868d10",
     "1b48705a8873caba87f42f222bb6fc6a82daff7eec2de769863a6c6fa8b43125",
     "1666650d44f3613b7ec3f5694982ee6ee35833917d162af6dde496a2e237462c",
-    "59ce080134fdd1a7c60ce89ea2eaff8756a2b95852d1d5bdc3b65180d1f43d1f"
+    "59ce080134fdd1a7c60ce89ea2eaff8756a2b95852d1d5bdc3b65180d1f43d1f",
+    "6d6b1fdab2f5f77fb19eb3c3825e877eb7a9b4afd92fd54dd2469ed9634d14c7",
+    "a54670cc7d28133d06f752e4cf9c8a92bfb6e124d295f8fd7a8e53fbbbbf8bda",
+    "a4330ec9067d389ac8404e7465c4031b8e9a2dd0b62fc5974d7ff59a9d967da7",
+    "0f806e43736ad0df83534002ce82519bb0e0caaff118e756ee998c755fec838c",
+    "4feb7fc773d11cb82fc314b7acb03629fa4d2acab9e8f81c4917aa68117b1f82",
+    "1f14ac78442cd5eda5944dcb6ed6039cb90003c1d043957e3217929d26ab0eb7",
+    "dc67695dc5fe869e3c44d18b762f3714f4f72b9d4b4789ca8af2f8f82971444d",
+    "9381c107886ac2c132927d99fb1fe93847418d56d3b67486043d1928b9666d6d",
+    "f0773e237fc4b37ed9a330746f3fad3bba9fd144234cf39eba98570be6378cfe",
+    "8b14212c47607d7b5bd21a3add25fef126c92ef353f2709366e4b88699b74e1f",
+    "eaf13c9e88bbf7b46e2149791767d229182b9339c3a3f286c55cde58e2b10afa",
+    "ef22fea3a1fc9807e0de29979126734e54153ea2faec0b61bcf26810c78234a5",
+    "2db461688622cef6a2c5e9d5d1e193efdaacfe4c801dab5d9eb10c8e8c6527a0",
+    "c41655238433cf407f63b7552d1b9d09f8d2903e1221143ade7f44b19a34e501",
+    "a466e1e80b4a35bce762160a989ddd1b2a2bd4b6262e92d5e12e3c1a798c0805",
+    "026075394a4d66fcfc07432360444fddf55e269da4a80439c33e317db8f0087c",
+    "373b73ff791dae67f9c0a0af49323948d7a90fb3e4cfb085b0dea94f0d1a5b4b",
+    "10d9005739c183300d288e16dfbd93cebdd4fae1ddb4e1eb50ed14be48c20054",
+    "5e50b1a473644f44d5b55eddec9f9c648df833c100e556873065b898630ea06d",
+    "9efc6081c62ff78bd652bba0748e0fc6c9a2eb78225e2444be4ab1b4fcb6fbf8",
+    "96ebc5617cbac9997dbeb32cf05c90f544868317e481b01142c109630635087e"
   ],
   "title_hashes": [
-    "5bee79e05ba904aa8c49f294301c36365a6cfc92180f8a0122bbd3e8a2c0a187",
-    "27e0262dd57902ab69c8fcd512ffb8a07eaac66869d1e555a4b4df944eea9ba1",
-    "c963cc82413e5f7b33637f5c9e271c31f9434c752021b0b0fb5347b922ab5852",
-    "ca05957f7437734560f8a81cb5dd2b044082a23a01d1dad1e2e0801be2dea412",
-    "d0569ca03c7ecfff85887c5be9f90618b48ca0c616b66b7bb1cf2e4d7434f170",
-    "dbc4f53ac41050414e271b8b331b77893dd44329795a1e36892632fa6eff5412",
-    "0a44a12cba7bc5df3d7a17134a1ef7fcf7808e126948280a360f32c28ffd59d0",
-    "38fcf46752e5731db2dd47011463c39f729330b67f85bc8bbc962ecd6849af83",
-    "f8c25fe6ab252a91af1c784b1967cf23d418fad7314bf77a9ac25e1f9e1849a0",
-    "13ed38706d0bd9d25f76f8f37b55545848a4931a6a75bac4038db763f27d34cf",
-    "17f7bbe8b3d54e2878944511db80b67dbf6fa002400bfd5a282df0c8b9f56258",
-    "5cf77917232099360639ae5bdcc69c8bcf7f3eff7a220144fdbd57e75f7d1019",
-    "18ffabda3a42c7f064670a832741212b10c5397c609c47ab21f0e06501ca799c",
-    "9700ad984bf8f5abdbe46d6c2a1526eca42ecd693dd8a292460b8a49eff220b3",
-    "92e5d1a5ea35810bc91539b1893290bb68003f7d552f30a7cf739a3a0e7a1a0e",
-    "76400125a7ebb559b8266d827c51c4f235f4b3d9a73675f9c1e969bafd63910a",
-    "840dc55d065767f5d331d50a354b7099ed241c2968a299026c52b145fd1a9f47",
-    "96a91cc4f861ba9130668dfcc829665c4be7ca07f6dd30df7933d2425d0d501f",
-    "32e4bfdd7dce60efe80b30391a55bc501d8ee3fa2dfd193457b94f79ebd30266",
     "c8981b5c35a4d98d9eadd96da119ede882a7d4530cabec840b3fd4140998c963",
     "525f4d73e26b3f40096b19361c00f98a89432962f986c55fdbacf73740fb261c",
     "6b7813cd49d284578bdd1bcb8ed5b71f1f8c94112a603961c5f469128dcb1168",
@@ -8002,58 +7983,28 @@
     "031574c341c48a1c87389ce697b305a505775217f766196187f9e7b4a32a4024",
     "1a1509e783dab15ee29edf6f5a5cc5763cf5f77d427ec5118e06625ddebd5415",
     "e249be10fc6f81752794d5aeefa7e253d607c6ae4d1f21f662bbe6b31451f0e4",
-    "6eebe61ed7ffff553572b15804ff1f2eb132b024a0aea259355ffe779e5103e6"
+    "6eebe61ed7ffff553572b15804ff1f2eb132b024a0aea259355ffe779e5103e6",
+    "cec3ba0885c3f5b65ba49505366f39ac4906091f0a0b3d2e5035ecbb5ccabe33",
+    "993a8556191c7f05ae59c6e28cabfd3a805a5de991f66d6d8cc55dbbedb4ae6e",
+    "0639ae38c13f0659ad9df93b16d22b4ef6c5120178c5853e3af9780ff5514a9d",
+    "0f1ed7d10cdac35a5b68a82e981ea0c366a978f51f992cc6c3d810b2c7139940",
+    "06b73892a3424f63355be68577b9955437bab0bbd694bc86885a949a37bea729",
+    "12405aa8a74b833739ff4ad674899b8dac2d3a5fa38a507b9cae26c8220dd2df",
+    "da9c2ae45e94b4e56d05e4b4a5d595bda73cad740b42dccd540d1bbe0b9c8c80",
+    "c41f765499431d0c9e4b39aaa6153c616d83eac40975b14ffdb601dafda57d2b",
+    "786f18a404d49ca4a5c7f00862b990d3d4ecd94e694e3a52861ba57c802220c6",
+    "81968b8f8434bdcdd48b85ae968a0e53aa0938b91dec52b6af3c5560275ca784",
+    "b92079fc566da7f679e87140dcd617de33ac3b64d9ca4261b4048b3f32369703",
+    "dd5258edbcdac50b651f2d10dc51a6cde4623d0a8ca643f8b9a90047c6301a39",
+    "f35c260185956595162703a5dcb17acd462ad8ca5fbdefc7c5b82d099ca9cbbb",
+    "35455a8d33f15d58f525c66027ec6537ea933a3193c1899cda899efb36a48f6a",
+    "95bc05b356dc22671552af4e3aaf391d5f0ce79eef6a29c179d7422a42b97743",
+    "90eaf324b536b6f51139be83a7405cb478af6d725c71e8a4ca2a0e3bcdc334d5",
+    "693c56e340f840f5f77542390a38c69845c2d01edf9788176c2d1d1d7bafface",
+    "ea183f2f1b7cfda000e7f4b746cc6bc4b245410fc8a6216178e33280b6f38067",
+    "8a5bd59a6b66e72b89ded557ef90a46c9108b6f72947815133b6f7e449d1a779"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FRANCE OCTOBER BUDGET DEFICIT EUR134.17B",
-      "title_ko": "프랑스 10월 예산 적자 EUR134.17B",
-      "url": "https://t.me/marketfeed/1088743",
-      "ts": 1796197636
-    },
-    {
-      "source": "딜사이트",
-      "title_en": "IPO 나선 마더스제약 \"약가인하 방어막 탄탄\"",
-      "title_ko": "IPO 나선 마더스제약 \"약가인하 방어막 탄탄\"",
-      "url": "https://dealsite.co.kr/articles/173956",
-      "ts": 1796197700
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "JD Vance Warns AI Could Threaten Free Speech, Names Elon Musk as Exception: ‘Who Do They Answer To?’",
-      "title_ko": "JD Vance는 AI가 표현의 자유를 위협할 수 있다고 경고하고 Elon Musk를 예외로 지정합니다. '그들은 누구에게 대답합니까?'",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63779767/jd-vance-elon-musk-bias",
-      "ts": 1796197702
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Newcleo Corporate Event Calendar | NASDAQ:NWCL",
-      "title_ko": "뉴클레오 기업 행사 캘린더 | 나스닥:NWCL",
-      "url": "https://www.benzinga.com/quote/NWCL/events",
-      "ts": 1796197706
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Forge Nano Holdings Earnings & Forecasts",
-      "title_ko": "Forge Nano Holdings 수익 및 예측",
-      "url": "https://www.benzinga.com/quote/NANO/earnings-forecasts",
-      "ts": 1796197709
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "삼성, 3Q 낸드 시장서 1위…SK하이닉스·키옥시아 매출 급증",
-      "title_ko": "삼성, 3Q 낸드 시장서 1위…SK하이닉스·키옥시아 매출 급증",
-      "url": "https://www.news1.kr/industry/general-industry/6373782",
-      "ts": 1796197868
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "팔란티어, 美 국방 AI에 그록 지원…xAI 공급 경로 확대",
-      "title_ko": "팔란티어, 美 국방 AI에 그록 지원…xAI 공급 경로 확대",
-      "url": "https://zdnet.co.kr/view/?no=20261202164101",
-      "ts": 1796197872
-    },
     {
       "source": "Reuters",
       "title_en": "UK targets Russia's space ambitions with new round of sanctions",
@@ -15004,6 +14955,55 @@
       "title_ko": "미국 시장: 투자자가 기술 분야에서 다른 부문으로 이동",
       "url": "https://t.me/marketfeed/1089298",
       "ts": 1796247373
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+      "title_ko": "트럼프 행정부, 초가공 식품에 대한 첫 번째 정의와 새로운 학교 급식 규정 제안",
+      "url": "https://www.cnbc.com/2026/12/02/ultraprocessed-foods-federal-definition.html",
+      "ts": 1796247473
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Lycia Therapeutics, Inc. GAAP EPS of -$3.74 misses by $3.18",
+      "title_ko": "Lycia Therapeutics, Inc. GAAP EPS -$3.74는 $3.18만큼 하락",
+      "url": "https://seekingalpha.com/news/4678916-lycia-therapeutics-inc-gaap-eps-of-3_74-misses-by-3_18?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796247476
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Snowflake surges as Q3 revenue jumps 43%",
+      "title_ko": "3분기 매출이 43% 증가하면서 눈송이 급증",
+      "url": "https://seekingalpha.com/news/4678779-snowflake-surges-as-q3-revenue-jumps-43?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796247479
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Solésence regains compliance with Nasdaq minimum bid price requirement",
+      "title_ko": "Solésence는 Nasdaq 최소 입찰 가격 요구 사항을 다시 준수합니다",
+      "url": "https://seekingalpha.com/news/4678904-solesence-regains-compliance-with-nasdaq-minimum-bid-price-requirement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796247482
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Iranian strikes batter ships, U.S. drones in Hormuz - report",
+      "title_ko": "이란, 호르무즈에서 공격선과 미국 드론 공격 - 보고서",
+      "url": "https://seekingalpha.com/news/4678912-iranian-strikes-batter-ships-u-s-drones-in-hormuz-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796247485
+    },
+    {
+      "source": "FT",
+      "title_en": "BLACKROCK PLANS UK PENSION SUPERFUND, PENDING REGULATORY APPROVAL",
+      "title_ko": "BLACKROCK은 영국 연금 슈퍼펀드를 계획하고 규제 승인을 보류 중입니다",
+      "url": "https://t.me/marketfeed/1089299",
+      "ts": 1796247488
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "[뉴욕증시] 엔비디아·반도체주 약세에 나스닥 0.45% 하락",
+      "title_ko": "[뉴욕증시] 엔비디아·반도체주 약세에 나스닥 0.45% 하락",
+      "url": "https://www.g-enews.com/article/Securities/2026/12/202612030634168319e250e8e188_1",
+      "ts": 1796247538
     }
   ]
 }
