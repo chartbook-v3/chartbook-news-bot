@@ -1,32 +1,6 @@
 {
-  "updated_at": 1796220464,
+  "updated_at": 1796220633,
   "id_hashes": [
-    "745ad018359fb49f288b6f97d6658333eac74d0a72ab7c0cbec5d4c524c166e4",
-    "9d2ec26fdfcb31954a4019d40b7e1645b4a83e6aaf547b76dc93cadf844158aa",
-    "6c033035a7b8bf8dd5abfa08129dcb01f8534eceb9758a7f96f64bca45856715",
-    "0cc6ef86ac1522d653d1663468cc070ddf69a75e3a8fa9d3d5fd79cde2e0bde2",
-    "f566eaacce41090a4b96f2e683d05555a1b427943c9956451962b74b76326ab4",
-    "03e5d234dbb4ce09d9bce21ea7ac16908400f2bc31f7dc5a4dd5af6cd2f64231",
-    "15299f5371d08e6639654de4c25e8c4298d4d3c46cbc6d43a2c6ca57cc48752c",
-    "0f36d72f8927edf6928957f59bde0d5e202e9aa8e2f9305d669cd5ec4eff08ba",
-    "5ddb9995b905e3630da84d3036d5e4d569556d9c6a95fa58a59f2f5da1b04aaa",
-    "e45365b96c379fb3d5cf5bf705adbee3e156280b240afd905a50e8a9fffbe75b",
-    "34caf835c0a31aa42c7694cedbacd644050ed7dd18bbc903981c62b11cbd4f41",
-    "87f90f0aff057e5022dc41573058c1c8f5b33458108cca9df9497b528ab37067",
-    "7a8622a54401d571a70e1246773c259bb36a665269f5ed98537902815f0d63ff",
-    "3f078e1537f47f76d387c109b388f69ef09fa70dc9e3995bea27b320cd9dcb6e",
-    "7a8f7e565e9554d0b931f8cb762218f272d7066aef9d84703820b5087b512eb4",
-    "3d0dd6cc404c572310206c633a6cd7f57fea8bc8c2477f80449871cc50ff7ce5",
-    "96da3f3089a1a013c2f653a258901079867d1daeceea65784f369893e816559c",
-    "4cdbeeb8dd45d54300625d0de8dffcb51e5c53299a6d907872b5a368d2376726",
-    "3259589951f0c069ed04670ba0614714d71b28c28bd9a6a4a05a4019e5d59fde",
-    "94088c9a883f390452825997eab1a1611cdd41a8ad5f147377d0a01d4a4b4fec",
-    "27302e27f939dd60e25ee1c06523597ad3cd99cefc60bf457ae94ade56d2a112",
-    "9417e25cb9153344609dce466ab75a69d3f7fdcadab1133f6321e481d8a0a505",
-    "bb72b15a17a37afd3249c322ad477814c79178fd36f2c7b2cf7381c706c771ea",
-    "060cf5cf704344801fa911ca59140f47872b0bd2f98ab104abe60f84c1f67653",
-    "c63f677d5723395aab1f7eb30b2804f2d8ad8598deb5b4ea430d6c977f20de25",
-    "c6fb00e07a8ee343a79b9eee3e2410efb1e63098310782af457ac292da2aa9b6",
     "ed0b9044cc132f959c0ba641272e1f4109af53f934c4fbc25b21df5bee0b8e2d",
     "ccb323cf87fd1b7bd08196adb497eca9c99b4e92910287716921c1473c348f0f",
     "d13a613099f3ab6fedc4825ef1646c086be3d4f6da990dbc1c260253270f508d",
@@ -4000,33 +3974,35 @@
     "dc849acd59005ece1a22615006e3fc0980b303a8f2abfcb878ab9262d98733c4",
     "edab36a948ce8dfaaecbaea61bf5501ff34212a961ffac9b525ed38517d88650",
     "719ad77ea378a52372f242709ef7cb8ecf15e1b0bb6661699af2440a45e80df2",
-    "7e147e0db2bd22efd65c59de52c2c834c498d7389dc1202370b3d54742a37a8c"
+    "7e147e0db2bd22efd65c59de52c2c834c498d7389dc1202370b3d54742a37a8c",
+    "be94734220adcb4518b4e9a66539c71a1ec99c5959d39792be488bcb4b116603",
+    "c53d859a8747a6f263b7625227617ed859983c0afc856c15f4bea5cb55fbd01f",
+    "6f3744c60c65820fe0fc991c1b162815ac41e1278081187923af20563bf6117d",
+    "8d037b5533307ac2a737f2b5492d008ef6e831b6e2bd0a32a6ea4bcd5f72f882",
+    "e73a931a812c962b520dc0ee8fddf06f3ffe87cf63d99420dd6beb0007d32fcb",
+    "4c097ead87ae00448e00a1535695e08a511f90e49144bd07a8c0beb119ac8104",
+    "68c7f7619f641727a15f2f65f3b278f707db7146e5c8fef267b9a1677176154e",
+    "5726a7103a0a55fa7be7d202e091e93c62b07c5230a08425e8a30f2422a8cf27",
+    "54be65fe3e96a31d4c0ebd050a62673fd784368fded48da60e8b0420bb9a7228",
+    "5e527fbbb26224974b5cbc36ed13da8d94cf2cfe25663d03e3295780baba1904",
+    "843aabeb3414e6563167db450a2c1e5d27aac499f2ee9204ddde83e0df275fe6",
+    "d7debac128b7cc0f36a0509f4cc176c44ba6a88464b8cb8209a5e4f98abdfb88",
+    "76a1d10e0644fc3b877fcebe5b23ca40b44d19940fbd5e9233af2b10515e927c",
+    "806e2a37648f1fe5751721a852aad2d95912d48edc914a819d96ec368f20bc72",
+    "6ecfa75aac7741c0c252a476853fc66619c36488690d3369497e5f56e81cfc99",
+    "f64faec8cf03ef4afd36da7b06f6b752355747692497c76398ae55be2d9522bb",
+    "98d6e455b350e591040fc4535c2a7bd77add877da0b2e8989182085ce6b86379",
+    "2b176231b89031bf7e0cf6e8f2908721caf24701280b5fb763a59f544812fe37",
+    "bdcbb50b4acf7cc6d4ff6699f03de2dfcc58d5e6077692444f650b88a69b06ac",
+    "eac3db486a91e1cb3081b044095730543b5767ce75747054bf9ded291dff8c6a",
+    "146d2282806e786724ef273f706f394a228d5f29b7ae394e072c539cb7d62155",
+    "c54442e7596374ea0973603151e588c37bc3c34d0915c11de913c4131a6879cf",
+    "401bf3f412728f8b47d3453221eca97743b4fb8d66b0b50f24fc25c28864dbe1",
+    "6a0e4290b6c12d85ec1d2c4a48d5b8d1c4ad668257f226c9447bb92e590bb8d4",
+    "5e2ea9c033b14f008cb3b54683f90f3b8cf59b973baf700c9e06744cea224e70",
+    "eddf15940d853ae17c891ef6d50ac89e6822aca3748716e4cd8393a7a7b872f0"
   ],
   "title_hashes": [
-    "812ad34ed4ab2acbde3f880aa7bfeaaf955fd0564da3cf8baf0e12f99d23c143",
-    "06f29f4d2342a4bafbdf4b909c9fe74fe8c3579414dc1a687d5550092fa5e0df",
-    "05fcf6b95feb2fa177335b5d36f8bcbff0ec01aefbf185857dcc79915a8bef62",
-    "3b564bc51939b7dc581d17e03ed5eb43929d1c07eb41ada6ceb2217e6628a70e",
-    "8d236abe5a3a680a72477c73c389f82dad6159e9ff4f6f19b7dc2902ef8c1e30",
-    "44ff6f2ec7f80acee75267547735db589df709be0479dae39a834034f5ae2597",
-    "51519577a6403140d87c2433e972ebe65490d507806466822b42728ec67e9d3b",
-    "f1d0a89ba40c567e90ee8329ecd8096e33451136b307140a893f41f61eabf5e5",
-    "7ecf1a0a665e4f67cee0c379e67467a7b61c9b185c212936518080561611e9a4",
-    "ec1887efe114cca29026e5dc4fc44c167f5297792d696232ef20632fe47f6831",
-    "c5a23d7ca15e743be32339f0c3b23c20ab22c7f538279272d48d7a4a1f9e2489",
-    "faed1247ae461fc06d1190ed792bb1288cb89ec2b0518e9ecb86ace915d45169",
-    "21870f3c7fbc8e234f22cc5b8ea7475a5647b54042530fb453e3ce0d0d22ddbb",
-    "189ce7448b639a5e406cae56f892c39d01fba68697d1118024d4d36e3f70c8ed",
-    "72465a7d652b1bea889a5fca15e7ddcbc5b6c05cbcbbe56449ff57801f7e30e2",
-    "d07086b594c78c84f9c5e67cbb7a06496a07143df61ccc80a9a81fa2c18793f4",
-    "02741308ae268aaebc06d6b0241079aec1f46fc13c0ea3a28901a19523211353",
-    "dbafc1b5e5146d9ba1027e7c98301e6956bd0f851795e8de54ff735cdfbeb4d4",
-    "0ca3849599aa3bbe17bb193b3484449f1fd499d16f8d591e8e55f6394aea6c8d",
-    "079ee518f826d63519627e9d2d3f2045b05202d2000812bada5093906f08fd17",
-    "725f7a5985bd77278d4dc9d8ed6316cf65c48cd0d6aae8a02c5e76aa99d20fdd",
-    "d75549969188156d98938fd49d9f34b493af66463f74d93284c7133c69f071b9",
-    "e7ee6a8bba2993a45955545af4e782edc43fbab7afc9ca10bae7db2f0ec2a9f8",
-    "9b7a722a4c79176ad560becede6d65110c2aefa8de7cbae7075359b52e5a3533",
     "9716f45490ec6b2627f29df84ef2047b35b1d98d29e16d5787571ed4fb056db8",
     "5989eb8e6448df7ddbfb2e4f62a3f3f931440342448324fb143f56fabd3ba227",
     "e449046f7801948d635f829b8717bee86e5437afc0b0293f36e167736ed2f016",
@@ -8002,65 +7978,33 @@
     "985b468a897ae0afcf6c50bae49fd40ac15d948aa02e305d97841271d18105c5",
     "7381230d8b848cd5687b88195291393da8681ec327467fc7a558a3519e4f3602",
     "317a65a19b0d22f9e709367ee0f8983ae9c7318fd6520761885d5055ee9e2b96",
-    "9d6abc6513e1dfcff08f148ff9d6c7ee3f7254fdc789089c37d79e6dcb2fdc56"
+    "9d6abc6513e1dfcff08f148ff9d6c7ee3f7254fdc789089c37d79e6dcb2fdc56",
+    "1523c73939aec985b45cea4f13a3a99c7f4da40394d848d1ba999a06a709aa1f",
+    "00a9d1ffd10c36c91a26b39eb3946e80edd5fea504391e57e571546b759c36ab",
+    "8315c9d737864fd73b09ed0a3ec7a79c8cd987bdd0071ee509611df3fcecc8ad",
+    "75e7f08efbef0600d8e5474b0f580147bac52fcacc19a07464723a2583834cda",
+    "865b4ac329d74928ee20302472cdf19a82c9e045def21fe55df411800a054f8f",
+    "4270b20d4fd133cf8ad3b5a5aa96d5aeeeeb386927a72b2ed0b3771e5f74b5cd",
+    "973f9b6079b5c0c9d0a7d65aad1194b33dd5840140462bf9fabf3bd240cc6099",
+    "7e5ee2016a77de32db36ed245d3bd675402e8ad9d5d406047e1432e591f6310a",
+    "81646d6f302e07a11d5a9e44f073553c4d02bd41e5904054dccb62e1cbfaccab",
+    "dd5c6191c2d3fb74ccc6113ff57242dc87d86565dd19046e41083f661c5c13c9",
+    "edf75cec0f09edd1d1799f8325882fea00d9cdeae4722c319a05bc3cf189c931",
+    "bba4088e0308114ef1008cd993f07b65ce2e7f3d5955527766640420c67e7403",
+    "54ea59cc48644dc8136d626dddca02363a793d79a905708b19c7b6bb1b925e5b",
+    "d18b01ef838762d183a2a45c946712d23d3b509c9fc9f4b71bfa21e471db4e90",
+    "78ef78b9a969b5489d849dc3ca8fed8b3a9ce0cd1b228e84a40fce211e0d8447",
+    "d93e124982098099e2a15ed2d2a3c74da2a5774b59451f7ebe57519fc75ebb47",
+    "21f51d53bd4f4f5a9a6cf44f5f1056548f3575d691d59f18fb33c5ecd7e10ca9",
+    "8162a38aa1c19fedc93fb4991f776154322d072718c157399451c71d49681d17",
+    "6b1fb72c4e497c2ab4609c337119a0e196db9ff6911fe6665cf3296c400119b3",
+    "c25e37981b61118a063ee80560609f4cc8344fc0f9b8c7e80d3ac50339dfc8ed",
+    "57f192a42bec7495aef95fdfe75a0d69ed36348c0ffc78ea3bb57c5c548aceb9",
+    "8d19cc2e461efe0a204004811ecb6a912dd1b6e14ec54c5b1004c2ac66243a23",
+    "8260f5614ce8559dabc3a7c641a715222ddc2555d6a42ed8e53d48c2cd989264",
+    "1c4b739ccabefc96f5528df24218af806109c7e8da50e2858ff006b113be19bd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "기아 슬로바키아 생산 20년, 누적 570만대…유럽 공략 핵심 거점",
-      "title_ko": "기아 슬로바키아 생산 20년, 누적 570만대…유럽 공략 핵심 거점",
-      "url": "https://www.news1.kr/industry/auto-industry/6372905",
-      "ts": 1796172346
-    },
-    {
-      "source": "전자신문",
-      "title_en": "'MLCC 1위' 日 무라타, 5년간 8조3100억원 투자해 AI 데이터센터용 MLCC 생산능력 확충",
-      "title_ko": "'MLCC 1위' 日 무라타, 5년간 8조3100억원 투자해 AI 데이터센터용 MLCC 생산능력 확충",
-      "url": "https://www.etnews.com/20261202000070",
-      "ts": 1796172348
-    },
-    {
-      "source": "한국경제",
-      "title_en": "빛과전자, 美 광통신주 따라 13%대 '급등'",
-      "title_ko": "빛과전자, 美 광통신주 따라 13%대 '급등'",
-      "url": "https://www.hankyung.com/article/2026120237686",
-      "ts": 1796172351
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "[특징주] 삼성전기, 실적 기대에 7%대 급등…100만원선 '탈환'",
-      "title_ko": "[특징주] 삼성전기, 실적 기대에 7%대 급등…100만원선 '탈환'",
-      "url": "https://www.g-enews.com/article/Securities/2026/12/2026120209292631544093b5d4e_1",
-      "ts": 1796172355
-    },
-    {
-      "source": "머니투데이",
-      "title_en": "[속보]삼성전자, 12거래일 만에 20만원 회복",
-      "title_ko": "[속보]삼성전자, 12거래일 만에 20만원 회복",
-      "url": "https://www.mt.co.kr/stock/2026/12/02/2026120209421479721",
-      "ts": 1796172358
-    },
-    {
-      "source": "매일경제",
-      "title_en": "특징주, 피에스케이홀딩스-HBM(고대역폭메모리) 테마 상승세에 6.54% ↑",
-      "title_ko": "특징주, 피에스케이홀딩스-HBM(고대역폭메모리) 테마 상승세에 6.54% ↑",
-      "url": "https://stock.mk.co.kr/news/view/1209694",
-      "ts": 1796172386
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Blackstone Plans $720 Million CMBS for Amazon-Leased Data Center",
-      "title_ko": "Blackstone, Amazon 임대 데이터 센터에 7억 2천만 달러 규모의 CMBS 계획",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/blackstone-plans-720-million-cmbs-for-amazon-leased-data-center",
-      "ts": 1796172388
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "진에어, 국내 LCC 최초 스타링크 도입… 무료 와이파이 제공",
-      "title_ko": "진에어, 국내 LCC 최초 스타링크 도입… 무료 와이파이 제공",
-      "url": "https://biz.chosun.com/industry/car/2026/12/02/XJGMS5PILFADBHNQKMV36KN5YI/",
-      "ts": 1796172442
-    },
     {
       "source": "MarketFeed",
       "title_en": "JAPAN'S FINANCE MINISTER KATAYAMA SAYS STANCE IS UNCHANGED BUT HE IS READY TO ACT DECISIVELY IF NEEDED",
@@ -15004,6 +14948,62 @@
       "title_ko": "Amazon: Amazon Bedrock에서 Claude 호스팅 에이전트의 미리 보기 출시",
       "url": "https://wallstreetcn.com/livenews/3209469",
       "ts": 1796220463
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA HARVESTED 144M TONS ON GRAIN IN 2026, MINISTER SAYS",
+      "title_ko": "러시아 농무부, 2026년 곡물 수확량 1억 4,400만 톤 기록 발표",
+      "url": "https://t.me/marketfeed/1089004",
+      "ts": 1796220489
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Citi changes Fed forecast, sees hikes in December and January.",
+      "title_ko": "Citi는 연준의 전망을 변경하고 12월과 1월에 인상할 것으로 예상합니다",
+      "url": "https://www.financialjuice.com/News/9876440/Citi-changes-Fed-forecast-sees-hikes-in-December-and-January.aspx?xy=rss",
+      "ts": 1796220564
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA SUMMONS ALBANIAN, LIBYAN ENVOYS OVER BENGHAZI ATTACK",
+      "title_ko": "러시아, 벵가지 공격 관련 알바니아·리비아 대사 초치",
+      "url": "https://t.me/marketfeed/1089006",
+      "ts": 1796220566
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA SAYS DRONE BOATS LAUNCHED FROM ALBANIAN COAST",
+      "title_ko": "러시아 \"알바니아 해안서 무인정 발진\" 주장",
+      "url": "https://t.me/marketfeed/1089007",
+      "ts": 1796220571
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TESLA HELD TALKS WITH INTEL ON MANUFACTURING CHIPS- INFORMATION",
+      "title_ko": "테슬라, 인텔과 칩 제조 관련 논의 진행 - 디인포메이션",
+      "url": "https://t.me/marketfeed/1089012",
+      "ts": 1796220576
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KATAYAMA, BESSENT TO DISCUSS YEN WEAKNESS- TV ASAHI",
+      "title_ko": "카타야마, 엔화 약세 논의에 적합 - TV ASAHI",
+      "url": "https://t.me/marketfeed/1089016",
+      "ts": 1796220626
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Canada's Chief US Trade Negotiator: Have to take seriously whatever Trump says, including possible 50% tariffs on Jan 1.",
+      "title_ko": "캐나다 대미 무역대표 \"트럼프의 1월 1일 50% 관세 부과 발언, 심각하게 받아들여야\"",
+      "url": "https://www.financialjuice.com/News/9876441/Canadas-Chief-US-Trade-Negotiator-Have-to-take-seriously-whatever-Trump-says-including-possible-50-tariffs-on-Jan-1.aspx?xy=rss",
+      "ts": 1796220630
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Google: Achieves approval for NATO restricted workloads across cloud and AI services.",
+      "title_ko": "구글, 나토(NATO) 제한 워크로드 대상 클라우드 및 AI 서비스 승인 획득",
+      "url": "https://www.financialjuice.com/News/9876442/Google-Achieves-approval-for-NATO-restricted-workloads-across-cloud-and-AI-services.aspx?xy=rss",
+      "ts": 1796220632
     }
   ]
 }
