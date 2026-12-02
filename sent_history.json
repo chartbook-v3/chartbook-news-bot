@@ -1,32 +1,6 @@
 {
-  "updated_at": 1796227206,
+  "updated_at": 1796227380,
   "id_hashes": [
-    "a34ce123d5a3038f6620e2221b579c470798c8b3a4fa103ae7660a78a0e19a40",
-    "654623c0c14e5c78d8d9b8c512482a4ab3a84291e21527dbc410c21b3ed4f204",
-    "7ee202513ba8f6f51e86025c7383c64eb5f84c6cdaf2ff0412faeb6d7c794807",
-    "9fc8c6693a061648dca427c81a68261ff537fe31910e45524460090a936cc3e9",
-    "b17cd6a2b00fc627a2241974b22cdd078f7734223db7bd7abfaae214a4aa5611",
-    "19d3501d19b1ffda63132347d43cea3e597fb735180cb7a1a3e9feb82850725d",
-    "84fc6ac6e508d802bd5525ae77c182275acacc152152e88c2f3e9d7d90e71290",
-    "e97162a44eb8b543584e60a41e4ce10a896537b1893b8dd0659d068731bbecd3",
-    "05806043b98e3dd34a8f153c7d1543fc9aa8ee741b7402b4439773bf4ad43eba",
-    "e16b61db6e68f71bea94d6097e03f7df71868cb61dd68f4c721ad0c31db4b5b6",
-    "94d28e6834c3fe0647108ba945bdf19197664ddfbd2438cbd2cde8b765d7c85c",
-    "9a0e78ea36634928bbded81d8d6b173199a4e56936c5ab70a034e128dab6994c",
-    "0d492c54d6d171dd28a29fee01472032555dfd2deaaaa218eaa658b35f8544d3",
-    "e61ae3fc7446a5ec34b6746e6f508cd07458f5097bbc86aceb40f545b016e176",
-    "231b762a35d229afc2c128fbda3cbbffcea5d8efbc0633b3307cad36e6c9affb",
-    "843326220f43165ff8977364e1d56ae3bafb39d67b5b5f5acbebca8bb565aafc",
-    "5a054bbe5eed2f2376d7644222e68016f8ec4fe230ec8008e770a4b8158b596a",
-    "b89e443c4257adb573395e3a9a4cfe01376542d61996163430b92f88381a03dc",
-    "e73c11043b8e747746c8a23fdf1647b72d832d3a25785cb65cc0dab310a1a905",
-    "cfb290dd7a93c2b8a8f96d1ac93d255d5a52b1550748de87ebc5a274f5cf482a",
-    "9564d006c737b74ab5d9056c21fd8a4bcec9b9293601e9e4425731381e2a27f1",
-    "0070fefe2eb900a7ab43be29e94c85ff63c35ac54f543241f5f7e009569c8812",
-    "43dc008b2fdef39db13e49b5e21278136a70c614875cef6c191f92fb7b1a8e4f",
-    "3ea0f053c8e6e2d1c038f82600437ac85c73b5e786a4184b808de23889efc6a9",
-    "73652a5034d54ac78cdc54d1038e8549d76e2887d9a7ff2cdae66cbc6de1d1b5",
-    "04463a9e179ceb974c67dcb49734bdb274c0772dc58ce6f84fc486bb969979ea",
     "4d33fa2783ce111812cf4bd4362839916a6a7038fdd5b43587dbcadc12f31bd1",
     "7c8a2d0f417cacd5c74c22f2d5938d0b5ffad004c1810f7c9113d998c7331eea",
     "96d736b6782c3f63ac06881ad0db58168251397ac5b0f1be5c6825088b37fd04",
@@ -4000,28 +3974,35 @@
     "fe7e7d42cf8d9e408d4c30ed74967e0a9da03debca17c6965fcbec28d25567cc",
     "6ec70c00de43964f87de6ce206b35b54fbae413da89745c4663d2fd637cb2beb",
     "c7836cb5ae6007b6f3324ea88e530eea0f58adbd4f15f165928b7179a79b881b",
-    "73cb84fd83586d5e37d64663e3077fcd810dfcf02658d248da0f8de4265f3b34"
+    "73cb84fd83586d5e37d64663e3077fcd810dfcf02658d248da0f8de4265f3b34",
+    "3e5177a339cb57d0a9a27a6bace65c731e526f352bab3c5898dfcb43bf84dc12",
+    "edf7b45f0ef3053d3af3f5c89601974b1f8f15c737e76aaff0993d4bdeb8f70a",
+    "5e7fe73fcf6d9fead04a4f70916ecb90fc9d840ad7262114a232d42363e460cd",
+    "b1ef40b05f8c6db82e93575223b19a2f39980412466757f043c12baaf9d44eef",
+    "0828aae880c097aa178ebe32f53c2fcec727ebd59160dfaf2eca67105007bb56",
+    "d6d39494337603353586908a4ca017f8e23c5a5c1078f1a0e8d6fc47f7671cbf",
+    "bdae80299365b8f099d78dd506015248580fcbc227e9083d29fe6470ffbf4c2e",
+    "8d3b807e915d0d4f00c32cb9e9c49d123663c1ca15d396c3b2972ead4b03b9ae",
+    "a6f683c47837cc3207cd643b63cb8afb1ff39626df8d4fe5e72fb5578647dfdf",
+    "f3bc2e2361f3bc20ba5435423639e7c6a0dcc8c05024cf9c249371ea37a73ca2",
+    "b7e479a48dc0b72ca2d5ee9bef3f5834a3ef4493485ba74ccdc731d91d878c67",
+    "18cc5e1eac4dcd1c4b2c6a79ea7b7e7bed54647aab3309242c725924bc9b9b36",
+    "180f15c2e0d87c82c2ce8327133ecadfc02f41f79ccd11681735eb23af5dd6ad",
+    "e0bfaa1403174f8cea97b5d8858694950706bd795e7c2de61774227cec87326c",
+    "406e886f0d289911a5cbd1738db11cc1a6a448bd45a1e5cf66744e3d08313c47",
+    "6d36a91b5a35e82e994720109e16f505fc08040acf528b1b9f63fbd37977c31b",
+    "32dc805bcb6f4129d72225cf460d268c95110f5dab94cb42e62a2290ffced9cd",
+    "67878722af3d44969b41ecbbf735b6705888a1704f7ce1d886bcb055e0711a4d",
+    "24452169fc9007fcde2bd11bd1ecbb9bb3c338db276e7890432a156f76979776",
+    "d827131d5bf33e0dc1a71e0abf3a1677ffa1bd0c6a27b33ded935a4176293ddd",
+    "72aaeeedc21f3e16d583ad1d72252ff7a3443064110912ab8a55ef8f7545f817",
+    "1be102cc5662da89c28ee46dc8573637a4bf8b7b8142cd0d8c41e1f126dab7ac",
+    "89100124294e46056dc0ff726380df562060c0eed060f30c68624dd856960bcb",
+    "684732c45709eba93670d4b3e67ba104d30ddea7e0c3120cc06bd8fea2d5d06f",
+    "0a43a5aa7a1291e460502f2b9a596c74df014de6455cd5c5e013265f99fd0449",
+    "a93b311409b6bdce170ccfcca4282dceb3dd36ee5489641815977d07799f230e"
   ],
   "title_hashes": [
-    "81dd60fc41e1c29d4927db35778485338225c8271ecd269b3a377ece6d333786",
-    "f01720404af02551d8de2c16e6902873308e5a0517aa9df55347989f77fd6823",
-    "2ff66c46161275eaef8f4bbe77ebd48d2a7242748afdee189e15192a6d8d819d",
-    "2e3661ac5309405904fc3397a00782b9d1cf1d124758c0bfa57dc33871163b28",
-    "6ed6306edc526e5812c469b5ad1fe84b18d0f10b3980ca9100f56f5a0c79bc5b",
-    "7f68277a8afdbefb5e83740435f4db7a8b1b876998646e0607152b9dc48719fd",
-    "88ca54d90af240725997988e2d94b91f0c9292ea82e13b70d1e67a87edc502c4",
-    "6c5f02bad9c1251734850743b0f2bdb64cf7865406dd1f8ad418d8277ac1235f",
-    "555053c8352a592ec5bbfae3d585e32fca0488fedcbbac18162e60a13ea2e5a3",
-    "57246dad534764adfa88b9b2b18a45fcd93412c9809dea68acb4e124c1d494b3",
-    "ff83b5fe1b7af09e0a80c1dfb8351eb6c937b9f867ec98a2a2f1e5762cb06fbf",
-    "38aef48c1e71241c84025fb6ef1009d892660136978dc7cb318986a344b560b3",
-    "2b9669bbe682b51fda4aed134bcd4ef0a7ec4e102428e181debabd8baf0d251f",
-    "b65d67f9818ac6b99017d4cc4e6371afd8a690891dfe78b0c3f5b99ca032a30a",
-    "cabfe62bb427eb3caf390d18c0460d0ea8d510ad5222a84b688c4ed99809cac3",
-    "1cecd8a20a50ac27e57c7b87f18e7810f7c08278bd0bdbaa64b5e5dae493a0a6",
-    "6c7620c98b336b4091b62d7c8654b2776d1d98f832a0a0bef05244b2ecf9f8cc",
-    "1b76be2968d86958de84e55a76d4b0d55720fe6afb01e77bbac8b009574a3fd0",
-    "c2e2caa214385fe519e1d4748f18b5a6bf8205a19d8616ded3edad2beb87c322",
     "73fcc20c46e4b149bf7499492e7df3a3fccbd693010af2bd49e66e24c405dda6",
     "8cd84fb8f636b9c29d5bae7e366afcc9cdd173a40d907bbd45983049167bc3ad",
     "235b6533b6aac7ea48c3f201fee9d0dae9e2c0d955ac4204c8af262e4f0ca893",
@@ -8002,58 +7983,28 @@
     "b245d1eff46a813c393fc7eac7ee48cb849a2f119a8f8046ff26ac8d3963d427",
     "18c6d061e5c7856e04fbd9fc2068b85507ecbb8bf6d377ff4c7f0c272f2e5abb",
     "2bda5a0b6885cefcf49ee745eb6494e3e455f4f53cefdb8785ca3bd382c885a6",
-    "16725bab10393005483a5a9409875fa1051b0e4bd41259208aefad258ac57d87"
+    "16725bab10393005483a5a9409875fa1051b0e4bd41259208aefad258ac57d87",
+    "c8bc925a0f877c3df6fb231383db18764093a3ebe4473c6a5a4f95ab3417bb42",
+    "1ffaf7a5d6b2097c30091a6755bcf3895ff6e00eb295eae7f347827c5518de44",
+    "283b50ca793295ae4795cc0f5bcde59752115479a5a6fa3945ebf87dcbebc521",
+    "647f2614fd82a3bfd59fbde02c5d48b126a74fc1f0f12e1d4e6038664cc87c3d",
+    "d2aeb604ac1b4e02fbf8c78a15df56c96f1218a81b341122b3d2a5ca94aced1a",
+    "45859efa050c2b09418e27a89cffd068ebf67e5ac62a7f4cb2c48cd4ff84a9a8",
+    "fe22ec0ec60e0617c55fdb920e1716fbb89362ec503f0a8b57a953ab08cee749",
+    "6367a98281a0a3d742bf85741e4bd8bfc1d28abfb504c06106ef77871c2326df",
+    "a76b48ac72f692e5d7ad5ee762f51054bc2c72eff5606e9c8714574d97cbb056",
+    "3412fe62883f20754bc5f769796aa94cbadee5b0b7bda529521879e3066d0298",
+    "a4c4207e34f045d6e316ce32b3f23db16d825eec700831376b2665618a4c8bf3",
+    "2e2d24c165f8d4a2e041cadd004004b8359a60b96f3892d0331ad584f7d79d7a",
+    "1a8a9bf954f2205a6e56438d0222d73bb476dc0e82bff805de37d14cde2f0995",
+    "2e43ec875560e1c4dab25884d687573abb8aa38737b036d392975752b68dbb5c",
+    "fc80b3a72adff01e91eb40df82ff900b79ad24ae436dd9d7000877c6c39baaf9",
+    "f60afdd004264e14767150dbc7757c6f167c01de98507c298e5a97b1396885f9",
+    "1d90a1b1ea3dacd43ba4cbff98455b87ac988172dd2c3af107d3bc4d4a7572fd",
+    "69165db878c3efd7b263cc1acd15d17903454d02b8e8586ba3d25a58c6b853c4",
+    "25baf872418be9ab085b5a6a53e3b79b6348c4bd5b6e7154142b56053c61e605"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US LAWMAKER MEEKS SAYS HUANG'S TESTIMONY WAS JUST THE FIRST STEP IN A LONG INVESTIGATION",
-      "title_ko": "미국 국회의원 MEEKS는 황의 증언이 오랜 조사의 첫 번째 단계일 뿐이라고 전해",
-      "url": "https://t.me/marketfeed/1088630",
-      "ts": 1796178418
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "VIETNAM REPORTS 18.5% ANNUAL GROWTH IN INDUSTRIAL PRODUCTION FOR NOVEMBER",
-      "title_ko": "베트남, 11월 산업생산 연간 18.5% 성장 보고",
-      "url": "https://t.me/marketfeed/1088631",
-      "ts": 1796178421
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "MEEKS SAYS HUANG RECEIVED GUIDANCE FROM WHITE HOUSE BEFORE HOUSE TESTIMONY",
-      "title_ko": "MEEKS는 황이 하원 증언 전에 백악관으로부터 지침을 받았다고 전해",
-      "url": "https://t.me/marketfeed/1088634",
-      "ts": 1796178424
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "MEEKS SIGNALS INTEREST IN HEARING FROM RUBIO AND LUTNICK AS INVESTIGATION CONTINUES",
-      "title_ko": "조사가 계속됨에 따라 MEEKS는 RUBIO와 LUTNICK의 의견을 듣고자 한다는 신호를 보냈습니다",
-      "url": "https://t.me/marketfeed/1088635",
-      "ts": 1796178426
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-      "title_ko": "호르무즈해협 해운 공격으로 유가 상승폭 확대",
-      "url": "https://www.reuters.com/business/energy/oil-prices-extend-gains-shipping-attacks-strait-hormuz-2026-12-02/",
-      "ts": 1796178485
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "REP. KHANNA: HUANG SAID HE HAD CLEARANCE FROM COMMERCE DEPT",
-      "title_ko": "대표. Khanna: 황이 상무부로부터 허가를 받았다고 했어",
-      "url": "https://t.me/marketfeed/1088637",
-      "ts": 1796178488
-    },
-    {
-      "source": "한국경제",
-      "title_en": "GPU보다 먼저 필요한 건 전기…AI 데이터센터의 숨은 수혜주 [오기자의 미주ㅊㅊ+]",
-      "title_ko": "GPU보다 먼저 필요한 건 전기…AI 데이터센터의 숨은 수혜주 [오기자의 미주ㅊㅊ+]",
-      "url": "https://www.hankyung.com/article/202612024143i",
-      "ts": 1796178637
-    },
     {
       "source": "연합인포맥스",
       "title_en": "S&P500 선물, 숨고르기에 약보합…美국채금리↑",
@@ -15004,6 +14955,55 @@
       "title_ko": "Merck KGaA(독일 다름슈타트), 미화 113억 달러 규모의 Bio-Techne 인수 완료",
       "url": "https://www.streetinsider.com/Globe+Newswire/Merck+KGaA%2C+Darmstadt%2C+Germany%2C+Completes+US%24+11.3+Billion+Acquisition+of+Bio-Techne/27426467.html",
       "ts": 1796227205
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia CEO: Needs to spend more time here in Washington. $NVDA",
+      "title_ko": "Nvidia CEO: 여기 워싱턴에서 더 많은 시간을 보내야 합니다. 엔비디아",
+      "url": "https://www.financialjuice.com/News/9876626/Nvidia-CEO-Needs-to-spend-more-time-here-in-Washington-NVDA.aspx?xy=rss",
+      "ts": 1796227233
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia's CEO Huang and Himes discussed a lack of a defensive briefing - Punchbowl.",
+      "title_ko": "Nvidia의 CEO Jensen Huang과 Himes는 방어 브리핑이 부족한 펀치볼(Punchbowl)에 대해 논의",
+      "url": "https://www.financialjuice.com/News/9876627/Nvidias-CEO-Huang-and-Himes-discussed-a-lack-of-a-defensive-briefing---Punchbowl.aspx?xy=rss",
+      "ts": 1796227237
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Google: Announcing a $17 billion investment to develop a new data center campus in Columbia County, Georgia. $GOOGL",
+      "title_ko": "Google: 조지아주 컬럼비아 카운티에 새로운 데이터 센터 캠퍼스를 개발하기 위해 170억 달러를 투자한다고 발표했습니다. $GOGL",
+      "url": "https://www.financialjuice.com/News/9876630/Google-Announcing-a-17-billion-investment-to-develop-a-new-data-center-campus-in-Columbia-County-Georgia-GOOGL.aspx?xy=rss",
+      "ts": 1796227297
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Ironwood Pharmaceuticals gains 16% on Jefferies upgrade",
+      "title_ko": "Ironwood Pharmaceuticals는 Jefferies 업그레이드로 16% 이익을 얻었습니다",
+      "url": "https://seekingalpha.com/news/4678758-ironwood-pharmaceuticals-gains-16-on-jefferies-upgrade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796227366
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "오픈AI, 자체 AI 칩 300MW 배치 추진…데이터센터 임차 협상",
+      "title_ko": "오픈AI, 자체 AI 칩 300MW 배치 추진…데이터센터 임차 협상",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120220252664599a1f309431_1",
+      "ts": 1796227370
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "국제유가, 호르무즈 기뢰 사고 추가 발표에 95달러대로 상승",
+      "title_ko": "국제유가, 호르무즈 기뢰 사고 추가 발표에 95달러대로 상승",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120219361319649a1f309431_1",
+      "ts": 1796227375
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "NVIDIA CEO: We have an opportunity to the industrial space. $NVDA",
+      "title_ko": "NVIDIA CEO: 우리에게는 산업 분야로 진출할 수 있는 기회가 있습니다. 엔비디아",
+      "url": "https://www.financialjuice.com/News/9876632/NVIDIA-CEO-We-have-an-opportunity-to-the-industrial-space-NVDA.aspx?xy=rss",
+      "ts": 1796227378
     }
   ]
 }
