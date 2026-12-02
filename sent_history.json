@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796253161,
+  "updated_at": 1796253344,
   "id_hashes": [
-    "32b873adf82aafb2dd8d6066ae7dc85c89965311a1a040d317a0dac217fd0c6d",
-    "9c7d219c21983609a985e8fa8a177846f5980f6b67aa2c0c6bbe1ecb849d40cf",
-    "70ba2e0ef7f12a64d33cb0b731bbaf2113ba730b598a1f228a86283b9d3ee7d3",
-    "f445506cea6cd752c26615a7e95ea8ddf6dba18e489722659f8aed1b2d01ddeb",
-    "7086365149f964e55075aea6ef939b57e2b0a2cbe894c5b3716df70739b25d04",
     "f2befa2ec58ceba5fc544ded8ca360cee1194d20eaa8ab9b086f36ae7d3cf46d",
     "a17b0a5104186697f538b5a4fd1980fc15e031be0c39c060e4235b583fdb25a2",
     "3d17518f390d3fcfddde5ab634569753c14b122692b1e18736f50869dee0ca06",
@@ -4000,14 +3995,14 @@
     "f3e9745b30ac2733775317d288d953c2fe3f6fb62d70fc32ae61ae8dddd4e9e3",
     "c1c54caf2c96539939591f8bdd7dbcaadbf0a9c93c18bae7b388532cda124998",
     "de1ad78e7167c52e0fa9266f5d3ce606a4e236ba17810570244b432ac799443d",
-    "c91886926291e15eed4c74df53a4ff495c1138228f3ea5ce6ce28c23b7cae4cc"
+    "c91886926291e15eed4c74df53a4ff495c1138228f3ea5ce6ce28c23b7cae4cc",
+    "7bf711672ffe1cc4375df4c6121eced63499f55408ba304975ab9cdfff253d82",
+    "1fedd0907e4e38ff609b3f098a495730c2246f945bf5d527a8b9b1ec5d711bc3",
+    "3bdaa2b4c6b1bcd941614ba92f15ffaf71e3d4e34d62ed4c0aae3141ea1f2c87",
+    "ec902153ab7fe46796718c2dcc69d71ff76bd8b58ecdbec4e8f425d3ff9455ba",
+    "15532c63d2da38f38de2c4456a6ae4c85d79b2ada0f6e1d3fb6cb8ed99746c15"
   ],
   "title_hashes": [
-    "a7f4e1304650609654229cd223ba8749aaaf71e4761afe2c13f665d8c234fa09",
-    "b5dd2294ffb71467440c079c7040485914231c79086201a4e182026b95c644f0",
-    "45980a1a41098127f790c5759428b9e0295daade9555c1f3a0e0c5a1dd43a737",
-    "eecac6ccc4c1fb988f2cf48593c937f738ee4d0ac238d3c53c5ade8448297b38",
-    "d1dae2a0d1771c1fa6c90689cc56af97b920d92dbccbf19b4d02ea9fece7ef8d",
     "f39a587434ec630817b60b0804f434eb66a41c2e322311a583fc7a0371096376",
     "fa4830f5f9c45d344a90a1c6ad010e2b52689ea3c8f92283aedd43b76e39e7f7",
     "aced6e5b5d1c7a60d5b7875e927fcd2252f9ccf939f1506cef0a1e634f0bc338",
@@ -8002,16 +7997,14 @@
     "b98350874387f24dbc575557dc7dae51a3825965f6a384853308934816ba6dc9",
     "20b3741d074e0078944a7079b9cb12776981f48f72906db25f8a77cc0fc14c4c",
     "87b42aac01e09dee95ddb930409c603a7a8d8ce6bc1a7dbd126a2e5f2c9da89f",
-    "94a9b2e265c66f9f196a2f5575cc4395f62d3b08eb8d166a2557457d78cae746"
+    "94a9b2e265c66f9f196a2f5575cc4395f62d3b08eb8d166a2557457d78cae746",
+    "78a68928830cd864d9f07405aebb043a3d6ad1f996fad1ca2477ab0f2d9912b0",
+    "6a64d09fff02666ff7a10b770c45abe5fc4fe8297442dc0f6687c42d8524364f",
+    "75f93eaea7b3ce6019e950462ef29870ef138bffaf6db9697c3d90d9df4883cc",
+    "ae50cfb08ab31942009bf90dccbd6860a70c045e4823ec4b7afdbdacd98f28bc",
+    "f28b1fe44b3c36f90b48723139c1103df2d79f27daba04887df7f8eebf0b9426"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "나흘간 6조 넘게 쓸어담은 외국인… 코스피 반등 힘받나",
-      "title_ko": "나흘간 6조 넘게 쓸어담은 외국인… 코스피 반등 힘받나",
-      "url": "https://www.fnnews.com/news/202612021812175198",
-      "ts": 1796202910
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "美주식 떨어지면 샀다…서학개미, 테슬라·엔비디아 363억弗 보유",
@@ -15004,6 +14997,13 @@
       "title_ko": "석유, 호르무즈 충돌 심화 보고로 이틀 연속 상승세 연장",
       "url": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
       "ts": 1796253160
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
+      "title_ko": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-deals-12-2-2026-video",
+      "ts": 1796253343
     }
   ]
 }
