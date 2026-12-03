@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796304207,
+  "updated_at": 1796304360,
   "id_hashes": [
-    "f81512adfc39f49ad7f6266dde3631434c299a1b2922719f3d9eee1bbff0638a",
-    "17b38ca6e3313fab7e9a0e8f7d19b5f0a1f52087f3e1218e3852b53b921ff33b",
-    "248ed6ef986398806db0e77614c73e318df06db8e1650bcfa3e128ce00c94a94",
-    "d5c6537a604411cb9a9a9f1ee2e375f238471ddc8a2e4ced5cfbf65a64d9bc5c",
-    "90f9055bc85537e2e5c3e30a68e63bcd0f51ddc0c035ad7337d5e58676941056",
-    "e0f2a1e0b44c0a23259f6113081ce37f643bb6b6bd0bd8cf64b8178454f8ab4c",
-    "e5ef6165ddc8665822b2f88927cef8eefad06b8af89d51af0a65eb2dd5ea09d5",
-    "46d28579a51d140fe109165455a050561dd72ae812a386b199076005f87b1dd7",
-    "c8cdaec07cc259998ef2f54ad496e35bf6a2cf1833471d1a4a9532fcc9748fdd",
-    "483872a4729fec36603391a4a182d3f1e24ccdea394d87e4de5c827506ca8a69",
-    "335dde4760c9b30b4b67c447826abf7094af131ce20723a5e8372890def1739d",
-    "ae63e7c34e84073849c13be92948985ecd6852112d5728a017a6ec575ca9d347",
-    "1b0d609c7e3baffe9d5fd6e5c3b46f517d8e08069b923bbd9edb567dcedee09b",
     "301b353473755f5890a7b43797082fd98dde96b79c8184471572002b7b139750",
     "e513f64781f9ae29ab85ccf04b4d5e39b28b3efb0aee21edb034f0ba1e64a984",
     "c1f39e1c1fc1621908b5f0357eb3e2e82a5594413cd57f59117411346090d22d",
@@ -4000,24 +3987,22 @@
     "55e3a1e70ccd53e50dadbd0a19a5d0875c95668ca9cf2c939128b614d53e02c4",
     "a7e284b9ba25984426f25b9315939f454c9cc5fd475b8cc5e5aa963a0be3f76c",
     "33094cd2a68551b58250513cf11567a507b20aec0341282ca657a1c23db31402",
-    "c3b6b4f06d5ac26928f20172eb141a356f77358220f776d6cb1979ac2e2dc882"
+    "c3b6b4f06d5ac26928f20172eb141a356f77358220f776d6cb1979ac2e2dc882",
+    "a9eff3fb80c4ad4f52c58bf088eeb8122e4643a9270876e636587ec0377dba92",
+    "88d1758e293cd505cbf6e63b99a8b77532d878feb57174b86e10d4519251b02e",
+    "6303fe305d1000966e2d442be481e4ed292324664b0c9097b23cc26ea456373f",
+    "cc1891d6a90c9468f646a50c645f7e7a1b5d5a429da6748c00f6268d82d6b09e",
+    "53c5848c8b87bd658853c92d51ebb51eea9845f6066a460214e742a060f658d5",
+    "afd0646465875a29d1f49af2fd2d3f45bc43d145fb1e3414c939e6a1734348cc",
+    "a164f1a7ebae9f86aba220fd7b4861fe11e2bb0d7d09dc2b3c898382a7546ac9",
+    "484c0aeea2024637da1cabaedb0a258d50d1dbc0d8fa29a29d37c0275903f04e",
+    "8d49b74b6a34111ba7191e91c5c48a5ceabe7dbc04d661b8c40ea9080c9b0e8f",
+    "37443c370855fb98c2396deaac901c2a15eaa214a0d63321ce84450fd29f8051",
+    "d2baaf49da89a99fca9d01ac02ebb37927245853276afc3e9d88b87978b54ad3",
+    "dc88e5b69d881ad12ffe18b6b11bbbed18a33e41b93be027c768330d452be14f",
+    "3ea85ebb7109945e37902f561f0323a152efc324046d6aba28c6bf1cb3602101"
   ],
   "title_hashes": [
-    "23f6db9740e8e7a6c0553f7979298f6f256f431c3a63b49f4d375aaf3fc67ef6",
-    "0a5935f6073d4f66b090ce4c30d59a931147e93ddc2f5c558a216b8b90216c83",
-    "65eb4ea59aa433ff22c3d4515084784c0bf9ebafcbd14b600ec1a88b7ff6d77d",
-    "1206be7c35b95ac486c7f7ac8c1580534f5962ef7e6cdd04cb0aa7d214306728",
-    "c1ccaf1627a5fc17ab50a2c89ed88225238a21c06ba2f69a96bffa6ddd56b67b",
-    "04d188298468554a08dcb63d977e98c306f73c0e0f1b143dc03e4c8951b6a8bf",
-    "050c1f0caa3ce7dea1258b894548ec9efd7568c844c45d963ea29ce5bab50fbe",
-    "66d8cffd67c04f65ff861f97d6acb0a297d3a69f645f4468a8f51270d48f5d85",
-    "c809a56eb222c9a0bd81ab8adc00c6275d2434e01e70fbc7d0d06ed6d6ba7b8e",
-    "2fcdc6596bf67bb54ce66e2e552d058485eda96ce7876ef9e1185345204cb258",
-    "bb700830000856d580294b772e744ac23957b27cf0a9e5e755d2665c2074b430",
-    "844ce877deb46828cac4da531b0c5c0c0b1665c470d36219b8e7e10af1889033",
-    "eef833bf3eb524cc0928e5fb48defd37d9c61a6d28e0ab064ad60edadf8b5753",
-    "9c20f5f17026eefbd1fbeb2a0f169d066cce1697edec555c596a8ce0b36f28c6",
-    "cf61270592fad28292717f94b59dcced8105f588e836e413795a147cc9477c97",
     "c08dac7dfec3aaf09ec18b50acd60be2f90f68f0a995514e7169b7e7710a8662",
     "b19cccf526aea49b2ad6ba6ade9a514ebbd8b087b3cb22cef25a092f4ea07dfe",
     "3d96fd1ca35ce2f4dfaf05fe4c158d1eeb0f3e28b70ecfe145297b58c28c8ac5",
@@ -8002,58 +7987,24 @@
     "ac6df50b37241a64084dead25bc918f62bfa382c27f46606c26d268550bfc11d",
     "9c95c57761d3d9f1dcb8e2eb76fcf343d4e79ed2f9b11e70b205a4b0da72f039",
     "72f63f228feb8937cf2eb68fb518aa92fff81d02937cde6c3c26b31217689656",
-    "f715c58fff874239dc69fb645fea6ec8dbe981ef73f0110584b6101b22c789f9"
+    "f715c58fff874239dc69fb645fea6ec8dbe981ef73f0110584b6101b22c789f9",
+    "eba0e9cd6563221e1cb8ac4e72c0295a349958877773e494284eebc627b930d2",
+    "e18323e1f0f7ab49d73c441ca60be63ea0a69505f75a612b41ad80e9fd6cf2de",
+    "8ed82225c14bbe2019420534ad4da2cb00eff5872bc13141440c39e6cf9017ba",
+    "f6cde5e2dc0e2358af517b5e5a908c51b2e5fec8589194ed048b501812402475",
+    "b4de61fe9a947098638354364b0b5706f689944489985b91283d934415465e8e",
+    "17f00984442ef32a1b5c5be7be5b3b274a0c41b46470a56d7188456ed844ff46",
+    "823651af466973753c0b7441afcd4e97885c369b18d95625bcab180bb43e390b",
+    "0e6acbdb21a3807202ddd7a583353e51d440318d95fd74ed4a5b91de0fae9f1b",
+    "4a22e4c2daf19d989a0e50b848e6b4345a68b7eb53db7dda60798d190f46f104",
+    "f5c04548d32ee64cd2fa39338b72d4fa9d31991746c069fc36ca3c73bcaf154d",
+    "d63a30ef09a2205ba292bbd1726155764930f451f59bbd14a2728a1e36341188",
+    "3a6bd13f02ef62d55dd690ef2c062dd6d706478a1c6c58416e211d1eecc7bed1",
+    "497a8d5df9d73df07a97ec37a0314c87bfb7e744cd69189e7809fbe35fbe6b10",
+    "c692441e020da934fbf8708dc1c5e6fbb9eaf864f4938f332d18a2b8a890ca15",
+    "5e34708f632bd19cb2536313a3806232f698152cf72f29093ba91e6fc2060a72"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "China PBOC likely to fix yuan reference rate at 6.6606 per dollar: estimate",
-      "title_ko": "중국 PBOC는 위안화 기준 환율을 달러당 6.6606으로 고정할 것으로 예상됩니다",
-      "url": "https://www.financialjuice.com/News/9877192/China-PBOC-likely-to-fix-yuan-reference-rate-at-66606-per-dollar-estimate.aspx?xy=rss",
-      "ts": 1796256858
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "J&J REPORTS 24-MONTH INLEXZO DATA IN BCG-UNRESPONSIVE, PAPILLARY-ONLY HIGH-RISK NON-MUSCLE-INVASIVE BLADDER CANCER.",
-      "title_ko": "J&J는 BCG 무반응, 유두에만 국한된 고위험 비근육 침윤성 방광암에 대한 24개월 INLEXZO 데이터를 보고합니다",
-      "url": "https://t.me/marketfeed/1089370",
-      "ts": 1796256860
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "OpenAI Faces Human Rights Complaint Over Climate Emissions",
-      "title_ko": "OpenAI, 기후 배출에 대한 인권 불만 제기",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/openai-faces-human-rights-complaint-over-climate-emissions",
-      "ts": 1796256886
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "코스피, 장초반 0.84% 상승한 5393.57…코스닥 1.55%↑(2보)",
-      "title_ko": "코스피, 장초반 0.84% 상승한 5393.57…코스닥 1.55%↑(2보)",
-      "url": "https://www.news1.kr/finance/market-exr/6374364",
-      "ts": 1796257016
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "CU, 그릭요거트 따로 떼었다…매출 3년째 급증에 '그릭타임' 론칭",
-      "title_ko": "CU, 그릭요거트 따로 떼었다…매출 3년째 급증에 '그릭타임' 론칭",
-      "url": "https://www.news1.kr/industry/distribution/6374368",
-      "ts": 1796257018
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "국가유산청 국립문화유산연구원, 'K-DEX 2026' 전시 참가...K-방산 역사 조명",
-      "title_ko": "국가유산청 국립문화유산연구원, 'K-DEX 2026' 전시 참가...K-방산 역사 조명",
-      "url": "https://zdnet.co.kr/view/?no=20261203091421",
-      "ts": 1796257022
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ASIA-PAC STOCKS BEGAN IN THE GREEN AS THE REGION ATTEMPTS TO SHRUG OFF THE MIXED PERFORMANCE STATESIDE, WHERE THE NASDAQ UNDERPERFORMED DUE TO TECH-RELATED HEADWINDS AMID NVIDIA HEARING DISSATISFACTION: ASX 200 (+0.7%), NIKKEI 225 (+0.4%), KOSPI (+0.7%)",
-      "title_ko": "아시아 태평양 주식은 지역이 혼합 성과 국가를 무시하려고 시도함에 따라 녹색으로 시작되었으며 NVIDIA 청문회에 대한 불만이 있는 가운데 나스닥은 기술 관련 역풍으로 인해 실적이 저조했습니다: ASX 200(+0.7%), NIKKEI 225(+0.4%), KOSPI (+0.7%)",
-      "url": "https://t.me/marketfeed/1089372",
-      "ts": 1796257025
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国纽约州民主党众议员Gregory Meeks：Teter对英伟达与特朗普政府达成的协议有意见。",
@@ -15004,6 +14955,55 @@
       "title_ko": "달러 일반 이익은 매출 부진, 신중한 전망으로 인해 상회",
       "url": "https://seekingalpha.com/news/4679092-dollar-general-profit-beat-overshadowed-by-sales-miss-cautious-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796304206
+    },
+    {
+      "source": "매일경제",
+      "title_en": "골드필드, 노던스타 인수 개선안 제시로 시너지 기대감 부각",
+      "title_ko": "골드필드, 노던스타 인수 개선안 제시로 시너지 기대감 부각",
+      "url": "https://stock.mk.co.kr/news/view/1211091",
+      "ts": 1796304232
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says",
+      "title_ko": "해운그룹 릴라 글로벌(Lila Global)이 미국의 승인을 받아 제재 유조선을 구매하기 위해 협상 중이라고 사장이 밝혀",
+      "url": "https://www.streetinsider.com/Reuters/Shipping+group+Lila+Global+in+talks+to+buy+sanctioned+tankers+with+US+approval%2C+chief+says/27431647.html",
+      "ts": 1796304239
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Daré Bioscience Secures FDA IND Clearance for DARE-PTB1, Unlocking Clinical Development Opportunity Across Two Women’s Reproductive Health Indications",
+      "title_ko": "Daré Bioscience, DARE-PTB1에 대한 FDA IND 승인을 획득하여 두 가지 여성 생식 건강 적응증에 대한 임상 개발 기회 확보",
+      "url": "https://www.streetinsider.com/Globe+Newswire/Dar%C3%A9+Bioscience+Secures+FDA+IND+Clearance+for+DARE-PTB1%2C+Unlocking+Clinical+Development+Opportunity+Across+Two+Women%E2%80%99s+Reproductive+Health+Indications/27431643.html",
+      "ts": 1796304243
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BITCOIN CRASHES 13.66% AMID AI ENCRYPTION FEARS",
+      "title_ko": "비트코인 충돌 13.66% AMID AI 암호화 우려",
+      "url": "https://t.me/marketfeed/1089763",
+      "ts": 1796304246
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
+      "title_ko": "Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth 등 목요일의 가장 큰 분석가 전화는 다음과 같습니다",
+      "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
+      "ts": 1796304292
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IF WASHINGTON DOES NOT IMMEDIATELY RELEASE THE RUSSIAN CHANNEL ONE JOURNALIST, RUSSIA WILL BE FORCED TO BE GUIDED BY THE PRINCIPLE OF RECIPROCITY: RUSSIAN FOREIGN MINISTRY SAYS",
+      "title_ko": "워싱턴이 러시아 채널 원 저널리스트를 즉시 공개하지 않으면 러시아는 호혜주의 원칙을 따르게 될 것입니다: 러시아 외무부",
+      "url": "https://t.me/marketfeed/1089764",
+      "ts": 1796304296
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "First Ascent Biomedical's xDRIVE® Receives FDA Breakthrough Device Designation, Targeting Critical Gap in Childhood Cancer Care",
+      "title_ko": "First Ascent Biomedical의 xDRIVE®, 소아암 치료의 중요한 격차를 겨냥하여 FDA 혁신 기기 지정 획득",
+      "url": "https://www.streetinsider.com/PRNewswire/First+Ascent+Biomedicals+xDRIVE%C2%AE+Receives+FDA+Breakthrough+Device+Designation%2C+Targeting+Critical+Gap+in+Childhood+Cancer+Care/27431655.html",
+      "ts": 1796304359
     }
   ]
 }
