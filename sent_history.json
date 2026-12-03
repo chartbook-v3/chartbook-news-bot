@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796315224,
+  "updated_at": 1796315392,
   "id_hashes": [
-    "69cf7ec8df0f84519e30a1dbb42624a76e5cf7a63148123231f801945e5cca9b",
-    "577e2f8a8feb4b4722c6c3f60bd5b0f1cd57b529bdc3be2a5a00f6acea344545",
-    "b8b4f63d8d3014b3432cb186b6b5438fae1f299db87b397ecdc116637f2f82b6",
-    "e9a75c3886c85ac9645f5e89fe33fa50f303c6c705fbad152006ff75b5aa30a4",
-    "3291e98b934dcbc8579a8ef0963eaa78da5cd8ee45f1f6ddd3c7b48e045dbeba",
-    "1059eb084f4835663825edc8860a7ee7b19d121841e7696750acccd371a90998",
-    "fbf5551fe42bedcc54cfeae449b090808e7abe719cd56f0dcf297eb1a75b2b86",
-    "0ead7aac25ea8dbee03c3c8a0304d1ea864ad591da7625379f0602a160a609df",
-    "68f1492ab4dfa625a7fa6c758f469d75df0f6bfad3ea0b04bac21dfed755fa4d",
-    "ef0c935ce51b9497c193b2b486e4061713b680f6bde9cdd7962c56de8233c54e",
-    "d82284ca9bdb8f5e640db4341fd6488b880256fd6b78a56d7a2081bb48196243",
-    "26873c68de1dbf3679e86a3caeb165cdf43428cee21d12ecbfee38e5b07cf2ae",
-    "c22e33efb0d096cc12f4d6c40bfbe9ce547c04830fc19ca937af1b2ef7ef9f33",
-    "b58db8ba57466a94a24f922895a0a6c56c9c7ddf8d70bf9c89b92b80a4d9fc35",
     "1138ad3d568b75e749ea455fa12bbd642a8613b5e302253152006c1e5afeaba6",
     "ebf2e4e4a30530739dac8318b1d4de0afa0e7a686ee40805a2665b566d43b018",
     "185a6d391e0b7093ab602529ba98581554b919d80136940205e9e6e0a050a1c7",
@@ -4000,19 +3986,23 @@
     "821a30e7f4285b39ad2f52eb037d9d78975a9d4512e4a0fceac90bdac348f42f",
     "daec8ddf2676bb7764acd15c5ff56eca5ef55f3ebcb75dbc58d86a11b78eb2ca",
     "338e6f86f73c7e81c15a22d3bf58bd374d5b3e6967a1c8669b9e3c345183447e",
-    "61b3cd7aa9682cc299268fae32ea8f0ffd6884b80ad5a9d1f38719a45dd74a83"
+    "61b3cd7aa9682cc299268fae32ea8f0ffd6884b80ad5a9d1f38719a45dd74a83",
+    "f3c2cf7b19d71487fdcd6d615956054a3f9b5d07cbb6235ff05635f8f3fd7cd5",
+    "0f9ad305448fbea348510117091dbe246e26c14a1133299990fefc55f26abf68",
+    "a059db54ecdd57fb2b582708e0bf1864c4556af0f41b1472c04253157c31a65a",
+    "efcb47a7d05573c90d641c49a535d92b1a7251c18faa1331dc1b79495c243252",
+    "d609432772c92b51f7b6a8aea5177672563b8eaf2ce603e47d354942f2bde4a3",
+    "f90da1838423c21f99d2cbd65f2ace7e2d48e60a2b837bfd3b2315d9c8828302",
+    "fe200983e42ea425d9bb90d8d1f8ad149eb75c49ba7d10bfa304806c642f30ef",
+    "ee1948078159184ce64d383beaab6f250416fb32ac41f2343c9d2c9cc2a3b7c4",
+    "d577bb97b0898aecd8c5ab8c35f2ae593dd1d3440c263ded9332658a470d76a8",
+    "538e4a85f4576d937263c58cabfcf89a1f0068365904fd2d8a5e5cf5b6f820d2",
+    "98d0c318c561901267ca368fe7bc079cf682b5ce5f011b68ecb4ec6c579daa44",
+    "126bc8ae277c2dcbfe4adba30d43a61aefea5607b1f3158c20295e8464dbdf0f",
+    "53e8a25913f0f4e34ba8520a98b3283941b661942bcdb393f8a4c5aa1c587dda",
+    "be325ee7efc85163737ad112202bbe38ab8ffeca41b74a65133ade3cb0594d57"
   ],
   "title_hashes": [
-    "82587f95c7465474f88d04755fc06c51d5b023baa19116023a36c91b8633d40a",
-    "5541e1e1584572fca77800f99196548ff0ebec86960ea456a51e6d599bedd40e",
-    "dd84b70268f7d2a1314791f5a299bdbbde6ee86ecead3b16c1d21285a572138f",
-    "04f07649e88965c991a5a95a7deb65dda612483b6ad0d11beb29bfef38fd3c46",
-    "f959a1612cc1123108f8a57e9fed0356c4ab6d67fd183ee0056b65487b4ddb30",
-    "b2e45a0603ed2b0c225d9477e88b7d458dcec4cba2d5206ba88af2bd4f3e43eb",
-    "a262512c155710903c86c219e2c43104cd77d57f46d45a2cc8bd9bc0c12b1d3f",
-    "d7db9adebeb180930a32ad202e77aba14c7adbfc3e3f758a0b551b5a8de1713f",
-    "54f418540c7e65fcaa1d9ae678fcb66e06277a85dd0c8e1d11a1a197aa296259",
-    "c5cbd30443ff0b3a189afe2d8d722125bf5d24829917f1cbf52fa1dfa95f0055",
     "a03ff0cea8507f9f2966d8b41dbeda4fb7f9ff6d48c89e54be851dc7070e1656",
     "79a7bca1cef795c89872d590bace45ac7ecd26b35433aaaab0a639c3d27a4dce",
     "f3b4e41bdfc2adba349782ea6d7a69aced0478d3bf6541c2ef5e048cb1e290a8",
@@ -8002,51 +7992,19 @@
     "9cdffe1b0f32138d7936a7c28a6b9bd6324f5b85e0374dbc118cb527784f79fa",
     "9fe0588ecc1fb1061e815ac0783c5c02190916e811f839964841c4edcca3fb16",
     "f262d370e2d210585485ab8903a0df6bd20e82aecd6f92729524364a5a2f38d6",
-    "715edc8abc4acba35fc44e57a6c5a1e7bb80171291f5d632138f3e0c822e8049"
+    "715edc8abc4acba35fc44e57a6c5a1e7bb80171291f5d632138f3e0c822e8049",
+    "d31801620ae38c10c1f401e4ba480c83b5906be716fdbca8a01a0fdf80e03194",
+    "235bd71e303c682dfde70022a892e826120886b439e558d6fd2a5484b26ccecd",
+    "ba06c957e5fee0379ebb93bf86e715a9d4b249219aab4fd61824290d85a1a481",
+    "2b82613921cf12bddcdd68dc32e457c849707a3280a9c5c5387999a02aad5031",
+    "2435ed9e813a649ff248f38e61b068a4e97f071faad39736b47dcd982412f281",
+    "f072ff94c20d240862c8f73cc51e744adb767f647a73079ca75a321ef2e1dec4",
+    "648b124b04c274508e985f23f6467d8d006b1a5933a2abd9fbdeb47dc7a3d3bf",
+    "dc7ff233f483bb58f6296ca07205d0c6bfc2c482648db4ac8969f9e6b6f0c889",
+    "bd9fad06471779c3ebb51765acc63af12f502a1bb42456d0a2b8cde7bee8fa51",
+    "53826260e40195fa31ede12e249c167b92f53142b5eeaf4ed9d6cc06a391080a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "美 하원 외교위원장 \"엔비디아 우회수출, 상무부 감독 소홀 탓\"",
-      "title_ko": "美 하원 외교위원장 \"엔비디아 우회수출, 상무부 감독 소홀 탓\"",
-      "url": "https://zdnet.co.kr/view/?no=20261203115850",
-      "ts": 1796269381
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NEEDHAM CUTS SALESFORCE PRICE TARGET TO $250 FROM $400",
-      "title_ko": "NEEDHAM, 세일즈포스 가격 목표를 400달러에서 250달러로 인하",
-      "url": "https://t.me/marketfeed/1089500",
-      "ts": 1796269383
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "엔비디아 법무총괄 “앨리스 황, 회사 대관 업무 일자리 요청”",
-      "title_ko": "엔비디아 법무총괄 “앨리스 황, 회사 대관 업무 일자리 요청”",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/03/OKP7GRCV3JEK3NCRDNY37Q6MJQ/",
-      "ts": 1796269386
-    },
-    {
-      "source": "CNBC",
-      "title_en": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-      "title_ko": "Jensen Huang은 공청회에 앞서 \"Megaspeed가 칩을 중국으로 돌리고 있다고 믿지 않았습니다\"라고 전해",
-      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
-      "ts": 1796269539
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "VIETNAM AIMS TO ESTABLISH ITSELF AS A MAJOR DATA CENTRE HUB IN SOUTHEAST ASIA BY 2030 - SCMP",
-      "title_ko": "베트남, 2030년까지 동남아시아의 주요 데이터 센터 허브로 자리매김 목표 - SCMP",
-      "url": "https://t.me/marketfeed/1089501",
-      "ts": 1796269542
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JAPAN REPORTS CHINESE BOMBER AND RECONNAISSANCE AIRCRAFT FLYING OVER EAST CHINA SEA ON WEDNESDAY - KYODO",
-      "title_ko": "일본, 수요일 중국 동중국해 상공을 비행하는 중국 폭격기 및 정찰기 보고 - KYODO",
-      "url": "https://t.me/marketfeed/1089503",
-      "ts": 1796269786
-    },
     {
       "source": "MarketFeed",
       "title_en": "JAPAN EXPECTED TO AVOID ACROSS-THE-BOARD LIMITS ON CHILDREN'S USE OF SOCIAL MEDIA - KYODO",
@@ -15004,6 +14962,48 @@
       "title_ko": "Meta CTO: Apple과의 '일방적 경쟁'이 녹고 있습니다. $메타애플",
       "url": "https://www.financialjuice.com/News/9878511/Meta-CTO-One-sided-rivalry-with-Apple-is-thawing-META-AAPL.aspx?xy=rss",
       "ts": 1796315223
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Jensen Huang says the subordinate he slept with hasn’t been fired.",
+      "title_ko": "Jensen Huang은 자신과 잤던 부하 직원이 해고되지 않았다고 전해",
+      "url": "https://www.theverge.com/tech/1049511/jensen-huang-says-the-subordinate-he-slept-with-hasnt-been-fired",
+      "ts": 1796315255
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia's Huang: Have received security clearance in the past from us government, but didn't fill out the form, someone else did. $NVDA",
+      "title_ko": "Nvidia의 Huang: 과거에 우리 정부로부터 보안 승인을 받았지만 양식을 작성하지 않았고 다른 사람이 작성했습니다. 엔비디아",
+      "url": "https://www.financialjuice.com/News/9878513/Nvidias-Huang-Have-received-security-clearance-in-the-past-from-us-government-but-didnt-fill-out-the-form-someone-else-did-NVDA.aspx?xy=rss",
+      "ts": 1796315258
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+      "title_ko": "소식통에 따르면 Tesla와 SpaceX는 크리스마스까지 합병을 완료하는 것을 목표로 하고 있어",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "ts": 1796315319
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "젠슨 황 \"메가스피드 판매, 작년 6월 끊어\"…美상무부 늑장 제재 드러나",
+      "title_ko": "젠슨 황 \"메가스피드 판매, 작년 6월 끊어\"…美상무부 늑장 제재 드러나",
+      "url": "https://www.news1.kr/world/usa-canada/6375705",
+      "ts": 1796315385
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Meta-Apple Relationship Thawing; Interview with Meta CTO Bosworth and Alan Dye",
+      "title_ko": "메타-애플 관계 해동; Meta CTO Bosworth 및 Alan Dye와의 인터뷰",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-apple-relationship-thawing-interview-with-meta-cto-bosworth-and-alan-dye",
+      "ts": 1796315387
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: I don’t want to be presiding over a financial collapse.",
+      "title_ko": "트럼프: 나는 금융 붕괴를 주도하고 싶지 않다",
+      "url": "https://www.financialjuice.com/News/9878515/Trump-I-dont-want-to-be-presiding-over-a-financial-collapse.aspx?xy=rss",
+      "ts": 1796315391
     }
   ]
 }
