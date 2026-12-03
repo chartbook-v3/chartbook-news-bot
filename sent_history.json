@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796271566,
+  "updated_at": 1796271726,
   "id_hashes": [
-    "5c555eed3389e923cd4951566d550cfc8cf7b63800da05445a6f6fecf39dfe6c",
-    "6784346cd82317219d98f9935b37127ec619c3f3e9e4c16ba4acb98f2f252895",
-    "bb7c65c967f478e6359970064bee06961b36a93f812615da8b8b510d035a6617",
-    "4caf619f210e92edbe127c0a21bdfa3d68ee2429720f6bd9eaccf1a2e30e5a2d",
-    "9adca3f9a94d7df180330305899463e10fbee361b6ac7e430d1b22a152745982",
-    "a26235579c82a24a13d58e836da845cf1e60d3b6e31e7986d1374f16065061b3",
-    "a04ad7feb25f5970691f5c40458e25747a573fec2d9e6258586ed89e04b2d464",
-    "b4fcea52e16de8895d277b7a49c73a014f95fc11a33bc4ed17403bb7e58c3a37",
-    "5b4246ba98bc810a6f16042f3807f1bba2802b403b88aefc7bdba886b873c708",
-    "0b4749a82c9cf1e92a447a7b35f4b259d07954b7b1914003faf193d358db9a7f",
-    "7cd136817fa0d4ae6b92d57bf4245d78003bd858cadeb8e4e253aa6635f2e451",
-    "301af5c0c4ac83cf6f6cf0100c038b3ea003de2b8af4c43895057e236e8f468a",
-    "a243a39cd3f2f61af5b24638f1ff41cc5b7fdf217706a4789680a84968ab4d07",
-    "540adff2a2e113736d9540a9a490030e6e62815b14209185eab280203d8152a0",
-    "6944f1b14637b9eb6d5030697049b09a2ba738937191f855450b8af14caea66c",
-    "dbf951824726635fe49e68cee7fa84005279eda7fbcacfc13648e482205d605f",
-    "ce670c189404fc13e0662ffab86499acb64549004d401325c5fd257a3c5f8c2d",
-    "f258475c446df8f10c22485befac39173432e49e90e2c13fc6190da410deb5ea",
-    "ba8d1112aa40aae4a70fdc08b823a5fcd51ef347518d9a1be65dd29d6d3ce938",
-    "13cbe71d0dfa0bba5fcb864155f3b2bbafa894b5ca8c56de802d43580e067d9d",
-    "927ef6db999eca6ab9084683164fae44ae33fb8521078a8d250095c72e99aead",
-    "d175d5520b586c113425c7dabdf1bd77b6f999c85f2ed9ea3c958d29f85dbb87",
     "50f7d051b4af5b2e8ea90e36b59a7dd52157749585b17f5788d1b71b602b435b",
     "40a2d53911d5b671b2397c487a3a44516926d21a27d46101d941607daad2eb2e",
     "07f45835222d6df7c483aef631aafa98e25d2fbd2e3e951532ab7ec796f67e11",
@@ -4000,28 +3978,31 @@
     "3245ec0d155c58d34286b11bccccfa4bf4921449119f34d7fc1af65e70613911",
     "834073eb02cddc44225d247b1a0a20b4acd23079702773e39b92a18b9d8be026",
     "08a505c442dde5eef7220dde8d9631aab7dcc0946c382f2bc73375b805a29a07",
-    "de5a85dffabdd44b42cc66b2a5c2d59d512d37b67687c4d95e5ca90d59a64bc8"
+    "de5a85dffabdd44b42cc66b2a5c2d59d512d37b67687c4d95e5ca90d59a64bc8",
+    "bba7be804ac7c7fcbe9b181880eacd764047af2fee62b0bf008a14f477c30765",
+    "2d820ac74b1e545bea0f5f8208eff5c546e5c21bab88d0963e876c507d6a1fc4",
+    "8d7bba354d7766bc7da86a54e6ef8fa5254875832200266a5d6a79d480949bab",
+    "be071340dedacaeb17216664f3ae0bdecec167dfcbe72b8522325409785ba003",
+    "c16edf291c75a41e19fc57cdc3a0715ee1c10e719b67d1e04541744da3080422",
+    "33bbb95206d011cd4479cf13094e735af4b54b929c821f4ccd9ae214247c1857",
+    "6e84e98ec7d14f0a5499a95fb0d180e461da611ffbdbb6b8a8d2eb08c5fdd522",
+    "aff3ce254707bb466f328b0eab2f8b87c9bfb7ac56985809c09fe361b6c00301",
+    "60eabee512024058c2d3435bdcb8135355fa1e1af9fcd2e127da492d1f1fd1d7",
+    "a63980291e51aacc9f5b0e0e560b0797c776e42685821050769b7459286710f8",
+    "082840a4baa97652542b358d4af8996bcadd7bbe1ebe7928b8de46eb1befeddb",
+    "1b632f577adfa1cdb88b35dcae28785a1e749642ac6864eea735bb6d2c9c62be",
+    "3ff999c246485a9d4a3725b29162cb48e42063291ae5b8460e088c342eb4efb1",
+    "5226e71bc0718f1e7ded4466f178c5aec9fcb71251bf72f5a0c17483c34b8ecb",
+    "30f9baa3008cab70185cc6b061dab444bba6f12f87d82c8767fbc5d49af4e6e6",
+    "39356eca082897cb9e57e257352c8145b6671629d6901e2b01da7c8b586245bf",
+    "7326a35ff7ba907048b6f7e1184677e75b9c12718703866bf29c482ca09d0368",
+    "002b9a3d39e347e8fa869617350efc7fe753a79bb076669df3dfddeaa23fadc0",
+    "45e42a8fcf1edc1ef076914afa49ddbc6be2366283d89f8ac270ebff15b779f3",
+    "3021f7265501ce00d1f470317c89a5dcc601a3201a7e19b1ef3080edfadaa47c",
+    "a872826391cba30f453f73a530d1623aab1abf78e069891222682b6d35de9434",
+    "b4e1fc783ddd6f0fc923190ee5e01e901d86fad9545341bad392a6fecad65485"
   ],
   "title_hashes": [
-    "d7c0bf0161574d9003eae7c587b88cb80103bed33880f966d48e3cec81a85c10",
-    "299d7d7ff2947a88c9ae664e0a471285cdc7f9c974b851dc57b71994b858988f",
-    "284cfb0ff7d6c372adc908b4362dedc3053ebcc2317edcd4b0146a742535ef0a",
-    "a563e071716440bceac4499113a302ce79fd811f3d88f9bf4597986d10fd3074",
-    "e7d53208e79caa1a244afb9a3bd757653726f7c415998cc9c58027e68742b6e2",
-    "f9b8e8e1dc8f0112128e2a715120be55f7b70547d35bf4e2a3516c65ad856f29",
-    "d85164c74e92755490add4a454352ddc4eed1a1f8bfab7af369a27ff020d8660",
-    "0dcd322c0c6d17806921bd0df6834a85b3cdb53e1236671e386ad883309c690d",
-    "4c5a610a7f258af2b0ef7e6528be314f4f45e817a07933fd7d8c715d69989249",
-    "b863d3993d2854c58c1ae5f12b2c8927dd2cdfbaf5db1d1e4e380019bbc9d23d",
-    "8b51eedffdb55496e4e046bd90ddc05efbd8ebf9cb5e5e746928064231acbedb",
-    "665e6faedaedb08c7988f81872be7efcdd55011f609fbaa1df929687e5c1617e",
-    "2734e3f3861376244f8653c6ec1b042c008d610b5a13d643b7e76c391c97341e",
-    "c26bb8ed762074e0982b46327017a51cbf02ec057fa232c3c1514251cdf2c26e",
-    "564bfd5b67a8f0e0bf20df389fe309a0984ce0ef3afc4cffccad4e40af5029b2",
-    "4a5a9bb1536f958e6ff944af1427ad0adde543427f14a8ffc7da24276677fd63",
-    "12be58d1e16f803e37794c20af380f4b26e79a34caf219a1a4e74e568627fc7e",
-    "867fd8776fbfb56eaa2244ae3f4a11682f5f41d051106c500a23efc124465eaf",
-    "2103d0c6325c9c135a2db7603fc6f9f9f573d0b3b80e42b8681527571e70fe35",
     "38861654f4936ca677840665d96513992f95c041cac857697dc5cce65dd1828a",
     "adca3dfb535b654a12018164d55611539c6db05b7137e9428e4e51e93f31ebd2",
     "04f2ffa8c165dd34a2b10fd8c90fb3659c019aa952be7e62103d63f5efeb1063",
@@ -8002,44 +7983,28 @@
     "3b203f8727a1c281d0c11ff4dee657944ceb9ab11d6446c62d537f0dc439a9e3",
     "b8b5eac36617dae42e5fcbfe0d9d6e13a6ca77b64f2239410fee0333418a9103",
     "c4aed374297117540bbf46e78f036d6b5a51b8a72a9b7d642b30239e4d14ba65",
-    "6127f4e6e7ad55b61b4b8c660e44d7d20328a28f5b76647e5a2ccc0c5889674a"
+    "6127f4e6e7ad55b61b4b8c660e44d7d20328a28f5b76647e5a2ccc0c5889674a",
+    "b21b8332155de7ec2313f5dbd98033a05b276ff112c0346b654767aa8ec494a4",
+    "646ca62da9923f1a6c4c4390cbd579035088719a5c4ca6a5f0133e2583365a66",
+    "eabe5d179c0bd655d7253cfb92fb9ebd355730b367fc81e0dafaea25d6738a96",
+    "07cd8816ba7e844055d59ed3734842ebb6954d72d074d67472d42f16fd33a50b",
+    "bdd5d49e0bfc5334a060f9865b1d1a94efca78eeae0958b02bd31e14f11d0fe2",
+    "67a15358d4d6508c6854d7f07bf0bc827319bd06684e4a6fd008a58c725e17cf",
+    "4c594819ec6f6424ba8cca643dd5150425625991acc7d7b8acddcd81f69f7c20",
+    "f1d73ef5d2afbb636c245f94ed0e4d944929a55e5b7289fa6a0ad6101ef88014",
+    "e75a051c377733b7de1ec2f533e2117ffb01c765660654397e239abc2321005e",
+    "b773290802e05861640382dca16c3f5df95deda43b72f872ba024327f059a1a0",
+    "4c63378941f7585beec2dd4ba98aceb4ccd2ebe40b075d61479c647b78d89d03",
+    "ddefab3eb2bda5368ca51dbc757d69c1c7a703f09aba75da88155f9d5e8a17be",
+    "d5d1aa9dd9bec877251fcdcc5f90460fdb815ae42eee32391126af1918394b8b",
+    "e13b3086b82dcce68a0c653775f6dfe85930f2485e5242bcab457b59930fb35c",
+    "08112a9eb0f84726c28ab3e06c09b06ce4da8bbda779842724e54f72ee707c7a",
+    "0d04c2c6df9f05dc3dfd79ff01d60ec686d4ccadc38a234ef644571d6115bb1d",
+    "a68f392e27bc37402c37ba9ee7d32a7c196bfd822ad09bf5217ac5fc42973683",
+    "267f7ef2faa01de8c3f988047bb89ec5aa5a91b7ef8a527b3e0bfcb947ff9f3f",
+    "5d86b5c6e45c29c16cb875d5b57fdd41b9a086e3c88acd45a70435ef20add13e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Wall Street positioning begins to recover after November selloff",
-      "title_ko": "월스트리트 포지셔닝은 11월 매도 이후 회복되기 시작",
-      "url": "https://seekingalpha.com/news/4678719-wall-street-positioning-begins-to-recover-after-november-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796223884
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "ECB’s Lane: higher yields add to headwinds for demand.",
-      "title_ko": "ECB의 차선: 높은 수익률은 수요에 대한 역풍을 가중시킵니다",
-      "url": "https://www.financialjuice.com/News/9876535/ECBs-Lane-higher-yields-add-to-headwinds-for-demand.aspx",
-      "ts": 1796223886
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Wall Street’s Tradeweb Explores Perpetual Futures Expansion",
-      "title_ko": "월스트리트의 Tradeweb, 영구 선물 확장 모색",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/wall-street-s-tradeweb-explores-perpetual-futures-expansion",
-      "ts": 1796223944
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Microsoft Short Interest Rises As Bears Remain Below August Peak",
-      "title_ko": "하락세가 8월 최고점 이하로 유지되면서 Microsoft 단기 금리 상승",
-      "url": "https://www.benzinga.com/trading-ideas/short-ideas/26/12/63790481/microsoft-short-interest-rises-as-bears-remain-below-august-peak",
-      "ts": 1796223947
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Cerebras continues higher after Nvidia deal and analyst support",
-      "title_ko": "Cerebras는 Nvidia 거래 및 분석가 지원 후에도 계속 상승합니다",
-      "url": "https://www.streetinsider.com/Investing/Cerebras+continues+higher+after+Nvidia+deal+and+analyst+support/27426013.html",
-      "ts": 1796224032
-    },
     {
       "source": "The Information",
       "title_en": "Why Anthropic’s Cryptography Findings Spooked Encryption Experts",
@@ -15004,6 +14969,41 @@
       "title_ko": "두산, AI 수요 급증에 칩 패키징 소재 주목",
       "url": "https://www.digitimes.com/news/a20261203VL217/doosan-materials-packaging-demand-ccl.html?chid=10",
       "ts": 1796271565
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "이노스페이스, '적층제조산업 발전 유공자' 산업통상부장관 표창",
+      "title_ko": "이노스페이스, '적층제조산업 발전 유공자' 산업통상부장관 표창",
+      "url": "https://www.fnnews.com/news/202612031310055532",
+      "ts": 1796271592
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "日本计划在未来5年投入3000亿日元用于稀土开发。（共同社）",
+      "title_ko": "일본은 향후 5년간 희토류 개발에 3000억엔을 투자할 계획이다. (교도통신)",
+      "url": "https://wallstreetcn.com/livenews/3209805",
+      "ts": 1796271595
+    },
+    {
+      "source": "한국경제",
+      "title_en": "서학 초고수, 메모리 칩 종목 두고 엇갈린 선택...SK하이닉스 ADR 담고, 마이크론 팔아",
+      "title_ko": "서학 초고수, 메모리 칩 종목 두고 엇갈린 선택...SK하이닉스 ADR 담고, 마이크론 팔아",
+      "url": "https://www.hankyung.com/article/202612037108i",
+      "ts": 1796271717
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "신규 연구, 선박 추적 데이터로 물가 상승 요인 규명",
+      "title_ko": "신규 연구, 선박 추적 데이터로 물가 상승 요인 규명",
+      "url": "https://zdnet.co.kr/view/?no=20261203131003",
+      "ts": 1796271722
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "토스뱅크, 애플페이 도입…‘수수료 0원’ 해외결제 시너지",
+      "title_ko": "토스뱅크, 애플페이 도입…‘수수료 0원’ 해외결제 시너지",
+      "url": "https://m.ddaily.co.kr/page/view/2026120313183561346",
+      "ts": 1796271725
     }
   ]
 }
