@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796270460,
+  "updated_at": 1796270644,
   "id_hashes": [
-    "330820b0537d55cb4b7abf785c85a467e737714a4a0e6441d795d12aa1d9c50e",
-    "4fb6b0bd967b31e11143fbdb98641be69cfd13aeed6c194982345e95d7964aaf",
-    "abceeaf036ef83c3fa0b554c217cf91116e4fdf551197320de5d923249bc7e59",
-    "37348a33cce29448710366b7ec5862df68cb0bbaa8346be18e552b54f34878b9",
-    "bd1eaa2e510558647514fd808b0b378dae7866a2c7fc0533605c061ed086531c",
-    "4e311cec92584b52b0864b323acfd54587145c032849194210bc76e0281324ed",
-    "e83f820856898b0890058048e531e4086bd6425e28f35244cbdaf84b71afc2a5",
-    "2c2b52c35e8f654ee90af2341049f2f40a8ec73676eef8244addc13aeeef5194",
-    "b3ae0b45ad0c236c92c454e73f12a7a21b3854848dcbe1aff6e51114b3cfe93c",
-    "9f038c659f79548d5f06456a226e48a2ecc2f0c2846d6a90846de37058e471c4",
-    "cac9d8e0e6771f123e595a3718f7bbf7bc8d323598f33c282f7d2e2566187b97",
-    "1d7446e86a6ae4600d17f38e8e7b76e5dd27bbd990655a6fb0ecbd209ecfcc35",
-    "a65adec2d0dc45a2ca0c9abff8e05003f04148245266127ac2e1661e6b496397",
-    "78dfbfa021044a8135ba430285e8263a9e1188ca81018bfb3f44614a057b6efc",
-    "0a906765ee8c6a9af4b7c3bf1580a6120d1ca62246ccd5ca53fb1c8f6a64d82c",
-    "cc8403a62c79d9192317409de3f5481c6dca4423de92dd36b7e53ca33e34a4f7",
-    "04e8e902dd96b075097363a1efa647a49b92a0e12ec813cfa160ac46196b31af",
-    "adb24f1af008adb338f8b518a2b38a01ff86f7d3f045f13cc24cc42319a8de11",
-    "e3176032e5484b667d0ebba8bc1b35ae56e026172b4d8ec38b693df5e0838783",
-    "1e482ac63d87b5e1e709027e1574340d47b283ef0755c9c8eaa025269fd43a0b",
-    "40f46fa502c569b1cb2c335b021d4f17f2cc8f97c84fb5dece597fdcfd8a4454",
-    "d7cf7368a20dd8a1091c8db1cab971c2dc9ddf79e87d04e3a263e9e4c313990a",
     "f06344337f6b54f28716c45547e4ae4055a533d05ea49d1a9bf807bd023070a2",
     "96dd4fb6022061f548438e71cef37a10391dadc5f3f1ad6c2614e47359688db9",
     "0e77a89bf0868a86d9ae3173fe63630e7e1f1a2a3de36b82b71d874264451dee",
@@ -4000,23 +3978,31 @@
     "a434c7905f2082fe4469440f5e0a37bfc544febddd27104e8df244cef858d319",
     "9371bc17454408a73c14b17fa2dc218f72a9c19c9de90c0b4fa98c91a6524354",
     "fa052e78125dd22e6f43265bb71d99391b31101ecfe9bf9425fd3454e4f8b81a",
-    "edfd50b28bb5314ba8cf2aa5066a1f10419094417c238960ca74e1ef76244331"
+    "edfd50b28bb5314ba8cf2aa5066a1f10419094417c238960ca74e1ef76244331",
+    "bd647151a8bf230c3f6c36beb1062ea5068dd4b9a18ad23a52919c57d34d5c70",
+    "28d382e98ea34c985852bb95c0c7a42d5b341729a7126864b94f79dbc5b95487",
+    "80ecf3b8b7f0782d70bc9e5633e8d283932a98e6633fc41214ad2e463b1d24eb",
+    "b3d5dce5f8eb2d06a9e1288d370445f5cbef1817cf60b1c890951ed815576607",
+    "153e5e999d1834e587af30659a1328379288bf61451a96d9f9e2cb8966dd001b",
+    "083d514c454fe7041a9dd1dba0892a6839eb743a29e8284d1e32575973b4dcea",
+    "af3b548dc005b053a77d1d1597a24e239a614cfaa42a3ccf231e81664abfcb03",
+    "1fbc35f3f641e39a787c190b17ecd0656c3a2d667e217e242fc27a10fa4b2c3e",
+    "4686e7291d183a8e9808fac0cf75849bac03ae2cc9696bc3366d6d255d7c3383",
+    "5c601d3e24779ed9ae1a1f447cb099dc10ad0bb59992073f2ba8bd00bea1ddaf",
+    "5b35edefebdac24c8c455ba9e549a7064b1b6f5893d18e5bc4b918f90a4dcb4a",
+    "317ad6c1c3f37e283ab6cd6b74c77e04051fd4bb09d0ec0fdbcb35f1f2a43e93",
+    "a0fd81141b5a1423ddf87c8810d9d9b3662d122acfbcb9c4f5c4d4083b45a2bd",
+    "b039dfc0982277d27e5edad0eea7952eafe2a6c780241ddd76194ae487b7861a",
+    "80ce195b9b9a1682d7a80d6b400f21dc80122340a1b7ff99e4079ce8e64ba2e6",
+    "e3426a89b69544a86f6e0d93aa046d2b0d94ae59315cc79913bd383653c96574",
+    "c202883f008fa8712c0de5e414e3bb58fd2ff4ca5cf90825d8112a5af3093335",
+    "5e672024b86f3a74bb6091a37e2995679adcbed6a452c736bd1df55de6b5043d",
+    "6f42dba6e92b759b2972e6393f6aa900d95a2dc2bba7812dc3bb29a80429a096",
+    "5f0de53fdaecd591ccd920ec20df0584199e62bd92d10819190356261acb9b62",
+    "7bd1fbf3ffd98eee4ca1be3f4270c7df4ad36c4e76513b16853f20a088ca9f12",
+    "8886d7f544466a0c965efa9b8198d36613f70439ff202be87c6b5bbdf9df465b"
   ],
   "title_hashes": [
-    "48211a04938ce44a4ff151c2b915407dbf9ff912c5738d6fc95a7ab52a0813d7",
-    "f6a5370f6f77d7d4ff0a6c7a4c2874d8753fc53a8349ef48f5b2aaa33a2d9097",
-    "3ca09f83bd992fc13e600d697ae01bacb2af4f3fe2ebbdab91314de0bdbc961b",
-    "1c85724415b666fdf45907c49df9f0b17e7750003a82ca58b7adbb0a7bd7900a",
-    "a60ac7ef29a7c21f93d708a9dc71a69acdd760fe168b1b4f00af0d3e9ef44bd6",
-    "d7dbdffc5613219a64e879ccf2762f2bfd1514dec4b7fe11d6a91f5b41d35150",
-    "12a57ee6deb0c229dc78244af71f806d83f198da7754b405577a45d47bff132f",
-    "e73434d2e63f6e181670b877686bd912731cabe63a322f2ec37fa84fdd77b3e4",
-    "8900517cafdd0768d06e5ecb653e06ed197af6ea1fa1babbca19d05562ab00d4",
-    "e7f1489789e5aaf6b07f3d78759eaf7c9098f9d8efeb5e540d1091ba3e2c371d",
-    "b0795ef820cc95831f5a7b158ec7469607a416b16bd17b40b0c5735964d18fec",
-    "85be39f7335e6e196e64e04924fb3fe3b933f6c1822762946038c17af18354ef",
-    "6da22a2ff058c25e0594a6f8dd112337c298f79a06f99ad1a38c72b8b50709ef",
-    "74eda9df5b285606a4c8c9ae7f31a3f2cd6068760ba12469eaa8c77175274a0a",
     "dc972e98c01709b49caa397cf3bb9d4a0bf1ed998a0f8feef73ba528627ea0aa",
     "e0e5c6918f7e7fc21682b2d8b03990f5d0809684548f66a379cf8cc86dc7eee6",
     "b2bb40c0ef47d54048991051f19611a5a3a959197b5bb5d129008b807c8d6082",
@@ -8002,51 +7988,23 @@
     "0d3ec16cfefcb02e80492685e04fcc94b13c41841efd5d93633c2823716ce8af",
     "dd5706061d468bab24033188487c84a332a64f63256a6c0dee30dc34189fd6aa",
     "6fc540e6d884cdbb501ca59e510b6bc74f3608ae40a1b6afe53d61dadadd90b8",
-    "0b2029e4a250eb61dde8a93f244719b0f2d777cd6a8a4a5d0c5ccdcd60786a81"
+    "0b2029e4a250eb61dde8a93f244719b0f2d777cd6a8a4a5d0c5ccdcd60786a81",
+    "82a0308354bd7e97e819b24c29906f7517fdeaa8dad48cdb49a607b5cdd3fd26",
+    "03405dcf260754b24d965f3d4047eb65301386e28c30d158bff90b5e7bb79501",
+    "1e203434ece1ef527448cdd535e4aa3d52ed5296240c4111c1bf1d1401cd39cc",
+    "3f3b7b7f087b356d3e16cdc385617ab7c5a519b8a0cac55109dd6f003a2a0cf1",
+    "5623834630298f6a4339dc01a9cb5e42b722dbd6de781f8e014843d9c40a253d",
+    "cfc07db806907ddabe9ba9135355ea949b8eae35168cb840dd0746d3c4da6ba6",
+    "0501b4cff621faf3570861ca16fbf51a4b4f5d5301a5529b7454bf5807e441e6",
+    "98f4fd3e6b2f411f7e99a477ef5bd4917a1a8937f0388c0b1987802663cd98d3",
+    "cf56221b7f5255b4737c637bd20c2c7a0225029c29fee49667b7bdceb2ed5c81",
+    "c0db68a4ccc310b8dfa1f81bf52df84939115ccc7b492b1e283ca043c6df51f1",
+    "22859a81dbe72c631a2e63c215be51a5bc3691da7ba13328db18759e292c5e12",
+    "6270ce74b06acc2f91c34743208c3a41b6d2eadf7d7fcd063f3c740ea5710d22",
+    "f60f6ceb65a4111b98984543c06715ded83931f430e270863468601614454108",
+    "8e1e2b3c44ae0d4f6bdfd7f0f81749414c837fb6394d8d4ebe45e837bb31560e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "OPENAI SAYS BRINGING DOTS TO CHATGPT PLUS WORLDWIDE, EXPANDING AVAILABILITY ACROSS PLANS TO THE EUROPEAN ECONOMIC AREA (EEA), THE UK, AND SWITZERLAND",
-      "title_ko": "OPENAI는 CHATGPT PLUS를 전 세계적으로 활용하여 유럽 경제 지역(EEA), 영국 및 스위스로 계획 전반에 걸쳐 가용성을 확장한다고 말합니다",
-      "url": "https://t.me/marketfeed/1089060",
-      "ts": 1796222465
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "OPENAI SAYS CHATGPT ENTERPRISE DOTS FREE TRIAL THROUGH JAN 13, 2027; BILLING BEGINS JAN 14",
-      "title_ko": "OPENAI는 2027년 1월 13일까지 CHATGPT ENTERPRISE DOTS 무료 평가판을 발표합니다. 청구는 1월 14일부터 시작됩니다",
-      "url": "https://t.me/marketfeed/1089061",
-      "ts": 1796222467
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Spain Data Center Rules Put €67 Billion at Risk, WoodMac Says",
-      "title_ko": "스페인 데이터 센터 규정으로 인해 670억 유로가 위험에 처했다고 WoodMac이 밝혀",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/spain-data-center-rules-put-67-billion-at-risk-woodmac-says",
-      "ts": 1796222590
-    },
-    {
-      "source": "매일경제",
-      "title_en": "유코뮨, 드론 기업 에어로 벨로시티 인수로 사업 전환 본격화",
-      "title_ko": "유코뮨, 드론 기업 에어로 벨로시티 인수로 사업 전환 본격화",
-      "url": "https://stock.mk.co.kr/news/view/1210200",
-      "ts": 1796222620
-    },
-    {
-      "source": "매일경제",
-      "title_en": "스트란앤컴퍼니, 하트행크스 3500만 달러 인수 합의..전액 현금",
-      "title_ko": "스트란앤컴퍼니, 하트행크스 3500만 달러 인수 합의..전액 현금",
-      "url": "https://stock.mk.co.kr/news/view/1210202",
-      "ts": 1796222623
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Dutch Premier Calls Proposed US Export Curbs on ASML ‘Extremely Unwise’",
-      "title_ko": "네덜란드 총리, ASML에 대한 미국 수출 억제 제안 '매우 현명하지 못함'",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/dutch-premier-calls-proposed-us-export-curbs-on-asml-extremely-unwise",
-      "ts": 1796222742
-    },
     {
       "source": "9to5Mac",
       "title_en": "Oura rings can now measure your jet lag and fertility to offer personalized guidance",
@@ -15004,6 +14962,48 @@
       "title_ko": "통화 정책 차이가 달러를 지원함에 따라 AUD/USD는 0.6650 미만의 압력을 유지합니다 - FX",
       "url": "https://t.me/marketfeed/1089505",
       "ts": 1796270312
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Riding AI boom, Taiwan targets 13 strategic industries to reinforce global tech, supply chain leadership over the next decade",
+      "title_ko": "AI 붐을 타고 대만은 향후 10년 동안 글로벌 기술, 공급망 리더십을 강화하기 위해 13개 전략 산업을 목표로 삼고 있어",
+      "url": "https://www.digitimes.com/news/a20261203PD213/taiwan-supply-chain-demand-infrastructure-industrial.html",
+      "ts": 1796270619
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Intel's EMIB pioneer, YMTC chair to jointly headline HK packaging conference",
+      "title_ko": "인텔의 EMIB 선구자이자 YMTC 의장이 홍콩 패키징 컨퍼런스의 헤드라인을 공동으로 장식",
+      "url": "https://www.digitimes.com/news/a20261203PD212/2026-jcet-chairman-ymtc-intel.html",
+      "ts": 1796270627
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "SK Siltron secures polysilicon supply in US$609 million deal",
+      "title_ko": "SK실트론, 6억900만달러에 폴리실리콘 공급 계약",
+      "url": "https://www.digitimes.com/news/a20261203VL208/sk-siltron-polysilicon-silicon-wafer-shipments-2027.html",
+      "ts": 1796270635
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BYD CHIEF WANG CHUANFU MEETS WITH HUNGARY'S PRIME MINISTER",
+      "title_ko": "BYD CEO WANG CHUANFU, 헝가리 총리와 만남",
+      "url": "https://t.me/marketfeed/1089506",
+      "ts": 1796270638
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BYD DISCUSSES HUNGARIAN BUSINESS EXPANSION, LOCAL SUPPLY CHAINS AND LONG-TERM DEVELOPMENT PLANS",
+      "title_ko": "BYD, 헝가리 사업 확장, 현지 공급망 및 장기 개발 계획에 대해 논의",
+      "url": "https://t.me/marketfeed/1089507",
+      "ts": 1796270640
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA RECORDS 14.5% ANNUAL DROP IN NOVEMBER CAR SALES, WITH 109,387 UNITS SOLD",
+      "title_ko": "러시아, 11월 자동차 판매 109,387대 판매로 연간 14.5% 감소 기록",
+      "url": "https://t.me/marketfeed/1089508",
+      "ts": 1796270643
     }
   ]
 }
