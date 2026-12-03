@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796311877,
+  "updated_at": 1796312039,
   "id_hashes": [
-    "7288ad270884ff678bed963f76051472440d2c87cfb4cf902bb5c15f303ab7ea",
-    "b9fb955785dc55d67e212ceb3ace82fe4209a31ab9ff1b5597c68213dc7b3894",
-    "d4cc5f7692cf8f491bf985c3e955bb9bcb359837daeabf69e147e39c1e65e360",
-    "6c5bb819471392e196f24fea9c647b7ca0fe9c4ed9cf7d87c7a571aebf99aae4",
-    "36f7b04d87b3fc80647825ed4d558fca36c852009d9e002774a3d38e06757f1e",
-    "89e0faba173be92b8bd831a327b879574da5af5573f78cdc8142677ca0bc5842",
-    "a35b93c1d35d868956b00621fc859f1ea2447fb5844e8bc225ee46fc0474a7d9",
-    "c9bde7870a4ca498820e67b8b9289960d1c3c2993786c9a38cf46a0e909b5c34",
-    "a5bd50eb921518c1593d7940e0a7ae8cbeef99546047b11624c83730042fa9c5",
-    "e5b7ab9ff9f4db5ce31d77a7bfa09e6ca52a30699fdb2f3b8c90ca0dd806305d",
-    "1f06aa65cc5f83204168ef77effaf59babff50aa1a767148bf45c405f08fd443",
-    "645e1680e36172f94eea1aeee7d0771f892ec2ab2c324ca35cb497a7bcb7adc5",
-    "08e3051ac231f8fcd9f9eda45c9c7af4d54fe41221bd1d88b311e1b201ccc06d",
-    "9a6dcd2ceea26ce3bab45e1a0fcc89bba2182efbf206f0a3e6f412da1ed884ff",
-    "0daf0c71e03f1ec58e65e115c95f7f07609d8eec37719c472c2e6ba1387b2425",
-    "4be9a7ff1fe5b7e2ea02fad52f911bfa72ecd7f8faa0a64092acd359171f8cfc",
-    "af59688103e2aa3f9e00ce977ecaa3d57d3a9d6fb4e0fac1fb41745955914dab",
-    "2e3d36fbf5b20f9c5edf8a7131fdcde1d107139a8f096d9c2cb2b8442c33edd4",
-    "cc5353710c97da58f9acab30db7177796697cbe50c890d7ad1a150ed99adf158",
-    "d61311d7cfc3af19474c73dde5bfc14cc426dbd0a6e616837198d832d86334ab",
     "6b45404a23a5f875c5c893d88607f5fd22382855a16677603655bd3a4ff1b9a9",
     "a929e024d1d0a7aab62978124ccf96d17d2210826fc4040d6d99270810dc9fc3",
     "ba3046b435ae92d08b860790a98c2892ff5a2d7bb9afca2184c6d67a118e9fba",
@@ -4000,25 +3980,29 @@
     "56dc4c0f21b02c0dcdf13a81ea69abe4c4b265c5b97114207f79c010bd8fdb6d",
     "6eba7ad0698a4fa15e7fea1be4b88a5d1bf4ce051a84f1797f29ef2cad8f13f6",
     "2da9ef05e6d0341123bd8bbbfc6d97b04e5e96fda7a8b989e4c6c4c4c21b9c56",
-    "e0790b32e6b028f8cb5ab094f4fc93f83547ba07c162ca15fa0fa827b0edb04f"
+    "e0790b32e6b028f8cb5ab094f4fc93f83547ba07c162ca15fa0fa827b0edb04f",
+    "e45ffa3de630425ab9741d883e03382425cb22e9800321ec230d48c841990485",
+    "a10d4090eeafd034cadeeb08e6ac98af360df84f2911f4378a58d91d4d8b58a3",
+    "eeb50d3a3ed1e6e9737f0f34ea3fa54ea17dfe9d242ee4c4f798a0f287bdbea5",
+    "fe3917bbd3b19e13484c43a400e36e90d90716684c594310c390fb168fdc92ea",
+    "361f16ee32113426329cd65540004adbb7c9eea326dfb30b1eb7f9bb6981e013",
+    "029a317cd2b8b3f8f732ceabc42efdd90ff819cb1aec3bae30fdc7b798e4caf3",
+    "8b7895194f275f15a74ab732f7b9e5947c652cfb2678314a4d731f7f03f59906",
+    "78b151593394abbb4fc16957445969ba80418823c82c5fdf56a715437f7ca3e1",
+    "8659f6e750b002304c565411603d81e3f5bd15e86e7babd9686a1971538447f1",
+    "10e07c7bf5ea192fa18b86068c9de89cdd2eb1b8da4a633d8fa859f8a9727e49",
+    "02eecddfb49544a87ad9372b1e86bb7bb42d4b045a1d41bafcdb13d558f3c9ce",
+    "31325bc175695bc3ca9f9fa89401bea62fb760287a2bde14f92c0413952aa44e",
+    "5354604d03534a96c5b3cc3fd7a9e1dd3952b0ab15795f5b4c8fdaf950cea1af",
+    "1651c6eb0f7222b1f8f593b3b492d823d7d54699db702d4a799bd2830f4e6db4",
+    "a2dac4677839114b6a4a882de31b418a507ce2d75da7fff7ad157327f12da449",
+    "aa795c842800e975e48565db63f76b04755a0d2ccec472424c3df19528b7ddbe",
+    "38a47f9c24f1f2d974f15cb3947322827d843eec5b518c17a90922524846f90d",
+    "7e9c31588e5f506758127704525bbbccba3c3306fd9db94bcc63cc5b5c6813ee",
+    "5750f0ed5186fb4c99fad9a1a18b73702fb3790ad70885dae63eaa64eddf8c84",
+    "0c7326e753dfa1d1614a86affdcd314ce91bd714637894ce62c182c7415390cc"
   ],
   "title_hashes": [
-    "731d3f6b88a232499e71fcba423f7e86d38313a484409ca77d5e226bb7831a44",
-    "e70101462bec48971f8784420872b346ec7f80b218261db9e9feac491e4dfaa7",
-    "88ce1dcc2cf995e8489a7eabe2922a00a43e8fcedd49a5fb3320537bbb12f30e",
-    "cdaa9c0852cbe2c7ef0faba06183d5933b9f26d2a629be21fbc0bffac2b1d24e",
-    "9c8cd8582dd88396d0660022ea2962ea33ea7d589d3e81b229c6fef267b09a7e",
-    "4ee8cc116c93c800c2707ff5a9dfd695de2475eabf383bc407895b12a25d635a",
-    "0b1e78e7a657dcc96ca9b3826c91c2a46505830833a635ff4701672dc90433b4",
-    "70cb10d5a5408e951ad4770241c9f234c5c045094d2f89c621496fbbf9791935",
-    "9091a9bf650471ff7fdb347b20e5d05dcfd49c339eb49081957157f03202cf94",
-    "0c25a657ec94f51014b3566b51914e275e3e45ac4b83a777be5bb5c709a45510",
-    "8dd379efe67037ca4218d00871bfd1bcd6db6f1c2fb71546f8622ce541e2c10e",
-    "b400b3fa6c8c8cbb6e540e9f54bd1408b4acd84626d8cbf5ad90e903be949a3d",
-    "8eaa093f9dab14ebf9c6e517d4abd8423db739f414fe362400169f3244bffbf7",
-    "32168e7b55db3b36105f39d724f03878854c952c9920bd9acc9cc625c3c1d3b4",
-    "a4fae7626f74cf7ebf610aa9806d655cfaf089cac7735a298dc8b38b1a33a78d",
-    "28aedc9444e59db2aaa7d40728ef31d7058aa6d835d8ce3429f58eae14571f76",
     "9ce996e2dffe04ee1a70ca8f8b67746a0b6e4112099de464baba7342dfa3118f",
     "51196e15b03537e35d27a9a4d74051885ff905f641f4079e3b6a4f26afa135b1",
     "5829ae830540bab226d51acf415184a79a876f2a4882b07710d85e688936eb6b",
@@ -8002,58 +7986,25 @@
     "20a29fbc2f26318d6c62086606b1429c8976c5a40605b4860fc3ba9a1cc4a3d3",
     "a77c1dc972e539660188ac22e40676c2df25ecd26b4bbe09f0a42f288e9d1714",
     "46ba487991203f7b258491837195a67cb651755a07eaa8b6e17c93f8b663e235",
-    "6a33ca9b99d0d18d66c0cd6c0ee57e56c6ac38fe1bcd14438773c89e91f917cf"
+    "6a33ca9b99d0d18d66c0cd6c0ee57e56c6ac38fe1bcd14438773c89e91f917cf",
+    "09908dda5f2cb917eac92bafd583203398bf39638ba7be7610c8e78e40817686",
+    "5cc52691c610b15d20c7350feac06bb43beeab729fe582f3f18c94e1716b05c1",
+    "3953f7c6aaa8d2fccce26988fb884d0778f779c207210d70fcfeb8e9bb6e7573",
+    "443808eae1a51b0f45f0557f44719ccda74e5cd59bbaea0e2312e1c5a7afcbdc",
+    "c6bbf697c248fdf1fb1146d1c82afeaa8adcc8ce92e17a18702586c94fcdb282",
+    "f7e2a4c3c68974cd20be6987560e69341da4f873c1c4afad3198863bddbb7db9",
+    "73ae27661fbe81c8ebb73c307fb02fffe177735e4b9c2df3c5717625f65fa509",
+    "9c285133a7de4432c05a6dc3fb19fcded5c1f5992f92d2be395c2ad95eb02120",
+    "3d5368d5f7eef7f18d4ae7294dc2e5357a3c49bbc02de4ebca54a3f89ab746a7",
+    "f4418a544855e03ce21a92d6edf6b9647f2a9eac029b2aca0175fbfe090e9e86",
+    "a8506015217655e57c56fc07856b89d0141ce13e85f065830b401c3b5d9ef409",
+    "bd665511fb5932710e3e0ce21e16f3f1a53e354f7c8b590d5ee9cafcafd6e3cb",
+    "4add07feb3a4e714fd299fa19fce93e713f0f4277acb08ff4c008bfa2b468baa",
+    "4400ac7ffd781ef8053154bdd7303b0bac05e2cc8b27e39a42a70b9316b3014b",
+    "1f21acd863bc56a755057c8b6076de78836122a9d6ab370d854e9ad8f3033627",
+    "9c7e032d0cf737969295fe8041d00e3912404ca65c71bc014ebc2d6e4b17668e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Vietnam Trade Surplus Narrows as US Trade Talks Hang in Balance, Inflation Slows",
-      "title_ko": "미국 무역 협상이 균형을 유지하고 인플레이션이 둔화되면서 베트남 무역 흑자가 줄어들었습니다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/vietnam-trade-surplus-narrows-as-us-trade-talks-hang-in-balance-inflation-slows",
-      "ts": 1796264549
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "광주지역 직업계고 경쟁률 급상승…반도체·AI 등 첨단산업 기대감 반영",
-      "title_ko": "광주지역 직업계고 경쟁률 급상승…반도체·AI 등 첨단산업 기대감 반영",
-      "url": "https://www.news1.kr/local/gwangju-jeonnam/6374725",
-      "ts": 1796264677
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "현대차, 30년만에 국내 신공장…정의선 \"미래 모빌리티 이정표\"",
-      "title_ko": "현대차, 30년만에 국내 신공장…정의선 \"미래 모빌리티 이정표\"",
-      "url": "https://www.yna.co.kr/view/AKR20261203039800003",
-      "ts": 1796264702
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "데이터·인력 장벽 허문다…AWS, 기업 AI전환 가속 지원 발표",
-      "title_ko": "데이터·인력 장벽 허문다…AWS, 기업 AI전환 가속 지원 발표",
-      "url": "https://www.yna.co.kr/view/AKR20261203056600017",
-      "ts": 1796264704
-    },
-    {
-      "source": "씨원뉴스",
-      "title_en": "한화시스템, 147만 평 해남 태양광발전소에 ‘AI 쌍둥이’ 만든다",
-      "title_ko": "한화시스템, 147만 평 해남 태양광발전소에 ‘AI 쌍둥이’ 만든다",
-      "url": "https://www.c1news.kr/news/articleView.html?idxno=205105",
-      "ts": 1796264828
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "코스피, 2%대로 상승폭 확대…5,500선 탈환 시도",
-      "title_ko": "코스피, 2%대로 상승폭 확대…5,500선 탈환 시도",
-      "url": "https://www.yna.co.kr/view/AKR20261203087100008",
-      "ts": 1796264919
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "국립암센터, 기존 항암제 안 듣는 골육종·흑색종 새 치료법 임상 추진",
-      "title_ko": "국립암센터, 기존 항암제 안 듣는 골육종·흑색종 새 치료법 임상 추진",
-      "url": "https://www.news1.kr/local/gyeonggi/6374742",
-      "ts": 1796264984
-    },
     {
       "source": "The Verge",
       "title_en": "Nvidia’s head lawyer just made Jensen Huang look even worse",
@@ -15004,6 +14955,55 @@
       "title_ko": "UBS 회의로 파운드리 전망이 높아진 후 인텔 주가 상승",
       "url": "https://www.streetinsider.com/Investing/Intel+stock+rises+after+UBS+conference+boosts+foundry+outlook/27432797.html",
       "ts": 1796311876
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Salesforce Stock Plummets Despite Strong Q3 and Raised Guidance",
+      "title_ko": "Salesforce 주가는 3분기에 강력한 성장과 가이던스 상승에도 불구하고 급락",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63834278/salesforce-stock-plummets-despite-strong-q3-and-raised-guidance",
+      "ts": 1796311908
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Sen. Warren Calls Nvidia's Huang a Liar Multiple Times",
+      "title_ko": "워렌 상원의원은 엔비디아의 황을 거짓말쟁이라고 여러 번 비난",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/sen-warren-calls-huang-a-liar-multiple-times-video",
+      "ts": 1796311970
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US EIA NATGAS STORAGE CHANGE (BCF) 27-NOV: -24 (EST -21; PREV -24)",
+      "title_ko": "US EIA NATGAS 스토리지 변경(BCF) 11월 27일: -24(EST -21, 이전 -24)",
+      "url": "https://t.me/marketfeed/1089938",
+      "ts": 1796311979
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US EIA WEEKLY NATURAL GAS STORAGE REPORT",
+      "title_ko": "미국 EIA 주간 천연가스 저장 보고서",
+      "url": "https://t.me/marketfeed/1089940",
+      "ts": 1796311981
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "Jensen Huang returns to hot seat over Nvidia's chip sales to China",
+      "title_ko": "Jensen Huang은 Nvidia의 중국 칩 판매로 인해 뜨거운 자리로 돌아 왔습니다",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-returns-to-hot-seat-over-nvidia-s-chip-sales-to-china",
+      "ts": 1796312033
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Thom Tillis has jumped in to subpoena Howard Lutnick.",
+      "title_ko": "톰 틸리스(Thom Tillis)가 하워드 루트닉(Howard Lutnick) 소환장에 뛰어들었습니다",
+      "url": "https://www.theverge.com/tech/1049416/thom-tillis-has-jumped-in-to-subpoena-howard-lutnick",
+      "ts": 1796312035
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SENATOR WARREN ACCUSES HUANG OF LYING TO PUBLIC AND INVESTORS ON CHIP SMUGGLING",
+      "title_ko": "워렌 상원의원은 황이 칩 밀수에 대해 대중과 투자자들에게 거짓말을 했다고 비난",
+      "url": "https://t.me/marketfeed/1089941",
+      "ts": 1796312038
     }
   ]
 }
