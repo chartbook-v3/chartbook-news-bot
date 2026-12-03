@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796323521,
+  "updated_at": 1796323670,
   "id_hashes": [
-    "48d243be0559696c546e8e3c66799fd5c2ce6b9311065bb0ffa4383edf4e45e3",
-    "2cd9f8f61542748147eafc5fcf724a4ad144da6644fe8dce30d919d2f3676559",
     "21d6fd91972257793d14f4c1b1557b39bc874dcca0ca6ad7ef679771c07a59f2",
     "056808d69e0a0c52b9c03a83e1f11276fd6105a610cad82be73fc74c6d146c2f",
     "5d041ff86a7df7b895b54475902c58df8365a8b89481c21bdcb5f61221f4db8d",
@@ -4000,12 +3998,11 @@
     "d3f55f717b35abdc789e8313c8176e09c0a65a2b111034932611f4fd1f3d43a7",
     "98910023538e362b57b8f85640a87951e4b522cb1af5a0322ac6a6656113c810",
     "e6d8bbbe7e4a147722802d00c271fb6d9dc23b9b45dd94a9015b21a65f0549ee",
-    "82c70f08c31a5189ab21043fc2a7c2fdd520874253f53e8c9c5e6e40fd4a1c6e"
+    "82c70f08c31a5189ab21043fc2a7c2fdd520874253f53e8c9c5e6e40fd4a1c6e",
+    "4dd660793940357158f8da2ce8542ce09d50107a43285babbd5abec482cf160e",
+    "e8ea7d7626e12d5cde2c38262b6dbc19bfad026b1ec73763b3b5a3fa17929b40"
   ],
   "title_hashes": [
-    "748711b4cfa59722d562d811bc1c0a20cfb052fb5851c2b46b55aa7e8d154b80",
-    "009c9e9b02ed6ee79e3b6e61002f39b0eff4c62ec92a20d786afd27e82ef6838",
-    "333c49f7729ad028bc8a4543a51c2d9f1c0b7b6db9b8395f0816f941587d6e73",
     "d3862d1f45b1c6f10134b15528e055645d760c8d0582d98527aab8698bdf948e",
     "97391cf40f2b7e7b7489556afba29a7119aa7cb2af913ee2bb140551b36f55dc",
     "3c913aa201b72854184884ce907d7bfd091dd944c1114dde201681afa7c43497",
@@ -8002,23 +7999,12 @@
     "9fbfbbefa4cc80320c050b4d23c2b4a3383bfd18dfc35567024d28e3fe1bfe5c",
     "8cd5b870ad0d9695b4874c62391c116514b9713e361326329cef2688de708c26",
     "79504568716eed58356ff10bd549f6c0f6a6cc71bdd1deeac9513223d99f643f",
-    "df30ce9860592c1262321bf00e83585b3b3f0f17875057147d532471330fd60d"
+    "df30ce9860592c1262321bf00e83585b3b3f0f17875057147d532471330fd60d",
+    "27700c4299d07ac3cab6365098b04ba625d8f45bbbc2e1e94ace2e0d24f2864c",
+    "e56326f1eca79ac41070627fe6e45960a166f35ce9e123b04c3e8a9dfbcc6f36",
+    "ec30c0b1eb28a6d67b4777573307095de1072e9585a770de3216724354593040"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Marvell lifts guidance again on robust AI demand; forecasts now hinge on capacity allocation",
-      "title_ko": "Marvell은 강력한 AI 수요에 대한 지침을 다시 높였습니다. 예측은 이제 용량 할당에 달려 있어",
-      "url": "https://www.digitimes.com/news/a20261203PD222/marvell-market-demand-capacity-guidance.html",
-      "ts": 1796277998
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "최태원의 'AI 플라이휠' 속도…반도체 넘어 에너지에도 힘 싣는 SK",
-      "title_ko": "최태원의 'AI 플라이휠' 속도…반도체 넘어 에너지에도 힘 싣는 SK",
-      "url": "https://zdnet.co.kr/view/?no=20261203145723",
-      "ts": 1796278002
-    },
     {
       "source": "한국경제",
       "title_en": "'80년대생 임원' 몰려온다…반도체·AI에 힘 싣는 SK, 젊은피 대거 발탁",
@@ -15004,6 +14990,20 @@
       "title_ko": "AGXI | 에이스그린홀딩스 주식 개요 (미국: Nasdaq)",
       "url": "https://www.barrons.com/market-data/stocks/agxi",
       "ts": 1796323520
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Lutnick Should Be Fired or Resign, Says Sen. Coons",
+      "title_ko": "Lutnick은 해고되거나 사임해야한다고 Coons 상원 의원은 말합니다",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/lutnick-should-be-fired-or-resign-says-sen-coons-video",
+      "ts": 1796323607
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP EXPECTED TO ISSUE MORE THAN 60 PARDONS AND COMMUTATIONS, SOURCES SAY –",
+      "title_ko": "소식통에 따르면 트럼프는 60건 이상의 사면과 감형을 내릴 것으로 예상된다",
+      "url": "https://t.me/marketfeed/1090119",
+      "ts": 1796323609
     }
   ]
 }
