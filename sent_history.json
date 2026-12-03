@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796338950,
+  "updated_at": 1796339105,
   "id_hashes": [
-    "9d94b70d6273cfeb6af8bde948b90a5f7173ef2627390d5a203ddb57593d38a8",
-    "f9d2a039012033f628e465971c532aa1b1b1c9cf26648e40c8a37da2a9d4cd2d",
-    "dbf45950b45e46ca4c656d47e334334912e4d60dc766e80f6ecf3fce56b352a3",
-    "78a555cd961acc4688c2d89a66c6e3f421301c3fb4ccd484605828c14e1b63e1",
-    "86f81723c23ee4091569591f90907e1815dbf393e8cf275688de531c0d7dfeb0",
     "69f100a0a9d262e6b7a10d146c0ed6fc075d072e73579e2a05e12e813202eeaf",
     "90abd1205963b58e3ddd021a481f435a42ea7efc4a1cd5db29caecbb46922315",
     "1980fb7b06103a5bafe42ffb398ee8cbb7ce117b8433fc2e14528060f64cc9cf",
@@ -4000,12 +3995,14 @@
     "aa033654f2c00ef50b5c7cf136d1f2eec5ab9815ab9cde004597a0c1797009a1",
     "b119198214bf5d38b652a74ec647558c452be48f47e6fdaf64d68d78b1feaac7",
     "e44cc23af9d6bd7de4398b231b1de0d6c33a605db064a2ce1c80cce245c4b530",
-    "d6ed7d16d0bbf8195f0cabbd953997d6f89cbe39899fb4d65ca8929c38cbdd28"
+    "d6ed7d16d0bbf8195f0cabbd953997d6f89cbe39899fb4d65ca8929c38cbdd28",
+    "9405b5b834745dec2688ec39921a089e06cb99a7d3c1497445095c0b7674f276",
+    "43b2ac8e5631e0fd1283abcd02aafa42917cce4eca103e9ac7f814170d46cc75",
+    "05eb15cb792a47fe9a5eca2f976618e2e102894696fb5e8c029e7875fbb0c5e9",
+    "2e65e0072cbad8ff81d659190104ea28c3ac3918ed8c852e8814fa799f1a51a3",
+    "0b80297757bd22296e75ae6e4e25f6e778119faaed3ea5a5ff672bd3eacf7a95"
   ],
   "title_hashes": [
-    "86a92c2921256ca95ce58be2c4dda06a07d93ae5a0c98d019570fe32a829b4b2",
-    "73b6d0b323d28aea200fdbde5068f5a9cbded456a650b754e78729989faf5c9d",
-    "1ae2be605036aa52f6e399d2e560738b3232f6e86297ba5990bd15df337a9fc1",
     "d427b315e0f8f42ce473bfa7fb7cec9bdad147e2e2838ce113d25a787f28004d",
     "5e92e807f011842017328272bdb2ce212c63d0f0d355210fdc5e3ed7de50995d",
     "0ed7f303c4ae94e1ff1685ac47735923de8a28b47749b1f283226d743c813929",
@@ -8002,23 +7999,12 @@
     "41dac0d701af1b85e7fe247278d212a72d11c16751b3fa2d29525dbd6ef5a138",
     "61b59ed8b7291c4dc1b9f8b1eeccb19b221bf47c00f4025abdf42844c55b199b",
     "1afbed86785187b91a5e66193b72288809a32ed4fa435762cb348196d5cbd8a7",
-    "7c6dc41bdf1125c461ea4ae8dafb0e96dc0fc1d64abf781d5b08541008ddb615"
+    "7c6dc41bdf1125c461ea4ae8dafb0e96dc0fc1d64abf781d5b08541008ddb615",
+    "70b3dd336ddb322a53b62747dbf0059952fc9814a69112b6de17688b4353c2f8",
+    "50a0333286f1b57bbd8aaf3275f0611f2583bd350db26f7a42aefa4ff36b3bc1",
+    "b1cfae8ddb23cf0f05c537565625ccc404e512451b5258f9785b67525f7c38d3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
-      "title_ko": "젠슨 황 엔비디아 CEO, 실리콘밸리 최고 '딜 메이커'로 군림하는 비결",
-      "url": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html",
-      "ts": 1796292458
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ECB'S LAGARDE SAYS HANDLING AROUND 30 APPLICANTS FOR REPO LINES",
-      "title_ko": "ECB 라가르드 총재 \"레포 라인 신청 약 30곳 처리 중\"",
-      "url": "https://t.me/marketfeed/1089674",
-      "ts": 1796292461
-    },
     {
       "source": "DigiTimes",
       "title_en": "Qualcomm faces supply limits in US$5 billion data center push",
@@ -15004,6 +14990,20 @@
       "title_ko": "스트레스 테스트 변경 후 은행 그룹은 연방 준비 제도 이사회에 대한 소송을 기각",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes",
       "ts": 1796338948
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "F5 to Acquire AI Agent Security Leader Zenity",
+      "title_ko": "F5, AI 에이전트 보안 리더 Zenity 인수",
+      "url": "https://www.streetinsider.com/Business+Wire/F5+to+Acquire+AI+Agent+Security+Leader+Zenity/27435911.html",
+      "ts": 1796338972
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Here are the major earnings before the open Friday",
+      "title_ko": "금요일 개장 전 주요 수익은 다음과 같습니다",
+      "url": "https://seekingalpha.com/news/4679107-here-are-the-major-earnings-before-the-open-friday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796339034
     }
   ]
 }
