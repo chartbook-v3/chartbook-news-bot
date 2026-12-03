@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796338004,
+  "updated_at": 1796338164,
   "id_hashes": [
-    "2cbeb8627d8c8c1b0482b924a832c7ba1be20aee54b4c613aa35bea96c3d0ce3",
-    "cfd6cec4c089b99743857f1b90be837ad411309bf877db6a58dd1f1fc32a03b3",
-    "090efa566ae85d74dea9e7b84b32c860600e758c3c39a667ea962bf118547341",
-    "36652c290610d653af5fe3cd7e7a6fde09ed0ba66bcdf6c14d4a38d9deee0393",
-    "f0c70b0966f5950ff4db03a2cbecb07097cd637a27ef2378c372fd21099eeec4",
-    "8a42104fdb3c5541f8f5260216b4e7923da5fcb4575e2d7661bf92ec2401b9ac",
-    "442982e97b6fc66931ce968719c98e0d3bad84f6c7de9dd1f272b327fefefaf8",
     "3d1e7ebd378479824272bc16119e5c5b812de903df2168a2cfc79a8f3698cf78",
     "69efa9aeb53f1646aca2c0342c10d88dc80b119decb854f600faf14af724fbb3",
     "d1ebd9c55f8a21f00cae066c6c9d929b83698dca486ba0b618e5596941059247",
@@ -4000,15 +3993,16 @@
     "e7a981009522bc1fe5284e4193674e404f8d4627550e28e339aadcb7d8071d07",
     "636a90ccd7ed2925260c9bee78d2723860b46e4da594511e9ef66c400790a7d9",
     "20bd0c8061fe9b24a772b99e5c13bcda4249ec3b18fdc4692b1794334b6fa225",
-    "7ba0599b1f3d535b3deeabb143509dd2e79aae0c2cb1f2882593dffe5a27144b"
+    "7ba0599b1f3d535b3deeabb143509dd2e79aae0c2cb1f2882593dffe5a27144b",
+    "cfec4f9f3019b40ade52de1e713f6212b1c0d2f12573e067be6ccf6bb3f45b95",
+    "143098da25f592e798978bc0e5f4c2b0e44f25685c1a75b801b74b785dee24b7",
+    "e69d40b30eacd192ba15dd7cf306c336aa9bb64e0b05e259064b38d2f8b65ad5",
+    "8679850a406310aab365bef1b57d8f99f341467f1db9de4bcdd90536594ab2b5",
+    "747954b10c0f565a801362cda705743e40294675d5784f0ef0ef144d98ef6cb1",
+    "25911a0f0c1b171e0f3a3ea7c29c74b9fc01a5fd20d6f5b563ff55b00714da03",
+    "f20a97884874e077f4d53316cbecadbe139ea258ca6749fad4c33eba1950f60d"
   ],
   "title_hashes": [
-    "b595954fbf24fa34377512c0dc32cbcc561c83dc63b7453a37c6fa39582979f2",
-    "3b677f6709fda7d51f0a8421f00e70c63bb2b26a099681e568d6e19ae85192e6",
-    "da96c8a4b82c8dfea1b7facd21a025956d9cbce6038ece5555c7c63d10578bc1",
-    "0f21cd81a3655773446d7eeb700fb49f75861f3e69b1c110b610aca0b8024538",
-    "b2c905192739bffdb8b40811166cfbd0c5371c26ce6439ecd2aeb37d26fed492",
-    "5548f11e5869cbd55765e6cd35762ff4059680228a9034cd3f5219474258b2fd",
     "1657c6708a7f7f4a5a2621bda19e92da14ab29cc0a8038a534fb00160874a2c3",
     "2d516ed78470e72070629a5746743dcd19f69f44c55ee48c7ddf622d4c1445ad",
     "9e80ecf3d41e436d58b8312d50bedcaa971df1d070c72b3c48df6c8836664d85",
@@ -8002,30 +7996,15 @@
     "3df3a6b6f58f505383457f7e9ef08a592065cc97657b9826e866832998b1438e",
     "60ca996027a3ac3cdc5ce499f1a7af02188f04392191963db570655e693f9925",
     "3bcdec324b618eb4ed9c8e0c8c2213c85183d9f595d551fd8f2d0df51cb054b3",
-    "88266a4932d9931dd26fd2a3d748a48edd8c995f355fc9665cf9877d70bda4bf"
+    "88266a4932d9931dd26fd2a3d748a48edd8c995f355fc9665cf9877d70bda4bf",
+    "c3de7177cff7afb6fbd0c2514daa325b98c3bb3a2cbfeb916ec9db825d08faca",
+    "85c6f1a66ba83b570ed09e6702be1e69cc0449d1f9637545059636a955e92037",
+    "f0bf6c16a1a63c31d0770bbc612bbfc32b82072db7207408da1160db6354eb50",
+    "0f2835aa51764b56decbbbb2b5c43a56f27fbbb983c7ea388dbd9bfb4cf74ddc",
+    "1b51d11710f8adf5e019534450b3d10f9c7066c8fe7788b85d4f2baf07689579",
+    "04ec9b79e6bd5cc46b90055e83cef6c9058236649383bcd683f8dab21d8c9756"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. WARNS OF AI-DRIVEN ENCRYPTION RISKS",
-      "title_ko": "미국 정부, AI 기반 암호화 기술 위험성 경고",
-      "url": "https://t.me/marketfeed/1089668",
-      "ts": 1796291104
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Italy service sector contracts for first time in six months, PMI shows",
-      "title_ko": "이탈리아 서비스업 PMI 6개월 만에 첫 위축 전환",
-      "url": "https://www.reuters.com/markets/europe/italy-service-sector-contracts-first-time-six-months-pmi-shows-2026-12-03/",
-      "ts": 1796291206
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "PMI Shows UK Companies Expanded Strongly While Cutting Jobs",
-      "title_ko": "영국 PMI, 기업 활동 강한 확장세 속 고용은 감소",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/pmi-shows-uk-companies-expanded-strongly-while-cutting-jobs",
-      "ts": 1796291424
-    },
     {
       "source": "연합인포맥스",
       "title_en": "IRS 금리 전 구간 상승…1년 이하 구간서 오퍼 우위",
@@ -15004,6 +14983,27 @@
       "title_ko": "록히드마틴, 900km 저비용 순항미사일 꺼내들었다…유럽서 천무와 수주전",
       "url": "https://www.g-enews.com/article/Global-Biz/2026/12/20261204071723951fbbec65dfb_1",
       "ts": 1796337943
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "COPPER EXTENDS ITS RECOVERY, SETTLING 0.5% HIGHER AT $12,424 PER TON ON THE LME AFTER SWINGING BETWEEN A 1.7% GAIN AND A 0.5% LOSS, AS TRADERS WEIGH AI DEMAND SUSTAINABILITY, US RATE PROSPECTS AND TRUMP'S PENDING DECISION ON REFINED COPPER TARIFFS.",
+      "title_ko": "거래자들이 AI 수요 지속 가능성, 미국 환율 전망 및 정유 구리에 대한 트럼프 대통령의 보류 중인 결정에 무게를 두면서 구리는 1.7% 이익과 0.5% 손실 사이를 오가며 LME에서 톤당 $12,424에 0.5% 더 높은 가격으로 회복세를 보였습니다. 관세",
+      "url": "https://t.me/marketfeed/1090222",
+      "ts": 1796338099
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Republicans Defy Trump Over Nvidia as Midterm Fallout Deepens",
+      "title_ko": "공화당은 중기 낙진이 심화됨에 따라 엔비디아에 대해 트럼프를 무시합니다",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/republicans-defy-trump-over-nvidia-as-midterm-fallout-deepens",
+      "ts": 1796338101
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "title_ko": "트럼프, 엔비디아 CEO 젠슨 황에 대한 의회 조사 지지",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "ts": 1796338163
     }
   ]
 }
