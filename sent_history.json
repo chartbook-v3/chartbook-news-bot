@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796338643,
+  "updated_at": 1796338799,
   "id_hashes": [
-    "3daf342b46e21ce2b7129b5b9992ec99c42179221d253162a0c7691c5a1ffd0a",
-    "0730b1ba0c23e086bd0d924c0061c521f34ec9410717d57d4f4261165e7c97c1",
-    "04ed9f1fd7a7bd830759ddfff9b9fce00e20487755b6e1a328dff5da97eba7de",
-    "8b25b7f8d30953385f462965141aedcacb1400c57b34260ae9d23911a5a44f54",
-    "d82ece92a1734b3c9846c2d909d7243eb8bfb6fc6d8d36b7ef5137a94386411f",
-    "e97fd51ed10b70b073d6c7922f6d0785c24518374033061d87afbd47b43dddea",
-    "f78312da9217e0dc9280b9963e8c2067fa5e26048585cfa74aa14abfdae1ae1a",
     "4eb3628efde6a51f1f32bb92e8114743a3224f17fcd65f435f060f2a047c9080",
     "b7fc477b2e59c21b590082f89f2e4da77576e9ea2654a1b523b0a112a0282ae0",
     "77950e01ed07c7f1d51134487cf1050850cb4284f8e22110f6b6cce5bfb9bc1e",
@@ -4000,15 +3993,16 @@
     "51830941a785055d2f3786e08ff42ed34911ff55f8bc5cec7be6bc5685d4d9d5",
     "d6cfa62e38ac2a229d6ba694a9514bfdf79b6b6c7341d691c88e5b0787970185",
     "57d3da1e8f46fa3e681ea51dc710e124e9ec23f099b45a9a84192144b3b0e579",
-    "cf0a3738a07be26882e2f3209392cf4dfa22343ee45677a18ef3867a67eb9d7f"
+    "cf0a3738a07be26882e2f3209392cf4dfa22343ee45677a18ef3867a67eb9d7f",
+    "f8e90b64950c6cb917dcef2d7b477c2411a977e915651039286aba7032cc57f7",
+    "b6fc8ff505b34832080f516a719eb68d90a2a8445779cf592e50534a0df88c11",
+    "7e4a56110590cc23710f82d12c0fa7c90ce7a17446dcb3f11a4453a344d6b145",
+    "de3e53d30fe710c7df5f0a45231c1820b6ea3ab5dadd082cfbd10e695e0fccaf",
+    "1dd89e7f6ae7ecf3dbaf4e73fc890646eb9ff8346145b0cfbb540ec9e889b788",
+    "966c6ee6a5ca6e6da36b276881c6aabd294487df8ad9472a7ee74351dd88f9fc",
+    "9f9a59eb6140533ebacc2c5d8f2b03189c004fa4549c5170742adea538713143"
   ],
   "title_hashes": [
-    "755f5bd60a481226f738b0975f7495bf82d07751b55aca6fb2b39544827d9bb8",
-    "950a62c6368a84f2565b5249fa206747387bbb28efb8bdc19311bffe8bac7ef8",
-    "5ab014108abb0735ba6eaa0c33dda2817a475f78a80f1407099564e1c3475cbb",
-    "285b8a913f17314373fdf68c3fbf8e89c975c00cfcc066175ab2e0fd18786f50",
-    "252cac9511b6f3ec0ea56c2af1b1e801b357c06079d7e921362c53b585877399",
-    "0d703e2871fd5e0b86ab391f40d52d61f1652042471d2d162d6e0745a0a5404f",
     "bcc4a9d2ecb4d6c33d66192f9803f56e8aab4fce2a27e0433d34c98638bd0215",
     "fec0638c5ba3b7b417d6284bb42631e9190cb78f6466cce7e4e9a7eae95c9189",
     "786290cbfd3ff526377b2e74b8f5d980c3ba305662f917e9f594da4f0fcd3f08",
@@ -8002,30 +7996,15 @@
     "641e60d5b115bb4928e3c9187d2902b57d0b6a4d73bd8ee8a98b9bedfc74030e",
     "73541f69ad11f4a90fd9c90b17d6d6a8e274f1b95f2889307347340667fccb63",
     "4a86378c2e70a193d5e9060405dd6f024165b536e10b933642c3775eb1a87bb9",
-    "195c46243e18fe71dc3d6ce2ebf789977bd2395007183e5bd05503d34398b13b"
+    "195c46243e18fe71dc3d6ce2ebf789977bd2395007183e5bd05503d34398b13b",
+    "39a31040a7baaf565363c7c6c392bd1892b9f901f54c565373f7947c92b92064",
+    "69383634beddcd78dd5392e56087480694cd4dbed7ffe8135ab4c609b1add566",
+    "92813cd966a63cc4b0c77cc45db9c5dc68c109e7991e4adc5a4a02af94bd8cae",
+    "13fc9ae1833f42359e23facc881d0fe4ed4d8075b031f4b728b4d7e0ac334c15",
+    "a59a0307e2665b2db527031e11eaea6d3e81214cf98043dbf0af3cff043dfcd1",
+    "05e62e70174ede0fa82d4fe3eb472dbd912abd5839abfa0f10906d8597a63cfa"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Analysis-US stock slide suggests rising investor wariness of earnings strength",
-      "title_ko": "미 증시 하락세, 기업 실적 강세에 대한 투자자 경계심 확산 방증",
-      "url": "https://www.streetinsider.com/Reuters/Analysis-US+stock+slide+suggests+rising+investor+wariness+of+earnings+strength%C2%A0/27430428.html",
-      "ts": 1796292299
-    },
-    {
-      "source": "매일경제",
-      "title_en": "불리쉬, 인수 대상 EQ 차입금 부담 부각에 주가 약세",
-      "title_ko": "불리쉬, 인수 대상 EQ 차입금 부담 부각에 주가 약세",
-      "url": "https://stock.mk.co.kr/news/view/1211022",
-      "ts": 1796292324
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Dollar Hedging Costs Hit Eight-Month High as US Data, Fed Loom",
-      "title_ko": "미 경제 지표 및 연준 발표 앞두고 달러 헤징 비용 8개월 만에 최고치 기록",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/dollar-hedging-costs-hit-eight-month-high-as-us-data-fed-loom",
-      "ts": 1796292395
-    },
     {
       "source": "DigiTimes",
       "title_en": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
@@ -15004,6 +14983,27 @@
       "title_ko": "베네수엘라 중앙은행장: 2027년 중반까지 IMF 제4조 의무를 이행할 국가",
       "url": "https://www.financialjuice.com/News/9879020/Venezuela-central-bank-chief-country-to-meet-IMF-Article-IV-obligations-by-mid-2027.aspx?xy=rss",
       "ts": 1796338642
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "현대모비스, CES 2027서 로봇 손 시제품·로보틱스 사업 전략 공개",
+      "title_ko": "현대모비스, CES 2027서 로봇 손 시제품·로보틱스 사업 전략 공개",
+      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120407264236452bd56fbc3c_1",
+      "ts": 1796338666
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Moscow warns US over detention of Russia's Channel One reporter",
+      "title_ko": "모스크바, 러시아 채널 1 기자 구금에 대해 미국에 경고",
+      "url": "https://www.reuters.com/business/media-telecom/moscow-warns-us-over-detention-russias-channel-one-reporter-2026-12-03/",
+      "ts": 1796338794
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "[1204개장체크] 美 증시, 메모리 반도체 훈풍에 필라델피아 반도체지수 급등",
+      "title_ko": "[1204개장체크] 美 증시, 메모리 반도체 훈풍에 필라델피아 반도체지수 급등",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219248",
+      "ts": 1796338798
     }
   ]
 }
