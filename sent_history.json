@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796316331,
+  "updated_at": 1796316493,
   "id_hashes": [
-    "a1587e758d2ea4e065a925a99fa32f1a3555e61c028360022a4b298dcc274b4d",
-    "daf33b3c66bbb6a0729bdb3536c8cfac87c418939d0fe27a5186a4d4a8d3200a",
-    "06c99f26fde3644977c838adb4895fccf5c0278812bc1c2ead2c836c2d1b6bf3",
-    "058234f512f430d5095919a1ec2e650d41c498da04d7b6d2c5461d729ab17a7e",
-    "3ec82d6c5b7b74238b95fd255e19db68c155278292280a2b79871edf91eb375e",
-    "9fd853e2d1a36b683fe5e515b0df7f27fd1ca57d62aed635c7dbe1d37119982e",
-    "3b147024d13b5a43262c9071a6cb7a69364619acdfd685667d5049de30526ace",
-    "374e90d6d14e20e611001defc5e7ea66a180ec2b9e1802b2b1930defc918fd7f",
-    "a8f8738ac596d19eed24a9a2780d2c8e2da32a14cdf5cf6667a5b1102e699091",
-    "e2208c11f543c9246a01eeba7b093ad86ef8d3cd46c661e236eadfb020838445",
-    "8eb80a0247d7581ee8eed346423c11a7e7c2e35786d3ee22f08c3244d10be7a1",
-    "6e9e203e30ca54b31bf7a55aebb3d722d89d4367b0d7f05f7a5b0d5d1d2d2095",
-    "6d45494f27b3c0ca68c0d4b028b2c937d0dba83431e7babb9a6ae6e4b0bdaad9",
-    "40b387616fe1c19a39a01e2321ca0156320ef8333d2818832737023848783ec9",
     "5bf10187e28cd917e84bf7030fcb1fca30b63e6ee9266344fac723cfd34c61e7",
     "4025d00d97c72aef5f68ffd2c5c312465df4f9be5951a367c54476b18b714713",
     "fc6805c637d276fed9b45e319c136148d5943c5357c5738174615e552ebd4c80",
@@ -4000,22 +3986,23 @@
     "68a380852a8287f760673328f856317da2e08f47631c8c977a6a124b9aff0802",
     "5af0809098f50b6fb52c881ea3767f8d819087e56c719b460d5a28d5553a8558",
     "854224a68d9865c4c82dc2da579ef42265226d95d93ccfb26f37f65dcb376f00",
-    "76c030f915c0058a17521c53b894aadfd8090365c5b64e3496cf5a19ba905790"
+    "76c030f915c0058a17521c53b894aadfd8090365c5b64e3496cf5a19ba905790",
+    "65e326da4839c2babfa5c909af65ed088618d4e38cdde6cfd5389c29d93f6e0b",
+    "d88a5104d3aee60d070efe60751e23acf5f290fa634491e14d8a4b8a48da0342",
+    "103c169526ec10b9715626266c010603f5b59665264a59b9475dd6c2d50aa05b",
+    "25420deca4d75f0d675e0642ed3945912a1c05552b82313ef0b3d4bf4b17378c",
+    "dcb5a0bcd8a43fc131f106e59919ac96410eb1f618a6723aa15be47f31edfbf3",
+    "b6b51265008afe46950333fa5b61792595ae1c74cf1cc4a76d16e96b4ec0086a",
+    "30cc5492cbf0c137c792ef608e8e1327b8523983ea53b5233778b80fd6b29827",
+    "3557ca64dff48dfe50e09e4583cdafc9b49ed3f3a399a77a6a11de9fcd84e0f8",
+    "456cbf60d966282cc8456533c21c09746baf4da6f1cc09955fba6ce1a5e90011",
+    "9feeb044758c3e52ce09b81d4d9623f2af6c8578145f2c49e1fbd22962ea20cc",
+    "e80f815a9c69e97f817fa0e43a11ff700c00c01dafae6dcb4f563b68a7614646",
+    "c3c2cd4e95653d0e747dad2def5ca2134cde5b6f4895a79b130234b24980b269",
+    "546b7911357e3324d3cf6a8c296a9213c09f647dfcc49c7952db32706ba02e84",
+    "1d2c90391dd32f9d4974282be81a16ab46b648ed10bfa77f47e7797ce8333e52"
   ],
   "title_hashes": [
-    "ae1cabe36dfd8e67954495e98ae3fc0af3c8eed307ec5e795b2e37d16f167173",
-    "bd0275f50a44a22cf8aa11ce52ce09b13abb3cb240bb1adde0c386a4bc69692b",
-    "7f6d728d0a2d84947febc281fa08a2111db21413b75b0afbfef2434a42a7ace8",
-    "46ac86f76a24c94d73c9b2a2559c9715fa876cf5de05c7dd0abe3a943410dc22",
-    "012d4913ef50b0bff7de85fbdb80e16c892e28baeaae26c42ccd66cb2d1c9474",
-    "c6cd1c94cd61159cb1507759546be2d6736cfc813d037a691df604a677d2d1d9",
-    "92947d5d9e97ef693e300b0c5ca53bea228fd2ded8901e01c3bab3af509f29c0",
-    "fbcbe9daedb6153bac445c59a80fb5e512489f5ef1557e43f7df733768a16950",
-    "5d6d0cfab06e59781b37a94dc6a1c45a8e775c0117b48d47e991ee6a6d1a0465",
-    "98379e26455b1e9637d7a80fe5584a2d15126375d832ba5a108c0d74123f0750",
-    "4c7369919807378864f61ae07e1a846c6d3fca006edf1565399834767d5467ec",
-    "394b466b714b203a31931f707bea19d6a4a2ec938c7a2d9f5ce3a24eae957592",
-    "227112dbf50da933d21c57c214769e54b52fd339e226293a6928839133e29212",
     "7410581adcbe4aa301d456260409d0156c2d61e6aa5c1a5dbed726f520e2df40",
     "fff46e8a7ce46732996f2b688f04e960b45e422dbfcdbef9a11088665f35adbb",
     "d0fe680c5f4e747b90ca4d80b2556bad3b81cf6ce806e1a070388255af4a6957",
@@ -8002,30 +7989,22 @@
     "30dd2b318fa4e8d6d8c10dab948826985ab1044e74c988797a8a724aadc7ba53",
     "c69657204d1dc55bbf13ce963c78c239ae7b4ed188dc1aa57164d9f7e9f75c96",
     "3cf89d4dd7dedb6cea86540208d2cfade2c11988a4b5b1ed963df536159a543e",
-    "6a1f42f02b93de768d85a13292272049a86d31becc823a80759ed3ab6fc07d71"
+    "6a1f42f02b93de768d85a13292272049a86d31becc823a80759ed3ab6fc07d71",
+    "387665b216350b189fe6fbc19e2ec678839fffacafc407e52fa40078b1f8b73c",
+    "49622a0c12aa4a3f41a746f7af37f792a6e6f46d036f192b26d2360e4c84d088",
+    "8d6c62f12f9dd0b125f66ddc414b4b3774f9088658fb8f443deadfd15d0428ec",
+    "09bda29011921c26a63a9671768151d73ea31f931eba9dd51617aa6ccab5098d",
+    "0e711d77a3929aacbdf530de56df22f2eb817294db0c7cb56f6ad5a87fc13de1",
+    "90c8221f8b3ff7938a0201cc50371883d89def200e8a2c99af79e1fcf1689d64",
+    "fbb50c968a0cdbb519440642419c675a914d2a7869002fd5525f26ffac8f1549",
+    "a6be041f6de7b198f85ba84e862a3eddbef7d45698075ad25657c6d789b21bb0",
+    "bad696825a5752e2206ac78b134167ee813eaf615ed6018447cabfc6ffb64875",
+    "190445e2b358e5ee7b1279c202ccab69695e70ec7b206f199ca1fec54565be12",
+    "26abad48b4c14035bac5e5d545e86b7f68dcff827b582209435ca75b18ba3bc9",
+    "66074e88b8efc7bae98ba4aa47f1957134326130e1239ac70582b238c031d320",
+    "802b485cf63c711cc77000dd9df2e2e72c2eb426ff0307e9bbef09b97f19483d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Applied Materials sees panel-level packaging driving 2027 growth",
-      "title_ko": "Applied Materials는 패널 레벨 패키징이 2027년 성장을 주도할 것으로 보고 있어",
-      "url": "https://www.digitimes.com/news/a20261203VL215/applied-materials-panel-packaging-business-growth-2027.html",
-      "ts": 1796271558
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Apple reportedly faces repair-parts shortages for iPhone Duo amid display complaints",
-      "title_ko": "애플, 디스플레이 불만으로 아이폰 듀오 수리 부품 부족에 직면한 것으로 알려짐",
-      "url": "https://www.digitimes.com/news/a20261203VL212/apple-iphone-duo-retail-display-iphone.html",
-      "ts": 1796271561
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Doosan eyes chip packaging materials as AI demand surges",
-      "title_ko": "두산, AI 수요 급증에 칩 패키징 소재 주목",
-      "url": "https://www.digitimes.com/news/a20261203VL217/doosan-materials-packaging-demand-ccl.html?chid=10",
-      "ts": 1796271565
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "이노스페이스, '적층제조산업 발전 유공자' 산업통상부장관 표창",
@@ -15004,6 +14983,27 @@
       "title_ko": "엔비디아 CEO 젠슨 황: 저는 대체 불가능한 존재라고 생각하지 않습니다",
       "url": "https://wallstreetcn.com/livenews/3210198",
       "ts": 1796316330
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia's Jensen Huang Delivers Senate Hearing Opening Remarks (FULL)",
+      "title_ko": "Nvidia의 Jensen Huang이 상원 청문회 개회 연설을 합니다(전체)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/nvidia-s-huang-delivers-senate-hearing-remarks-full-video",
+      "ts": 1796316424
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Huang Admits to Having an Affair With Nvidia Employee",
+      "title_ko": "황, 엔비디아 직원과 불륜 인정",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/huang-admits-to-having-an-affair-with-nvidia-employee-video",
+      "ts": 1796316487
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Anthropic hits record high as post-IPO slump fades",
+      "title_ko": "IPO 이후 슬럼프가 사라지면서 Anthropic은 사상 최고치를 기록",
+      "url": "https://www.streetinsider.com/Reuters/Anthropic+hits+record+high+as+post-IPO+slump+fades/27433248.html",
+      "ts": 1796316492
     }
   ]
 }
