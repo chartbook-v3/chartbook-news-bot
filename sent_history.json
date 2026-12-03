@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796295501,
+  "updated_at": 1796295665,
   "id_hashes": [
-    "d8b47cf2e5f8b1c8c90fd2b21aa8bdc7e5873a12d71d805436d65816aa2701c9",
-    "54d1c9b6fe0c0775796d477128fe3efe27ddc5d55c06a7e9e2e0d2d3950bb754",
-    "f82e10332859fe8ff07b9671dc17c8039796bf8f4764a51ed04a9a473bbb780f",
-    "b336173c841af227017b6820f43c0f27fd50904e96b51b9bf3c6a13c3563ed3b",
-    "c9f363727eae8b45ceacce2f5da700c0c46e0600058e9202a5dec47ac86ab2c8",
-    "de7a67952cf1718fc453a4bd3dd0da253d1a25fa3b36fdf55ff30b2c9fc3a146",
-    "b2393e287e996252d7fa8439de3e94695085a708d36ba87e74df1fca2dd5d8af",
-    "3052b8bf27fa37ec9c2f23a20b558d0e755a6f889be4953b156ea254bd98a955",
-    "0040128349f92389bcadadac75c9591d6fcd665551f7b0bb424c329c2dac8cb7",
-    "d6f8e4d9b677c2260cab6a0fa6bb304d58180783860f782bd2f9d65c03bf2a7f",
-    "97b72baa9056a787fa8f8900bdd00499e4bda39e9e38334e1a60ea6b97e231b6",
-    "e98d3536bf7111c5d230d30bd893a1f4f80cadf2e9b41efb7752ab90d0e81b79",
     "79fc0612dd2ed5188826190ba4045cb988404ceee4a516e6d516c5b02fc58863",
     "e90f2d37da8452a3e59bfaa7f60b759f343786501f4bbf5a14c95807fc4fed43",
     "9a74ba268a5d6c9fab00eb0839837c7a87aeeb707b49a652521c843b17ab4e87",
@@ -4000,20 +3988,21 @@
     "f4297a5ead2fead760161be3da480bc8fd79f2e470a87f3087974b94db45a421",
     "668461978d512ee26c4cddd6287fdf2555eb38bf429d11d27668981fd307fce2",
     "70cb2f901eab183989ba6151de97ab706c68151f55701f1332ed0b71f5b042fe",
-    "bb0a12f4f0fb79a5d9531944316d4a61a6349fec0cd7af7e64c5b5e8ad0ff94a"
+    "bb0a12f4f0fb79a5d9531944316d4a61a6349fec0cd7af7e64c5b5e8ad0ff94a",
+    "1d08335514b98f192fde2e88df55306db2451e2902b688dfed37c1b8acc80125",
+    "2d3420f4ebcc93f7b400d92e52cf43f31869df59f3f3e99d17b63e74b387f4c7",
+    "91b91a4e0bd8099b667af54c570c932a73964619ad391a83c80a178873731aa0",
+    "0e66f00d85b5cf2eee3b7b538dadce8826ec17c29da48e78ac2c7677f53991bc",
+    "42ef19b8a78007ea990c888b94dfeba3eed0ad39553e6af885dffc90a0d79a2c",
+    "9ecc4fdb3cb307571beaae99c91e76169dd183b72ab3756a3489eee92006cede",
+    "a7598c1311ceed95bd70fbd55cd3e6aeecf63f9bcf18550737d3909a60645b22",
+    "f2f9fc6fc7236272b75874f8719fbd94d1ecacc02d7d64b7e370efd83d0d4183",
+    "492ead84f9990c57edb423d6dcf10d6214b063dc949e68531ffc098579c84a14",
+    "26791f8848aa8bb136366a81c796a55b937e21c8b66a8cca8dbe80a698cfab2e",
+    "4d8d1ec62991d0beda2d6a74e237988653c42a7b1dace6af079248c0ab770c08",
+    "95c1d4b68e1bc765bd5c8dd754b329080b78e5a9932d2b2060349238ba0341ec"
   ],
   "title_hashes": [
-    "5d8516ba8c24dec0973a75c9a054d8d693968c62070bbb5940cf048de44e2581",
-    "ffe43db9007b95098d06acc9eea15e6d04412ea910aa3a95d4feae9e336a499f",
-    "3c86dcdee8667b0853f4bc3880b8cdbed7eeb6440920f9481577ebb6803f5fc8",
-    "a148ac94d0a8e8c17e23139faa6a52dea1124a5bd2ed284d99fad580a77d71a9",
-    "726a98abd244b386bafa6b50d38b17745e21006caa53e86eb582375fbff33768",
-    "140f368c7eaf8294777009a91d4a28eaf48ca726e3abaebb46937bd0b125983a",
-    "fcaabf8e353dd717395f232e98c8ebca6294b6b2b9a466533943e19557c8d7b6",
-    "bff4337e659d244c15174f18b4a9d0e8ab03a8c833ef9db7270ab522e7f1f07a",
-    "1311ff0b6c3bc804442477b8f2f57f0c6dc62ba0d3ecbb00c868f7b8dcf94e1c",
-    "d65f71e9c7bbabeedc22757ae2f36ce8f049fdf80a7ed9d230cbe98e2eda9e1a",
-    "6c0fdd1ddb9a9e7ec15c94494067429ad05a42d6b02da15392beff10bf65e132",
     "f6076aeab9631f353fd5d2f0bb6541cbea3ced5740f4991aa48bb3b877712404",
     "dcd06b6d38a7dc31954a30d3414afca5baf7d20dab364af4550ced94ee5de8d2",
     "74e8fb0cbe1d4c2e3827751d2841fac1e06444ae18d3ee3f07af3e99879d47ed",
@@ -8002,30 +7991,20 @@
     "157db5fbcb8b2eb1f37c388f1efb1c0c47f3f72b3c5680f8232e5563bb6554e5",
     "382bb3096d893c3c9616736ef2b7ee3993bbb1a423b2960c034725dc3d0ecbf8",
     "57e2f0175704e03d80ce3cf73eab9f3f51e36a8fcc236135c355dbeedae0b600",
-    "f97007c9e7aa86ac5b503082ea9a4e97ef8758eecd553b1ec15a84252564bc97"
+    "f97007c9e7aa86ac5b503082ea9a4e97ef8758eecd553b1ec15a84252564bc97",
+    "27f4f0e10bde41f2f7372429401906230026d7d20170e89252a274193154779c",
+    "6aee418ab7edd46a8a522ed6c29dcac75e26b3ece7bff0e4bd017df73f5c6b40",
+    "1a5d6b50235d16abe9ff8f26601b1bfc7a34ca95ba4c06429222de66a96fe60d",
+    "3afd7ba63ca2845ac6f8db389494b6ed86210ea1092ded72d1294cdbcbd009f8",
+    "8e33efbd1ac54d521cdd1030092f88e5f25a4854e09d6f998441d7d0f14f4697",
+    "cb669a57ca23f648a26c6615f4c8a2b5baed71a1dbd36c207cc2c895f01612bd",
+    "0faab613dea410ef876f0d7ed5e50d5aa6a33bff61324d7950e7a21c520eaa96",
+    "793d8e1ba8c3e322367a8975f53197488f653aa1f96b7be3c63855b8542eb189",
+    "a20ac1800d94b4c24e9ba763311b4574e775c34aba3092ddf54632b02ac5c207",
+    "002bf3194883520877b1a2189a75d7f8e5736c045541d2fabd0448022ffa1947",
+    "f5b1dcb456695ba591c2d427debff6b28717183d8ae136c15b79379902ab46ab"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Salesforce Projects Slowing Revenue Growth, Sinking Its Shares",
-      "title_ko": "Salesforce 프로젝트, 수익 성장 둔화, 주가 하락",
-      "url": "https://www.theinformation.com/briefings/salesforce-projects-slowing-revenue-growth-sinking-shares",
-      "ts": 1796249611
-    },
-    {
-      "source": "이데일리",
-      "title_en": "[단독]韓 거래소 지분규제에 EU도 당혹…“진짜 이유 밝혀져야”",
-      "title_ko": "[단독]韓 거래소 지분규제에 EU도 당혹…“진짜 이유 밝혀져야”",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01571126645674912&mediaCodeNo=257",
-      "ts": 1796249766
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Cahill Gordon & Reindel in merger discussions with DLA Piper: talks encounter obstacles",
-      "title_ko": "Cahill Gordon & Reindel, DLA Piper와의 합병 논의 중: 대화에 장애물이 있음",
-      "url": "https://www.financialjuice.com/News/9877077/Cahill-Gordon--Reindel-in-merger-discussions-with-DLA-Piper-talks-encounter-obstacles---WSJ.aspx?xy=rss",
-      "ts": 1796249768
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "特朗普媒体科技集团以比特币为抵押，从Coinbase、Blockchain.com借入4.5亿美元。",
@@ -15004,6 +14983,27 @@
       "title_ko": "AMD CTO인 Mark Papermaster는 DRAM 위기 속에서 반소비자 입장을 취하며 PC 구입으로 \"서버에 더 많은 메모리가 확보될 것\"이라고 전해",
       "url": "https://wccftech.com/amd-cto-mark-papermaster-fewer-pc-purchases-free-up-memory-server/",
       "ts": 1796295440
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Save $730 on a 4K-ready RTX 5070 Ti gaming PC right now, only $2,479 — CyberPowerPC rig ships with a 24-core Intel CPU, 32GB DDR5, and 2TB SSD",
+      "title_ko": "사이버파워PC, RTX 5070 Ti 탑재 게이밍 PC 730달러 할인된 2,479달러에 판매 중",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd730-on-a-4k-ready-rtx-5070-ti-gaming-pc-right-now-only-usd2-479-cyberpowerpc-rig-ships-with-a-24-core-intel-cpu-32gb-ddr5-and-2tb-ssd",
+      "ts": 1796295524
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "AM Markets Need to Know: Crypto rout deepens, Nvidia faces scrutiny, and more",
+      "title_ko": "AM 시장이 알아야 할 사항: 암호화폐 대패가 심화되고 Nvidia가 정밀 조사에 직면하는 등",
+      "url": "https://seekingalpha.com/news/4679035-am-markets-need-to-know-crypto-rout-deepens-nvidia-faces-scrutiny-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796295656
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Shrinking Population in Trump’s US Is a Warning to Europe",
+      "title_ko": "트럼프의 미국 인구 감소는 유럽에 대한 경고입니다",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/shrinking-population-in-trump-s-us-is-a-warning-to-europe",
+      "ts": 1796295664
     }
   ]
 }
