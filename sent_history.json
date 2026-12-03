@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796293252,
+  "updated_at": 1796293404,
   "id_hashes": [
-    "513c5042e5b487397af6f48cac65091cc6ec81ab849fe9d88ca1f6f10fd2457a",
-    "77a57185550605c2b3d5735e8dde5a73997eaffcc4d5fd15907095ca457287a9",
-    "17473bd0709c1c7fc994fc16c347f6f3e81b9de36d1a6a7ab79511a59fce236a",
-    "75b304fe7bd90b37241d07fe39810deac057d7d76eeba0d2eb78544c9bf4b53b",
-    "c4c2cc9efe01cccbc4823ba07bb77ad1b8d7b31a0f9c7259b982c12e36f01d6c",
-    "7be863fb3a55a303b8847e216c5f7690f40271fe5c4f3e120ffc15a4f06378a5",
-    "04ad6fd1345894d38295ccd1d96e2a741619570f258a69c351f4dd46e09fae55",
-    "a39b5da27a4a809c9c4721e8df2ab912f16cd3f9322365ebc7dc64ac8e3e2072",
-    "8e0d8435ff0346566778848c787e3e56b0201aceb284efa79be6e9d28fc2185e",
-    "2d201f562d37ef04cca1049d7a28cafe2c9a5277e47408a8972acd502a9693d5",
-    "8899358fdb5c7d2d57f14354e914726daf3918ac068ceb19bb7eae471bbd0c74",
-    "5ca5a6fb18935639f3879f957258630078724b14dbb70a323c40b2e51389e285",
-    "e914ad7253ae1a3b8d7df091911cd79f75660bbcbf9f4db63444af172ec2e9c6",
     "a8b58d7774e077b98cc9a873ffcbdc628a74bf0e43a1b9660dbd17761c9dd26f",
     "5908a626c424da89f92a4ed347bdfe3898037b8d68aac588bf8f6511339f7c50",
     "411981d90d731c75f40ea5abd32f1c59ec86e125cbfdac8d2909c1a0f32d78cb",
@@ -4000,22 +3987,22 @@
     "509931102ba25e58691c22042bffef98792a70f67f64d8dd7aafc5573a7eb021",
     "572d938a7ba158727d69fb6e3dac806f0729756466f376ffa7035981b34fbbfa",
     "2498aab8974d86e5f3df9c53fdf84f096662653fff3ce1a92a1c6573233ee521",
-    "e4faa6aa265988def65e04cea59ad64da4954ec8ede225b707395bd1b867fc5d"
+    "e4faa6aa265988def65e04cea59ad64da4954ec8ede225b707395bd1b867fc5d",
+    "90a08f27db54788b535f0936ace537e967d928351601752b189fa0447f0c9133",
+    "4eab03f9ede89702b36f9044d567cf1e67e3e01e0894206277b3784e37da6a00",
+    "333cf9b7478cdd1a932313238fddd987fd70c7ae88ec7719c25a1b8865d8e000",
+    "d032e5eeace17a1b8f209068cf30e588c781b991474ce01bdf65c6b37210fd0b",
+    "782bc4e3bd5a9cff0cf240b9618b7e37d8d2a8d21c930a2d5dab435401f57565",
+    "6dc28975d3d70c9515e3db5be903f92f397d43da708234a4a45631a7cbf9e04d",
+    "5254bff27ff3a8e1c084610b4d5079670cc71471b48820ca9bbaf79ec8f3a6aa",
+    "b893c4128bf6d04b6b30b9fc4e987ea8333ed45518a5c574219500446bb5a71e",
+    "1be77e6f490f668529d478d79ffc65bee748736126ed5495783ad6100ef1a5ec",
+    "ed70590d7b32ea52f3a93d2b599fbc35cf55bbb4d1bab9dc7084b2f8b45b86b3",
+    "183bb942b371daccd956755abddbf8701e8f373f44280b25cfcc9eb7c4523197",
+    "d48c3a937050b256d582ae880569e31cc4e4bdad6a82974052235edfce51cb40",
+    "58155bf511cb0f9675548f676d674d0f9c711677b771dd0fec21441bb4fc9752"
   ],
   "title_hashes": [
-    "93027d554cb9d774c66c905593d52d0620816005992e1dcd18bb620414e6136f",
-    "97865eefea67304ea9cf4f029774e5cf2c5ce4cd24c0b55ee0bacaa40e37d7e2",
-    "597feecd702718081100f04b54e0e8165fd31302fd3da31d40c0990e12494b22",
-    "ba080ab1955d10dae6d9fd9398a395d6ffb5db91565e054cd21675b76e31d17e",
-    "a1ab12dfd7d4be50d324c7003c7c840461bee2d5bdfd1b467fab7f63206dedfb",
-    "82b4a45fd360bf9a9c46029a37f739141d619457273c7c20db77e8438f0795db",
-    "0ccbcdceb8237bbc0d57a41193a338bfb276e2877bd42e1973b606f46e81c4c9",
-    "9a28ef9031f71b4117036d02c0ba8e3b23bacf2533f42cf3bd4c3f649ee58f25",
-    "67bf3e2af0f63f676f1f2f00fbdd6c854c241cec7a8ed33e6aebce08672481de",
-    "4d0c9f1cfaab2e82fe021340723ce3250dd587ad8350dd013d08d276c92b7837",
-    "0c12f8a9cf789e44d648bdbf7a84c07ac3bc4566443b545bd429409b2a7e6569",
-    "5b1cae88fb91de627968e34d4d0b731344c76676b0cfa23bbd6cdd97347b4a31",
-    "c2fb9de25e74428b797f323736669876c6566a807528ac2cbda7ac3f58896e5d",
     "3514986893c01c1214f2653109cd8edb8072324e2f1dd36da9c7022cb4b0fa92",
     "044bc39b7ab41e798d5b19fc09bb43caf5922b580be786ff4e8803733df51e50",
     "6bf1baf518417f9dd68c874c2d6cf8ead08c92a605ceefcddba5f942d53ab767",
@@ -8002,30 +7989,22 @@
     "a8449362f7bd59c5a0c95f40297d119a4e6571e6ece3e8943bb80595f61eb765",
     "07a387bef0f56e50f983a56f78023961633d8238b4a085279401d2c70c36c28c",
     "2342d85183f0b798f424aaa7e4555cf94d39bfa0a627aa73a9876c1cfa32e12a",
-    "04ea9f7b98a9352bcdd6681b3b567cb7a7307de5a73ba1c570e66581f234db06"
+    "04ea9f7b98a9352bcdd6681b3b567cb7a7307de5a73ba1c570e66581f234db06",
+    "a9c8efe7ba0e0bfca083728d281dc32178b36fd3ceaa9c097b0e5d84cb044bfe",
+    "a5484d8dab684d7d022b937b0408134578b5e5a2eb92326c932f27e1917a7360",
+    "0d6d9dfb712e40386e1eed545a78e225661cf3311cf51c396a8985b7ad05bb3b",
+    "7f03bd549f8ce355e5139f187baa501c91bef3b6d082bc212eafb3102f423a68",
+    "5e3404463b06c33c9fcc768187cbaf2b2de137cd85e218cfd06397d0a58099d3",
+    "96d8e95105b1b43b10d1841d2242e41aef1df6aa8d53494b6a6bb183e0b560d9",
+    "99d13f542b548e4cd21bbe8afc075e90667cc74913cf69cfbeb8a9e98285ef37",
+    "b2fec38ddea8808aac2df1a545ed6986d97142c0ced10f01f1a565d1052176da",
+    "97af5bea1ad4ff0ae10b4965c9e1d31b5fbad28280ba9f3a33c45e93c8189e67",
+    "d1e73eba84def590f1bea65b1d3ecc3834541156890a9fef11ee064ed3bf9c2b",
+    "e00f8a54fbebeced81e6fc6dd4346f953ed0f92d5038fc67b12b40460d83138d",
+    "ccaa058dba8e937fdec00df4a5a0602484eec1d0081e8ca9392063458b309635",
+    "723e26560d6834a4f66d596a86f0508428de871ed678506fd743868e70747841"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "포라프릭 글로벌, 방산 제휴 3건 공개..AL NASR 연내 인수 추진",
-      "title_ko": "포라프릭 글로벌, 방산 제휴 3건 공개..AL NASR 연내 인수 추진",
-      "url": "https://stock.mk.co.kr/news/view/1210316",
-      "ts": 1796247727
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump called US Senate Democrat Leader Schumer last night - Punchbowl",
-      "title_ko": "트럼프, 어젯밤 미 상원 민주당 원내대표 슈머에게 전화 - 펀치볼",
-      "url": "https://www.financialjuice.com/News/9877044/Trump-called-US-Senate-Democrat-Leader-Schumer-last-night---Punchbowl.aspx?xy=rss",
-      "ts": 1796247731
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Bit Digital receives Nasdaq minimum bid price deficiency notice",
-      "title_ko": "Bit Digital은 Nasdaq 최소 입찰가 부족 통지를 받았습니다",
-      "url": "https://seekingalpha.com/news/4678920-bit-digital-receives-nasdaq-minimum-bid-price-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796247786
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "美 상무, 엔비디아 스캔들 청문회 비공개 전환...외압 의혹",
@@ -15004,6 +14983,27 @@
       "title_ko": "머스크의 10년 인수합병 잔혹사, 스페이스X와 테슬라에 우려 섞인 전조 제공",
       "url": "https://www.barrons.com/articles/mergers-stock-spacex-tesla-musk-55fb7d86",
       "ts": 1796293101
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KREMLIN ON IDEA FOR POLAND TO INTERCEPT RUSSIAN MISSILES OVER UKRAINE: THIS WOULD BE CONFRONTATIONAL STEP, WOULD TRIGGER SYMMETRIC RESPONSE FROM RUSSIA",
+      "title_ko": "크렘린 \"폴란드의 우크라이나 상공 러시아 미사일 요격 시 대결적 조치이자 대칭적 대응 촉발\"",
+      "url": "https://t.me/marketfeed/1089679",
+      "ts": 1796293275
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KREMLIN SAYS RUSSIAN MILITARY IS CLOSELY WATCHING ALL CASES OF EUROPEAN COUNTRIES' AIRSPACE BEING USED BY UKRAINIAN DRONES HEADING TO RUSSIA",
+      "title_ko": "크렘린 \"러시아행 우크라이나 드론의 유럽 영공 통과 사례 면밀 주시\"",
+      "url": "https://t.me/marketfeed/1089680",
+      "ts": 1796293277
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Stock Market Today: Dow, S&P 500 Futures Decline as Scott Bessent Touts 'Unequivocal Success' in Iran's O",
+      "title_ko": "뉴욕증시 선물 하락, 다우·S&P 500 약세…스콧 베센트, 이란 관련 '명백한 성공' 언급",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus",
+      "ts": 1796293403
     }
   ]
 }
