@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796268290,
+  "updated_at": 1796268460,
   "id_hashes": [
-    "41c7824e21a38c71fefa568fc566c31b9f15e783580bfd8139f72ea2e12b5d63",
-    "3d651281b3fa9a70788cead1aea053092e61f9b6bb7e4e9925f66f6c3cc1d7ae",
-    "103977577533e3d313f0fe29c3bc168c592f7b6c0db74102e09bb7f72080e9dc",
-    "dc87101a538e4fdfe4647a749bd7597f505b4d6e4bae62543acf9e97a42decc9",
-    "e0658b2175875419f558e56bceb0c6f260164ac8d680c0055924542d88d32e24",
-    "6b4a5c8b08a2e5b81f5b50a0d312fb289a8f0a6e08fce102436aba380e71292f",
-    "df5f6fba3da158292cd6c5cef45272cddd0ae977a0c6070f37862276b2210b8d",
-    "7e0b855fdf567f5d22efdc43c90bd539a3bbe8d531451458b777b2f174f19a31",
-    "b532db9ced91ab3435e37cd9828cb5669c2fffb843a2d460dd56665071f65e30",
-    "6ad470fc5be23a4566f72694b6f3da0966e5894245dec60d8759e51cf2bb847e",
-    "a4aa32c41144a2fc92087182f6d102ec51e69546b3b4b7e0f7dbf1b6ef5e65dc",
-    "3f60096410f18b6dd5a48ceb5c6ab10037775df367d4de9b06b74d14ac3af1ff",
-    "66a74dd7d072812575b7b41a847c2626fef432fc11d398bc299fd1aa157723fd",
     "2c609c6b74c9d884e401ec311e6d96d0ac7f97ec7cdbba4d87ee117f39aa6d5f",
     "28a0098f2055de8c0618e54cb88bbb4f023f3c3155540ea5a635070eb5a23849",
     "ee08f210531e0dccc0ebace2c899e7c739c875283df48be1622f4bcdbffb1acd",
@@ -4000,21 +3987,22 @@
     "3cac0179d237296d68d3f36bb2bfe8004d93e18250b3977f71c2c92a1e2483ca",
     "ce9f40d6f7a8b678aaecb36ea2f99617ba247395d47c7569cc47b0726ab4cc25",
     "87b215ce6d1dbc91f5a4bc7e00a40d0eadf13139fa45440ed0f313b3bddbde21",
-    "55d54647cae9c9eda09bdb1be5065209f04cf7bbe9c2a7ee96b81793f22526de"
+    "55d54647cae9c9eda09bdb1be5065209f04cf7bbe9c2a7ee96b81793f22526de",
+    "2da9eb37f044f57a1f1df89dd7269f999e7f1a9b497e574616d74b487a49ea5d",
+    "b26f8135ddd71993bccb979523b776da4baf95b0dd4f0a2b3af398783a02199d",
+    "74b6df3b8d78322525c827bcca4b626061ad3962699b918ce2c8b785c481acd0",
+    "a2e942ce0de214008f54a043572019649433cf42707af65e0289b5c8d39c22e4",
+    "b231204bbe20e20ba670492b0b2634634bc50b7455acd0aa431ad85a356d9e8a",
+    "040737aa9809244f6548a5a8581f0571faed650af91dbe2d97e7dbea5ccdf7cd",
+    "6b319eae5c8e3d0315021a9eb22b4b9eb39364d43cac5baed4220a169311ef65",
+    "5b7c2c8a4c9dbd1916909b3cd9bbc12117cf035f5e7d85f4d9c80e14a08de6c8",
+    "efe2fd8f1a2da84f2e407660940ba73e963e016d7c00e184523f4a1e0f09bf98",
+    "4fe56f0a68dec1f3af222c3312a6f4465860365979bf5e826c16d1d56dfc9624",
+    "c8c6b99780aef6fc8838be7d2709dc58ae7bb5e2b83403307055e58f9cad211b",
+    "45d64820e941dc35987ef466ad8de61109f9ca38139469fd6acc2d26da9dff3b",
+    "2e42ab6203f1a1eccb7558c70de109a3dea28522fe11665dbcd127a531cb8651"
   ],
   "title_hashes": [
-    "16204be9792e03fd15ca8662980241500e60e6e2e8c85a98425b8a93d4f5b2af",
-    "c07e826e8c7ffcbc7f94699f93add73bb8430274cc1a57d998a07721e66ec4bc",
-    "454017ebda02fa2b9432c723425b981ac318b9c1dd9606c79a261fea2f786270",
-    "97564eea6ab89d80c12f2dc11b46c878f8764283e55d129f1460af6c8573022d",
-    "f5ccc5f05e0ec55a980b09e3e34a27f44a5edd4c48a6f7fea159bbf9082b5359",
-    "2269cd2738157aad215f82cb9390caba16c98acac8b3973410a43a1597910b01",
-    "a483de3234f90515ac02dbeb527490c31ac72c0c8416b0d2b612883d46fa2a93",
-    "907dc2451866a42c37f264c8b98cc2f9deb33e15412e4d19fa8e8f581ad2b6bc",
-    "c54442f2a8a16580382795d73e200ccd56424ec9b10d936d604c95bd9e86aa6a",
-    "1cb1aa1453a1865d535d45210dbc7ac1eefaa86973ba795e7ebe88f544f220ef",
-    "7b13177c86ff88677b282bce3e51462eacda05c332aa6a71dadada8012e949c5",
-    "4d8463fa13b53812cb3e98db474f4258fa19e1be4a6621214c34c45378d675c8",
     "3502c6086ca4d7cf454db586711381d9169d5c344fed28bfa11642a6de3f74b9",
     "6561dbce53100f6fa75c766662e64cdbb27a45fee753d88e44a4609a7de93710",
     "22a8a59fbc18bf357f1ad05eefbadae55583c78b9187c55d68d07026c0c49522",
@@ -8002,37 +7990,21 @@
     "b19cccf526aea49b2ad6ba6ade9a514ebbd8b087b3cb22cef25a092f4ea07dfe",
     "3d96fd1ca35ce2f4dfaf05fe4c158d1eeb0f3e28b70ecfe145297b58c28c8ac5",
     "847317ed59b4d22b7f6b0fe94b15599d34bd13d2b5b44dcaf1c4f79631bd8030",
-    "e8d1acfcd99e1c01ff4052a8835d94f3f6292d255998b897a457ae85e4016754"
+    "e8d1acfcd99e1c01ff4052a8835d94f3f6292d255998b897a457ae85e4016754",
+    "9c4dc096d560b044827e7e7525dd3f3c95a8b737f96b4a57de4d885e37f0fcf1",
+    "ba6ec931da2731626adf219d97355a751c0247a89ebd56b8655ecf3097cdcf38",
+    "f089aa104ab3c6c2a53fa6c94cd2ce3076638340be02280b1c57083ecb81408c",
+    "68ca53d1092ce6b96f854aa69f6c30c52f71d7e50c736ad826548fa884e51629",
+    "5d7cb059558dc355800103bbe5305096987ea28e394ff0c6cc2b636706fe505f",
+    "b8a77474f4f4ecfaf0f7e28b68402cc7b7af2478bc947156ef11018b0580b136",
+    "733cca81638a07549126bd601904abb38a96e09141f9cba8c85cceec961f6153",
+    "562d5f097572c462743de5a8d6cb0a035cc37148507b2abfe7bb90b32ba04e71",
+    "f344f0a22a1275ef42e422c3326605df3b86822c10a769aa00bcda6a9eb3209c",
+    "29282b358b4cd6fa03ede7f6177e40503b8b850b89de748f790ff157a93a9a4f",
+    "f56aa2a82601d1e8df7f84de2fe5e1f31a23725efcf827ff590ccb235bf88f39",
+    "716a0f04c24f8efe69fc5a6a75f256bc8efd3c07b18ba1feb36692826cab2772"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Rep. Meeks: New congress to hold more NVIDIA hearings in 2027.",
-      "title_ko": "Meeks 의원: 2027년에 더 많은 NVIDIA 청문회를 개최할 새로운 의회",
-      "url": "https://www.financialjuice.com/News/9876478/Rep-Meeks-New-congress-to-hold-more-NVIDIA-hearings-in-2027.aspx?xy=rss",
-      "ts": 1796221658
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Lands' End Q3 2027 Earnings Preview",
-      "title_ko": "Lands' End 2027년 3분기 수익 미리보기",
-      "url": "https://seekingalpha.com/news/4678698-lands-end-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796221722
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 BERNIE SANDERS TO DECLARE AI \"NATIONAL EMERGENCY\" ON THE SENATE FLOOR TODAY, CALLING FOR AN IMMEDIATE PAUSE ON ADVANCED AI DEVELOPMENT AND A PERMANENT BAN ON SUPERINTELLIGENCE.",
-      "title_ko": "방금 들어왔습니다: 🇺🇸 BERNIE 샌더스는 오늘 상원에서 AI \"국가 비상사태\"를 선포하고 고급 AI 개발을 즉각 중단하고 초지능에 대한 영구 금지를 요구",
-      "url": "https://t.me/marketfeed/1089045",
-      "ts": 1796221724
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "A Texas Rare Earth Developer Taps a 30-Year Wall Street Veteran as Advisor",
-      "title_ko": "텍사스 희토류 개발자, 30년 경력의 월스트리트 베테랑을 고문으로 활용",
-      "url": "https://www.streetinsider.com/Globe+Newswire/A+Texas+Rare+Earth+Developer+Taps+a+30-Year+Wall+Street+Veteran+as+Advisor/27425841.html",
-      "ts": 1796221789
-    },
     {
       "source": "FinancialJuice",
       "title_en": "GM CFO on Cruise: It was going to be really difficult for us to build a Robotaxi fleet against the Tesla's and the Waymos of the world. $TSLA $GM",
@@ -15004,6 +14976,34 @@
       "title_ko": "Anthropic 및 기타 단체의 공동 성명: 조직이 NIST 포스트 양자 암호화 표준의 알고리즘을 채택하도록 촉구하는 미국 정부 지침을 지지합니다",
       "url": "https://www.financialjuice.com/News/9877443/Joint-statement-from-Anthropic-and-others-back-US-government-guidance-urging-organizations-to-adopt-algorithms-in-NIST-post-quantum-cryptography-standards.aspx?xy=rss",
       "ts": 1796268289
+    },
+    {
+      "source": "FT",
+      "title_en": "BLACKROCK TO INTRODUCE 'SUPERFUND' IN BID TO WIN OVER BRITISH PENSION SCHEMES",
+      "title_ko": "BLACKROCK, 영국 연금 제도에서 승리하기 위해 '슈퍼펀드' 도입",
+      "url": "https://t.me/marketfeed/1089484",
+      "ts": 1796268329
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ANTHROPIC-LED GROUP ENDORSES NIST POST-QUANTUM CRYPTOGRAPHY STANDARDS AND CALLS FOR WIDER ADOPTION",
+      "title_ko": "ANHROPIC-LED GROUP은 NIST 포스트퀀텀 암호화 표준을 지지하고 더 폭넓은 채택을 요구합니다",
+      "url": "https://t.me/marketfeed/1089487",
+      "ts": 1796268391
+    },
+    {
+      "source": "한국경제",
+      "title_en": "[단독] 네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
+      "title_ko": "[단독] 네이버, AI 에이전트 '피클' 로그인 서비스 연동 제한",
+      "url": "https://www.hankyung.com/article/202612036904i",
+      "ts": 1796268456
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "$3.1 Billion chip loan backed by Nvidia faces challenges in lender marketing",
+      "title_ko": "Nvidia가 지원하는 31억 달러 규모의 칩 대출은 대출 기관 마케팅에 어려움을 겪고 있어",
+      "url": "https://www.financialjuice.com/News/9877444/31-Billion-chip-loan-backed-by-Nvidia-faces-challenges-in-lender-marketing.aspx?xy=rss",
+      "ts": 1796268459
     }
   ]
 }
