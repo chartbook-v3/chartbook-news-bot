@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796414953,
+  "updated_at": 1796415140,
   "id_hashes": [
-    "db499a62f3e48b40de1cd1fb9da11d3f515a373f3a849ee71d404cece0d87f1c",
-    "fb66615de9888d168215bbf6cb6bb902aa054ae870218c3e0fd1fdcf33dd75c4",
-    "a5d48d967bb3573c55128c5fc57d3070e2ffd00980a9b3ce0f5886aa0f0e45ff",
     "b622a59b532a3c3e08bc8b9bd42fcf80f2f1c8c6845a4e9809969129ddb935fb",
     "49c471855ee00ffab038c5054476c85dbcf8a5915e55bac17e1d2784b94178dc",
     "55687f14b74616bc64699d03571e66f6ced85c83a2b3d4cc126cff91672c60c3",
@@ -4000,11 +3997,12 @@
     "b1fe3d757d6e0f377271f658b2a9ba91c8c0cfb704b2cc139aa94ef4678d3f07",
     "5e48cab42f35c65f428583f77d1059c913279105c84d24c7553a3563a38d77b0",
     "4b2e980c5b2e59535a0ec147570a10025a33edf9487adde67b4fb7be424510e3",
-    "75656601d3a10a2e345a520371f3b576c28c353b014101d4de940acbd7369448"
+    "75656601d3a10a2e345a520371f3b576c28c353b014101d4de940acbd7369448",
+    "2734a3e5817c3d692f0e70ce60f8d172a10b6342de433e7fab7ed1e41de2b7d2",
+    "888c4a83625a63dbb6f0d485041b52da5d3095ca3e4a78940d667a78964ba51f",
+    "d10541a1ae87345e6e8ed21be780b0cd618f02fc825f1d7e490c052b6a12eef6"
   ],
   "title_hashes": [
-    "9452f961e532d031d18c3ff191f8ae9bc43051379ffda60ca96fcdee8a4b24fd",
-    "ad77e20c9f92284bdfddf0bd0507c413373225f53a16df6af5b81b15a797ea1e",
     "40bd31dd3f5fa3666ebfefc9aea67a75acf88935c6bb9cbf2f3e52f089dbd1c2",
     "42b5482925ea2c94f4c4150b43fa7c01c0367663a766f8c67891ab3f04776f0c",
     "83623eefcc8e665d1944d53bdfd26ac37540f3994648554947e20b871a2b1924",
@@ -8002,16 +8000,11 @@
     "b62810ca20f4dd6e2170bd7234926929f802e4f7c4ea34dd1b932d2d7eac3de2",
     "507359e8aeb56e2e196f715b29993d335169602c68086added96b24e4ad5d1ef",
     "25b8d93755d38faa3c19a245ef3be558f1cb6963aec55f9a973efc3cebdf1875",
-    "39774caeeb36e5c9609c15471e5d654ccbfb5a4ede994b8a5e74e3416100bfc7"
+    "39774caeeb36e5c9609c15471e5d654ccbfb5a4ede994b8a5e74e3416100bfc7",
+    "513d8554ee7d4e26c20a801c25125343ba089b3310b1bb7e3d67debe31389ff9",
+    "e41b403db4bbdc50343189509789d5f9bd941d37861e9f89fd7ade7229175c28"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇯🇵 SECOND-LARGEST BITCOIN TREASURY FIRM METAPLANET REVISES ITS STRATEGY TO ALLOW SELLING 15% OF ITS $BTC HOLDINGS.",
-      "title_ko": "신규: 🇯🇵 두 번째로 큰 비트코인 ​​재무 회사인 메타플래닛은 보유 $BTC 보유량의 15%를 판매할 수 있도록 전략을 수정",
-      "url": "https://t.me/marketfeed/1090300",
-      "ts": 1796355277
-    },
     {
       "source": "Benzinga",
       "title_en": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P",
@@ -15004,6 +14997,13 @@
       "title_ko": "AI 주식은 OpenAI 성장 불안으로 하락합니다. 또한 Salesforce의 최신 소식",
       "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
       "ts": 1796414803
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: Have to be careful super intelligence not 'too' super",
+      "title_ko": "트럼프 \"너무 슈퍼하지 말고 슈퍼지능 조심해야\"",
+      "url": "https://www.financialjuice.com/News/9880746/Trump-Have-to-be-careful-super-intelligence-not-too-super.aspx?xy=rss",
+      "ts": 1796415139
     }
   ]
 }
