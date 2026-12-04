@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796375380,
+  "updated_at": 1796375540,
   "id_hashes": [
-    "6308e02f7a973d6fe8eb9a3d7c612c01f9df46d82d56b930f443aaab490e95d2",
-    "230b6565d37c97fcefb2107934015685bdc61f91cb4f31aa026efa476746d385",
-    "b3b53c5c3fa6918571205676e7dde2710fdf8112628fada3212810e3ded3bdef",
-    "a94a7d48d93518d7174c0973a304e27d8fc7dd72e2faad57f90540ea22d1ccc0",
-    "03a2a4d04dec99e7476872bb7f86400d02c3c9c4fe0ea06133fea343e6eca250",
-    "cf489df7d89b654d0e4ccf8d763393ac9903451d8e6456031f634e4bb7c6c2e4",
-    "dd92ef6e0d3c1c43472f0c11e3a9cff9ed05f021ce6ba2943a6bd6bcb1517263",
-    "77e538678ecf78b19dce3aa9988cd2731eef8d1668e732a5f6c42d0bc017a840",
-    "8f268ddb96c819cc82ac6e685630dfd0ad99988c0f1b1c484f30169f338d1969",
-    "6d29493dfef22304a2acb5ce080046654e374c07da6f52762d416d3cfdcdf8b4",
-    "c118fadcb1363055253bc03f8aa5001e52bb94589f9b637457d9aa940b14cd75",
-    "04d8c0a5ec38d3f2c3050701ec626d83ff6c0b017c7ab62dc5531442ec5d8940",
-    "70a83726ce96d34dade51624a5959755e4860c65bb6263ddcb25672185043ddf",
     "0311e090247423502e6dbb8100d9c9c476d9dde23a7afc99b0f4fed3e2895466",
     "66a6fbc77fc486e06d80051035c4cf06c506b5c4f53a7c8e0a3b144e1a6651af",
     "cb87a1ea0fb583d3adc4d691b075dd5807fa2570a77d1fbb0ba82b58de87eb36",
@@ -4000,22 +3987,22 @@
     "5ca329294d51078daa3b0b37f0f65c5714e18a7c4777197faf0ea4ac23915d6d",
     "a1bf89f3d58cc66e79680cf96526b3868d87b6fb93370c237fc77e4f8c08c987",
     "ac42dfbbcf3d7f0f7fe326b9d9f72fad0eceb3c9ee6d78211c7c7685547bde0d",
-    "62346172d6093525b89a6a7399652a089e47008de67dcf1cc141409ee96cb8fe"
+    "62346172d6093525b89a6a7399652a089e47008de67dcf1cc141409ee96cb8fe",
+    "8b76c84cbb09133e4bfe13a9a8af076cc353a0ea92887b770b18047c9089b40b",
+    "d8648170cfb311cfa07f3bd4865e31cb827a4494177f45dc6928a82024ed0e48",
+    "824a646b8e6e6a3fd2f455f0ffcb533a558a897d9ad2440789d2e60b6723891b",
+    "6d25c780c2dd5256d0a5c808c9b60adbd4f3e6be91a564ba94e5377d30b5dd43",
+    "21e0baa5750ab15a674e905d947c9eb49f319e0dc07b0513e2d950d65ecd1d16",
+    "bb31616b0404a7bbb03bfd089fe9ae526aba51da02f7962fc9140d5623ed037a",
+    "f5d18f8e64513b7adf52b0a2a736ae6315adb154a87638349b8dcfc3d88fa3be",
+    "407eb554339ac81f89795eed4d528c2b95412fa0c06bc726cb1ab8c5c11fca26",
+    "db19086a2295dd6b1ca768178db10558427164c8bc08d014aef3cdf1edd9ce21",
+    "dc43e74e4de44f284dd0c71a9cd0656e48fdc8ba8b87c1232261862a55965591",
+    "e6138e188272436de54aae97531e255d0a2bb38c576d2bb003b7a85a042b3e6b",
+    "e2271d56fbd43beb27cb8f6133ac4ecdcac635c77ff895e2ae8b47aeef157c23",
+    "f6bef7bcbdeaf13199647bcf2e2ef2d25ac8fa0429f75da63baaf83c961a5abb"
   ],
   "title_hashes": [
-    "46bdece50b156b861910cda2ee2c63f422fa28bccb8d21ec20bf500087ecafd4",
-    "88e9e20f098838147c027c94e9170e20328977001f9a4ab876eb4d17f0893c8b",
-    "5c53a4aa8b85f656e671f704e34f715baa67b0ef49d3109890d9cf97c59c33e5",
-    "4fe4f4f64d0ffdbb67e283aee65331eb7099ea2d2b56106684305bff7b05deb3",
-    "b99cdb41b16159daa0b3ecccff9448ccdb13ab9fe63195bb42b4ef6b1a4385a9",
-    "f4263d9675b43c532cdad8bdabbdb92a2a683dba993b5e6064829e197a025515",
-    "840186939935b4af6563cbb82a04936bef4dca6b237f0e4beb4820e322f5bcb4",
-    "94ee817e012aef4bf2f597dcf081523505583d924418cf8844a2bb98ddc2d03f",
-    "150facb9db7b38594a47fb597b92f5a93bc35f4a272ca115b2a6dabd9eebc039",
-    "7fa75ae3c571cfbac8fd6a731c221e0086923e4724705d7643475b6070e8d567",
-    "f4b6ae47b01bda1f80159e4f787d7cab7b559715ef3f3b63d01d72e56c7f97d5",
-    "0b1dc2046165d8d953b591dac1a7eb5a1bdea7a435bc9ce25eb31f84b5de4a19",
-    "508010a882d2c3054d274396e8c18a98a9ba5219200f17401f4fa5d762f6fd72",
     "be3f9f69c65e0278a47a124a7f0eb1879b798d769f4a9e2a63cd20478e97033b",
     "6ac01f1984c4ff723e6a9064239cf54027bc9dd98fe6fbcdd1a17fb6329a47b6",
     "6b44226961d4df1e87664006860d2201a44410f2f235e61aabb19441b206b34c",
@@ -8002,23 +7989,22 @@
     "c0fdf16d007204544d9a1d915d5679e6b183bcf3ad7b51d0e8d625d76f7991a6",
     "4dd23fa37c89bee97ada50c4cfad70d23ef3cb46803a12f8787b6fbaa0fcf3b9",
     "6f844952399d2ebbd4666d62cb2be878eb4a11dd7eba6965005a172bf365aff9",
-    "b502f9c206871b1e6bce66496dc41929e50a6e6da559e38688844f4fa6cb399e"
+    "b502f9c206871b1e6bce66496dc41929e50a6e6da559e38688844f4fa6cb399e",
+    "fb04ce7e5339807f10d63624be2b8989b13904e2f1b1956523191c747883179d",
+    "d37bf7ea1c1886691c49c07705c8052296a3c264a24415236573ba2c3fbfc0b9",
+    "b6d2ffb540f0f98787867cf278171dd76c32cd70a91222dc998d4356c6068c3e",
+    "db492da85a88875addbbdd496322a13bcf69e7a5566dbea823bcafee9b5c9ea8",
+    "7863939e841cf8b54f2681fa72bcab543222892ccd3ef450a7e9ffe579e9ce51",
+    "0774a4e3a78e76fe37aca566ea83e1a5406bed13020c5bec5b3c856f1820d98e",
+    "7590b3564f609a008a036dd0942e25346d1dce7e7ff9ed8a9cb4afc43881c273",
+    "67e330b9b3cc2262dbcb6b4eb20f2ef1883a3eac9f68f37fe13c3662e5409bd8",
+    "39d3073d487937e420200d270a6b57787b768bdfbdadcf369408b8f7af28666b",
+    "82ba618f2ef4fe43939cb2838383192647caea15a2680454b051cbcca61739d4",
+    "81db828bc08bc94b77f071d53da04ba88550d57baa24c14925e8e2a45e42b945",
+    "465e3fe03f431daddbc680a8fd9caaa349b699c5aff8c087b03c80dc2d52e6cd",
+    "ca952d44d9e38e5244d0b42f0bb7f75b329fa079922afb22914eba7c1a23c0f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nvidia’s China Smuggling Scandal Deepens: Huang Concedes, Lutnick in the Hot Seat",
-      "title_ko": "Nvidia의 중국 밀수 스캔들이 심화됨: Huang이 양보하고 Lutnick이 뜨거운 자리에 있음",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63847562/nvidias-china-smuggling-scandal-deepens-huang-concedes-lutnick-in-the-hot-seat",
-      "ts": 1796322224
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "러시아, 이란에 대륙간탄도미사일 엔진 지원…미국 본토 사정권 위협",
-      "title_ko": "러시아, 이란에 대륙간탄도미사일 엔진 지원…미국 본토 사정권 위협",
-      "url": "https://www.g-enews.com/article/Global-Biz/2026/12/2026120403204795720990b2dc5_1",
-      "ts": 1796322384
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Democratic Senators call for NVIDIA’s internal investigation. $NVDA",
@@ -15004,6 +14990,20 @@
       "title_ko": "기업은행, KDB생명 인수 검토…산은 여덟 번째 매각 도전",
       "url": "https://www.news1.kr/finance/insurance-card/6376855",
       "ts": 1796375379
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "메타, 40만원대 휴대용 AI 기기 ‘뮤즈 참’ 출시",
+      "title_ko": "메타, 40만원대 휴대용 AI 기기 ‘뮤즈 참’ 출시",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/04/6O5ZATUV25BKZOYARPWAKDNYTE/",
+      "ts": 1796375465
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "NVIDIA DOWN 4.2%, BROADCOM DOWN 3.8%, ADVANCED MICRO DEVICES DOWN 5.6%, MICRON TECHNOLOGY DOWN 4.5%",
+      "title_ko": "엔비디아 4.2%·브로드컴 3.8%·AMD 5.6%·마이크론 4.5% 하락",
+      "url": "https://t.me/marketfeed/1090513",
+      "ts": 1796375539
     }
   ]
 }
