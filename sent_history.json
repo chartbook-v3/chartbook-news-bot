@@ -1,29 +1,6 @@
 {
-  "updated_at": 1796391597,
+  "updated_at": 1796391756,
   "id_hashes": [
-    "2799a1884c9c2281fc04d7a6a2fd049472a581d957accdd19b2965bcb6d9d14d",
-    "f85bf90c18879dc40502dff1fde4bb4cb8dde6fe08bb7352c712336a1828a104",
-    "c322b1f619fe24f3af068d1e146fd5f3c1a2cd94685124225afbf3560b7d0d78",
-    "f3761e8191b264fa0d10445df8333f5ec371a7ce5e9ed13fd479e7bdd6868e78",
-    "dd93f61d3d975f1d60ea053decdd15849c018add63075bb5c197941b88d9f583",
-    "9f90bb1b3351fe99bbf023df1736b4a5248c6852c348a8c5764e94bda798f87f",
-    "1424ae8aecdd9f209b6d5c2df5af550724ec60e282d66fb085ffcc9585be0651",
-    "67276cb5b4cb0ba73ace619871a29caa0a005ba47b279077eb8020e6ec7d462e",
-    "6fe71ad2fc96618365d9b330537c324938a5820f2c2a73beef093b41044d7643",
-    "7699ea8873f91e863b58ac29930931efd8cf6f37d98b57586f81b552650042f2",
-    "4a249a35456df52b71ac538f08d01a9ccd6922fbc798ff28dd855cbd3ddaad23",
-    "11293d0d19507c2bc03fdf21e098f5f34dfb05c68e71d0bbde66890e51678c1c",
-    "577ddc1976f1e0d25d90a8ea3ce688f4cce298b856bc7dee128c5ac3f2c0550c",
-    "e8bed265210a31eafd95d1235ca2093dc7518bd327869fedd7a1ce1a5b07e806",
-    "a54fb245adf821e5b132df57f9703df2d99c5a01558a369b960428df09efb460",
-    "cbbc668ee7dac7acfdb63c68a3a315633459e15c3722a7ee2df475373188dece",
-    "3e9f30248827328c4146533c6e05be96f33ae52f1ff409f32afd44a8dc62afed",
-    "a57f287557b9de7607161f87ebcb238fc6ccf78aeac624cdc4678b7d6794d10c",
-    "a33c6b35c3a55ab57643f0d213d1bda39cd85166def2feb34caf664659992d38",
-    "b15a7243f96cf8befd56b32df0e5c7b959a12ded868a79f75b1b7ab265441670",
-    "5ec9655089a5f735145c5002e6abc0a0ebe1c396e163bd1f367ae17d93e3d7b5",
-    "6aed8d3db669468a8a100507d47dfc903e78b5f92e891ea7faab98b334bc3842",
-    "62b4d8a071e3266abd89d39f9bbe5774978ee9f46b9df8fa420e22a90c7b0904",
     "d068e5a8690c436f033b59854546295025b5ac3840b263f2633b149eb38dcfc4",
     "0c71be0aaf196989507138a683f3295a0f015380cd84b8247301669ed2bcda93",
     "5c54dcc9a039d870b0d5cf2aea4f5c57e8a5abd8eafc0b00becdedc68f4f43cf",
@@ -4000,30 +3977,32 @@
     "3dc4c94844913176e796a48a4fab12a31611c04011956e5900960c545d9545ce",
     "ba085634411968f7edb29afff57088b0a31d566d94b377e52c3ccdb10f340db4",
     "a7503edd74055ea33d5efc17072d804790592b5846fb0a4128747109bad44c5e",
-    "02e0e524acf70ef2f6df529ff8400ca88da29ab4b2e759a567deb9551bc8ca9c"
+    "02e0e524acf70ef2f6df529ff8400ca88da29ab4b2e759a567deb9551bc8ca9c",
+    "62d195c2c8e7b143cc355fe8e4c34052cbddfec253a5cb9a3ae1715f5b1cc8d9",
+    "1b6d49e5aa7f0e78b4f81e32136032b75a9945113eaa85a46912b821a09a2ecf",
+    "a4d61a446f0ded0f1944c4c695cf6986a95ca2920a51d2e64b8fe31a78e52ced",
+    "8898491967e248eedeeb9a7317e638f5a860bda2e8afe0ee5ac7f342539f5c3e",
+    "bd08abc09a8b0a7fb93d43d41bf24b940841b910d8c4b78e30fea210d75ab7f8",
+    "a27055bb2581ad4cb72b2e4900d32cbd1aaefb6bc22843c8361eb254ce36ea34",
+    "9dbfda50fb872d3119614befc70a52510d42daba1c725409fbb6437495a765d0",
+    "759df4bb073504dde7bf00c8931f613d63b201da460c968664bc3b261f945d0a",
+    "83bf9c16f227e07293ca9aef2a0ef0dc0695be73bf1cadc363e01305737cdf1f",
+    "f31e97013755cf91d09e1d59d228034ffd9ef3ec34425b76801278f47f65baa0",
+    "138402a1c6ba664fd8265b7e5245e811f6a1953d98768d1cec06d72d3789596c",
+    "e660185526a4fc270744a07178923329b0c04b439d6d9ffca2352b2e3bde846e",
+    "a3baa152b8260076e37f170d17b79e456ba72ab3f5e04033448994e86194d354",
+    "4f22111bded381c3eaaebde73ef79838147a358f1171b884fa5cb272e64b969f",
+    "7676d28a88e87f3f72a5fa3353c09016ab282bc37b3b1aa8f1c1f02872ed9938",
+    "0453996558aad06661383794eb08e23481388807b5d659318f41c7326ba00d12",
+    "87d8229b6df8461dd510d0aedfc53fc72916a63978b2c11ecd5d68fd5790fc8b",
+    "c7bf3c7f81bc371c6f4ed28fd6cb23bcdbe91dd6d3cd30bcacde00409acb955a",
+    "22c8595e3837d664638e1e0dfa12bf152212f53cb87198f121d5e1d9feb9ed52",
+    "17f55f7bb98d942df08952d1e40dfa4d61ec56bc22cf0cd16a35d3ab4a36c17b",
+    "845abdfb66ae4b95589918bf936f7b4e0b4005c7e76eeb312a090cdb84ff5001",
+    "d278d6a76e48cd91d7912104be2729bc267c8094fb28e46b3e48bd25e514a1cc",
+    "63b71341de341de6647c9395bc4fad1f103f9a47861b5f09501af555a1ad19cc"
   ],
   "title_hashes": [
-    "0bc8a3c056d8c6526dadf5744ec4836d10d9244940fa63eebe9ec3a0c1c6351b",
-    "35e09a9fe33a41fe5abbdf9d10c367551e5d0c2517319bda99396a4c2a01830e",
-    "1c9b8cf86ee0af423d8b5e17b0280a90805c852197f241b4879ae742f9651c2a",
-    "e0245fb6b7a69444386ae6f64c023610d6e88cb9012a1683fa0d15147b80b77a",
-    "5291cbb07e2f1ae04a3222cec3464eec5b80077235c5fd382e19ae604e9cde10",
-    "b931b351bdd441b9df8af41b16150c7e57fcbfb00faae96a9b1dbfe8ff0daedc",
-    "f16deae997d1ee153d408d61781cca97f1fd33a25a3558d5a24b91b8464da9a1",
-    "5deee88b4055da4913046a9fd6b539bbcf82f6047102e3c7e7d3dc0ca64c81a9",
-    "af8f6a8027fc2c424943634a635b147a70241db5547a02bebd8c7b6022aa900d",
-    "516d1dbc7514818b1b188459021c25b522c24edaf162fc16a3ed5eee8ed16c7b",
-    "1ea9c18c352f9332adc7e687936b26b0996430ec84f0d75ac4ef178c5aa2e22b",
-    "d59f8e94f374fa7a776c4e42895c566c597973723921798cffef10299e9ce84f",
-    "111c98c6d7a3e359f7039b410c1f4b45acfd24c8dd16dd49d5902a86b7599380",
-    "fea811ef41df89714911aa8931d067770602f92c8ba449b2d90cac0ae91c0e1d",
-    "3c517fc0f918151a06d6afc211575f1f3a4a2efa6297f009628cb164bea7eef3",
-    "d6e94c9daa92e2a9dfe57848ccae37d115c221e7d8756741bfcc1cb926bbc258",
-    "f6f65f1c5471fb9f8c39a615fafc58dddf435300f390a2e810f151184d6c9882",
-    "55a4a54e6d64511cf9b39780552665a71d8d74d64162e6f29d5304061adadf79",
-    "cf453801c9778f92f804c8182869e45a61f41308bc3d5373f59394b5adeac8be",
-    "a3af61b2f0fd030d5a1503f62ce8ac3c930aa026fe18ffebcb1afca16a530c96",
-    "b4708ac5891c74fe5e7c4bf180a49c724264c00977eeb2271ed568a2c24c4603",
     "e72865c457b1d5f6c744a4b020c3641305d2a1e6eed6216afcbd1eb705356b19",
     "0567c71ae0c7755a442d37f07c7ede973060e003c228e919bbfaf0f8b850973d",
     "6fc6ed7dfa1971f8536d0eb89b91c96272131c12ff6916a2f470f8cd527fcdda",
@@ -8002,58 +7981,30 @@
     "dd078f8ac80a795d530ca351f95e5c1eb6fa5ad56668783f18941400d5bada64",
     "3f201737c6d8cb64234028acc5b76dbd6e985b1fdfbc6085a7e59c1ee1184051",
     "ffe5954641707607e7f905711d7e669ccaad600a0e4b8e58592d31c10bcb892b",
-    "c0b9e961ff00f89b2948f2843ff1f8cb13bb6bb89cdc7652a2a7ec120f3b3afa"
+    "c0b9e961ff00f89b2948f2843ff1f8cb13bb6bb89cdc7652a2a7ec120f3b3afa",
+    "7e9b2ac67715ad1c8c6a19d98407e433c3530b67e6ffc84e5d6589de3822ee2c",
+    "191b8b6a20cb3839d43294347e09159607b7af8e58603e2719dd9b624b2f3b5b",
+    "474f9ec0dbd41540a13377af28f94b327947891ca6ea5e788c255a326dd6bc80",
+    "fdd6defc13e60f1dd7a4eaba1f9aa34c95f4ff106b5a452696d1e4c08ad39c86",
+    "4ab8c13cd35591ee5779edb12c7c9587f510ad6d7fc22d1285550d76627653d2",
+    "05577b6ef3fb2086b11548d7c1a973799b2d5c246239613ea0ea064259fbf81c",
+    "866b656fafc6858f6cac48cc79d5d029f94d3a5f98ce3ede64e99a810f7499c0",
+    "a252ac6cd52cac5e4142462859f13a6b5279c8ed8cf65cca29791315777d2548",
+    "8a5d42b80856d4a089a82a00bb48afd1557b684fa73032f92e06954321c262ea",
+    "056d0172341e564f3cb71764acb54daac201774dc9ed024b8abfa7c2ecc37361",
+    "e646b74a9f789006d7e98d796a860ac74f8616db956881071032faa389e3fd40",
+    "6ccb7c705b6e5b6d9edc359e8385a9d179965401e581cd8c83ed5e7cbf84ee6b",
+    "9ffe4e353e192841644d172ba115b9371425568d22c2675a8905bcf25826bc17",
+    "a2d16abbfc1d0d754a67ee10042594ebce82fe81cb705e00e94610f0768a0b66",
+    "c7d3317c59decd77196b5a0776d9cb8e29c8270de7c7d9d546a490146e1623ab",
+    "e4652bc04406b561473e59f88c57bcdf119c6370384d24563ebac26bd945e0ad",
+    "93d4b353b96ca09dd5160299af6864a3b0d31ad28e3dba30d521214ca698a996",
+    "47fe22c85c3dcede0a2e7105f79ea80649cd6c5394446485b9dcd5c337e46f0b",
+    "b4aa13b859e806c5dde3bc6588a3d1be89a7ad4997537094223d5585ae712472",
+    "766dccc2aa1b82951d669f4f2a47e17f4af2895869ffc3d2b8089118615af5bd",
+    "3560a5668cf8f71d5034e3af4d6c232e9d369651ef1b2d7f4d229a96411b4a08"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Rubio says Russia not serious about Ukraine peace deal, sources say",
-      "title_ko": "루비오, 러시아는 우크라이나 평화협정에 대해 진지하지 않다고 소식통은 전함",
-      "url": "https://www.streetinsider.com/Reuters/Rubio+says+Russia+not+serious+about+Ukraine+peace+deal%2C+sources+say/27435253.html",
-      "ts": 1796334570
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Signs 63 Pardons, Commutations in Flex of Clemency Powers",
-      "title_ko": "트럼프, 사면 권한에 따라 63건의 사면과 감형에 서명",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/trump-signs-63-pardons-commutations-in-flex-of-clemency-powers",
-      "ts": 1796334622
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Etoiles Capital receives delisting notice from Nasdaq",
-      "title_ko": "Etoiles Capital은 Nasdaq으로부터 상장 폐지 통지를 받았습니다",
-      "url": "https://seekingalpha.com/news/4679332-etoiles-capital-receives-delisting-notice-from-nasdaq?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796334624
-    },
-    {
-      "source": "뉴시스",
-      "title_en": "\"최신 AI 모델도 10분 만에 뚫렸다\"…로봇·자율주행 '현실 해킹' 경고",
-      "title_ko": "\"최신 AI 모델도 10분 만에 뚫렸다\"…로봇·자율주행 '현실 해킹' 경고",
-      "url": "https://www.newsis.com/view/NISX20261203_0003895054",
-      "ts": 1796334688
-    },
-    {
-      "source": "The Information",
-      "title_en": "Joshua Browder Raises $100 Million Fund to Court First-Time Founders",
-      "title_ko": "조슈아 브라우더(Joshua Browder), 최초 창업자들을 법정에 세우기 위해 1억 달러 기금 ​​모금",
-      "url": "https://www.theinformation.com/newsletters/dealmaker/joshua-browder-raises-100-million-fund-court-first-time-founders",
-      "ts": 1796334691
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Agility Robotics Stock Spikes on Humanoid Air Force Contract",
-      "title_ko": "휴머노이드 공군 계약에 대한 민첩성 로봇공학 주식 급등",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63857758/agility-robotics-stock-spikes-on-humanoid-air-force-contract",
-      "ts": 1796334694
-    },
-    {
-      "source": "The Verge",
-      "title_en": "Nine big moments from Jensen Huang’s hearing",
-      "title_ko": "Jensen Huang의 청문회에서 중요한 9가지 순간",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "ts": 1796334697
-    },
     {
       "source": "Bloomberg",
       "title_en": "Why Ukraine Is Bracing For Its Toughest Winter",
@@ -15004,6 +14955,55 @@
       "title_ko": "트럼프 \"제프리스와 생산적이고 좋은 대화 나눠\"",
       "url": "https://t.me/marketfeed/1090656",
       "ts": 1796391595
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+      "title_ko": "트럼프, 황 증언에서 '범죄는 본 적 없다'며 의회가 청문회 마무리하길 원해",
+      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "ts": 1796391689
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FED RATE HIKE ODDS HOLD AT 95% DESPITE SHOCK JOBS REPORT",
+      "title_ko": "연준 금리 인상 확률, 고용 쇼크에도 95% 유지",
+      "url": "https://t.me/marketfeed/1090658",
+      "ts": 1796391691
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "特朗普谈黄仁勋：由参议员决定，但我观看了听证会。\n\n我个人不希望失去黄仁勋。\n\n目前来看，我认为他做得不错。\n\n我希望他没事。\n\n希望听证会结束，以便黄仁勋能够回去工作。",
+      "title_ko": "트럼프 \"엔비디아 젠슨 황, 해임 여부는 의회 결정 사안…그가 잘하고 있다고 생각\"",
+      "url": "https://wallstreetcn.com/livenews/3210714",
+      "ts": 1796391697
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump asked about China, North Korean leaders summit: We'll be meeting.",
+      "title_ko": "트럼프 \"중국·북한 정상과 회담 가질 것\"",
+      "url": "https://www.financialjuice.com/News/9880183/Trump-asked-about-China-North-Korean-leaders-summit-Well-be-meeting.aspx?xy=rss",
+      "ts": 1796391699
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Oracle's Older AI Chips Are Selling at a 20% Premium - Oracle (NYSE:ORCL)",
+      "title_ko": "오라클, 구형 AI 칩 20% 프리미엄에 판매 중",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63866951/oracle-older-ai-chips-premium",
+      "ts": 1796391748
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP SAYS I LIKE LULA",
+      "title_ko": "트럼프 \"룰라 브라질 대통령 좋아해\"",
+      "url": "https://t.me/marketfeed/1090662",
+      "ts": 1796391751
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: Nvidia next chip is far better than Blackwell $NVDA",
+      "title_ko": "트럼프 \"엔비디아 차세대 칩, 블랙웰보다 훨씬 뛰어날 것\" $NVDA",
+      "url": "https://www.financialjuice.com/News/9880184/Trump-Nvidia-next-chip-is-far-better-than-Blackwell-NVDA.aspx?xy=rss",
+      "ts": 1796391753
     }
   ]
 }
