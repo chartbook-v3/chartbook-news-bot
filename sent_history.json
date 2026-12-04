@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796407753,
+  "updated_at": 1796407900,
   "id_hashes": [
-    "8caecf7ab6a5c21279646235e266b682f40e88c86c18c5596292985815ca2af3",
-    "cc6da4fb41f5f827b03a6e3f7f010f9dc61247e8e24ecb7e99028e77435f6107",
-    "74c484fb77538e043fb129ad309440bbb264add1393b72570b3f7dd040fd4297",
-    "596a87e3b63383c9e64c25866c80e36944bbb72fd025989161952df965f2e493",
     "855681427f5bc79d3dbeb3bb53e5772d640d7997ba64ccba0ec9174bb996a347",
     "a5a36143a01cc03c880d2b24bfa06c8f401e1cacca4ecc20d4d6924943407806",
     "3ee9a6aa313386f2cd2ee08388406c33fbd4659db2ed1792e1b00b242cc19d9f",
@@ -4000,12 +3996,13 @@
     "95105a4e1488e4cf04945480dcf965a2799b95d02b2f91cf5f555220d3a5aec3",
     "541468d1ea27759640fe36f566ba4084b6013b1ff452fe498d381964bac20d73",
     "4df226ecd5c702aa52e1a8e4959b6096cc60da5d23a9d4e01c2eacf49a615eb3",
-    "da9d3d2f57dca171604a1d3f4e8d2ac78368acd12d6db5b468f011806c279f1a"
+    "da9d3d2f57dca171604a1d3f4e8d2ac78368acd12d6db5b468f011806c279f1a",
+    "1521aa975396f9a61ee071a319b96e0c37735a62aaade8b5c8ce343f8070ef0b",
+    "1068cbd1ac0947e42da2399dc1f1b72a725a7ea4a90ce7329fe1994856371657",
+    "17272908f93fefe01d56c291b3f5fd865c98843c8361dbbc9ba0bf80d483fc24",
+    "0b2edc5286cc58ff27eaa9e37ca618003cac457fd5b1d46a7d4043104a6d7212"
   ],
   "title_hashes": [
-    "350053efbc16eb22d136e0e0dad3959af4862c633c19baaf6e6b9316bea3fc49",
-    "b80690c47b6bd837d5fe900d9c2e138d838dcce1328efe0bc483b9cba7a5bfb6",
-    "9635710dfa3409764c03a81085764c02234c0318d62031f0bc880b92b96e9582",
     "2a128e5d8ada1473154a5bbbb3728174e62e9af749245de12fb9dbc7061c4e6b",
     "ab4a3a73ada290c070027eda4892fe2409f91d3048669217eb6bb33974309b4f",
     "3b992f57f41a43f76c0e6b7cbda544ad3526fceba4beab77290989b2d9b78e98",
@@ -8002,16 +7999,12 @@
     "c4bd4c1319b70e82efab7e028e9fe3a648f783f552d8274789aba39aa2ca67e4",
     "a05490ef16bedffe70c1b2413bb74a55e477f859b3148d66984318278f27afbb",
     "e0bacef46e83acb003c6f015f7fe06bdba6fe72bf0f496c6de1af412f44627c9",
-    "9250f97336d0aa47bf746207b7627472e59b43edbea68957744a5b9992837e5d"
+    "9250f97336d0aa47bf746207b7627472e59b43edbea68957744a5b9992837e5d",
+    "caf3d180a0131ff536a9cb806ff6cb44ec194e5e861bca5235937ebfc41b8b98",
+    "fa039d2190e823d588598ef95fc1c281308e7e67c0ffa9f4b00b273ec8b99aa7",
+    "f9cccee539ff6589a78fdf4a267f2f00e3abd3a6c47138b58d5a0041368299a4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M",
-      "title_ko": "SentinelOne은 2027년 회계연도 매출을 12억 9천만 달러로 예상하고 영업 이익 전망을 1억 3,200만 달러로 상향 조정",
-      "url": "https://seekingalpha.com/news/4679392-sentinelone-forecasts-fy-2027-revenue-of-1_209b-while-raising-operating-income-outlook-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796349857
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "이노보테라퓨틱스, 코스닥 상장 철회…최대 528억 공모 무산",
@@ -15004,6 +14997,13 @@
       "title_ko": "모건 스탠리, NSA 경고는 더 빠른 양자 혁신 신호를 보내지 않는다고 말합니다",
       "url": "https://t.me/marketfeed/1090837",
       "ts": 1796407752
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Where Jim Cramer stands on Nvidia after another brutal week",
+      "title_ko": "또 다른 잔인한 한 주를 보낸 후 Jim Cramer가 Nvidia에 서있는 곳",
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
+      "ts": 1796407836
     }
   ]
 }
