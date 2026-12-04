@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796409886,
+  "updated_at": 1796410033,
   "id_hashes": [
-    "09519f14f052411c3acaf5b34592371fd26935279731ec57b412d2ef33a66418",
-    "214f2c6202b9f309235e6c968d75eeca91bbe493301b740cfa827cb6d827def9",
-    "476c039be9a0f3774bab9de38ecddd92ee7b3561645009487de3f14e598d2c54",
-    "50495ec9687ed94cd3aacef27e73a472c38325e2dcf0dbc47ace9456cf1fd2d5",
     "4d4275e7c314dbff54f3a6a5964c018c981e2c115291e9ae9589515a943a32a1",
     "d62465c9fdd6b88d69e11f4167112df90de47ad0b145bf0da8c1578882f380bf",
     "ec27bf51db1d5af209c47777239c1dec9ecc017797a52ebb119f8d097a7e10c3",
@@ -4000,12 +3996,13 @@
     "718847a101d354a97444afbc7b38c85e012b1379d1a4a181e10f80f3a0118a7c",
     "2a3df1d367a1df9d73e6f0975a5af424062b46b2a9e5ebddfebb556af9f36eee",
     "156893bafd9377869a6b4716851576a7065a91d24bba18609a6aed806d828f48",
-    "db2073e11cdd33fb6fdf00f38663ded9dd77be62fda4957a85accdf9f5816fb7"
+    "db2073e11cdd33fb6fdf00f38663ded9dd77be62fda4957a85accdf9f5816fb7",
+    "40dbae2f5c33242e7314aeef721fcb503592ff53fd31f5ef9b1d1ab70c46c60c",
+    "e2c7340de450dc9354d04000c7d8e4a1e2abcca8bb2b203f3e6522e3f47878c5",
+    "dd75d7145db50bf956f16757421ca573e61f3f5e88b120fb779fdb7d75014649",
+    "cc7c4bf9a9d23a6194a277c8c378caa2484d16bd59645c18195ed493624fbdf6"
   ],
   "title_hashes": [
-    "aa252154f7f3f621c8f74cecc3d052fdb199ab270cc5d55ddeb1c1f815ee5850",
-    "6240e38b4cee268f301e5916d0a16e6070b4a156206abf940eea08410bfc32df",
-    "1494c074855383535f08cde023227d25894ec5d1b201222cbd4c7f238b00875a",
     "5a4f1c00443b412853374edc45f8f1da9efa9850e59a359930ad1b168fcd2bbd",
     "30a91a5d1b484617ca178277d663484ddde0824bd1fe166a810ae1992570abdf",
     "d24fcfa20f6e736c539a3e333b51b5f1f41f12e2505a7742fea927507155b97f",
@@ -8002,16 +7999,12 @@
     "c5fa0a5cfcc66ba7df54e4cef6a740640eeec1e58475a5d985253d52d9e6ccf8",
     "7f4d1789639ed3ae1a6f0b3ba797cedbbfc92891572d46e941ae1413d046e980",
     "2fa1b5a5e5378e89809f03e53c4e03db224b8f6d1fdead6f798ae7dab601bce9",
-    "6fcab115282b845a507b6d68dc666c9102d0179273039ef94fb3467a408d92f2"
+    "6fcab115282b845a507b6d68dc666c9102d0179273039ef94fb3467a408d92f2",
+    "f950cd1e64f3e47352b9b269f97e5786c63d4541a1e7e117a04c86a52fc33ff1",
+    "6145073805e4e5569bb2bd121986f028ff6fefc80c729a92583f3053edcbfe9f",
+    "32832f9ecf2df8761801b62387546af132c9fd40893eec078b21deaeb74586ee"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "주가 급락에 인재 유출 우려… 엔비디아, 특별 주식 보상 지급",
-      "title_ko": "주가 급락에 인재 유출 우려… 엔비디아, 특별 주식 보상 지급",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/04/FAXPAUWCKNABHOG6GAJC34SZEM/",
-      "ts": 1796351843
-    },
     {
       "source": "WSJ",
       "title_en": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
@@ -15004,6 +14997,13 @@
       "title_ko": "페스코프: 만약 러시아가 우크라이나 영공에서 러시아 미사일을 격추한다면 러시아는 이에 대응할 것이다",
       "url": "https://wallstreetcn.com/livenews/3210846",
       "ts": 1796409885
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Jensen Huang’s Senate Reality Check Signals the Tech Reckoning Ahead",
+      "title_ko": "젠슨 황의 상원 청문회, 향후 빅테크 규제 강화 신호탄",
+      "url": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=rss_Technology",
+      "ts": 1796409971
     }
   ]
 }
