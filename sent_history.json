@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796373322,
+  "updated_at": 1796373491,
   "id_hashes": [
-    "2191f45e0cb6b692d126401d44c0005ad78f35c2d3748927e87eaa6f0ca3323b",
-    "db2933e97b75dea40e57cae90099032e0791c84bda881f51a25ba222e11535a4",
-    "4bfdd6e11e0f2016b940cf9591b9831299bfa4e49849d92ec9bba603b898db82",
-    "06c287ddecfb8b20b0f00b2724f08ee07ec424af3d2d0819c90a5420700885de",
-    "20a371fa6687c9632571eaefad028fb9024721ea4bad3d80e58ba0f701965a63",
-    "6d7558d419f640bc285276a8ea72d75792d9fb38f6795c0cc4f9487fa25aced7",
-    "d230fe923a52db78330964828456b37425b24f3d6ba93d76a8d4be6a4113c18a",
-    "fe6647bee29992b6ae7ea4b82485ffe209973d51da58acb56382d697ea9cb90c",
-    "2df43d22548223793c432ccc7fac685c9f09ecdab3cd94df1e9c661c5243d88e",
-    "6b3fa483adbd56ca61ac1c981c21f495dfa4cb9c3c3c9a016999cfd67487dfd4",
-    "585df38276fedbe1a9bd69b341500dae5318350426c637e926d3e0acad685627",
-    "4caa85fe12956dbd9016d86ee58f327673e37d0aed86437e81a01b5db2a19b74",
-    "f1e1c33f655e0db899822f991d7719b0d7a486871d4120c2e3213727b1718882",
-    "7c0378b3ddcd33fa94ff825108a60d0ad623500101a35ea03efcb838139dcf36",
     "43394a9160a4c6e8d3c8f05f2fc586ce35ff2d5015c02f3bfabcd17ca33d1955",
     "ec5b78db28870ad4fcf90caaf0409840168fe7190c9799e5b6a64377da5e1ce1",
     "e3c23b7cfe0459229d646982600c5bf2ae3ff060c9f29e1e2c0c9809fc5418ca",
@@ -4000,21 +3986,23 @@
     "cd608294ae3926bfb61d24ce176b1a9c5c2e6d55a242577ed0ec27a425c88a79",
     "fbb3c0f720d632d9c4c0045ce9777e53fd2955365977d8cc9d40b1b48c882931",
     "9b29d791b45b1dea9d865b9cd71aa830c1f7b012335b5b12bd1558bc8d3abbfe",
-    "38a7f2c487a8b271354440df335acf34f7c9eaec40ec376d8189cae9bff07500"
+    "38a7f2c487a8b271354440df335acf34f7c9eaec40ec376d8189cae9bff07500",
+    "c69d69b20aabd786672bc9d82f018931e0d595edcd7ff1ec043e9064291cc824",
+    "df57442a9d97f621afffe83096f235ce9490b053bdb2d2b241845403ef7c54ce",
+    "7cd14c930871019f7dd7d4397fefd6261c662861c0811142cf6ae8734cb66e45",
+    "d9db787a631dbb377423f3a1dd1ca7910195e0528acbb93e8e86fe057ab98bf6",
+    "214877c3f148045ead3010d450c95673e8238bde428764aef46277054ccc708d",
+    "28ddec8a43dc6faebd5a6a041bc414187fc2f1a19331785c1f3691fea1c16688",
+    "1c8803cc6a93baf4b131b271c6a2654a1c5ae565260e2e2d76962b7a99d45259",
+    "0b25e481410dbf99696a04f5f1e8dd05098c34ed3372168b746b951806fa4a0b",
+    "6ffdf13a379c1a9426d5e3950fe0a6239eb5a94288846b687f6f9457bcb94c6e",
+    "c72aef7849c7a2d881472ae1f28a7941dcade68505718f30d4e4f95be596a59c",
+    "cf924df81a82a9535ce6f33493a813ee005258469498f98f7c05da3a96b98e12",
+    "9d5378ec3be173151e5cbde250302d55a1207784bab07b356e64e02b524bff7e",
+    "0f945675091658274b6038b74ac9fb8095ffade1386e73f53cf2c663ded5580e",
+    "9154294170ce49db5ab352179639c8ac4d7f4eb6621635e7841191aabf6ee2b0"
   ],
   "title_hashes": [
-    "3fc03f03c747355ee034a45c7218199c5e3fdf9145aa7b2761321a58e4a6d324",
-    "b4e9b2c12c474b400edbbbcc973cad570cf98cd95551d7f0e3e59e396ea0efc1",
-    "08c02fdefe3bd5faae05af95f55669cbffd21bc3c584b987c02e9a663ce16c48",
-    "f739241266b69049b9c6c19934ac6112c5f46bc98d274cb37650130044f8a343",
-    "c988d2c20280c0416689643382e37d8b207c855b4c0c13702a3ff2e45b30bb7c",
-    "82571c30a22cd66bfcf87ca35cd0d02862299907372f9c2ce16b33ac0d9ea4d1",
-    "ca3a2229a7caf36c9cd2c53d6b97bca6200f4d8362cad99434ecce28a454bf19",
-    "8b9800d56c24e0d5d4944a1ebaf33e7d4c2a0c2e266776c9a25149115810657f",
-    "7189aa9e0c60f1af16bf853972f28afbbfb5bef977c96d64b101eb35f1baa246",
-    "20eae3331044ed3add8e7a10620ac7d007daa896a1c6b3819af048d56b184318",
-    "3df3a6b6f58f505383457f7e9ef08a592065cc97657b9826e866832998b1438e",
-    "60ca996027a3ac3cdc5ce499f1a7af02188f04392191963db570655e693f9925",
     "3bcdec324b618eb4ed9c8e0c8c2213c85183d9f595d551fd8f2d0df51cb054b3",
     "88266a4932d9931dd26fd2a3d748a48edd8c995f355fc9665cf9877d70bda4bf",
     "c3de7177cff7afb6fbd0c2514daa325b98c3bb3a2cbfeb916ec9db825d08faca",
@@ -8002,30 +7990,21 @@
     "9c697c4af70b4d1e6b2482cb18183d979a7d16df4b6b078b48ec9787a5595ec1",
     "66824366c147556ec62c0aa93db5a21618fbc83fdac40453a3aa1473d94f10dd",
     "8e6ef23f641e4278ba40feb966e124f4d9a059a12ddcbc1de34757ad462d1588",
-    "c72fd62db46c8c406120bfbd0b6b9076dbc936e338c2861f4c4800f387a2d327"
+    "c72fd62db46c8c406120bfbd0b6b9076dbc936e338c2861f4c4800f387a2d327",
+    "3503ed264bceb43da2235d9dc79ca9d92e33fc51dca0ff67683b05338b2e9d7b",
+    "f16223882b26162520cda30db0637c60e37daa81b7a522dd6011c016f00e8246",
+    "eef5fdefa3b307bf0d7bc3022febf7c95c8d27aed3b4b5acf331f90b18538809",
+    "769973c26463d8b40f451cb5e7e33adb52de7086e1fa1210a91d194308db2cdb",
+    "e81d30ae0b268aa8b2ff6b6ad93b7c81dc800900e2e8b4cc83f1c37c8261d592",
+    "be4293401c4a2db5fdc06d7ec000426fc489f12bf3139d87bc4065474339558f",
+    "9a3f77086c2a5c30de485b9f1bbc01dc3a7423a47c20fa7ba72a7891a81640cd",
+    "259c1d78440c2ff2642ff639db08a1c4e184751fd58520fcecd8174803543b4d",
+    "ea86aa9fdcd7f70cc592793feb132998c7c7f2d459d1593b5dc35c79d42f4ec5",
+    "db1b66a314fb607cc15ceef2a773eb32953b8e2ba9fced41fbc15fcba4d9f12c",
+    "e89ba5b4006badfeaa13489f33c9c8878078ee4306f1343f6a19e46e26d7fdf8",
+    "ee1e64d865bc0d3ac6a01cf2492934c04bbfae859cff85bb4c4e78a5ccf94113"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "A quick jump into data center politics.",
-      "title_ko": "데이터 센터 정치에 빠르게 뛰어들었습니다",
-      "url": "https://www.theverge.com/policy/1049712/a-quick-jump-into-data-center-politics",
-      "ts": 1796321079
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.",
-      "title_ko": "월스트리트는 연준(Federal Reserve)와 기술 불안(Tech Angst)에 암호화폐 위험을 추가합니다. 12월 랠리가 위험에 처해 있어",
-      "url": "https://www.barrons.com/articles/stock-market-december-rally-bitcoin-nvidia-fed-7b116dd7",
-      "ts": 1796321083
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Tonner Drones Completes Acquisition of Azur Drones",
-      "title_ko": "Toner Drones, Azur Drones 인수 완료",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Tonner+Drones+Completes+Acquisition+of+Azur+Drones/27433569.html",
-      "ts": 1796321086
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Build-A-Bear outlines $475M-$490M FY2026 revenue range as direct-to-consumer trends stay weak into Q4",
@@ -15004,6 +14983,27 @@
       "title_ko": "알멕 주가 16.26% 급등…인공위성 테마 강세 : 한국증시",
       "url": "https://news.jkn.co.kr/post/1145191",
       "ts": 1796373321
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "[1204마감체크] 코스피, 오픈AI 쇼크에 5% 급락… 5200선 후퇴",
+      "title_ko": "[1204마감체크] 코스피, 오픈AI 쇼크에 5% 급락… 5200선 후퇴",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219275",
+      "ts": 1796373483
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "'We Should Lower Interest Rates': Trump Says Fed Chair Kevin Warsh Raved About the Economy Ahead of Jobs Report",
+      "title_ko": "트럼프 \"금리 인하해야\"…연준 의장 후보 케빈 워시, 고용보고서 앞두고 경제 호평",
+      "url": "https://www.benzinga.com/markets/economic-data/26/12/63862446/trump-fed-chair-kevin-warsh-economy-praise-lower-interest-rates-jobs-report",
+      "ts": 1796373487
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "효성티앤씨 `10억불 수출의 탑` 수상…효성중공업 석탑산업훈장",
+      "title_ko": "효성티앤씨 `10억불 수출의 탑` 수상…효성중공업 석탑산업훈장",
+      "url": "https://www.ddaily.co.kr/page/view/2026120417024784884",
+      "ts": 1796373490
     }
   ]
 }
