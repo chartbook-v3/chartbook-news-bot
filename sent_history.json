@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796403517,
+  "updated_at": 1796403678,
   "id_hashes": [
-    "dd37f1b4e0803dff0b62307e65c609722b22997ea20b280d59224df605a81411",
-    "d8f5277ed1cad8f54025896b5a1a4ad1c07ab4868847385367cb6b35aa36bd7b",
-    "0b277414bf33067ef706a091cd4562081a25cd72b5ff9d4a3b6dfa90e6f88aff",
-    "662bebcd96eaeeb881952fe2aa3bffdad7729ca5c666054429c009cd4039e947",
-    "6c4e8d329b52a3322e8e4c826d1aa0790bbf30f660bc2b63fa34636ac53a6ea8",
-    "6d872bffccce7700effcbea76ab20f757352fca77cbc5c7bb37b62dfa938ee39",
     "88f9664202999015d50a8970823947208271f3dacc0f7d3c717781bb9e8c39bd",
     "1bd358292322b8a875c0be38871f388a806f2d32ddf6d5c07c634af220bac281",
     "00e92ccbd316f293c2eec12eed460d0af814f59e023c8f8e564023118a726d5d",
@@ -4000,13 +3994,15 @@
     "10b2a8a77630cac66960fc1854ad5c60f0b0c017ae97d12ef08d664f7b2a607b",
     "0e3457b1ff318648b16b45be417a51b7869b3e1f4bf7a0f23ea904a08e48df54",
     "dff53cabd157c4f2ae4cdc75f472dc72bf8f6b84264f68effe8292e925164490",
-    "f270723e3faf3fc3cfc9ecf3b5865b3741163508ea5f5845d2f91d66f2d1c61b"
+    "f270723e3faf3fc3cfc9ecf3b5865b3741163508ea5f5845d2f91d66f2d1c61b",
+    "08d61ede53674b1e8f711965f222a5bbd3ca9701884d2eacdc5ffaa636a13372",
+    "db4f6e9c548bedc94b5bfe8b44f86664c342961f96764e0f6573f35d5c7838a7",
+    "911dc84956db633a22e18a7173a5bebf606e30dc02236a4840e6ddd2373e64f6",
+    "cb6246f37f05eccdb42c84945f056f86b0f49bd7044a19faf5ad5ac68b32e4ec",
+    "dcbdd3d9603d6b35277f15a55e9429f0aa480801fa8e04535f1e3674e67acb8e",
+    "89ab9384582705832190d169692ce61b6a87dbe34f58d9e25196208db19cf425"
   ],
   "title_hashes": [
-    "c1228ffe1ff60609b2251349531f10af16e82d297945f2acaa728c1dec4d2b18",
-    "668b3f11aea0137c0d2b21205d1c4bb2012df65c5ccdbc75ca5dd3c93721e28a",
-    "7ad2191043e9ec563fe07b461e02f90881800e07e874fc2fe3254d2c10cce693",
-    "2fe1181fe9eb7ebfeb3d9a5a29ab67d0dcd05f0359a12d09fbd0102262695f4d",
     "331fdd150ed6b4c1931658bf0f68ed1c61018d2f7eaabbde0373e082046f08c8",
     "0ed14524b90494d8a2d041579f96e91a9a20cd273ae3f694b2ae5d2b55e1eb8f",
     "1b5cc5eb8b15722c7e7533956b854a0aac791834bbfcb054ff8ed5bf2592bbda",
@@ -8002,16 +7998,13 @@
     "aa6d4eae86fb7c04b065d1d804017481ffe4259f4b7e528f0bf7b0ce6df91c31",
     "5270731266fd1b57e36ac4e1ad3bc354d76c5bd6b078ceaed4ac6163256aeb57",
     "2e11d62624a024bb96d9e0a69c949917c4f7e981a6b3a3e825e17e16e1f18ef5",
-    "ceb79745af2297466c61b31a2598c8910b2c007ba3ff2b9c5397953e071c7743"
+    "ceb79745af2297466c61b31a2598c8910b2c007ba3ff2b9c5397953e071c7743",
+    "25e3be32898bc409df70d9ccc7d1c7ebca8d20bb8a82bc3f122523ea92ebc012",
+    "42cababc52c94e18851506d104816071e2137db038124f08a477e5671a2ae422",
+    "d3b73a7296a800dba588b1e7de58b481f243f7bb51529b32bf65f5a6056fa63e",
+    "c3a89a4c5f6f6caecd549f9ba66bf413982b51def3b2c81a9221c533501eccc2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "전남광주시, 호남권 반도체산단 추진상황 점검…부지 등 18개 핵심사업",
-      "title_ko": "전남광주시, 호남권 반도체산단 추진상황 점검…부지 등 18개 핵심사업",
-      "url": "https://www.etnews.com/20261204000065",
-      "ts": 1796346225
-    },
     {
       "source": "MarketFeed",
       "title_en": "TAIWAN OVERNIGHT INTERBANK RATE REMAINS STABLE AT 0.805% AT THE OPEN",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아는 우크라이나가 회복하면서 기록적인 군사적 손실을 입었습니다",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/russia-suffers-record-military-losses-as-ukraine-regains-ground",
       "ts": 1796403516
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "英国10年期国债收益率在非农日跌约8个基点",
+      "title_ko": "영국 10년 만기 국채 수익률은 비농업일(Non-Farm Day)에 약 8bp 하락",
+      "url": "https://wallstreetcn.com/livenews/3210807",
+      "ts": 1796403677
     }
   ]
 }
