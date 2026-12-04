@@ -1,30 +1,6 @@
 {
-  "updated_at": 1796371413,
+  "updated_at": 1796371577,
   "id_hashes": [
-    "0ec576df7a79156766417ee46799befe3425117906ba05cbe6327ed580f38569",
-    "21688c4c04c714319eb7f1407721abe698db2a6b81bde27f0b747da256f44fd2",
-    "59cfc136d30fbac938a8ab2cdf6964493d8a121cca008100d1b1089d839411ab",
-    "2fe513322fb3f971ca72f19dccc7ac0fd1f3d091fd6e30b264af7ea61fdb9925",
-    "31ac67c849f77a2e8392bf42f10a171835ebfdfc855a431b741044dc09969c68",
-    "cc2a6acd830b4dd122c5f3b43fdcbd7a724f649404a32cc818e69e3bf8db990c",
-    "05272d9f82a7a2fef1d297d3514b5178f65550e5caa3447dc30fc1bf01c0dab7",
-    "18fa3a95046d8976e98aa460130ea5c35404ee0287a9ed72c67c0b06e12fbd49",
-    "9f98488e552402f0e543d48500b4048b3bab39a80a94d63e64b936696fa3bd45",
-    "cb351137e235c79587190a185e5ff152fc65a387b74ba1758a934badb33ff95d",
-    "a2c6b30f5a5fb2af916dca57f3de0ce2c1b47fc7503050863c105f85ac36b475",
-    "cb9c301c1cfcbc94d4d46c63bbace3a3db3ed97645ea75963635bc98c3446eba",
-    "b3e69634ba4132b161ca17b05902a959b84485c19a6f9db85e0b2a9e64c0dc2f",
-    "2a83b2d0dc69fab37bddf171ecef25decfd53d785741bc1ecd9004cec40536b8",
-    "daed6f3bef8b564cb38553a27231f6a2bf47e13d469678e30a3d98f6513ce0a2",
-    "d8d993a78521f119ef5f8b7c75ce45ce4b156ea69f5f8841b472bca01bfff265",
-    "a3108330e388ee941e2dc2ef2ff56afa1fad92c61318fc7ea45f79a1c34ce253",
-    "a7c405d05d2a593f31f4a05fa2d002df230221b9a1681803405590e45c95896c",
-    "575bf86035a5d071c82fbe3a6067e4b9323bf8a801522350c77a90e41eaf22c1",
-    "9c811163724d8110f5d36481b7072b08db03b39ad3678fa899645a92fd1ae712",
-    "ddde36584a9f747eb6443feaa4b606f1be4046df8828d63ed0725ac7d3c91a3f",
-    "fbac7b2a0737aecf8348950d2766806564a9dd0f12252498852bcef6ebda1dc6",
-    "dfa96178d13af8880e2c533f924f3c5e3a43124d21ae05eb9c4e6be5baa338f5",
-    "948ebbb77ee97a2b93f45df8166c96c6e960b05307e173bad3a7540df355ac81",
     "1f0042a66a65a7485b079104cf33a1f11a826796af0e7b55a33bfbefa87ee434",
     "b4fae4b173fc9fb39063951219a35a6e1649d88b53f5ef90a91d592848bd0242",
     "f1a7e17a059d5e21120aa951452b4c7e92addfe637f9ef770d40a6061ed9803c",
@@ -4000,30 +3976,33 @@
     "6a45e8adf93a8ba8a252cf498155a9af92b2f49c667193338ad902b29a3a8272",
     "8144027316c997e2ee72d8a50275408ede24bc23ebf3b55b99af5f5e762266ab",
     "c6c46b14ba4e783109e42c1248ef5d52e63f2c73eed411f6dd5b381dbff68d7a",
-    "aa72af2e423d1580edb6c731d3be477ace631f1273bfa5cae395bb1f64581f1f"
+    "aa72af2e423d1580edb6c731d3be477ace631f1273bfa5cae395bb1f64581f1f",
+    "bbc3a7744bc1a080850180cb628bb47589f5469486d74c64a0116ffb9342d3aa",
+    "3bf255e6e11fc2a37a901f9f6cc2edca45656aadb46739684b0e729d031275d5",
+    "bad8ea572029f8316cb2de9411341b2c01a7234afb93c9288d4383424de40f86",
+    "a1c1266355a37a4c135507c2769b7350703ebfa5b30d72a63f412acfa0b4d833",
+    "287c524ce0b81bda7f07aaf1755b7d4eca286bac7d9de70f2bf0e3503a1a59df",
+    "aaab0924ac5376ea143974919974b2fad70408d0378bd738c6b5627285d13a83",
+    "a5fbd5252d580d39e3afb6177508eba3f7274cce89c4834d98a67fd95b0bc1fc",
+    "bcf1cf3fc88d911cc1f2c3f8325710ce6ab667ba9c9207b724e9b754ac81376b",
+    "08a5a18eeb483d0d39d99769adb1efcf76a7af57e4fd1eeb213d03802a774e87",
+    "caf99ad97d9535dfb1813ea9cab59832b7f3cde777367fc3d2645f4dd1343664",
+    "54f23a347c43f42a1c89122f0b451fc282c0ea2d7581fec6817eb5bc8c4c74e2",
+    "79ec6858dab18298c8534b91a6c13b637976d784972f1a88f53b677b160b5f03",
+    "9da6965241ced8bc7f1032beeea9d4665ee88ae6fac4657a47f3c1d9c6a5b499",
+    "2855b4b3460ec2785d33816c66628e8ddc74fde0e5af8eab4fa9f117cc10e3d2",
+    "c10d53ecae34ae39d9d930fcd466b932f7ee0fdd5c4dc32ce469acab73fe4eb2",
+    "4d8ac8d048cba6c056ca844a226a6712a73637affd904f2d89733b945d8ddd8d",
+    "1e97ef28a421bd5cfd42d953d2d4a80c229122626e76b15c7b2bb38f8da32615",
+    "882a8a0dfb89a8aeeef0bf092e6f172c1c63c6b3c616d64531365d2a01d64e9d",
+    "5dc2ed9c29a8616aab18fbf2b2f839362c9db2854e99c672a4dd7dd053f980d0",
+    "960ee69289d4766b339035c910345e6faebad4ba4689fbca1f7ef6e2f42987cc",
+    "b7a96f0e22793402b821ce53f2a2f3cef5aba3873ef848ebc40fdacb2fce2897",
+    "1fac08275a341737cb342b7ef748ed76eb436001342b1188a2f0560f7535e0d6",
+    "69774823bb7eef4bb21765e2b77edd113bd4114f56edc6cc86d6538371b4da63",
+    "719c5fb1dcdbe2e1e89ab7ab1248ddfed1be2d66d7879abf74284f65bddb5d30"
   ],
   "title_hashes": [
-    "4501cee34cde072050157e3fe870f75d8b4f6e97b2b6c549dffddfb682380eec",
-    "5448ca6ab4ff8bcb19f87ae0c9ecb323459904a2ca38007223bacbad69ab594c",
-    "340e09184fdf135aea528c7d240c01706eb6499e33d9ee7a43765e56133def64",
-    "0eca05bb668e6a94891892cee43f4952df38dfc2719f7f8f7d48ad16f1038290",
-    "552d35d46a58d222e8ab6661fb5f14d102f8970b3043ef961cce808dd7432e76",
-    "3e9cd60bdf3df1f17ae9036374f09b3328a66ff221e49a637c5dc866d2905d6a",
-    "c7123cf5d9af7ec8c725f928e3b4d83e083d68725b08ce1f9a336dcb1b2c2d8b",
-    "1814beae95aac3279f70c756b2036f5e7346940c595dfeaf93410968a550d197",
-    "c553f99b04d4e1a6e5249d297890e62ebcc4e61daa904d41b37c8ef20d1a05c4",
-    "9c3f2c54f4ff7e5cb296157c45336d93562189d0c782eba96036cf2cc0888a77",
-    "4a1cbb99cf154e131dca6755defee152f6bf79604cee13562a727a2d8b504f6e",
-    "43f9a6c2e59ea42af857d943c112df271d6713618698cbf57afe1a862291080d",
-    "c3da94842d2a43e305118880229fc332d942f1132351a80fbef57a2c82ee51ff",
-    "e53e21c133de9949dddc7988c8f34f8ef2ea480c6161c3a80a5280a38a16b86c",
-    "e27a7fd80ee5c43d48697c930a0f17c5c605ca7d784747b621080b99657207ad",
-    "2f155e36dcfb9209a56b0c7109fb9891fbff0cb1ac057b0ae6130cab790f8002",
-    "1644493cd75d21258476cc75ed8d935ead0fbcf242c939788625b207e8f35e5a",
-    "25a30e47fadf6605178a63d96126ec55a3abe7c8dc329e89fa061b7e221a2e0a",
-    "9e8244e54f577edeb2d1bbfdd61b3e25f045bbf456b186ba041672e95b997426",
-    "ff7e515fe99de304f9eb6a449c19545e8678233600b7053718ba854afaa48b22",
-    "442d1137a7f252a16d2aa375d1af2b78a3437080428bd685a7abc1267bf188bf",
     "af769cd530fab76ab8453ee6ec7799c28a532b4c43bc827985c0dfc2f6e977cc",
     "6d8fc81ccd01989ba9b3d22674a1ec472e94d218c30b12feb3eb1c5151c164ce",
     "dae69ee2c5e6a8fa3c5377cbc326d9e9a230e78a646b45382484597e5ce69e9a",
@@ -8002,58 +7981,30 @@
     "0f92d421d60e5d74d57f833322e7d5f748bc867f2b0b77894c51400320973b8f",
     "f54bae8191156de4b28e74003150bd2b631a8a41df9e6402e8efcc87df67d9c1",
     "43ce7a745b7b35741e5d3bd353df1639bc7aef83b3afe2133e26abc8d3e94b17",
-    "dd31a897dc1fa3834d2952f426f97e01ff36c4cfb085da86b223c3dc13ba06fe"
+    "dd31a897dc1fa3834d2952f426f97e01ff36c4cfb085da86b223c3dc13ba06fe",
+    "3aa6c09cff47991e342c51b56c046203d253d645a5c358517465b045bd5ed703",
+    "dcae126f4cf6dace304088f44d35e17732f0bbbeec13eac111ed0d3770f3b00a",
+    "1e5b84e1854e1e400ef078469040e744e0295d91174369d7ae1e15a83c5782d1",
+    "ee432230a763734f3a9e9bfb54ddc1d54a1924a6be1aea5e2d765bb4bc3d9883",
+    "09e77dbd6561c35ef962da2934d81e0acac53986052fcda94d39bedc1856126e",
+    "a177fe24ac6a2313d41a5fea5ebfdde31bd7b1446fb8dc399846d7c0b811697f",
+    "39baa32c3a2858d8bd32cb71df105813b242929d5cb69980efc6a40cf49b9e6c",
+    "f8f7915d3206e31f83818266384d037ad99e68321002b5c4724895d80c6ce782",
+    "33c14f5f3fd1f5810ebf1001e9251227c046a3de2379fc6c4aef0c4a907c4b2d",
+    "3dd6d2c0aaab00e52b6f4aea0b9fa5395d19539f7e1a45352a394f1dc1d1a974",
+    "0673d4cb84bda64f729ce467f7c086e973b0b39c8dad494c589809c18c9aebe6",
+    "8c1f4152f1766de8d718a1a0e8992e2b11ede62f62cb8d26d6126420f664964e",
+    "55c441d73815ac1824eb600eebd988952c0b528d7bb6a3c108f2e3edd6afb5c6",
+    "939aa9a60caf90d71d0b5d43c7419de846c6e580a9c813c79b9031938b77fe2e",
+    "742c0016846d29efaa529177b81e9fe6f522de82e90108746635b021e95826cb",
+    "45623816ee166c3100007f22863da90f96020f4b5d840fbcae04ddaedf3dd824",
+    "0543ce641062d4d9a19e1d0d93ec5ab98c1f2a2118a915677d347d9812697524",
+    "902cd00e5aa4a4d7db94fa52e55f6080bcd51042f5ad998b2e2a735c2cd31a22",
+    "dc2637844cc6ceb915497c7cca1cb0e7134dce92091f8572dffc45eba3413c1f",
+    "d2eac47759d906829031dab89d269672eeafca10f859bf163bac98fe312c2cc5",
+    "e196e594289e3de9d2114d816820a14aa0b4644e756a057c7a6fb26554fe5dd7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Exclusive-Polish defence chief warns NATO lacks air defence to handle Russia threats, letter shows",
-      "title_ko": "폴란드 독점 국방장관은 NATO가 러시아의 위협에 대처할 대공 방어가 부족하다고 경고했다고 서신은 밝혀",
-      "url": "https://www.streetinsider.com/Reuters/Exclusive-Polish+defence+chief+warns+NATO+lacks+air+defence+to+handle+Russia+threats%2C+letter+shows/27433498.html",
-      "ts": 1796319474
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "黄仁勋：美国白宫并没有承诺可以免受美国证券交易委员会（SEC）的调查。\n\n知道SEC讨论这个问题，但不知道具体细节。",
-      "title_ko": "Jen-Hsun Huang: 백악관은 미국 증권거래위원회(SEC)의 조사로부터 면제를 약속하지 않았습니다. SEC가 이 문제를 논의하고 있다는 것을 알고 있지만 구체적인 세부 사항은 모릅니다",
-      "url": "https://wallstreetcn.com/livenews/3210216",
-      "ts": 1796319476
-    },
-    {
-      "source": "TechCrunch",
-      "title_en": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "title_ko": "Jensen Huang은 '이사회에서 나에게 떠나라고 요청하지 않았습니다'라고 전해",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "ts": 1796319638
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Rubio told NATO officials Russia isn't serious about peace in Ukraine",
-      "title_ko": "루비오는 NATO 관계자들에게 러시아는 우크라이나의 평화에 대해 진지하지 않다고 전해",
-      "url": "https://www.financialjuice.com/News/9878641/Rubio-told-NATO-officials-Russia-isnt-serious-about-peace-in-Ukraine---WSJ.aspx?xy=rss",
-      "ts": 1796319641
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Mobilicom (NASDAQ: MOB) Highlights Secured Autonomy and Future of Drone Swarms in Robotics Business News",
-      "title_ko": "Mobilicom(NASDAQ: MOB), 로봇 공학 분야에서 확보된 자율성과 드론 군집의 미래 강조 - 뉴스와이어",
-      "url": "https://www.benzinga.com/content/63844448/mobilicom-nasdaq-mob-highlights-secured-autonomy-and-future-drone-swarms-robotics-business-news-inte",
-      "ts": 1796319683
-    },
-    {
-      "source": "NYT",
-      "title_en": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
-      "title_ko": "Jensen Huang의 증언 중에 새로운 타임라인 불일치가 드러났습니다",
-      "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony",
-      "ts": 1796319687
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "RUBIO QUESTIONS RUSSIA'S COMMITMENT TO UKRAINE PEACE TALKS",
-      "title_ko": "루비오, 우크라이나 평화회담에 대한 러시아의 의지에 의문 제기",
-      "url": "https://t.me/marketfeed/1090068",
-      "ts": 1796319689
-    },
     {
       "source": "Bloomberg",
       "title_en": "Sen. Britt to Huang: Should Nvidia Chips Be Sold to China?",
@@ -15004,6 +14955,55 @@
       "title_ko": "나스닥 선물, 오픈AI 수익성 우려에 AI 관련주 동반 약세로 2.5% 급락",
       "url": "https://seekingalpha.com/news/4679427-nasdaq-futures-sink-25-as-openai-revenue-concerns-weigh-on-ai-trade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796371286
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Sandisk CEO says shift to SLC could slow NAND supply growth",
+      "title_ko": "Sandisk CEO는 SLC로의 전환이 NAND 공급 성장을 둔화시킬 수 있다고 전해",
+      "url": "https://www.digitimes.com/news/a20261204VL230/sandisk-nand-cloud-capacity-growth.html",
+      "ts": 1796371448
+    },
+    {
+      "source": "ER 이코노믹리뷰",
+      "title_en": "인텔 파운드리, 대형 AI 패키지 로드맵 발표 \"비교 대상 없다\"",
+      "title_ko": "인텔 파운드리, 대형 AI 패키지 로드맵 발표 \"비교 대상 없다\"",
+      "url": "https://www.econovill.com/news/articleView.html?idxno=759647",
+      "ts": 1796371451
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SPAIN OCTOBER INDUSTRIAL OUTPUT FALLS 0.7% M/M",
+      "title_ko": "스페인 10월 산업생산 전월 대비 0.7% 감소",
+      "url": "https://t.me/marketfeed/1090489",
+      "ts": 1796371497
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Qisda November revenue rises 21% YoY; four AI businesses grow",
+      "title_ko": "치스다(Qisda), 11월 매출 전년 대비 21% 증가…AI 사업 4개 부문 성장",
+      "url": "https://www.digitimes.com/news/a20261204PD222/qisda-revenue-business-2026-growth.html",
+      "ts": 1796371564
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Acer Medical, AItewan team up on Taiwan's first cloud-based medical imaging AI subscription platform on Microsoft Azure",
+      "title_ko": "에이서 메디컬-에이테이완, 마이크로소프트 애저 기반 대만 첫 클라우드 의료 영상 AI 구독 플랫폼 출시",
+      "url": "https://www.digitimes.com/news/a20261204PD211/acer-medical-medical-launch-taiwan-healthcare.html",
+      "ts": 1796371569
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Rapidus targets 2nm mass production in 2027, Hokkaido cluster takes shape",
+      "title_ko": "라피더스, 2027년 2nm 양산 목표…홋카이도 클러스터 구축 본격화",
+      "url": "https://www.digitimes.com/news/a20261204PD216/rapidus-2nm-production-2027-development.html",
+      "ts": 1796371572
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GERMAN BUNDESWEHR AWARDS RHEINMETALL 30MM AMMUNITION CONTRACT.",
+      "title_ko": "독일 연방군, 라인메탈에 30mm 탄약 공급 계약 체결",
+      "url": "https://t.me/marketfeed/1090490",
+      "ts": 1796371576
     }
   ]
 }
