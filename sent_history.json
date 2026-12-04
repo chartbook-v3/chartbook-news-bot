@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796385454,
+  "updated_at": 1796385600,
   "id_hashes": [
-    "bfdd3b1f6a63fe6d726ffbcb653a88df8b62aeb65aa5867d3a9bd70579adbafa",
-    "1e5dbf9deedbcb8d69978dd43435115586b7ffb4661062c9abf99ffd30aa4c21",
     "349e1d1a62eceaff2fb5c5cf78a36931592567dd789ce2a700097b8af3be0556",
     "cc65d929f6b764a32aca2e924db705a53ba174a36f011a89e7bd45dcc04d1d95",
     "90d956f9cfad05708898e23474de2650822ed645cc3f57d29313f6e1aa0706fb",
@@ -4000,10 +3998,11 @@
     "2f065f0a1ca89fd1cc44ab6d0c32681ddf95633c949b47cd0464ceef4ea221ab",
     "811049e3a6da14bb48b185405ebbac3334b6e07f6d064d644ee2052a7a17dc8d",
     "d493c4d255b3944c79080926b08898f6f77269a2f0b5f7820dcc8ceef3f85ea5",
-    "58ae87de61a383c6ecfefa426ce2b93f56627aa56711a917b7e20bcbc9c97a88"
+    "58ae87de61a383c6ecfefa426ce2b93f56627aa56711a917b7e20bcbc9c97a88",
+    "b7faf1aadb4e3518468701506c049ac79cdb1e64dd6227a838ac02cf816fbc0c",
+    "08e3171827a96d7dc88ad599d1c43b69a1b8bcaa52e69653e2a154de67524528"
   ],
   "title_hashes": [
-    "c9ae329b5a097090ee683f183aa7598cdf7961fa6838f56a66d2b25001b029ac",
     "35e8387ddc7dde0ae07d7f08a5bdccd7c1ab1b1c97ebad91cf16cfa77934853e",
     "2a225681b25c1b30cfa543e0043e0dab6fc2f6bc57f71b0a197189800852002d",
     "cabb47bf38ca9b7605e7f219876828cf672eadd8caa22b378c7cd2e48420dee5",
@@ -8002,16 +8001,10 @@
     "ced908b92f576b639a785a31600d3aee1ff5d76b28708062e1a175ef6ead621b",
     "ba2167e8760a295304e9e6d01a79b8ebb61057ae60442fac9dd931e956de8aed",
     "017048a78dac285897f736594c58bb6c66cba041116527490c684300d8d1b2f0",
-    "3013ed1459a8908bf6a723d3e2a9de3a7d1ca34d3f3cf3b7d063417d75d8b19e"
+    "3013ed1459a8908bf6a723d3e2a9de3a7d1ca34d3f3cf3b7d063417d75d8b19e",
+    "c1881160315813d4a5c76e7324532f795f4be8a83f4b35507d8c07e54d12dc05"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "오픈AI·구글 등 빅테크 심야 긴급경고…\"암호체계 위협 과소평가 말라\"",
-      "title_ko": "오픈AI·구글 등 빅테크 심야 긴급경고…\"암호체계 위협 과소평가 말라\"",
-      "url": "https://www.news1.kr/world/international-economy/6375724",
-      "ts": 1796331208
-    },
     {
       "source": "Benzinga",
       "title_en": "Why Is BlackRock's iShares Bitcoin Trust ETF Down Today? - iShares Bitcoin Trust (NASDAQ:IBIT)",
@@ -15004,6 +14997,13 @@
       "title_ko": "독일 에너지 요금, 2022년 이후 최대 폭 인상 전망",
       "url": "https://t.me/marketfeed/1090571",
       "ts": 1796385453
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Jobs Data Key for Fed Rate Path",
+      "title_ko": "고용 지표, 연준 금리 경로 결정할 핵심 변수",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video",
+      "ts": 1796385537
     }
   ]
 }
