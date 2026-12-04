@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796384353,
+  "updated_at": 1796384508,
   "id_hashes": [
-    "8d89025dc6adab28b7c5f9e791d4146584b96f75ec14d0f03083a94e8473e6ae",
-    "391a0e9fac76acf782a90714bd594796c0ef7b2f0b3b8d8296e919817fb60174",
-    "495c42523aa68e029ac39993c48d159e56b22d7cbd1c512377320600c4c6b693",
-    "6c5934e9fbffeac3c92dc5ee7b84bf84ff7252a7d33fdd0fdc8c7eed54045ac6",
-    "1b990161300f4b4b0da9b77b82797f854fefaf57fa80a29110b64f1a718ceb80",
-    "8824ac2c3f5b6e895395453904656f76a57b75ed77242d088dab95c06d313952",
     "b2da8a24a44f71098d7c2fda73c3d78b5ef33adfe1290fd8022d7bfdc9d380f1",
     "72b65edf505594c753f769989192509bbda2c45931737bd0238c1d4ccd0b0c20",
     "734bf5cb697d12dfa8224548fdcabf10bf0db233c7bdfbc0aca93364a7195aa0",
@@ -4000,15 +3994,15 @@
     "8692432458c1e77c74d588fd340c350af331937cdd7867c47d0f8493689f1ccb",
     "03cb2eed088da9babfbceeedbc938a5e61fdbaf38df2e9ad2c8a3a90e7208ba4",
     "cbd5c5254c96f55f64cd81e1e6f287dcbf70412bcfe5f36ca1abab24d083ef3c",
-    "0ecf85a3b699aac06c59524cadc6f59308a89f8f23c58613826b009dba838b80"
+    "0ecf85a3b699aac06c59524cadc6f59308a89f8f23c58613826b009dba838b80",
+    "c86585fe92de2fb698ebc6edd2f0d58c766cd001a380005b6046ad8bafdda1bf",
+    "6a7826982ef5824e0bcb4343d6ab7a1ddd5569ebe11c05052dd5e8eed6228330",
+    "d36a2ebb748f1ed97802afb72e413f561612105ec7211f19d3806b55328e1ac3",
+    "484e271bb6a01be7f18d2903e55324fcb58395a4610c5071ce26e2e791e606df",
+    "c53d379ccf2b056efc64915177d1bb44bcc7093f068119d4fff3b7d808a93957",
+    "1f728ebc5cc462c7d929938124a062943af18a097656563dc5bc9f8f80a85e4f"
   ],
   "title_hashes": [
-    "ee7cd5aa7261b0843af0560505a9b6f18e4250f94611bb142307d0ad55b72f75",
-    "b395130a440d7a6a8b89a9a4ef001e3a7c963c10ec53efc0ebf68014bf026822",
-    "56d9f9da035ac4023eeadff8169eaa923991f1cdfb27247b41dcf826e4891c3d",
-    "6ae4eca56be0ac67275634a744a836680617d52fe4662408595462337f326016",
-    "b1b57e603e9f67afe13b2bc984beda3db8ce81b4f46d47830b436887698ae7c9",
-    "e2d9cd10f3a3b4e0bc89e16b2691294fa41b40b0734c715c5a5d08b91512eb9c",
     "a78d49f513982835399995506d11f460801e6dd0d51d340cce231763d0556616",
     "0941ceb1cd288326858d71c619954d2bf8625e270d2f91582d2c4eaa3aa398c6",
     "76fd0776d7b3d4e0b9d0bbaee3285139968532b51ee0f3a11a7c653298f43c1c",
@@ -8002,23 +7996,15 @@
     "51e1da1f4117c70f1930f14c2bfd54b5887876c54dc769144d93093c5cb5f8cc",
     "af062dca600d33ceba8d6717e2d9886b9483b190b642c4697d4cd3146c3b8305",
     "642cdce33c24cd03c86cbe67a82ccbe96977a75eed6ae30081ce0d5ffde3b267",
-    "a53c09f45fe707505e96f343aecc963b8200cd8978907e686f8f69b765bf84e8"
+    "a53c09f45fe707505e96f343aecc963b8200cd8978907e686f8f69b765bf84e8",
+    "296098d6e1034e308ec0f67823f3fc824455c8f9ff293a7c55910bfd2e7ba6db",
+    "52e4e7ddc9cab2f4e6163f769a0c3252ab0f49a44f69dcbc83b18a4c5b0e00c2",
+    "3b2f99b7d12f14c7c716973b1f40c815b4db3637f3d6f4a74a7e91491fecb38e",
+    "914e94d95dc12781f572867bcb6081611ec527afae68db43d62a59a812a734b1",
+    "6cafa71ac957b170f12d68d0e2c98a826e1295fbfbd865a77b9ca683097178e3",
+    "c63b204b5b9849faa67144f928fdcf5d66b8bf9a80ada4ad6f1f2689f8d1abc7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Intel CFO says some foundry clients considering equity investment",
-      "title_ko": "인텔 CFO는 일부 파운드리 고객이 지분 투자를 고려하고 있다고 밝혀",
-      "url": "https://seekingalpha.com/news/4679289-intel-cfo-says-some-foundry-clients-considering-equity-investment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796330042
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "\"美 암호 보안 경고 발단은 오픈AI·앤트로픽…RSA-2048은 안 뚫려\"",
-      "title_ko": "\"美 암호 보안 경고 발단은 오픈AI·앤트로픽…RSA-2048은 안 뚫려\"",
-      "url": "https://www.news1.kr/world/usa-canada/6375723",
-      "ts": 1796330131
-    },
     {
       "source": "뉴스1",
       "title_en": "한국도로공사, 자율주행 트럭 노선 확대 검토…화물차 사고 줄인다",
@@ -15004,6 +14990,20 @@
       "title_ko": "박홍근, 역대 최대 예산 증액에 \"물가·금리 상승에 민생 대응 위한 것\"",
       "url": "https://www.news1.kr/economy/trend/6376954",
       "ts": 1796384194
+    },
+    {
+      "source": "MLQ.ai",
+      "title_en": "StepFun and Infinigence halt Hong Kong IPOs after Shanghai probe, sources say",
+      "title_ko": "스텝펀·인피니전스, 상하이 당국 조사 여파로 홍콩 IPO 중단",
+      "url": "https://mlq.ai/news/stepfun-and-infinigence-halt-hong-kong-ipos-after-shanghai-probe-sources-say/",
+      "ts": 1796384377
+    },
+    {
+      "source": "Barron's",
+      "title_en": "SentinelOne Stock Pops on Renewed Cybersecurity Fears and Solid Earnings",
+      "title_ko": "센티넬원, 사이버 보안 우려 재점화 및 견조한 실적에 급등",
+      "url": "https://www.barrons.com/articles/sentinelone-earnings-stock-price-37d26768",
+      "ts": 1796384506
     }
   ]
 }
