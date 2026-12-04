@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796383113,
+  "updated_at": 1796383272,
   "id_hashes": [
-    "8aa30e20e582a0d30dc7f5dbda54eaaf2775baf4efa5936f572e47fde1b45040",
-    "8bfc1e31dffa888a6d07dfe5d32a5057c1df8b63e21d1d67cfcf6e06b17ccae2",
     "7a39d29e8902bb791ca344fe7286c406f8c61d3055fdac133e8a2fdc70b256fa",
     "33750aa7601db53cd076359e182b9dbdeaec0c1a6eb89084b42734a83022814a",
     "73e3416f40d0840ca8ba1056d3de40e6a600e9895664fdfab687b1e4589063b5",
@@ -4000,10 +3998,11 @@
     "d36ad81879ce6f52b24c51c2b962c1f20710dc15e5c4efd094367e7118becdda",
     "5ba0c213bad29fa592402902ebc62f5c911c0896686da34479a1a328c8593794",
     "05b307e2d82c3c089d03c69b5a37c7aab6bd52fe571a32a4793d516ea9891c22",
-    "3304d6eda74c9a267a9f060de0261320ca7f014c6f3e25e5b277da8b44bac3a0"
+    "3304d6eda74c9a267a9f060de0261320ca7f014c6f3e25e5b277da8b44bac3a0",
+    "87599d21353d2d3891dcf3f1d44e7ec019ed5a252f280dd7a9fe4e06d4b8c1bf",
+    "3ae8067f18da2078424d862e2057d6f9df03f6c6109ce7b349113c9ef923abee"
   ],
   "title_hashes": [
-    "8dec7eb4ba423f1f78c0cf77d68d85c57923f1375891cb77f7b2d7860dc73119",
     "dd9516692016c316360f23d143976f2959bc8b5c29ed86b50f9ef07f9e302230",
     "6fa95aa290ed29ef8b43c7eb1234323769f019e20c28d4c54b3c8650ab7bb9b7",
     "212e3f2a4411cd755053db70da51de907cb2d7e24cf50f541c0920131a47c3a7",
@@ -8002,16 +8001,10 @@
     "4abf119b5c87dafb5577257624f241b00e1bf8d16570979c295f60ee01b13560",
     "a44333c437979d13917109bfbec6c018f62749406db14fe2e846a9cd55d55201",
     "0cdc6374a4598e0f10502ac0fa0091641f7b8c6f245cd6a2445ec1bc6463d6ea",
-    "8ce3ed06371b12eb2999f4d1312ce192ee360cc7ea7b96f1902d039ca1a96cdc"
+    "8ce3ed06371b12eb2999f4d1312ce192ee360cc7ea7b96f1902d039ca1a96cdc",
+    "ffb78a60c96f61ae450d6e3b9597f1667422a7cf0666b6f8758d65d86e52d23e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "비건뉴스",
-      "title_en": "기관 10만588주 순매수…인텔리안테크 17.84% 상승",
-      "title_ko": "기관 10만588주 순매수…인텔리안테크 17.84% 상승",
-      "url": "https://www.vegannews.co.kr/news/article.html?no=415972",
-      "ts": 1796329416
-    },
     {
       "source": "FinancialJuice",
       "title_en": "USTR Greer: US maintains tariff leverage ahead of G-20 meeting",
@@ -15004,6 +14997,13 @@
       "title_ko": "EU 집행위, 중국산 경량 감열지 수입에 상계관세 부과 결정",
       "url": "https://t.me/marketfeed/1090564",
       "ts": 1796383112
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump AI Task Force Sets 2 Key Deadlines for Big Tech on Safety and Compliance: Report",
+      "title_ko": "트럼프 AI 태스크포스, 빅테크 대상 안전·규제 준수 관련 핵심 기한 2건 설정 보도",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63863963/trump-ai-task-force-sets-2-key-deadlines-for-big-tech-on-safety-and-compliance-report",
+      "ts": 1796383271
     }
   ]
 }
