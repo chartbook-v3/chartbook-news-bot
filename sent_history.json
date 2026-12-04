@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796364242,
+  "updated_at": 1796364396,
   "id_hashes": [
-    "8f0d27de04e24697f1aa53824b9356e60e0e4dc90a237c7190ac63ab143c6ebb",
-    "4b75f48b23c49ebf3ffd0c6bd2e9e630694acc8017aad379fe7eb09caa18d250",
-    "b95f24d3f0ceacfe63862d51ef662f1bd7e31814ff6068c979538a0cbd03aa4f",
-    "f1d299c5d0fc698b61495e7b0ed620dd61de9ac76b2874a56b4fd258451b7e43",
-    "b078852b7bbf30e4151cda1a2067b65ffd51ab244814593ff3e4d1517e00b649",
-    "ccab42f28ba96ec1c1b6ce85b1cb082882802e779604e8375d250fe4c030eca1",
-    "e2b0a5d4c0d900529851ffa8dd3d528e26677a7494b79c5a13982c99c266abd1",
-    "8d115e567e763d24f0994fa92edcf11039c1da8702d2e2c38c0f81c1cd8ee3a6",
-    "7d77311833fc1540097ed1c0b524938306c81ce109e100a2af88a385843e0237",
-    "ed6afb3d179b0526750df59283dd905b65c55e2bddf0b2840114f470761d8e2e",
-    "0092c4bfd188652b524d9b1c5b43ef422339b91cdf1eaf30426a924859e515db",
-    "f551ccea9b7a3e66ee25d22a66be725f3e19cf88140647ebf39182b349d8de88",
-    "08b20c3dd7aa0d2e62589256e9efce602c66120abc4db736f34b3787c61281f5",
-    "83a41e3673e8ecdfd874cc01bb27bf0bff38dfc6d7476ec7f56ee3424ae9d6af",
     "21a7ee59d6b02d1f739a3ba7b16864b506debece43abffc7bf8e3d1bf56587cd",
     "f4998c3eca1f5960f208c36fd4dad19d400fff6d7dd12ef8154e0d3469060073",
     "6ed7d2fe1a6ea97f65ee3038fc4dfbd27fc969649bb57273b4c277577609790f",
@@ -4000,20 +3986,23 @@
     "9a8dde06e4e034c722fe44191f67433fba4dbb814c7e3de3285867bbbf0eb8bd",
     "56552d43314eeacf2580072d9c6a3dbc6308cdd742ee97371a9ed4a54057b2d7",
     "92dd8aeb6f7a0c49dda15646d1cd1c67e8739bca242d6c0826fa29c178ab8601",
-    "4a56288e877f44e686056774e082cd81b1957d146a101f97167394aaa8059a08"
+    "4a56288e877f44e686056774e082cd81b1957d146a101f97167394aaa8059a08",
+    "433357bc935fba80ce3a5ab597b8fea12e7218c92d24dfe351e536a4c20d3df4",
+    "0557a20da419b6a6bff59772834b0956026c688322b034c837436aac890cc173",
+    "c41a3e7225dda1ca4866ad17eccb2ff3dea3b1bdb0a0aa84937ff66c123c7e09",
+    "f45d60fe7651999ba06968e65814f0de2af2f43b76b58102337d66289501b536",
+    "22986c0cda50d622f7425b3466ea6768ef0edb879daaeabf3c1d9055b0e53521",
+    "742448a49dda5a2ec97a2de1579cc6edc3b08dd1248d5ec8d2847be0badcd4fd",
+    "83ea582a804712fba3a3cee59e2f761dafb41449841b946a4fc47cc2c7254792",
+    "19a286d2d870ba6c9389c7b4f9c959ad9d0884352155469f0e20c9d49dbdb142",
+    "9f93989a785c0fefce9ff61da1a8e8c99853740161bb26e503de3d4584c771ac",
+    "bd29d0d69a53bfd5bcf4383d0700520a4e1dd34a94201f3872eae64b668ed38e",
+    "d0b03cbaaf7e4c417b0946249a7c20ce7132cf42f31638302fe19af98cc24f2a",
+    "1e65d348f021877fdf7f13bdca2e55d9983b0e3830ec727151f50d66041ceeff",
+    "cd4331ec511f0b109f9628b2771b4f335deda36e77f4ab3a11980cbff533f9d6",
+    "f23912e76f7048c470878ca26e70719b3188207d664669e0aaf165eaf27831d7"
   ],
   "title_hashes": [
-    "403e0db8413fe42ac990a9f780554f198411e51a582d4851307d93e9d6367ccd",
-    "ec6c42f2ed98292b96978f15803279fe6cd965b1dda8f798f9b59a584c580300",
-    "198321ba101628fafb3842aea3ef3635de97778886f20db2afc471ea4addda5d",
-    "ca3ab131e4d9bb847b97dc02b58a92bf3163de9a6b9b74fb347911ee3d8a6308",
-    "d22fddb1bd912628bab47a6d21d210909c7a1be754d092f0cc3181bceaf8c546",
-    "0e1f56d1cf8f17612244e66161ff5a68101454716cfee412ac90f60186c456c9",
-    "0171ad0a43c4c9ab28350664d0376eb9770742b346b2de1c9fd26343617ca6df",
-    "d60c60a08c67ec640e8fe39840aba3161e18fe6d3e8757a1101a4513422d1f35",
-    "2c4fe8db8dc5243b6b56da15f816519a50f71afe591a05ab32104a3d197c9c1e",
-    "4acb84ce4b156fb05530bdb1789aa391a1a8a5f48dc7150e89d889f8bc663db4",
-    "882d631b527197c6d6c4701208231a640d5ab25864304d58b793ddc9f06d45e2",
     "c53aef7281863ad5b5703d88caa365aee74acd8dbf6fe202599ccf13787edda1",
     "9923a3886f45cc764821bab6a4ed016ebad3238b052cae96a9a4a3b20cfb2722",
     "a32995a372de203775b1df4987cf86e40b2f43eeaf35faf0f383edfa4836fb90",
@@ -8002,44 +7991,20 @@
     "07ad233ffdf1a3458ac500931703a155b28a65904749cc2250d1ea7fc0647a7e",
     "7f05973c919159fa414fb4f60c49e201d12dc235c4e54c3e5f9eec1163e83b74",
     "fa300bf9d60aae5f970d4118c0104135697e99b7a09001a200fedf7737f044ae",
-    "9e90e275802758e1d41fd12f9a59fb08b0eb6a17d34fcb54c77bc6ab3c6e2026"
+    "9e90e275802758e1d41fd12f9a59fb08b0eb6a17d34fcb54c77bc6ab3c6e2026",
+    "ee5901f13a5389124e301d0700430b0403f112057635110e17930fe6d615044c",
+    "753d5f85e2853062ce1ba317027e9290dfbe90bf40dbb6ba0d89c6bc4167b72c",
+    "c8d18edcbd95349d37eec13cf13ec1cb454485d69720f5d61d05e32bacc35677",
+    "1c44e35cf4786dacc0c2319fa5bc819427566acbc45f14f509cf6c7693d60d3a",
+    "7001ba09f3d774978b3698e69fd951c2fa0f55f5611b9341f8fd9df4fa6defd2",
+    "95be2793c85447cd345364d03d161027b01c194969e6a500149029ef6878cc13",
+    "d0ae65535ddc6db2ca1089e909b5a504668f32d27f11b016b4366d0449d85f00",
+    "f56cd18729aac8a2521ce3d6e20a7e1eda24e8256f5e388e17aa9ed54e866370",
+    "24f074273b71cf84b6717459694e8d4fd04ea64ed84844b0ee36f50297ccf00a",
+    "c929815b4a4c19a870d819865ef02e9b15ee4f2e5ce09ea31de84aba331c811b",
+    "8fcd70fbe3fa3f260df4dcc77813ccaa2785dcc14724dbfb50dc982b94aab109"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로",
-      "title_ko": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로",
-      "url": "https://www.etnews.com/20261204000004",
-      "ts": 1796313775
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ANTHROPIC SHARES EXTEND GAINS; LAST UP 8.5%",
-      "title_ko": "인류의 주식은 이익을 확대합니다. 마지막 8.5%",
-      "url": "https://t.me/marketfeed/1089974",
-      "ts": 1796313777
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Tesla shareholders set to meet as SpaceX merger talks loom",
-      "title_ko": "SpaceX 합병 협상이 다가옴에 따라 Tesla 주주들이 만날 예정",
-      "url": "https://www.streetinsider.com/Reuters/Tesla+shareholders+set+to+meet+as+SpaceX+merger+talks+loom/27433012.html",
-      "ts": 1796313809
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "HUANG DISCUSSED MATTERS WITH VANCE AND TRUMP AFTER LEAVING HIS CEO POSITION.",
-      "title_ko": "황은 CEO 자리를 떠난 후 밴스 및 트럼프와 문제를 논의",
-      "url": "https://t.me/marketfeed/1089977",
-      "ts": 1796313873
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Nvidia CEO Huang: Do not believe Trump expects anything in return for getting me reinstated. $NVDA",
-      "title_ko": "엔비디아 CEO 젠슨 황: 트럼프가 나를 복직시키는 대가로 어떤 것도 기대한다고 믿지 마세요. 엔비디아",
-      "url": "https://www.financialjuice.com/News/9878477/Nvidia-CEO-Huang-Do-not-believe-Trump-expects-anything-in-return-for-getting-me-reinstated-NVDA.aspx",
-      "ts": 1796313881
-    },
     {
       "source": "MarketFeed",
       "title_en": "HUANG: VANCE CALLED ME AND OFFERRED ACCESS TO THE ADMINISTRATION",
@@ -15004,6 +14969,41 @@
       "title_ko": "AI 해킹 위협 커지자…금감원, 대출중개법인 보안 강화 주문",
       "url": "https://www.yna.co.kr/view/AKR20261204077200002",
       "ts": 1796364241
+    },
+    {
+      "source": "전기신문",
+      "title_en": "‘K-전력기기’ 수출 5년 새 2배 껑충…무역의 날 수출탑·포상 대거 수상",
+      "title_ko": "‘K-전력기기’ 수출 5년 새 2배 껑충…무역의 날 수출탑·포상 대거 수상",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375698",
+      "ts": 1796364266
+    },
+    {
+      "source": "Seoul Economic Daily",
+      "title_en": "U.S. Jobless Claims Hit 57-Year Low While Korea's Benefit Filings Rise",
+      "title_ko": "미국 실업수당 청구 건수는 57년 만에 최저치, 한국은 실업급여 신청 건수 증가",
+      "url": "https://en.sedaily.com/society/2026/12/04/us-jobless-claims-hit-57-year-low-while-koreas-benefit",
+      "ts": 1796364330
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Citigroup sees further gains for European equities despite uncertain outlook",
+      "title_ko": "씨티그룹, 불확실한 전망에도 불구하고 유럽 증시 추가 상승 예상",
+      "url": "https://www.reuters.com/business/citigroup-sees-further-gains-european-equities-despite-uncertain-outlook-2026-12-04/",
+      "ts": 1796364333
+    },
+    {
+      "source": "한국경제",
+      "title_en": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
+      "title_ko": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
+      "url": "https://www.hankyung.com/article/202612049875i",
+      "ts": 1796364393
+    },
+    {
+      "source": "한국경제",
+      "title_en": "[오후시황] '오픈AI 쇼크'에 코스피 3%대 급락…삼전닉스 오전 상승분 반납",
+      "title_ko": "[오후시황] '오픈AI 쇼크'에 코스피 3%대 급락…삼전닉스 오전 상승분 반납",
+      "url": "https://www.hankyung.com/article/202612049934i",
+      "ts": 1796364395
     }
   ]
 }
