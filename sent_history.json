@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796385302,
+  "updated_at": 1796385454,
   "id_hashes": [
-    "540efcb2c64cb8384c49c246c56e62f4fb338dcb914e5d64b18a5d5781332850",
-    "28008298b9a95b710ac51e1a4e944bbd72d400a9fa1c681ab01c942f95c28d96",
-    "1b1735e82e89419c652867f4cb0d5a784b66f895aa5e0f7413fe3b994e39fa07",
     "bfdd3b1f6a63fe6d726ffbcb653a88df8b62aeb65aa5867d3a9bd70579adbafa",
     "1e5dbf9deedbcb8d69978dd43435115586b7ffb4661062c9abf99ffd30aa4c21",
     "349e1d1a62eceaff2fb5c5cf78a36931592567dd789ce2a700097b8af3be0556",
@@ -4000,11 +3997,12 @@
     "7c805cda3f1fcd6f8d8511d3e46151a7db13b616ba88c27c7d54cd04b2412a81",
     "a54c804f8be41c1881e1191de9d396ec9dc2b3bb10e9808a638a1ad26401dbea",
     "9ec138358e30bf08076ba3a72d12c80fe6f1d1afb5bba99cb4c06c680fbe9b43",
-    "2f065f0a1ca89fd1cc44ab6d0c32681ddf95633c949b47cd0464ceef4ea221ab"
+    "2f065f0a1ca89fd1cc44ab6d0c32681ddf95633c949b47cd0464ceef4ea221ab",
+    "811049e3a6da14bb48b185405ebbac3334b6e07f6d064d644ee2052a7a17dc8d",
+    "d493c4d255b3944c79080926b08898f6f77269a2f0b5f7820dcc8ceef3f85ea5",
+    "58ae87de61a383c6ecfefa426ce2b93f56627aa56711a917b7e20bcbc9c97a88"
   ],
   "title_hashes": [
-    "d2d7713530eb8c95320cb0d73e929e05e0d7007ab07cbd778c4519f13eca319b",
-    "e76af4e16a2c8b36a1c92e1fd19cf9be83501c57224e816dced3322f28dd3fe2",
     "c9ae329b5a097090ee683f183aa7598cdf7961fa6838f56a66d2b25001b029ac",
     "35e8387ddc7dde0ae07d7f08a5bdccd7c1ab1b1c97ebad91cf16cfa77934853e",
     "2a225681b25c1b30cfa543e0043e0dab6fc2f6bc57f71b0a197189800852002d",
@@ -8002,16 +8000,11 @@
     "755bd1e7f2c08f7098fece03af56d4c69bf00b2742ed442f75faa9f0639de29a",
     "29d8c4ffd9f0b4d3821b086f746c363fbc559d68e24532197170f91c9a4d2646",
     "ced908b92f576b639a785a31600d3aee1ff5d76b28708062e1a175ef6ead621b",
-    "ba2167e8760a295304e9e6d01a79b8ebb61057ae60442fac9dd931e956de8aed"
+    "ba2167e8760a295304e9e6d01a79b8ebb61057ae60442fac9dd931e956de8aed",
+    "017048a78dac285897f736594c58bb6c66cba041116527490c684300d8d1b2f0",
+    "3013ed1459a8908bf6a723d3e2a9de3a7d1ca34d3f3cf3b7d063417d75d8b19e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: JPMORGAN SAYS BITCOIN AND GOLD COULD SOON RECOVER AS TRADERS BEGIN CLOSING SHORT POSITIONS.",
-      "title_ko": "JPMORGAN은 트레이더들이 매도 포지션을 마감하기 시작하면서 비트코인과 금이 곧 회복될 수 있다고 말합니다",
-      "url": "https://t.me/marketfeed/1090185",
-      "ts": 1796331184
-    },
     {
       "source": "뉴스1",
       "title_en": "오픈AI·구글 등 빅테크 심야 긴급경고…\"암호체계 위협 과소평가 말라\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "비트코인: 세계 2위 보유 기업, 보유량 최대 15% 매각 가능성 시사",
       "url": "https://t.me/marketfeed/1090570",
       "ts": 1796385301
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GERMAN ENERGY BILLS SET FOR BIGGEST INCREASE SINCE 2022",
+      "title_ko": "독일 에너지 요금, 2022년 이후 최대 폭 인상 전망",
+      "url": "https://t.me/marketfeed/1090571",
+      "ts": 1796385453
     }
   ]
 }
