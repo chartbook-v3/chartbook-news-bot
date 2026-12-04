@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796415783,
+  "updated_at": 1796415937,
   "id_hashes": [
-    "cef1e14954dc4f74bd8adab761cecd9a8215632abb341ee04389a5a87141d4b0",
-    "9e9e0333ef9c35ecd5a1b1b74062f6aca54d3ec4379ce448c5f3ace755c94177",
-    "33f4d56b47269d441142319f0601d3b3b7328016726a25c3d7a2d94e2a298837",
-    "52998fe7a46b554f0fcc4c9de1c71c1c06adc4f8512fc751af465f8550ae92c3",
-    "d4894ca325c9d02a4f8e8ea69b5f0a689e864294501f93e9e5ee9f144f8c9598",
-    "92992c438f74f49654d5b2eefa8e24774ad613693233054e6d15c907628bfcfd",
-    "1c50b1d6f6291b8e536a9e32242a90e8e26f25edeffae3358a23ad0e85eda958",
-    "773eb374678dc933b5fe025e083c5b8780dd660633adf842978bfa5438b36697",
-    "04b1f49dac6a29f15987b06da663d65551830a42781a5ea56d35d85cbcb327b2",
-    "8a0264cd6c1d48630a85e437132f49bb3423151733a87cd59ecb79b2f4a19101",
-    "33f7637fcb6d94418158c712d3ed22287cfc9acdfd5ad40771890fd4af1566d9",
-    "0009683971b4085c1d6dba3a06ade0e300eeef1e2b4d54124ce3ae9574e375ff",
-    "aecc838cc6b9f9435b3312b9198f936e1831d0a364dc67e24d6f2802bc3a3a9a",
-    "e17a8e1b050db296a3efc55ace42ad78693acfe82b42f48104414db043bcb92f",
     "3f44acc21524c9246d547e0eafd1189d3e26f8146cd1c5bdd9f7ed61cca18a6d",
     "5d9d2c28ced2fb4fedf6c5da98cd0b6a69237ea6bdd9569ffdc3c7780853151d",
     "bc744ed3eed624678bcb0a81627d8dfaa3e8dc7df28a9dae5330e111aac762a2",
@@ -4000,20 +3986,23 @@
     "35f05e26f2c22506a406a2c840a2c1be278249d3f8de50354054c66cc76b98ea",
     "77fa46c93b0e5383df5e2503bc9d1af04b1864477266e2defbb98eb812b16e6b",
     "8dff65040d0962e8bc14a9b71a6f5654ff643ad74f371412b7798ade1cb4ba78",
-    "5c4a26f56d2fdf9517e35106b18b8c721bd2e4cdcfb1a237827faa9c21a9c98d"
+    "5c4a26f56d2fdf9517e35106b18b8c721bd2e4cdcfb1a237827faa9c21a9c98d",
+    "67bd3013c235e7465364917addd596c9c90f07e4f8e09a22864d8e7578969947",
+    "e71bd4680eaf37f9ee13fef6be070e6ab233498911d067d2848480e95c75b927",
+    "0b1d33137cd077135d926dc219f7a23daecc161009063311f2be5553ab32dfc2",
+    "fc55c97ca3ddca81a0000b1658a8b5cdd50af697d650f1c8cff1c80f22000a19",
+    "34fe92cdc7ed6ab98d8c728dbb892049465d8c08cdc4437aa797f5dee3578883",
+    "ffa310c335107de2fefe06023cffecabe3c41ab0a96521934bdd5dff91375574",
+    "13545c8658c3330d17b4904e7c16fcb6b51c27dc50b65928e72d801308d07b94",
+    "3704f09482e1d1e0e5d252d8a107279be0c7745600131ae335eae1ab234e5fec",
+    "b06f28dd6eebcc92746e4fc5d38d46cb2ce8fdf28abda0291bc2639e74a58cf9",
+    "6dc83b9e23c5f8d8d2b8541e90b047ebe5148a6823862f0c75462560590426e4",
+    "04bd291a80ff44cd0dfc94025397dd10cdf3bf3acad7d799074cfa5fcc5c6427",
+    "450ed60600dd67800bf7842886acb7cf9145cf3674e31ec738d56130f6e4aec1",
+    "3749861ddeb54a550d1282417f024ec03f3f6dc97760c3459f617ff82b5356da",
+    "55baec34565392b7b6add02ec53bec27c5dadddff87dfd3b3d276780d017dc18"
   ],
   "title_hashes": [
-    "dc2e572087e0a2430c3556f9f76d4991f12875d77d144c62853437d1e86c0685",
-    "9b4ac7eba394234047661616b8866c3de12f47103ed5553a2d2f370c666a075d",
-    "75596eb72a8b19743e57cd9af42f3f444e4f08d3baa2302263f10e39f48f728f",
-    "ee1c7c1fcbce1832e8b2485532b35b77bfe9bf91d82e9b0023b52aae2bf0442c",
-    "e1ee6b2ddebd1ffce0b2d4712a145902300af6810b9a377d3fb50a4758320cd9",
-    "58542adb1e0aba39128a97d5bdadf9828c822a1bd46852a474fcdfa3e823d038",
-    "dbb5375d190b6f8118e271ef799555559cde1901a35357b7f60fae789e6bad72",
-    "236127402453724a36fafd3a6e2475a032898c8cc2045b4e6ae40f721ccd2ba4",
-    "7d851d16c7bc77d359d1f92710ed9b0bcc3dd49e13d020d00f9f8cce3569be45",
-    "a0865ed89f595bf7222981c4f9fd6ce2e896e99bf90a52236da7030f9c99221c",
-    "0080529025aaffe832875f5d6a9300a83e087860a9c7e70dfb12ae61ba84b55f",
     "1f7104cc265b28e34a959503a242d6cb0d073a58cf3ac21183c747ca45516549",
     "bbe770ea84df09aabcd62b927fecf7ec86af401650d0ab7b4a81908c5636c5f6",
     "e6c87dc8253331824f5aa13e4cfa0145159c4a0d58dbeeb373ed28f8d27259d3",
@@ -8002,37 +7991,20 @@
     "b08f64f7158a10aa2e2fc0ac7e58064af3038d8812e3b1d080d35e1442255a7f",
     "72e65f86ad1417053af17e3cdd1d929c05ca1413a3367e15d57127b5557d4b02",
     "81d692ebde741b106c5ed77b923ca35a1a203a12c1bc98e8144e9300729ac2c4",
-    "846e580003b6f97cdecee06906c43734e3c82dba53e7392e5cebf028be659a68"
+    "846e580003b6f97cdecee06906c43734e3c82dba53e7392e5cebf028be659a68",
+    "d574abb0d20b873b07ef46032bdd19925900d8e788b5c6abe60352164329004b",
+    "55b76531f110c4baeb0ff04a63cd8c140b8bdadf90223dfcf0154bd584ff38c0",
+    "e8a52d4f1db2859f0c4799fe20d86462ff332aca719aeaf6a449210c7a944af9",
+    "a18a323e9255c7bd647a4c7427443f2f44f738d39cb53c2ad9e9a0220a5b794e",
+    "738e67fbf982f8eac4240bc11fb05d78cadf83aa44a478edf82e1df54324413e",
+    "7d0a106ff2ec2e36b14447480f29944cd4622ea69ea4486b36549272a0577122",
+    "67371ad15efa6495090eaf27786eb2dc83b6c8690d61c5927905e391b063378f",
+    "1dc6a805c6224f33c3c2185c1a28c496df871e92fffa32c5e566bbb3e4aa787a",
+    "de28cf99ca8c6f75f1a6585bdb4f3d2f9300007c088182dfcf0790aef2da598a",
+    "17202d08694032c9f07aa04e810276e340519efceae0493b4d12373d15931751",
+    "c7198250c155d0aa8f80175bee3decb51bf00317a4ada8b586ac2efd4700c4c9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "Intel Expected To Debut The Entire Core Ultra Series 4 With 6-28 Cores SKUs On The Same Day, With BFC Variants Coming To Retail First",
-      "title_ko": "인텔은 같은 날 6-28개 코어 SKU를 갖춘 전체 코어 울트라 시리즈 4를 출시할 예정이며, BFC 변형 제품이 먼저 소매에 출시될 예정입니다",
-      "url": "https://wccftech.com/intel-expected-to-launch-the-entire-core-ultra-series-4-with-6-28-cores-skus-the-same-day/",
-      "ts": 1796356803
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Softbank Group Shares Drop After OpenAI Report Sparks AI Worry",
-      "title_ko": "OpenAI 보고서 이후 소프트뱅크 그룹 주가 하락, AI 우려 촉발",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/softbank-group-shares-drop-after-openai-report-sparks-ai-worry",
-      "ts": 1796356979
-    },
-    {
-      "source": "FT",
-      "title_en": "Anthropic data centre partner Terawulf plans $5 billion bond sale to develop Kentucky facility",
-      "title_ko": "Anthropic 데이터 센터 파트너인 Terawulf는 켄터키 시설을 개발하기 위해 50억 달러 규모의 채권 판매를 계획하고 있어",
-      "url": "https://www.financialjuice.com/News/9879358/Anthropic-data-centre-partner-Terawulf-plans-5-billion-bond-sale-to-develop-Kentucky-facility---FT.aspx?xy=rss",
-      "ts": 1796356983
-    },
-    {
-      "source": "SemiAnalysis",
-      "title_en": "The Everything Store Now Sells Annapurna Silicon",
-      "title_ko": "Everything Store에서는 이제 안나푸르나 실리콘을 판매합니다",
-      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
-      "ts": 1796357044
-    },
     {
       "source": "MarketFeed",
       "title_en": "CANADIAN DOLLAR REMAINS CAUTIOUS AGAINST THE GREENBACK AHEAD OF DUAL JOBS REPORTS - FX",
@@ -15004,6 +14976,34 @@
       "title_ko": "이란은 기존 아랍의 중재 노력이 실패했다고 믿고 영국 국가안보보좌관 조나단 파웰에게 미국과의 중단된 평화 회담을 재개하는 데 도움을 요청한 것으로 알려졌습니다",
       "url": "https://t.me/marketfeed/1090899",
       "ts": 1796415782
+    },
+    {
+      "source": "한국경제",
+      "title_en": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
+      "title_ko": "정치쇼 전락한 젠슨 황 청문회...고용 감소에 대한 Fed의 자세[월가 백브리핑]",
+      "url": "https://www.hankyung.com/article/202612050928i",
+      "ts": 1796415867
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US OFFICIALS LINKED CHINA-BACKED HACKERS TO RECENT CIA AND FBI COMPUTER NETWORK INTRUSIONS: NYT",
+      "title_ko": "미국 관리들은 최근 CIA 및 FBI 컴퓨터 네트워크 침입에 중국이 지원하는 해커를 연결했습니다: NYT",
+      "url": "https://t.me/marketfeed/1090901",
+      "ts": 1796415869
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US PRESIDENT TRUMP REITERATES NEED FOR LOWER INTEREST RATES",
+      "title_ko": "트럼프 미국 대통령, 금리 인하 필요성 거듭 강조",
+      "url": "https://t.me/marketfeed/1090902",
+      "ts": 1796415872
+    },
+    {
+      "source": "NYT",
+      "title_en": "China said to have hacked several US agencies",
+      "title_ko": "중국이 미국 기관 여러 곳을 해킹했다고 한다",
+      "url": "https://www.financialjuice.com/News/9880765/China-said-to-have-hacked-several-US-agencies---NYT.aspx?xy=rss",
+      "ts": 1796415935
     }
   ]
 }
