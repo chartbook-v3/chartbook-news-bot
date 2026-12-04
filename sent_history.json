@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796349826,
+  "updated_at": 1796349993,
   "id_hashes": [
-    "9f458ffc0b3e4d38b33306088959bcbc81065c82b7fefcaa8e6d9ec553e2cd41",
-    "4a372cd763b4146a81fb683f9738c0b932e3ac25e69ec4a1dde8fd8c29872a40",
-    "c1080d5ef02179eb3eda0680a6dc25bf9b66220625ed7a753c0ad31ddfa15e4e",
-    "e879153a469a76675db3e1b91e7b9da17ea6fc989fb0bc35f2ec7ac4a21873cf",
-    "a5b9035f689c5640adf8d9a4bdd34cd57ab958f744d586020cb6d2baf01a5b7a",
-    "d23fea9b04d9dbc551dabda94f29a1a5a63f22061f018e6cb43f069b564c83ac",
-    "c681261f6963f1e3492b61b71076e78cd2d86ae50c880539ec0fc3ad5d7a8442",
-    "9753f6ac7ef07b092a10034d540f03df9cd3c686c810c97b1d94db59e7c5fd8a",
-    "e539a18ef007e6f0899b59ef042c95b8c4a6cf8f7a1f090f156fb888e1556c5d",
-    "a5927f96200ae78d8b7935f45fd911aba8dec1626e102a2e59769466f89f8766",
-    "97111872d933b24d8f764e094018222826316d6277667f8e06f04b6106259260",
-    "b623fb616eea09fd35488b70fceac976c9c0961df493a51030094d01248f2986",
-    "bca9366fac3d46d5101c473ed3e28fa8d8713e1f83355b153b9d529523bdad02",
-    "be94cd85df12daac6f6b5c0b332c6a7e1ae888bf70c7a518e8d2d1302c0b1da1",
-    "5e95eee2f6663e92001f5eeb8114c1d4137aa06458255faa528d5aa7a51ae9a4",
-    "8e83086df734d048bf465a70dc20194c66ca1269d1dd622c60efbe9dcd35c0d8",
-    "4899e8dcdd1fcaf8fd4211d5f91d7f3c3e4717cf5e826f49bca34c8b8b4f5fba",
-    "44e28097b2b90a4cda009e231656e4fb18678066ed2cf49a6748907c7dd3d145",
-    "a9b19e088a3efe3aa493047f8e34cdcdd22bae7c1ea1cfdce413ef2e9d801d1f",
-    "2903801bdd1ba12a54bc99b1f8af4e1d87e1fb91bcaf1501e4562bbbec2b0244",
-    "077fbdceef5aab45317a088628dcfa79ba9ecb6b7dc7394ec6b077f664ffd020",
     "b7562c415dfc5697ad376c9b316ee9f55d8d9a5e6e72bfda0fd4db29ba99751e",
     "570bf66a8443a9a2e291a374bf08d069faff407aa84f8c06a6953494d195114a",
     "f98347dd15a4d0ce350763ac6521206ac9aee705f34b706d817ba24a91342e3f",
@@ -4000,29 +3979,30 @@
     "30f948c1a9c20f472bd3af44fc8472cdd7bd078dd25d2433c942980f66e77435",
     "3b99b0e30a2ca2e7eabe453faf066721c6602fddfa0b4147a0606a18d0b931c1",
     "28e1a48313f0fd92b445cc90539a40cefc3a3570e0edb87469dfba1f7dfdc07e",
-    "4bdd875ce94931e461a3d5a21b0c01799afd152b446d0b77da3be3382acb7f1a"
+    "4bdd875ce94931e461a3d5a21b0c01799afd152b446d0b77da3be3382acb7f1a",
+    "5de2bd8a0c1fb9f2adf0c1907fe0feb65a610890c0b7c6ebc47153a9f2287611",
+    "eb620527ccf17d0872bef21d9f4198f6efdb5d28da77ab2ab7010f4fe82b6bae",
+    "935ebfef0033f6130ca6497e8a3e968e2ef85247ebdf31b5c7825417e8f49c27",
+    "547e0de6fdf5891c6e84ca84b73662c2f7e7be6fb118292b783dd23c8ff80424",
+    "4790c21c6c0e7fe8362b81cc665a392eff720a748e4e4ede9c6a9b828c771f88",
+    "6e329d184a9c50ba28ba4f158cfe269f65b77311816e7494929da0e5447a641f",
+    "96069e137733535ca0d921142c1e097fc9ea3e7bf2fc5e5fac4ce920d0ffd144",
+    "d5d70a959d6685ccbb1cd1f273d42d3d61e634c7318d151f500adec060903c34",
+    "5d9e59749e2e966d2934a491fe9cce82026d9783f155cf63ad7728ee9d69c381",
+    "e2100159798c75fdaf7eb87f11417acac9b94d6a4a444e6bacf13dfde56cf955",
+    "66a6620fcd4a3722a57588b4767a4c2c45558dbb6246001caaca72c2ba58906d",
+    "07b95e614496944807c52dd15d41a666fbf290b879aed7a944c7a84649c813c0",
+    "644ad4e82f65e605e24de72a26cffbf753243afc812466cd72930f3e5a22c2b9",
+    "b81a56e9bc01999dc0f5b29de9e6102025f45cffb857f6eb8400706cc381932b",
+    "d135eb7348d0264fdef41861b5e6f14d263474749f8926653bfb8f77c23b178e",
+    "333e0b91dc831f6abc09048de295d566221c19551667dece349d7f7f4a36086c",
+    "d812bb757f2aaf0c5ea387a9619902a608cb16b9b52ab37b3adb3cda805fc726",
+    "f58242b28371ff2dccc973dce5dc9b8ac73183a1150394ca5f7360fd0e45ec67",
+    "f2b23be94168173518274a38e690d479034043a83341cd2ea21dcea9499553cb",
+    "a21ea83d93a59a0cda5267e4cdb022e4d5df74148b2d9170f2ea9a13844c1288",
+    "9adfa3f137d35d9c984e210fbace21961c1af6eefd57a317e30747862132f9d5"
   ],
   "title_hashes": [
-    "9933c089cca7ef71a418e0bf730e35aecc6737ee5f5601901eb22bc22c99e6ed",
-    "3122cb3e34e3d396bbd516f33b219e0685cc53b43827c7b0284dbcfcaddf3be9",
-    "a50bd5851fcc9839cbb9b9a9c39a125889d9000f570339793b49f75eb73c1057",
-    "d128354c0eb9f64701cdd32e6694a462dc9a825c819c2fedf30bb0f78a84cf39",
-    "3efad0d22ae43061ec50202716b72a0ab1970eab7a19c26f35e0830cc5eda9b1",
-    "9883ec57656cd35c8d14e4782ad5e0c1c96258ea0a711deab05c899724b6dff2",
-    "b1cae17a26586b0ccdf29a94b1967d19fc79c8c670878874595bff73f3b8261c",
-    "0f11ea650994c9a14ef3198ee8bdd64dc91a2d5efe02e460827b0d6f6f3f431a",
-    "99797c20c894250196dd3091f9d8a467c9454d3a6ae968bf678e71de8e6a8498",
-    "840b8ae55f15d2e39cd28cf243422d0b5e3971a59451bdfd1014f03d64e72ea0",
-    "b9d1ce93763d4b2da9d507e47fa5616d100f777ac9610c629cf64ed3c2f4875d",
-    "af69ec29b41da6a34c3a5c5d70046de3bf8ed17813934dac84ee84a78a0d6acb",
-    "b37b640e770644d76b181e788813dc701bacf477cf474ee5237882cd0e63bc7c",
-    "0885141815d32b25ab693487781166cd8045c4683b0bd6bf9fc575be13fa8b24",
-    "13453e2f87ccef848fbf3187bdd7760309d6d14ae74ee07162cd53d901a37bc4",
-    "3a2a4841c5b853be7ecc9a2f3d760c2f82a5e6aa2a77b4c8bf5035d9ffcbbc9d",
-    "5648231435d37b50d4dd0dcb3ef8be79d2086f3f63c3572708fbd0fa247445b4",
-    "67fd4e4e9d59edecf5a6ff882bee32eede37ba5ec3cffd6a4c62b165725313c0",
-    "0c228b5e64e7b92925deae3875540f629300ea05434900aa695a744fa8abd5a3",
-    "db7a87f664d23b32d91725da25bd89ac76520c31bdaa2853c18818cd5e67351a",
     "bf4ae200a5b97cd72db653b59a029e06d427ca44aa8530533592c5bc45d1acc0",
     "226e31850fac60e7ed5251ddd5224432f80f2446ddd256f963f257f02f39a973",
     "e47cc807f806fcd2486f0635c42507df7bede7ba9abf19d3d9fbd80d9fd80065",
@@ -8002,51 +7982,29 @@
     "3378b0e0f01288dd8d737071872c29ab959feade38aaf57f6ab82ab0c0ea114e",
     "fdd1b9d21234d5357d918c47167023964c721f15c4246c8e8022356d828c7e14",
     "3c1755f977a3e3b3c9b3cc5ff196fa36da8df21b758571f8982bb640f5acc824",
-    "5a0f5fd0d2dc5f2f0009feb085597a8d4074068f7a39ed45a424157a0ded5428"
+    "5a0f5fd0d2dc5f2f0009feb085597a8d4074068f7a39ed45a424157a0ded5428",
+    "a59a554b142a2b2b9ce29c5b69d827c15719bf1a27fd5646e9565bcd269546fe",
+    "a3674bbb70f2138dee457fa4ce88ddb4e3c87b9fad7730d5b27a283735b40146",
+    "f46800056305658a97d22a9c54dfc0f47d2279d9f25a3fed869cadaef64dcce1",
+    "6ba21053e9d41e4dbc59c5099baf7fb1536527c75959fc1463a861ed3859ba35",
+    "fa3dfb60f9462ddacef1f0f7d6f9130d62f4ef315c1f1456dd02c2c3a170013a",
+    "9f5716adf2f034cf9ace96dfd2a06deafacf6c2358a380f7939195d78ea70bd8",
+    "81ee4a0d7986d841f091c5428e7c2be6cff28f2711e767b85516bfc52f50f8ea",
+    "c042f29ef512d930c49673621cd7b2b51983cf9e79e3432a8a934cbc06529f0a",
+    "4e72a2968baa36f3456e42947226aa2dd5de3fdd35ac1a8190e56633c6eb0be6",
+    "1493f891f3e2264d8b30935f3e409be7af280fd8ef0e65cedf5762ac405a2a88",
+    "a949c5ddf316f63fb14aa28633f184468687321f4fc79593dec69391bc30757e",
+    "c4cb8dea9012c2f1cda5ebf9a3232ca03e527207492fe9aedb3371017b73b88b",
+    "d64464028bbbd1ee4ebf0d9a5869d4bd636cef9a0ff44db3880d97dc28b6960a",
+    "bd564325e609a2319b01488dfba1243afc4946e5097ac5512a39ce03dd1acce8",
+    "a20fda8e6bb832c61a89d93808ee291299125ea930faf15d9a2de9c1e405000f",
+    "a7a374eb64b6b93f8d2a2885b250cce636b221776220b4558d7634f1e2f6deb3",
+    "519dd0fe760f93b4bbaadf4006ad13c317d871e7cef9e4dd0b8b2b29ec7984af",
+    "713323248233d021ad901f721338f37b29aaf2fca6c6255b193b8504db695824",
+    "5961ccc6eb01164fe22ac181bedcf5645ad80bb56456d0b013678528d1d8e71f",
+    "a8f8fd7f8eef7df5155f8e9ec817f408b13a4ab77f323852f77eda4b6b7b50ac"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Senators write to banks questioning their handling of Venezuela funds - report",
-      "title_ko": "상원의원들이 은행에 베네수엘라 자금 취급에 대해 의문을 제기하는 서신을 보냈습니다",
-      "url": "https://seekingalpha.com/news/4679119-senators-write-to-banks-questioning-their-handling-of-venezuela-funds---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796305122
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "OpenAI reverses stance to cut off Cursor access to models, reaches new agreement",
-      "title_ko": "OpenAI는 모델에 대한 커서 액세스를 차단하기 위해 입장을 바꾸고 새로운 합의에 도달",
-      "url": "https://seekingalpha.com/news/4679123-openai-reverses-stance-to-cut-off-cursor-access-to-models-reaches-new-agreement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796305126
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Evervault Urges Businesses to Make Cryptographic Agility a Priority After NSA Post-Quantum Guidance",
-      "title_ko": "Evervault는 기업들에게 NSA 포스트퀀텀 지침 이후 암호화 민첩성을 우선순위로 삼을 것을 촉구합니다",
-      "url": "https://www.streetinsider.com/Business+Wire/Evervault+Urges+Businesses+to+Make+Cryptographic+Agility+a+Priority+After+NSA+Post-Quantum+Guidance/27431827.html",
-      "ts": 1796305188
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "US Jobless Claims Drop to Lowest Since 1960s in Holiday Week",
-      "title_ko": "미국 실업수당 청구 건수, 연휴 주간 1960년대 이후 최저치로 하락",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week",
-      "ts": 1796305278
-    },
-    {
-      "source": "데일리안",
-      "title_en": "한화 방산 3사 ‘글로벌 전략대화’ 개최…재외공관장과 수출 확대 논의",
-      "title_ko": "한화 방산 3사 ‘글로벌 전략대화’ 개최…재외공관장과 수출 확대 논의",
-      "url": "https://www.dailian.co.kr/news/view/1723251/%ED%95%9C%ED%99%94-%EB%B0%A9%EC%82%B0-3%EC%82%AC-%E2%80%98%EA%B8%80%EB%A1%9C%EB%B2%8C-%EC%A0%84%EB%9E%B5%EB%8C%80%ED%99%94%E2%80%99-2026",
-      "ts": 1796305344
-    },
-    {
-      "source": "더글로벌기빙뉴스",
-      "title_en": "한화시스템, 해남 400MW 태양광 수주…기업 RE100 전력 공급",
-      "title_ko": "한화시스템, 해남 400MW 태양광 수주…기업 RE100 전력 공급",
-      "url": "https://theggnews.com/ko-kr/articles/28743",
-      "ts": 1796305347
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Salesforce selloff 'harsh' as analysts look past dour Q4 guidance to AI upside",
@@ -15004,6 +14962,48 @@
       "title_ko": "\"신발 안 닦으면 쫓아온다\"…코넬대 학생들이 만든 '쓸모없는' 로봇들",
       "url": "https://www.news1.kr/world/usa-canada/6376167",
       "ts": 1796349824
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Sterlite bets on fiber demand as India's data center buildout gathers pace",
+      "title_ko": "인도의 데이터 센터 구축 속도가 빨라짐에 따라 Sterlite는 광섬유 수요에 투자합니다",
+      "url": "https://www.digitimes.com/news/a20261204VL205/data-center-demand-revenue-market-2026.html",
+      "ts": 1796349855
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "SentinelOne forecasts FY 2027 revenue of ~$1.209B while raising operating income outlook to ~$132M",
+      "title_ko": "SentinelOne은 2027년 회계연도 매출을 12억 9천만 달러로 예상하고 영업 이익 전망을 1억 3,200만 달러로 상향 조정",
+      "url": "https://seekingalpha.com/news/4679392-sentinelone-forecasts-fy-2027-revenue-of-1_209b-while-raising-operating-income-outlook-to?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796349857
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "이노보테라퓨틱스, 코스닥 상장 철회…최대 528억 공모 무산",
+      "title_ko": "이노보테라퓨틱스, 코스닥 상장 철회…최대 528억 공모 무산",
+      "url": "https://www.fnnews.com/news/202612041059515889",
+      "ts": 1796349922
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "XPeng sees humanoid robots surpassing auto profits within five years",
+      "title_ko": "XPeng은 휴머노이드 로봇이 5년 안에 자동차 수익을 능가할 것으로 보고 있어",
+      "url": "https://www.digitimes.com/news/a20261204VL209/xpeng-business-profit-robot-automotive.html",
+      "ts": 1796349987
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "OpenAI 11月营收比内部目标低近20%。（华尔街日报）",
+      "title_ko": "OpenAI의 11월 수익은 내부 목표보다 거의 20% 낮았습니다. (월스트리트저널)",
+      "url": "https://wallstreetcn.com/livenews/3210370",
+      "ts": 1796349990
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "特朗普将于美国山区时间周五12:05参加台积电工厂奠基仪式。",
+      "title_ko": "트럼프 대통령은 미국 산지 표준시로 금요일 12시 5분에 열리는 TSMC 공장 착공식에 참석할 예정이다",
+      "url": "https://wallstreetcn.com/livenews/3210371",
+      "ts": 1796349992
     }
   ]
 }
