@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796379624,
+  "updated_at": 1796379784,
   "id_hashes": [
-    "7d6ab138e964d0a5f50016c4e17d895fce5b75896a6348e4158b25823ccfdb1f",
-    "4efafc980af64e4f70a3e434985f3238560f9533dc740ee02a826a0e8c10b2fd",
-    "f3209ed79fe7776e15823690fdbf53732d5b55688a7ccadf5b6c716ae8459d24",
     "7297dff9a34efb6348050dc8bf88312662bd009d3f6675b57e44af1a913a7f0d",
     "3a0b3a16f186b80542acde97856bbefa3dac195bd359d046d3e5f3cb59bc9f3c",
     "dfb1d11d455e99ef459402d1e443af3a74ba7f1d7c57588c2cceba447a58c3fd",
@@ -4000,12 +3997,12 @@
     "9793969bbb6b4e825b16ff27f0b03f46e89d79bb30a904c48d91e37c108f70b9",
     "48f4547f8c97bbf060d7fc3abe78a45b38e34e9d5a2e21bd9f37b892f069b8e2",
     "97fc8b12cae9eb3a003a7b88f302ab3165c69d5070b2ea407338a0ee1ef470ae",
-    "1dec0a784fd9110a260e5aa02d3d42d62881518eb37bc94fb9bed71267e65610"
+    "1dec0a784fd9110a260e5aa02d3d42d62881518eb37bc94fb9bed71267e65610",
+    "5a52d308181ba49ca9ad4c1e12844b6055bb89914c0841f64cac2998ca0a5601",
+    "95552f06339e989bd512a79a45ad417164e718affb09934c38a07b327dec2382",
+    "64e73f76a47b37718fb8e7d1ee87b0920a882fc2840930ded3502dc60928ce90"
   ],
   "title_hashes": [
-    "b100ce60b6528f164fd9f9693e10dbcf419be55a8b89faa109e185a9a25984d5",
-    "aad6e4a903c6d0c3eefdd7b358f4ebd014ed2f851a81268eb0f38e02323d49ae",
-    "3b44278903b00188fb49bb049e2bc5b2c0998febf9e126e0e90d5fcd8a37be43",
     "77f429243ea87292c72c2764a0c0f46fbdf2d9f14470bc448bf4167300991575",
     "56602cd0901d9b161d11f1664c30d24e98d3e420ef7a9a011a6587935f5109c6",
     "cb1415abb5b8fdb27d9f3307d7f986a2bb0f4964e41e298d9ab71797052abff2",
@@ -8002,16 +7999,12 @@
     "a57a75e2b52ec9a9a9522235f1768f0b6158151e7329ecca20236c9bb3a69223",
     "9817450513a6fb13325c5d85970be2601e888a157b4ce7a3d3a8d89e5879bd91",
     "782f12db3a647194c72f2e02bd489d147af07df92d5b437d807d69a981df8eda",
-    "e1fc770abac9a68849fa3bd0e2bce6ad7e0070e850494503d6e26a69b26db459"
+    "e1fc770abac9a68849fa3bd0e2bce6ad7e0070e850494503d6e26a69b26db459",
+    "dedaf6a4111eae0316afd2e33b54ce85ec3ae596948c83c9073d1e7a2e013ddb",
+    "171f5940631ac3ffc15fc6b6ea490008baa324fd75f3cc1e5af06225fea38361",
+    "c139f596df57087bd9df5869d9d338be8f56dbd853929538f102eca92a0277bc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "AMAZON: PIXELWERKS SELECTS AWS AS ITS CLOUD INFRASTRUCTURE PROVIDER FOR PIXELWERKS ONE, AND THE TWO ARE COLLABORATING TO ESTABLISH A LUXURY PERSONAL MOBILITY CATEGORY.",
-      "title_ko": "아마존: PIXELWERKS는 PixelWerks ONE의 클라우드 인프라 제공업체로 AWS를 선택했으며, 두 사람은 럭셔리한 개인 이동성 카테고리를 구축하기 위해 협력하고 있어",
-      "url": "https://t.me/marketfeed/1090144",
-      "ts": 1796326987
-    },
     {
       "source": "StreetInsider",
       "title_en": "November Harvard Caps / Harris Poll: Economic Attitudes and Democratic Party Approval Jump Following Midterms as Voters Cite Inflation as the Top Driver of Vote Choice",
@@ -15004,6 +14997,13 @@
       "title_ko": "에스토니아 \"전시 상황 시 러시아의 발트해 접근권 차단 가능성 경고\"",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time",
       "ts": 1796379559
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Ford Takes on Tesla FSD? $28K Fathom EV to Get Automaker’s Own Hands-Free Driving Tech",
+      "title_ko": "포드, 테슬라 FSD 정조준… 2만 8천 달러대 '패덤' 전기차에 자체 자율주행 기술 탑재 전망",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63863173/ford-takes-on-tesla-fsd-28k-fathom-ev-to-get-automakers-own-hands-free-driving-tech",
+      "ts": 1796379656
     }
   ]
 }
