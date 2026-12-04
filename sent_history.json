@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796382658,
+  "updated_at": 1796382807,
   "id_hashes": [
-    "90bb4110e6a57935fd4d9a6292bb2a9af81b1a65d84496d6a90a2449723ea9e3",
-    "416a7522f5b3585c98656cbe00d7ebb0f5519af00067667636f9edb1f47fee94",
-    "9fb48fefb4e0ff09436d4a8125f966be5a8626b4e18012732ce2fc198d5ef2b1",
-    "32e4b8740a16942a2908fd9887d80018e2fffe95c53d578014050afedb31d698",
-    "1a6ea4c9240bbb1854dd7ecc9013f57b999ac1a07d506ca8e4bb612337871bd0",
-    "8d1682c04d6001a752d301b68e6af4053f7b9dbb191bc2b7fe137cadcd2dd725",
     "cfe4efc8bbe2e6171f9b7c157931d7da4244d52e8e55970a644118071772da40",
     "11b3363c362f7ef278ce5ab6b4e52aabe4b069eab7b7ed46aba3293dcbf91efa",
     "6bb4a506892251d560d09723229d28576f5b54dc7ac84b64aca69729bb9cb876",
@@ -4000,13 +3994,15 @@
     "61851319c8b72ef465e17c289b32b1f80c15378761657c25dd183bcad1a96524",
     "6e27916fd3551d79cb94ea5ea1aa76768c7006ad82efb10c00581032b7e775d5",
     "1e9212aa56e836d20d11c1bc495e9ea5a5ec10dc14717142a698b547e3f0c115",
-    "96be20390767c8061663b3e1bb2ea12449fdff01ccac280ff29167e823009c36"
+    "96be20390767c8061663b3e1bb2ea12449fdff01ccac280ff29167e823009c36",
+    "b81359d744b93c25f1ab148c34a0a0ac37d66597657f40c757d713bd478c5990",
+    "4a2375139e03f97967bfbc3f7aadc80ad71a7edd2704a32775f2de11c3bde2f8",
+    "25819b7e245687a30ae0c6ce18259962af5c19285f757e065910dd48830ed8a4",
+    "77e11b3ab37bd7b4ef1ff83e6eb4b64918822aa2cbe7a22268b783a03ff2f09f",
+    "3635a341852d3c1b97d5c5aff6b03cfc3ae197d709833b94a2140c94586a4f4e",
+    "6b259bacc6f9a756188da0989de3fa7fa583b0ae391ab37d5e472803116f4e3e"
   ],
   "title_hashes": [
-    "ccbfda6da818158882406509e6dcb66f4def67fe96a884544324cb67015c2c18",
-    "a9bc6d20125bfce04259189db9b12a34b9ace04478d199ba382e035d62738134",
-    "dedd3763ff27a2750c0e23fd960eaa0d241700f60c731d8c84a42b7d22fdfd07",
-    "63881cbb87a08517c08eecb17d0455e6f0c6ae3dd5556cb7920c87831eb14b1a",
     "6d31df5e305a911a486fe802bec32eefd0dbe43c801b72b7fca6543471a5de5e",
     "bd95b993dbcbfd5feb8fff8990bf5ca31f44a1795d730ac03abbb5b958a0c609",
     "560132b7a7c1b8e40131b5bf5514cd2bd85d615a0cb8ddfd4eecb123cc061d46",
@@ -8002,16 +7998,13 @@
     "bd1ebcecde131a95d453bc7815a4f3f92d097d28ed8953a068c186a5883e1b0b",
     "ed8c970321219fc5e9edd5a37a4229abb87bb0cf59e1c057b1f838c279b7a92a",
     "5d1b77c49774958a035bd10317cf5558762895c516d3ebc5414ce1d07a819c0b",
-    "c632298a6cfe82c4f2d9e561df01026a1e0489f20f7b94a2c8a6c044e54a2512"
+    "c632298a6cfe82c4f2d9e561df01026a1e0489f20f7b94a2c8a6c044e54a2512",
+    "3603b5ee4f9711f4ea2fa9ccbb66ae9aece67c6925f3a6fef560fc72bb37497f",
+    "68b705143c009c3017acdb5bcd30bcad0b1e90795826b9e5fa72b1dcfb609fb9",
+    "5ecf54460241ad51bcef01d33db6c13dad2ef1dd8d384be53edd16f9e9ce7262",
+    "a8bef7e66b89a0ea734da4002c6709f8cc65e5f60815d38192e28849ab983614"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国证券交易委员会（SEC）警告称，财务报告领域过度依赖人工智能存在风险。",
-      "title_ko": "미국 증권거래위원회(SEC)가 재무보고에서 인공지능(AI)에 지나치게 의존하는 것이 위험하다고 경고했다",
-      "url": "https://wallstreetcn.com/livenews/3210267",
-      "ts": 1796329316
-    },
     {
       "source": "FinancialJuice",
       "title_en": "USTR Greer: Backs Commerce Dept move to close chip loophole",
@@ -15004,6 +14997,13 @@
       "title_ko": "경제 전문가들, 향후 수개월 내 연준 두 차례 추가 금리 인상 전망",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/economists-see-fed-hiking-twice-more-over-coming-months-survey",
       "ts": 1796382532
+    },
+    {
+      "source": "한국경제",
+      "title_en": "키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도'",
+      "title_ko": "키옥시아 18조원 자사주 매입…美증시 ADS 상장도 '속도'",
+      "url": "https://www.hankyung.com/article/2026120407691",
+      "ts": 1796382680
     }
   ]
 }
