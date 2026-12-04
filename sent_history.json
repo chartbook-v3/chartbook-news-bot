@@ -1,14 +1,6 @@
 {
-  "updated_at": 1796354038,
+  "updated_at": 1796354194,
   "id_hashes": [
-    "f2e81dc4ab387cae723a682169ca8076803f7b0153d121e2a2bd10d66b67243b",
-    "278578c8cdd94ee56deb85352e009fb54bf7711f45c0177d5e189564023e73a5",
-    "14a3a19e09728168dd6b2c9ee522ad58e63c7a94fb0a310905ceec31a32352bb",
-    "4c9d76a25e2602b7b7bec67c1e7cf913ffc2ecd504614140072116e2be48d020",
-    "70ee7ac32e4e2d8c4718ad35099a52797800178802bc46c87ffaa8c390bd9344",
-    "c38b68c505a8e2a1800e1d233646f3529a1e692d34f9438372cf1eaacb2680fc",
-    "a245cc0ce737b3f4978bb69dcf333bcd906bdd9a726c895fec5d115b54f2f60f",
-    "821a30e7f4285b39ad2f52eb037d9d78975a9d4512e4a0fceac90bdac348f42f",
     "daec8ddf2676bb7764acd15c5ff56eca5ef55f3ebcb75dbc58d86a11b78eb2ca",
     "338e6f86f73c7e81c15a22d3bf58bd374d5b3e6967a1c8669b9e3c345183447e",
     "61b3cd7aa9682cc299268fae32ea8f0ffd6884b80ad5a9d1f38719a45dd74a83",
@@ -4000,15 +3992,17 @@
     "a9f469c39df15a74032f77bcc6a16fb88a3a0c8fe8284c9d1f6288ea3527dd55",
     "8750a4983eb10978fc2e9a29421582f66d6e84ec9f7654b7af72a5bb0d9d2bc0",
     "1133f82788ae8f8d6338ee8aa994ad04f4f7fe3f1342690e6797503df5362f8a",
-    "a2d1339c48dfcd46af90c0bd5b7f8aac72cdf23127d3dc230bd4cfdfad862c3d"
+    "a2d1339c48dfcd46af90c0bd5b7f8aac72cdf23127d3dc230bd4cfdfad862c3d",
+    "606d6473d736ef18dd4f499d744fea5caf97b6272e0fa303659b0ead0773401f",
+    "2b60d9cbb53c04d54c1d79ec6cc94229ded6b345e6877bc6b5806d797740de5e",
+    "06c8b1cdc131e8ef7fb02e7b360d894d109189d1027eb560914d3cae5e0806a4",
+    "b90dfa89266290754351a99a610a858c206d1d3d65758cdb78386dfb54482cd8",
+    "23d57b1766c1dd72a095c7511d0e2c5e18938627037248f79fdecfaee0e79a07",
+    "6b22ef143c126781065cc6cd89abd0ea0ccf9f59eee24819193bc1422f36e2c4",
+    "cc23a03a642f9b2de8df2df0725d976bb97a42f3a794745afe86f0b8f8f50f45",
+    "2f4b3e788433492666357e19daf1a528687a85af49283fbe92e390fe68b24153"
   ],
   "title_hashes": [
-    "ff088586e3223b5c72373bc06633c8ea58d80bcc6da79e9c40e8deed43cceaf6",
-    "df7a62455f92290db4ced399bf80dc2389a63ee7279a181a201af29eac992c72",
-    "715637b2f43215598dbff552ecdffe069d43abb140a739cd9f8d3313a79d1bba",
-    "8addf09643f98e186109ea3338852b80af3021eb7a8486599b629d1fa49e3749",
-    "6a9f2ed96bca48b425e23205bd7961096240968e9c69bdde729f290aee9826b5",
-    "d0175fe3b6402d967a9019e941fd1f48bc7baa06be65289e0a12a5c2f6bc91fd",
     "9cd0d6f5ba17cd695acaf7bfc09b74374e6cb5b8c1a8294abe3058a99e5fdd46",
     "a5915b41a989dd354a3635de75511dd9110e433790084edf60c8c22b1d889edd",
     "852618d42466348d966fe756e6b9bdfe69ce98ab4de8e3241201e28618f91285",
@@ -8002,16 +7996,15 @@
     "b62a5cfa36ab1f6a7d3533d999daf36190516445ae0a23361bd2203d34af541d",
     "84780b90e1c56aab3b302d789f78206e183ef3677508313bbe1ec31cfac81a0c",
     "ab26040720ac5faf063b5f21b200ef094cef33d079c47cebed34b9644eba6926",
-    "b185728d1d1529e54d5c5ad0d15e6b4c9c3305ef61c33f1078a074a39e7e41c7"
+    "b185728d1d1529e54d5c5ad0d15e6b4c9c3305ef61c33f1078a074a39e7e41c7",
+    "28e8470144ee89e63349e5914978c38bd5c3fe2012f27c2ff1c574243eae252a",
+    "8d019e9af22b4b1bfa1bdb3bbe97072aec400590c58ed5f5ef64fec855b6f209",
+    "eb3c3bf190fc7b6f138255480652405340ef4af5eed91981f8369bbb085ab7d9",
+    "a17727b0117da4732dc6c9f6eb479b1149b43caf7c331d031cadbe7a4884737c",
+    "7e24397a910effa97edd0696f2c36b6063351bb84eac8e475dd949ad193d84dc",
+    "51c7d3b00d037c4bd6c7b7725b660fbdd8f07f28429b0576cfc85ffddc65f0a3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
-      "title_ko": "Nvidia의 최고 변호사는 Huang이 Megaspeed에 대해 더 많은 지식을 갖고 있다고 제안했다고 하원 의원들이 전해",
-      "url": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say",
-      "ts": 1796307938
-    },
     {
       "source": "MarketFeed",
       "title_en": "RBC: AI-RELATED EXPOSURE LESS THAN 1.5% OF TOTAL LOANS",
@@ -15004,6 +14997,13 @@
       "title_ko": "개인 1조 팔자에…코스피, 하락 전환해 5400선",
       "url": "https://biz.chosun.com/stock/stock_general/2026/12/04/GZUVZEA6O5HPBE3H5P2HOIJL2Y/",
       "ts": 1796354037
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "성균관대·경희대, 고전압 배터리 수명 줄어드는 원인 찾았다",
+      "title_ko": "성균관대·경희대, 고전압 배터리 수명 줄어드는 원인 찾았다",
+      "url": "https://www.news1.kr/society/education/6376309",
+      "ts": 1796354193
     }
   ]
 }
