@@ -1,14 +1,6 @@
 {
-  "updated_at": 1796416104,
+  "updated_at": 1796416260,
   "id_hashes": [
-    "17721a9db84e5e7a78008a9cfe608e689bf2dc1b5f9dfdd471ecbceab4f3e5b6",
-    "931b7ef313dc473794ca0d452a728e2ee34622e5af5ed2c4ed6422aa1577b483",
-    "609cfe17166c1c2c02a0b776b46b826ae48f0ebc9c1d3143db515eeebdcdd9c8",
-    "f1de31daf099b0cbee31441b8c35d6f10441d99f7498f0f1458b359e6e6af211",
-    "70baf2b2d5658b4bc74162d70191014e1b28248c06a520b8b1c21bf11b89125a",
-    "1c72a6c33d5b3d3cf1570e2c552f9fcbc773c15cd588bd927aa935e1f1d3267e",
-    "c8406677f530e2d672fe6d85477f68a9556e2778c7d9f801a0a7b50e0449f72e",
-    "a40d746d35028aa44dbd7b67f4fb03d82a0db5351c20752efeedfb145fcee559",
     "8e1258e60bf4b0c7b77226906192dae08959b2b6f85aa1d2cfcb9c8319a73a28",
     "722567579eb1dbf004e36c1a6ba43ea2d79fc1c3ba9fad5c2afe1aaaafcee817",
     "7557293749173f68aebbd813affc178510222dc0ccd5d0eeebeb6148b60db0a7",
@@ -4000,15 +3992,17 @@
     "fff7b2c71231d5180a873c05c58ae2d2f03462464659e057d1333e5bafcdb6df",
     "1190e84956ec0aa89f399941777783a52a9d646b9c87b6577cf0cdf125bd8e4c",
     "42d763c2cb70b78d85b4d20b2f757f7dc49ec725a511f345a299b4563a9b3cd8",
-    "39dcc7feaa56b077d85c89570ece7da0e05d329004427d27942d94843b51cab6"
+    "39dcc7feaa56b077d85c89570ece7da0e05d329004427d27942d94843b51cab6",
+    "c20b6c3f3d22dcbc0cffeaf22c694a1501b000bf96145443c4b834f89feb5f8c",
+    "ed1c862b093c988ac1bfd8fcae18f17f94ad9c271cc2123fdeda3636ec5b47ab",
+    "1ef4de9db530c69bdab787eead3ddad610dd50d6da2a940a05d638403d800565",
+    "6479d853d6cf843d1cfbe4e54fc112b3a28ef5aeba51a564cb0bc08881c5a8b5",
+    "ff26dcbff0bb15735a11201e22733b735c3b6d38741d8c52cd16574a7026ea52",
+    "798e1124a869aaa18e87820f74c1d9089cbea2e7f6b0ef03c1e1d7a8648b74b1",
+    "57a2dc43b23af0a8b8d7d168ea25c6f10244c20aa5836ffceb0d494c05e7680e",
+    "2700ff48dddef09f11b54c5ff855b8634845a6827a04e385d648103752c795c1"
   ],
   "title_hashes": [
-    "8d8f9b1402906e0bb2d212caa8c8ac807b5a5f1dc8f7856fcaf528788686e59f",
-    "f944fe8a1432ce6cce54193f036be06e54754e46415202af36d14fb8527c06dd",
-    "6d6b73e365412759d60a419b62655753a3e8594ec072f0ecb86c4ec9c2a8a417",
-    "4f967983923346bb388be17deab7e16f418868d832cb18bf4d083bb3fd10002b",
-    "59ffc054ff8f3f2b050070bfc3087be30a77ec5f67c189b0950d4173eaf66fe3",
-    "5005a92d0df0f9601cc5498876c5fed8b3d2c4d5b701a0da38f17b108209417c",
     "af83ade2b6296f0ad8306e833a5fea7d0dafb94e3a075a584251455a5919cb4c",
     "1bf5e2d66c87d429e51cb1a66d9040dc22debddc59f2574852781513d6cf6212",
     "5dcae539ba896951ee59427fd2901769b71aaafd10c574f8db07a9bf5bb8e5ee",
@@ -8002,16 +7996,15 @@
     "26fd23b07fefe4689b21e5d02130cc02c60f314320f3bb90fc4421cd217c11d8",
     "633bbee64e2e02f6a0fab5821aa566989ff38cf75057ee5419e93eb03b094654",
     "3082744024649060eb9e8f01a57fc6f14eae27bd2b81e0f70e304a7c31ea244b",
-    "519ee15b0716d0bd840a837d8a3bb6176cb2c536ff66f792f200c9743ba9727d"
+    "519ee15b0716d0bd840a837d8a3bb6176cb2c536ff66f792f200c9743ba9727d",
+    "e370c539947080d8ca378d2bb08323cb1ced23398e4b0ee0deb58b182f218e00",
+    "aa4272925178cd6c1b7cff40da93c229b5ee7fb96bb3de2eb76b7771f78dc2cc",
+    "433d6f58e16cb991fcaedda5dd6ba095bec99b4bce6c87daac89421446a4ec00",
+    "122a7166147d97ca9a0d164d4c178b5e56c29a4212d54667d85f7541b8d5ea8b",
+    "6a6a8e3db5786ed358a16681756b247897392b188253de1d14afa85c2a0ef648",
+    "ae091f77c133a87d92984b5738a6e39bbd2e7b7a59baf83b630d7f17f06603b9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Cisco, Thales Alenia Space team up to design Europe's first orbital computing infrastructure",
-      "title_ko": "Cisco, Thales Alenia Space와 협력하여 유럽 최초의 궤도 컴퓨팅 인프라 설계",
-      "url": "https://www.digitimes.com/news/a20261204PR200/cisco-thales-infrastructure-europe-design.html",
-      "ts": 1796357114
-    },
     {
       "source": "DigiTimes",
       "title_en": "Xpeng bets its US$45,000 humanoid robots will out-earn its cars",
@@ -15004,6 +14997,13 @@
       "title_ko": "나스닥 차이나 골든 드래곤 지수는 1% 이상 하락했고, 윈드 차이나 기술 선도 지수는 1.65% 하락했다. 중국 인기 컨셉주로는 비트디어(Bitdeer)가 17% 이상 하락했고, 아메세미컨덕터(Ame Semiconductor)는 9% 이상 하락했으며, GDS는 7% 이상 하락했고, 킹소프트 클라우드(Kingsoft Cloud)는 6% 이상 하락했다",
       "url": "https://wallstreetcn.com/livenews/3210874",
       "ts": 1796416103
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国商品期货交易委员会（CFTC）：12月1日当周，投机者所持COMEX黄金净多头头寸减少7,962手合约，至92,562手合约，创七个月新低。",
+      "title_ko": "CFTC: 12월 1일 주간 COMEX 금 투기적 순매수 포지션 7,962계약 감소한 92,562계약, 7개월래 최저치 기록",
+      "url": "https://wallstreetcn.com/livenews/3210875",
+      "ts": 1796416259
     }
   ]
 }
