@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796406973,
+  "updated_at": 1796407123,
   "id_hashes": [
-    "b6dc4c1ee530d0bf0335310f1241076bd1121c4aec01bb71ca07dd474f7f259e",
-    "4c3e80aa1559483918dde661fe317ea82142fd1500bd4b4ccad455d249ca80ad",
-    "4ae3017b8698a912a658b92aa49c4b28ecc860e15c68a20a26c01f9577dce234",
-    "23240bf727cddf9b7008c06f9150e5cd62e51e64c8bb4d6b3a98cbeadc543105",
-    "f1e2f6964dcc09e9bb5bcb9e8dc916dbbf04d8ead6a587491d8b202d3c77f609",
-    "aec866e70889ef3cc2e01a7638989b3fce5dbd6c83fc8ecb412fef5f6028a3ca",
-    "62b78557f05dfdad1473e693308d4f61f06ec705042cd44b628b4312c3ad9090",
-    "eaf5288fbcb2344acb2f03ffc6a3082b00392135ce7987771fb71706f44a6b5e",
-    "a6f0cbeba2b3d89d52666b09a73f13e0e7af1185fc8ab84d337fe9f602579695",
-    "37f5363940d94902cfaf6b3fdb65d95890c723c6e507346270852aabc36a7aee",
-    "925db23852cf5014f4f317391e65479ea5b83338e1b3ffbb25f45af4f3e998f3",
-    "dfe2b000ab4a529b357abcf1960c45a38dd0ec9985cd0b289d17946e0e5706f0",
-    "09bf2506260e0d73cc026d22fbd8cfe03a8b779647ca43d6f2d3576eae89924f",
-    "a3eaf0622a203f7fc86d0272d4d2df0c929e9595287543a8ad355d95b8765b3a",
-    "0d6f5baf38d76ea914cba22da2b79149e0225731a7ce5bb17b14c17a4f32010c",
-    "fcbaac1d36779865a0e7beaadb4dd7aba89890f99e807dd5ccf774411b6356a7",
-    "ec9654042207276f28d95aca9b43ddb691a57d89ad20c2154319af4246c6bc31",
-    "27bf9f74e35bc9c7c826f86953a8f3d212baf651501c604ef1573222c135607b",
-    "b2fc8f47249c68d415b3c9144f7eebd8679263fd799129ee49284e381e972d56",
-    "9a8dde06e4e034c722fe44191f67433fba4dbb814c7e3de3285867bbbf0eb8bd",
     "56552d43314eeacf2580072d9c6a3dbc6308cdd742ee97371a9ed4a54057b2d7",
     "92dd8aeb6f7a0c49dda15646d1cd1c67e8739bca242d6c0826fa29c178ab8601",
     "4a56288e877f44e686056774e082cd81b1957d146a101f97167394aaa8059a08",
@@ -4000,18 +3980,29 @@
     "a3fb68f9fa04fc2cfda02050fd7a7d21913b2ab2e84317e3fac16ca2ff59cae2",
     "e16f74f7781e04392ce0e2a6944c32c0d11b6320b5bb3d7a0d13928c7fa68d0a",
     "3ba72be5747bb499743125c209feed534a0133bbbada6a22ca705bd269f9bf52",
-    "f33dbb2cd913cecb3775512929af1b2e104e5de808ab295f2e3f7920c43f38ad"
+    "f33dbb2cd913cecb3775512929af1b2e104e5de808ab295f2e3f7920c43f38ad",
+    "7ae55bd0b08c335c350372313a081fb4a8d7e164ce541a496d903e042c946de8",
+    "b3c52b33f5e0e5904439352c73929c079a91ed15275847da2f37288241f7ceda",
+    "aa264dcbf028b3cb9c846c112c14f87d6309e6963dde10f74b471012c82fa725",
+    "263ae358c90eb1e2582cf3327b66331b34fa8c38e8b35c59405aefa15e0581dc",
+    "b359e511ce89e904c4a8857951ebc5fd5c0d9f8bfb2d0b052b652aa4a4906cd3",
+    "5386d0611cf426389ec2c295ed8becea10fe97dd4ac51889236228ce56b88368",
+    "35118f9bddf0f13c3abc6f2d13b71012512e159ede64bfca7ce7902170bed58b",
+    "fed1a4752f2a238bc8742696a245b704843a399ed12cad0bcce5c7be4537752e",
+    "9c28b6dbcac349ac2ecc8fe591af41636612eaab8f068e0daf6f4bff8f73dd1e",
+    "efef83f7a6ac1ea5de21524c64fe20a61949d3404ebeacf9caa571d8f28a6a75",
+    "480d98c95570ec08b08246675a09be1227bf705ff3ea8ba0a58df815e45a944c",
+    "42bb036451d1644029d008426dcae42c73795e2b343381917aff29e091690db9",
+    "cf2c1d9d2a73f4fcf34d977043725baae49d365ffe0bf598bc1996004503e765",
+    "d6824a1f7ef178d907ff75a8bbbb360081e525d0d354e7336727333dca4e96a7",
+    "e2132d6f2ee9bf58cc0a85547a78f8d776b5b0e217fcbb24bacee3c90e487a37",
+    "f5f916088966aca198b47674b011016af1ce749efbc02f300247a6e6793104df",
+    "dbed169eb457b866a9fb9ff3ccf43c0ada197ece0a2f3ebfb1c7871f4a52e865",
+    "b8f3f0c4b598356ca97a9322f15ed43ff85fb64f9beed71d60c71d786682ded6",
+    "03a3fd10fd5caefc38d502168fab11501d337a9f7f83c42b0b2365424541e833",
+    "ddff5cd74cf4e1fc0c69d86f37e1826a8ef2d5d77060e9589d4726ca462f2ffc"
   ],
   "title_hashes": [
-    "eb56c710c54c02e21f5b85ed1bb2dc81b566dac4d420fba31618ce60819c01da",
-    "74ede88b058e40211c9c49d13a718208cb801c20ebcffa3aaed40444315b9e13",
-    "23e23258426e5455210e9fa717d15132d8269e47928c6057a83b59334d8b7545",
-    "6f8a773558f9809ec9d9c44572e04c080e08000295b89103f991e830f2fd1cde",
-    "589fa8bfc3158b562f5a246e3fc60a5133ee35ab179e59a2e4f23c874be7fda9",
-    "3290cbb14dee5e74233e668006e6532e9f54d60bfb0879c74b04f4bed474e059",
-    "ff8098a26f4651e29ec125d86bef4f251ccaf6102264104146585f7cc08a052c",
-    "46c7dec5225005b142f36a01117602be03ec6979589ff6edeb07c40814680e50",
-    "b217a42ddc9be6203f09bb3e5cfcd1fab9ab284655997c8fa9019fd3c0714482",
     "afc31c60073127a2026ef7f8eef979b8094751103b37d12a290f901e2eb34dc4",
     "86ee8fa08729a3dec575cb4dddfe64e8810f2949cb6256f6445aaabc7fc95252",
     "129bfadc183fdbb09ee10299121ad6d17ee2f2b290fecf083d720b7cb2d8af3e",
@@ -8002,37 +7993,18 @@
     "02320bf7f7bd6912ba25a2be2d799d4ac97f89d5596b70a22bec7ff5b27e67b0",
     "cbbd2db013a08527ce65b92348c66dedbf6824cc952bc936af4fe7fd27658001",
     "ed3e134ba4d82b81c12a10e0c504f7ca00b31308a6d5d8f2a18006a53a099ae1",
-    "f761a827677497dbda5afe857d8cb62c81376d289957139c1871c5144665e69f"
+    "f761a827677497dbda5afe857d8cb62c81376d289957139c1871c5144665e69f",
+    "a63105de1e0d576961a501c761ff0d6fac7caa2a301c42447a75097cae99660b",
+    "6666e81228811285caecd294699d57c35672d2f5c669bcd422ccc26fddd4df12",
+    "8b1018e4686450b5f590a438e5d92eaa80d9b198bb0f57fed101c45e14c6b0bd",
+    "90894659edfa98fcd50ca890426fe7edfdb52d71992a7be20cd5ea3668bce212",
+    "e6ea415cbf38610685bd54788b2c67abd2e0e3d82a12d5989626e7614709baf6",
+    "f417abf9e7e18f6fd6d6ceff291e9a88ec8a708bf1cd1ba3396500ab7312db27",
+    "7d74474037358ffe87e1b7846c36b32a7ddd6b7f0c4254b69508d0c940c0f246",
+    "3976e06b6871a3a08e44e4ddf01afb94e09e96723cc59012e0fc97365a7f396c",
+    "7bccf93008ac721d71ff0c763ce0befa5f2efaa08ff41be7d8a3dd9526d5846a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "White House: signatories committed to unveiling a roadmap and timeline by that date for deploying internal technical controls to monitor model alignment",
-      "title_ko": "백악관: 모델 정렬을 모니터링하기 위해 내부 기술 제어를 배포하기 위한 로드맵과 일정을 해당 날짜까지 공개하기로 약속한 서명자",
-      "url": "https://www.financialjuice.com/News/9879176/White-House-signatories-committed-to-unveiling-a-roadmap-and-timeline-by-that-date-for-deploying-internal-technical-controls-to-monitor-model-alignment.aspx?xy=rss",
-      "ts": 1796348913
-    },
-    {
-      "source": "인베스트조선",
-      "title_en": "소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대형 PE 등 접촉",
-      "title_ko": "소시어스PE·웰투시인베, 엠앤씨솔루션 매각 재시동…대기업·대형 PE 등 접촉",
-      "url": "https://www.investchosun.com/site/data/html_dir/2026/12/04/2026120480067.html",
-      "ts": 1796349040
-    },
-    {
-      "source": "Axios",
-      "title_en": "Exclusive: OpenAI CFO says trust, monetization top of mind for investors",
-      "title_ko": "[단독] OpenAI CFO, 투자자들에게 신뢰와 수익화 최우선 고려",
-      "url": "https://www.axios.com/2026/12/04/openai-cfo-sarah-friar",
-      "ts": 1796349194
-    },
-    {
-      "source": "한국경제",
-      "title_en": "메타도 제친 앤트로픽, 21일 나스닥100 편입 확정",
-      "title_ko": "메타도 제친 앤트로픽, 21일 나스닥100 편입 확정",
-      "url": "https://www.hankyung.com/article/202612049396i",
-      "ts": 1796349221
-    },
     {
       "source": "FinancialJuice",
       "title_en": "White House: Si force and signatories reaffirm government view that recent US company findings don’t pose immediate widespread cryptography threat",
@@ -15004,6 +14976,34 @@
       "title_ko": "허깅페이스 CEO \"젠슨 황 리스크, 엔비디아 협력에 영향 없다\"",
       "url": "https://t.me/marketfeed/1090821",
       "ts": 1796406972
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "title_ko": "Apple의 최신 보급형 AirPod가 오늘 단 99달러에 판매됩니다",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "ts": 1796406995
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Iran’s Foreign Minister Araghchi will travel to Qatar tonight (Friday) to participate in the 24th session of the Doha Forum - ISNA",
+      "title_ko": "아라그치 이란 외무장관은 제24차 도하포럼 회의에 참석하기 위해 오늘 밤(금요일) 카타르를 방문할 예정입니다. - ISNA",
+      "url": "https://www.financialjuice.com/News/9880585/Irans-Foreign-Minister-Araghchi-will-travel-to-Qatar-tonight-Friday-to-participate-in-the-24th-session-of-the-Doha-Forum---ISNA.aspx",
+      "ts": 1796407057
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "南共市首脑会议聚焦自贸协定和机制改革议题",
+      "title_ko": "Mercosur 정상 회담은 자유 무역 협정 및 제도 개혁 문제에 중점을 둡니다",
+      "url": "https://wallstreetcn.com/livenews/3210825",
+      "ts": 1796407059
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "How Nvidia Evolved from Relative Obscurity into a Trillion Dollar Company",
+      "title_ko": "Nvidia가 상대적으로 무명인 회사에서 수조 달러 규모의 회사로 발전한 방법",
+      "url": "https://www.streetinsider.com/Investor+Brand+Network/How+Nvidia+Evolved+from+Relative+Obscurity+into+a+Trillion+Dollar+Company/27438788.html",
+      "ts": 1796407122
     }
   ]
 }
