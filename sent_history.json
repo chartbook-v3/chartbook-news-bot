@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796401495,
+  "updated_at": 1796401650,
   "id_hashes": [
-    "191117e524d22f3e53acf4c7f282a2d715721635302b328eb9852adc8040908f",
-    "b05a54966d05cf08ac29c600bb4ca37f5028dcb6c46b518d1b0861935e59193a",
-    "e5440f00d98f4550fe8bd4ef2a56c9ebbb5c2e9421400dfb78aa173717e005b2",
-    "d6a34c95cfd65ae6ba976b69f0ffe245530d0babc63fb636495784170338d156",
-    "b3965b571b97ea8ea8e0862a68521fed77916411467d248e38cb0da6bb7198d8",
-    "b7377bc3f9e737ded59b18318c76267e6bed5548ab36dbaab7d9edfd05dcdad8",
-    "7d0335deb65531584519a3570cbefe36408eb87aada7dcd0dc2ed10fc241d6e7",
-    "d48291a03f7dae93e6359534bc513b461bbe9aa6870649da143b3610c703e66a",
-    "2d57a2e222b4682d9f0156b4e8edaee8ec3ab658fbaea061849fbaad8d775614",
-    "dc6fc7aa9a49b98c0884b225f151f9d4895e6dde0559b616c4054ba8d9056418",
-    "4a2548d8d464747a7716d46773f79f22e5c2e4ed791535ff9cb11297926faf68",
-    "6684ae3d278fbabafcbbc8a30d8a4927f3d32db8125a18b1973d2844f3d241da",
-    "51494f93aca7ba2806f2a9a775bb9985da7dfbbac79137b04e6fed64408f0a8c",
     "7b9fcb0e1581869e92132136a0b454f1091112565ad1578e819d7ed1599724db",
     "acdd4fff5ec52c646ca2b8a48ecaa6075a283701b96c424f13b9a98e95c61105",
     "90ca1b4f9e5ae0d210f1f70ab18e0d951fb2e6250c80ec88eea00a5f64ade5a3",
@@ -4000,21 +3987,22 @@
     "afc6b6a2ad2d5cb4c7415ff1868fd1d69400fc9468364ba350c613d73eb213af",
     "fd662055f234e567075179005537e840a5fb45f32bd309a51af6fac1361e71b2",
     "bf4742cdfcf358e94376776c6d5ff62ca7617ada49f3ac29ed86c601360201fd",
-    "18b9b0adada4b6231084bf54a76024c93c0709a155261b09d0acd7841a713709"
+    "18b9b0adada4b6231084bf54a76024c93c0709a155261b09d0acd7841a713709",
+    "54a5bc17c1d8c8886b91ff24a11670cdcbeb5c0f01319e80431778cccd25ccbf",
+    "c8db7e1af9be4c2b82f23fc67fb54801cb4665a35f6e0162fe8b90dfef94f72c",
+    "5e60c4746a2f8e0f0faffd247b6daf188de6647f4d32019eac636eec8bf85e58",
+    "02725caf138af8bdb21e632adcaa15cee417f97ffcbbc33e10d20d65e9c80257",
+    "b8c8d37b9be4e75bea5102b09f0e75879da4b9c7efc8826a7aac01d64c45a061",
+    "9693ab5963d69d5e7b9e41e12d573fd4086e03c91eb3ad48838863f9e1bd25b6",
+    "b1dd9f9a71cc549655c80f497b83519f2b5cbc1c5c12161383786967effb715e",
+    "31bb8f988ae8bc50aeef0aa3e11f0c87ab8e5fe52bfd6b8a43a85a390d2d6b2c",
+    "bd026342b611605bd61b35679b4e6c4a8c8e2617a12d52e908d24109aa336a62",
+    "06c58917f1a942b018dcc8d18721db500bab0b042367c38504f25dc83c10090b",
+    "b0146220406c73b33e8aec24a99861a61d264ce2903b19f7e3faaa605d0703a5",
+    "cd526bfa4d7c3eb0ab977bd85a9bc26abd77723e80177eb6f9abc3576ed662ae",
+    "46d6f7e37582f994df7d3bc2cbe429723d84a6e72e1f8169f4e57506aad949ed"
   ],
   "title_hashes": [
-    "235e11e7a6ee1f63fb49d79eb99ef15a36f7d639e8dc22058b6371ea46e05dbc",
-    "e9a4856674a3167f778d01168aa70de31e05d5217433862b0aedf44f1e64f9dc",
-    "72cf5d1650b46683f9f22ace669c3d0de73d42c3cc953f0f4cdb682ba16066ee",
-    "34724d1b18a2fffa6af169017aa095f8f2c751231961030e3f6158648aa6796e",
-    "52463586d7ecd8323bbe92bfac61b34f4f1e8d0b3ef3f8dcd3c00b1728e35017",
-    "9405190a6bdbe7aade57381a9a5e3103c7f9095ee174b4cdd386018d9da0b7b5",
-    "3a5593791fed20e08c3afd82a5610711e4d6c8dc467507608cd133b566f977af",
-    "cb6e8ec8277456e7e811dc36c6e539d5f42b0b7a2df75a56126bfee0f55257b7",
-    "f957d205482e6d215fb2b6460354ec47759455e72e1de1a1b2dc47079919f6a7",
-    "c7fab034c4c62ca513a15bacc9e3726d3825a8bc7c81c17afa42d6d252c0bcf7",
-    "c9d7c0ae5296681e5fcfbee6cbcf928c836a36157d8a63d24bf4262696dd4331",
-    "3907f39c90ba5293f04d5e96b188058357c12e0bf8083b282b5ea11dac95743d",
     "cfe8736f37683da7937bc59e90045b0dac0cfb092b9d2480adb6c1c8e9533652",
     "80bf904cb0bfe168cd3d8ea19c215d0836ca026c1a30f0f9919f01e948725066",
     "f1a28e983e808337b376214d6ba75f64785156cadc3fe216129519929031261c",
@@ -8002,23 +7990,21 @@
     "9d63c3785928cd154a486b931441350c909d38133fd56d1266a699cd8c9d3225",
     "607a0a59980d303c8ff87d564f04fe5d9da360b207e9a9939c2dd2bcb8aee1db",
     "75f7987b5173c808d79579b1277d5e2507ad8142c09d183d5df32c8c098fba07",
-    "668b843aed0e750cd1b6d143ee78600b45291ac1f6689a1d89c2dba643446863"
+    "668b843aed0e750cd1b6d143ee78600b45291ac1f6689a1d89c2dba643446863",
+    "a8c3890c9e0b1e71ffb24c5a66f4f47327b4ec7da5fccf2c7b945628fb5107b6",
+    "a5d174f185f77fc6f4ee7a4d0aa19136150e3b3ebb8e0f82c303f9b8b8c73797",
+    "69b65816ca1ebbba97e1079bc90b79a6b943fc3f1704d1cea42d40508ef5f24a",
+    "8953505fb1988900abdd662044ba54d6992ba1e24fe53a6e1fc6a010e52e4444",
+    "2f6a3d4f216d7c491e5797b693449e74e3bc82703582c25ba87e886bc496e2c0",
+    "bffda82210db12334af1b864dfcbc5d13edfa8838362e084e6f4987b66c976f5",
+    "b33ab617fe54aedd581c7e99bb539dbdd4d5d25183cc85b6b1f254881430914e",
+    "fc80497ff571894a2beae05c5c3fa33fa072fff7b2f6193cf8dd3f229206ad08",
+    "c2491cb69d9e0bf5a4d61457524211327a01160b5d795d56cf841b1f0db99112",
+    "706778bed714f34809b3b3a219ec201ffcad149518650d9aa6a242b54493d61c",
+    "94c0377114ccb3ceaffc1a866d35d18d78e6a8015702e839371020e911e9313d",
+    "5c67f9eb6de5be6113ac386d9bafe66319884f4dfad0e807eb8aefa297d732a8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "[특징주] 보안주, 정부 사이버보안 강화 추진에 '불기둥'",
-      "title_ko": "[특징주] 보안주, 정부 사이버보안 강화 추진에 '불기둥'",
-      "url": "https://www.g-enews.com/article/Securities/2026/12/20261204093802231144093b5d4e_1",
-      "ts": 1796345207
-    },
-    {
-      "source": "edaily.co.kr",
-      "title_en": "[속보]코스피, 1.83% 오른 5619.51…코스닥은 758.77",
-      "title_ko": "[속보]코스피, 1.83% 오른 5619.51…코스닥은 758.77",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02027046645675240&mediaCodeNo=257",
-      "ts": 1796345327
-    },
     {
       "source": "Bloomberg",
       "title_en": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
@@ -15004,6 +14990,20 @@
       "title_ko": "To Stay or Not Stay at Trump’s Doral for the G20? Macron Says No",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/macron-declines-trump-s-invitation-for-a-sleep-over-at-g-20",
       "ts": 1796401494
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia filing still not finalized as of late Thursday - Semafor. $NVDA",
+      "title_ko": "엔비디아, 목요일 늦게까지 공시 서류 미완료 - 세마포어 $NVDA",
+      "url": "https://www.financialjuice.com/News/9880471/Nvidia-filing-still-not-finalized-as-of-late-Thursday---Semafor-NVDA.aspx?xy=rss",
+      "ts": 1796401588
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 \"난 엡스타인과 무관…클린턴 거기 여러 번 갔다\"",
+      "title_ko": "트럼프 \"난 엡스타인과 무관…클린턴 거기 여러 번 갔다\"",
+      "url": "https://www.news1.kr/world/usa-canada/6377005",
+      "ts": 1796401649
     }
   ]
 }
