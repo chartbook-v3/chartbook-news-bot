@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796374741,
+  "updated_at": 1796374898,
   "id_hashes": [
-    "2c685f8bcd5339af5ee81b16769b64f3dbb29d1d43825cf37436e940d5cb514c",
-    "9dccd1a2aa6dec13100429745e4c9f775ddc62917956484023411fdad5e5808c",
-    "8ab2821aaffa8ebabc304309432cbe4eeed5b392cd1e5e08d7d6b4b2cfb92378",
-    "401ddbb8b9a6a49f29a7054a633c9f07d20651d1b6c9cbc6a827d165da870b7a",
-    "cd440c31df6f624a082ac4eff3dc2639f259f9e8eae39bedb452e84370c023d5",
-    "4a400fb1c5983d286470bace71614a5808f718920732ad9a0b68030a1a99c88b",
-    "87d01ebc17eb27cb3f658b21dfbb141487bfd0cd420cc9cd117365c1b60379c5",
-    "607eb234c96680372a898f653e5fcc64172e000d46d1b925bf7176d1c13a10b5",
-    "4c3decdd612ddc653e6fc94f9c6ad7d405176fd270e3c34566813cff01b5b67c",
-    "9c5bf6ed5592c4874b1b0528e7019d1291f66d1858bd7f91eda91d6adc4c6365",
-    "08db0a1a17b98f7a57319235cfc58263bf5a9d1764fdd4a716465c9f1da0cac8",
-    "1a0059b7bb41581622f60c5ebe5872e8394f4db84c686b931f91c24e3961d01c",
-    "c9804280917a2fd70dd3dbacca4ecd78db0f9442e5ccd722b91e95b6f49e9b5c",
-    "340969369adf868c1f302b0141d92a24a05a85cf5036085f53a2b587680ccd94",
     "92763c254469d5bd447ce65296843692e5c01830e557b38c4ec29d73dd917200",
     "a74c3746d42ef0bd5bcf59cdfd2837ed0d81fb8bd20503354488dacda6d65096",
     "2c59048a573265f8eea909f4c07d0636f7930915dbfe8441949fe778a578c0e2",
@@ -4000,20 +3986,23 @@
     "e180cdd927d0c65554a1bf2a46f2ef37cbbfa2e8297a9f74577e75d8c514bfea",
     "957020b52ba9c3a21af6c2613dfb4abe282c395b5da0c0688790873ef80b3ed1",
     "b0f9ff268da81e77ecb6154f0190c74e40fe899efc118d9c5fd9a22c4555afd9",
-    "5b84aad3f2ad95dc9770e1d92f3cc5b00c4a96d610f01bd6a98d25b0222c6683"
+    "5b84aad3f2ad95dc9770e1d92f3cc5b00c4a96d610f01bd6a98d25b0222c6683",
+    "a7ba148ad89d45454b1d8166a11e9ce691f4ae32f0722b6e7ee1f5ca545a1565",
+    "2aafe246961697f4a911afbb9162d883cafcacf973badf7df33e4dee7fad11dc",
+    "738fae04fdd403771f76cb9dd08683b888ef34993152ae82b6b556cff9e4567d",
+    "909d4d039c8ba6a87239ce040e1f9d0cb9ee7ab74daf510d5c429c78c9deab28",
+    "ebcd056b199d9f3fcc2a771ecb83d9966b199a9576ad2a292a8f89b767b495a0",
+    "d2c9bbd29044f5a1b0e9f4d94ff693acea29c77679a942dd030624ab078c4651",
+    "ec055af6f1ebd1e934b9ce0503a814aee9f1465b12531598e39b669aaf478312",
+    "97865263d6829fa2c7d58aacfa9662818efe8148efce180317752682b3c8fad5",
+    "9ee5e97d250a498b5c3aa34c39b2b9032132d4a2affdd6a8a717209afd9692a9",
+    "416b0a9bebaf5f7d9a71b4f27b66b03f1d654a294d958195693a359f2d05880e",
+    "e033a3fa649f25a269e42b1cb33d64840b15a0a735bc813a0234e341b7a7ae20",
+    "b5d5735ea679519359fc301eb14fd11772ab877c7778ad4eedf1d84b09e9ee44",
+    "b06d66629b37444ba7fbcac24fea48e3370c7569c97685101a3924fb9dba555b",
+    "eb5165bddde9b7024893928f2cb8b435313d14cdbf97809bc879c6638f382acd"
   ],
   "title_hashes": [
-    "89c0879d1b806ed6119ebef368788c16b99e1e8c328924ec5ef21ad72f6b92d6",
-    "a4381bfb474d04e6b49bd6f1b621e75a0b091dddb0c6c93c6581e05aad050551",
-    "ed1116cef137d137c85d49c68504cb56703c42702c4b99531c9d717c75a725a2",
-    "0eff475962a36c0d9f9917370636f0b177f89accf6ed9adf869482f94000983c",
-    "1ccbe7739c214f23e4a9df0185c5692793d921e7e16553a548f57f305361a56d",
-    "007d2cd88e4c0b0452398b21c7acdc94065cc7c95e946360806d36378f1c9b2e",
-    "4b968b2b9d7a608353bcefc9e5ec6ccc3e6fe0199b27c867e2cbdbddb948b0cd",
-    "091615702ba5b8628a81fa3431909ac00084e1e823d32b00ce3403f5cb955183",
-    "6c276e3ec8efdc5cecc46a8a78e2ed9d1741a1a5d88abcac4911429a587d2f8a",
-    "154e9b566abe606524e5744bc507096353af74cc97fb9867bd851c1fdf30b8f0",
-    "9284b84969514a8a3a12efb2d2bf9c2eaad481d184335f686dfd39a1d02fa43d",
     "7050ea56c3cc3255bbe31834095fd7cc52a0419d0a9534f6fab63b4c14c34c26",
     "c0adca2f25bdced2712ec9bd29e76e0f573666496920aa5f5987120b5cd2d342",
     "4b8958627e4227feaeb17e350b1997e3d4e2ba59351294210fb219fb24fadbd1",
@@ -8002,23 +7991,20 @@
     "67426f092b04c94748185c5de422b1a3019c9076f0de102b8df8114edb502968",
     "85f2223368435014d22864608b790e3db25e8a7d450acc1cd96f70fa988092fe",
     "1c4c1cf46312e45ef06db18d4980cb1ce7af0957429f63fc39d3dc7da3e63933",
-    "5f90afaae4f9d0338f86e5cfe2ba88c6ef684c4cd9a26141f8c7b8cb3c220650"
+    "5f90afaae4f9d0338f86e5cfe2ba88c6ef684c4cd9a26141f8c7b8cb3c220650",
+    "585946aded206605196bb56f3b020c46057e76470b8b4b8898f41921b21b00d2",
+    "e6a4666e454eaab72ed23ed197162c30dea38c6d68a4e7a9abdc91791c6e6d48",
+    "9e25e8c3582673c8a8f86d3b38a65467a4f34d5c35e7cea68ba8468901308a19",
+    "fa2df1f65aee4bc32545f4773e1d80ec0c6b61393bdfa33f37c57d6f52aa7729",
+    "ffe97d4d190d5d3227138eb745c64fb955f108cdd4d9bad195e58158f3b3d3d6",
+    "e62441330250041df88cb09f16f4679515eea53e06fe103d56f2ce0c052a462c",
+    "34687d3467920c11185257fc10b10d466fe9ec0da8f611d920161899bc901efa",
+    "de434d4c0c8fdc8fae1fe5c4771b7b9d01e886195b88fec371506e27dcb3b246",
+    "830340645f974d51da9452bf3a85e5c317a55dd1371fdafa7e7691c3a61ac8f6",
+    "cccdfd8a4aedfd6dd05893d42397f7c9d94866f7f11d09dfcf250364841c56af",
+    "345c76932cc536a86cf81c4d2d9157e093d96435cbb0da5b63210492d54ccfb3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-      "title_ko": "Google은 새로운 AI 게임 제작 도구로 Monument Valley의 스튜디오를 활용",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "ts": 1796321576
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Waymo Is Opens Its Robotaxi App To More Teens As Tesla, Zoox Race To Scale - Alphabet (NASDAQ:GOOGL)",
-      "title_ko": "Waymo는 Tesla, Zoox Race To Scale - Alphabet(NASDAQ:GOOGL)으로 더 많은 청소년에게 Robotaxi 앱을 공개합니다",
-      "url": "https://www.benzinga.com/markets/private-markets/26/12/63846767/waymo-opens-its-robotaxi-app-to-more-teens-as-tesla-zoox-race-to-scale",
-      "ts": 1796321736
-    },
     {
       "source": "StreetInsider",
       "title_en": "Authentic Brands in talks to buy True Religion under $1 billion, Reuters reports",
@@ -15004,6 +14990,20 @@
       "title_ko": "이란 혁명수비대 \"어젯밤 이후 유조선 3척 기뢰 접촉\" - 타스님 통신",
       "url": "https://www.financialjuice.com/News/9879763/Irans-IRGC-claims-3-tankers-hit-mines-since-last-night---Tasnim.aspx?xy=rss",
       "ts": 1796374740
+    },
+    {
+      "source": "스트레이트뉴스",
+      "title_en": "KAI 영업익 절반 떠받친 기체부품…사업부문 중 최고 수익성 주목",
+      "title_ko": "KAI 영업익 절반 떠받친 기체부품…사업부문 중 최고 수익성 주목",
+      "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316991",
+      "ts": 1796374892
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US FAO FOOD PRICE INDEX NOV: 132.0 (PREV 133.9; PREV R 133.7)",
+      "title_ko": "11월 FAO 세계식량가격지수 132.0 기록 (전월 133.9, 수정치 133.7)",
+      "url": "https://t.me/marketfeed/1090505",
+      "ts": 1796374897
     }
   ]
 }
