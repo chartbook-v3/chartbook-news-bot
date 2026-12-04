@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796390289,
+  "updated_at": 1796390451,
   "id_hashes": [
-    "f9e293d85320a488d55791b5734cbb99e1128e9345d6f44ac0a8461ff16b5053",
-    "d1a88bc257c6926d95d4236ff734198f80d202c34599cf965a88459c41e5802f",
-    "97cbbafb45b3940c67ebe94f56aa31b5440b561f723eb16b43572e84386c7c67",
-    "86efca53303c5dae34a7c19372c5310ae8485f33ab260e5e4d545abadcee26d6",
-    "49ff9611aa2e99edf6fd0ed45c62a6dfb382832875ac0966c65e0eb5600e24f5",
     "1fe242bb6421d9c849100bdd5d58048f1c22df5b5ab68a1e6eed19b18b191fa1",
     "43d252727a51d2bec6bceb853e0bf6f603685ba9d3b563289b0c916fc3f7cb45",
     "794d43ec417758da07efe4b322830f8f3cfa1f055b4a064def842ea98b0e02d4",
@@ -4000,13 +3995,14 @@
     "de094fc547906209d4c09d5c3e208d21d18a14228b6d251f89b0e4eab682ccb9",
     "f506dfcaba8e7eecf2eed2619710eb4cf677e026942ebf57665ddbc4e770c2fd",
     "ab1c422bca1399d66a139d93d72ee5b2f074dc9920dd2713c7a5d32935678fe8",
-    "8198cc412245b50f9183106d084107e2c4309546f1e7f72bd59d9d0af86c8c71"
+    "8198cc412245b50f9183106d084107e2c4309546f1e7f72bd59d9d0af86c8c71",
+    "c0f8e77b30174cdd728a449ec663996d7283855295964b7f19c2089f6a472afa",
+    "d36e32aa97d5552980cf277d61697d781ddd3caa1952bf657ac0dba5a24192c8",
+    "7183b38ad48b63a313f9ecbc13b530dbf0c79d35c9094a392e4aaa864a576b42",
+    "c1ce4028895136f03b9526a19ebb094891c3b6f46752bfc51715a7d013a1ba05",
+    "05d4c7415417251716781fe9112f8b9fac7687b10b21a0a1193c9c95e0c60a2b"
   ],
   "title_hashes": [
-    "0916ed9d9e5357b68706e46a180e73a00df23200ee82fc104373d138dc2a3337",
-    "34a2ed450d4388f8ba9948e56394d6ef752eaccf92f974ff33a7c87f89517f1b",
-    "dd329d9283748c1da47e4eba83b3dc6d07ccf19864fb6c753b1add97736a804b",
-    "bad6ca4626e6daa80d4170932ed4e4d7dfca4df3078f9e5f1863cf74ccecd49f",
     "e3b3a4ddab26d6036e845fed47f734b8e1fb731c21d1cf01985e04f5b36e60fc",
     "d13d7be16f68dfde5d122156b9a58d6b1f508659f97d1ff643ea4702bc02188f",
     "2a4f07212f8880827939d87b1679d1ae21f9febf65e0edb6b1f85472071559bc",
@@ -8002,16 +7998,13 @@
     "95d068954ca365862fe787779e9449818c6e2918da3c3ca46164bfb1fa4d2a79",
     "b7df62cf77453832f1e7c7a2eccf12358080fd4a629f831f88902f772e21c3f5",
     "ba1c3e9857ab3b2bad9875d262f7f6af38118d7237282d9a93566e696b10ee72",
-    "990c221dea7d0e25d5ab7dffc6405bf2b2550f8f52f034e844d59cac4423daf3"
+    "990c221dea7d0e25d5ab7dffc6405bf2b2550f8f52f034e844d59cac4423daf3",
+    "6cb04d1649af2b7d93d9a878dccecad1e9d2d249c50b052bd5817073254176e0",
+    "de779bbb6db83e1e092237ece8a5801cec63666e3ac29a92e259b2df08f51687",
+    "a118845fa71811c9673445aa0bec022ac86795fb5a33dca9feee97ccc1159398",
+    "299b98b72198e549dd87af7abbda579ec0a242495dea50f4b145f012ba7da26f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "ServiceTitan falls after offering up Q3 results, guidance",
-      "title_ko": "ServiceTitan은 3분기 결과, 지침 제공 후 하락",
-      "url": "https://seekingalpha.com/news/4679199-servicetitan-falls-after-offering-up-q3-results-guidance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796333354
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Samsara's Q3 revenue jumps 30%; guides for full-year growth of 28%",
@@ -15004,6 +14997,13 @@
       "title_ko": "[개장전특징주]오픈AI, TSMC, 엔비디아, 일라이릴리 外",
       "url": "https://www.edaily.co.kr/News/Read?newsId=04444406645675240&mediaCodeNo=257",
       "ts": 1796390221
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US JOBS REPORT: PREDICTION MARKETS EXPECT STRONGER PAYROLLS THAN WALL STREET",
+      "title_ko": "美 고용보고서: 예측 시장, 월가 전망치 상회하는 고용 지표 예상",
+      "url": "https://t.me/marketfeed/1090608",
+      "ts": 1796390375
     }
   ]
 }
