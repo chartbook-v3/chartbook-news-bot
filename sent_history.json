@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796409282,
+  "updated_at": 1796409431,
   "id_hashes": [
-    "86570984bc61fb721b8bdcd04c8a6b557da0a92b43fcde99ab7f3a9d873e4617",
-    "c0b591851cd33a006ad3d6bb06e5cf986e8b8c931722605a7cb7f627da98d135",
-    "a1b8c7f8a02c10dda08e808c328ab3fde98160789b13953bed6c3458623d16e9",
-    "2d0a9e7672b5708114480bbece76b25d2b7e432e24c087e557f396d9e06a034b",
-    "c60e360e0bbc9d0b78db87dcacf8dbed60b793a8fec7dd68504013b8899570c5",
-    "5dcdad9d60450810679da6837708302d69096fe66fc1cc1a3dec837bee026524",
-    "6cb6ba87b07a38b5f89db10be8a4385eebf0ae4a0a5235ab2d08e9ada6594fdc",
     "c29386c4e39646009ef62a1a6f637ec87d0961ccba295ac81473f0d3101e7025",
     "caa6a0506f4f0b959518692cc07c80c246416fc3ef06b6fb77f2a511eb9884ec",
     "3cc3bb0f73e576f17e8704c689249382c1b0c804e86f9f56f83eb703bdb9e160",
@@ -4000,15 +3993,16 @@
     "7c9d6de7c61332dd91902488e98182ff58d8642778cfde2f623716fc39c88229",
     "e84743b2fe2fd6abd87bad447e83d9ef30fbed630a094916dc5cd1b446b24622",
     "ecf1d4ac50c1bf69cdec61d49838ff4b734d1a58160996a70a78946ef19784a1",
-    "548dab39ead1864112db2e1fe7ddd7c6305e4c9deca0560f0f410cbe43eda09f"
+    "548dab39ead1864112db2e1fe7ddd7c6305e4c9deca0560f0f410cbe43eda09f",
+    "c6cd415e5b2ca843c64d7bb4f5f6897a4f9816e3e7631a43d88bd3497d660b15",
+    "b592b044517f6ede660397da2bdaa8e9b86abd092d12057f14628425ad0d4b46",
+    "b6147c8eff57375139f2c22d4707086ff73abb4905d4c345a0d39e1ec3242242",
+    "0af8a30cda3a10d475df4e5f0b1cb5b7054de36ebfcd0b67a3b2cf777f1e220f",
+    "99521c45117854f034eb02a0cd35f39a8c2e16b2aac45fcae96b55193f565829",
+    "ebb00e98757bee69d230dd9a20c11792ed92a48877bef3f5165b0a3a12b2471a",
+    "56c553be5580be8d2150a22a4b6fd08d67f47a94101e778266531c410ae6a595"
   ],
   "title_hashes": [
-    "eb128f94cb81df0e6824d4265c5b10a1f6a9f0caea5a18b43d568e59dbc7d0e7",
-    "2e166e5bd93396e9b2263c531290dc413f8bdf877bd27106b0d7b46b7855095b",
-    "4b1155013f11acd62893e10a952a65ad351cbc7ca7c215ee2a22dde66d205d6a",
-    "ee4b9217e5e8e7e24515b2b28cddb4a389378eedd30c52b8521009620dc2a363",
-    "b597a62675b91db9167933cbe34613ee714bdfedd54e270afac3471c0250fea3",
-    "6121b89f575c8eae01ebf6b90ef61500e44b620fe4b1b1120fa66d569d3bdd0b",
     "6277a990652f6d13b46a553c3c85aca918e93de54023e054f1efbdaecb32e37e",
     "e58994cf33da7ab70dc2364f3780a124ee905fd62f715b1bb8e6fd9b8f724109",
     "176212122e698a12c21c68fd0fae8dad7dbde198c79ca2c24fef3dad45daee19",
@@ -8002,23 +7996,15 @@
     "1e7967913f8c272c91ed00f0a26109b77f9ec52db6ddae829ceba0de7f9d7c8d",
     "a9e27a428f286be9102fa04b8d3d60f807f438a795a7d9348eef2951f7d435b3",
     "848859b0fdbc42bf3cae6c6317274d19eb2e2a66a7aea567ba240a218b366882",
-    "6530bd9121cc63a9bea8f233c00cb29fc3643f34026a39c41f5c3ba98026c4cb"
+    "6530bd9121cc63a9bea8f233c00cb29fc3643f34026a39c41f5c3ba98026c4cb",
+    "8c8900ab52260fa7c82c8e6d3b4192a50edd6cfb484d16da62bf6ac2e7b4ab6c",
+    "bdefc448c422ef445adcc7524f39c334fb04c0b34f1c18e575662e8668ac9de9",
+    "fd8a75df48a637b290e73de15a978843cecf15855323ee00236659223defc81a",
+    "7fbf63dc8011f99638c32bb65722d05f61e7cb0f6f04e56fa058d9978da2237e",
+    "ee4700c1b700744047f7a44f1d243424dfa2fcfd1fd03ec972474dd1338950b7",
+    "eadd59037ab2a8b9f29135635c6fe3800bd84b629c61c0111450edad0f920962"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NIKKEI 225 SURRENDERS EARLY GAINS, SLIPS 0.52% TO 61,292.19",
-      "title_ko": "NIKKEI 225가 조기 상승, 0.52% 하락한 61,292.19에 마감",
-      "url": "https://t.me/marketfeed/1090283",
-      "ts": 1796351477
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86950元/吨，较上日16:30价格下跌1800元/吨。",
-      "title_ko": "상하이철강연맹이 발표한 자료에 따르면 오늘 MMLC 배터리급 탄산리튬(초기 거래)의 중심 가격은 86,950위안/톤으로 전날 16시 30분 가격보다 1,800위안/톤 하락했다",
-      "url": "https://wallstreetcn.com/livenews/3210380",
-      "ts": 1796351479
-    },
     {
       "source": "뉴스1",
       "title_en": "딜로이트 \"내년 반도체 수출 6000억 달러…소비 회복이 성장폭 갈라\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "카자흐 억만장자이자 국제 체스 최고 SEC 사기 혐의로 기소",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3936f713-a85a-42e8-99d4-bb878251b570&mod=mw_rss_bulletins",
       "ts": 1796409281
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
+      "title_ko": "미국 레저 일자리는 1940년대 이후 처음으로 경기침체 없이 하락세를 보임",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/us-leisure-jobs-set-for-first-non-recession-drop-since-1940s",
+      "ts": 1796409304
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
+      "title_ko": "월스트리트는 잠들지 않는 주식시장을 준비하고 있다",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps",
+      "ts": 1796409365
     }
   ]
 }
