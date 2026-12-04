@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796428097,
+  "updated_at": 1796428247,
   "id_hashes": [
-    "7519fc7946069369f5f4acc82e725f6887f4b7cafec2e4184cbd8553665acc7d",
-    "4f7611ce717875432ec86df0543057fa7488de9b8cf994fc9dca5bf3cbf96c89",
-    "aa559dd3db5a63a260698929c5be726f060dd0c6ae27dd47c3380c36c5b3d799",
-    "608ba9b54ff8441213ad4c7ebf9d3078943d3792458591b0e1863dee7977ce72",
-    "aa310732bf0abdca5d4057ac9b3ff4df57e3f6e98f6ea1a4e97f5e04f814912d",
     "a4364cfbaa1675884062cd7c2bbae2bdca1527472261c51a44770a590e03f14d",
     "6c10695c9bb4fa6e5febbe47d5189c0e5edac06f88598ef489ae65c956f0a404",
     "b162de501f8771c931a83ca4e579b2daa5d48d040a603959bcabace68914b30d",
@@ -4000,14 +3995,14 @@
     "572e8eabf64614e010ea94b2670d62ce0e08d0095caf5e97b73bce3e3828aba8",
     "3dcec2ee07a0d5d6b3ad11db5e8112f2df427b46b696abf4e57300f21657fa1b",
     "ee0317f6b7bfc691f82ed63b9c80b5cf0647f7a7cf5442f30dea20a712bf4685",
-    "dcdb480f775ab89b2b3e5cff72d3e92cedb7da1f122b0948989c3576713fc835"
+    "dcdb480f775ab89b2b3e5cff72d3e92cedb7da1f122b0948989c3576713fc835",
+    "7b8d9bd41630040cc220b026d8b0642d9a098eb1cf98636446b38551b0119210",
+    "11b6492f78e562afee01ef1384e87c13ddb1766993fb3af43f1baa269a5247ac",
+    "726a34c9353806546dcd0ae0150b9adc44149a5b6f4ba9428462d711a00ba834",
+    "ed871261d39f668321e3371270953c7e120f43e1bbf55e38dafabce8fa54d8eb",
+    "ee68a69b3d2a27277072d12b867e7f6ad0a047829595817f44cfb870d9ed504c"
   ],
   "title_hashes": [
-    "9c155ccd25262c8dd26e643c2ca04efd7e61ed37e3920d0182dfd601da309ef5",
-    "8d3966c209003718872a96252310af3b2c799c907f5262c23fb15d26004210eb",
-    "00f17d660989afa9ba15298736b1f707dc9cf6b418ed310313b65969703f8175",
-    "375e92f44e9eadf5a89b8f58ddfc8d16228c060e24fe9ab7381a09eb4e61947d",
-    "1bb48b76aa7c19625d99c44f6ed4519a7dc134f35f0444c9803b3b9ac2c89680",
     "3a016a8af239836c6f1ef1442a7f94a4a23bc7ec8c18dc8454cd97c18317c08c",
     "b1594d81918453ab9bac9817495befff859dde37798eea97dc96657889bff1ba",
     "3c86aac7aa9b519bbd994c142991830be761e4cbe4b209f2d51649181245a7a2",
@@ -8002,16 +7997,14 @@
     "3f21d1bb75520790b3bf5f9fc5028d811118c381b2d124b009886f5ba0d0b780",
     "9e6feec091320d5cbfc862f47402c3fd0f751aa4668e5f86925fe8e9772cc4ce",
     "c2398d785ae63629c49547a0c5c09db31757ddba361cae4a602217134c0bb36d",
-    "e2f5e5f31dd2f14374716203b78a308fa19538b30e4c044f21e2ffae1e2f1ecb"
+    "e2f5e5f31dd2f14374716203b78a308fa19538b30e4c044f21e2ffae1e2f1ecb",
+    "4599e9c77dcf7081ccb83459f20041907c79bb55ea34841accf7a7a38288ede8",
+    "046664195aca88f35c130491669cc61b22ca6fd42bb42813f3a268a0d9dab344",
+    "1e4327abb06e48173b603e0bace3aff59629903f5ce02553d573902f1062b9fc",
+    "8a5cd2caed79944a9cf4b5fde035783111d34649f566dde93dc5298ae9b24511",
+    "d35811c320669a44ac5f8bfce199ad050b36214f2ce07d6c02fe37986d3f7447"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "대구·경북 138개사 '수출의 탑'…무역 유공자 79명 포상·표창",
-      "title_ko": "대구·경북 138개사 '수출의 탑'…무역 유공자 79명 포상·표창",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6376485",
-      "ts": 1796363445
-    },
     {
       "source": "디지털데일리",
       "title_en": "IPO 나선 다비오, 3D 변화탐지로 ‘월드모델’ 개발… 동남아·중남미 진출 확대",
@@ -15004,6 +14997,13 @@
       "title_ko": "S&P 500에는 에너지 및 의료 부문의 주식이 추가됩니다",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=b4809975-f47d-45ff-9b15-4bf71829aa61&mod=mw_rss_bulletins",
       "ts": 1796427884
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia Plunges as Weak Jobs Report Sparks Market Selloff",
+      "title_ko": "Nvidia는 약한 일자리 보고서가 시장 매도를 촉발하면서 급락",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-close-12-4-2026-video",
+      "ts": 1796428184
     }
   ]
 }
