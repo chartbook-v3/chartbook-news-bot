@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796355278,
+  "updated_at": 1796355430,
   "id_hashes": [
-    "409ef857436a63ea325497a915ba4830fc2a6fb6f011618f6d50b6d03a886ee9",
-    "ae9d2ea7f5f3f56c98fa73471a73f309b61921d75702f3c8830fe400dad020d7",
-    "175ed2de148da95b796ada733bf37ed14fed832d9f709f873cc5765fd68ac515",
-    "d41943d03d1679ab780ac4a9466acc427617b43f755c9ae5d760458d57a4e958",
     "7ce6c6d35f2dd1b14b95ce81d42d3af2bb6b37d2dbb57a8389943252e80c9fe9",
     "68a380852a8287f760673328f856317da2e08f47631c8c977a6a124b9aff0802",
     "5af0809098f50b6fb52c881ea3767f8d819087e56c719b460d5a28d5553a8558",
@@ -4000,12 +3996,13 @@
     "593ae653c5cdef923ac268bc5425eef72224cb1fe5184ea26bdc5fbf990700b6",
     "c1a8692df06896fed221d494da971770be38a1ca69031003725ff7397e5f22ea",
     "c58a8028b9c1378df5b881c0960125f830834c800bb7490d2d74e79f03e3aa50",
-    "84df83bd4dea0338aadea5db7331320238bbf44c7e6b3c2ab384acb963f7f409"
+    "84df83bd4dea0338aadea5db7331320238bbf44c7e6b3c2ab384acb963f7f409",
+    "935aa57fce03f3cb1d164cd922a7aa7102c848905588ab573f9d4393f5f92d7f",
+    "0e312a231fc305dd89d541812a50d05880a6e19293e6307d1cf378b92cc7900d",
+    "b71b0d5780e92abe4e2a49c27e2a59a06d5f24195f837f435212d0fdb0e0acdf",
+    "9d75aca500b34fe6ac2e9e39c4800fd15c1e7372f50c8a6c39c718f29ea82ffe"
   ],
   "title_hashes": [
-    "01fc06c7b521b9e746bd127c7c7391ec38d750ecf7fa27991375c23d9ac9f6f6",
-    "e7a0c013923c94e1ffb49d07d3298c5197032aa1d712276165214d0621205b8f",
-    "ef29f8ab385f5ab277d236bc5ff879411e8765845cce984da68ef228724222f7",
     "e1b660c569f3ff5c6e1ea132df60357ce9fdeb7f83a22e862a46c01a70576df9",
     "a30a713d570d733af96a8d9065a92b0de7744a61a41e19eac99d578bed312959",
     "2f72ac779095c2991e30b0e152ed79e05e53dbc92fe2d49628d05f9af846db63",
@@ -8002,30 +7999,12 @@
     "663911603cbe1510d30ff6cb0c289001cb34913c48c7025a954adcf45db8f5d5",
     "d0325e5561232670dfa08ef72dab3c44439ae479af910048036555eb047ab41f",
     "b5a7c9741ed783e3688d752264fdc9b24f271adb5f1eaedb821121a399935943",
-    "ebde0d7a7a1f5f8c5770fe7a6dcb666afd46823aecf03e5de50417dc021bb036"
+    "ebde0d7a7a1f5f8c5770fe7a6dcb666afd46823aecf03e5de50417dc021bb036",
+    "322fae5c1af9bb4a508f06f747b76fa1bd28d8e10d9fee433cd909ff04385797",
+    "58e8593a91b4a986811b06f515645c18bf6324c889101bae50e884c349f85e60",
+    "6d2677f67b24da2307938aa74b9323b067bdab4d9e485cc26227fe932f9edb81"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美股开盘：标普500指数跌0.6%，道指跌0.9%，半导体指数涨0.7%",
-      "title_ko": "미국 주식 개장: S&P 500 지수는 0.6% 하락, 다우 지수는 0.9% 하락, 반도체 지수는 0.7% 상승",
-      "url": "https://wallstreetcn.com/livenews/3210124",
-      "ts": 1796308289
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "GREENE SAYS STILL NOT CONVINCED POLICY MEANINGFULLY RESTRICTIVE.",
-      "title_ko": "Greene은 여전히 ​​정책이 의미 있게 제한적이라는 점을 확신하지 못한다고 말합니다",
-      "url": "https://t.me/marketfeed/1089835",
-      "ts": 1796308344
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CANADA S&P GLOBAL SERVICES PMI NOV: 47.7 (PREV 48.1)",
-      "title_ko": "캐나다 S&P 글로벌 서비스 PMI 11월: 47.7(이전 48.1)",
-      "url": "https://t.me/marketfeed/1089836",
-      "ts": 1796308347
-    },
     {
       "source": "FinancialJuice",
       "title_en": "BoE's Greene: Lasting peace agreement needed to change view.",
@@ -15004,6 +14983,27 @@
       "title_ko": "신규: 🇯🇵 두 번째로 큰 비트코인 ​​재무 회사인 메타플래닛은 보유 $BTC 보유량의 15%를 판매할 수 있도록 전략을 수정",
       "url": "https://t.me/marketfeed/1090300",
       "ts": 1796355277
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto P",
+      "title_ko": "Elon Musk는 머리 면도 베팅에서 MKBHD를 바늘로 찌르고 Tesla는 12월에 '몇몇' 사이버캡을 판매할 것이라고 말합니다: Crypto P",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63861194/elon-musk-cybercab-marques-brownlee-deliveries-head-shaving-bet",
+      "ts": 1796355296
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "RBI Policy Live: India Is Set to Hike Rate on Strong Growth, Inflation Risks",
+      "title_ko": "RBI 정책 라이브: 인도는 강력한 성장과 인플레이션 위험으로 인해 금리를 인상할 예정입니다",
+      "url": "https://www.bloomberg.com/news/live-blog/2026-12-04/reserve-bank-of-india-rate-decision",
+      "ts": 1796355426
+    },
+    {
+      "source": "Politico",
+      "title_en": "US ENCRYPTION CONCERNS ESCALATE WITHOUT EUROPEAN PARTNERS BEING FULLY INFORMED",
+      "title_ko": "유럽 ​​파트너가 충분한 정보를 얻지 못한 채 미국 암호화 문제가 확대됨",
+      "url": "https://t.me/marketfeed/1090302",
+      "ts": 1796355429
     }
   ]
 }
