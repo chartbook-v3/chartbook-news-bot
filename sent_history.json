@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796417023,
+  "updated_at": 1796417175,
   "id_hashes": [
-    "2a0a295f09f8214b594688f680afff3ec72c501833fe5c0af5b75d51ae1edd3d",
-    "3ab42b7a98cc4733461d536f344f8b48bad47977b35ec5ba529b8ccb2c74a7a2",
-    "141b91f1c9370fe4c69828fd3ff6b9225a71e228044c60641a9d24e6f0a85bcc",
-    "e2e7592d9438640e70fca8bc1a47f714396eae4bf5129ed86d7b3fd9f3f270ab",
     "7df3180aa21578dee9c1b5a7e3e3e78e9f4a2446f1ce2cd478ab72c2d57a7d38",
     "fff663a6a71c68ac9bb9f18c8a2f96e0911269b72b88f95b9c45867b80bfaf6e",
     "bc9ddf96c945ef5c0fed2a1656538f6226d2a71d87fce73bb4944fb10c78f369",
@@ -4000,11 +3996,13 @@
     "ad004621e9eeea6fd69c5a0c43c966b1b99f650365965a892fc552b0d98a1ad6",
     "caff7ebca23b675c86f0b9083cc34d84313c8caee1a1138dfc9b541458ca5846",
     "37892941b33c2ef6274386eda2362123412e7c81b170afaaee5a6c029a8f094c",
-    "e678093e3f996acb378c5a39484d31abdd9183be95b66998d1953b4ded4e159a"
+    "e678093e3f996acb378c5a39484d31abdd9183be95b66998d1953b4ded4e159a",
+    "fef726bda3a1b03277292bc8b03585a23b7043796096add7a06a066cd86e70dd",
+    "5c906a0c71cf0659351d7155853ad34f67d563651bc902f6d8534f47c3eb8fa4",
+    "421c4d85bbe4e349801be0a67263a1d927ef6cf6ac03c3ca0c1b11881c9b3230",
+    "204ea3da8a18d689990ec67a50df59a586ff08f17af113377bca7b34792e8d58"
   ],
   "title_hashes": [
-    "aa529e1785b4cfc6b05236826545cf18c175aaa0d7a37ee3b1944c606d04d4e9",
-    "6b94ec1b6cc294af5d309bd70445b90ef2b939378efe2a19950753b528196136",
     "1f8b6f345c728376d5b935226e9c3c3bd50ae82a65e7ee8893f9237172a9eab4",
     "d4d40e47aae94049d731fe60549a5d88bbc14565f942a23b57826926890af98d",
     "1df9a436cf35b5a4a17e4842fc9a6f9cfc8cfd61b0943d52db50336ec5a68526",
@@ -8002,16 +8000,11 @@
     "b68ca028c849ff523a494b62dad0739cc6b1a721b8cf3a44c0aa49d1ebca4e7b",
     "289542b5897813dd07123177e78f3fe1ba8d22510177a957bcecbf12ad037f60",
     "2f246a32a02fd74168f06afe364492ae4c70aa4653736e0b507bd5bdb638e9a1",
-    "ace13cb1f7fc9863663b97b2758973bff5852c9514edf872fdbb8b524e6f9171"
+    "ace13cb1f7fc9863663b97b2758973bff5852c9514edf872fdbb8b524e6f9171",
+    "2a08088f96becb696d5fe95149e702b7d02c0ba5989572d35ce21117147d10e0",
+    "86115ffd433002219f741794fc68f5aeff76198b0265d447706f9b339ef0bae8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "IEI Integration sees strong 2027 order visibility on network security, video demand",
-      "title_ko": "IEI Integration은 네트워크 보안, 비디오 수요에 대한 강력한 2027년 주문 가시성을 확인합니다",
-      "url": "https://www.digitimes.com/news/a20261202PD245/iei-integration-ipc-cybersecurity-demand-2027.html",
-      "ts": 1796357335
-    },
     {
       "source": "Bloomberg",
       "title_en": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
@@ -15004,6 +14997,13 @@
       "title_ko": "오라클 주가는 부채 우려가 커지면서 2001년 이후 최악의 해를 향해 하락하고 있어",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5ac73694-59b7-43d9-bb0f-837fa4c3f1fe&mod=mw_rss_bulletins",
       "ts": 1796416895
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "白宫国家经济委员会主任哈塞特：认为美联储会加息，但不应该加息。\n\n美国总统特朗普将百分之百支持美国商务部长卢特尼克。\n\n人工智能发展势头强劲。\n\n（ 被问及人工智能市场）企业正在赚很多钱。",
+      "title_ko": "해셋 백악관 국가경제위원회 위원장: 연준이 금리를 인상할 것이라고 생각하지만, 그래서는 안 됩니다. 트럼프 미국 대통령은 루트닉 미 상무장관을 100% 지지할 것이다. 인공지능은 빠르게 발전하고 있다. (AI 시장에 대한 질문에) 기업이 돈을 많이 벌고 있다",
+      "url": "https://wallstreetcn.com/livenews/3210879",
+      "ts": 1796417049
     }
   ]
 }
