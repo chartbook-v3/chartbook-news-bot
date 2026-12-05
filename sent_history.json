@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796485222,
+  "updated_at": 1796485369,
   "id_hashes": [
-    "588402d8aa9973e19bb61e557735246e1dd5bc4eff4107bcb2f62fcee0921585",
-    "f9d0d145f008325d39394b846f0a4185dfd5604c6d23a71bf43fea77178bdfb9",
     "85e60519ac0369b3fe299295039c7de99739f750973c5ca194adcfe19f55a1c7",
     "d58792e11b572689f1eefb263c15f6c7ab59048e3764967152e9b1edc371566e",
     "bbabfcd2537b78688f686910635950a33e7269fd2474c500add84e5901e4a6ca",
@@ -4000,11 +3998,11 @@
     "f3176228578421d8c14ff04a983ef417c35a6ff37e7d2b886d0c1e517195a73b",
     "6ca8f2abaf529c210d6e5ac9284c27fdab0f44175c3dd1340bf6b3bfa773d80b",
     "0b22cf19c0c630da1e2a649c1afd3f8e5dbb2dc8e69c290bf3b0ccf94738f396",
-    "070a8dfec78f27a54e1dbe7b9b1b1c2b8b1820d2ee7d8f93d9ee8e6cdddecad2"
+    "070a8dfec78f27a54e1dbe7b9b1b1c2b8b1820d2ee7d8f93d9ee8e6cdddecad2",
+    "d50fcacc049f0067bcd461c9818d20c165cf8d7d05b994b1ffa0149410654878",
+    "c9b12357308256faa126487294bdaad0f61c85b163d5eef2e26c346fa0dc2bce"
   ],
   "title_hashes": [
-    "c83a12715f7406f474d82b48a94cd7f6401b8b7119c6d31045820c74ed582c87",
-    "97ded2b9f13b6ff733360d2860a32906bd634d241e0af71cfd03eb8995cd5c8e",
     "0a3465f56c6c54e18460094aae62282047f9a11c2087860494af95ef28d333f3",
     "f301157c5c9bf4a224409b6e159224f560bc7d6ebd937738738db8981a438fff",
     "cd53f0bc2a1eed3b4adcb9125ffc65f92566b880a03c88518c7659297453a8fe",
@@ -8002,16 +8000,11 @@
     "cc08b5e6105ce16319ed3fa7d2d38bf376aa360bcebfe6d6b777477835f406ae",
     "c4768366ca5547456d97695eea777863ddc98aade0b5dd0f0e8339a903733d18",
     "f4aa9f3484b9983f59bcb140bb93482cd6e90c67e8d880e55cd8bb411b832c9f",
-    "b600e386d49c9fccc5f548f74f74804d6f4c7ed8215eac25827b48b907c1bab0"
+    "b600e386d49c9fccc5f548f74f74804d6f4c7ed8215eac25827b48b907c1bab0",
+    "721a107bfbb9f37b5432ff1688dc76f768be7c740f7a71a49d35fb80f5aca45c",
+    "3c4be3decd14d55e6b8c7b0eea2cd512ffbeb0199a2952ed33f7aef6b3eac061"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nvidia Fought Hard to Sell AI Chips to China to Diversify, Chip War Author Says",
-      "title_ko": "\"엔비디아, 대중국 AI 칩 판매 위해 사투…수익 다각화 목적\" - 칩워 저자",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63865487/nvidia-china-ai-chips-chris-miller",
-      "ts": 1796388402
-    },
     {
       "source": "Barron's",
       "title_en": "OpenAI, Nvidia, Tech Stocks Slide | December 4 Barron’s Daily",
@@ -15004,6 +14997,13 @@
       "title_ko": "알리바바, 24GB VRAM으로 구동되는 무료 AI 'Qwen4' 공개…GPT-6.2·Claude Opus 5.5와 격차 좁혀",
       "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
       "ts": 1796485221
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
+      "title_ko": "미 정부, 엔비디아 젠슨 황 퇴진 압박…월가 \"유임 가능성 무게\"",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=4e8a0c09-97ef-4340-a4e5-242aeb338d40&mod=mw_rss_bulletins",
+      "ts": 1796485307
     }
   ]
 }
