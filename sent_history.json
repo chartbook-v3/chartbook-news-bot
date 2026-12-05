@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796429773,
+  "updated_at": 1796429929,
   "id_hashes": [
-    "f9546a01bca47541ea8f86ea4727510dfeb4ba15762020717ed141209896ad41",
-    "57aa632c2dc17e9fa1fa6b81241a20f864251b0daef0879da19f11925e1b9836",
-    "3dac84816778582575e7e96d6a0ef29c631d41bf9eddefa4f13df50b9369e3c0",
-    "a4c8ff23c1e85fc4ed45975e2a745bce2df5589c5a2dcc0eef45e91de558ea2a",
     "57dcb0918f2b14d47e3e4ddc89a2119b748d2c24352e44142ef6e34277539f38",
     "2cc9ba5621c11d32a2c576045a0090a0609f112f2bf27fcc1a3f2a597248f274",
     "5b65ba4765996ca5216550dff621f174acec6bea9a830141bb468f95d110c13d",
@@ -4000,12 +3996,13 @@
     "506c15d094a954029919e113b0333fe7594ead3879dcce52804223d806d16158",
     "792a92681314036818bb3aa5df5abee28047a4968865875219a2a02c08071cd6",
     "4f5bd351bc257e5aaf388654583bbce232a394df3e4d663e26a998dfa8c9cdc3",
-    "5350e9e553c08ddfd3821423a10baa8a1661f41d84f5e4a46fc94a2b897187c4"
+    "5350e9e553c08ddfd3821423a10baa8a1661f41d84f5e4a46fc94a2b897187c4",
+    "92dce9a25d10627a2d13c08e7fc0ca308b4fb3d335f63d62f50c5d28ae40c1a6",
+    "3bb68cea7c00e4300b7d9e94854bc1cff6577e6e63467c8f90d973c45ed656b3",
+    "4a994a560873eacd729c48ef27ba3686edbc5723af515475b7e91d0ac7a93eb9",
+    "390f026c1c336b90e45e98ad75e6f8d184bd96e8af0a821a0db690c979f898f3"
   ],
   "title_hashes": [
-    "a4f74068c47776e1358fdd6d5756ff6b6fabc0e7d2d0ffa9179ae356b1d783e5",
-    "ae10bf33ff6a1982989265ae3c1141756c069b5553f6c795f2269cf4e89e11bf",
-    "004d9dd08551c16b95907a8e6017b9e511a22718d44e4edf3a841de94f32c11b",
     "ea96745d960c9265c511acf4b886c4e227ca91829482129c13ff47ea6e8c7d4e",
     "d94b1717bd8c3848c76b2c2308e64841ea2a7a4782638ca1d8750a2f965d29a0",
     "0cbe09110d1e64674881107b5b16439081c114c62579689ccb826dee7e2e5cdd",
@@ -8002,30 +7999,12 @@
     "e0c749ca3a14a59fa7418950ffd991cd4cd0e9dbe0a54707c41f6ca1cfffd692",
     "9bd56d8e1662f43f291283d0144fdfc18e32f3384bc22bcb6251d2e6f5bc6560",
     "96d41da3fcd382bee6b200f0024007b4be4ecb62382860d66a807407c24db1c6",
-    "4378e0f360244bbac8322f429d2f171acd1ac506ee23ecb78879482384e15857"
+    "4378e0f360244bbac8322f429d2f171acd1ac506ee23ecb78879482384e15857",
+    "1910a0b6d9776cd2b3857c1823817a7c9efbacb639d179b36263ca98b65556c1",
+    "e42dcc540df5d9dd370e834057120ee59aa46fdaae465f044f4ff2eee064d5a0",
+    "6246a0ee91fca77c1b6339c718486adc794a3226c6990503debb2afe39ce2bfb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seoul Economic Daily",
-      "title_en": "U.S. Jobless Claims Hit 57-Year Low While Korea's Benefit Filings Rise",
-      "title_ko": "미국 실업수당 청구 건수는 57년 만에 최저치, 한국은 실업급여 신청 건수 증가",
-      "url": "https://en.sedaily.com/society/2026/12/04/us-jobless-claims-hit-57-year-low-while-koreas-benefit",
-      "ts": 1796364330
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Citigroup sees further gains for European equities despite uncertain outlook",
-      "title_ko": "씨티그룹, 불확실한 전망에도 불구하고 유럽 증시 추가 상승 예상",
-      "url": "https://www.reuters.com/business/citigroup-sees-further-gains-european-equities-despite-uncertain-outlook-2026-12-04/",
-      "ts": 1796364333
-    },
-    {
-      "source": "한국경제",
-      "title_en": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
-      "title_ko": "[단독] 센트로이드, 테일러메이드 3.8조에 판다 … F&F가 인수하나",
-      "url": "https://www.hankyung.com/article/202612049875i",
-      "ts": 1796364393
-    },
     {
       "source": "한국경제",
       "title_en": "[오후시황] '오픈AI 쇼크'에 코스피 3%대 급락…삼전닉스 오전 상승분 반납",
@@ -15004,6 +14983,27 @@
       "title_ko": "(왼쪽부터) 오수환 순창군의회 의장, 최영일 순창군수, 진명기 행정안전부 자치혁신실장, 이덕현 기아 지속가능경영실장, 신정원 초록우산어린이재단 사회공헌협력본부장, 이지성 전북특별자치도 행정부지사가 기아 '무브투유' 전북 순창 확대 운영 행사에서 기념촬영했",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTnMvNkFrWTJ6QkJ5K2s4MlZ5NVZJSWNHLy9LQUd5NEpPT0tYZ1RWNVhYbFdDN2ZBc0ZnYmQ3ZmY0WnVSOGlPN2NDbFpJSWhFMjRWdnNvTy9rZERPMUZnSmk1eXZDSks4RWVjR0REdzFKN0dKeE5SV3NBQTlhcUsxNGIzMkdBTmFjbXZPNHJnMHlBL3RhQ0Vvdkh6WENGTFU2eWdIVys5eUtqTExEbTlDTStNbU9XK0VxNCtxTUdDd1V1VTFQTU96VEdwMVM4cGFzeU92US9oZXkrVGpnTjZNUVV0QVlIVnRWcldHeHp6QU9CNmQzMkZVVTNNMnU5NFlRdHBhRHRITkdvWnJlZzZIazlQTk0rckZKMk5WQVNwaGxMaUpRazluK3V5VGZxVFZra1B0QTNzOGo0b1YxdksvMHlXS1VYRmo4WXNsUGhIa2NSWUNVbzg4MWw0V2N5UUkwbGNKbjBwcW1mL1pMdzd2Zk84ZTZ5YWxEQWJFb09DeFBWQVh4alNOMXYyMmtYRGZDQnVLSitrRkhoOGY4eUNLUkdQRUdXQldIVUdnTkswMTh5RzE0ck9DbGhxTjVzSWdIbUpUUGFpOGYxK3RSWTB0ZU56OEcraXJQeEplUWY0c0c5cWJOemV2eVR3dkRvdThNbHkvNlh6ZlVJWkxRNkQyaHNCcERLWVRCSGhadys2TldMWWFKdVJjejVqMUJORXE3WkQvc2lRbXQ3SW9pZU5lTXI5NGZtYmFxM3R3cGtCNFkzTTRwdTlSMUlIdWZoaUZtRkZWRG9RZ1BtWkIyVWhldUVOL3kwRHhQb3ByMnlHVmcrTjRhMFZ5WVpWWlpVWW0wZ2kzaG1pQ1JRU3lESGlxNndBenpoaE9hT0cwOUN6VkZqak9XbjJuMGl6U05mVVVhZmJHY0gyMDlzRDM2Ujk4YnpHVy9wdEN3N0xkeS9KRG1yZ2ZuL2tvVnYyNURjanZYaHpjc1RSaGJIZnM5TEtHeGs3WXA5OXdlVEdpU2R4SjdpOUdncm0zdzY3bENSc1dXU3FYT21idGdEbTlvU2Fpc2RTSGtZVzM0TEFVSkFGc3NxRWhFMHR4MExWN1IyYkdTODNraEYxQkFIY1lUK3FrcXZqNXNodGpoS1lLM3IzUGN6b29NUDh5TjZ0Nm1nUXJlNWMyNHZ3d2FVZ1NCSHU3L2xQSU83QTR0U1Q1UTYzU2Q5cGRMcGkveWs4OFlPYVdISjJYT3o0MDN3RWNKelNHazY3VCtrWEQ3RjN0U3dlTGhLY0VybzZIYWZtekFQSTBISHpuN3lCUVUxRkdDbXF3MjFwVjlUTFQvV1pDcWdMWWhzdlMxTUROdlNTc29vYlpqS2hqSitpWm5BPT0",
       "ts": 1796429772
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "브라질 철도업계 관세 35% 요구…현대로템 현지 공장 수주 변수는",
+      "title_ko": "브라질 철도업계 관세 35% 요구…현대로템 현지 공장 수주 변수는",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612050850262472fbbec65dfb_1",
+      "ts": 1796429922
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "title_ko": "OpenAI의 연간 수익은 500억 달러에 달하는 것으로 알려졌습니다",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "ts": 1796429926
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Justice Department appeals decision halting Trump triumphal arch - filing",
+      "title_ko": "미 법무부, 트럼프 개선문 중단 결정에 항소",
+      "url": "https://www.financialjuice.com/News/9881018/US-Justice-Department-appeals-decision-halting-Trump-triumphal-arch---filing.aspx?xy=rss",
+      "ts": 1796429928
     }
   ]
 }
