@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796484770,
+  "updated_at": 1796484921,
   "id_hashes": [
-    "649a3d584339ab30e0e3224baf864358416b71b9e243552a45d92f941f555554",
-    "65dcdcea3fde4f2de7bebc042f47692d0f8fa7ca2eb2bdcfa3dd26805db0a1fa",
     "05fd480302809dbdb9d0800a0f1d8aabbfa90407fb567ea254e3bbfecd010932",
     "c12565ff2cc166fc185f69ec0fce027cc70792a53ca9078a4def46537ab42c3e",
     "d6153f217b50abc534ae1ed166fa2c18cd3dd98d0973f5c242143a1574a0682c",
@@ -4000,11 +3998,11 @@
     "8a78a9e47e35bbabc006dbb35a43727858c1fea0384fd35055025624ef50c6f7",
     "1af9c09c3ccde0389bc48050fba21620a2ab46a88e961aabe4156e71198e581d",
     "38db005060c1ce919336cf6d66e23c364b9ec37d336babe86264ded455e01927",
-    "446313956367880bde07768b33ee2d85c204b424f458fce29ffb395e5a12dac3"
+    "446313956367880bde07768b33ee2d85c204b424f458fce29ffb395e5a12dac3",
+    "2874569a6fee0a1c83ec9055e3b1936c54378b8eb136608eae75c0bc26a826ec",
+    "262ed642002f6c6771bf72bb395371135ab69c09a5a490ac1503edaae0f2edd1"
   ],
   "title_hashes": [
-    "09f511ce2748fe86fe933d916bc60629167ca74c1843b2f7d36c31c5c6e86568",
-    "634daf3930e99ee75313a3dcc5add40c1e3414c3bd9767d304e67045abd86a0b",
     "9a7d4bbda939ec399691c1029a54fec8bc97c578700c6a5c83f0d8292267c969",
     "0ab2fe07b4b93231ed45668d374f6a5bdb77f997f3379d3a64eab7579fd4da19",
     "246430a47c587a3b99b83e23defc9c114cc97a12b689acafce64b73641249a23",
@@ -8002,16 +8000,11 @@
     "528edcf8ec29716e48d5771b7990242bd729e1b58c3dbd8f9f8b5f8eb77e9234",
     "1e57d1c00df06684ec72bf97be434072d7b3c91b87fd1b6cb3f8121a7677374d",
     "acc9e5d87ef4ed3ed4e3555cd589ff5f279a7cf8c3e8f5dee810d2c69537c79d",
-    "9d11a86a294e66e202992c85fa15872d9321bba2e7115fc8242498895c459aac"
+    "9d11a86a294e66e202992c85fa15872d9321bba2e7115fc8242498895c459aac",
+    "033cf674a63db893baf3645a34f6ffa9bb7cdf8e4083167a27e9cf1130f18011",
+    "e847626e064ffd1226c5cdc3b9afe6be54856769705ab97107cdc5c4aea4e10f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ZAIDI SAYS THANKS CLERIC MOQTADA AL SADR FOR HIS SUPPORT IN STREET RALLIES",
-      "title_ko": "자이디, 거리 시위 지지해준 무크타다 알 사드르 성직자에 사의 표명",
-      "url": "https://t.me/marketfeed/1090583",
-      "ts": 1796388270
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아 소송 변호인단, 젠슨 황 증언서 '금광'급 증거 확보",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony",
       "ts": 1796484475
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Nvidia's China sales undercut push for ASML, TSMC to match US controls, lawmaker says",
+      "title_ko": "미 의원 \"엔비디아의 대중국 매출, ASML·TSMC의 대미 수출 통제 동참 의지 꺾어\"",
+      "url": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
+      "ts": 1796484920
     }
   ]
 }
