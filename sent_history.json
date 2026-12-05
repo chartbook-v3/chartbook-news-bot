@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796492936,
+  "updated_at": 1796493083,
   "id_hashes": [
-    "7cc129972615501998a6dcba363511f1aa4f03e45a676d9497daf0359ab78e9c",
-    "bdad3314a31576a53abe6e1992ac5ddde9485f899230264bd75b605d516f56b9",
-    "207d250311c4c7c579c172f0ff6a44448ae71ae246b63ce347934634cee83051",
-    "0d1d14209fe86f1bc7b06b17cafb82362a233af6e159fd14046408bf0f80082e",
     "c1ddad93eb04a8173268addfc969a16a5505b50a4074098251df053946e29f86",
     "ebcd1c5d43e5ef73c31d0ea7fde93eb87c8c1d21e32b852ba8f28fb61ced9f33",
     "b37e36f5abec1b1dbf8b10124ec358f7ce2b07b37bdc8d9f29232c07203de5c0",
@@ -4000,14 +3996,13 @@
     "20121073585a1d8c944c54daed1a0802e17b90a9da6770d71f543318bde8dd65",
     "edf52feacd8799a948c6d33d3f65a1122336a91e1cbb35025a6b0ad0160634dd",
     "fb1785b20632bb5d0c20923f15e9a45939bea5ab22a016d1e9c024f2e1138669",
-    "a590c89f8e9bf43d3ef0ff8847a4a36cedb5c66a8cd0242fd854845a2605ae8d"
+    "a590c89f8e9bf43d3ef0ff8847a4a36cedb5c66a8cd0242fd854845a2605ae8d",
+    "9aba30d0f3fd6cbe9951786d419126e8324e74309e1fa8f3221e2eb63d04b757",
+    "164e63ed889b532da7abb17cfc4a715a38b664b6411fb3237f216df8729b24b9",
+    "04380185093682f446a402c95091c2492008848a230330732a93047a0134c2e2",
+    "e688c176183bddcbbcb6c9783c552561a6a0af97f18569a44874e6c9bb901dbc"
   ],
   "title_hashes": [
-    "ff7434dee8ebba2e65aad234718e388c7e1c2e3db54740cb0c5675f96746074f",
-    "87f0f03bde4835897a8f85684ed28a53c9fdbe2c6b74a4cd851bc23358407c3c",
-    "f505acf7e4d2bbc2e719b59923c1e3c4dd9e1fd980871cc6e95c7faec8317050",
-    "7418a1c39d623e114c55135750fbf2dc8feca5b790709647a213aefd390c724a",
-    "be9dae30d7576ff8f216a1f82caa6f6bff0adf466a7f6270a37e4e3d62d98328",
     "9d63c3785928cd154a486b931441350c909d38133fd56d1266a699cd8c9d3225",
     "607a0a59980d303c8ff87d564f04fe5d9da360b207e9a9939c2dd2bcb8aee1db",
     "75f7987b5173c808d79579b1277d5e2507ad8142c09d183d5df32c8c098fba07",
@@ -8002,16 +7997,14 @@
     "0cbb6a6b47a6972eba77200da60006b3b87422018ffd3ad89394e4fba1d27618",
     "96c7a374d53144255c12d3707c66ce43cafdac96c21d0ef3e2d3df1abbbc1b95",
     "4b0d72aa49c31e42999ec8802a048be95d178300514b5c2a696264c7e76b24e9",
-    "a8d779a7c8e474f9db5138a08b41faf94a95c886a8e0383554ade7c692c242f0"
+    "a8d779a7c8e474f9db5138a08b41faf94a95c886a8e0383554ade7c692c242f0",
+    "e6ad91a508dc3bb61a000dfd236241bb2e54a97616a9806de58aa6eb86f7c7cd",
+    "d67d5321a19506305a9f5db2c3ae470b2b70b9215a34d63a3a79b494d25c97e3",
+    "25c5f19fcbb09185498731b6d2dc2f04d5e58cad54f0347ff83cca63dbf49370",
+    "c3f8297acc54b3f5f4248f1ddbf9c3aea6373465df23ca672ae06f868c4e2531",
+    "4ead65d395525c0cb5f179723a334e31671bdcae1e21ad60dbd1da3482d564a7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "TRUMP SAYS GOOD VIBES ON FARM BILL",
-      "title_ko": "트럼프 \"농업법안 처리 긍정적\"",
-      "url": "https://t.me/marketfeed/1090653",
-      "ts": 1796391582
-    },
     {
       "source": "MarketFeed",
       "title_en": "TRUMP ON EPSTEIN FILES BILL: HASN'T COME TO MY DESK YET",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크, OPEC+ 쿼터 갈등 심화…이란 전쟁 속 내분 가시화",
       "url": "https://www.benzinga.com/markets/tech/26/12/63900715/iraqs-opec-quota-clash-deepens-divisions-hidden-by-the-iran-war",
       "ts": 1796492935
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Anthropic, OpenAI to Finish Post-Quantum Migration by June 2027",
+      "title_ko": "앤스로픽·OpenAI, 2027년 6월까지 양자 내성 암호 전환 완료 전망",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+      "ts": 1796493020
     }
   ]
 }
