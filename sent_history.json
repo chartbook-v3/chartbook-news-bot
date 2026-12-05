@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796437387,
+  "updated_at": 1796437534,
   "id_hashes": [
-    "184f70c68ca9b2a94ef85cfcf9aae09911cc28a518b772b541ad452dcf5e0c77",
-    "e8072fda30fadc76c1bea848f140687185b98775f4c2c7bf6c6201d769ed15da",
     "a0862e3125ac3cb6f76c066d4781e6fa34211d27e7a9aa8f6e6c76533d8233d7",
     "484eebd35c7ccb79c3f1fca2ac201ceeee1dd6ea19557612fce2f6c4d7f13e02",
     "d36ad81879ce6f52b24c51c2b962c1f20710dc15e5c4efd094367e7118becdda",
@@ -4000,11 +3998,11 @@
     "876f99cbae39916b3428e04336f4135a7a0ffa626d526336a1db4f7efc92480b",
     "3f698bd02372d66c4c3137499ad6382c598bf10aa8f0681a07c185b46c064cb2",
     "6ddab2fc07d2855380659510de9d8939add157eacbd73ea7f2452d349a31fd23",
-    "4b9ff14e3aba63e4a4d28278814164bac43d5b80ee6e619f5fe584bd046e32fd"
+    "4b9ff14e3aba63e4a4d28278814164bac43d5b80ee6e619f5fe584bd046e32fd",
+    "c263b3e37edb8108bd66943c42df7a2b1ca8cedc2f96783a87369628fd9a6a2c",
+    "25edeca00ff587d7de58d8f168ae779abdd19a416f730fc23f22d05e359b9890"
   ],
   "title_hashes": [
-    "0774a4e3a78e76fe37aca566ea83e1a5406bed13020c5bec5b3c856f1820d98e",
-    "7590b3564f609a008a036dd0942e25346d1dce7e7ff9ed8a9cb4afc43881c273",
     "67e330b9b3cc2262dbcb6b4eb20f2ef1883a3eac9f68f37fe13c3662e5409bd8",
     "39d3073d487937e420200d270a6b57787b768bdfbdadcf369408b8f7af28666b",
     "82ba618f2ef4fe43939cb2838383192647caea15a2680454b051cbcca61739d4",
@@ -8002,16 +8000,11 @@
     "d5df53ad78b03bc0807f77e14a352b727262fbf58e434765325db8bbac43ce09",
     "a17f5b0d1e6420d9de7c6c8d8a9ed2adf0e41a71c7f3f6ac36db794fb7fdb6b8",
     "d9b649bc14f5a90bb77c6ef603a8033d3223300ae1f49180c6cd068eeb27bae8",
-    "61bfd99bdbab4953243498d877464330be8b6b32d60e5a884c4a9fb972670b6d"
+    "61bfd99bdbab4953243498d877464330be8b6b32d60e5a884c4a9fb972670b6d",
+    "96945d46b67ac710dac77986d261e0d09718ef351000d254ace665ef5af36555",
+    "321a82bd8ef13a4c63b942488d10651e51b76e12096c8b0767e707ea78371061"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "ATEN AI racks target enterprise-built compute as volume ramp awaits new plant",
-      "title_ko": "ATEN AI 랙은 새로운 공장의 볼륨 증가로 인해 엔터프라이즈 기반 컴퓨팅을 목표로 합니다",
-      "url": "https://www.digitimes.com/news/a20261203PD241/demand-growth-plant-2026-management.html",
-      "ts": 1796367849
-    },
     {
       "source": "DigiTimes",
       "title_en": "IPC vendors transition into full solution providers to target AI robot market",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 국방 포럼에서 미국 산업 부흥 강조",
       "url": "https://www.streetinsider.com/Reuters/Trump+touts+US+industrial+revival+at+defense+forum/27440838.html",
       "ts": 1796437386
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KYIV TARGETED BY MULTIPLE ISKANDER-M BALLISTIC MISSILES, INCLUDING STRIKES ON BRIDGES ACROSS THE DNIEPER RIVER",
+      "title_ko": "DNIEPER 강을 가로지르는 다리에 대한 공격을 포함하여 다수의 ISKANDER-M 탄도 미사일이 키예프를 표적으로 삼았습니다",
+      "url": "https://t.me/marketfeed/1091032",
+      "ts": 1796437407
     }
   ]
 }
