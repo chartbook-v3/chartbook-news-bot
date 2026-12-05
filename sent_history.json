@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796490526,
+  "updated_at": 1796490682,
   "id_hashes": [
-    "ad93a1a39ae0391467f434da6949e697ceed8bb3312db6e1935711003d214800",
-    "84d7d73c0c9165c5a10c5d4b26c3914f252fb0fd8817153b02b22c38919cc1f9",
-    "bc2e63ad5f99f6888dce86500b12f644270bcb2609cbb658d755855a0e283bef",
-    "0f9c1868f1ea8b9702e7898acafdecdcb20d802e27eae48ac37969cb5a40a24b",
-    "e18f6166c1d20e04961fc0bf1f709136ba7ac0a3dfba45df9a96bd8931039380",
     "76ce19d5ca24df81826fa91f38199b2f56e509f0ab2d39a8820f6b01868a76df",
     "c8733f5a3c8314fefc6268c3d62572b7c719384426ec41173805770e75cb09a1",
     "a61718d32f84a906a8258fe178d43b51a80283e744084f348efa90040c961680",
@@ -4000,12 +3995,14 @@
     "3a1a0053e1d7800bf8f794c6b54a2867cade9b7777fcac49210a5baa6552c731",
     "bf98ffad832432fe8e0d90c63e69f8061e74c09ccd13a255744f79f037781fe2",
     "5953374cd6ac290733f8a68cc7b21f775428c4cd4afd021b60fafd184f6648d7",
-    "e7fadb83e8a7272151157cbd2087aca984a3611ed2f70bd13f37e732e07a3354"
+    "e7fadb83e8a7272151157cbd2087aca984a3611ed2f70bd13f37e732e07a3354",
+    "d337c2bec3a246c5b7ef4f2d29bc8881c3a041dd65fcdf2ee284244cbecf11f8",
+    "82ae480b45f52b9d36c7dc7ebd8f8e17929bf05420d2ec13bc1d377ec209c8e0",
+    "8716ea6312da17831623afc202130184487abd2fff1f7f587f4e2e2127b825d0",
+    "685c80ef71e304fe4bb42113f5cca9c203236100bf65d2f77c3e613c436845cd",
+    "3195ff091623b0aef753dbfa1841da07736da0393d79c0e0995f75b2777e9420"
   ],
   "title_hashes": [
-    "e579e553f5afa947aebfbb6f19eeaf6fea8b071d43026aa4e7eec4a300102f84",
-    "77e7636f2939fbd6bb72c8d9723ccb2178cd645afa9fbb3c2a1dee745db6483c",
-    "639e2cd84c927f0ada02fd66d435079687b03b84ea6c24cf2e1b647f63d67309",
     "19c5a2dd2a72ba64bc870916ae2481f92d6b30711cb26cdf1fc473c7fcb8e4b3",
     "75698e84c302ad85f11004fa3bcfad14acdb1f3e6ea61c47c37c2369d4b23fe6",
     "470fe941d65536158096c9830deb13adaac365a919c35b706898a25c9319c4aa",
@@ -8002,23 +7999,12 @@
     "057476ea54eabb24ddf4852e6edbec15a6354f070b972e391f861b1f8c5c605a",
     "6875f8b8cbf3a96061f4b52f80298a3787f2ad4fca5e8346dedf54899cab65ca",
     "64e8b7cd65da67b1daada9c871e7519d62d015f4ebb24f6e791338890cb47268",
-    "bcc2bb64c014912433a25f2945a87ee1a990ec826d0786ded40cc24cccf5198f"
+    "bcc2bb64c014912433a25f2945a87ee1a990ec826d0786ded40cc24cccf5198f",
+    "2aad752da23fb4726b61f26bbf5da60e22e02343269b67d6d85aeb0774191b86",
+    "c6bba67ffa0d5226d32437afb1fda33c1f296aeb914a1be8316f60df788fd247",
+    "4ef7f6eac44bc0ad445436b088ab04893b55c102346ddbef2c6bceb7a5b84916"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国11月非农就业人口变动 -0.6万人，预期 9万人，前值 16.5万人。",
-      "title_ko": "미국 11월 비농업 고용 -0.6만 명, 예상치 9만 명 및 이전치 16.5만 명 하회",
-      "url": "https://wallstreetcn.com/livenews/3210701",
-      "ts": 1796391141
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "🔴 CANADIAN EMPLOYMENT CHANGE ACTUAL 23.9K (FORECAST 18K, PREVIOUS -4.7K) $MACRO",
-      "title_ko": "캐나다 10월 고용 변화 23.9K, 예상치 18K 상회 (이전치 -4.7K)",
-      "url": "https://t.me/marketfeed/1090624",
-      "ts": 1796391155
-    },
     {
       "source": "CNBC",
       "title_en": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
@@ -15004,6 +14990,20 @@
       "title_ko": "美 고용 쇼크에 내년 금리 인상 기대 축소…연준 12월 인상 전망은 유지",
       "url": "https://www.g-enews.com/view.php?ud=2026120519145014169a1f309431_1",
       "ts": 1796490525
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능성",
+      "title_ko": "연준 금리 인상보다 소통 방식이 변수…월러 ‘0.5%포인트’ 요구 가능성",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/2026120519182039049a1f309431_1",
+      "ts": 1796490677
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
+      "title_ko": "美 11월 소비자물가, 유가 하락에 둔화 전망…근원물가가 관건",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/2026120519115480649a1f309431_1",
+      "ts": 1796490681
     }
   ]
 }
