@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796496434,
+  "updated_at": 1796496587,
   "id_hashes": [
-    "136bf14f1dd8b798dd4ab0e420ad44930168ac861ede9d21f9ddb5d4cc9bab62",
-    "e58594ea0e93fce68492df1972679e8252f638c724e0aa9180599e3452a4280b",
-    "6e15c5dd2ca4229cf2ec763cb6f92bc920c2f09724c230de1ccda3a7b5ed9918",
-    "c7c0fc7307bd9ee2fd35d500e95c48ca57df6f62f44f4ac17f39690887ea701e",
     "365bd9dcf86fc5ba6a8ce142bdcf57dbc2622524652329b439ded2381f659795",
     "f520d73f596d42cb8e45e3bcf31e13e2acfbede3fcd1e3833d97bdd8a39ed7a7",
     "8612a7be86a84d2ae6d544101e1a489090c036c32b7b05c6435305387c3b4975",
@@ -4000,13 +3996,13 @@
     "4a3938345214360856861a2c1a0763fe241988533bee1f868ac8ff5fe4c27d83",
     "ed7ea753dd87474ddff1b9df1278b86c2cd2e1528e87c5a90e4c355e157a3e20",
     "c1ce9ad29ecedd447aa760064446fcc336554683be1f8e7be8276b564b31ab90",
-    "8e5928bf811c5bb44d6e4db6319f6d96deb44f9ae7a326c7117b76c90aa7fd3f"
+    "8e5928bf811c5bb44d6e4db6319f6d96deb44f9ae7a326c7117b76c90aa7fd3f",
+    "03ee227a89bd3e64d0e0923f0c94dd12787420195d72f37d8d354ff4ee0d6a81",
+    "f5a83fb399a9f6fb43b8231510c4b8614bd960c7b3de8a2537fe2b72a0681b7b",
+    "7a93d0c372bd17f3799970a10f159902362b8a1e72a30d290a30d7a8472b9a6b",
+    "96e1ddef5a509bb1b6c28819b5c4891a8b8072c4142f9c6bbc14e361e28f0ac2"
   ],
   "title_hashes": [
-    "15c7fdb4da7b0ef98e963bb0d8986903051fa6c567c50f67227ba378f7c6d54f",
-    "e1ea8b84b592257d724b8bdf06a1fdb7e34642a773d3d4a5ca26839f254781e3",
-    "748a8b10e025671f07dfafab756f08fc47bc2b71ea231528dccb22635de13cc7",
-    "f756aa058cdbbbeb2b73f169dec0a0ae3d1a9666aeda8ee87aad83575c2e57f8",
     "fd5f4e816caa9f348794a0857ecf104208ac62c1790a44ef766a851ed52f69a5",
     "3949ba6ed6ccc0186b2ae0e3bf937c2efc5f44972781af071ba93ff2d814eba2",
     "df38b142baca6a1d2dfa9ddc8eab82406943641c418760ccafcb6095155bd9d1",
@@ -8002,23 +7998,13 @@
     "04b33c19bd69d41c69dbd8a3aec9e59258ff3ab739ddb9c4bf9005618cb1552f",
     "6b05454ae39de0edb483c6407557c24b70d3ecc6d3d86e903f86692df1389a04",
     "753795a7c57d077377ae3983a65ffc134a2e820a151fbff18783104025933d10",
-    "030f64951128a86eca4fb2eb917591d0f1bc9f4deafcf1aaee258609733f65fd"
+    "030f64951128a86eca4fb2eb917591d0f1bc9f4deafcf1aaee258609733f65fd",
+    "6d91cdf2095d57b7d442c7e67680c8d0b4c54bd0df86d38ca36ee5f2841414cc",
+    "cd56c7875ae2111642d51a33bca32892d72e0adc87713684afdbfd5a796a249d",
+    "2cff5b0ac3d9b8c1082704d5da6cef54e4871b3155c0faa529a594709a4266a7",
+    "dac3a16feecc49a120aa50bcb0cb580a881db3149f42fa9daf4e13a4a60408a0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "S&P 500 could see first-ever fourth straight Santa Claus rally miss",
-      "title_ko": "S&P 500은 사상 처음으로 4회 연속 산타클로스 랠리를 놓칠 수도 있어",
-      "url": "https://seekingalpha.com/news/4679515-sp-500-could-see-first-ever-fourth-straight-santa-claus-rally-miss?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796392388
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "据美国纽约联储数据，上个交易日（12月3日）担保隔夜融资利率（SOFR）报3.93%，之前一天报3.99%。",
-      "title_ko": "뉴욕 연준: 12월 3일 담보부 익일물 금리(SOFR) 3.93% 기록 (전일 3.99%)",
-      "url": "https://wallstreetcn.com/livenews/3210721",
-      "ts": 1796392391
-    },
     {
       "source": "뉴스1",
       "title_en": "[속보] 트럼프, 中·北 정상과 회담 질문에 \"만나게 될 것\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "OpenAI·앤스로픽, 암호 해독 공격 방지 기술 개발 가속화",
       "url": "https://www.streetinsider.com/Reuters/OpenAI%2C+Anthropic+speed+up+efforts+to+prevent+cryptography+attacks/27440995.html",
       "ts": 1796496433
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: SPOT BITCOIN ETFS RECORD OVER $1,250,000,000 WORTH OF NET $BTC OUTFLOWS IN THE PAST 48 HOURS.",
+      "title_ko": "현물 비트코인 ETF, 최근 48시간 동안 12억 5,000만 달러 규모 순유출 기록",
+      "url": "https://t.me/marketfeed/1091303",
+      "ts": 1796496456
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Iran's Revolutionary Guards: five tankers explode after illicit oil transfers via unauthorized routes near Strait of Hormuz - Mehr",
+      "title_ko": "이란 혁명수비대 \"호르무즈 해협 인근 불법 경로 유조선 5척 폭발\"",
+      "url": "https://www.financialjuice.com/News/9881638/Irans-Revolutionary-Guards-five-tankers-explode-after-illicit-oil-transfers-via-unauthorized-routes-near-Strait-of-Hormuz---Mehr.aspx?xy=rss",
+      "ts": 1796496586
     }
   ]
 }
