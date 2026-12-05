@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796474674,
+  "updated_at": 1796474828,
   "id_hashes": [
-    "b0146220406c73b33e8aec24a99861a61d264ce2903b19f7e3faaa605d0703a5",
-    "cd526bfa4d7c3eb0ab977bd85a9bc26abd77723e80177eb6f9abc3576ed662ae",
     "46d6f7e37582f994df7d3bc2cbe429723d84a6e72e1f8169f4e57506aad949ed",
     "11049f34a45edf75fe7e485d89e913c92abfa7a1529479193d1c854e6607ac58",
     "462eeb9bd7644f2916cabb6d67fdb93be4e95ec03c9098f212c9c09817dad2eb",
@@ -4000,11 +3998,11 @@
     "df6329f435c48f5ace6d953e2a9178650d2abb69590611061ca6f58647057ed0",
     "76f56bc74c354f6a91bbaeabc251bbefdaad3a93a8b4737e09d384f7c5ff7b99",
     "cf8f86802fe43fb4fff223769675de731f46df18c948b6b567d615e5e5fbb6ba",
-    "e0452bb8e2ce6e458881466d39c1c42519489ba0c9acb7f7be5d3f53658e23db"
+    "e0452bb8e2ce6e458881466d39c1c42519489ba0c9acb7f7be5d3f53658e23db",
+    "0791dda21a0ba9a5ec1bda29d9a354061b006e49f0274af420a587e5f7487721",
+    "49a4164f7d954edd5268ae0ffdd13267e283f0ba660b4a41328c3b31748f28e4"
   ],
   "title_hashes": [
-    "2181dbaf445c1d3b5d2b50adce02eae14e39191d3166145d080ff5ca3a991126",
-    "4c6fe3ff80d4a9c4259f7cb10f29c985cdf6afab29a222d26eb5f4e10cbff71c",
     "50d05f81b9faed89224dfc8305aed616390eca3b4a568a71428e6b5692c1fb07",
     "22559a4a726d7134b610f7b68ae234e944adf0bc3e3ac37114b23a7279e3b23c",
     "985694092e5c27387ed1734bfabb66bd39576b0d9f1afda76e9332f54c72c75b",
@@ -8002,16 +8000,11 @@
     "65e5fe3a391d9f439aa1b7643ca9bd56267537827e75bbb477decd19aadc0500",
     "860a244a3023d99c08e2947111b8119acf97e21962d7d2c1598fd2c236bc6637",
     "574859698b3d14f70fd12c7785f0a5af12393c0c1a12392e8fd79c2af7f53de0",
-    "4ae6be99b14a94458b9037242c5af8289c16e0fafd41e6f3bd3efa44a1c3be8a"
+    "4ae6be99b14a94458b9037242c5af8289c16e0fafd41e6f3bd3efa44a1c3be8a",
+    "a38d780778a3b676a12870c4ef4c22504b346c7bb07c8049d8905f65afb66423",
+    "94b8591be5f988ba1db5afd394423e7d09590e8dd2180e66f6674f4f275a5498"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Score a huge $660 discount on this 1440p gaming PC with an RTX 5060 Ti 16GB, now $1,639 — liquid-cooled Skytech rig features an eight-core AMD CPU, 16GB DDR and a 1TB SSD",
-      "title_ko": "RTX 5060 Ti 16GB 탑재 1440p 게이밍 PC, 660달러 할인된 1,639달러에 판매…수랭식 쿨러·AMD 8코어 CPU·16GB DDR·1TB SSD 사양",
-      "url": "https://www.tomshardware.com/desktops/gaming-pcs/score-a-huge-usd660-discount-on-this-1440p-gaming-pc-with-an-rtx-5060-ti-16gb-now-usd1-639-liquid-cooled-skytech-rig-features-an-eight-core-amd-cpu-16gb-ddr-and-a-1tb-ssd",
-      "ts": 1796380612
-    },
     {
       "source": "StreetInsider",
       "title_en": "Wall St futures retreat as OpenAI report rekindles AI concerns",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국 해사무역기구: 푸자이라 동쪽 10마일 해상 정박 중이던 유조선 사고 발생, 선박 상태 미상",
       "url": "https://t.me/marketfeed/1091195",
       "ts": 1796474620
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Car owner uses Claude to diagnose car problem from 2-minute audio recording — AI identifies ‘odd’ throbbing sound, qualified mechanic confirms Claude’s spectrogram analysis diagnosis",
+      "title_ko": "차주, 2분 녹음 파일로 클로드(Claude) 통해 차량 결함 진단…AI가 '이상 소음' 식별 후 정비사도 동일 진단 확인",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "ts": 1796474827
     }
   ]
 }
