@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796438589,
+  "updated_at": 1796438739,
   "id_hashes": [
-    "2aeeb9edcf02d24acefcc76f128cf6dd01c02c77c95b5d08064d5958e1843085",
-    "ef1c391e061ea2abf1f53faa0d8d6d2ff8b17240239cab7519939935267ccd82",
-    "7e59e61fe9664e5ebfe281482dd838dcf07b7e44df3e506a909ea79422780516",
-    "72b711e045929868359d61cf23b17cf41d8e39b468e063681cb6b9e02793ee69",
-    "4106a7a4fff683e73ada44f935945f74b5d8a6e49d5959757614e1409a167357",
     "46f11a478867ffd1a43a4f273ca36c7baa2507f8dd4b2444d0e4ff923c15c761",
     "8037fa83c51a046da4e4b70de47b44e6cdddd64dbcb61c4c1ed8826547a808cc",
     "483917394a70c0e42082ea73ef31463cd4f9530c75e91d6117f8f0ad3763e4d1",
@@ -4000,15 +3995,14 @@
     "15ce672ccdb195f0b326b884b2c88ba3e1dc4fe944bcfd11960de22d41729bf9",
     "27ac0d2e3de07e8b2da4d7a9f827f9e5a522feafe3235e4d4857554d7c21db2a",
     "d68dd1072b30b5dc6206773876286b6d96bebcaba6a6253169e09365cad94ed5",
-    "14699dd43910d7cbf00b87fd46b8dd549ee1249d6f47fca0cfa06b6395597a24"
+    "14699dd43910d7cbf00b87fd46b8dd549ee1249d6f47fca0cfa06b6395597a24",
+    "4bffb6527581267dc971b2a03f5b12271e5d7389c0c683e913ce793164aba9f8",
+    "ab767b6a9fc2565f6b5d4590d03d2716986ce228519d87761ef24bf21ab6b45c",
+    "a144eabaf684caf10c9a9c89f4f0a0825f1acb452cd14274747871ea1fc90f05",
+    "af128daa8c81447e2b8abaf85931e8ddb4649910aa795d4e60ae9f493860c135",
+    "33b1c0bfd1a55c585fd0346e4731963f0123654f9c8a360df80e6a7d8c63508b"
   ],
   "title_hashes": [
-    "37697be7b72db6aa5c613da10c7402c6dfa203e946da513c5a8d85da767145ec",
-    "9ec81d678b2f6989f2672891e7e728895a41d8f34b81636f52f147ba0364be51",
-    "4f7b25857349d95569b19dcff3073258494ab6670c38e2233a46ec5dbfd9f132",
-    "dfb80e98f819ca87cb06c182ed1fbd81ba1252ccdede322e0617a05bfd19addb",
-    "82aaabbe50d414c04edf52b0a54bed9c544b602efa9a443f44d669de10ea33b8",
-    "6f6fd47b5779c6cdc423956309d41a65d561bf4faa681350437460e619b7dfda",
     "b5a14ae993b9a70bc792cff7b9a3543ec198436d9ef2af962f1fdfd2dd57a6c2",
     "1b2fe23ce7c0d7c1de4fd0d20ffd08db798401bf1fc147a352b9ecef9ac4e6ad",
     "5d6e119be3801a811b9e9bafe32bd5e6d1f79c5e1a8ddca0d67df428be09c891",
@@ -8002,16 +7996,15 @@
     "3f83d17a33c371fdb6a3e1d9a7079e02d169107af32f9885a1112f92405e5c75",
     "1507d0301273fac653a3b56399e0d693919a905c3ef9c690303206ccb7d955c4",
     "398b504d4c2664aa38a772142349d9d1faba00b28e824c985f6fa99d2c70d0ca",
-    "3e69ce5c0de2fe7db54f8f4b8a7e12f605c43910a19530e904c9351a49a9e5f7"
+    "3e69ce5c0de2fe7db54f8f4b8a7e12f605c43910a19530e904c9351a49a9e5f7",
+    "d24e918bc8ff58a1ca3169a6fcafccfb5bbc8e7912abf3564f902af282736f8d",
+    "5e8891c1313b2a19e247302b0c1ad6c9fedf613d9d8d2077a952ada2be697c28",
+    "a0b7ba150b0feba4ac813079f2b898987fb73eeb174f33cd22b034a77f318ae5",
+    "8457ab2c886804ed2f6faf5b15e575cdca9a27f3447e0ef8111a20df49f369af",
+    "55aaded5aea946c51d22cd2ae39df13e969d3a5a656ab7b0b49cac798839e5ba",
+    "0b9c4bc698b7f8fe698b04e77d351900b4da54406d9de02935c4ae86d5c7fb43"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SWEDEN (Q3) CURRENT ACCOUNT BALANCE ACTUAL: 72.3B VS 126.2B PREVIOUS",
-      "title_ko": "스웨덴(Q3) 현재 계정 잔액 실제: 72.3B VS 126.2B 이전",
-      "url": "https://t.me/marketfeed/1090471",
-      "ts": 1796367911
-    },
     {
       "source": "Benzinga",
       "title_en": "‘Time to Hold Lutnick Accountable’: Ro Khanna Calls for Impeachment Over Stalled Nvidia Chip Export Probes",
@@ -15004,6 +14997,13 @@
       "title_ko": "현재까지의 암호화폐 성능",
       "url": "https://t.me/marketfeed/1091036",
       "ts": 1796438280
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
+      "title_ko": "삼성전자, 美 데이터센터 냉각업체 인수 막바지 협상… 역대 최대 ‘빅딜’",
+      "url": "https://biz.chosun.com/industry/company/2026/12/05/OLFXM7TNYFE4REEDXN3GLHSZLE/",
+      "ts": 1796438676
     }
   ]
 }
