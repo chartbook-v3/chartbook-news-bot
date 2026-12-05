@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796471638,
+  "updated_at": 1796471793,
   "id_hashes": [
-    "4f44e8f5b8cb3bb4b41a68ffc0e288e43eb0bc96f8935c904e929ba7e41e2457",
-    "257680fb43b4d9c6d5fc375e3e1cb6427cbb4bbaabeb8351b099cf312690f663",
-    "bd70a7e051b5c886430319a75a6ed3e32c64b32ebd6df8fa5acd103c2e15b5f9",
-    "abf9b0229f3153362c931af6337f3c4e3b14a21993823a1c2b68f39330d63041",
-    "24171c3e794c2b71eb6815533b49a8047ffe01ebe8ea02526c9c2004ab0ff235",
-    "b15d63ae4dd8376da274cedea532a290b9b478e229fdf828b7d2f08245a3cd21",
-    "c93a9e243b73664962cc80932aa2ea62ad73b34b8c6b9d7f33737e835c809d2b",
     "8622c0c945f035a79a69ba0a3af227cedb71c27d3d36334573b46c9043481dda",
     "7b0572565caf4d7e436454ae2c94a4ed8eca5cfdad00998666ec9286fe6f6bf7",
     "361d5eb15423e24b418e478f41acaa678b6a06a1a8d430c6ffc57422cb9963d9",
@@ -4000,15 +3993,16 @@
     "0ef71c7382e9d49fad07d37a7a062f7421950e1459b516cfd049281d9acf5c25",
     "2f943595a785e36b4948af58f1d5767e560fdc7b939151c6afcf58098de87f93",
     "5f41466de75732fa2736a518c6ddf0f8108a36eb5b5f1e2be92aaae1398281f8",
-    "e5fa93432738e9ffff7c69990e3616f02d6ca6fe8b598a7334ce31c0d6344993"
+    "e5fa93432738e9ffff7c69990e3616f02d6ca6fe8b598a7334ce31c0d6344993",
+    "8082e910025399dc1e570438431a35a5ae8c53baac47d18b80d4da6a55933e21",
+    "b7aa604e071967d48709450435cbb3d9b2446ddc0bf56c122bffaf5b4caef621",
+    "c02d31ca1910cc5ac16c919bdadf2f231304072e84aab925652a87f1c857459b",
+    "73954bdcedc7d35dc30638a52e8628a792dc809b98f3a1701b3634df5786a943",
+    "906d15cdd3c89a0bc35373d4fced6899e8c157571014e207fb7af61fac6e4cc4",
+    "f5449381b24c14cc97ce7353665591825fc9cd8d444533877d89178ff8d7b237",
+    "ef51d4e6ab69c91e2d474e0865c21c5203b2f725b90fff30dc4bc3407a3ca90a"
   ],
   "title_hashes": [
-    "b6ce56e3b4f485394d597cbcc7c8a87a9920b3de041d48dc8617baf90cc4f92f",
-    "5495354cbe8521f3cd2d832d88f2d283b985dba00d69bc98a48ab0325f5ebe4f",
-    "7887249f078f10fd21d44e83352f436e8ecd72b7b7b321043a34dcad392552a7",
-    "fb303a459cfbbda99ef3be0417a048451bc0967bee201fc2c66f52c61bfd7701",
-    "2989899456f8ee1734579d76d09de156bddfc21d722447710e955b4f72a88a39",
-    "7dba7ab4fa628b8cfc9900d5d0addb96ff278a55ee26400a1f2d1d72554f29af",
     "c748426ba6c9e269a8a2e9730a44d0e58e4dbbc2bbc1c37aa615f4bb2af507e8",
     "79ef07a40def679a5ed7106c4ae9361116cb25307fff1a63bfa7dc892e250f61",
     "be58a54b7298d0af5bffdb29f81114808b7dab2db032441308be4ecf61f9e6ea",
@@ -8002,16 +7996,15 @@
     "b406422c9f4195927bd05b9a4a4df83f347da76e6471c382eaf4473220b0e465",
     "566042e4ee482c832557f326cc992c8f1cd6ee14aa74d5ff45311f3596bd2dc6",
     "6a0101e15f707f4882ed0be379af44e31ed529a96b97fe61a122b9f9badcba6c",
-    "d025e0f32a45e7d219b25edaf29de7afd9ea75b10b24a4aaba9295c2b28f442e"
+    "d025e0f32a45e7d219b25edaf29de7afd9ea75b10b24a4aaba9295c2b28f442e",
+    "eff2c2c51263ec151c38f01987f858763958acf7196c722a782d61e454351b85",
+    "f74add92c86701a921603fcdc7458adbe59d6d295b3df29340f29b2aafa60848",
+    "5e6bc185ac85d722eac9fbafafbd4cf5c255760375f8d63ccf8d132e70660510",
+    "2c667c5b54d5aef5faee3ba614013fc29b63494fb57a03ccc6ae62de133b8c8b",
+    "bfc53f9e6d78ac079f6d897454e3ae67aece2328f847b1a1ab4e254ffabf2459",
+    "bfdc71394c0775e485f4757f31ac4b5ca40c81a034ea1a8e578ed7eca2feeac5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Overclocker uses Claude to crack a three-year-old RTX 3050 bottleneck — AI-built CUDA tools expose a hidden 37.5 W VBIOS power limit",
-      "title_ko": "오버클러커, 클로드(Claude) 활용해 RTX 3050 병목 현상 해결…AI 제작 CUDA 툴로 37.5W VBIOS 전력 제한 적발",
-      "url": "https://www.tomshardware.com/pc-components/gpus/overclocker-uses-claude-to-crack-a-three-year-old-rtx-3050-bottleneck-ai-built-cuda-tools-expose-a-hidden-37-5-w-vbios-power-limit",
-      "ts": 1796378850
-    },
     {
       "source": "지디넷코리아",
       "title_en": "안전결제 전면 도입 후 사기 96% 줄인 번개장터…공정위원장 표창",
@@ -15004,6 +14997,13 @@
       "title_ko": "시리아 대통령 \"SDF 국가기관 통합 절차 진행 중, 지도부도 진정성 보여\"",
       "url": "https://t.me/marketfeed/1091167",
       "ts": 1796471584
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
+      "title_ko": "에픽게임즈 CEO 팀 스위니, 구글 '제미나이 네온' 수학 능력에 \"놀라울 정도로 지능적\" 평가",
+      "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
+      "ts": 1796471792
     }
   ]
 }
