@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796458532,
+  "updated_at": 1796458698,
   "id_hashes": [
-    "6e93f05d1da7f5e9c2bbaf7d1fa5f11bb5ea447b7c591e65ad72c45222321aee",
-    "dd34f2c46b2b77fbc065cec4013c182e2ddb3d13fd6e68f0b0381f4ba87da02a",
-    "d90644b474ab5ce834cef90b6b3b0e98d0a4918032d26fe0e0601021d4418f3f",
-    "96af53eea96319d03b5ff82ef7f472517a2e7ec5158f71ec0844b40d8406eca1",
-    "2b2c42162810419a99c7939a0b6d0b072910e01798c778cb5bccb9eb535a90e8",
     "8471654e82f0cf88ae06fc07ae9a2a70000d0fba4071aad2d62024ed466dd4bc",
     "4b016b1063e828a788a0781382e7b1ba69b67cf0cdd30c18dd136ba5b8fd151d",
     "f04d199de8da7bd52f5badfbbbeacf1f4f898d5c9211b454cc93cc416d00cc6c",
@@ -4000,12 +3995,14 @@
     "fcc6bc92bfa81a4d9559ae8d0a5d828604545337f1f1f68ac22ea2d50e2fc3bd",
     "1ad40f1a005faf36488c52b45a62060036d0fbec571b60dd8f0f9813997a5307",
     "a7209941f4807aa566f87857b332c62ef3fd0f6727e5d1634503217928439e53",
-    "e314d0b8938f777af505a42411d490df1bd11430592c8ee279c75febb8c7f1fc"
+    "e314d0b8938f777af505a42411d490df1bd11430592c8ee279c75febb8c7f1fc",
+    "8da912735b7d276e589e1308bbd1d4fb260f3a928742fa336c704f93320d4890",
+    "e6b25c1fe2d2a3f7b43fe24b30fbe45f18e93f9b110f14468ecf27cdf87b3411",
+    "db7abde210db15b253886564713bb7d734c7fe353a1357b758f277da2008c04b",
+    "4e3c0cfdd83e484dfce1977e2827a7edc1b550fb2d30a73fb071b74905bd0ffa",
+    "6c19d1f313a0beb8ea34bf6a372974652083735f4cf956fdb3636d10d9c0f471"
   ],
   "title_hashes": [
-    "753da023b8f9e9c6e56609fc196f565a2325884c8fe40df3f1a5edb4b2380286",
-    "61c5154ba107988aa5a3fe85412af4346dbbf11219c04989af3318337be34975",
-    "840b6ede42effce66ed995f1f4c89bba7c613add348991d2fa0978382aae9d8a",
     "07d8da9c48c69948171aae64af0d2cfc252376aa28f71c1ddcd9550fdce138e0",
     "1586273ead07e097d09d8d0b075c29392fedf3ca2627e3b47ca2fb26c6ea36d5",
     "e66738fcc5753d2fe11ed236a64662cc79250deccf3f9d6304cee1d0873587af",
@@ -8002,16 +7999,12 @@
     "8ee37322b50b36b845fb3da664c163b5a61a02de4489ef17c5df4637e6fa6ff7",
     "34931376ed4f9207d8c1341a7c36fe70bad669af36d08f287924e4bffe0188dc",
     "91aa8b0b11be66605196ce01ca8d844afb9ab0ad6a628db450fcab6894e4ca56",
-    "0e08f7fedd986e54fea6ee8d95dc984d752d675a146c86a5a9eb72efe480c381"
+    "0e08f7fedd986e54fea6ee8d95dc984d752d675a146c86a5a9eb72efe480c381",
+    "a3021e85c9a392a0b4f5d591f59b1cf9f56e95256968b0776cdd40f41acb8107",
+    "4862802d3720c32bdb1326efeec8f43906ca44f7466add14e4bf559ae66d7cbb",
+    "95d400c17acfba899880c894bc2e7f99e5d5ff5b2c5b846d59a45c230cb62971"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "DL이앤씨, 부산 광안A구역 재개발 9884억원 수주…2550가구 조성",
-      "title_ko": "DL이앤씨, 부산 광안A구역 재개발 9884억원 수주…2550가구 조성",
-      "url": "https://m.ddaily.co.kr/page/view/2026120416492421495",
-      "ts": 1796372259
-    },
     {
       "source": "Bloomberg",
       "title_en": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아·벨라루스, 나토의 안보 위협 및 이익 침해 우려 표명",
       "url": "https://wallstreetcn.com/livenews/3210996",
       "ts": 1796458015
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+      "title_ko": "폭스콘, AI 수요 지속에 매출 49% 급증",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+      "ts": 1796458696
     }
   ]
 }
