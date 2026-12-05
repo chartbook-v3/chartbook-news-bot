@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796508943,
+  "updated_at": 1796509093,
   "id_hashes": [
-    "18e8726c15773042165f497fb31633e1c71d179771adc090f222c9bee1722af6",
-    "5f8a978ada6727029ce8c8bacd1a6d585b81968a9f68e09039686967243f4de2",
-    "e05e31b5ef14f6481e0527fc2e4dc0dc3fa20c09e6eb083fe6f3a63a856fdc70",
-    "5f8ca43143914cec884c9ad80730a17fce7552c08691f8a5772a56489e8d88d2",
-    "7500806636d5e36e4e0d6646f4ca5ef6e01cd2349f527f7b9a2b997eeb284556",
     "0feeff8084c3cda638f98b6f16e50ef2f5d2faab1c2fbbe435c66b8097fdaa83",
     "0c261951aaa2225aad42afd83c17ccf2ab0a86745a922ab70e458d3d40e433cd",
     "d058eb374c9d6660acd09b0311cadbdca1de8ac20b259aa3c8b4a9cd6ee86d96",
@@ -4000,11 +3995,14 @@
     "97d22696879c71d856d4e6f888a9d6894da745878f2977db5ecf4d3b6cb7a5c5",
     "6d05d6eaa4ca7a286d37cea93056fdcc70bbf404e79cacbb596834841ac518d1",
     "3d3aad20e03229ead94e97d88fc75fef645479030f370e15e0dfd72023b65278",
-    "13134507e551fedcacf63af7270022aff380be72945cdf161d661cbd8e50429a"
+    "13134507e551fedcacf63af7270022aff380be72945cdf161d661cbd8e50429a",
+    "92e2e6d0f844f880435a02165ea8e1625d680f6c71e496fa13e98ad393e21e90",
+    "0a99ed81de295a7d4fd185c7dffbf950c3f0eceb32a0e2c819cee503c9094d5b",
+    "2604854893ae9b62e2deac2eeabfdea96ad76b44fa7ff7261e42af2ae311b758",
+    "27ea289bb5eabc45712ceca2cd54f1f19e479b072e697b1d0785681e98819861",
+    "778ca08ef690221b80e479bd3163a27ab6a15d8d106374741a714de292080eb2"
   ],
   "title_hashes": [
-    "603d30dc594d9a9c2fd167e538dea85c6068f682716e167ce3c8a2716e7dc858",
-    "4f02f3c11088743b0bd27a59adb38c540550e387a65e2ea669411be5c84e8016",
     "313334ff2362a8ce411a946cd4c3b1651037e581f17e37dcd4547413c5b12ee0",
     "8f7d74fc0d0e6605d393de8464ef27ac4ba4ccfe4711e5e4be2ebc8db85c8476",
     "f936c87993c39c56551ae2778204efed4f444374de565fa7f60feb9753a88002",
@@ -8002,23 +8000,11 @@
     "99b2ec22e5901b22f865b16503e8cee0e99fa806c897206656dca1abb924ff4d",
     "a5e64d5110d6beb8d5962937bc9b2915c827fe9e049931dba9e91e3acb09debf",
     "c6a0bb9f4c74a7366038ae48a87a0f4db957932a141ca95aad71d77d3d84b855",
-    "828e5be9b857a95d6de46eff544dfa9dadf75d96d784cc9eebab1d6629dc0ad3"
+    "828e5be9b857a95d6de46eff544dfa9dadf75d96d784cc9eebab1d6629dc0ad3",
+    "f5d2c03dd2b659153168f20fa9c740dd81c36eee43a23b7c697582ff698a526d",
+    "1c4d6ddf7bf2adb6307d740a54b775e8bd18625ad3586d1086b3b14f54900cf9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Fed seen sticking to rate hike next week",
-      "title_ko": "연준, 다음 주 금리 인상 기조 유지 전망",
-      "url": "https://uk.mobile.reuters.com/business/fed-seen-sticking-rate-hike-next-week-2026-12-04/",
-      "ts": 1796395778
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Salesforce stock rebounds after post-earnings selloff",
-      "title_ko": "Salesforce 주가는 실적 후 매도 이후 반등",
-      "url": "https://www.streetinsider.com/Investing/Salesforce+stock+rebounds+after+post-earnings+selloff/27438008.html",
-      "ts": 1796395787
-    },
     {
       "source": "매일경제",
       "title_en": "실스크, 퀸테센스랩스 인수 1억달러 추진..내년 상반기 목표",
@@ -15004,6 +14990,20 @@
       "title_ko": "LG에너지솔루션 폴란드 공장, 에너지저장장치 전환…2029년까지 원통형 생산 계획",
       "url": "https://www.g-enews.com/article/Economy/2026/12/202612060705507392bd56fbc3c_1",
       "ts": 1796508817
+    },
+    {
+      "source": "The Information",
+      "title_en": "Alice Huang - TheInformation.com",
+      "title_ko": "디인포메이션, 앨리스 황 기자 영입",
+      "url": "https://www.theinformation.com/topics/Alice%2520Huang",
+      "ts": 1796508976
+    },
+    {
+      "source": "Barron's",
+      "title_en": "5 Takeaways From Nvidia CEO Jensen Huang’s Closed-Door House Interview",
+      "title_ko": "젠슨 황 엔비디아 CEO 비공개 하원 인터뷰 핵심 요약 5가지",
+      "url": "https://www.barrons.com/articles/nvidia-jensen-huang-house-testimony-takeaways-1d2e7735",
+      "ts": 1796508980
     }
   ]
 }
