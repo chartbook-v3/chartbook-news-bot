@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796497668,
+  "updated_at": 1796497822,
   "id_hashes": [
-    "58aa6895b6b9dc30539212788567f6da6aaf47f49ae5d1ea364c2102241c9548",
-    "255906e5c37009f978dcbb65000cabe3c51483db7e889ea2d8eea9acba34e59b",
     "7b889ba90a0214abdfc3269cd2dbae1138eb67d77f67a2b2a08be189638b3ed0",
     "7aa98108e9f913f6ae2f3c665fb46be0fe2e4f95a90308c05533f7a78744d531",
     "8f8720a463cf0081b4c266326703acbab2372998e24fb83ab313553ecb0fd821",
@@ -4000,11 +3998,11 @@
     "2677adb3484f724a4c7b53cffcf2e8c9e80c17963e82b4b41e1b8a91e914d3f8",
     "873927145d360b5a636256680285500253728d5a18a5f3f99a0d24b46d35f828",
     "b874e882d14f90a23651d4e8c66c4f47b855a17f01aebf9fea975050f12c6098",
-    "8355f7315816c7233b7108d00a4a0963988b4b7bde4ff94d3b5bbccd473d1f05"
+    "8355f7315816c7233b7108d00a4a0963988b4b7bde4ff94d3b5bbccd473d1f05",
+    "5b83666fc6a998ea1442b443af2db71f5b98cb23394a53318a1920703553d23d",
+    "9eb7c3a8f8b7f1becbeaea8e6321d769fa9a704e774d49e7d90ba109bddd4c8e"
   ],
   "title_hashes": [
-    "32d4dab2d701b7a0fe31215a1287c930969d5c808908d692c6f5f956d18518fb",
-    "8f258408baea1e91669be9aecfcede4a8fedbbbe73e93777295c3fdf35fa99ed",
     "a4d7f53d8eba66976c0508a7b3f7407272b02ceecd104028569fbfa912978c15",
     "9dd45ad4f3705cfabb95b2e511ece90e1995f0cceefcb8cdbc0db2ec17a912e3",
     "d11da0254a9dc0ac8becd788e2b65e2a6e0329f7205575fdce774b1b2c5daeca",
@@ -8002,16 +8000,11 @@
     "b9d09470e163c30fa75a5694b7cc666f40e1a48a6dffe4568ac655b4a5d3f383",
     "a478dada4ccf749577a364da8a9807f963a3f070bdc99acca94300e99af6b3ed",
     "baf6c5c0a6e03bfafddb6578d6e36c6972ceaad57edef07c9581293475986dc1",
-    "3e62b9ccf8eade17707b0e252b5d263ff97f4a6670a279eec02d1b9734741bfe"
+    "3e62b9ccf8eade17707b0e252b5d263ff97f4a6670a279eec02d1b9734741bfe",
+    "b135e1fba4bb27bc527bbe72e5d75dc56a8e1288967b841915d1e253c8c8ff1f",
+    "42e15b715e75996cbfee51b8955492812e10667f1fc4e71f92656ca0f126fbb8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NVIDIA EXTENDS DROP TO 7% AFTER SEMAFOR REPORT ON 10-Q",
-      "title_ko": "엔비디아, 10-Q 보고서 관련 세마포 보도 여파로 7% 급락",
-      "url": "https://t.me/marketfeed/1090680",
-      "ts": 1796393041
-    },
     {
       "source": "전자신문",
       "title_en": "보행 및 동작 시연할 'KAIST 휴머노이드' (KAIST 기계공학과 박해원 교수 연구실)",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 전기차 가격 인하 1위 아이오닉5…제네시스·기아도 상위권",
       "url": "https://www.g-enews.com/article/Economy/2026/12/2026120521012497209a1f309431_1",
       "ts": 1796497548
+    },
+    {
+      "source": "전자신문",
+      "title_en": "[ET특징주]효성중공업, 3분기 실적 우려에 하락세",
+      "title_ko": "[ET특징주]효성중공업, 3분기 실적 우려에 하락세",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXpEZ0VrRFJ1Z0UzZXBlTmtIMExTejh0eTNGbXJSenFiWTYvSzVDcURlY29scUR6RnRwU1c0N2JybXc3TFdSakxHcGFZRTNzdWw3NUU4UngxeGN6SnpybE8za1g2NHBxelZsd3FRdlFUOGcyMDRUbHFUK2EvMzNhZVNaRk9RRDhMSmtiek5HTUlOL3NQQXZ4NmFHTkVIUnJmKzEyNXNwbGpFay9LSW9qcGE1a3NCV2MwdHZ5WUUrd2UyVnNxOHZRa2dleTIxMDdDckZETzJ5Y2gyaTBsUFZEVVJBOFJNVUFWWGllbGtPb3BMaW93RGFSTDFSemtpZmU4M0JYalFsTjBOMWVsS2RMVHBzOTY0NCtkMlY0VGE4WXdra2M1ODAzM1JWdERKeFB0d0tNPQ",
+      "ts": 1796497821
     }
   ]
 }
