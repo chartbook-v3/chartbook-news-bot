@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796428712,
+  "updated_at": 1796428867,
   "id_hashes": [
-    "e81490088c7700a1258be630fe73a88509ac8aed0e067774ebe25fdd29add625",
-    "2809c576f7140bc1e01717973ec8f5db008b082f224e17f658143da463fe6058",
-    "560d81c7e21a9fce87cf0387d83f3fb24dcd5c4d82f98b7bd3a7fcf90a20a086",
-    "6ca9ec3406c521fe1b9797ce7c983672521fe9d6acd88b54bdbbc11de0fdee79",
     "5739aaca4b7db78034f985b9b9828ff5f5c1dff82f3b02d23cfb382d3a17d4db",
     "0ef3d6dd477a662b5582473fd224a8bf7fcb52d664d72719a0fc962aeef52605",
     "4afe53fc46aaec1d7efd967aea0996dd76ea4f4d697a38692337600eefe16532",
@@ -4000,12 +3996,13 @@
     "49bedc9e1cabc9518a89bf52858c9c673b26d29a1f90e156c42d515bc53ab266",
     "4114b09a6f2164e4e5608ef65ac7a65af1ff62f76f69d474ca800f2951d09dde",
     "61bc9ee02bafabe3a757bda0e4bf90c7722e6abb673b0a4b8242488e4bd94b3f",
-    "47d6d1b4cff7aa36be20781a5f27082fee7d6f5862b0bb58121fc7897e78129e"
+    "47d6d1b4cff7aa36be20781a5f27082fee7d6f5862b0bb58121fc7897e78129e",
+    "ca99a5c2b5245030bd40fac469194542d3915110add4b6ae760a849b7d7ad34a",
+    "a3c9e5967eeef0192fdafdfc9c4d504e615f9473c20044d07301a81e8c0fecb9",
+    "5f8507b394f8d87990473a498227fa2893815b6fc01c4bd87f563d062a0b9787",
+    "f5b22fd428152bd4acfb499b40d658737e33c7100ed0d501ec448fe68ee0c2a9"
   ],
   "title_hashes": [
-    "986b1cd983c645e72ea02dd2c6ca204895c2a813ae16e20c76deb69bb17894d7",
-    "6626425236ac22ad4afa3894b732fe544c57378ce11b91d7fb3cada06cf81012",
-    "1a1f7a1107217bb1c971c3a36036bbf51c489a4d5a5799eac1c15b7c1e919791",
     "ed476c29d840b5f031bd355be40c3965b280116c8ef907f79c90cb95feae1655",
     "051a1fed21293072bc35b858e67534c37e8212f7174c80f2a43b88f0a1dcb045",
     "ebb97bd0173a3e0d415d460f1bd5945b356f1708f66ceadeb7a81e59e57ad197",
@@ -8002,16 +7999,12 @@
     "6a9f02ca3818a7e786ca822dee59435693577667c3cdd87f07b61fc0120009a6",
     "8b1e32f03ff2495e482bf98cd7db3cda1d8584e989e70e6c521d903fcb939156",
     "3f5fc72fe47d4936ab025728c0774f05a4a14c9ed8ad3dbfdd4d5401d99adf95",
-    "17e022b2b0d3b10067b09cedec3a3b2dd94fdc8046d4d1d22e6aaf88ecd783c2"
+    "17e022b2b0d3b10067b09cedec3a3b2dd94fdc8046d4d1d22e6aaf88ecd783c2",
+    "7973b04a27893e4c11aae23467371717fa811d735a2cda18fedab2ae4a9b15ed",
+    "d578302d5d71a0cad413ded08db315ab75e8844dac902963cf5a91ea88c29293",
+    "61dd02f2550629ccdfb424b668c2e8d6d404bc4da2beb7852516b16dc0d15cd4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SOFTBANK STOCK SWINGS LOWER, DOWN 8.5% AFTER SURGING UP TO 15% EARLIER",
-      "title_ko": "소프트뱅크 주식은 최대 15% 상승한 후 8.5% 하락하여 하락",
-      "url": "https://t.me/marketfeed/1090457",
-      "ts": 1796363548
-    },
     {
       "source": "Benzinga",
       "title_en": "Polar Power Shares Jump 80% After Hours on Defense Partnership With T3 Defense - Polar Power (NASDAQ:POLA",
@@ -15004,6 +14997,13 @@
       "title_ko": "나토 수장, 대러 '보이지 않는 대응' 경고…러 평론가는 역보복 리스크 제기",
       "url": "https://www.g-enews.com/article/World/2026/12/20261205085301228620990b2dc5_1",
       "ts": 1796428711
+    },
+    {
+      "source": "NYT",
+      "title_en": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "title_ko": "Nvidia Lays Out Internal Failures in Communications and Controls",
+      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-lays-out-internal-failures-in-communications-and-controls.html",
+      "ts": 1796428804
     }
   ]
 }
