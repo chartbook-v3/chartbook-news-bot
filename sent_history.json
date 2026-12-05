@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796460986,
+  "updated_at": 1796461134,
   "id_hashes": [
-    "98a3e376d33653cf46837346fc282f93baafeb63d7c9d68d1bf2408a390b6692",
-    "1e422193b50c7aa4b7c177d464ef2a7600f8921375a3807278bc8292db6ff173",
-    "d52ce8e74e0d1857c9597b6a2ed4676d560d26fefc4b19b60b37ed8087f94a2d",
-    "8d11c4a0c14833627b3d3fdb4850c4c67f1cee6114994ed2977c7f3102b21866",
-    "0fea3a4046843038420a587456227987fdfd29e1b33ba8366ea0508dd333eef9",
     "0851c78f3a5ed11c4bc1bb167d955072903f0a429b50786df50a5f1d8116eb33",
     "ffd2895e0c781501e6ad4a7edc6da303e92f37f7dd204efd22fc761398cd7730",
     "0c6f7edbe5eca7ea07e3c7217adfd45eb07178123ba9b6287e18f43bdadcc026",
@@ -4000,13 +3995,14 @@
     "882d68218e1b733544f815bc9e436fba8fe2c941ff20b7c56a29e1d1361be8bd",
     "b846eb7c375d614225f779716383ca880023ab7ba1305b14ba4686665ad6238a",
     "44aa48030bb81081bf71dfffd4d06a4ad859c870a4d86df985b769e40f14ec7b",
-    "ee5080fe31fed959ee8713ade5899761f1690abd269e62fd24d00f3673babce7"
+    "ee5080fe31fed959ee8713ade5899761f1690abd269e62fd24d00f3673babce7",
+    "283ce1f5ab64264e31edf15cc24cee665414ee5ccee7e0237f286205c0f07040",
+    "52cd85264a317194119dfe69964ea74e17d525f0f12da3e5d4c4f30e146ae67b",
+    "f6e4732714f6a995743ebe2370b453e76817ed5a8978be5479f1f543ac2d85cc",
+    "18498222d291dea2bb554c67769d61d1a7f5afa46a47db950e3222546b741386",
+    "8292aa2c6dbbacbbc038ebebdbc3671db1e4e31f8eb14fbaa6c9ce494672b695"
   ],
   "title_hashes": [
-    "808370bf27dff6622d7fc8960c961ebd2f779fd9b327dffbf626b5c9b6ee07b9",
-    "1f0403552f78cf2707b65f343f789eb0eeeeddbca14c23de02ababd90fc8f621",
-    "e0d591cd3e94d96764da685cd60f17e29f2e055f44894aaae3d6dd3c2ca5bb7a",
-    "be79f15b8c8a7d6ea01a2d1a150f9f0da8de122fdf1496c7575038fe52cc0938",
     "dd5ce8ad3bfbeff415dbb1258c1c00c170b770a82d9ba65e99df09348ab47e50",
     "fe9e60f3f2abe9fee25adc10e2f38dd0cfd05a04a1a2e60fddfbdcd30b981d8f",
     "89f2cef1afa7a52db8b64a20fc607ec0413c31a3bef52ee6b8aec9cc8f55ff49",
@@ -8002,16 +7998,13 @@
     "bf632902578a1ded1dcb6a72931e1b019f423eb3a14aa6cff90bcb1a4a1bcfce",
     "bdee48303a263f97c75f1bb921bb5b96d3f30679ddf30a121cc1614d4e56fa30",
     "5417b339bec12536c177f938c6eb78e25bab5c44588195c9f1686db8e04b06ac",
-    "be1f3676c42413e00433ec8e09b80dd8aeb51b3aa1f19f6d894d0a31d1fcea90"
+    "be1f3676c42413e00433ec8e09b80dd8aeb51b3aa1f19f6d894d0a31d1fcea90",
+    "368678a7f8416b5f80a7cabc6b7e3051a937a3e23759e81ae3d9bfaefc39d1ea",
+    "b9f0f090257d918b821f54252f7b08f49421e4b0ebc0d885750258c49e0ad242",
+    "4cf619d17248bd986c44c54c96e994a760e8047757e2c9caabc04e6b1d7a6fd5",
+    "7ad647cdb6080f8ca07854b43e02ade17bc3a49a7bc0d0f491e82e2da6624fdc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Jefferies’ Wood Calls Year-End Stock Rally After AI Chip Rout",
-      "title_ko": "제프리스 우드 \"AI 반도체 급락 이후 연말 증시 랠리 올 것\"",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout",
-      "ts": 1796373577
-    },
     {
       "source": "EE Times",
       "title_en": "Satellite Quantum Security Faces Adoption Hurdles",
@@ -15004,6 +14997,13 @@
       "title_ko": "카타르 에너지 장관 \"호르무즈 해협 봉쇄로 수십억 달러 손실 및 매출 타격\"",
       "url": "https://www.financialjuice.com/News/9881345/Qatar-energy-minister-Kaabi-closure-of-Strait-of-Hormuz-has-caused-Qatar-billions-in-losses-and-severely-hit-revenues.aspx?xy=rss",
       "ts": 1796460985
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "阿联酋富查伊拉以东海域一油轮遭不明物体袭击",
+      "title_ko": "아랍에미리트 푸자이라 동부 해역서 유조선 피격",
+      "url": "https://wallstreetcn.com/livenews/3211006",
+      "ts": 1796461073
     }
   ]
 }
