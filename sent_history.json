@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796481253,
+  "updated_at": 1796481408,
   "id_hashes": [
-    "7d3cc876fe804eff48e654c6225cebcb29afa7abfde5691f8a1eea5ae42d4db8",
-    "7abf6b9d4572978729c76be3e91113097e0f932692026f729c05f766289bf457",
-    "9de41487fc6752d829026d174a3d38ae2a3a7369180c3ccdfd98ad98fafbc0e4",
-    "728c41cb49c429b96fea2e9e094a1312edbe6ad7b0d713e86112545e300c221f",
-    "ed60ccdbe37187a17c2451393b2099b7fd391ba03ce7b33a3e425f016a5b383b",
     "693f3d319979a56e5c31c7041d211282917c9009d3ed828897bd0b880e2c5658",
     "6c8a8cec420faa48b8b21a30e3ddc074387af0a3506579bb79c3ec3a02b9d4a8",
     "d89c7ee2cadef8127f0b8687cae4d8a5d5f38f1cb497d9da675e6fe645da69c2",
@@ -4000,14 +3995,14 @@
     "5dffe794593c1d02f0f2da2c66172483a4db274a5283a8fb498a836b42384849",
     "2c24138d8119095f28cda58a1039cd43e1ffa043e3bfd858f03fb0bbeed663a3",
     "71bd24cdab12ba1afa9851c95c925224be880408bacb85e9ca6970b6b710b7be",
-    "973660b7e10ae7ca6209c5a7fd28cfb25f3e3a38225ccd08d44b7b2b6f7b00f7"
+    "973660b7e10ae7ca6209c5a7fd28cfb25f3e3a38225ccd08d44b7b2b6f7b00f7",
+    "fa2c5251accf6953349b47ed1c8acc965ef2058c8dedddea29c07299740c845c",
+    "02e5df38d498a3e176c70b055fa4818ff21770364827d9e1c5b6f7db172c22c5",
+    "ba4742d8d15fb7b27c147c4a339581505cbd237bf350a4262bb3f4aa2118a715",
+    "140af75441de161a295bc8aced09f67dc9d5521e38e26e4037815168a9e7f8b7",
+    "e1d2684da9f6692655703439d9029a4997a72a1247043a0c330772ec7f8c0557"
   ],
   "title_hashes": [
-    "ec949d8ab7381b31c3f7755e2c26f0fafad0c0e8532115582619317fd49c5cf3",
-    "fc0a64c656fa249ade483a76904cc504dd49ca0175885618257d3806c379716a",
-    "e16d24819437101d612a5646915c8cbf47cdc92b52a6cc5eb42956d01464e58f",
-    "ce520c7e4440346f358e80db45ad584c16af6378f62b7aad6053e1d0be2ee487",
-    "295e73d63168d2b18771a6a94c52ce7bc3dedf9f6bbef9acfd7448c4a545e16b",
     "063778db8ae67d7979bbac216b2ccfa9b69aed8df51ae2076bd1b80e5b30afd6",
     "8f31730ee8e0589b3de2409bf0a60e315d66c7dbc59cffe135b99123d87b98e7",
     "30e92bd643efcecb274e12857453feaef1b5381c31508a4c3f85ca599f3770ee",
@@ -8002,23 +7997,14 @@
     "f931cfa5868858b828385ca5ab392ac8a1208db0a90da4f0e4440b2ca91dd07b",
     "1a182bc5baae289f774dbaba39d6a8686257cac8c77603721710583c58025337",
     "d1e0e4d497e68881c30e6278f73adab496f386fc3d34697c49084fbc3903491e",
-    "6ae5d44b32fd30296bc6af25600a61fa6c9849965b09e96e774a133a6e2ecee8"
+    "6ae5d44b32fd30296bc6af25600a61fa6c9849965b09e96e774a133a6e2ecee8",
+    "6e72a0744b6def9cfae58187f00877756d59432d1128cb5ab90c472f3313906c",
+    "bf73d9466e205ff89e4fa9423a0e728c31f92d7c607f3c3faf32fd81ab9b384f",
+    "2d30f2fdcae52dd45f6b5fa06a8ab6b3169aaab2e83d7f4a9f513af56f7b1e18",
+    "c6f6f58e239338bcc34e990dc73211ebe88b642184d9dfaa5118d0ab54755d5b",
+    "5d6f0a6a57dcb904e7ed03f4d8555cc7cdba50073eaaf0a9b9ffe0e330153fef"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "GERMAN ENERGY BILLS SET FOR BIGGEST INCREASE SINCE 2022",
-      "title_ko": "독일 에너지 요금, 2022년 이후 최대 폭 인상 전망",
-      "url": "https://t.me/marketfeed/1090571",
-      "ts": 1796385453
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Jobs Data Key for Fed Rate Path",
-      "title_ko": "고용 지표, 연준 금리 경로 결정할 핵심 변수",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/jobs-data-key-for-fed-rate-path-video",
-      "ts": 1796385537
-    },
     {
       "source": "MarketFeed",
       "title_en": "🌅 Market News Digest: [Dec 3-4, 2026 EST]",
@@ -15004,6 +14990,20 @@
       "title_ko": "엔비디아 AI 시장 지배력, 지정학적 리스크 고조",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-ai-lead-faces-growing-political-risks-video",
       "ts": 1796480502
+    },
+    {
+      "source": "전자신문",
+      "title_en": "현대차그룹 부산 동백공원 이피트(E-pit) 전기차 충전소.",
+      "title_ko": "현대차그룹 부산 동백공원 이피트(E-pit) 전기차 충전소.",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTnU2bWpVQTFnTEJKd1Era01OMlpjNjFCM3FvejJLNUcrZStiK25hMUhRSlgvblNLTU55TnUwbmNFb3M4UXJmMzhaMythaUJvOTIvS041cVQyWHdTSFhMdFZsUGd1Qng0R2ViakJCRmVSUnhBMFZ2dHhoVjYwb0VkTFFNVzJvK2gxY0M2WEZnNkxLaWpvSldtOHVoOVo3RjdsQVZHelJRN1NQaVFMeEF6a0g1UTc2azd3akZ4OU5wT2s1KzFPTi8rVW9DNWtIZEI1aGIxazltY2Zxa0ZRU3VQaktOSFhOcVJvS0s3TVBvNGw4d0NiWUZkckt5QS9LVnpkQnhTeVZvWnd2QkljNmdwQ3RGdzViNUhIaHN5V2o4PQ",
+      "ts": 1796481402
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생",
+      "title_ko": "'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생",
+      "url": "https://zdnet.co.kr/view/?no=20261205232938",
+      "ts": 1796481407
     }
   ]
 }
