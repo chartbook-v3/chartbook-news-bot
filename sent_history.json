@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796507678,
+  "updated_at": 1796507833,
   "id_hashes": [
-    "5c906a0c71cf0659351d7155853ad34f67d563651bc902f6d8534f47c3eb8fa4",
-    "421c4d85bbe4e349801be0a67263a1d927ef6cf6ac03c3ca0c1b11881c9b3230",
-    "204ea3da8a18d689990ec67a50df59a586ff08f17af113377bca7b34792e8d58",
-    "082dae6ba88c89e9f4114c5cae927263c7e077a801d1ffd05a5665b57f3a5b3e",
     "7b1e2d54ccdedb1d1462011f45c3ac1495c28ae142b40dd7b56c6477e261a693",
     "12890919c268e71bdec42537bd37fa53a6ccb79893ac79bef593589afca53b85",
     "3fcdf2f491ae678900e223f4e7204cc6048fdc8316f814d7e8e28081d7c218cb",
@@ -4000,13 +3996,13 @@
     "af9e78622be345709b4263e78f3d9bd0735aa3de14660322ed02a74010c9024f",
     "cde461ab9ba5d5458030c615bb13f2a85cd5e0f1eec15acdf0db43c32fb7e4ab",
     "f1912f4c3ef0d8fedd0044fbca4478a9d54f13e22a591ebe4f85711ee0b5ac3c",
-    "5d0386fa1854dc5608f9ac88de6f9bfe6e39e873fef5f0dd6ff30a681780ebff"
+    "5d0386fa1854dc5608f9ac88de6f9bfe6e39e873fef5f0dd6ff30a681780ebff",
+    "fbde2f889c180ddb85942bcf985a8c2175ee091995864db728561d20b3f60b18",
+    "852aacd5aff182805d589f9f0c717e2af59f745883354deddec33967c1559df1",
+    "b5e3d50d85c3b587c886059ce27c4e12eb07f2cbd9e5afdaeaae04a9741e622e",
+    "563453db9c39f015b7dcc69ab4be35bdfd0d10175f75b72c241d4844555fa7f2"
   ],
   "title_hashes": [
-    "9250f97336d0aa47bf746207b7627472e59b43edbea68957744a5b9992837e5d",
-    "caf3d180a0131ff536a9cb806ff6cb44ec194e5e861bca5235937ebfc41b8b98",
-    "fa039d2190e823d588598ef95fc1c281308e7e67c0ffa9f4b00b273ec8b99aa7",
-    "f9cccee539ff6589a78fdf4a267f2f00e3abd3a6c47138b58d5a0041368299a4",
     "137eafed2b24e92a546f2c8563a4d20070a3d66aab32ebe1d27b13390d124f39",
     "cc61621e9b0de2dcf122231e3d9165e4536c64d2b26b895a1109b9e18237e271",
     "b76494ed4b0ad7b04635f2a269e593a4cb095c96aa930ed1ced4a711d775343e",
@@ -8002,23 +7998,13 @@
     "05e907b3611f328798e8ca12559ecaf0715c07c7c76d4f233527a84d9bed60f9",
     "e8cfefb2a11353e9e6a61664a259f47740294a0d75e4ee49a702790508a5a714",
     "d4784521337200c91a509ca9d0aa25c366dab791be162809647127ff68ad0ce9",
-    "a6e01e8c5460160e3566059ef8c11f918b8e50ec7f9c1e979783c441072dd4ec"
+    "a6e01e8c5460160e3566059ef8c11f918b8e50ec7f9c1e979783c441072dd4ec",
+    "8d9beb06d046282b21f47662a9e7722eb9a2c7d7c0c30a30136bf43fceea3f12",
+    "9f3f3b1aeee0d623729450615b5a7813f7b10681202c215f2b1e5c7ca303d9bd",
+    "cb4734013cd99dceb1f3d64a811baab8000a6e3484f18516f35a6f10d2bc94e4",
+    "f7f8ae1affe0d1299db783398d33d163f0bbff897f1160787edfb8682a56831d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BITCOIN:NATIVE - BCA WARNS BITCOIN'S DECENTRALIZATION COULD BECOME A WEAKNESS",
-      "title_ko": "BCA \"비트코인 탈중앙화, 향후 약점 될 수 있어\" 경고",
-      "url": "https://t.me/marketfeed/1090702",
-      "ts": 1796395452
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "US Sentiment: Weak NFP Crushes DXY, Nvidia Delayed Filing Creates Doubts - FJElite",
-      "title_ko": "미국 고용지표 부진에 달러 인덱스 급락, 엔비디아 실적 보고 지연에 시장 의구심 확산",
-      "url": "https://www.financialjuice.com/News/9880292/US-Sentiment-Weak-NFP-Crushes-DXY-Nvidia-Delayed-Filing-Creates-Doubts---FJElite.aspx?xy=rss",
-      "ts": 1796395544
-    },
     {
       "source": "9to5Mac",
       "title_en": "Apple TV hit series named among 10 best shows of the year",
@@ -15004,6 +14990,20 @@
       "title_ko": "日 키옥시아, 2조 2,000억 엔 자사주 매입 발표… 주주환원 승부수",
       "url": "https://www.g-enews.com/article/World/2026/12/2026120521542961650c8c1c064d_1",
       "ts": 1796507231
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "美 F-16 조종사, 호르무즈 인근 무인 수상정으로 생환…이란, “미군끼리 오인 격추”",
+      "title_ko": "美 F-16 조종사, 호르무즈 인근 무인 수상정으로 생환…이란, “미군끼리 오인 격추”",
+      "url": "https://www.g-enews.com/article/Politics/2026/12/202612060623217150fda4f5ab74_1",
+      "ts": 1796507828
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "양쯔메모리, 내년 4분기 웨이퍼 생산 SK하이닉스 추월 전망",
+      "title_ko": "양쯔메모리, 내년 4분기 웨이퍼 생산 SK하이닉스 추월 전망",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612060642221045fbbec65dfb_1",
+      "ts": 1796507832
     }
   ]
 }
