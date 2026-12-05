@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796484023,
+  "updated_at": 1796484174,
   "id_hashes": [
-    "8803cd3f3c67a9163cf3fea282626fcfa996e8ba074589c90e84708ed2f7c6d6",
-    "6d219d4336f5211fa98de4e0c9fe1505f27d4e512ca40c7c51dec7d0ee0cb079",
-    "706ba38dc9c45a77803d41d60f65ac8c734206653398ea34959f42ef591034b4",
-    "cc3897df18e0d22ffdb77171c8e904a7e8806434269e7159c1cee906966b386b",
-    "0e6903d3710643522f41de4f5a22379d22a7e413457616da7b7fb328caf216d2",
     "8a2b0d10e5c5c46233abda8e81c555d737ce3c05907e8265fe87bb434e619803",
     "6b073ff90ee0e41cc380cd0357ecb2791a1d9562863ddf381a29cae7843c79c0",
     "db31d40a56482493fd58e24a349c5430ea8ec7a323456412b7588a76d8b472d3",
@@ -4000,14 +3995,14 @@
     "378ff041cb1c4889feb303f86b47c3975b821c4d9c133fc9a6d1b646540d8ebe",
     "92443895cb653bd94138851873be0351b4cd738b385bdb7101744cad46fb4b0a",
     "417682cfa5048ff1f262fb4f87914299b84f6c7da6f2e9fb55b9e5750c87da3d",
-    "0d9faea57d6366ff1290a1f83cd32069228ee63f4f7705f057a8490c10751bd7"
+    "0d9faea57d6366ff1290a1f83cd32069228ee63f4f7705f057a8490c10751bd7",
+    "dd3dfb77c72f36ae181863f6f95bfea4b2792e096d7537f25c29d25ad09b16a0",
+    "5b55bb3090b8c9c980595edaad23a70be56f8392ff68dc1bd6dbe05d29a7bc5b",
+    "f9ed33f76d89193c3063785e76c05a88820c926a0d1165e7361b62c1b7b8ca46",
+    "3ef68e2476aba168ef5b2c1c7fd83ed4e544066ad14429515a879b983dd5e399",
+    "5ae2d05a8f65d4f42c6f6dc331141a839787a002335e808d68f1e6f9e812f987"
   ],
   "title_hashes": [
-    "5987971eb7c82f57271eae8949b01f29ecb9a577eeca0bc20de59a1129b41109",
-    "2b1eb380e3eaf1e7cc3a9d71a74d0aca1b8bb9408df534bf0e7a4c13a1165b8d",
-    "89a292f8735edf637c9659a1300dde6ce6b89e257092fb60299dde8996175989",
-    "8d1ab771e5bd009889a3fab56d13eb719a2f96d6a358ad741c3b8fdad4f11109",
-    "b28cfb9b73359a11325409f9fd7c74f860871acc009269430fcb2e4832642890",
     "672cd51210626a0636f2a56cb7a83953ac4d7ad869780c5fc7e22fb9ac5e2310",
     "3c9b59dd56e520cc8518fe3124e0be125549551dd9c4c21202e817da96f24702",
     "daff797023671e2df1fed7171e84be478f79828bfa15e49b857abd11df675822",
@@ -8002,16 +7997,14 @@
     "a44ae8f456bfa1f66bfc8dc1381ba936a8310ebe85ec0d6dfc3716e4b806d0d2",
     "5862161b920f8f660a1813b2c456e3760091cd27b88e46e1fa57096fcd11e15b",
     "1aa352343effb2d9ee57b1b97b0bb7fc1bbe2663ee16e2cbcd3b373fc5b87ca1",
-    "ddadb89698b114054c9723984ea95f9507da154d583b6863f9aaae8045ca074d"
+    "ddadb89698b114054c9723984ea95f9507da154d583b6863f9aaae8045ca074d",
+    "2a6f2ddc7d3d7c6ae635821cd8b021660662ecb918394b1e40dd4bd1240fa29f",
+    "bc330d2d3a51a2cb4845a01342d5e67cae82eb2c93d02b6a5b63366ae2cd1c6e",
+    "3c4878c80f7365445ad761ee8ea42f23f6001f997f6a09f3b49378e56ae52afa",
+    "e12ee7bf94becf0469b1895bc01f660ebe3dc5adfdd9bf55b873945409cc1e6c",
+    "fab7f6bcbf777a7358eb952c2a67e0b0644c471d48c3016bd04fcd652bc7cf65"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BANK OF AMERICA SAYS MORGAN STANLEY CUTS TO EQUAL WEIGHT FROM OVERWEIGHT; CUTS TARGET PRICE TO $58 FROM $61",
-      "title_ko": "뱅크오브아메리카, 모건스탠리 투자의견 '비중확대'→'중립' 하향…목표가 $61→$58 조정",
-      "url": "https://t.me/marketfeed/1090580",
-      "ts": 1796388040
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRAQ PM ZAIDI SAYS CORRUPTION IN IRAQ IS LIKE A DREAM THAT HAS BEEN STOLEN",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 FBI \"해커들, 초지능(ASI) 활용해 전 세계 정부·핵심 인프라 대상 자동화 사이버 공격 감행\" 경고",
       "url": "https://t.me/marketfeed/1091255",
       "ts": 1796483960
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "title_ko": "애플 아이폰 듀오 폴더블 화면 활용도 높은 앱 8선 공개",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "ts": 1796484173
     }
   ]
 }
