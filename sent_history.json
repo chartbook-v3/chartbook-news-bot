@@ -1,14 +1,6 @@
 {
-  "updated_at": 1796472098,
+  "updated_at": 1796472253,
   "id_hashes": [
-    "8e96adb6d5a7c34a65b9c1bd9a9cd948f30a770647427fffd2076eda7519f4c9",
-    "652657a1a3562688f16deff08133da656cef5a58663326048c561afbc58e0f96",
-    "3d0fb12f1f6e5100880f991fa220b5e39c57034aa429ec42915b3e08e6bd0731",
-    "cb4d42f1372b6baa5ce9e107c8023af247724395bbd14a6356d82d134ca68cc1",
-    "74e871d6541573bdeaa27cd18ca8c5bd09afc315539eb23087d79924029ee7de",
-    "58993dbeac175d5b0594db74c642e3f0c3997069c8251d8c119df413aa256f28",
-    "2e6f4ac9fe94d35386edd653a9cc3c13482c14cbb83f8504df770575f5b4df2b",
-    "fd24614cf88037bb0314cc803a9c3bc7f5bd7aa962b2f6f0304f9f86af17f4a5",
     "ffdee7ef9ff4c6d6daa4dce77366063462751e4e0c41cbffbdb974410b882d26",
     "bfc8be75baa4d661f21a262f9c9d5f34da95ec87c45143855de38c5163f53e7c",
     "85b9157975e7bfffb4a6514337cea299869b2e635271a00294dd761a33f79763",
@@ -4000,15 +3992,17 @@
     "a60468ab56e97886c7a08ba8f58de8f2b39c07cb34337744b501e66d1a6f8057",
     "11facb2e8c01c823eb864acee45fbb687e2d4063dfe83c8b86f15936e6e16830",
     "034d70500aa7669095e9dc884af096f1c23ff940267ecc474c32fb967297f76e",
-    "08f41023ffe0bdca053fa700894768113dbbb4fa0432d1425983e808ab16e3c7"
+    "08f41023ffe0bdca053fa700894768113dbbb4fa0432d1425983e808ab16e3c7",
+    "bff8e0889f0c7cb342b9d7d6259ceb323a5b75ffc5d041db90ebc56878679dba",
+    "cc9318e05c4a273eb66853e518d5edc71e0ee3317de0fb17c2c6b59645082a4a",
+    "3a608b73cc7a668f22a3af74a6a5ecddf357bf8983163c4a9d19f1687c8144b5",
+    "e25667dc6ab3529849814486e404f16e6ee4eddff06f6847b3f3409fce5f65b7",
+    "3455447b04ca511bf2e535cb599344d1657b45a61e010a92f9f5fff143de9fae",
+    "1b20a09697f1031075d738552b7ddc8e8b63ec792643aed8749e23992ac6a4a5",
+    "494308bb29885fc561fd4d7c2750d0c113696452b8aa23e20186b65512800f07",
+    "914c269b2ef9ecb8fa7d7bb6311071d129a5fd684d417f7190fae90f5e7025f2"
   ],
   "title_hashes": [
-    "27b04fe3f6e3d3efe8a1a9b874f8c51efd02d2e23cbc813f494c3d1927742ec8",
-    "0737f69b47ff123cf50dbe33926b959cbe1dad4cbc33425268da8cb2ee1467da",
-    "9fb98c1a139ac1ee71455dd2646812229ff0181d36c029eedc65cf8244754ac0",
-    "b98c60dc6708587eedc27de51a8068ae7d68517bdc1169a0b3f45ee5144b30b3",
-    "826a2446db9c86f40af5d532140698182811effb66264c02956bcc48509e5a83",
-    "a895e140e85478746a9ee8355e0a8864102eb9d460bc967c631107dbff2e119b",
     "96fc64ff56671751dcfdf4dd1affc968d0257ade3e8a064f19aecae1a6085716",
     "947b1afb3f6071595092482900e27726b3530a9497eaa037bc69d30cdc650b6e",
     "fea96691d7b0af7f1660dae13edbfe7fc316c5c495899f42350d39e665d3a85f",
@@ -8002,16 +7996,15 @@
     "b97526156072403a9ed950d592f361b7cc1b37da103b945840fa84c792a8bd2e",
     "10b8f4da91631c33cde6baf1a63fd660ae003fb1a3faf535237b2bf7c4d3e736",
     "e92ab8414e9003e4861236ae9b804e035a4dbea7204aa5e84dff58a1ee4326e9",
-    "3adb4e95c399f110dab06ae27767ff01d079893bd219cfa7fd616e985d899900"
+    "3adb4e95c399f110dab06ae27767ff01d079893bd219cfa7fd616e985d899900",
+    "d3223195f1adb3fdef5ec33a1025c6363ae0eecb751723369e3af3d131e98179",
+    "64f3a0b4129ec0d171414be8ffc5844f941f27c21d533de8dc7eff587664decd",
+    "147dccc8ddb986eb7fd8423755e36f5d711f193533d73c9f6a8b92e2810cc478",
+    "3028020299e6667f70fae0e91ef77332a0252db5713de2297dbd8ce7e83fb73e",
+    "bc0ab2f79ed63016170b19f4c2e6a552de1ca2fb606682afe410d319f20babca",
+    "b84059fa4413fe9d39810331448f8dd22c4d05bc3204bdea9896e1e6cb22d839"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-      "title_ko": "엔비디아, 향후 지속적인 시장 감시 직면 전망",
-      "url": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-      "ts": 1796378936
-    },
     {
       "source": "연합인포맥스",
       "title_en": "IRS 금리 하락…주가 급락에 연동",
@@ -15004,6 +14997,13 @@
       "title_ko": "[12월 4-5일] 글로벌 증시 주요 뉴스 요약",
       "url": "https://t.me/marketfeed/1091168",
       "ts": 1796472097
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Pipeline feeding xAI’s Colossus 2 data center vents 219 tonnes of natural gas to the atmosphere in 20 minutes — 3.4-mile plume equals the emissions of 3,900 cars",
+      "title_ko": "xAI '콜로서스 2' 데이터센터 가스관서 20분간 천연가스 219톤 누출…차량 3,900대 배출량과 맞먹어",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/pipeline-feeding-xais-colossus-2-data-center-vents-219-tons-of-natural-gas-to-the-atmosphere-loss-of-air-pressure-in-safety-systems-triggered-emergency-discharge",
+      "ts": 1796472251
     }
   ]
 }
