@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796439046,
+  "updated_at": 1796439206,
   "id_hashes": [
-    "863b9fc1d965c6d4ae242767063faa74388a4f4984915f29442f0eda55b41d35",
-    "616d2da31242d7cbf087ce537d4d5b96fb30914db97acb13fb9de9513aa2e83f",
-    "9923e36a1a8be5fe6cc7c009ae419efb0b972429fce6363ea0b49c1ada4cfa26",
-    "d356caaac064a7006798a882fc88cdceaddcf0f47b628c59701f21cee2a63c59",
-    "1c5fa7055895858c2e5c5ad13522e02def26689174073f6738b8a88b5b15cf35",
-    "26e5747dd93df8660431abed426236bb0256c32f31ea0b70e48dd29e87590275",
     "8692432458c1e77c74d588fd340c350af331937cdd7867c47d0f8493689f1ccb",
     "03cb2eed088da9babfbceeedbc938a5e61fdbaf38df2e9ad2c8a3a90e7208ba4",
     "cbd5c5254c96f55f64cd81e1e6f287dcbf70412bcfe5f36ca1abab24d083ef3c",
@@ -4000,14 +3994,15 @@
     "392960e7153437723782f93991a8cd63d9a7707270bc2d2414e4aaf56e2739af",
     "b6d895ca8088be7169b3537affdf7624aad986cede5efb7cba1d25f48ad646e2",
     "0e48082123ba82c236293bafb26dab4753d15919f9def0f461345c67612916dd",
-    "60b3528cf8f4483dde38fce168ffb5bb1a72b6d62969f88b5c649fc364ca840f"
+    "60b3528cf8f4483dde38fce168ffb5bb1a72b6d62969f88b5c649fc364ca840f",
+    "78c95780ede01eedc45052c4906d9e89c3138838afae3aec7acd32aed50439e6",
+    "e82be93469ec486673214c863f227c8476b1bff805d821620b3ef2c04aca90a1",
+    "19495b679021b72cfc37dd6ee4ca087e721f8354eaa920376a64c28b95f9128e",
+    "cc16af9e4332540c7668f6787cac13372d958e3cbfd613d9dc4212728cadeb81",
+    "5ca059a6920f3e25c0b505f994969e12de5031277efa0a6377307c436101e339",
+    "7a26a63773af269c96e0d6e981628f5806b0df1a23194eaa8f5edb4c4850c8bb"
   ],
   "title_hashes": [
-    "460d74f81f62352859468e218e21dd4449e2c8716dfad1a0c11ac2282e575e40",
-    "fef295008d0f9c7a9fd416ace83159832bd9250ece5b4a8fec9291cb3e25594a",
-    "dfa2eb03f2038a3cc2202cd9c2c9bd73581ce18106968dfead5308934c6725cb",
-    "02588851b61d705ee1fe1290402a70858b330feea294801bae815988fb66a7f1",
-    "1de4687944128b1925ff4c5b6bfb22813cdf01ec30a7713440e76324e0340cb7",
     "ae4732ef92290e3c7845698699e0c344cecdf77242aabea5e103d1fee0e52fe1",
     "a45b055443a2ae4556cc0f8bee4b3d7c16f0f07e4cf52b1e3d3d8d24bd5b72e3",
     "3e2dfe0433dd6b8efefb58be3391de24bc4efda4a804f53309f60bdca7640b1b",
@@ -8002,16 +7997,14 @@
     "67edb07245dd716da50bbd82421911f9f831556cf00766b644591261d805313c",
     "a529da9f85f535fd97d309b74dc706126a7c329cdd352cd6d02fb7e6eb751ab5",
     "9892830241f48bacef3263a905bfc0318233e47a7814808a0c940a7b7dad2672",
-    "120314fa5ee9360cbeea6d743ab09defe86937e8efe9e3e0f6184316c0773f6e"
+    "120314fa5ee9360cbeea6d743ab09defe86937e8efe9e3e0f6184316c0773f6e",
+    "15358b101c6a84db9580a6540ad8d84c11e46914652f2c521422544973517a1b",
+    "022d4183bffeb3d1a9f839ce0408441b56e9aacef9ee0dedfabc5559704d4460",
+    "cbb517d262875e5996d593b235fdd3faa5167e91665051587d6ef212fec49329",
+    "be4ff92c608cc88449b5ab2a4d472059c53c250cdddaaa47812f59f4a299bdce",
+    "ad2249da780ad4adffa4f87049aaee8b63ae1fd2d6cc2d819754f2a6a1a4bd43"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Chitose takes manufacturing, Sapporo focuses on R&D as Rapidus leads Japan's semiconductor revival",
-      "title_ko": "치토세가 제조업을 맡고, 삿포로는 R&D에 집중하고, 래피더스는 일본 반도체 부흥을 이끈다",
-      "url": "https://www.digitimes.com/news/a20261203PD229/japan-fab-rapidus-industrial-manufacturing-talent.html",
-      "ts": 1796368006
-    },
     {
       "source": "CNBC",
       "title_en": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
@@ -15004,6 +14997,13 @@
       "title_ko": "JUST IN: ELON MUSK AGREES WITH GEMINI CO-FOUNDER TYLER WINKLEVOSS THAT BITCOIN WILL \"REBOUND QUICKLY\" ONCE IT PROVES IT CAN BECOME QUANTUM-RESISTANT",
       "url": "https://t.me/marketfeed/1091037",
       "ts": 1796438838
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Trump Renames National Forest In Honor Of John Wayne",
+      "title_ko": "트럼프, 존 웨인을 기리기 위해 국유림 이름 변경",
+      "url": "https://www.barrons.com/news/trump-renames-national-forest-in-honor-of-john-wayne-cce8f6ee",
+      "ts": 1796439205
     }
   ]
 }
