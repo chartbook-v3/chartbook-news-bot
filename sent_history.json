@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796505345,
+  "updated_at": 1796505508,
   "id_hashes": [
-    "5c4a26f56d2fdf9517e35106b18b8c721bd2e4cdcfb1a237827faa9c21a9c98d",
-    "67bd3013c235e7465364917addd596c9c90f07e4f8e09a22864d8e7578969947",
-    "e71bd4680eaf37f9ee13fef6be070e6ab233498911d067d2848480e95c75b927",
-    "0b1d33137cd077135d926dc219f7a23daecc161009063311f2be5553ab32dfc2",
-    "fc55c97ca3ddca81a0000b1658a8b5cdd50af697d650f1c8cff1c80f22000a19",
     "34fe92cdc7ed6ab98d8c728dbb892049465d8c08cdc4437aa797f5dee3578883",
     "ffa310c335107de2fefe06023cffecabe3c41ab0a96521934bdd5dff91375574",
     "13545c8658c3330d17b4904e7c16fcb6b51c27dc50b65928e72d801308d07b94",
@@ -4000,14 +3995,14 @@
     "213ff398aaf1cbc16307e667ee2bbc543ff700642d2542bd9e443a1703d466fd",
     "8ab5a65c63c3c060d0bf0f91fac318778d9b177e61f473c251907615f46ef18b",
     "0d6160dfd10604a7367d5af4c712ec16189c4df61588da096f9036fa89384c70",
-    "0ec41443ee2342c284afe97f5b1e802915ee191f0085f7559e64f10c019c076e"
+    "0ec41443ee2342c284afe97f5b1e802915ee191f0085f7559e64f10c019c076e",
+    "bc15b22183a7a73561aaec75c7109d25a3a52019c0103dbf3112ecdd3efff116",
+    "860ab97e103975d9f54869dd6c3a36cfe87438fe06ad47938a3a8b0769a39094",
+    "3270837c54b3b01ffa3dc0745c554aba7b7a5ce4449babb20362727a893c3d44",
+    "7c1b1ebf9599c91b0b92b0572c18eadb0c3d3abfee53d8f39802302e5dc9d41f",
+    "d2d087262681f41f61799c7b9860f68ee9ee7ec625ab6785443c28a3583357ac"
   ],
   "title_hashes": [
-    "b053d9320f80505427f3d76d06b39ed643419ced3c9d9a96bbadd83961f2eb57",
-    "02320bf7f7bd6912ba25a2be2d799d4ac97f89d5596b70a22bec7ff5b27e67b0",
-    "cbbd2db013a08527ce65b92348c66dedbf6824cc952bc936af4fe7fd27658001",
-    "ed3e134ba4d82b81c12a10e0c504f7ca00b31308a6d5d8f2a18006a53a099ae1",
-    "f761a827677497dbda5afe857d8cb62c81376d289957139c1871c5144665e69f",
     "a63105de1e0d576961a501c761ff0d6fac7caa2a301c42447a75097cae99660b",
     "6666e81228811285caecd294699d57c35672d2f5c669bcd422ccc26fddd4df12",
     "8b1018e4686450b5f590a438e5d92eaa80d9b198bb0f57fed101c45e14c6b0bd",
@@ -8002,16 +7997,14 @@
     "e7d921badf9e0c5d029fb37457f8c7a8ab5396c56ba3d998f01c212430a579b3",
     "f072ddcf24bb6296c4496a2bf90ecd54579890185a4d667e9ca86792e730f8b8",
     "bc0a5b073714be59111732d0cd2d370e6f28a5e36ca6071ebf82a84892259751",
-    "169cd6ec761270092142843de2b9a0485f2a20d156cbe45e3518460974be4009"
+    "169cd6ec761270092142843de2b9a0485f2a20d156cbe45e3518460974be4009",
+    "a8407b6b93bced28aa9f2980bf21893861f511e4ea09d4698a35dd3e5b2f7e5e",
+    "0282212d05265966e0e0f77157fc567f1977f4bba206d856921c4605b843816c",
+    "7f7cecb05efd010c1b77f790a9ee42aeb257f001fe96363f834c75218b2e3e0f",
+    "f3e35ae35fe7e6028d3c42866e5c76763c9058a8dd0901030efa793d640db755",
+    "31bb2293e2781ba91fb786f64d0c0386f904141abf414bcf0a0d2be5c9acac1b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketWatch",
-      "title_en": "Dow opens higher, S&P 500 and Nasdaq fall as investors digest a weak jobs report",
-      "title_ko": "다우지수 상승 출발, 고용지표 부진 소화하며 S&P 500·나스닥 하락",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=995ff8a6-d61c-4540-bddd-2ee0b0b6515b&mod=mw_rss_bulletins",
-      "ts": 1796394824
-    },
     {
       "source": "MarketFeed",
       "title_en": "S&P 500 DOWN 63.02 POINTS, OR 0.85 PERCENT, AT 7,342.96 AFTER MARKET OPEN",
@@ -15004,6 +14997,13 @@
       "title_ko": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
       "url": "https://www.yna.co.kr/view/AKR20261205039100003",
       "ts": 1796505344
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "日 전기차 점유율 첫 5% 돌파… 보조금 소진 직전 ‘막차 수요’ 몰려",
+      "title_ko": "日 전기차 점유율 첫 5% 돌파… 보조금 소진 직전 ‘막차 수요’ 몰려",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120521371373580c8c1c064d_1",
+      "ts": 1796505507
     }
   ]
 }
