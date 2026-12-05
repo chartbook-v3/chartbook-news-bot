@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796514387,
+  "updated_at": 1796514536,
   "id_hashes": [
-    "89d13a2f8affdfff2d52c1ebc69d916ca2448eca5242587a651d2602057ca980",
-    "c6c526e082e9b0aff603752827c1eca81607ec2ff44bdc9561d6bdf90009491c",
-    "7e8716159d67b2ee2fa9adc0f36301ad2925ef1bc914d3e93356cb241e50a370",
     "76760d33aab55d0291089745e217751919017292f8747c636d8b9912a5132710",
     "9e169a88f69d183d36c58b37384df9b8eec402d6ccdfbb6b813f1e6654fcd720",
     "96f3bfd8e88f7268b8976adcd720f4ab67ee9f9e3e7906edd3143730d66b8fb2",
@@ -4000,12 +3997,12 @@
     "4f9e5aa69e63e8c16cf9b1b96ccc9798e2eec738fc01305e5022262b4f6f9652",
     "b2f20f6af66fc7ce3b4fa649dcda7ce51f2f3d3d9fe6638aa0efaeb6060a0f03",
     "57a4ca358f5f202c47e80e128549f1a06dacc063e1fc2d13e8d522afc686a4e0",
-    "6fe15c23dcbeac8a9d05c786881a760ab53b186ab75c49c0cc3a6d22917a69a7"
+    "6fe15c23dcbeac8a9d05c786881a760ab53b186ab75c49c0cc3a6d22917a69a7",
+    "8fa746c5ce5050a413ba49759cde92fefc23c6727c83e2123c00e58246e9c843",
+    "34bb39b95a68e1bb3b05bf6976669f98e01e869f1e6531243ce67f24b410dc32",
+    "6e544e10ac65a93376061905f2095da96e5855de8b0cb5bb04a26b9ebfed1490"
   ],
   "title_hashes": [
-    "9cf098a976c973c21058f89828c47c50ed26c2044031f1f7caf55e2d3c1cd53d",
-    "de44efd8493b7babca31c8bc4de5892d247ae1d4fbed33c9c523e78d92c0243a",
-    "a45e8f29d9a78cfba036a90ee24e23cfa483553d0ff270d3038bae6fdaf0a604",
     "250dd68e4ca775e584d74e82e891d422e5e08140c1e0987c91119219de60b37b",
     "9d4620581023d5399d6b887ebc14393af93f73611885fffc5cf1d866b6a009e5",
     "c55c1c70a5603d69f57222cee83ad126ea746ef164ddd4fa36e8dd5f85f8dcfe",
@@ -8002,16 +7999,12 @@
     "05b1c8643ba5fde2d5564a152cca91f86f0325b2e72f461a5f891c63abbe4dda",
     "832095c59eef888a9b8fdbf63634f5752f86c47e72de6c969eaaa012ff23c627",
     "eed827cb12d85249ef981ee632e13fde8f5cd8820285abf1d259568bd6dcb0bb",
-    "2513636740f05864e9f170bad02f4dac8ec8fa0f80913a8e5de7e058bb0e48f7"
+    "2513636740f05864e9f170bad02f4dac8ec8fa0f80913a8e5de7e058bb0e48f7",
+    "c09c3fe7a14cd38fd44c32aaf0eef549913c7130da3a4103155cf2f638778ce9",
+    "c6574f3f19f0aad98564b0334d23e31c8f639bde1aa1ca20b72f821559abb014",
+    "7226404a4e2531f1f6da8d7b6919c514333c2d2e5c0213062ae8533431cc09ce"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "GE Vernova Stock Drops as Analyst Cuts Price Target by More Than Half",
-      "title_ko": "GE 버노바, 애널리스트 목표주가 절반 이하로 하향 조정에 주가 급락",
-      "url": "https://www.barrons.com/articles/ge-vernova-stock-redburn-downgrade-price-target-17db2f18",
-      "ts": 1796396483
-    },
     {
       "source": "Bloomberg",
       "title_en": "Jobs Report Puts Hold on Fed Rate Hikes, BlackRock's Rieder Says",
@@ -15004,6 +14997,13 @@
       "title_ko": "AI가 찾아낸 기존 암호체계 약점…오픈AI·앤트로픽 \"대중 위협 없어\"",
       "url": "https://www.hankyung.com/article/2026120616647",
       "ts": 1796513943
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라",
+      "title_ko": "호남 반도체산단 전력망 구축 본격화…설계·공사 입찰 잇따라",
+      "url": "https://www.yna.co.kr/view/AKR20261204118600054",
+      "ts": 1796514535
     }
   ]
 }
