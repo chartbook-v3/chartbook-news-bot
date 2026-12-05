@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796449498,
+  "updated_at": 1796449656,
   "id_hashes": [
-    "a8021383fd9453e630d26e85e8f5e9c4b47a294b24322e9a05ed65d94381e898",
-    "d91be162efdc243c539220884572cabcfae69c11b1f15d7141f84ac6cfb2482a",
-    "c7bdae8e16253c6c35bf80727d687ae27584b139e9c7e4721b7a7621f3055db3",
     "79474b17e307bab762e51e82100f694c48900c6ebbca0370f3cad3ffe9b09222",
     "efb0c996b4c2d2782794bdbf918c03aa275e8623fb256d139ea2237977043e24",
     "eecb797e2c5c341d95071bea65bfa3d517f8afbe20e97f1e714cb28a572dfffa",
@@ -4000,12 +3997,12 @@
     "e310f2c43748e30860511e7d35dfdd2c41f3851a6d99fef2de3bc75d8265bb3f",
     "23bfa5822c14e852133991b8ee7261ba2eb9b4a08562e13fcdedde311e080b73",
     "d9978181b814430241b0cfc7dcfc0c4856eb89a756ed63c8be062e47de37c8f2",
-    "dc51abb9c9564f63979e0a4dd01eb65a7b5100bcfe6e56cb987dcfa8837789e2"
+    "dc51abb9c9564f63979e0a4dd01eb65a7b5100bcfe6e56cb987dcfa8837789e2",
+    "58a1a133e81fabef6d361d8a118bd8c18765deb22187f1eba2e270736acf230d",
+    "0363c84fb3a4e7ac8f93d2f1428c763bd003d15e115f4e8c940a24f7bed56b9c",
+    "9e1345a48b5587018a28d953a9858facfecf83a816b3e4bb2bdb63c5d5e5e14b"
   ],
   "title_hashes": [
-    "cdfba2046f51133b5fd94bfa617e909f533519a0b7e88590acc3e0ab8763a453",
-    "0789f3439dff71a9b41a707315cd8a72af4165dbd04ed1b7963f7de72f78c4a5",
-    "20ab2a5e60680f8b24f410d2c4350a36428f1cc4982dcca167ab324c22801a6b",
     "401b0421a4702c79ec8935e1326757f8698dee04338d7d743d88e222ca345df9",
     "50f46e6393b8fc3f5cca2e562711622c7ff235240044fbcffaf8faf4344ff30b",
     "f1b9d341dd84abc64056fe0ceb555d28e91272e0fadbb9d4d423e7ef0335a88b",
@@ -8002,16 +7999,12 @@
     "c0fe3b804a6729310399e819c723750b8490c2d65786d61cc693cdd4690a056b",
     "26592ec70de71bd35af814abe7f1b9928a8d70b13f627db98b79f748e86b398f",
     "c0ec8c2822ffbc1f7fcc404d34206462b825db812f82b3b7f09af2624a64dfda",
-    "eafb1f8fd3313b697837bb82594210f7cb0e6bf7011f711740187c62ce777a57"
+    "eafb1f8fd3313b697837bb82594210f7cb0e6bf7011f711740187c62ce777a57",
+    "3edc454b024d15b2bb34d4f8eb8e279cb1a4335a6b67dd7b36af0ff1f7bf296e",
+    "c79d0ff4ba7eb3e853a01d86f8a121049e43b1ab91a593bc0a409bb5209cc7f0",
+    "1cf590bb837053ee4df8d72d1e027b089feb0aac61cff91eb4abcbc6c950aba0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Deutsche Bank cuts ASML target price to €1750 from €2150 $ASML",
-      "title_ko": "Deutsche Bank는 ASML 목표 가격을 €2150에서 €1750로 인하했습니다. $ASML",
-      "url": "https://www.financialjuice.com/News/9879710/Deutsche-Bank-cuts-ASML-target-price-to-1750-from-2150-ASML.aspx?xy=rss",
-      "ts": 1796370879
-    },
     {
       "source": "뉴스1",
       "title_en": "국방반도체법 10일 시행…법제처·방사청, 국산화 지원 논의",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 한·일 등 거론 \"美에 공장 안지으면 최대 300% 관세 부과\"",
       "url": "https://www.news1.kr/world/usa-canada/6377156",
       "ts": 1796449497
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "“반도체 호황에도 지갑 닫았다”…소비 급감에 경기 하강 경고등",
+      "title_ko": "“반도체 호황에도 지갑 닫았다”…소비 급감에 경기 하강 경고등",
+      "url": "https://m.ddaily.co.kr/page/view/2026120514444654257",
+      "ts": 1796449655
     }
   ]
 }
