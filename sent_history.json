@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796506304,
+  "updated_at": 1796506463,
   "id_hashes": [
-    "6bbf457ea5d3069c61f8fde7289ab2cf3df869f703c2623df8036720d1bed509",
-    "2e47b0e949cef44afe2d7631179845e2e3609953773eeb8260da0b8099261ffd",
-    "3837aee1ea4362767345795c570eb3df46fb6888f74ec466c9acd07b4bfa9a1b",
-    "7936e612336975a13b9baf8a5db5122257e07d979aa3551467f7f1708df8daee",
     "7703bbef0cd12d5e71600d4df36cc5ff69e6ed8fd202070b1b90b7c358fbbfab",
     "085579cb4efc7d073ec9e9363e0bf6b52e57a543a145c508e3a9e4db039bdac2",
     "2f0d591f6dc1f53d616085735aba358869c95a2d3cfc3dcdc3dbb61540064c3b",
@@ -4000,13 +3996,13 @@
     "d6518a73c14ad1d2843871178c95cd750d3935d91a65e4cda6acf100a35fec25",
     "e8bc238fa7e18e8dcb864c728d3dabf3f062183b548a362d98e6748e02e531ca",
     "9497ca70309c0657e2814005e390a94cdd36c8dc91cb928fab1098a42efc5819",
-    "d5d7372c0751937e9d678878eca0b6274c660b9cb7b02074cedf96e7ea9e69c6"
+    "d5d7372c0751937e9d678878eca0b6274c660b9cb7b02074cedf96e7ea9e69c6",
+    "7b17e24c0bcc25a0ebd08c93b72a9e920146a331db63227bb892245025a021ac",
+    "2f82ff174ea05ab4da591b4e7ced1da0d4a179ac3edb537b2eb355f6ea9e92e2",
+    "ef4b6526790d652241492e13a142ccb5a6a207c09bedb151c1888449bb81c637",
+    "41d255379067140f65f1af874838406326ef59664146d53aff5686f97a2efd45"
   ],
   "title_hashes": [
-    "790fde6ef7ba2a09d0ea9c8b93ac19b2cdbad5f48fe78169b03096dd62b2e099",
-    "a5146a87dc103a6216c1eac6eacbfe81febccfc9b680655df150e091e9e6b281",
-    "8c02fdded83b5f3eded0e1095914e98db3c5c94029cfd214cab915a2ec1eb059",
-    "1cb0778566cc42e15dce2c15dc8395558e140d8e026554dee66a79593e84173f",
     "ad403075578b43e4e9e45d69a27a4ef481bf95d64db5f47a7b69d9f37ad4cd72",
     "d713cdbcd43de7d099603cc3f6daa53014dbc679ede5d2962ace301014a6a90a",
     "482bd88bea6ca14b876cae3e82f4d23e91559dac606553b1c342e120bc4e6419",
@@ -8002,16 +7998,13 @@
     "a6a7600decac21a7ecfeddbae22808e5f09312753b04bc8c78d1ec65ba96e8d4",
     "373dae62b4c1e514648a46b102ceb7fb6b8d5641fb088cd74d894758ace21998",
     "0cf9a2876813086258e01ffe75241c9d8e49bdb6385d23a168d43632dda6b873",
-    "d74f685c2e6c7ae47b99be8761b3458b90a371c862d90b6d2a3d9513aaed39b7"
+    "d74f685c2e6c7ae47b99be8761b3458b90a371c862d90b6d2a3d9513aaed39b7",
+    "172c37fc9af273c0fffb1a5fbb7767c87b8f7c0ea296c992c41e78a1b432ca9d",
+    "683a3accb12bbbdde3f2647e0761079cd8fed492c37593e7e36852a5acd5e28f",
+    "96c7f8b27e778bb468538ae79fa83b75e81d3ea021ac6d179639b2b7b8e52bfe",
+    "c71a1f5a3cf08fb29931afcbc1a19072f1e00ffb764f141e3f9a385f6cb382f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Nasdaq charged with $8M regulatory fine over failure to comply with its IPO rules",
-      "title_ko": "나스닥, IPO 규정 위반으로 800만 달러 과징금 부과받아",
-      "url": "https://seekingalpha.com/news/4679534-nasdaq-charged-with-8m-regulatory-fine-over-failure-to-comply-with-its-ipo-rules?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796395021
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国劳工部长Keith Sonderling：赞赏非农就业报告中的制造业扩张现象。",
@@ -15004,6 +14997,13 @@
       "title_ko": "사드 요격탄 바닥난 중동 방공망, 러시아 매체가 주목한 1조 원대 무기 재편",
       "url": "https://www.g-enews.com/article/World/2026/12/202612060618163407fbbec65dfb_1",
       "ts": 1796506303
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Anthropic and OpenAI Lock Down Cryptographic Research After Fresh Findings",
+      "title_ko": "앤스로픽·오픈AI, 암호화 연구 결과 도출 후 보안 강화 착수",
+      "url": "https://www.wsj.com/tech/ai/anthropic-and-openai-lock-down-cryptographic-research-after-fresh-findings-9b53f95a?mod=rss_Technology",
+      "ts": 1796506335
     }
   ]
 }
