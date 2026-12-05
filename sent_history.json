@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796456282,
+  "updated_at": 1796456432,
   "id_hashes": [
-    "6f2a16b69c94c61b40412e3543972341570d5b0bbf5aad3b969829fd87bb9538",
-    "60ec4b407af253a20946a1f57ad9c1994f4fa1d04cace18ec17cef6c399b66fe",
-    "50fb11e6be7679e96ffdc4d44aa7419bf50c1c41868096488c2eff74ae71a1a9",
-    "bda04743534f707c450e0f7bdb1759785dd6777e749987980baecd45d3c75160",
-    "687131f44b29b8e3b6fdf7c14b10aaacff47be9ac672f927abad4d114e6ccec5",
     "4fdfb993620fe5c757a2583db80dc8d1f642e2abe16a6d2a40c9bad6ca9d451f",
     "04ad4858c0120a4fb8c3ff42dd78204783a7a9df867e9eab568eaa0e25730f06",
     "1b07d17b5cd72f654135fc7d0dd9c926ed36afa6f77ef59f2f68dbf13846aefa",
@@ -4000,13 +3995,14 @@
     "486c0ff707bfff8e04865d8ebfc7ceb4261551cf8cf09584869b1c18232b5f96",
     "07bc75a07b45d5f77f5167e6cab1b61b2e75eeae5f37e919d564dc4b2b60374a",
     "798aece0040efe9b1657baae4a241d53f136f827478412bfbad112189b143ff1",
-    "01eebeb982d08f363ba30ca540e4105021f2cb3f8ecf9340c81ebb3262e377d1"
+    "01eebeb982d08f363ba30ca540e4105021f2cb3f8ecf9340c81ebb3262e377d1",
+    "20f4d8e67120129dbff63ea17247ffaa78d01c061bd36dfd3aa627b00b2cd46f",
+    "6226e72071a88c5f261f19bef81df0eb14bf4a8296a4c47443204e06fa416494",
+    "82f5b46771e4eab6a0d7d738db62f73ff010e947fae1084bd2b59fbe1c4ffda4",
+    "bd2687809f4aaea0a398f847b616d42b436c37f1ea850b0c8a3c76fb9bf52d76",
+    "d056252a8b17e59de6c51dd0ad3c16b20a00e256458a53d4e0d36c1932e55339"
   ],
   "title_hashes": [
-    "6354e78f90aa830fcf201aefcfb1e4e76cd3cb771beb4416fa50230652c66d6f",
-    "e8ed484228b496431c6bab54974d0f1385f969b489793defc9004a1f449614c2",
-    "039502561df41eb912257ae230a3eb92f1186d68837c85d30b9802ad163515c4",
-    "53397366188e51a931dbbc54a47fe897d99ba04d3bb8940b7483a4988b01716b",
     "05b23cab61da17f059a1cc257250e72f5f085130047395825778dfed61cc2b79",
     "52ca329608a9205a0c8c1261ca0867576411b849ff1b94223b9e72c487971fc4",
     "a3d86a91ea9e0a874828cc1f843191360b23e1a2533f5a070298f3f3c9aa66c8",
@@ -8002,16 +7998,13 @@
     "1e3db458ec4d210b0ad7aaee43bfb31701f350abb4144418f120a1e98fb2583f",
     "b2411758b84bb622bd66cb8c2f8b913b185b228f77f1b27db447e24542c0e941",
     "0358308b82b73d53b6d0f28742fbe1e340e47525e892570a8f18e7836bb6d64d",
-    "8f5f33dbd9fdf524e66efc24f0448d40296478c47faac2ed5da65cdc0cdd2e63"
+    "8f5f33dbd9fdf524e66efc24f0448d40296478c47faac2ed5da65cdc0cdd2e63",
+    "50d58a4670691b9421a91b405fb570acd3e8e65bad75fa84b1bacd39715d1a71",
+    "5edd13e68e5b89fe7d74d0210ab43b7b116f94bbe14bdd6ad08668edc85562d2",
+    "28ad9c573baca146f73880df4ac126ddf36d6fd3a3639fc0191967f18e0b883f",
+    "cffe7e1857d19606b61e4f85ce077311b1fd5d6b2e280da807b03845144fa6be"
   ],
   "recent_sent_articles": [
-    {
-      "source": "인포스탁데일리",
-      "title_en": "증시 호황 끝나자 증권사 실적 '뚝'…3분기 순이익 60% 급감",
-      "title_ko": "증시 호황 끝나자 증권사 실적 '뚝'…3분기 순이익 60% 급감",
-      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219273",
-      "ts": 1796371917
-    },
     {
       "source": "FT",
       "title_en": "Anthropic to join Nasdaq 100 in December",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 혁명수비대 해군: 밤새 미국 무인함정 나포 - 이란 국영 언론",
       "url": "https://www.financialjuice.com/News/9881300/Irans-Revolutionary-Guards-navy-It-seized-US-unmanned-vessel-overnight---Iranian-state-media.aspx?xy=rss",
       "ts": 1796456008
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Hillary Clinton Calls for Criminal Penalties for Corporate Executives Violating US Export Controls Amid Nvidia Scandal",
+      "title_ko": "힐러리 클린턴, 엔비디아 스캔들 속에서 미국 수출 통제를 위반한 기업 임원들에 대해 형사 처벌 촉구",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63900063/hillary-clinton-nvidia-criminal-huang",
+      "ts": 1796456305
     }
   ]
 }
