@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796477546,
+  "updated_at": 1796477701,
   "id_hashes": [
-    "770854ea94eb257b014b5387220cddac71457d59c2b57076347a6615c2274fa6",
-    "d26ea4e62ceca56c6a73939a4cb376cebf563df5ea173ba9a4388a3ab124d9d3",
-    "79fce97fd05cb1b5d5772758b6fbe76f2b2083290a6492bf704d689d62267915",
-    "a19ed02673b15ab0670c03b7cfa6525cf4ffe9e631bd781290780f16843bcccc",
-    "39ebbf761588d4d003be05f6da3d4f5d912d96ee0fff5800bcefb5b173f56555",
-    "b6e9b629c75d7f3649d1ca87df573936cbf819c7eef620974c93cd7c9a7f59b4",
     "79717b26f362698933abfc120019e786c58310cb6948afcc21c7bbaf6eb26f3e",
     "9db308499e37ffafcc2e18312fc2c7f8854d936095fcc97a614536736553c580",
     "72b749916f9b29369f2ef7f274881f26512cb82ae2536a71a1c2ab64a639ece1",
@@ -4000,14 +3994,15 @@
     "b62ef4b76ce7b5a61c13af14fdd13b5dbcde2c8b533e1c9c549d62a7ec4cfdbb",
     "46124d5defa10b63b8fdf31ac80ee919cfbe395d55877eab20fe2c42e2aa539a",
     "914f6d954b2fb7c95b90d1cfdc7d8d2c42a764b23d8ab41c847501844f8896d2",
-    "fa60ca1501f0c861d2b0ea40f3c69596c915e629a9a0e4974739a138b32c21fd"
+    "fa60ca1501f0c861d2b0ea40f3c69596c915e629a9a0e4974739a138b32c21fd",
+    "417a7fe362d0d85ac44f38cf233ac4ef28f903709c04c6c45dc10bb1e10be47b",
+    "96b05330617262904be71c28af83766f3e7f91a96f1418d2b6070059eb2a4c63",
+    "6c772606c19d412d497c805bbbe4d56b4809c5744481a4fd8ce235b47b6ca253",
+    "c7cc7ec22bf2e39b14c31827863f4ccf3f715fd1be4ad006665d9134f6dbdc54",
+    "b3e8243e24eaa28f13ce2163a6cec6bbf2725de0a6d3eadd7c0ca1a52ddeac2b",
+    "70c6a843bc1d5a97303bb95a94f02342eeae2be7c475d381a5bdb740391a6cf0"
   ],
   "title_hashes": [
-    "0d120dc72e1fe209e28102e97e8be9c34a360f41e509a8152e338df9d11b4fc5",
-    "cfa07495678e40050d16a065339c014b227f11438522248f3a2fb5f12369ec59",
-    "44c0ef425dd75ff9808e3cfdcdde2490a54a3f75611c17a993ec86f87942acc2",
-    "ee1ca0628840342b086657fd86978e5005e4d03af8466cea827f5bde8d2a2c58",
-    "2cfe1a38f4ca0b2195cd767fbac9dcb5b0e580889d69df348e633d375a472fbd",
     "e2642e1565e84e4c3524207c18bb2d270204ad6477a2e86088aa8990cdfaad3f",
     "08a8a421ecd13308d0dda8e5c1b5bb3e0712f7e0d81d566a4ae919f61a8ab550",
     "cd67e5a5673663e08c7f9490760cdf98bdcdaccce7e444b4396bd9e7847ee606",
@@ -8002,16 +7997,14 @@
     "a6406af8b20dbbe6d236060ddf0ffafcd3065f72762b027cf18a28b2a2e1dcec",
     "fecdd80fb9bb71ee02d333ab4cb2a580dd998c538a81caeeac959d9641f5a292",
     "908c58a486e59d36acad8d7931ec23fffab7a899d8a9955b454f5fbca21f55b7",
-    "af5a512d25cd5823dd142011bb19d437451cb08c54b36068b89a61a300f28188"
+    "af5a512d25cd5823dd142011bb19d437451cb08c54b36068b89a61a300f28188",
+    "dde7ad2681aad4229203ebf36e860c983a84fd541b7bb40f68b72e4ac81b6645",
+    "f844ca2b6195d1d834d55c08397ce59b8a4b9065a28e6d85a6aa87bc578e7962",
+    "20d7d24c212eee38b7f91bbb598e65965b62b0ef7c1a9eed52e91618a048af5a",
+    "f87eae5fc58c7acb4d7c7da750be303d62666e61300314b2ab7953caf81e234a",
+    "786620ce55e95e230b184e0d950560af0d2a6590fd8b79f648ce409d99b9b74f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BRITAIN'S FTSE 100 .FTSE HITS INTRADAY RECORD HIGH, LAST UP 0.6%",
-      "title_ko": "영국 FTSE 100 지수, 장중 사상 최고치 경신… 0.6% 상승세",
-      "url": "https://t.me/marketfeed/1090561",
-      "ts": 1796382336
-    },
     {
       "source": "StreetInsider",
       "title_en": "Exclusive-Iran-linked hackers steal US inmate data, send bomb threats to jails",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아, 주가 하락 속 법적 리스크 확대",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-legal-risks-grow-as-shares-slide-video",
       "ts": 1796477267
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Nvidia, Anthropic, Salesforce and More: 5 Stocks Investors Couldn't Stop Buzzing About This Week",
+      "title_ko": "이번 주 투자자 관심 집중된 5개 종목: 엔비디아, 앤스로픽, 세일즈포스 등",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63900476/nvidia-anthropic-salesforce-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
+      "ts": 1796477700
     }
   ]
 }
