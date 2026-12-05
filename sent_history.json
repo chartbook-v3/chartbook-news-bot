@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796485068,
+  "updated_at": 1796485222,
   "id_hashes": [
-    "a2f7544abbd51203467e9a787d0c2274f50f54e8126fe763dd31e99cef890aa6",
-    "ca56e480ff31e91bddbf0f1a0f0ed230baac1f806516f37fffd503c3c4540370",
-    "255e11e354e212758a52dd2fb23589173c0ddd7eec841efc02b098988f13ea62",
-    "24bae8dae22e5ac6ae43053ede1bd33ac8275667ea734113a293a134ed98e45a",
     "588402d8aa9973e19bb61e557735246e1dd5bc4eff4107bcb2f62fcee0921585",
     "f9d0d145f008325d39394b846f0a4185dfd5604c6d23a71bf43fea77178bdfb9",
     "85e60519ac0369b3fe299295039c7de99739f750973c5ca194adcfe19f55a1c7",
@@ -4000,15 +3996,13 @@
     "262ed642002f6c6771bf72bb395371135ab69c09a5a490ac1503edaae0f2edd1",
     "dad668dbb25194c92be015efb368f0bb4ea8c3c6c0518220052b49a37cf9afff",
     "5be1006058e0f5e6e1bbfd31e42189fde58c0680d326ed4ec2ea553e3353a9c3",
-    "5b7f39ce08366bf1c4899c2246364665be6fc9c76b050c4c7ead02fdde17f25b"
+    "5b7f39ce08366bf1c4899c2246364665be6fc9c76b050c4c7ead02fdde17f25b",
+    "f3176228578421d8c14ff04a983ef417c35a6ff37e7d2b886d0c1e517195a73b",
+    "6ca8f2abaf529c210d6e5ac9284c27fdab0f44175c3dd1340bf6b3bfa773d80b",
+    "0b22cf19c0c630da1e2a649c1afd3f8e5dbb2dc8e69c290bf3b0ccf94738f396",
+    "070a8dfec78f27a54e1dbe7b9b1b1c2b8b1820d2ee7d8f93d9ee8e6cdddecad2"
   ],
   "title_hashes": [
-    "246430a47c587a3b99b83e23defc9c114cc97a12b689acafce64b73641249a23",
-    "3c14f9ddd230887718d424a6a2d21622b4c85c9633014faaff8d185f211be403",
-    "395920f4e67124014cae9c044d2bb88793d64dd5ee300dbd5db5c5cce344b1a8",
-    "353f1b55c44a1874e2d3b707b2d4bc0f46e70b0d3f6bf9ed9296d50a6f2adf2f",
-    "9c3ddbe5520ad5222fc115da6a091ca749656737a8eec4e5ac1030038a4951ad",
-    "1084b9d16eaaf9290ca41ccf5785117afbd4c216a032e3f090685e2f02c1805c",
     "c83a12715f7406f474d82b48a94cd7f6401b8b7119c6d31045820c74ed582c87",
     "97ded2b9f13b6ff733360d2860a32906bd634d241e0af71cfd03eb8995cd5c8e",
     "0a3465f56c6c54e18460094aae62282047f9a11c2087860494af95ef28d333f3",
@@ -8002,16 +7996,15 @@
     "033cf674a63db893baf3645a34f6ffa9bb7cdf8e4083167a27e9cf1130f18011",
     "e847626e064ffd1226c5cdc3b9afe6be54856769705ab97107cdc5c4aea4e10f",
     "e42688b50f4367740cf5b28a733354b608818e8e50722e459f2662e033681eb2",
-    "66011a424e227c7a2a99de55176bb53137ff4385096c6535a720da246f469db5"
+    "66011a424e227c7a2a99de55176bb53137ff4385096c6535a720da246f469db5",
+    "52512956e47475fe38fa4edb2e157822e9302b975e47a8383bc0a780bb4bb076",
+    "bf4c8d49f34725a9e9db26ede245ff9eaf461c78e2962bcd50974724327f1f82",
+    "cc08b5e6105ce16319ed3fa7d2d38bf376aa360bcebfe6d6b777477835f406ae",
+    "c4768366ca5547456d97695eea777863ddc98aade0b5dd0f0e8339a903733d18",
+    "f4aa9f3484b9983f59bcb140bb93482cd6e90c67e8d880e55cd8bb411b832c9f",
+    "b600e386d49c9fccc5f548f74f74804d6f4c7ed8215eac25827b48b907c1bab0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "투스크 폴란드 총리, 내주 시진핑 만난다…우크라 종전 논의 전망",
-      "title_ko": "투스크 폴란드 총리, 내주 시진핑 만난다…우크라 종전 논의 전망",
-      "url": "https://www.news1.kr/world/europe/6376978",
-      "ts": 1796388399
-    },
     {
       "source": "Benzinga",
       "title_en": "Nvidia Fought Hard to Sell AI Chips to China to Diversify, Chip War Author Says",
@@ -15004,6 +14997,13 @@
       "title_ko": "머스크 \"스페이스X, 대규모 고성능 네트워크 GPU 대여료 급등 확인\"",
       "url": "https://www.financialjuice.com/News/9881569/Musk-SpaceX-sees-GPU-rental-prices-rise-sharply-for-large-high-quality-networked-blocks.aspx?xy=rss",
       "ts": 1796485004
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+      "title_ko": "알리바바, 24GB VRAM으로 구동되는 무료 AI 'Qwen4' 공개…GPT-6.2·Claude Opus 5.5와 격차 좁혀",
+      "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+      "ts": 1796485221
     }
   ]
 }
