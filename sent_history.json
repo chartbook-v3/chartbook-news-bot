@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796487174,
+  "updated_at": 1796487334,
   "id_hashes": [
-    "5f14756dd7de19f0e83966c08c123a4d75f2bb36e355a810debdd361fd56afb4",
-    "c1c7d5cffc76d692ab40ec57a619bb0a2b985958477a053c7001a37237e5e82c",
     "82ce7da1952b5a2f8cac3bf21a6a7d7320dfd561360271be016af10d706bf609",
     "e61c752e3f898807e23a27e6dba2df141145ddb9ca658f58b0e25b89b05dc469",
     "36372a40a1f44e8efe4efc20d907695c3c228b5082a9fe79ebc724a9a25328f1",
@@ -4000,11 +3998,11 @@
     "db0eb806783cdd23e9dac4073bffa5f902dcfd381324ecff815e158f581db193",
     "49b5c1c82e0192fa908fc33f4229aec661b23068a050a808e9aeadb727363242",
     "e608ce63f06a94c59daf06187cce834955fecd56bb5809072e1be1573b688155",
-    "0b8989eadca170b3f6a816867fefeebc52926f13296cc9d82df89af51c49798e"
+    "0b8989eadca170b3f6a816867fefeebc52926f13296cc9d82df89af51c49798e",
+    "f6eacb207f0dbba853a78440c7cad112aef1a3ad3eb6608a537856c5fe15c688",
+    "9c9bc3a7c23aa56d1cbf959fdf6948a839c326983a75bff5a2e2c636910e245b"
   ],
   "title_hashes": [
-    "3f14f1adbe02887f8e56d19373357afa66d63979fc1ba34308ed54f0731c199d",
-    "6f9c1bf1d0ac4c0b645ab67754bbebc0369501d316e2c60a0d0b2a3a65142519",
     "885e2613d11740b21a88964cc3499adcbd99be06115f823151531386d6dc3631",
     "efb49d1cf90ea17a03906b774d78b6ed8980731207d7562e43f3626c4969d029",
     "f9bc472fd8fc8d477659f1a31ff386abd3f9ceee3c3163d8003d71a8db878bbc",
@@ -8002,23 +8000,11 @@
     "021994c2feaf0f0bcafe79bd872eae28746fcaed4889115cc3ec5ba8e22361de",
     "72b2ce0a6b2b4ba296098d42c3269dfab3689eb30e657b9dacec5360b8a21c72",
     "b493b2073c85d84079331c28e6a0006f2bd83045dbbc1965c6380974288287b2",
-    "8fc0ff2e39410103e0a70f96d64ad1c0dd40178440a2280f37caee3e45c8d541"
+    "8fc0ff2e39410103e0a70f96d64ad1c0dd40178440a2280f37caee3e45c8d541",
+    "fc9e8685a8308d6fa51b58f2ca09ab924ca25d6f7ebef64bdae6dc4890bcebf2",
+    "b0511a7ecfae091acfc34673afe01076183c51b356a4709285f64ece83432e0f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "Alienware 34-inch 240 Hz QD-OLED Curved Monitor Drops To A 365-Day Low Price On Amazon, Now At Just $559 With A $30% Discount",
-      "title_ko": "에일리언웨어 34인치 240Hz QD-OLED 커브드 모니터, 아마존서 30% 할인된 559달러로 1년 내 최저가 기록",
-      "url": "https://wccftech.com/alienware-34-inch-240-hz-qd-oled-drops-to-559/",
-      "ts": 1796389170
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UKMTO SAYS HAS RECEIVED A REPORT OF AN INCIDENT 9 NM EAST OF UAE'S FUJAIRAH",
-      "title_ko": "영국 해사무역기구(UKMTO), UAE 푸자이라 동쪽 9해리 지점서 사건 발생 보고 접수",
-      "url": "https://t.me/marketfeed/1090593",
-      "ts": 1796389173
-    },
     {
       "source": "MarketFeed",
       "title_en": "UKMTO SAYS SOME TANKER CREW MEMBERS REPORTED INJURED, LOCAL AUTHORITIES PROVIDING ASSISTANCE.",
@@ -15004,6 +14990,20 @@
       "title_ko": "인텔, 12·13·14세대 및 코어 울트라 200U CPU 하이퍼스레딩 버그 \"수정 불가\" 판정… BIOS 완화 조치는 가능",
       "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/",
       "ts": 1796487173
+    },
+    {
+      "source": "Barron's",
+      "title_en": "What We Know About Nvidia’s Delayed 10-Q",
+      "title_ko": "엔비디아, 10-Q 보고서 지연 관련 현황 정리",
+      "url": "https://www.barrons.com/investor-circle/community/what-we-know-about-nvidia-s-delayed-10q-147",
+      "ts": 1796487328
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "LEBANESE MEDIA: SECURITY PERSONNEL INJURED BY A STUN GRENADE FIRED BY HEZBOLLAH SUPPORTERS IN BEIRUT",
+      "title_ko": "레바논 매체: 베이루트서 헤즈볼라 지지자가 쏜 섬광탄에 보안 요원 부상",
+      "url": "https://t.me/marketfeed/1091258",
+      "ts": 1796487333
     }
   ]
 }
