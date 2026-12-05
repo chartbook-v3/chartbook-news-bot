@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796485663,
+  "updated_at": 1796485809,
   "id_hashes": [
-    "ee15aca2c91c6519c074d0d3a960409e03ab705e3998d3eec49c84293e1e8c02",
-    "e13df92afc2e3bf82e040e8b8a9988d64c603348b6c80678fa84d3657b2e18ef",
-    "510183dc5ea790d97afb1c3cf78ab45ac2efb9e4d0568072d39d5d8387e62df5",
-    "b4bc255c465714ffc70a89000d17adcbd49d3d59e503370af0a238d58966b7e7",
     "8f2b092fb051748b151d4c5aff1b0b8686e3c19203ddefec3fa922d13d0dd2a7",
     "3e0b0b538e76ad22cb596b34913742a191e9f0787ac51473a138144f17d4a83b",
     "88effe98118fb6fe24537ffb7d953949aa04cb8ea1f4dfac094027546055f014",
@@ -4000,13 +3996,13 @@
     "ac9131d676ae044136b8f74846df088a284f714d8a2f8fc89738f68807e0625d",
     "f5201a1d6a84b20e56d88814455fd9f221d2065bf229d84cd36a53bdd1ad1404",
     "998d2a97d7ffa81033eab9895d3bd85b5edbc36719c8882aac002e18a1440f21",
-    "7e3ca1fbb4eef376d654bac76ff5be3c70c914b82c0b61a2551307f63d981dc8"
+    "7e3ca1fbb4eef376d654bac76ff5be3c70c914b82c0b61a2551307f63d981dc8",
+    "f87c73606e0561fcad9bee439c7a9b1b41555e0e940530810f62f4a60b5a1373",
+    "a5b87a4445010329f170917bafd38892270e9a996f23ca707618290d61442c72",
+    "72fc84821848b355d501b226eceeedb44b8f7df7c8d5dcf7876e73f92a45b37e",
+    "3674fa9f6e066fc826901adc58353f2454bc1695afd730933cb771fcf06d22ef"
   ],
   "title_hashes": [
-    "4179b2a605aa6b7fb3ecc6da4f9642545b2fde7bd7a30ab0c9abb64a7dff66fe",
-    "e4876b714c1056a75c14dc56891639771673c74bdf5ef5fbbd33747fcdb97d79",
-    "128a9237b641b73cd7cb9be11e20122a71ff53cf6de6df9da571ef453329a1ad",
-    "db52f2bccef8e34fe1e59043995bb269a76576d3b229a017274d4dd774341e3f",
     "f95884e7b95b5003dd629f0e5b21124e6946458519a760647c0b7deab53713be",
     "bc82451e497ad67ff30745a67da7dd9235ff77370cb8280c34297e31bc9eb3bd",
     "47d9264cc55304e817c062211c05b15729904b2e81fac67e6c528d3d574fedcf",
@@ -8002,16 +7998,13 @@
     "5d365214168f96a6e4384a71cca0bb4ff4a08e66ca18f6d823a7ff82a01cd1bc",
     "97caddca1cff21dc26a13b43d70337c6b7be9d8d6fe2f29a0dd35985fcb9cad0",
     "61315daaba6e21456c44b05613ea95ac93a4c2eeb02c34d1ddb7b3f76538c43b",
-    "df42ce32f566aecbf406664bf08a3484ef65941f9a3e4f28fbd3128b8e08864a"
+    "df42ce32f566aecbf406664bf08a3484ef65941f9a3e4f28fbd3128b8e08864a",
+    "e1ec7a194b710ea27a56cc2e0adbf5cf04771cb563f61d4d1fc9af0908ec87fc",
+    "e18f0e2e1f10baabb40479126f06565714a649a8c11cd1f77e46306db432d626",
+    "0db32fb55f35c2223aba61126114ffd28fcfc8518d24612e44ed6a8f9f542a6d",
+    "0369f2cf6b24b6641fc1bbb611682a44f493ca1f67fce64e04cd7b8445937860"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "OpenAI, Nvidia, Tech Stocks Slide | December 4 Barron’s Daily",
-      "title_ko": "오픈AI·엔비디아 등 기술주 일제히 하락 (12월 4일 배런스 데일리)",
-      "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-b4ecfeaf",
-      "ts": 1796388406
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Iranian president Pezeshkian tells eco summit Iran insists on peaceful resolution of conflict to end war - State TV",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 정부, 엔비디아 젠슨 황 퇴진 압박…월가 \"유임 가능성 무게\"",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=4e8a0c09-97ef-4340-a4e5-242aeb338d40&mod=mw_rss_bulletins",
       "ts": 1796485307
+    },
+    {
+      "source": "전자신문",
+      "title_en": "SK바이오팜 뇌전증 신약 세노바메이트",
+      "title_ko": "SK바이오팜 뇌전증 신약 세노바메이트",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTnQyYlNkR3lFZG54c1p4cXRDcFhqYUlLRHlSYTkzRDRvZzRVT1VycDMrMDFaZ3hwSE91VkhSZ3RBeTQ3ZXR2eXl4MENDTUZBM1VFbGlNZ1pRek1GdlBoVzk4MFEwZkFoWTBLQ1Q2ZVhLanVFTkNQN2MrVHRvOW8vYlBCVE5vUys1U24wSTNMTEErK0kvQklVL3A0VFpYV1hEVzl4clZCbDhmVjRtdW5OalJOY2xueGFpRnNack9RREVDMFF2Z24ySkpXRDRmNGxzZVpXcGhzZUhnQ3BCeUNaM2VocXZqUzFJVWhUQ3F5eGpzSkM",
+      "ts": 1796485683
     }
   ]
 }
