@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796492177,
+  "updated_at": 1796492326,
   "id_hashes": [
-    "173cc69dcdabc8d7056ac3043acebf4e33f692551c1021bd952a300e147cc7f1",
-    "e255088b621d80aa3a058e397ab15af4db0e1b60dc2b0ebb8a4dc3dc7a075d49",
-    "9f60b41a50f2bb3528f35fc1d8dc07a9e206e02c91dbcc463ee5e5c25a209287",
     "61e22e5ea33e0521e551cb27700549a520f696673db558fd63b55cfed86c4628",
     "1f4b84e14a96848146230c674f8a0961a718a9603405335cee9ff23b71b84467",
     "e2c16eddd6f29e145e5c860cd420f0aa8cdb38eae9feecb940639b053f42724d",
@@ -4000,11 +3997,12 @@
     "2f06df971a7ce3ea53bfc8265c3a66c135efb0de109b0fd85a55a8264ae1d927",
     "4f9b3429ec701613f0483494e2b04e4ddd074579cdd23de3b66060c0cb79ac2e",
     "6860e324e38a87c1c657b81128f2396c283754978386496c7730fc1be4813776",
-    "4c0862423c8b9bec7e8b92c6fce20337e4e0cd3d74d22b2e6d66cfb841185ca8"
+    "4c0862423c8b9bec7e8b92c6fce20337e4e0cd3d74d22b2e6d66cfb841185ca8",
+    "38e051d341d46219cca965d387a1e08e250601ea332e10b2bc923081fff99554",
+    "f50df130a975b3612d5e367a236080a318cc21dd80ae14da49078db8e383b238",
+    "b5ae3824b4e1c4f3f8512fec4354a2dcbb895184d19e7bb89b2ce177614e4b24"
   ],
   "title_hashes": [
-    "f48480b2597233d849d771b9357288966f17becc0e75a43bc11f42b0aaed987a",
-    "fa9b70c3245b5489ee48bcf469229b64ae393792e8c358ffea619bc4595b85c4",
     "ef50149a2737a3d4cc0f2ff94f7cb15a39a1faaf558f6ccf3aa2ca14f5f59655",
     "b50fc86679c0e3e6e769319267e9af5d3f850cf00d7ff8090e9c7dc0f6fca5ae",
     "01106c9d2ea8c02d2b1f2a3251612f9ae10b219ce87a889c71407d6ec9a3f1e3",
@@ -8002,16 +8000,11 @@
     "76affa898421995c15f85a1fd2435e4d02e1f2d954909b98eed2ae57bf8d7d43",
     "612786d7529c870bdce095318bf06271d1f23adc074a5a7ee99aa58cd8abf630",
     "ea5c1a64af7ad784db1be616976b81eef444b6cdc0c4c4c2cedf6b70d7ff898c",
-    "ed1b07d2dd2304ce40f8b12b3bd9ac277d24eb6682ecb3a2ac853dc0f80c8fc1"
+    "ed1b07d2dd2304ce40f8b12b3bd9ac277d24eb6682ecb3a2ac853dc0f80c8fc1",
+    "abaa9b53dfa34ccac8a1cd95f73a72854959812d63768a641188ea2942773659",
+    "11682751be011fe974c877da8feddf4447e4f607806372953c432e5bfc2ae038"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Amazon e-commerce exports from India reach $27B",
-      "title_ko": "인도의 Amazon 전자상거래 수출액은 270억 달러에 달합니다",
-      "url": "https://seekingalpha.com/news/4679496-amazon-ecommerce-exports-from-india-reach-27b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796391367
-    },
     {
       "source": "디일렉",
       "title_en": "사피엔반도체, 1000만불 수출의 탑 수상",
@@ -15004,6 +14997,13 @@
       "title_ko": "제조특화 휴머노이드사업단 개소식 장면",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUW9pVEhqTU5mNldQWm1XUG56cjFwY1lKOW56S1QyOUJXdEpzbkN1LytJNDdxN3JpSFFsL0JHNE5QWTlZRzNCRFJNMnVqeERvR21VREo4cXBXbjhJb0ZtQWNYK1ZHWkxDUTc4cWVYZ0Q4N3FTajVjQ01Mc2k5eVdkZXdZc0pIK081dFY3ZGVhZEp2ZFFhMENRMllld1hzU1FKRnovaHk0RTFDYTQ3aUZ0Mjd1TlRvMDAzMGlrdUw2ejkyWTJlVE1BTThsMFlDVndnREtHYWNwR1lnZFlPQ09xREc4RGttQ2RRaVp3U2ZrSHdyYXhiRHd1VE43emNXeVB4djJNSmI5R2pBPT0",
       "ts": 1796491968
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "PAKISTANI GOVERNMENT ANNOUNCES THAT ALL SEVEN ATTACKERS WERE KILLED IN A HOSTAGE RESCUE OPERATION AT A MINE IN BALOCHISTAN",
+      "title_ko": "파키스탄 정부, 발루치스탄 광산 인질 구출 작전서 테러범 7명 전원 사살 발표",
+      "url": "https://t.me/marketfeed/1091287",
+      "ts": 1796492262
     }
   ]
 }
