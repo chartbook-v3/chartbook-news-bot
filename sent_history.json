@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796455227,
+  "updated_at": 1796455378,
   "id_hashes": [
-    "f2b23d4d8999bd9e7687069878d629aa910ae91a34fe505661a0b48e9388d911",
-    "730b18ffcc9fe39e26a491bc2ed007ebe5aade1fbbf3fd5d897a86a328102dd0",
-    "b530e553a6299ee6a6d6c4bef71bc7ea710bdf4b3114aa63f1dba6666b114de6",
     "76b79192cd9496f5807d3fbd04926addb05dddf3c5eaa7a0a1bb7064a755bf50",
     "ca6148230f30461a0a3eb14629a86e3f11830607fe1ae14d08d5056d90a64920",
     "5fb05d2cc47cafa927412d69a6d59e8cc04e4c86b0082f74a7f1f01e0c60d448",
@@ -4000,12 +3997,12 @@
     "dce52baa24ae83ae5190c294d122ef23adbbc877ffac0255d89b2b9a4fbfd396",
     "5f4dba01bb9c8f0ee473de39a0ced398a32d9c89d69407672b283050ef3b71ae",
     "b3a084e314f3aac6c45b75bd1032e9431cc2b7fd0148c4ea4f10a8e4025471f9",
-    "b43b2bdf9de38c9de64016457e7c2b69871f53e5eefdbef3e916c8517bffd0e5"
+    "b43b2bdf9de38c9de64016457e7c2b69871f53e5eefdbef3e916c8517bffd0e5",
+    "d761dcd38b5f711cc77026b4946e86c4e0978972af03e927d46bde7afd01e5a5",
+    "30a4d26faa36eb1ff4a942b988869bd2381e49f056a19bc36f04ce7d2909ed95",
+    "bbde8ae21ec03fc8e4b19443ac802fae81d1e42692b2ca904e5816dacfb657d1"
   ],
   "title_hashes": [
-    "657ea69f6a96850961048a5ca1f40e17eb2e295f9a88921506951d7f4c1840f3",
-    "ddc4b9ce40640063811fc76105b1c1ccbdcd86a751db400aab72e98ed7835b9d",
-    "c67c7647823de0541e3bbb6229e1690a26c4dbe500b7a44fc5254a0fcce7192c",
     "889c5046653cddaeb9f310451fb27e214b7f9b3fbe00fe06cb705e6a39deaccf",
     "8da04a291d6dc692228da9f762461c6726f55acbe39a2ce0ca0e2bec599d8cc8",
     "ab40650db70fd36895bbf27ee30a2f6cc6cf5849e482ea4d7d4462e1411884f3",
@@ -8002,16 +7999,12 @@
     "d8117f8518094f07ea56fca1f6c05750f5247daac0b7a7210e61f44b010d4709",
     "4d71e2994c22c3fbd6064e4171a85d8456829f6f031e713cb1fb9c00712db07c",
     "6b3741f86df55906711866747498b2b0c88a6943c027fa7cac0773509de86393",
-    "1853236d25593fdd2c778d0229f163c4d3ff13704ad8b09b6ea1cfc51437a944"
+    "1853236d25593fdd2c778d0229f163c4d3ff13704ad8b09b6ea1cfc51437a944",
+    "c979449388b70cf5d04c90a7fae50e1f31e09da1703116c89a0b3a59b99f34f9",
+    "d06a1bc013c6e334bba2c57fb0d167da1bc01a545feb2326a788e3249b3078e5",
+    "b8425dd59a1a78d30cd47598e0258b8f9674d76b2311a4f092e6558717faf887"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Russia expands military sites near Finland as tensions with Europe mount",
-      "title_ko": "러시아, 유럽 긴장 고조 속 핀란드 접경지 군사 시설 확장",
-      "url": "https://www.reuters.com/business/aerospace-defense/russia-expands-military-sites-near-finland-tensions-with-europe-mount-2026-12-04/",
-      "ts": 1796371733
-    },
     {
       "source": "MarketFeed",
       "title_en": "FRANCE'S CAC 40 UP 0.03%; SPAIN'S IBEX DOWN 0.17%",
@@ -15004,6 +14997,13 @@
       "title_ko": "Dr. Reddy’s, 데노수맙 바이오시밀러 SYBDENSI™ 및 FIDONCY™에 대해 미국 FDA 승인 획득",
       "url": "https://www.streetinsider.com/Business+Wire/Dr.+Reddy%E2%80%99s+Receives+U.S.+FDA+Approval+for+denosumab+Biosimilars+SYBDENSI%E2%84%A2+and+FIDONCY%E2%84%A2/27440916.html",
       "ts": 1796455226
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
+      "title_ko": "AI+국방 의료·온톨로지·클러스터·데이터센터 구축 방안 모색",
+      "url": "https://zdnet.co.kr/view/?no=20261205161808",
+      "ts": 1796455254
     }
   ]
 }
