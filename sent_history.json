@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796466476,
+  "updated_at": 1796466624,
   "id_hashes": [
-    "dd65b3e5a4397060ef6df1572028dc12a82870fe0235d2b0b749401fccf35535",
-    "3f9bc3734c6efd8719deee0eadeb7ab9498234ee217956f074341a938171921f",
-    "cf02ebbd77247b23ea1b059f0cc1db31b46faa94789a6aee00af693dc38f485f",
-    "b4c71970b5fd07409fcee3ee73555576e36d6a756c46805805414d56ab0a8577",
-    "06ed5373372077e4e52be531d3f4fc2aea097ffac6f536f383c7bd59050bef31",
-    "35679a4ac61c2b5389d70a8d695a192e77fb2a680698835bfde2255dce949101",
     "ccd861516da4f00ec58abd84ea7d49973624545056ccef221e55fa8dc0bb9b17",
     "5d779df5f50ce1f94c8d55576bdbd0c1608dddfa396f890f4774470f53a9fbf1",
     "5f201f07e564a9d7d7705dae8fa2ec3037cbe9404df03e083ea0d513174df6d0",
@@ -4000,14 +3994,15 @@
     "e0901caedc99133a253117b4a5e9d3b8f86ead5f0e326c9fa13e203bc878ed2d",
     "9429a4a5037c69a48ecfb2c05b2e935c9388efd273eedb81d2c0af0708a42b62",
     "f8b3916c94f5ae392bf14df55821f2ccdb3f3a780b2f2a59393fd2af326d167b",
-    "2004b7ae0890b2718846b5946790a6835c200c92f28514d500bb4774c06ba456"
+    "2004b7ae0890b2718846b5946790a6835c200c92f28514d500bb4774c06ba456",
+    "cdfb9875ba4bacfc366e0b077884536b9a26ff766f17d7a9980bda6c5b2af5a1",
+    "d0d1d841fb4ec8d91c446148ad7d34c1e067623f4924ff8e01fcb7f7e642605f",
+    "5372659168aeb7e75eb20078ce93825ef2641cd0de73ee3a7912df84cc926b7f",
+    "f5185402256d0e72d0ec6eddce8158e54cc26775b1341395d5ea6e6eb06a0820",
+    "f18a7206591bbe92e00763d967ee714d9d9320fc0ea9ac72e5e335123c12deb6",
+    "4fdca2d48f8c6339a24077a177739adb3fa5ff86b611c64fe8184a0eed99f53f"
   ],
   "title_hashes": [
-    "1ae8107680924265c6e740b7aacc49e8a972b1e65400f74f2fd144ef7e7cd24d",
-    "3692ad57390ec918c56d4f7504eb2f2fae2923daf27214d1da69fc41afa064d9",
-    "6eb73cdb26c98b2ffa0170fede300d422b84b9f1daf7fe7244ab05f13768c4c7",
-    "6d4c22d2f46733422ac70be0e58b4590f9e0cbdbbf89cdcdcc27d24eabe3fdce",
-    "22cba031beae1c044bd1f263e3d02173cca916ca51028debbb93c53e9495d739",
     "819473b07e05e1aff284e7aeff8313f30fbe51c264532bb445c7bf68687abb2b",
     "eaac2ee9230cea2194f481b96a546950f2d2e392980acf02ee985088a38560f1",
     "2906e67abd751decc8cc0baeb5f04987304f8ff02fb59030dac0a5721aa8dba8",
@@ -8002,16 +7997,14 @@
     "90c42599c2bd253e776ab0cfe5571e87264a1d4f87e60a26526538228b317e2a",
     "379f969c1379e7ae019a75f33bbf91d4791a006da6b2732344bf0ac25d7221b1",
     "1cb02663f80e85374ccb440d5a37986c0105c2cb90fa3568a83b5d275fbd5dce",
-    "c43342be1bda45a04455dda303c727cc777b43d797b41f15bb95fe0e45e7cfcf"
+    "c43342be1bda45a04455dda303c727cc777b43d797b41f15bb95fe0e45e7cfcf",
+    "0052c499b594041996b56319f2c620f1948b35dc9c5e7e8d9c7148b7d8de705c",
+    "7753e897da7813ed5fb7bc161620406985ed167520821ab3f52522786fd8f202",
+    "d13e204ccef725534b580e928cff90f569704b1aa942397ba62f3578d7bb2ad9",
+    "fa844ca510210d6ec2902c8ee4d642ed084a18f0ecdd7658c4115908cc0a0282",
+    "2af19c09edeaf0e0435b2bb6927a4441816122ed4eb90aa62c170e41f578184b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "메타, 40만원대 휴대용 AI 기기 ‘뮤즈 참’ 출시",
-      "title_ko": "메타, 40만원대 휴대용 AI 기기 ‘뮤즈 참’ 출시",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/04/6O5ZATUV25BKZOYARPWAKDNYTE/",
-      "ts": 1796375465
-    },
     {
       "source": "MarketFeed",
       "title_en": "NVIDIA DOWN 4.2%, BROADCOM DOWN 3.8%, ADVANCED MICRO DEVICES DOWN 5.6%, MICRON TECHNOLOGY DOWN 4.5%",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국 해군 당국: 유조선이 UAE DIBBA 지역 동쪽에 정박 중 알 수 없는 발사체에 맞았습니다",
       "url": "https://t.me/marketfeed/1091141",
       "ts": 1796466326
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Qatar Still Hopeful on Iran-US Mediation Efforts, PM Says",
+      "title_ko": "카타르 총리 \"이란-미국 중재 노력 여전히 희망적\"",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/qatar-still-hopeful-on-iran-us-mediation-efforts-pm-says",
+      "ts": 1796466561
     }
   ]
 }
