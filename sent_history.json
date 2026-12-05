@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796479278,
+  "updated_at": 1796479428,
   "id_hashes": [
-    "4cef33dde12416cbfcfaee7e89ec0082cd111d17061b3ca44f5214ead094930e",
-    "558d31aa3a81fbf8c1c4f6c6fd32b26892e3084d26b29bb576f0393516abef31",
-    "df350cda2d99dc11f01db4993fa9801226b36d02c7f51330bb920188cd228fa0",
-    "7a4598ef4493eddf79e92d68b6e84add9b1970bb09789c2917d44c4e0214ad8d",
-    "f97711320fbde7a1556d650268290e83e2af21fd7af59203394ecc086df8a87a",
-    "e1d44cd13b93cc9583d10664ef440380fffb5d4e2cd2141251c1ed7cdb656928",
-    "5d874af1b761dca22875b77a41d9be566d12bd108c5387e0422d3c29cb047c6d",
-    "c7b0db51bb78224d8d43001ca095bd6e5c720bde877686931cb30360771fb271",
-    "d690ed2f85852922db741b783178425b7e244fbf91c87004b83b3b68b40422a6",
-    "e574954694e9459cecc71225b208041d1a9c41f68093b2c47ed6b0cb00db78b2",
-    "50615f636b9e324289eeb13f7c4a9345814db58c045894b9dad0f70e2fb0f72f",
-    "3f4dd2eb3dcbe044a8cf81553b12f733a789d4a29b3bada37ff093d9efddc0ef",
-    "39b16bb34fea5648a142f2157ee61fa005ea5f9468bc63a4ac5d271beb720a0a",
-    "fc72d149125302996f6799c3d7c819eb08fdaf535ea18851987d92ec399c9563",
-    "c37858954d02b4b5b94c1a74319b5c2e13d5a79f586abb17adb2ef4e1428e458",
-    "2b3d387ecdaccc7b4fcb902489e94997e88dd042afb6004bf824e1d9bb70fff8",
-    "084d24e1ca28e947784c784d926965d2cfc9750dcd4acf7f08562e679524d568",
-    "9d08e722777f84d967ff854f61fead7f15b90bd95dd0ec53a3c1d75705cfc468",
-    "f0c6f7a1b9a2d978d1af6ae8d76f90e820e66bfd54db1de7109687252c272fe8",
-    "6c54e6d186bcfc759572a1225633b8dabc68b12bdf04e67992b88ed011b7112f",
-    "9d9b77b90ff2c0600e81b801b0fd870981e0ac152eabcbe201554c4895e39c63",
     "0edbc4e33d8bb6e73db53758cdc881a5b8bffd6ec429d0dd96e9de2cbb6b4ea1",
     "bc5839297369c794941555156c309291627971d2c94c6f70b57a7c1edc072df5",
     "963c1f9bd45cbc48af45c28fcf255f70f8b980485debee9e9fbd201a44b8e293",
@@ -4000,17 +3979,30 @@
     "de636b8876c2c067cce8ca98e8f9ece617d80974dccbbf992f161a31e0490c9e",
     "3a255865ffcd21f77d89cd44fcf4e9027d9c1c119df253db1f0308fe736c1a7e",
     "d47bb6db9bce68b1fa5a046d3ef75913987c60f0d7c4d740d415c39821ef043b",
-    "cb5b3f2b40a5e00d213c83d31307e98ae05c1efc5e743f96b006e2a16294adf4"
+    "cb5b3f2b40a5e00d213c83d31307e98ae05c1efc5e743f96b006e2a16294adf4",
+    "affce19c095c01817051167f7765247670dff42beeaed93988406e709ae6bc49",
+    "e04227365d589dafc664f0fc69dd1724d62929275d2929072ee732cff6014175",
+    "792f1f8ee18c8b06db27b426f7742953f14467aab19a792837b4ae571f9f1bd2",
+    "05406770516777c6c9dd3e7cceffc493f4c6562a443a218df1414714f8f8e636",
+    "239a27c41df906d59cc641363907e57a45a82b333e209b887d749c512b476d66",
+    "57d27d0e6564848a0eda66c9d1f40006e42a98a464358ae95cfe86f9a2d61ecf",
+    "46b17cad186fa254a8d54feedf52cbd18fc08bfd21ce0fe95a24dbdb36b5a803",
+    "0e47c97ab72458e49dd905d291a868542b88666ade8f1da4c68e0b4bf013b36f",
+    "e1d4fe15da50359d9b2176539b77d25f86768b18a55abc39c92aac1c01352903",
+    "603d259ac81db8cd737e38e96291c1d0e7f41cb128c0099892a5a09e9fe86d5f",
+    "7617dad7a646fdf3c2f6ece270f690f32e2c4dc256bfee9077088929dee44d0e",
+    "6a8bedea693ba3a33789eb277a1c6c1ebe458cf22ddb125cf077a21be16359c7",
+    "bab10353e0d81f0974ef71ddd37417561ec194ac33d11e1e01030f6f5693c618",
+    "54ed8944d15a06857e0705860a7a23e0d64d511901fd35f375b486c632f8a73c",
+    "d76611b1d3439759bbb92bbaadc381081d71ef3bd79734dc10e9f2a2bf2d7c41",
+    "5e053abe2526faca5cdb6e7412b7c9d03a091b97e1d45d194ba9050a91ccf7f9",
+    "c60746448430f1182c6ee4ba0d0088ce043df8e091133acf0783b484d12bccf6",
+    "fc1600f1b9e1bb04d84df65a3a52e69291bda996c2572dea5d6885ae2e43df62",
+    "c063b336924cd77f21d56eaf700e83093772ed53c6f730d9400130541f80cee0",
+    "edc32ba6ac994dece51f2fd3c1d750a6e5faa803ac8c5e4de7ae5b538a65bcff",
+    "77814c7cc235f5721e1785ba933ec60238ab9869b4099ede59215533478ee1fb"
   ],
   "title_hashes": [
-    "963e972497fd9c1f337f229fa9569ae15e6ba439812573aedeba46092770fbe8",
-    "eef258773aa6531880108fc1b1a5763e58122973b3fe5352e16588d0ebe7587b",
-    "104aec5bc68cfd6eea8589112d2b6939e29159ed5d41fac0d449968446256c9a",
-    "609590c7034157892cb809c0939587ddf9be2b8ee6b76592104d3ceb777c73c3",
-    "fc8288cc0aa9afda0c3b1622f8b565131aacfe73bc5e77bc50c6666431d05d5d",
-    "da95f70a5d736e86a028dd6dc80599be340770e2762a8cd27f2eddf3ab6bda07",
-    "f17f676f4cbe00b4594b025c50d30511ee1a9049079eb6dd4ccd5b5f718e236b",
-    "97773bc51f0667f399426cdc26ab75f495cf09452c6b5662d8d2b26539dce2a0",
     "c48053d65fe33ae12a9dec55dd8c71cfd4cde746829b1005b5a1221f74fe1c3f",
     "8723c4f8027412868d13a9724672d24db59a85c057ab77d115bd23a9cb2a1bdf",
     "68cf8a8b2b734a81e5b548898027b7678ff7760332899e6c45080369b81ce545",
@@ -8002,37 +7994,17 @@
     "59759a306c88543495b4b1909986bdaeb5b56e41988a0719a7c1fc98a3da0fda",
     "7a43ff3b9c3fe03247c62b690296d2942824391f239fb31ca79c24dd4acd53c5",
     "6515e64231a06d7f61abf29f44f0884a122f385865e83c2902960843224222fd",
-    "c31bc19e621d0e5049f9e679d032bba652bb06c70c20ee8455c8547165dc0c60"
+    "c31bc19e621d0e5049f9e679d032bba652bb06c70c20ee8455c8547165dc0c60",
+    "c008b71e1760f4c051e4d22d68ded03671b1f52220a747a75b2084294ba5863e",
+    "b7bf4342e1fb9b3e0408b3ea290023bf73d77cdb02e344391f40cbcb0a90b496",
+    "72bce4f8f44caa63f1f078193d764928d4dc7357bd89c8ced3e03bacda3759b7",
+    "cde727174fd86363ca162e345ad131e14d50c412225f31f659f16a0dbb8958f9",
+    "aaea34c4e87c25af6277469f666129b49eb2a45e0d538672b6a7310dee2ed55a",
+    "b3adbc0eada7a56212d32b43299118c9207112fcbf517c80fb8fa0118e534b18",
+    "290ef2065460213d774404cfc40bf4e33d24d6231542f69ca1059270dc24d2c6",
+    "d7229dc01384e74bfc37b735a53ac6b433bd30052e3d74de52e458077babf5f1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MLQ.ai",
-      "title_en": "StepFun and Infinigence halt Hong Kong IPOs after Shanghai probe, sources say",
-      "title_ko": "스텝펀·인피니전스, 상하이 당국 조사 여파로 홍콩 IPO 중단",
-      "url": "https://mlq.ai/news/stepfun-and-infinigence-halt-hong-kong-ipos-after-shanghai-probe-sources-say/",
-      "ts": 1796384377
-    },
-    {
-      "source": "Barron's",
-      "title_en": "SentinelOne Stock Pops on Renewed Cybersecurity Fears and Solid Earnings",
-      "title_ko": "센티넬원, 사이버 보안 우려 재점화 및 견조한 실적에 급등",
-      "url": "https://www.barrons.com/articles/sentinelone-earnings-stock-price-37d26768",
-      "ts": 1796384506
-    },
-    {
-      "source": "Wccftech",
-      "title_en": "Tesla CEO Elon Musk Revealed That A “Hardware Bug” Inside A Third-Party Chip’s IP Reduced The AI3’s Effective Memory Bandwidth To One-Eighth Of The AI4",
-      "title_ko": "일론 머스크 \"테슬라 AI3, 서드파티 칩 IP 결함으로 AI4 대비 메모리 대역폭 1/8 수준\"",
-      "url": "https://wccftech.com/tesla-ai3-hardware-bug-third-party-ip-memory-bandwidth/",
-      "ts": 1796384657
-    },
-    {
-      "source": "Wccftech",
-      "title_en": "NVIDIA GeForce RTX 20 & 30 GPUs Get A New Lease On Life With INT8 DLSS Mod, Delivering Up To 15% More FPS & Smoother Ray Tracing",
-      "title_ko": "엔비디아 지포스 RTX 20·30 시리즈, INT8 DLSS 모드 적용 시 프레임 최대 15% 향상 및 레이 트레이싱 성능 개선",
-      "url": "https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/",
-      "ts": 1796384664
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding — relaunched magazine steps in with offer to turn 35-year archive into a museum following controversial sale attempt",
@@ -15004,6 +14976,34 @@
       "title_ko": "트럼프, 반도체를 국가 안보 핵심으로 지목",
       "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-puts-chips-at-center-of-national-security-video",
       "ts": 1796479215
+    },
+    {
+      "source": "전자신문",
+      "title_en": "현대차·기아가 '2026 R&D 협력사 테크 데이'에서 우수 협력사 기술을 선정하고 시상했다.(왼쪽부터) 이태희 동희산업 총괄사장 , 차석주 경창산업 부회장, 송승철 대동도어 사장, 만프레드 하러 현대차·기아 R&D본부장 사장, 정서진 화신 사장, 정서진 클라리오스 델코 부",
+      "title_ko": "현대차·기아가 '2026 R&D 협력사 테크 데이'에서 우수 협력사 기술을 선정하고 시상했다.(왼쪽부터) 이태희 동희산업 총괄사장 , 차석주 경창산업 부회장, 송승철 대동도어 사장, 만프레드 하러 현대차·기아 R&D본부장 사장, 정서진 화신 사장, 정서진 클라리오스 델코 부",
+      "url": "https://news.google.com/rss/articles/CBMilhBBVV95cUxQdkFvclplTXczTzFiWWR6bW1nV3pRZkFGZXVIcHE1YklHVE01c1ZoMUZXUEpnUnBLa2lsRWNCM01MR3p1ODQyakltSVk2TXY3U0Q2UDF5NnR2blVUNnhSaGhpeEx2Q0M0ZFBCR3VaVzgxWlkxUEN1c3p2c2tzQ2xkM3g2TEItdHBXbzZsem9ETGhHY3M0dmVTVlFtUkJZOVBCSzFzWk9GenRrUHRoVjZoNXZsLXRMZGduOGdZSDNaa0dCZXE3UmpsRHZEUlpxOVpHVEZnSi1LSEFpczczX3N3SEg2cHIzNDhHSnpuLVByYjhpSkcwMjJiNFBTdFpucWtxS0FEYjRWLXVnLU1QalM4Q1ZaMkQtWmF5TzlmZkIxTV9oQWFLZjRrSGFldW9PQTBnNkxVOFZ5SFpKZkVYRzlocElXU01YZTY3dGNnaEVFWURVVkM5aTIwejVMallWNHNZVVN0cEFsdG1ZakZXY05vWnQ5VlBWY2ZLaHljMzdHaWhmYU0wT1E4UFUtam00cEpTSmdhYUxGRTZlcE52VS0wVTlVdnpoZE9xZGhzSFR3Y3V5Qm9HZHBqdi1vdnpmd0JLWG1Rb25pc19tbm44WUdZeGZOS1RVcXdkWVNGTGx1TkpRMFRmMG1wYzlGQjlLcjJMOGF4SEZuZDQydnVxY2RzZlBfNnhERVM3UXJnMXhWdThlcEc4clpqdlNDZzh4TXBTMGNLQXpCLUI1dnYyM21PT0N2Q1lZdWpsTXJSd2x5Ujl1QTlwZUlVNjJUM3hmMTRCUWYzWXdtVW8za3ZHTTNXUEl3dG5RZ1dvSnV6Tk9oNFBRZEp2TXJjRXZJOTFvN3RYejd2LXFFSmY0ME5zSmxlV1hzYWtEeHNPdHMtQThxX2t2TWZjODNaQWVVZERBa291M3JfZzRWSVN5Q3g1UkRZNXVHdGpMMmIxUGpkWi1XZDhqNndWQnpVTDl5cUhFdDFWMlpmY3JVc2hxQzN3TFE1TFVLWnVzUmYzdW10aEx4NHBDR0xsQ19nSVdvVDJ4c195TTIxenVacmRJbjU3T01hTjFlZzVKaFlRci1MeFRabjF6V3RaNlRWRGdCQnA3SzVjTkVRazdRM0d4N0hoajdzVVd1NndQWktOSnlocHRIZGtvcWdsREpNOHFsdk5MTlVlaTl3VXJoSEdISldtT2VMZEpLTzNHcHBJaGc3aFVCM1BpYS11VkptUnBxRXR5ZUtvR2kzQ05GM2NQSDkya2tvQWdRa2wyekt1NVlkMk5aMUdwcUhPdjJQbzQ2cUdMMS1saWlER2VtMk1QRm51Um11WWZIdGpTeXZtRU9iSFNPN0hHNkgzWThmdzZLTFBYUWdmbHRpa1JIUl9hbXRzWWdPR3hrS250SWdoUHFyMVZDdExMbXFvdUtoZ2xSLXdhNGRSZk91UXJST0dDajd2SXFkUW9QNGhOS2JVMWN5cHNaVDdHUWNxaWtEd2RvRGhocjR4b3FycmttS1J0VlZ0ekd5LUxlcUdTVWdRTHNlRlpjVFFfYzJ2VHRQRndJVFotVTVYTXU1emJtZ2FvUFJIVWZYU2dOY0FPWDhKN2k2am1ZdnMtbHcwUFFJR0xZMWJmaVJULVZpcGZjdGs0X1JJZzNGNS05NGVxODBBVHZfRlI4UkFMRUFzdnhqdkZNaHpDU1gxaGVVbUxlNG1za1NBMkZFUHlSWFB5N3c0Qjd2RTE3M29UdWRYRTN1VHI2M0FKRVBXbTRxR3BNRm9DdG14bDQ3bXU1dWtZb3ZaNkJpc1hGbjRPTUYtdjV2eU5iWWZpakNNUXdzY2JqekZOTVByTzBKREFqYzBiVlduQU1GU0VrZ09vYkFxUFhpdFBFNmpnREg1dG5QMEZZX3NrX09vN0dDcW5EVHl0cTd1dng5dDBxbGlqX0hyVERlZkZac3JtcVl0MkpuMld2QS1GMS1vN0lGNldiWGNaV0xxdlc4cUJyNmFkZVlrWW4xS1BNc2NIUDAybXI4Qk10WTYwWEU5ZVVDVGRDSjg1QlZyVksyaUhyTnlaek5lOGNXeDJ5V0xyUl9PX04xYkVRdzQyZzY5Z0c5N2RydjVyRzh6eFZZRDhZVkk5Tm1RY2F4bGVqZFlXUXpyenFETmdLb3Z5eHZaS1IxS1lVUjFqcHRXQmloMUdOTUNFeHk0N2hYeDlfQmNWNWExenhCcExKNm9ZVE52SnY2YVFHRDludlJ6S010OWZZWWl0a0N4akxkVE9hTHRsQzc2d1o1WVB3T2xuamNZa2dYcHJEN19ZWmpMNkRlTVhfS3Z3aklPSUVrYWxaR0FEa1BDUERQbkxxQ3hHOVp6MjhVMnhxTlRBQVVaYjBQOTBlUE0teEQ5aE1HSXJXNXFtWFM3V3p5NXVEaU9TVDEzdTVpOU9uVTYyWnNvOGd5UDExcFhvc19ral9vMEVKSnp4SUxVTHdFS3RPMmZNV0Z2X1ZTQ0JLcDNhT3BhSmw4OTlPWnd6QnZFME0wMHlXTzNDaWVDMjdzdV9YZngxNk9PQl92UkM3WVhiZUhfNkE2WHRFenl2YzU1U1NqZUhaWjk5TVQ4bDlHWGpOSjVQUkVHUFdKMVg5UzNCSldEblFLTmdYeEFEYlJFVkV2SlF4eEw1Q2VmU0JCRG11NkMtUTgxWVoxNUdfVUUyQUdQVllmWVpORl9GTms1LTNHeGk3alBBc0c3clhBMXUwR3JqNGZwV0VuNmJyTXNlUURoVjlvNm5QUHVucjVrTGc?oc=5",
+      "ts": 1796479298
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Doha: Iran's Aragchi says Tehran seeks end to Lebanon conflict in interim accord with US",
+      "title_ko": "이란 아락치 외무장관 \"미국과 임시 합의 통해 레바논 분쟁 종식 모색\"",
+      "url": "https://www.financialjuice.com/News/9881530/Doha-Irans-Aragchi-says-Tehran-seeks-end-to-Lebanon-conflict-in-interim-accord-with-US.aspx?xy=rss",
+      "ts": 1796479362
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ARAGHCHI: WE ARE IN CONTACT WITH SAUDI OFFICIALS AND THE HOUTHI GROUP, AND WE ARE TRYING TO ACHIEVE PEACE BETWEEN THE TWO SIDES.",
+      "title_ko": "아락치 이란 외무장관 \"사우디-후티 반군 간 평화 중재 노력 중\"",
+      "url": "https://t.me/marketfeed/1091232",
+      "ts": 1796479366
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+      "title_ko": "트럼프, 에너지 프로젝트 가속화 법안 서명…기업 및 소비자 영향 주목",
+      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+      "ts": 1796479427
     }
   ]
 }
