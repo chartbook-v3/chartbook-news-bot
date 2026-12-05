@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796505671,
+  "updated_at": 1796505831,
   "id_hashes": [
-    "4ab73879cc0b78e914fddcf0f3a686378164201926d2c03f0fa647e465b108c3",
-    "1cdfaa390243ecd5e36e038a276d9ca3489211a1471066c8682e3230bd1624de",
-    "077c6f26c0335d63ad83e76545025ef58d74fd1a0d27b8f9fb1c39231cb2da77",
-    "2d9927a6d7f8656cc0f3592e3e86f4615978880f2e48bc92261f502068835460",
     "f0fdb616bd9d2d9fad3222ca2bca12b47ec43538200d488a2c9bbfacd74da213",
     "f0768b55ec5f37d92d3b8534d29ac6aec0fb5ad0240cafa879412964053dde6a",
     "fff7b2c71231d5180a873c05c58ae2d2f03462464659e057d1333e5bafcdb6df",
@@ -4000,12 +3996,13 @@
     "068fd000a85dd86d25b477298168881cb40720ce37b8efa8fe8bac1863f9fc06",
     "47ba5ebf6d8654cf62e8ac96ffa573d9ef389d863288291089b0e83abab73e08",
     "4ce4fb283e067cd6bac1c037191d6b396f82906745c0b0b1088f253d68950de4",
-    "24bde0433a641d39127c35a5c02854ff5fa4555cd474eab187823f4c6563bf48"
+    "24bde0433a641d39127c35a5c02854ff5fa4555cd474eab187823f4c6563bf48",
+    "9f9aa9498986ead23d43838ee9f4374b4563d0fb65b37116d0adda656e0502ae",
+    "ea2099bca4465880259a68cbebc4ea44f23ce899bf98e6e361742426183d21c9",
+    "95a517aa3fef1519427782243f821d49f7a0faf8b7ccea86afc7a7be22393be5",
+    "41505385b08600f1d0bafca4f4883fd41d3b59894b184975076f893331c12f22"
   ],
   "title_hashes": [
-    "1ddc991c3e12b78f79efebf99fb0f1cccb4fb1d1dce7f951d2242414449d92e9",
-    "45304d8b6be571bcf713bc247e2245d7b256f94f6f7d60de9e2a5541ec8c7e88",
-    "c075008a0382463577fe13e3bffc301cc4a05339c11342bdef6b00d5dbef8dc1",
     "35c52f503f42ea4ec344893c725088df9624bb5ceba5c33d17c7ca9075755551",
     "8352b8c339a88bd573780f3b081ee61fdb80307c9a3b6e3d60c848695ec65bfc",
     "b930838d6c5d097f0d580e9a046a8f9fc720af0cb6b02c47e3f657572d7bc123",
@@ -8002,23 +7999,12 @@
     "25e4ffa2c0338123a36e3ac00edd8310f513cefea2425960e0d8f788a391e774",
     "888b9c928b3d6f241df44409043e7054d1af9593f0c8a526d6cae8d4d566956c",
     "9b62457cd05eb5a70128027b68b32f954665b4cd3ae635a21e169d89c8750bc3",
-    "966ff474e5f178e43ba72f17f13c6cf4c0d4c74e74d458dbe3574d2250abf7fd"
+    "966ff474e5f178e43ba72f17f13c6cf4c0d4c74e74d458dbe3574d2250abf7fd",
+    "682462f24fb22685f0b047ab3b93aefe288ad53e8c770b16a0981f32f6c3272f",
+    "0fe7324da6357c4fac825f36015748e516d3fdbd4f5bffd65ae3cb622a2c8120",
+    "1330885f458c045414109739844d63f93d0c2dda0500fdd0bb9b798036990a91"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Why CoreWeave and Oracle Are Most Exposed From OpenAI Worries",
-      "title_ko": "오픈AI발 우려에 코어위브·오라클 가장 취약한 이유",
-      "url": "https://www.barrons.com/articles/coreweave-stock-price-oracle-openai-416630b3",
-      "ts": 1796394927
-    },
-    {
-      "source": "TechCrunch",
-      "title_en": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
-      "title_ko": "아마존, 굿리즈 엔지니어링 팀 전원 해고설 부인…일부 인원만 감원",
-      "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
-      "ts": 1796394929
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "医疗业ETF涨1.66%，在美股盘初领跑行业ETF，生物科技指数ETF涨1.33%，银行业ETF反弹0.5%，能源业ETF跌0.3%，科技行业ETF跌2.58%，全球科技股指数ETF跌2.78%，半导体ETF跌5.02%...",
@@ -15004,6 +14990,20 @@
       "title_ko": "영국 정부, 양자컴퓨터 11개사에 2400억 원 투입해 상용화 테스트베드 구축",
       "url": "https://www.g-enews.com/article/Economy/2026/12/2026120605564633622bd56fbc3c_1",
       "ts": 1796505670
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "나토, 러시아 칼리닌그라드 봉쇄 땐 65km 수발키서 충돌… 한국 K2 전차 동부 전선 배치",
+      "title_ko": "나토, 러시아 칼리닌그라드 봉쇄 땐 65km 수발키서 충돌… 한국 K2 전차 동부 전선 배치",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612060609231019fbbec65dfb_1",
+      "ts": 1796505705
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "백악관, 젠슨 황 의회 출석 앞두고 증언 지침 전달… “외교·안보 영향 고려해야”",
+      "title_ko": "백악관, 젠슨 황 의회 출석 앞두고 증언 지침 전달… “외교·안보 영향 고려해야”",
+      "url": "https://biz.chosun.com/international/international_general/2026/12/06/MPWF54FJJVEL5PZDDPQHJBFQY4/",
+      "ts": 1796505830
     }
   ]
 }
