@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796502369,
+  "updated_at": 1796502532,
   "id_hashes": [
-    "530b74682bfd86e07d2bb645ed347ffd4f1a090d0b901f5c053c876f39805124",
-    "00ff5493bf9b9d3569c4ae3e5ffcc09dd0c3f826119ffdf0ce422eb854f6ffa6",
-    "2540dadf7979d5920875c587f778b24322d8b8fd2c0e092b86dcbfb5d35cd59a",
     "f8cdae6b5a01fde47320744255daf474bd46b7a6917f5c2b0b23c15935e65cc7",
     "b260b73e6692ae5a0d72ffd3cd1a78d1a59adfb7465b0f046ae72995a376c0f2",
     "dd5ecbaa69533f441d7524fc5b5dc59495a855b9fb89d1deb8672a27e0b0d5dc",
@@ -4000,12 +3997,12 @@
     "b190151ed1c267d25c04bee2365bf8937f3d108c7818602880a51cd519180507",
     "1a0900a2776bfde7b84cc22a19906212d9d8b1afce194a172b12e6ed341979a7",
     "ab3341e471bb4fd4944cfe351b9598543eecdc58375bd1abe7902707de4d1d03",
-    "a4bf1f560eaac750892225ea16ef10e0ee8f3cd606a67dff57a168090510d844"
+    "a4bf1f560eaac750892225ea16ef10e0ee8f3cd606a67dff57a168090510d844",
+    "990402e3914675c501c905929564bf76c8948fc9b42d3b0e6912d38887b6319a",
+    "c3cabd6700cc7f6d553507d3ccec3b3f6f189ba93caa6f9d2a100bbf1af86acb",
+    "adfda2892d9d0fc33117fb8468f90f2e32fd40cfa4d60ff874a7c563b5e8103b"
   ],
   "title_hashes": [
-    "0ceb8a9d08cc1f459b18dac537b8cb4bb3edeb00c85f0c0b82cf56564ed664c4",
-    "9715d4d4e934a384f80d6e8d762180da1a3f1963a24749043a694200da1f0f36",
-    "8447cba5068e1fd01a290d14dab810a9bf870e626e0438e81fa115154081012b",
     "67fcd190fd0366496044102e8eb1e2f25f3facc46daac9386ebe7974f7d6c063",
     "5d1f75116ad88dd7332c28cefbda7774e82125cea03ffc482b7cd71da61fadd7",
     "4620db4ac42210d08e32f18429ecad9eb676ec21c6074c51df692d9b315a8cc4",
@@ -8002,16 +7999,12 @@
     "a4955a0d0b4e9d7356b62c0f68d44c922c6e6ec4a2338dd268640cadfcf6dc9f",
     "f3875d5377572a3e0aa9ecd3bf58d0d1c4652ca42134c392eac006ee464c0e20",
     "129eefff6b39f4862d546073001eb1bcf8ff35c8acd471c1e7533945be2647d7",
-    "924c778e4ad867a8ffe556f9ef63a89e0ba8dcd59587e7a74fc9f304db88ab53"
+    "924c778e4ad867a8ffe556f9ef63a89e0ba8dcd59587e7a74fc9f304db88ab53",
+    "238320bbc3e9da3edd3a3c70a93087299c3f511baf527aaa6d134936f59d1087",
+    "b748debd9a8947b133dc1256c7190097614c001c72dc6842e0260ec598764f82",
+    "2ef35067a2bef33bf217e1a6887d74b8d27f94f6dd8247ff48551caeca5b66b0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "This Payroll Report Has Lots of Noise, Rosenberg Says",
-      "title_ko": "이 급여 보고서에는 많은 잡음이 있다고 Rosenberg는 말합니다",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/this-payroll-report-has-lots-of-noise-rosenberg-says-video",
-      "ts": 1796393795
-    },
     {
       "source": "StreetInsider",
       "title_en": "Vancouver AI Security Firm Weighs In on the NSA’s Dec. 2 Post-Quantum Advisory",
@@ -15004,6 +14997,13 @@
       "title_ko": "[가상자산 시황] 비트코인 43318.00(-9.74%)·이더리움 1319.20(-12.19%) 등 주요 코인 일제 급락",
       "url": "https://t.me/marketfeed/1091307",
       "ts": 1796502056
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title_ko": "오픈AI·앤스로픽 \"새로 발견된 암호화 취약점, 즉각적인 위협 아니야\"",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "ts": 1796502531
     }
   ]
 }
