@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796479738,
+  "updated_at": 1796479892,
   "id_hashes": [
-    "63b7ed10afb295e0ac5529ffaffbc4d15c6b6a1680607f004bd24d7f006523f3",
-    "7fec0e4601cb6854a8d6a4ae6560243673f92c8d87aac858c1e7d3bf8b51413b",
-    "1d72b7d9e57db3e597ff4775946912ef5e5eaa20a572de6e68cedefe40484a83",
-    "dd8ee0d4e7bf9efee1d344bfac1be513f11d2d87ca5b1950fd02dfd75509c362",
-    "c3ae93a325ac9bfaf6ddb820428ea9904a9f51a86477e3dac0e6e12e9f70f915",
     "f82bb5e543814c4d61e645a7d4e5204c8b086217c71bfa6d8810491430a47ca4",
     "c3a3b799b608d57eff59a889df8db988a4f393895ecac4387605ba78b5e3e748",
     "ed8c4e310a7e86f4b6099c9b20657744c2533763c9e6b4b3d3aa1ccfc5ece747",
@@ -4000,13 +3995,14 @@
     "95ebf94e90a76233b16dbc20ecaba27b88c8581340c5ae35d39ada5ba7451ab2",
     "201d7108d421bdc10777bbe8cda396746166c96ccca0769ad380cb1e2b3da980",
     "da1104254b2abed2a17877b6303c923b2e5391949a87cbcd35210a005f802853",
-    "87b6b9c05e3a2d68fc76203a1a6242bc241f38f5aacaa932f7cff691c16a2909"
+    "87b6b9c05e3a2d68fc76203a1a6242bc241f38f5aacaa932f7cff691c16a2909",
+    "533168fd2c36be5091db1095dc928d27dc1eee80377909b2a150a656f09220a3",
+    "e3a64b08b43048240f4e597a9903affa127e2a011d9630a0c712740d33cab41b",
+    "c1598715c22b8d1f5a803b792959baeae94d4b89567e60a60789a573fb3aaf7b",
+    "3cd5ae03cb9c8c3f67fdda06fdc635aded88fbf2b56d7eb2ba6745c0f2701b97",
+    "7eadd250b984811029b100242742fe5b35f6f8cfeab3f24579ea23c17a6a3c9b"
   ],
   "title_hashes": [
-    "b242534f561a182a65dee378bcabac7e212e0c877aca33ef1ae53e1a227ca64b",
-    "12922f633aeb68034f6d65417f1e0ef60ea197bb97e308887eeaa4327a016df4",
-    "2162749be142a2dac4cd60a0ed8aca5a826db5bed726c809e0d31232c9c2609f",
-    "cd00ae8cf8870d99c1390463a2c403969040d790b64653ce659b746d794889f6",
     "7d731581c6fe7f4d63b8bf0751c0c6f5fb72ebfed1f2ab65f4d31e54f9216a55",
     "d3493a86b567143fdb42ecabc875b371db0fdf65b1d45fe06a79d23955d8af63",
     "edb717d959d402529f192f58654c5a37b794b2e40226837289992b2279dfbdc3",
@@ -8002,23 +7998,13 @@
     "cd18c3585308e880b2b2317dc29e5d100e39b0354466a98a3c37a25654e30e0b",
     "d5c114d318bda92aecc6d4334ac0430b941be48f53ce5af1b199e7aac1e9f8f4",
     "9e03682af121556c2337adc230324661dd755e85089b2e61a4206bf869a1ceaf",
-    "6c278cb4d9be2dc3fbb5bfb7e6fad96917641ff29db79b17bf10d665a32c848e"
+    "6c278cb4d9be2dc3fbb5bfb7e6fad96917641ff29db79b17bf10d665a32c848e",
+    "d887526dfdcc2cc5dfd74a3ecdb54ada875c56164cff39e2bb50cb2f6c466918",
+    "665c7e815c81723278c94212283b06d8880024658d48e336ec9e84cd10d06076",
+    "b59a6ea38cd73e19cafc6e8903ed23f652cc589b7b625087bde32659e53580d4",
+    "5b3ce8f6af7c6047f4ea74152402cec8d976cc4e9b7066a9b4eaf98fbb9d8edc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "OPEC Chief Warns Group’s Critics Against Seeking Its Demise",
-      "title_ko": "OPEC 사무총장, \"OPEC 종말 바라는 비판 세력에 경고\"",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/opec-chief-warns-group-s-critics-against-seeking-its-demise",
-      "ts": 1796384989
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "India’s Growth Boom Gives RBI Room to Get Tough on Inflation",
-      "title_ko": "인도 경제 성장세 가속화, 인도중앙은행(RBI) 인플레이션 대응 강화 여력 확보",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-growth-boom-gives-rbi-room-to-get-tough-on-inflation",
-      "ts": 1796385292
-    },
     {
       "source": "CNBC",
       "title_en": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
@@ -15004,6 +14990,20 @@
       "title_ko": "사토시 시대 및 10년 이상 된 비트코인 지갑들, 양자 컴퓨팅 암호화 위협 경고 속 잇따라 활성화",
       "url": "https://t.me/marketfeed/1091234",
       "ts": 1796479737
+    },
+    {
+      "source": "Forbes",
+      "title_en": "Apple Watch Series 12 (RED) Hands-On: Natural Titanium Case, Exclusive Band, And $699 Price",
+      "title_ko": "애플워치 시리즈 12 (RED) 핸즈온: 내추럴 티타늄 케이스·전용 밴드 적용, 가격 699달러",
+      "url": "https://www.forbes.com/sites/davidphelan/2026/12/05/apple-watch-series-12-red-hands-on-natural-titanium-case-exclusive-band-and-699-price/",
+      "ts": 1796479888
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "China’s ‘scientific’ satellite reportedly tried to shoot down a ground-launched missile with a projectile shot from space — attempted a ‘bullet hitting a bullet’ missile intercept from orbit, U.S. officials call it a ‘system of many targets’",
+      "title_ko": "중국 '과학' 위성, 우주서 지상 발사 미사일 요격 시도…미 당국 \"다중 표적 시스템\" 경계",
+      "url": "https://www.tomshardware.com/tech-industry/space/chinas-scientific-satellite-reportedly-tried-to-shoot-down-a-ground-launched-missile-with-a-projectile-shot-from-space-attempted-a-bullet-hitting-a-bullet-missile-intercept-from-orbit-u-s-officials-call-it-a-system-of-many-targets",
+      "ts": 1796479891
     }
   ]
 }
