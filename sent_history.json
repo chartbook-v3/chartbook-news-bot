@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796494916,
+  "updated_at": 1796495067,
   "id_hashes": [
-    "12a67fa5ed1363826f499afbf46773149e2fe1db039ff6ec0402806f7a73d7f8",
-    "94665aead7926f0f6f6c6e03a11e95cb614f3c9b66a1bb4f17bd7dbbb776cd94",
-    "3c60daddc29ca53d9bc64de4b66ac10881fb2374e3959189128936581329e511",
     "f8dd520bebe9671ed4f90df47ff3cd9c19d0dfd23541fa5191a8ba9287b9c411",
     "8370983512c81d7c94b4f32dc17b27387509d11269bd0fb4ab93c03f85d9983b",
     "69f5c9191bfe6ee8e89925278bf1d33ae047d1bd46cc5be421f7560e36189c21",
@@ -4000,11 +3997,12 @@
     "7f03b91f5898bedc2cddfbbece43ccdfc2741f87f19440d1034065a689106c64",
     "eb87d233d0efac8bbe20a2ecde25d6fa74ff5bfb826ebbfb8791ee8606c1e518",
     "4ef2f2ec55bcc0c6ca809771f131d39e93ff011a944df0e8806a23dd2c3da868",
-    "1ed34de56c4b4ac1d3f99acabe7e0443b97693bb8eb7a62b907c8298f1337333"
+    "1ed34de56c4b4ac1d3f99acabe7e0443b97693bb8eb7a62b907c8298f1337333",
+    "fe6d83526844f824cef0a8a5ffab10585a548120b6e384454f1b25464a3c4d7f",
+    "74e6b4ec03f6bb2bb8de6981d0ab1916b278d09d1025abce920e20717eac70de",
+    "582c45adc860cebcf6d0be8c23b9742d9a30c098b488fc8234598628e0702f4b"
   ],
   "title_hashes": [
-    "1f09ab4f4686a41a0498308fac1520b9b8ef0225c35cf47aec22e8198550bdfc",
-    "caeea3c176fc7f24fb4da97a769ce51512c07877cfdccfb3ecec83129c4f3c71",
     "daff9ddfd66a079d14e543e7da8a2eb67ad056bb6e8e4cbc76bb4eab51761cc4",
     "1ecf3cbe27f591d743b75bdf699ff4e1a0905925533019728e82337e754986cd",
     "3d38c632d3f9280d9dc2fed7c22fa3d7c9db2c76daf02b7c5c693a6171916a8a",
@@ -8002,16 +8000,11 @@
     "cb11a236c679de64037cebc53e498e93879aba16f37624781db45d057ba6bd65",
     "a3484cf5f26f4cb70bfe5b43f6f4314f20daccf6619132f4fc93a425a2b7a31a",
     "73709f316cf93b48005a2492e04d6ef14cb50ed5f00535476a98916a273df74a",
-    "1c2ada9b390fe807d449c7f9697174c8962f3665d31fff5c745beb8074dc080f"
+    "1c2ada9b390fe807d449c7f9697174c8962f3665d31fff5c745beb8074dc080f",
+    "057dbcb874579a8ce80f3e0933592452e81711124c47640fddf2eaa869d00eb6",
+    "25461f9619ce3fca1a1df6449df83b03fe8da1ab237cda6009092eab7a76b563"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "🇺🇸US PRE-MARKET MOVERS🇺🇸",
-      "title_ko": "🇺🇸미국 증시 프리마켓 주요 종목 동향",
-      "url": "https://t.me/marketfeed/1090667",
-      "ts": 1796391849
-    },
     {
       "source": "전자신문",
       "title_en": "최창호 한국은행 신임 부총재보",
@@ -15004,6 +14997,13 @@
       "title_ko": "소프트뱅크, 메가스피드 연계 데이터센터 기업 조용히 매각 완료",
       "url": "https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm",
       "ts": 1796494471
+    },
+    {
+      "source": "Notebookcheck",
+      "title_en": "Exclusive: Qualcomm's Firewheel AI coprocessor brings its own HBM-class memory to phones",
+      "title_ko": "퀄컴, 자체 HBM급 메모리 탑재 AI 코프로세서 '파이어휠' 개발 착수",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-s-Firewheel-AI-coprocessor-brings-its-own-HBM-class-memory-to-phones.1469164.0.html",
+      "ts": 1796495066
     }
   ]
 }
