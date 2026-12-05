@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796510754,
+  "updated_at": 1796510904,
   "id_hashes": [
-    "263c6c5657c2b315f1bb274e981157d20cfb1953adf20c26f29bb88cba405d5d",
-    "ef6e1a7b5075bae72217f244dd286ba44a014a27571c15208769f32925689bdc",
-    "da7c4827037ed627ed68689fd517a4f7165c4485b0170cc1189e8666a0c1c5a3",
-    "5fa7df7bb2371f9d86bccf41a3661573c550c9ff6e9aecb534912e9569acc01b",
     "4ab369458aa3dd08d2ef192673088faf36810d901bddbc392a71cdc6fc89cb1c",
     "f54c67cf395385408a152f43263a262810a6cd6d2680a86cccfc02110952c4d6",
     "81fc985e4ae22e8d576a6566336436a013f02f463c7cf9c725e43337c5e488ca",
@@ -4000,13 +3996,13 @@
     "48ea8a4d6c029698e4db0bb60097ee4af0e0b17315d0978d8f04a7c7f6398743",
     "133b0f9572cff2abd01e707e15e4a53399635a4faa9ad2a79e082b9895ebd793",
     "d8e84f5f53cefbe206cd3ffba5377c6fc033d7f2443a7e8408edf42a10f9a5d5",
-    "630ffdcf8143d488881e414a9477d6e8c5840f28791eb78ebe6d370753a24faa"
+    "630ffdcf8143d488881e414a9477d6e8c5840f28791eb78ebe6d370753a24faa",
+    "d0b96925d0825e2cc11434e2184b5d5ad536bb03942b4b0a6b5dd2459daabc6a",
+    "16f21f0ba2c1d6bbb6db26d97c337c8953c3d887a36dd0eb47dd8a56eac80a6b",
+    "975ca687a80f0da37b22a4302f83cf89bfb55a63619135fed9e18b0d7f90e641",
+    "d8a0f1b4e17f629bb7871f34983de805b86f9724dca46bd5a5b11ec7b47d0bb4"
   ],
   "title_hashes": [
-    "bdefc448c422ef445adcc7524f39c334fb04c0b34f1c18e575662e8668ac9de9",
-    "fd8a75df48a637b290e73de15a978843cecf15855323ee00236659223defc81a",
-    "7fbf63dc8011f99638c32bb65722d05f61e7cb0f6f04e56fa058d9978da2237e",
-    "ee4700c1b700744047f7a44f1d243424dfa2fcfd1fd03ec972474dd1338950b7",
     "eadd59037ab2a8b9f29135635c6fe3800bd84b629c61c0111450edad0f920962",
     "fc0599d9cb381a5e95b968204285d71bcf764d9b6f577bbf82c1aafb7235d45b",
     "e366a704293117f12a83fb6c2e885fb6d36806e948b6e91a7a1da49a708a546c",
@@ -8002,16 +7998,13 @@
     "ad1855852355b92b5345a31d01023c006fb98593b69940f84c4c4d8070ca10fa",
     "7569a50f8ed9f40f067db972a9ca0374c65aede05e4129f98dc9ad5d99842052",
     "b19a5911375cb98578be1e3c73bc98820cc641a64523cb9e1c19182df011c6f5",
-    "beec2f8ac37fcd73885186008f9fe583ecd8b11490eb4de49507211046733fbe"
+    "beec2f8ac37fcd73885186008f9fe583ecd8b11490eb4de49507211046733fbe",
+    "8f5db56dc9dee8b26fdd1892787a0ddc7ae28943a0c978315e8e4dbbb8afb7f1",
+    "27fc41a9e24e93283a50843370ba3ec2446bb6a0245b07848f07c8f16da1fedb",
+    "749f8bbe714a787cd66d0ed0a2dcf13aae538ff9e9f6d7ce7bd2dc83b8395304",
+    "9f96a6f978ac151e8025f9b3a96bda7933bb5b2fe1cd71710da11434648f67a6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. STOCKS EXTEND FALL, S&P 500 DOWN 1.00 PCT",
-      "title_ko": "미국 주식 하락폭 연장, S&P 500 1.00 PCT 하락",
-      "url": "https://t.me/marketfeed/1090703",
-      "ts": 1796395895
-    },
     {
       "source": "StreetInsider",
       "title_en": "Meta stock climbs as Barclays backs AI growth, deals loom",
@@ -15004,6 +14997,13 @@
       "title_ko": "앤트로픽·오픈AI \"인터넷 암호 취약점 발견\"…양자내성암호 전환 앞당긴다",
       "url": "https://m.ddaily.co.kr/page/view/2026120607311215271",
       "ts": 1796510161
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Elon Musk Puts Out Urgent Call For Online NVIDIA GB300 Clusters, Says SpaceX “Desperately” Seeks Compute For Grok Inference So Colossus 2 Can Focus Entirely On Training",
+      "title_ko": "일론 머스크, 엔비디아 GB200 클러스터 긴급 확보 나서…스페이스X, 그록 추론용 컴퓨팅 자원 확보 총력",
+      "url": "https://wccftech.com/elon-musk-urgent-call-online-nvidia-gb300-clusters-grok-inference-colossus-2/",
+      "ts": 1796510839
     }
   ]
 }
