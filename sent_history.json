@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796478194,
+  "updated_at": 1796478354,
   "id_hashes": [
-    "6d9ce71b7457e327656b45df8998b22b5bcce97db18417c7d550a9b7abbf2162",
-    "905a9f7470cae71354d431623ec0915460677aed4ecaf1fc3e5c5fe0539d589e",
-    "5691d2d395ba3cbd457d663171fafd04f16f66dc2efd75a509ea2cbe5feef88e",
-    "ad2c08ba77c760da7f023051cc3bf252b3fb1819c9b2e69ab4d2b25f11b35f0c",
     "77520486217cf3b52e1d102c1c27c37c1ef75a0bf124d14f5de2f65ddbeafb6c",
     "e6c2068aec200dfb0bea278181bd82bb890bc12c7ee4aca5aeb51ca6ea2065eb",
     "0db57c5ae18d6864487e8c0bd276f60839bab47d43315c74863278ec87af3094",
@@ -4000,13 +3996,13 @@
     "db7d6c7ba955a61064b412018035179ab595c767fb7e518c65ac6fa3a3444924",
     "a71cc76719dd96ed02b11d750e35405acd7be321e03c03ca1764c45f9f54a7de",
     "78d1ec1f3f9ddbc45664bbde2b88c1039ea116089dd01813678c3162fc9b7c3a",
-    "f5548ddfb6dd50db8ea4da04ce4efcb996e660ea9fe6bfeb06afa1fcca7adc93"
+    "f5548ddfb6dd50db8ea4da04ce4efcb996e660ea9fe6bfeb06afa1fcca7adc93",
+    "041b00d51cbdb8f267fe2a456a788b8c00e7d28874de23c3a6c112c85357ad0d",
+    "5e299a2b4b8272f2d24a78200d8c51b6a500b7fd697fb8e90c37e4f8f6d5685e",
+    "cd31cfbe5d451ddd52a1c4fa8ac3afb800db86c687f98b7157b9971f881b9f4d",
+    "2711a8e3ed86d6893cd4c364f0e4994f8360672528d9a85eb6e3587272f9ac70"
   ],
   "title_hashes": [
-    "cfd34fb97aea35af0d04d19cb1fda94aa0e8ecabc5a756db24fb17cc2385775e",
-    "739350f44004e4b226d173a3d6c6edbf0573df7f6aca4745238fea7ee3862185",
-    "a0662a7ef210d7ad1cb8c2c8407a3fb775484f7053e538800499c3dcd7845963",
-    "96767e2bd90cd76b14558c9c7c34991cf35015f2750fbdd9bd2982f817e06885",
     "422edd9bf24e556d375766df215da7582ec680a82199a887760db526126d951d",
     "69326fd0ebbf8479db79272b236a30a47af5cc3c47c9b80beb7bd5525ac72b93",
     "2f630346150c6fe0300c8db0dd624ce8ce19f4197325377e1c739c7bd19c8b3e",
@@ -8002,16 +7998,13 @@
     "f347f854eec7aee8fb69784a44fff5290bb9cc8e25b0300c1d9bdfb813944406",
     "2705ee5df4f8fb3062b06263a46b5f1d51a3ddb6c156158b5c3d0c5103aa1ecd",
     "c17f30f44f168d24fce61dbff5a7ff1f44bf5e5488949c587165d750f70200f8",
-    "f767a55409658dcc67b1f620e7c0e3a3651460d9c0177c0210114ecd8ebb1cf8"
+    "f767a55409658dcc67b1f620e7c0e3a3651460d9c0177c0210114ecd8ebb1cf8",
+    "90bdef8304e31efcd3f5441bcee598a774390e266c7a44b6ae2c7749ed57d3c2",
+    "c948012022d48b5d792c2f9242546bfaff0b9f08bd3f3cbe3adde9b40da45973",
+    "aed07f0513d0cfe0f24e1c7f7918e708d613a6c348c1af812af4da3796b5ae8c",
+    "a328ec405b414be8b0461d4ff0de171ac9cc53dc2ed72e94dec66c22871c9857"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "PORSCHE SALES CHIEF BECKER TO STEP DOWN SEPT 30, 2027",
-      "title_ko": "포르쉐 영업총괄 베커, 2027년 9월 30일부로 사임 예정",
-      "url": "https://t.me/marketfeed/1090563",
-      "ts": 1796382960
-    },
     {
       "source": "MarketFeed",
       "title_en": "EUROPEAN COMMISSION SAYS SET COUNTERVAILING DUTIES ON IMPORTS INTO THE EU OF LIGHTWEIGHT THERMAL PAPER FROM CHINA",
@@ -15004,6 +14997,13 @@
       "title_ko": "아락치 이란 외무장관 \"핵 협상의 핵심 난제는 상호 불신\"",
       "url": "https://t.me/marketfeed/1091219",
       "ts": 1796478044
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Midwest Steel Hub Gets More Pollution Under Trump",
+      "title_ko": "트럼프 당선 시 미 중서부 철강 허브 오염 가중 전망",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/midwest-steel-hub-gets-more-pollution-under-trump",
+      "ts": 1796478353
     }
   ]
 }
