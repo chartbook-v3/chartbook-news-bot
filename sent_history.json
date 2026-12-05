@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796512132,
+  "updated_at": 1796512289,
   "id_hashes": [
-    "6b4dd5c13314b3b3d128441098834e5dfa58d0f0e6a01c4e24fd4b332c9da5ee",
-    "7f975a191a34f122da6db8ab777c433e25df1ea7ad4bb03c6ade22b5f4ed032a",
-    "b7e015484d94973a77149069a3219a6aa6f83b17f6183a9444922dc3460aa618",
-    "a248b0b1b28bff48aca76ac51445ff460d46201d08565835ad6ff481f2ece0dc",
-    "5ce042c9c882a90bbff83098b8caa9e75eb94b5a7a6988342a63bb70342dfe95",
     "ce2ed8bdd1868538e2f271ff2c2a1fb5efe592cdb1034c378d6ae4c8ff74c0da",
     "93231b61ec9231ed9c376ebc291ca4a5782b37fc0cb5b8008ca7cfadf2b8befd",
     "a8f74656c5c801b1f239d21944f5735c686ae0bc5d97d582a3e76a53e48824ef",
@@ -4000,14 +3995,14 @@
     "9f1634b9a1d5dcdbfb1f058aae94187ac0afab4c18645b6649b5aed5edb43cb0",
     "af916ccdadbcf195e886e91ae178775f3320e02130f59f71067b0c4cc6c93ce7",
     "ae3e520d141d31eba61d89dad2edb192c2fcc0f8ade479f42ec7e1bf0dad3459",
-    "c6a60f39dd8fc4d32551f374df601cb22a207abf2047e1208801cc50cc0946e4"
+    "c6a60f39dd8fc4d32551f374df601cb22a207abf2047e1208801cc50cc0946e4",
+    "2544ed7737f299090e41b61148119e53ab6e75015aa986b2308872082a3891e2",
+    "843fc4b388b2af566fbe679d20d7ba4d1684b917aea4741248ec27a98f5ede63",
+    "776d86ff65eee3120486147bd8c2f7e2e96dbf48c1061400b85b4390c5c49d4d",
+    "e4dd338c3b271bdc0026d2b84df6ed212e049a3db6058b7df809ba3aace1bcce",
+    "3242e2a22c5d539cc30752886c9ff68baec904fb2e2ea0cf541afc456a9b3fed"
   ],
   "title_hashes": [
-    "fa205a560edee2ff5f1831d1bbf7325331a000d7f638e24d4ed81ccca38083a6",
-    "bca96195037ee8ac9075a2a90f6072851b89672202c7cc4141ec0d8452b02e11",
-    "0a31bb39eee574cf2603ec679b4cf743509fad078b3f995a2af4123488144412",
-    "20de7e235bb2239f8940c83b1ebaa63993c89f1199cfca0af2cf3338103df05d",
-    "204b88b0c50530757121235ba1111fc6e43b2d9c4b7ee39bfae0f1184fe3e909",
     "02bd01adda456fe8f384d1fda10b2e2ed7e6f46c460833a56e97130d438c3536",
     "924e896c98cab4b28675e05d9c41293efcca8fec19bc3ce69d599d219f326c3e",
     "bc5c1858da8c4cfa6895488eb82b41b78ea4b220df5f32a7e9d82350954f13a5",
@@ -8002,16 +7997,14 @@
     "82215a22a935313ab416ec465c956c585bfe488261a910631a29a8d5f4ed1e84",
     "afa2471a1a31b290677e24cf3a179230523610acbd094285d3d6da4aebb79b18",
     "bb5ba2fa09a6e6e04c6ae5db5979ffbc59624d156ba55680981de13d4674caa3",
-    "e021c90f3165562a7ebab4c0863ce12731e80f83b0f69a29c633bb1f7a6e3447"
+    "e021c90f3165562a7ebab4c0863ce12731e80f83b0f69a29c633bb1f7a6e3447",
+    "c078ad9543128ea29848b8af22c15f5523ccf257e7bb711389c25d0848b6648b",
+    "d668b2d3c9f594ff795ff9db43360bd4c533b69b9a9514014ae9524a6a6c6560",
+    "d291ae1a1779fa7e0bb1d93ddd50134fc72336196bc8a89d3c028e4e45fa9d2e",
+    "a1e25d5c9341adb4da3cf3d440c81809914e2a0ff9649c7ca4143714fe427484",
+    "b473565a8b7688e47b87728b10258910be9d82456725188a4cceec8016d6fda1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nasdaq Falls Over 300 Points; US Economy Loses 6,000 Jobs In November",
-      "title_ko": "나스닥은 300포인트 이상 하락했습니다. 미국 경제는 11월에 6,000개의 일자리를 잃었습니다",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/63870739/nasdaq-falls-over-300-points-us-economy-loses-6000-jobs-in-november",
-      "ts": 1796396297
-    },
     {
       "source": "Benzinga",
       "title_en": "Why Is Micron Stock Falling Friday?",
@@ -15004,6 +14997,13 @@
       "title_ko": "화성시, 수도권 우주항공산업 거점 조성 속도…핵심부품 국산화·실증 기반 구축 논의",
       "url": "https://dailyn.net/news/article.html?no=116436",
       "ts": 1796512131
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"이천 특산품은 반도체\"…800조 투자 앞둔 전남광주가 배워야할 조건",
+      "title_ko": "\"이천 특산품은 반도체\"…800조 투자 앞둔 전남광주가 배워야할 조건",
+      "url": "https://www.news1.kr/local/gwangju-jeonnam/6373793",
+      "ts": 1796512288
     }
   ]
 }
