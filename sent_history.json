@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796484921,
+  "updated_at": 1796485068,
   "id_hashes": [
-    "05fd480302809dbdb9d0800a0f1d8aabbfa90407fb567ea254e3bbfecd010932",
-    "c12565ff2cc166fc185f69ec0fce027cc70792a53ca9078a4def46537ab42c3e",
-    "d6153f217b50abc534ae1ed166fa2c18cd3dd98d0973f5c242143a1574a0682c",
     "a2f7544abbd51203467e9a787d0c2274f50f54e8126fe763dd31e99cef890aa6",
     "ca56e480ff31e91bddbf0f1a0f0ed230baac1f806516f37fffd503c3c4540370",
     "255e11e354e212758a52dd2fb23589173c0ddd7eec841efc02b098988f13ea62",
@@ -4000,11 +3997,12 @@
     "38db005060c1ce919336cf6d66e23c364b9ec37d336babe86264ded455e01927",
     "446313956367880bde07768b33ee2d85c204b424f458fce29ffb395e5a12dac3",
     "2874569a6fee0a1c83ec9055e3b1936c54378b8eb136608eae75c0bc26a826ec",
-    "262ed642002f6c6771bf72bb395371135ab69c09a5a490ac1503edaae0f2edd1"
+    "262ed642002f6c6771bf72bb395371135ab69c09a5a490ac1503edaae0f2edd1",
+    "dad668dbb25194c92be015efb368f0bb4ea8c3c6c0518220052b49a37cf9afff",
+    "5be1006058e0f5e6e1bbfd31e42189fde58c0680d326ed4ec2ea553e3353a9c3",
+    "5b7f39ce08366bf1c4899c2246364665be6fc9c76b050c4c7ead02fdde17f25b"
   ],
   "title_hashes": [
-    "9a7d4bbda939ec399691c1029a54fec8bc97c578700c6a5c83f0d8292267c969",
-    "0ab2fe07b4b93231ed45668d374f6a5bdb77f997f3379d3a64eab7579fd4da19",
     "246430a47c587a3b99b83e23defc9c114cc97a12b689acafce64b73641249a23",
     "3c14f9ddd230887718d424a6a2d21622b4c85c9633014faaff8d185f211be403",
     "395920f4e67124014cae9c044d2bb88793d64dd5ee300dbd5db5c5cce344b1a8",
@@ -8002,16 +8000,11 @@
     "acc9e5d87ef4ed3ed4e3555cd589ff5f279a7cf8c3e8f5dee810d2c69537c79d",
     "9d11a86a294e66e202992c85fa15872d9321bba2e7115fc8242498895c459aac",
     "033cf674a63db893baf3645a34f6ffa9bb7cdf8e4083167a27e9cf1130f18011",
-    "e847626e064ffd1226c5cdc3b9afe6be54856769705ab97107cdc5c4aea4e10f"
+    "e847626e064ffd1226c5cdc3b9afe6be54856769705ab97107cdc5c4aea4e10f",
+    "e42688b50f4367740cf5b28a733354b608818e8e50722e459f2662e033681eb2",
+    "66011a424e227c7a2a99de55176bb53137ff4385096c6535a720da246f469db5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
-      "title_ko": "트럼프, 연준 워시가 미국 경제 칭찬하라고 전화했다고 주장",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video",
-      "ts": 1796388347
-    },
     {
       "source": "뉴스1",
       "title_en": "투스크 폴란드 총리, 내주 시진핑 만난다…우크라 종전 논의 전망",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 의원 \"엔비디아의 대중국 매출, ASML·TSMC의 대미 수출 통제 동참 의지 꺾어\"",
       "url": "https://www.digitimes.com/news/a20261205VL204/nvidia-tsmc-asml-ceo-sales.html",
       "ts": 1796484920
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
+      "title_ko": "머스크 \"스페이스X, 대규모 고성능 네트워크 GPU 대여료 급등 확인\"",
+      "url": "https://www.financialjuice.com/News/9881569/Musk-SpaceX-sees-GPU-rental-prices-rise-sharply-for-large-high-quality-networked-blocks.aspx?xy=rss",
+      "ts": 1796485004
     }
   ]
 }
