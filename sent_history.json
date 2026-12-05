@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796431299,
+  "updated_at": 1796431447,
   "id_hashes": [
-    "03e4cbd5dc00076a363c1a44de817bb7f331631e904cf7faae777fd967dbc49d",
-    "d79b0fc431c7cf2b08acd743a11fbef48f752bb64c73474f6d9361e1b53bdf2d",
-    "9533807d881943783bfa54e491005cb806229d3f3fa9dd49766e882e87abff92",
     "6ba8591a55e7550aea808180674d0a7b2e4b715a95a66c6e77b58ee882b672c0",
     "b2fba6f631c4922140ac1cf0be3ac291e3cfee3456fbd608cbd1611b83443c09",
     "416fe74822f80c438a038da925ef39b6c8b57fbb9cc3d9364698407c6b523e4c",
@@ -4000,12 +3997,12 @@
     "f647af156f8617044670c63fa3211c8517c6a35aa8ad63e905d80897e78a3781",
     "e1392c4ad2af4238a18b468d370d3b6ad064e25bbda2841576f1a673f24a36bf",
     "4b1775b637dc0b1cf8159cdbbb4ddc99bfea4356dc4cd9ca3fe8157d915c6254",
-    "6f70798e581322b89b45500d3580776e26d8e983a56a4180f8715ed8fec39bb0"
+    "6f70798e581322b89b45500d3580776e26d8e983a56a4180f8715ed8fec39bb0",
+    "4b253860cf215c5e9b625bf7f15e57aafcdaee6bee3ce9da4fef362578f63a6a",
+    "4d50f1999976b5ca3d38c1b7b5ff9455c4d93e1320647c68a2387236dab69297",
+    "d5e1af1bc36f24018f0786391e3a038b71efed785e209ec897fc290a47ccf560"
   ],
   "title_hashes": [
-    "11a7473effdfd87991706caf54f7f6e8959ce5431d71be2621ed3e7e0e1141ef",
-    "1820c7242423b37b71eceeea4986354573b8663a304586495783945aed596468",
-    "bd69481dad2249689f5c36dc4e86591ebee23ef2c40f5e9e0657acc997b771c2",
     "6ed52f0bfd0b087e07cca6078d5afc2c709c158a0c6285ada39d7f6f77c7eb62",
     "9247e91f103e0c8ebc447cb8645fbe75c1326e88a608f368dd691fa57597114f",
     "aa0e49bb889aea97a2b5a1faaa70e41f8fb7e4dd4cf70e20df950e5d9ddd7ecc",
@@ -8002,16 +7999,12 @@
     "966acbb233d76f21eaa929a69ba5295e48c206735ace70545c9d1f1d17c0577d",
     "06a7a425738cfc5f39f29df24c14802ac1902292e6093903a2f62d91e0fd1050",
     "d694965adb06d2613d171f029ab27462acf8f56398a876589ec71decc195c8e7",
-    "66d6e5d1a671caed363a133e7fb347f65c37667838c5c63b5514afd8c7595ed6"
+    "66d6e5d1a671caed363a133e7fb347f65c37667838c5c63b5514afd8c7595ed6",
+    "92992626e4ed5b81d3cf4edc805ad809096d44c9cb04943461e8d4c0114d7e93",
+    "4108c91e3c7d456b9ac8d6992d60843258e3e91ddca13adb33675e1718826255",
+    "ea65a25c3e078594f3f6992df3ce89d73f5db46b726aae4136c55f96d3d0377d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "바이오비쥬 김영제 부대표, 무역의 날 산업통상부장관 표창",
-      "title_ko": "바이오비쥬 김영제 부대표, 무역의 날 산업통상부장관 표창",
-      "url": "https://www.fnnews.com/news/202612041509591921",
-      "ts": 1796364793
-    },
     {
       "source": "뉴스1",
       "title_en": "'수입차보다 비싼 국산차' 소비자 외면…테슬라·BYD 약진 '지각변동'",
@@ -15004,6 +14997,13 @@
       "title_ko": "BITCOIN ETF 구매자의 41%가 물속에 잠겼습니다. 이는 출시 이후 가장 깊은 수심입니다",
       "url": "https://t.me/marketfeed/1091003",
       "ts": 1796431171
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "英伟达CEO黄仁勋闭门作证记录显示，他在作证期间共说了138次“我不记得”和122次“我不知道”。",
+      "title_ko": "엔비디아 CEO 젠슨 황의 비공개 증언 기록에 따르면 그는 증언 중에 “기억이 나지 않는다”를 138번, “모르겠다”고 122번 말했다",
+      "url": "https://wallstreetcn.com/livenews/3210925",
+      "ts": 1796431323
     }
   ]
 }
