@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796476798,
+  "updated_at": 1796476951,
   "id_hashes": [
-    "4fda2c1816a4d9e612cd167843a49fe01879290957da3585b7c6013a436d1ad2",
-    "b510164346c9632424b9feeb14a27e69c8217cef105166dca0e44747070186df",
-    "a35310c6fed9186cc5b1649f18b87608c59503d26f23e75b3f99e2c435cc1dfa",
     "3a6dadba9da0231c2c7fe90cb98264fd37475ca67c8d481ebc2af94b0e033baa",
     "24ff4be010c661dfdb04840a3a278c6d44ebbae079795ff2e482f184fb81bd84",
     "81dd4ffbc04deae775170499544a41a988d66fe89af7b439a974d7f4da3929c7",
@@ -4000,12 +3997,12 @@
     "a64541bbda37191df34f83f4d678e4a2f62ece74f35d0c01f76edddf2d5edfc9",
     "ecc4306522611335276dab4e43efddde6e7b56004e1db609c7150fbb62cfb923",
     "0a58fd884883bfe8fc060f59060177acc7cb36a4fb68ea0c94e87e8b32779e90",
-    "bb7d11c34ee9c8c218d8e7dbeda61d704a5d07e7b889ba1274461cf045cf058e"
+    "bb7d11c34ee9c8c218d8e7dbeda61d704a5d07e7b889ba1274461cf045cf058e",
+    "bc4eb8957032daf39cf58565ba9b8163439032421766b65d4fe2651a4fda76c0",
+    "2b4e3bffd8c2c362ce88de3505b15721bb31e877d183a1b3209b017640f6b0bc",
+    "c2e509382f219d1b1d98c87ba8720a2fb109dc448b21ab3007e40bd67846e187"
   ],
   "title_hashes": [
-    "e0ef4a2949de8b4889dd36150b6a75f7a3acd160819a1db51ae7615fbb00b84d",
-    "33fe8c87b477d8900894f1d9117d6487197df9dec8c8022d2499dc1d8c925c81",
-    "8662da2adf4c11760d6e2f9ab26ee90edf69a0ab371979402852636d2ea0cd7a",
     "c2ddc47e99fa552ee839dbf1d9ba301947cb1664721765a6da87280ac56a0916",
     "84f0b48b9975dee4240488a46d2fc5622e438b3cee54dab6d0359d3d057d501d",
     "43ca5680588e9a310655e58bb65a17ae32c7b79dfdfde07264f45dbf5cbc60b9",
@@ -8002,16 +7999,12 @@
     "6613c1e6afc1f17ff71ecdcaaa05e4bf406893f3c18b02e7e2935c52c4e47070",
     "f90c0033f625215bd089cfe3c4bf9fb9969662f00d51aa62bb59ed92884c5b0c",
     "aa2db131477ab086cf5054d8ed0dc14fcc618380fab07da965230810218ad47c",
-    "6f32f300bc6b8ecbda3de6a46df389e2f4c4e3452fe0bc9eecddfe52a3202f4e"
+    "6f32f300bc6b8ecbda3de6a46df389e2f4c4e3452fe0bc9eecddfe52a3202f4e",
+    "d0290c702670b8ccfe397d5a5cd4dffd514908c38ab225513f60e310f5795651",
+    "ef09e43646eed5adb9fe44aafaf058bc1748c8a622f36ad14d099147cbfb29e0",
+    "35e7f4bda2f25d2d152b41863796e9d59acca77cddc2ad1344f1fd9b37dfc25c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "'China Is Not Using Our AI Chips to Play Grand Theft Auto 6:' Kennedy Turns Up Pressure on Lutnick as Nvi",
-      "title_ko": "케네디, 러트닉 압박 강화 \"중국, 우리 AI 칩으로 GTA 6 안 해\"",
-      "url": "https://www.benzinga.com/news/politics/26/12/63863595/china-is-not-using-our-ai-chips-to-play-grand-theft-auto-6-kennedy-turns-up-pressure-on-lutnick-as-nvidia-chip-probe-deepens",
-      "ts": 1796382199
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "AM Markets Need to Know: OpenAI misses targets, U.S. sets AI rules, and more",
@@ -15004,6 +14997,13 @@
       "title_ko": "스카이댄스, 신임 공동 CEO에 '터미네이터' 아놀드 슈워제네거 선임",
       "url": "https://www.nytimes.com/2026/12/05/business/media/ynon-kreiz-skydance.html",
       "ts": 1796476588
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump’s Defense Vision Meets a Divided Congress",
+      "title_ko": "트럼프의 국방 비전, 분열된 의회와 충돌 예고",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+      "ts": 1796476950
     }
   ]
 }
