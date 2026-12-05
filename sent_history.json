@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796482493,
+  "updated_at": 1796482647,
   "id_hashes": [
-    "f7666f3f97d3c59c7420b5be7093e207ef4cdb4d4b4cca732a0b83aaa0207f8f",
-    "3a44204216b92c6268d26b05ac89c8bf9a106aabd101c338025fcae60b5215e8",
     "d295c9543f15a37195b99d35249c62c492a714f39614b34308fe7bde4c0a2e2c",
     "04a8bbae11db43b0710f95eb94c3c1ce745059a068999185f7f4d43e44645c2b",
     "18ee902cc5acdcdba568df1e5d0ce318e2615e766d87f5e6e702095b962b4014",
@@ -4000,11 +3998,11 @@
     "aa5cd41e7319fbc84a4cf276905ce00f33c4aa31adc0d7d6cd5c16dff38034ef",
     "f18d6a8f8edfe88e4569f91bfe957c8b2ffe3b57a14db4dfcbac14260b596d95",
     "65672185140f7838aea031573e50322925ce4d68555cda5aebae8ff7dcd8cc38",
-    "5bfa1973a4f530f122a350110c2a46bd6b5c9db90ebd6231aba1a632b72dcf45"
+    "5bfa1973a4f530f122a350110c2a46bd6b5c9db90ebd6231aba1a632b72dcf45",
+    "0d8d1aa65a9b72d153d734e635c6d4e4d43a14cf98faedfb73867c627bff2918",
+    "e8238d5e77f8be11ee20d5402b8b585833bb11cea7c49e23378cbd3ac3222774"
   ],
   "title_hashes": [
-    "224741fda89f4e70eb58912ab7fb169ff1078287d2eab8569f845cd9d1de0a4e",
-    "abe1938cb080880885c0b1e97cb01d2edd52e1784e872f5df855d36266434770",
     "c15d4201234dbe8be3aa0986cb2f70ced14ab7c7c7e3a4ab9bfadde8806fb37d",
     "9d07287b2021383f032152e187a79e448aeb37813f827b4b8db899d07679fbdf",
     "7541e5c775ddf18dc0e1eb705fbcbafbd2dc1f22f537a23ce6292c23355e295b",
@@ -8002,16 +8000,11 @@
     "e89ab8de4f47c82138682b32b54f095fd94cb529b121ca536a1a630b66e98bc3",
     "0b28362618777b4da5eef7952ba51f01c8a948b0c68342ee92b45bf0ff9d6780",
     "7bad812c97870ee666f3040794f70c110c7725292eca770f12b803ce5ca01208",
-    "ca3844620f0f91169a6765de65648a282e6482075e7b69d77042b5309b9c043e"
+    "ca3844620f0f91169a6765de65648a282e6482075e7b69d77042b5309b9c043e",
+    "69badbd1c93e6ea1bddef91ab357d316791c6e42e42bcc84a58efe3cfe17ba61",
+    "fbe7a1a44ee4f14f6b884dcc9f5d4609f1c8d14159ef495fbf4994542b7df85d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "How To Earn $500 A Month From Toll Brothers Stock Ahead Of Q4 Earnings",
-      "title_ko": "톨브라더스(Toll Brothers) 4분기 실적 발표 앞두고 월 500달러 배당 수익 전략 주목",
-      "url": "https://www.benzinga.com/trading-ideas/dividends/26/12/63865009/how-to-earn-500-a-month-from-toll-brothers-stock-ahead-of-q4-earnings-2",
-      "ts": 1796386850
-    },
     {
       "source": "Reuters",
       "title_en": "US money market fund inflows hit a 6-1/2-year high on expectations of Fed rate hikes",
@@ -15004,6 +14997,13 @@
       "title_ko": "블랙스톤 투자 LNG 기업, 캐나다 정부와 신용 보증 협상 착수",
       "url": "https://www.bloomberg.com/news/articles/2026-12-05/blackstone-backed-lng-firm-in-talks-with-canada-on-credit-backstop",
       "ts": 1796482335
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB on new systems — adds NVMe, USB4, Thunderbolt, Intel HD Audio, and Blu-ray UDF support",
+      "title_ko": "개발자, 45년 된 DOS 및 윈도우 3.1에 최신 드라이버 지원 추가…NVMe·USB4·썬더볼트·인텔 HD 오디오 등 호환성 확보",
+      "url": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+      "ts": 1796482646
     }
   ]
 }
