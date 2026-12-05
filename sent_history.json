@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796474063,
+  "updated_at": 1796474214,
   "id_hashes": [
-    "49295f89bda1f88f9f6e6f01b4aaddf47d5eb4339449ccea1bbaedc6c5ffd9f3",
-    "fdc5378b3ba5de52af80695d95a10955a1e63f580e31236454695a2685bd3687",
-    "e2334d55dc80b33886ee951a1b1d91d749f9cfa9d24ad56cecb5dbc1e4e8dfb4",
     "f3e118dde98ecb88dbcef6af6525778732a0c49fdb62efed88b265a75526e940",
     "dfb448ffc34283d476054d7aaf6075f848b4250c37dbfd8c5cb8e1d2d26c5441",
     "4ac903a671828908038cb65c7fe11738932520fb1be413ad3e301118d89fb980",
@@ -4000,12 +3997,12 @@
     "191d4a9adce68dba64803366940278668754e59734e54b27226b77a4316a7ab9",
     "fde63a7249f0c5122a849c6406f8fc78ba1eb22b5db6a2895782e253e5f5148c",
     "9dbdb8e6d56d6af3dca6cd2d209bb39fd66ada6506cea26bbe22bb26f66a721b",
-    "b39357e48d1caaa3b15db3fe88f12197a4ebd23fecfa30118d88261084e97785"
+    "b39357e48d1caaa3b15db3fe88f12197a4ebd23fecfa30118d88261084e97785",
+    "faac50f96da130ed09352c1196570f5ad9520732ba42ab5d4f7d7ca783227225",
+    "f7ca458a8ae29c8aa2ee6641784f7af7d61ca67fac155af6f4f2ff9443e3506d",
+    "11e3fdfc41a37e1845fab81a6664edefa4270584f05bc631c0585f9eb183ab09"
   ],
   "title_hashes": [
-    "b68938004a8862b614d1bc8754dd66a3c4ac9fa1ab5fbc60fad22814fdc5899d",
-    "598a3f976039ecac66170b68ea930d879e7bbb3c76b43666f38b675adbed5532",
-    "d08dbfe34cb424eae8da3319293dc59242985e9e78446a50c24c9b3a3656eb25",
     "6bf92cd342ca044fb84697930bba4b9bb721a369ad95cb24ed15a8eee4d7452e",
     "5037182bb1cd424ba787a95b8129b3a1178f074cc0925cf2e31e0bb13cb9726b",
     "36fd09f1f49771335bc1e4eef4184ce091817ee475daf6ca117077d767a7bc49",
@@ -8002,16 +7999,12 @@
     "a93a4ee5c7a0ad681986c5d98d2a42d74ec21e692978d5b9a0e1a5a996e79418",
     "13dfa0f094b0a1428841cd00396225b5003a16af73e9055d47c3b230d28821b3",
     "2947d65e783f8689146b2c1d52bcc7ca75fcb974204a7e39fd45c3c04ef0a9a1",
-    "f41b614ab7a2043565ea8cd0a0d9771eaa868ed6d27db28d398bc5f5bb800826"
+    "f41b614ab7a2043565ea8cd0a0d9771eaa868ed6d27db28d398bc5f5bb800826",
+    "a8fb2732f9aa84a833d0d9b0be778948028ab4076ee4f53ec78911829c4dcf93",
+    "498e16da093616953938d8d98540e042e0e105457988291561a7e8896dffe058",
+    "6f2f2b779ffd4c1fd0e7152005e004be9f72de39c02f6a5feaa6e98cacbcd164"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "默克尔呼吁欧洲为外交解决乌克兰危机努力",
-      "title_ko": "메르켈 전 독일 총리, 우크라이나 위기 외교적 해결 노력 촉구",
-      "url": "https://wallstreetcn.com/livenews/3210634",
-      "ts": 1796380041
-    },
     {
       "source": "Barron's",
       "title_en": "OECD Hikes Global Growth Outlook Despite Energy Shock",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아 AI 전략·UALink 위기·기업용 SSD 로드맵·글로벌 사이버 보안 패닉 등 주요 이슈 분석",
       "url": "https://www.tomshardware.com/tech-industry/policy/go-ad-free-with-toms-hardware-premium-and-unlock-this-weeks-bonus-stories-nvidias-next-steps-in-the-ai-race-ualink-under-threat-enterprise-ssd-roadmaps-and-the-global-cybersecurity-panic",
       "ts": 1796474062
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims",
+      "title_ko": "미국 당국, 급발진 주장 테슬라 차량 220만 대 리콜 청원 기각",
+      "url": "https://www.streetinsider.com/Reuters/US+rejects+petition+seeking+recall+of+2.2+million+Tesla+vehicles+over+acceleration+claims/27440955.html",
+      "ts": 1796474213
     }
   ]
 }
