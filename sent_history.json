@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796479428,
+  "updated_at": 1796479578,
   "id_hashes": [
-    "0edbc4e33d8bb6e73db53758cdc881a5b8bffd6ec429d0dd96e9de2cbb6b4ea1",
-    "bc5839297369c794941555156c309291627971d2c94c6f70b57a7c1edc072df5",
-    "963c1f9bd45cbc48af45c28fcf255f70f8b980485debee9e9fbd201a44b8e293",
-    "ad2650e528d33eb1c056cdf4ffc4e7968162f36391b43f200c553b79a7e76b72",
-    "b5c01f25842ec841d08792b883f19dd5f7e855b8265ae49f8e6dcc26a194ad68",
-    "4b18b966c17bc43eeeb3f6fb3c8574582dfad7457f91e5096a79e108779d0dda",
     "85f5317360d935e23853587ed71dd88553dbe0848c898504b3aedb84022e1f46",
     "6ad53c8adc9d447241690e7d2cf0d3f21659ef4fd27aeefe13722036e138cf4d",
     "51e9f468589432eab375176e48ec0fb59953103e41f48587cec9eed8b5eda339",
@@ -4000,13 +3994,15 @@
     "fc1600f1b9e1bb04d84df65a3a52e69291bda996c2572dea5d6885ae2e43df62",
     "c063b336924cd77f21d56eaf700e83093772ed53c6f730d9400130541f80cee0",
     "edc32ba6ac994dece51f2fd3c1d750a6e5faa803ac8c5e4de7ae5b538a65bcff",
-    "77814c7cc235f5721e1785ba933ec60238ab9869b4099ede59215533478ee1fb"
+    "77814c7cc235f5721e1785ba933ec60238ab9869b4099ede59215533478ee1fb",
+    "5db9cb81994789bf6bd9e90a0fffa957aa82f3c25c6124e87ae9332cc3c4ae81",
+    "f3232cbc5ebf87397d1bdec773e8ef697cf45a25ee0eb0bf235ca1589477cb72",
+    "88f03bfc2f72b21576f8a6414442efbfd4538b106143e2490a9a6c8a364fcd1d",
+    "edb5a7dfa85832a043eaab3ac58137bcd2d4566348b3c1d5cf93f99cd29b245c",
+    "edcf7d7fb99f1131250b81b216b85ec0922c7de5e896741235a7e722c3e4bda6",
+    "0f4921f51929e08c265d11771dd1d7a58f87aa8cc299ff41c015282403268580"
   ],
   "title_hashes": [
-    "c48053d65fe33ae12a9dec55dd8c71cfd4cde746829b1005b5a1221f74fe1c3f",
-    "8723c4f8027412868d13a9724672d24db59a85c057ab77d115bd23a9cb2a1bdf",
-    "68cf8a8b2b734a81e5b548898027b7678ff7760332899e6c45080369b81ce545",
-    "94eb6253cd5daaa9d74f61083fc5e5a37a215763d1625dfae652db873a948c65",
     "26858b96f75c4c3cd393b64c2bfae635340a6fcab9db338476e3fa635ea8cc5a",
     "6a6247a4392adca14286b3929bc16412b4183c65797054a2878859cb8985eae4",
     "b879cb74631681bd501483c1a8d9e3688ae02394995e00422933515da3f86f87",
@@ -8002,16 +7998,13 @@
     "aaea34c4e87c25af6277469f666129b49eb2a45e0d538672b6a7310dee2ed55a",
     "b3adbc0eada7a56212d32b43299118c9207112fcbf517c80fb8fa0118e534b18",
     "290ef2065460213d774404cfc40bf4e33d24d6231542f69ca1059270dc24d2c6",
-    "d7229dc01384e74bfc37b735a53ac6b433bd30052e3d74de52e458077babf5f1"
+    "d7229dc01384e74bfc37b735a53ac6b433bd30052e3d74de52e458077babf5f1",
+    "4274ae6a83f6d9b71ef7dfaecd2f68a9f0a3cc62a20e997bdcaf8af257d80304",
+    "bfbb7a2dac9d3b03efbdeff37d0cfc10333dcb5aa8da583d37da2e9247562c8b",
+    "d23621c8a9f486558a2b5aeb30ebc348db4e015ab4aaf5856f24600452b5d6b0",
+    "a5481691e9cd0c8fa7d2d79c498af5776bef9aefc064a83166db2391a4095c46"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "GameStop’s $100 million Game Informer Vault auction hits a wall as eBay reportedly halts bidding — relaunched magazine steps in with offer to turn 35-year archive into a museum following controversial sale attempt",
-      "title_ko": "게임스탑, 1억 달러 규모 '게임 인포머' 아카이브 경매 중단…이베이 입찰 차단 속 신규 매체 박물관화 제안",
-      "url": "https://www.tomshardware.com/video-games/gamestops-usd100-million-game-informer-vault-auction-hits-a-wall-as-ebay-reportedly-halts-bidding-relaunched-magazine-steps-in-with-offer-to-turn-35-year-archive-into-a-museum-following-controversial-sale-attempt",
-      "ts": 1796384689
-    },
     {
       "source": "Bloomberg",
       "title_en": "Amundi CIO Says Good News on Inflation to Support Bonds",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 에너지 프로젝트 가속화 법안 서명…기업 및 소비자 영향 주목",
       "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
       "ts": 1796479427
+    },
+    {
+      "source": "전자신문",
+      "title_en": "시그마가 고성능 GPU·NPU 연산자원을 공유하는 클라우드 플랫폼 'AICON(아이콘)'을 오는 12월 정식 출시한다. 사진=시그마",
+      "title_ko": "시그마가 고성능 GPU·NPU 연산자원을 공유하는 클라우드 플랫폼 'AICON(아이콘)'을 오는 12월 정식 출시한다. 사진=시그마",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTnRqc2xtZy9mSVBhcm5remdsaC9ZUWJrZUJiSU52RmdNMFh0QkJMdExJQVNmYTY3MDhGTzkxQ0RNQXFOOU8rcWgrOWY4WGh6Lzl6cmpyckZwdFAwS3ZBdDkrbmVmczdBUktvTXN5ZUsrY3lmdlpLT0FEc1hmRGU5dkJnU0hPUXplUE1YYVlDZ0hRNHJuRzNpUDdwcjUzT3VSc2FjaTByK1A0M0g2RGdLbis3cmVlTEoxVktDNExaOE1DUnl3SkdlTVd0bXdGUVpQUG00ckxZOHNpaThhdTIzcWxmV0l0K1Vob2hpdXBrSjJ4VWdPbU0wbzl2N21ubzRCRVhwbEFkbUdiamtkYVpLSzlYRGhLZU8vSlI3V2xPM1U1SmZ6d2NIbHU3NGdPaklydTBJcWVqTFFEZWdBOXBCVExFQWRqYmQxZlV2eXhzSC8wd3hCeEZNakZoa2M4TlhkUWNQay9DWHNGWFpSYmZCVlI5UHRmNjE4RGxocHFyY0RZcUVjWkxGdkZHVlJBVFdET2J0VUlaUkpwOExPNHdOMWM5LzZaK0FZeVZFSDFkQWNpcWowNVFtNlljWlRJazJzU1drbmVCR0lhUldHUER0c2JuYU83ZmNRY1JGZ0w0RFNmNk02eEc3UExRT2dZUkpYaVpV",
+      "ts": 1796479577
     }
   ]
 }
