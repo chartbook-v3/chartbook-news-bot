@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796487019,
+  "updated_at": 1796487174,
   "id_hashes": [
-    "0ce96d3774019db17a6d398bd70d677f0ea01deb0ca4e51845949943fcdc0fa5",
-    "e2023b0ace687607969ff2e2d4cc42666618bb78127ca92c30603112733bac4b",
     "5f14756dd7de19f0e83966c08c123a4d75f2bb36e355a810debdd361fd56afb4",
     "c1c7d5cffc76d692ab40ec57a619bb0a2b985958477a053c7001a37237e5e82c",
     "82ce7da1952b5a2f8cac3bf21a6a7d7320dfd561360271be016af10d706bf609",
@@ -4000,10 +3998,11 @@
     "4b083478d3754ccc047350c9671571c872b076ba04a2a53a11303fadfd770b58",
     "a943f04468058bf48c8b25640c4bf68a1ac45a24e800e38536e4b73245ed20a1",
     "db0eb806783cdd23e9dac4073bffa5f902dcfd381324ecff815e158f581db193",
-    "49b5c1c82e0192fa908fc33f4229aec661b23068a050a808e9aeadb727363242"
+    "49b5c1c82e0192fa908fc33f4229aec661b23068a050a808e9aeadb727363242",
+    "e608ce63f06a94c59daf06187cce834955fecd56bb5809072e1be1573b688155",
+    "0b8989eadca170b3f6a816867fefeebc52926f13296cc9d82df89af51c49798e"
   ],
   "title_hashes": [
-    "6866edf5f0e108b74e5ff388e6b726cea3077e3700b2b4742ae78e6fc790e8c3",
     "3f14f1adbe02887f8e56d19373357afa66d63979fc1ba34308ed54f0731c199d",
     "6f9c1bf1d0ac4c0b645ab67754bbebc0369501d316e2c60a0d0b2a3a65142519",
     "885e2613d11740b21a88964cc3499adcbd99be06115f823151531386d6dc3631",
@@ -8002,16 +8001,10 @@
     "d1eb11e50ad1bbfd811f282d78123303433ae19b45265e75f0541cd51f4afe6b",
     "021994c2feaf0f0bcafe79bd872eae28746fcaed4889115cc3ec5ba8e22361de",
     "72b2ce0a6b2b4ba296098d42c3269dfab3689eb30e657b9dacec5360b8a21c72",
-    "b493b2073c85d84079331c28e6a0006f2bd83045dbbc1965c6380974288287b2"
+    "b493b2073c85d84079331c28e6a0006f2bd83045dbbc1965c6380974288287b2",
+    "8fc0ff2e39410103e0a70f96d64ad1c0dd40178440a2280f37caee3e45c8d541"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Jiayin Gr Q3 2026 Earnings Call Transcript",
-      "title_ko": "자이인 그룹(Jiayin Group), 2026년 3분기 실적 발표 컨퍼런스 콜 개최",
-      "url": "https://www.benzinga.com/content/63865479/jiayin-gr-q3-2026-earnings-call-transcript",
-      "ts": 1796389165
-    },
     {
       "source": "Wccftech",
       "title_en": "Alienware 34-inch 240 Hz QD-OLED Curved Monitor Drops To A 365-Day Low Price On Amazon, Now At Just $559 With A $30% Discount",
@@ -15004,6 +14997,13 @@
       "title_ko": "11월 헬스케어 섹터, S&P 500 대비 선방…IDEXX·리제네론 상승 주도",
       "url": "https://seekingalpha.com/news/4678561-healthcare-sector-holds-up-better-than-sp-500-in-november-idexx-regeneron-lead-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796486900
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Intel Lists A Hyper-Threading Bug Hitting 12th, 13th, 14th Gen And Core Ultra 200U CPUs As “No Fix”, But BIOS Mitigation Remains Possible",
+      "title_ko": "인텔, 12·13·14세대 및 코어 울트라 200U CPU 하이퍼스레딩 버그 \"수정 불가\" 판정… BIOS 완화 조치는 가능",
+      "url": "https://wccftech.com/intel-discovers-hyper-threading-bug-that-affected-multiple-cpu-generations/",
+      "ts": 1796487173
     }
   ]
 }
