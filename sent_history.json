@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796442074,
+  "updated_at": 1796442221,
   "id_hashes": [
-    "bc9f38789b1115aa2dc6bd6d3b7d9d214e7d87b0b1cbd3ffbff0fbd3ed9e32c2",
-    "42f1b91c11531a8d6e7539602575b2eba0d52a104ef84ae1e7a2c51a40d3e76b",
-    "d206ce430337952d6d3977b26da3444de2be3a3058dd3d4df2001da99cb15e25",
-    "593b2a255023714c19f22938d7f0804189a315f110acf0699140ed8667266c80",
     "95c3abcd20bda1879d887ce8dcc6920afadc702d1722f51b042ea49fc06984c6",
     "7733f7cbaf6f0a742dba2f00e671667db53f8df72e89848e06370c32af82fb62",
     "75a20573220a579427a57b7379a050d4b2876c9055c27b4de08aca0484b4d3be",
@@ -4000,12 +3996,13 @@
     "ec25b62e59b2546c5b11b946fc7123711511fa2af0ad8f54e2991e1c2ce1662d",
     "753bf186ebcf1caf96cfc0daf98eb55146366878b0db675813e471817dd7d558",
     "da6489475c25218d6029b1c2e508a2985376926142110864a6a39128ca71b868",
-    "23cc65d32b4b6ad65f211cffb150a5e5ca35908491f7e3f5f9943f8104b830ee"
+    "23cc65d32b4b6ad65f211cffb150a5e5ca35908491f7e3f5f9943f8104b830ee",
+    "610f041fed0b340f3ebc35dda9600f9a6816eec3292730d856840783dadf2418",
+    "1a079595e4b9d886c84e5b0b95663ac6d447f6e9bf6484e1c5521ab892034d8b",
+    "8a4900035fa53aac047ee15257e08f932d10c47b0976451fa6f6728c41873ef6",
+    "b7f2ed39552b0603fdd0adb4d15fb5640b51c53a086c45e4e2b7a484d5046e5a"
   ],
   "title_hashes": [
-    "743613e0e2bda0d2579171c4809cf2c1f8113a52d4da84b17b6219e33685b0a9",
-    "3a63cc60cb6b557c02339645dfd660d54fbcdf7c582b108e44daedba0feeb150",
-    "f8dd36d1284a48201c61602c004e22971836c8b4f94fcdfb1101173bffb5a777",
     "d12a9f6ea6779123f943f333ccfb8b739894f2de4b807d49f562e6a9c80d2c93",
     "1ddb2dc24af15ee5b837451e66d4c5325be9e67362a61a07f72b560439e03da4",
     "415579ce53fdf285fb306c72f684dd264242ecd415d4003e84302e62c610db74",
@@ -8002,16 +7999,12 @@
     "40cfc60a1abd21651ca1f77c113b8252e066dc42af222e0f4f3d7ac12be0556b",
     "491dddda57ec49726adcc6792f7970257e09472c1c43a73730d93cde846a6531",
     "6d9301d16e65ecc4367837bd58e52b229ea393a57bf84606ddfd7320594488af",
-    "0b32ad89e41e7b44c8599e234cb4337f064abd565d383376189c6cf850def239"
+    "0b32ad89e41e7b44c8599e234cb4337f064abd565d383376189c6cf850def239",
+    "9a8495317761ece961b767456749ccf6ca94da2cc4c9efd0a1d79b1aead95ef7",
+    "04aef4f7ebdd6ce7c2e5a10c82e177027b18bfc8134379891db55396607e9147",
+    "2f45fbb933af2ac0666c6bb0750d91bea414fe36ca6028b2825a7809dffc7413"
   ],
   "recent_sent_articles": [
-    {
-      "source": "포천좋은신문",
-      "title_en": "레이더부터 위성통신 장비까지, 포천에서 정비 가능",
-      "title_ko": "레이더부터 위성통신 장비까지, 포천에서 정비 가능",
-      "url": "https://www.pcgoodnews.co.kr/news/article.html?no=35686",
-      "ts": 1796368615
-    },
     {
       "source": "연합뉴스",
       "title_en": "광주 택시조합, 자율주행 실증사업에 안전요원 채용 연계",
@@ -15004,6 +14997,13 @@
       "title_ko": "이주희 의원, 민간기업 지원 중심 ‘우주항공산업 진흥법’ 발의",
       "url": "https://zdnet.co.kr/view/?no=20261205123435",
       "ts": 1796441773
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "国泰海通上调摩尔线程2027年业绩指引至123亿元",
+      "title_ko": "Cathay Haitong은 Moore Thread의 2027년 실적 가이던스를 123억 위안으로 상향 조정",
+      "url": "https://wallstreetcn.com/livenews/3210961",
+      "ts": 1796442160
     }
   ]
 }
