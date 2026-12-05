@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796500236,
+  "updated_at": 1796500385,
   "id_hashes": [
-    "7e41309ebd0a3d03479a00024d362a9df2b9a80ef8f225c9ef21827f7a554e6b",
-    "be774ca611736c56d8ca5af47498b94e9ec296bfe55c27280cfa5a31708c262b",
     "c6f9d7fbb66b76e35ff846c6b6a7a8acd6308c612b10afd8951b8426e54a21b5",
     "a3f8fe84c42b56fffdb4b9b1892c7acfc8f2fbccaa402d489049513d523f7d0c",
     "5e2699c63aab92f29c8279cf512e84f39db06cc3d4648757104a7a48791fc3b4",
@@ -4000,11 +3998,11 @@
     "51ee9a8297afb3c20b867198f2714b5b1e4f22d46502c8efc06deab079e81298",
     "c0540c3350da959c422b3422c4098b4be552806e1bda33745cbb01fc10d58e6a",
     "956d32a3388e611f25c433353616c8a05bd773cb6311aa0b8a3b4aec022fa550",
-    "d089645c336735ad334a283b9799750fab38cfd934bb9e9b765c58780538f418"
+    "d089645c336735ad334a283b9799750fab38cfd934bb9e9b765c58780538f418",
+    "6ad28336ae55c8ed5923af01d673537e158c700b24d3d3a14b83366971525f85",
+    "f0a10174563bf67f6177fcd037233ae7abe219e648f96c2d6cbcaedef2a2c13b"
   ],
   "title_hashes": [
-    "a42b008d22a7d464bb590681d5020ae272762ac9399bbcef21ccd25a0c241966",
-    "e8791c082470c9948572a7a1bd9520a9f2ea4a739bc9abbdbb08cddbb20d5d66",
     "dd49206ad2b3fe4ef4906a2303a17033ad0be5fcb13d18e5ed0de03cadc29c77",
     "2455692ab3f68537762eec08a137b30423b86912482471c4a16eed61f9821de6",
     "f3fc42b9667504fe6a5f5d2b74e5a375f718fee3b8d2825cdd18a0bebfdcbafb",
@@ -8002,16 +8000,11 @@
     "313881b2f518e07297c36073dd383f5d55ca2989a65d92b4b846039fe3855f51",
     "ca3c1831733b5ac24e3bd142abbc3b6d766fef52df7a8c5e547eb2073953e31a",
     "5a75b95e14523662a8536965ce42121d6dcfcf507639d32e2e29a95467f810f7",
-    "e81ffbb9bd711a9f66e57788c98cd6f625b0da519c330bc7dda15c2fcab1ea30"
+    "e81ffbb9bd711a9f66e57788c98cd6f625b0da519c330bc7dda15c2fcab1ea30",
+    "72a80e80fa7e7f93fa158b02b3c466e9cfc78a13e60fa8e51718691d00dcb95f",
+    "6195034e5f037948d7f4d5c0747eeea8573e77836ae0db79d401a27dcae9b30c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Bogota Savings Bank and GSL Savings Bank Announce Receipt of Regulatory Approvals and Targeted Closing Date of Pending Merger",
-      "title_ko": "보고타 저축은행·GSL 저축은행, 합병 규제 당국 승인 획득 및 최종 합병일 확정",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Bogota+Savings+Bank+and+GSL+Savings+Bank+Announce+Receipt+of+Regulatory+Approvals+and+Targeted+Closing+Date+of+Pending+Merger/27437872.html",
-      "ts": 1796393683
-    },
     {
       "source": "StreetInsider",
       "title_en": "Alvotech stock jumps after FDA approves JYELEI as interchangeable biosimilar",
@@ -15004,6 +14997,13 @@
       "title_ko": "스페이스X, 통신 단절 스타링크 위성 1000기 궤도 폐기 착수",
       "url": "https://www.g-enews.com/article/World/2026/12/20261206044030392720990b2dc5_1",
       "ts": 1796500085
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "title_ko": "사이버보안주 급등, 엔비디아 하락, 세일즈포스 실적 부진",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "ts": 1796500260
     }
   ]
 }
