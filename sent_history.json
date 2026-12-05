@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796480348,
+  "updated_at": 1796480503,
   "id_hashes": [
-    "c1a030d1bff143276475f2fb4b875be9a50adb3eb02d82059121f2a2583eeef7",
-    "bcfc9fd3d7a27a8070b3bf8b4ce876516ceeea1b3bc3c28adaee53a60f873634",
-    "c7c953efb052a94f87dbb6666364390cc65f7c2c65865a5c953b64728e094c81",
-    "99c37b579b65c070c4bd523a77083dabb260b4902b1116bfd4609be9bfb571ce",
-    "16299b57a88e99947a3ae776567fc58b578b6e52c654c885d1aa126f340ef976",
     "4c3caa3ba26a7fbb538437e177af4c16388590670181d5320fcefa056d65d27d",
     "a436024094e784d478eec9c2254ef99880d99bce58af79e475c70cedbba15a6f",
     "136e0a88a00f5fd680f480c0b1ca5365a349f1f21144e0d6fd6ddbbcd13b661a",
@@ -4000,13 +3995,14 @@
     "986d71c130518edf1f303f085cb21602130d685ce7dc51e5cd7f6da087a1591b",
     "db10206acbd85be4c9d7b1db437cd2dac1e49630efdb2909f2b1888ce3dc26e8",
     "23d815ca02ef6103d6fb3f02539988c29d9136a4510ca01b4520ecffe8e6c170",
-    "cf8828151b741c56fe9c07cc523cbcf142b517e5f2ea69814c4997f59c783912"
+    "cf8828151b741c56fe9c07cc523cbcf142b517e5f2ea69814c4997f59c783912",
+    "2fc616dc93bac06d6cebb4b61cc7a4c00c2f8393ebe614ae24cbebfda5f82869",
+    "15216d8f1b76e6c45c8715bf2d731d526e66c46b49a2daff225e404a5f1d6c40",
+    "14bb1cbcd3ee9887a032f17fe70072d868905f48cffeb5d5ee43683a95f96a79",
+    "46bf564508fe461447cb2cb2821ed87b266b6eff12b17bd3b8845215b7a5fc5b",
+    "445ba57e9d2a5dc50a9a90b949f394bc50014fcb116db1702258611b60e211b3"
   ],
   "title_hashes": [
-    "2ae31fce085b118d1b41ad77217b4e932297d2422282b0308fe4f3f3fec9fb2e",
-    "0ee8b71a44840231ea1ad86f12e83b1f866804a1072c73b6a9a53cc163bdab90",
-    "64f03a04360ddfbfe0093069466dc89c22a77ce048a739033dd7eb2838bec050",
-    "7b2af1eacf0cfbcef2f3f355c6fbf2369983d6c0afb932553560caf1f298aa0b",
     "db2c3d206a3d26255ec43e1887dbe85df04cd2fa4b1730d7bee7d2935712f5ff",
     "49a9ffa274bcc4a76bcbbb278042d8855bc11d78f8276fc7e809cac9fdefeb08",
     "78b716ada7efdc9cef6019edab8c3a8e9873cf080a7e0a749333f471b25ad447",
@@ -8002,16 +7998,13 @@
     "49afcddbf5c3db01a43fb3370a0bfa1f3e76eb5abf703b732b34b9d999d78289",
     "eb393d318810c7f059cd1a19a66632cda56ccbf6dd15b2f6fb7c9753a8ec8be4",
     "24bff661928aac9f9de91b4842b743b43cdb6050f1f4474a3f5cf5c4c0cccdd5",
-    "3d23349369826d4ebd47175a91dd90cf16064a979636d01bbe5cf762ca0cb982"
+    "3d23349369826d4ebd47175a91dd90cf16064a979636d01bbe5cf762ca0cb982",
+    "082fb747d70578f74c90add084b15030dcf984c638798476edb6a2fe10f44cb6",
+    "fe0a23be5265d310d49e24931569ee2c3bf38d7fc41db37432b4d644db388e62",
+    "98852957ca70840400d50c42456d43727b248964458f705f3c52260d9c0f44ea",
+    "1c6bd40ebe5dd0b168cddd0a638cca1a17c97b69bc02bfc86eb6dfb54fa446d3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BITCOIN:NATIVE - SECOND-LARGEST BITCOIN TREASURY MAY SELL UP TO 15% OF HOLDINGS",
-      "title_ko": "비트코인: 세계 2위 보유 기업, 보유량 최대 15% 매각 가능성 시사",
-      "url": "https://t.me/marketfeed/1090570",
-      "ts": 1796385301
-    },
     {
       "source": "MarketFeed",
       "title_en": "GERMAN ENERGY BILLS SET FOR BIGGEST INCREASE SINCE 2022",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플, 클라리스 파일메이커에 AI 에이전트 도입… 기업용 AI 활용 본격화 전망",
       "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/",
       "ts": 1796480223
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia’s AI Lead Faces Growing Political Risks",
+      "title_ko": "엔비디아 AI 시장 지배력, 지정학적 리스크 고조",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/nvidia-s-ai-lead-faces-growing-political-risks-video",
+      "ts": 1796480502
     }
   ]
 }
