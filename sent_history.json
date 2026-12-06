@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796580087,
+  "updated_at": 1796580248,
   "id_hashes": [
-    "2b381886caee675f15e290514f2bdcc7eeed00cf5bf945476dc7b831abe47cf7",
-    "360d42028200dfee73d8937c36e95e4f9f1847c4692bab96a0fa2ffb38ef3e97",
-    "89b043e0a90622a83b2dff17fb68e261af908a4642bde2ad8090a4a5428baeed",
-    "1a658c88c6d839ad1e4cc992caef92b7f5bc05e0353a55350a5dd726723a1bd1",
-    "7e4cfb5ac36d1dd757116255022262d71689dafab56b70d7436505c401bb6b30",
     "09dc838516cbc040c886845ae88fa60d0616a934bbfdd822bd454e01f38970b3",
     "3c3983990aaaafb0e0b7477dbf26d0d24c367bb27c7f780fd13b02002d57a1c5",
     "305da7e4e63cc20e0b52b1ff1c40990b924bf36df77978ff622dbd0fb6f77cd0",
@@ -4000,14 +3995,14 @@
     "213e6c4e86db6ddd732eb6dea0da17d4d444b2f60f4cadffc04820400aa6917a",
     "2f8420bb6e3ee4f162a9df3c00bd14fbf8025df26323dc1784eb64a77671ac20",
     "a35e984d02556576651a5f3a8e06d23f9aed480ad639b0edb1a1d8554148fba2",
-    "458a5c010491d596c6621bddf30d6ec9b67b0c86776c815a479c39d2f7629140"
+    "458a5c010491d596c6621bddf30d6ec9b67b0c86776c815a479c39d2f7629140",
+    "26b9d99acf87af8bf2dcb577181604fa469f4bbdecda547af5cce7c27dd788d9",
+    "a3ddbbeea0d00a0ed42a48e4f793e75e606d8baac4cc697de1af9e17138389fc",
+    "a8b1384bce083c38015912d4757ffe5a9f85c70728bc28123905f468100cca75",
+    "86cbaa1077a3dfb13d6bc7a29cdc8c0539714f886359dd0ec4b84ab6c37356dc",
+    "1d74bcb1a3b97052e9b4ed621841690f91eb8b44a4381af2c4e723dba059c58e"
   ],
   "title_hashes": [
-    "74041f51e83cde2b56ad52ffdb9967544cf0fb4a48bf7d2a71de5e1ee7bdb807",
-    "0539b75e455cf4057fc86ce349c862cacb74894a0ed8c64a0b02a23b6563a57c",
-    "6111529c4b5e684dba3ee3b6a7e85e5d27b5af0dfa9fc06c804c9c9ae617f8d5",
-    "13d74609ca7ec26d8daeb1f234e448649173bfa11e7f08362f5a71e7c50cdd76",
-    "28f9dfbac9e02e34e8b44d9a7e2de3afcc8bf75499241b5a86472b49b86d6c2e",
     "7f6ea390d7010021b492af8003be6b4c23f357c871a9c8ba2c3223a8abbf3f30",
     "4d24cf396fe05bad86ef063e4e15632db69a3f29a8662ff5d1f4238d80d244d7",
     "4ec5b071c93bc9d5ecb5820517264b213079e2733adb703cb7c3f2b6b8b8200b",
@@ -8002,30 +7997,14 @@
     "bcf00a0eb18d96c53fca1b396167a95bd7ca1a2675f30bd90b16ee484f1b0577",
     "3db1b33fe6f5604d63e3d373855ff227faf5256180a0b5841d5c8c7e179284d7",
     "ce15b93d53d1b90f03bc0227762d74a90f30ab88aaab20984e4b795f2fc4394f",
-    "8c09ff50d0a56e511c7cbfcd8f5c65e9410514578ff7588e86fb4a380544875c"
+    "8c09ff50d0a56e511c7cbfcd8f5c65e9410514578ff7588e86fb4a380544875c",
+    "e5250d3ab55f385c860be4d7a819479924fc3b6d9db7da5c000c544f34e2968a",
+    "9191755c65df8d02b53334ae62560098f3476c496bdf5d8c147c7f1c784db412",
+    "69fd28462678f2798be52b066b0f0cfe0098dff41612336909c4b93f088ee304",
+    "bea2d89f40df4be8ff6bc427ab5b251c75b96a4843adedb630520ca1ad04bbf5",
+    "18da35df12643df46278bbe54ca09ea20ae6bddd3fc571cfb7d9dac8516eaeb0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "STOCKS SLIDE AS TECHNOLOGY CONCERNS AND WEAK US PAYROLLS DATA WEIGH ON SENTIMENT – US MARKET WRAP",
-      "title_ko": "기술 문제와 약한 미국 급여 데이터가 감정에 영향을 미치면서 주식 하락 - 미국 시장 랩",
-      "url": "https://t.me/marketfeed/1090934",
-      "ts": 1796419906
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "据知情人士透露，英伟达CEO黄仁勋在美国众议院接受问询的完整文字记录尚未公布。（彭博）",
-      "title_ko": "이 문제에 정통한 소식통에 따르면 엔비디아 CEO 젠슨 황이 미국 하원에서 심문한 내용의 전문은 아직 공개되지 않았다. (블룸버그)",
-      "url": "https://wallstreetcn.com/livenews/3210893",
-      "ts": 1796419908
-    },
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Intel’s Nova Lake processors will not require new CPU cooler",
-      "title_ko": "Intel의 Nova Lake 프로세서에는 새로운 CPU 쿨러가 필요하지 않습니다",
-      "url": "https://www.tomshardware.com/pc-components/cooling/intels-nova-lake-processors-will-not-require-new-cpu-cooler-chips-require-new-motherboard-but-existing-lga-1851-hardware-gets-compatibility-support",
-      "ts": 1796419990
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Nasdaq slides 2% amid OpenAI concerns but holds steady for the week",
@@ -15004,6 +14983,27 @@
       "title_ko": "[Books] 로봇 시리즈 세트 전 5권",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=49973",
       "ts": 1796579484
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "세계 중앙은행, 10월 금 40t 순매수…중국·폴란드 매입 주도",
+      "title_ko": "세계 중앙은행, 10월 금 40t 순매수…중국·폴란드 매입 주도",
+      "url": "https://www.g-enews.com/article/Economy/2026/12/2026120617561460769a1f309431_1",
+      "ts": 1796580238
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "달러, 연초 저점서 약 10% 반등…미국 금리·AI 투자가 강세 견인",
+      "title_ko": "달러, 연초 저점서 약 10% 반등…미국 금리·AI 투자가 강세 견인",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120617514989559a1f309431_1",
+      "ts": 1796580242
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "엔비디아, 젠슨 황 복귀 효과 대부분 반납…퇴진 베팅 40%로 상승",
+      "title_ko": "엔비디아, 젠슨 황 복귀 효과 대부분 반납…퇴진 베팅 40%로 상승",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120621582213129a1f309431_1",
+      "ts": 1796580247
     }
   ]
 }
