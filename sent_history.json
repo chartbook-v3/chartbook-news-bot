@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796530721,
+  "updated_at": 1796530879,
   "id_hashes": [
-    "0165e4f8b55e860a1ad5a31c0f9db7db9ab1f5b071307e73e334763b18da4224",
-    "dcbcada056b3274fac84cd09fdcdc25f86d2ad560bbd6aed43e02d1d38121529",
-    "cc0f03eb430003a8fcec1e04550c7161d48a1b3342599a1db8353da7346ebb4a",
-    "13048e51051f9ea289ea2e6dd1fb6597486fbb50559f4f3c19312e50d8df52a9",
     "c38a254d63aa58de1c43dd7da6b792d89726e2112a24ae26df446dda9c3b12a4",
     "90ea5880d3d910efdd925b45e9af3465d364560e3413aa23824582d896d94dd3",
     "32f4b9ff284dca04f8293a61636716436c36f28325bba1919cf6b4bf455329ab",
@@ -4000,13 +3996,13 @@
     "83a97647f29d0138e793233a622ec574cfbe72b123a1f3c3e91e50592d0c83b8",
     "e98ec3e2f5fa8b111543b51239e20b7b0769746f0cbf1c8ef45048b7c3f12a92",
     "8b9bb48800322ac179e4f32df7934e85c538b0054b87cf082c0183f5be1c43cf",
-    "2888b5453356b31aa0dc38f50ea8233e335cd72266fd049c54f8288e070f75bf"
+    "2888b5453356b31aa0dc38f50ea8233e335cd72266fd049c54f8288e070f75bf",
+    "d890227400b4acd4586a9f05bc1c70edf32ac8f75e2d4b1724f7fd5b3e66f3c0",
+    "63da8b4b8f5019f3eb66434e513fc29375fcd934f27abc5703857a362de98a29",
+    "d0897a5aa6ff015a52f25965c10f9363c42fb8c91099baf46766b482832ed92a",
+    "9921e5f7bb9240fdfcd6f619994f64330bbc48568030d6d04404cd97e15779bd"
   ],
   "title_hashes": [
-    "215101b44772bc7e10971cb6d69978638d17bd2046cb556223e89cda42a78a76",
-    "b5249757655318c2ce53b8f5cfd7f327c4eedae14ae507761483bbabb240129b",
-    "fd07de3a52b7eb3e7ab4ca05e379d80057c4d851f9f0cf563b73d683b07ac861",
-    "8597db22d697f3e9553819da4fb80f77bcba2d2a6408cf2633738532b14e1c1b",
     "4392792739984f58555bb1c3fd15124544c4d8d754b8b6fb8f4bb919d04c7ef9",
     "107f10e9d51dd37e3c4ff07a332d17d7fdf4b9058aeeb90030cdc8c793ae88f7",
     "ba8f0ad50348816b68817b96741e7184bcafe698f8b97c434fda5eb5f8dd3129",
@@ -8002,23 +7998,13 @@
     "ed923172dcc90cdb4ea8fcc3d05d2f2246318eda3525feecd486350a99ac0ba3",
     "8d6c4708007131c78866ad8944042f6b026009f9f71f3a48d5c24753b607caec",
     "a4823cd80ec52342fec8e718f15b2a30484e336e7b550247d77234154d87c2f2",
-    "c01305a408c6285bf380d4273fca5e008750da64574ef259841fe6a6412f0cd9"
+    "c01305a408c6285bf380d4273fca5e008750da64574ef259841fe6a6412f0cd9",
+    "0afd9357d78c4fc88244defc055a8cbb2060173d745331e7c6dbefe4a51ce895",
+    "c4beb76ee24f4cfc023f2c6baf7f209623cbae590152cbb4593643d12d68a556",
+    "be50ae326c5972ab054aaaa50582f0785fef65d772c47e44abe8d2028e8d514f",
+    "7b567ce55dbfe1a871a8318c5cb7d96fda9d79e0356ce066ea05d6eb3038a815"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "HASSETT SAYS THE US JOBS REPORT FOR NOVEMBER IS CLEAR AND NOT CONFUSING.",
-      "title_ko": "HASSETT은 11월 미국 일자리 보고서가 명확하고 혼란스럽지 않다고 전해",
-      "url": "https://t.me/marketfeed/1090762",
-      "ts": 1796399798
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "花旗集团：看空2027年的欧洲利率市场，预计英国国债表现将好于欧洲其他主权债。\n\n预计英国央行的降息时间将早于欧洲央行。",
-      "title_ko": "씨티그룹: 2027년 유럽 금리 시장이 약세를 보이고 있으며 영국 국채가 다른 유럽 국채보다 더 좋은 성과를 낼 것으로 기대하고 있습니다. 영국은행은 유럽중앙은행보다 먼저 금리를 인하할 것으로 예상된다",
-      "url": "https://wallstreetcn.com/livenews/3210786",
-      "ts": 1796399800
-    },
     {
       "source": "MarketFeed",
       "title_en": "HASSETT HIGHLIGHTS THAT LOW INTEREST RATES MIGHT LOWER INFLATION.",
@@ -15004,6 +14990,20 @@
       "title_ko": "구미 찾은 장동혁 \"반도체 팹 기반 완비된 구미 외면…불균형 정책\"",
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377483",
       "ts": 1796530574
+    },
+    {
+      "source": "한국경제",
+      "title_en": "美 올해 마지막 금리 결정…中 수출·물가에 쏠린 눈",
+      "title_ko": "美 올해 마지막 금리 결정…中 수출·물가에 쏠린 눈",
+      "url": "https://www.hankyung.com/article/202612062032i",
+      "ts": 1796530747
+    },
+    {
+      "source": "아주경제",
+      "title_en": "정명근 화성시장, 수도권 우주항공산업 핵심거점 조성 본격화",
+      "title_ko": "정명근 화성시장, 수도권 우주항공산업 핵심거점 조성 본격화",
+      "url": "https://www.ajunews.com/view/20261206130453376",
+      "ts": 1796530878
     }
   ]
 }
