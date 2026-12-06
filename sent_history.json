@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796522364,
+  "updated_at": 1796522512,
   "id_hashes": [
-    "f4f7dc19321bfc92a1ce03d958c950437fc63b591b111a114d6f66d7cc073a01",
-    "420f9cfba1095af3c3bd5b75a2913b1effeef5f71085a2549ee40ad442a74720",
-    "b5b28374368059c917c65c922dffdd8eb794698cc4c35f133d75c06722ef7fa5",
-    "79163ba484a8199d54efa6e3820f5cec68c7b651df6cc2ae8403f584a52dfc84",
     "4c64dc2d0b67489c7064b876959f55eb3becf25b23240a4d1f95efe7e5498045",
     "7763bedee18a8bb368207f15186fb2008ff81d05ade21bc893e3b8ef74cea150",
     "a1b1d89c9906332490289f5a4e5dee0ba939334a71d5c381a68c22e2dec19ef7",
@@ -4000,13 +3996,13 @@
     "bdee1025b20c87830c62e1c81bad2e8cf1507c209b32004066fc7ca6915bc947",
     "49aa0289b1f4427f1570a149aa850df7f01ebe9e9147356a469249d5976e853d",
     "a7ab2c0cbe1b3e23b6dc111d7f32a543e475f6c3504730d26dd941c21a27c2e6",
-    "b9202f42d1dea38b0c8a8e9f71e61946f137b19479c15c97d4a83ede135ba463"
+    "b9202f42d1dea38b0c8a8e9f71e61946f137b19479c15c97d4a83ede135ba463",
+    "473ccf4c347c50dc39c533327ddfa659f0be812b91c212f74d5fc86d54ae56bf",
+    "050d9eeec7b938099b2831fbf04090f10c18e0d90afe90cac15165c0d727f665",
+    "2ce8327cbdc81c420900c6434dce86d48708eb68474892c13e171941c6492dfd",
+    "c510fc0a801308545a6f1e360f066f1bc0db7a25222e07066626fb7f6c9db5f1"
   ],
   "title_hashes": [
-    "fdb57b8c58711d161d0ffc9b80b122719e4bebd21bbfa86e6902c9b9ac145419",
-    "1085b7b386597a85bc08cf7ca881fd91c23cfc072f5b683afcd82716e647c5a2",
-    "cfb57af034125ad90284fef0c9d5f99ffb9aa96cbf528968821a7ac795115e82",
-    "8c305c3f67aa18398034e3fb18c339a81fb83ec627f7c9720c8351842fff19a6",
     "e5eb69bda1fff02b5cefbfee5775f4dbcfa79214dc33c4667d1c300c714feec0",
     "f7dc33e0a3d42fd8dbf0d90d0239e30bce9caae06b999aa6c3c5147c3aa6b17e",
     "eb9dfdeb65a6dde5a00baef8db91de1836e5fed1131620c6879048c28cf43008",
@@ -8002,16 +7998,13 @@
     "f966ae908baa0624e128f89a86c2b1da1e87d5cf7339da74c2eba663156fb36a",
     "2285945011902323e85a027d1669233c39fc63952386f362425c0fab19a15f75",
     "02ca594e55bce340b36ee0315ae67551a4fa0f3d293fa3b97218f650a48f33e4",
-    "afcf6885475342460c2a04dadc17711c10561de97c9f184ed7fe89e1a73d38f8"
+    "afcf6885475342460c2a04dadc17711c10561de97c9f184ed7fe89e1a73d38f8",
+    "27cccf06b932f78df64e2d34467a734d4ebe8fcde222b3307f83a09a3511bcec",
+    "0ee786a0f30518eef8490968c242c8e1b0d31df57b4dcc747b5238eaea558ec4",
+    "937cb74a3b41ee56fdf6dcb1bdd5501cdfc1fb3a318a17d39f876a4388afd81b",
+    "0ecdf903b15110689263113cda2ce2744ba5b563d392c92bbce07b05199e3c24"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "How Alphabet Stacks Up Against Meta Platforms And Reddit, And The Rest Of The Interactive Media & Service",
-      "title_ko": "Alphabet이 메타 플랫폼, Reddit 및 나머지 대화형 미디어 및 서비스와 어떻게 비교되는지",
-      "url": "https://www.benzinga.com/news/26/12/63875131/how-alphabet-stacks-up-against-meta-platforms-and-reddit-and-the-rest-of-the-interactive-media-services-sector",
-      "ts": 1796398571
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Entegris retreats 7% amid semiconductor stock pullback as recent gains cool",
@@ -15004,6 +14997,13 @@
       "title_ko": "SKT '총괄사장'…구글 방미통위 방문·아이폰듀오 수리난[뉴스잇(IT)쥬]",
       "url": "https://www.news1.kr/it-science/mobile/6377412",
       "ts": 1796522360
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "OpenAI and Anthropic Fast-Track Quantum-Resistant Encryption by 2027 - Anthropic (NASDAQ:ANT)",
+      "title_ko": "오픈AI·앤스로픽, 2027년까지 양자 내성 암호화 도입 가속화 (NASDAQ:ANT)",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63901165/ai-companies-accelerate-quantum-resistant-encryption",
+      "ts": 1796522511
     }
   ]
 }
