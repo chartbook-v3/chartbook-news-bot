@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796563577,
+  "updated_at": 1796563730,
   "id_hashes": [
-    "47c193e356f83a27ebcd5daa142fe90698d728a238f141e3cef47f9a02790ce4",
-    "4eb3be3f43149d57f45fa91bf82d7290b7769f56974b1a59c00edfc37f91dad1",
-    "976307b103832d27441b481ba01f9a6029a4c4153f6902a511f45a32d70de4b4",
     "789cde9990a294fed0402778f7444b5a52168afa67c871f5f2d92b79cab0437b",
     "5eabfa9103bb5ed0a39e3fd3bfd0f7b37ed85672a00fcd59e8ce753217a608ac",
     "2bb393af5619b34e097ae456e0859b279fc95a396a6eb00f0f0ca81827301f3b",
@@ -4000,12 +3997,12 @@
     "606005490564e3e0b39fb049c3c676f6ec38db524cdc51991b911fadb8fccf4c",
     "0f69c917668ff3006aa1aa1fb6350a50e1b72fe66feccaad9fba7a222da450a7",
     "553faf14b2048eeb86775687509df42bc8567b7a4e0e2fec144b0cd9d7152909",
-    "233568eee294481f131cd87c4f9a2c7d0d2db55698a7fe2e78f69128e936ee01"
+    "233568eee294481f131cd87c4f9a2c7d0d2db55698a7fe2e78f69128e936ee01",
+    "be3eed11d23dedad096fc600009aee6a0cbfce2c76613db1d709b9586bd651ed",
+    "d99416e8a8ce991e51a7abb20d037f7a59f718ef393f91ae1ec41a49b16244e7",
+    "c5fe78386b31707541794dcf5441d6be7456a19d57c1094f92f5a113a726829d"
   ],
   "title_hashes": [
-    "5346bca644d91f056fc86ca5bc9d415af6839b14f2aa4de59c03235020ad1ee7",
-    "11c5cb329dc52654079d12d540a4e3c296b35425001905cbd97018c4f757d0de",
-    "6d2282d4c7e730e3af5f6049fa42926f11c4d5127b8ef374ea18130c79887587",
     "6f1fa3f076c44a6f151c10098c6656a6f2b97667753725f6e8f5ae18295d62e0",
     "f691878a4cf94c6207a6df7cdea9389cd34f8aff648b16713f34f5d4bd035424",
     "32da3e724fb7309947473ab92654b4816d8165e1b6067577ffa948745283e83b",
@@ -8002,23 +7999,12 @@
     "89e8caf3ea682dd81bb589fbb59e608b8964d27a0137febd07e04836689008a9",
     "2eb9981688d7050d22c13ddf2bf068edaaa40a26915efda36a306f1e4de98cfb",
     "ebe5884d45f24098c128fa3cd68672127b4ea35ee28a9c27d7d027fa92c596e1",
-    "001f7cdb9b7d432fadc892dd03d9bcfdd4e1e6dc27537791346fd54b986f8148"
+    "001f7cdb9b7d432fadc892dd03d9bcfdd4e1e6dc27537791346fd54b986f8148",
+    "e9d480aae129f9062974d3bccec6ebfdf8add39df6cae458bd0ed871d5ae7e8b",
+    "688ccda3a31549502cf56e35b4c0d375233a94371933581053e359ee7ca87927",
+    "2b1bf94bad699a723847328c6bbb01749d7dd7e71e86cca7a3127b732fc31444"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "NSA and Big Tech Sound Alarm Over AI Cyber Threat, Jensen Huang Faces Congress — TITV [Video]",
-      "title_ko": "AI 사이버 위협에 대한 NSA와 거대 기술 소리 경보, Jensen Huang이 의회에 직면 — TITV [비디오]",
-      "url": "https://www.theinformation.com/titv/retxh",
-      "ts": 1796413284
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
-      "title_ko": "watchOS 27.2에는 매우 편리한 새로운 Apple Watch 기능이 추가되었습니다",
-      "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
-      "ts": 1796413309
-    },
     {
       "source": "NextPlatform",
       "title_en": "AWS Takes A Different Tack With Ergo Open Weight AI Models",
@@ -15004,6 +14990,20 @@
       "title_ko": "레바논 총리 \"국방부 방문, 국가 중심으로 단결 외엔 선택지 없어\"",
       "url": "https://t.me/marketfeed/1091429",
       "ts": 1796563368
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "中 노린코, 휴머노이드 병사가 폭발물 운반 늑대 로봇 지시하는 모습 과시",
+      "title_ko": "中 노린코, 휴머노이드 병사가 폭발물 운반 늑대 로봇 지시하는 모습 과시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49963",
+      "ts": 1796563600
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "佛 인볼트, UR 로봇에 3D AI 시각 유도 SW 기본 탑재",
+      "title_ko": "佛 인볼트, UR 로봇에 3D AI 시각 유도 SW 기본 탑재",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49964",
+      "ts": 1796563729
     }
   ]
 }
