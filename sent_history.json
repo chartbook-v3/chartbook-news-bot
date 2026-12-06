@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796570797,
+  "updated_at": 1796570950,
   "id_hashes": [
-    "5b4c9b06cb279e1e7fa7679fd7e203b63be90e43a49cfc669a853b10fcf0f472",
-    "6f0608f578ec70017795fd5f41853b6fc1b559c8562c6e93399036d9d9c7784f",
-    "60eff3e3c447a01f60b58e59342bafb2589594ab216108f1e0f5ef80be80b179",
-    "b3bcde58397c89da10a0e7764d4731aafa8c47bd5a21d20dfb3ddab91df7f92f",
     "04a580af52c3f3cf04853d778d27b157aceb454e5732df9096fdb11a49e2b5f5",
     "49a1e01a375606a1154f870edf0582bfedf353c07e5a95ac1f62094dcf2c4651",
     "d8bf9226d0b5a26eb44299e1acc1cb329b554d64872b35c4d13486ae0134fa86",
@@ -4000,13 +3996,13 @@
     "12e4c60ea8396a4cc33d79c66ae150899308697cd94ad8ca8a34534492b7c434",
     "e0f4cbcae9bf0f7df3acbedc4af1698ddfe39a9a75b4bf61c75cdd9c560a1283",
     "76b9db79299a72c3fc10d6ab65eb638f25cd113962ccde5bf8cc5ecbb3fd8371",
-    "c6880dc022f4b16d609db8662731347e31e8d36b095dfc0e4331153dec9038ae"
+    "c6880dc022f4b16d609db8662731347e31e8d36b095dfc0e4331153dec9038ae",
+    "0c827c3fce50cb9e5671e4e83d0a1b58ae0a7eace672f782eeee862e69eb12d0",
+    "06caf4c3f4603d347e61c4969893bca154e922efc18e993ce630ccbcd20087cc",
+    "ec090358d3b3cbbc898eec320894eaad887ecfdcd981f17f986bf658c285a730",
+    "9e9a7f34841d294f3177e02c0ac15638a35be53c1f4463d72b1122d90957a082"
   ],
   "title_hashes": [
-    "cccee315f8cf4b8b381b10f02bf70e63fddeb48da7eeb726f809eeca8081193e",
-    "35403e557ca5c5df04a7c945e0d6835b65d56e23b0528aa2cf1f318f28ff24ac",
-    "0e53c92a3ff17536cdbeef83b5153fc06cddb4f7598bdfb6bffb8811d8220276",
-    "eecb5e3d3951e4c555efe9a378a73a6ba7a090d46ec26f826254a7f90e8931c6",
     "aacd874445aa2f10d740cff6cfd2ede7258a0934970e760615ffb7f60df99f98",
     "3453b533d786412c1ffc38299d49b7c7b44f99611885f92039ce8855dd946fb7",
     "7236c3f4db89cdcfb6a706b1280cbf28c7e330435175f21fd3c9352fb4392da0",
@@ -8002,16 +7998,13 @@
     "de8cfc6bbc9ff66e55b9286630a512b8bb8747331db8253e8f75c050fbce43dd",
     "9e8ecb817a543dbfd3d397a405ae253648c6469c85761843f6b58c3f4b66aadc",
     "19de13f50f9f2605ad88b5660f4c8be954fa7ecde4d1eb4eeacf6e62be2e732f",
-    "3739d73295f39d80d063af087f1f9da7a1e0a13f7d8ae3c136882c8d0576cf08"
+    "3739d73295f39d80d063af087f1f9da7a1e0a13f7d8ae3c136882c8d0576cf08",
+    "d32a9f51337580c3b84c67de97bbd22ea24e4d78acfcfb04e06851b6cb8604fb",
+    "6d4a888c37e81237880cbc2bcbdb587ce7f5aaf58c59d2f1765814bb05520954",
+    "c0781209a9461b4276fa2ca86b07a03cfb2a41c0113e675065057058dee370ef",
+    "dfce27311db7f960370ae6d1991b260391444448df71e9899d99204c123bcd3e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Amazon Retail Ads Leader Departs Amid Slower Growth",
-      "title_ko": "아마존 소매 광고 리더, 성장 둔화 속에 떠난다",
-      "url": "https://www.theinformation.com/briefings/amazon-retail-ads-leader-departs-amid-slower-growth",
-      "ts": 1796417482
-    },
     {
       "source": "9to5Mac",
       "title_en": "Grok Bot adding Apple Health integration in latest update",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 대통령 \"실질적 인플레이션 없어, 현재는 디플레이션 상황\" 발언",
       "url": "https://t.me/marketfeed/1091463",
       "ts": 1796570740
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple developing new fake leather material to replace TechWoven: report",
+      "title_ko": "애플, '테크우븐' 대체할 새로운 인조 가죽 소재 개발 착수",
+      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
+      "ts": 1796570949
     }
   ]
 }
