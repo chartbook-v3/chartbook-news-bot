@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796581316,
+  "updated_at": 1796581467,
   "id_hashes": [
-    "c77d6c272c9c84d9d8a4d7fef8e920bc64a7112c10584b59523b9dc34aa0c775",
-    "8706d55ec588449c60b98e47af9ae64807c20a4e43ceccde98f9252c2a172a3d",
-    "aa0cb8e192b3ac78fff6ff6d763d714dc479be4ebc6d4309fa64254a1378631c",
     "5a7ddb89959eeedc05b209c65c0ef55febde43cb05bf94737c0dc2ac5a560b43",
     "b2316962852245969fdf5b658c5f899dff47f1fa7e023541cafcda978a0b5b82",
     "fb70fe5fc8ec9635536f849a2368148ca5bfcb3f6191bd9e44e7f4ca85318475",
@@ -4000,12 +3997,12 @@
     "5070da9bcfb921172f677c408aa36d81f616202cf0f9471367f4cef78c087fa8",
     "ee3aadedb0f25c96023ff55a97bc451c0f8a6062648300d76aa43ce21560716f",
     "d2f20bc713ad90364241334ab367fa788e81c5d0e617521486bdf70c3495e556",
-    "d21e5e4ad4eac5cd268893737189b8bf0719cacf9b6222268b10c82d4ed8b83d"
+    "d21e5e4ad4eac5cd268893737189b8bf0719cacf9b6222268b10c82d4ed8b83d",
+    "85ba5f9dfd5ad9d301590213de749f28c5027e12b8d34ea401ca33f7ef0f5232",
+    "5e70b41ced389b0aeb2d8b6cf311fa1331dc411aa085b25b04f7117df2d3dfd9",
+    "44049171b17813e1e73f0d4dd3bffa9cd438316628f1927f3f457f372541c243"
   ],
   "title_hashes": [
-    "72b163bba62cf3be0dd9206fcc00a66c6087831c9c3c18497659b10c4860aae8",
-    "6f46dfd27491c463caa41a8b8728490b654b5c611b5c4c6fd51c7ca06a035da4",
-    "9861bf5726c29678ece6b36810ba10d461fa651ff17895ea97e1d070f71ae782",
     "22d970bad55213a90f4cf3bdd370dced44af7e0be88e9d33f441f9d02b79cc7f",
     "bf84e7e44a63946616e5fa46152b5ac1bfb160d06ccee0d9a6e8029b512408e5",
     "0842e731c083e9741134851fd9d6ed0b701224e5aeb5a6bc46edf1ebe4c55ce9",
@@ -8002,16 +7999,12 @@
     "de6a0d8faf45984a3859e5a0b53542bfae6b607cfdb07e915bc767c6fe9a81d5",
     "9a311f7360f93fab631f40c9cf95112dac050476b99b9e5b337c04f477306bfc",
     "a1f83b38efb62ea5aefaedb0211d49e0d4b0185e03f9fa0e1a96ac57a1102870",
-    "05e10cae82005e8bfcf5a5ce11b950c89a3d5afcc97fbc48711a1dac84ce6c69"
+    "05e10cae82005e8bfcf5a5ce11b950c89a3d5afcc97fbc48711a1dac84ce6c69",
+    "016df6de6dad502e57707c19af03d1fb3ca2e56adbc03ffa50d571e5e00e2ee1",
+    "2b413aef8cd65af10334fe000e357ba24c00136c828dd7fb311f91b249a61d69",
+    "7f8b4e81ab191d47e83c413c685d8f84821db5137649b2017f3583f8b3cfc150"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "[뉴욕증시] 엔비디아·AI 매도세에 일제히 하락…속슬(SOXL), 19.8%↓",
-      "title_ko": "[뉴욕증시] 엔비디아·AI 매도세에 일제히 하락…속슬(SOXL), 19.8%↓",
-      "url": "https://www.fnnews.com/news/202612050631036478",
-      "ts": 1796420300
-    },
     {
       "source": "9to5Mac",
       "title_en": "Three new Apple Home Collection accessories now available to order",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란·러시아, 두 달 내 10개 분야 민방위 협정…수동방어 공조 본격화",
       "url": "https://www.g-enews.com/article/World/2026/12/20261207031607562520990b2dc5_1",
       "ts": 1796581315
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Iran-Backed Houthis Hit Another Tower in Saudi Arabia’s Capital",
+      "title_ko": "친이란 후티 반군, 사우디아라비아 수도 내 또 다른 타워 공격",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-backed-houthis-hit-another-tower-in-saudi-arabia-s-capital",
+      "ts": 1796581406
     }
   ]
 }
