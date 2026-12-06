@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796566661,
+  "updated_at": 1796566811,
   "id_hashes": [
-    "2960d851e7eb9a8a92afb0105a697f3fc627d10b294d44cc6f97bcae5e77858f",
-    "724cc1a4b5ed2965df3a316526a1e70cfe30c38cb6462073979825b25295e0ea",
     "8e61575755c9a611b6c789d4a79c641442381ff772a9737761cb861ef5b8ab2f",
     "f9300b3bda24936d8adf526dbe71d2a53b114b0b7ad3fac7eedf8670f169c677",
     "abf65f77e786b8ae72d79c8122c876a2e612c0ee3384e3eea7d91f035e260a0d",
@@ -4000,10 +3998,11 @@
     "066a5f0ee3f8c92efd91c08d7e465ba228cd6f16312823009234139dc9db11e7",
     "b935b4d070677be38acb7655e8f2c1570c9bec1a614247b3988da41d95eef844",
     "36a9ee47f0faa7af69875724593ceb439a1ca4e574465546f74f03fd88890c9b",
-    "ded08eec6bf2bdefec5ab6c92d7bf1e531598b5deee90f34e50ad523e7fbbfec"
+    "ded08eec6bf2bdefec5ab6c92d7bf1e531598b5deee90f34e50ad523e7fbbfec",
+    "a2731bcfbe8442682f2adca0b47391f7cb2e5554acc2129cdc3944ad6a26f3e6",
+    "d0dfb65cec161ea4ab040f113ffdf6f5b37bb663d0b885683f3c30a37ab047a2"
   ],
   "title_hashes": [
-    "b61e232fd3dfbf5bccb1ec719d4bfd466900c7ee4b3e8c5ab3c689b36e899f9f",
     "90308f5691e36801db19fe84f8aae828276721f283d63142cceb964a4c8059c5",
     "3d081809680ac6e0d2991a97e01ec9a60eba090dd100d56f8102fad1ea57e57d",
     "0c2dcfc8388fbe57d482ae941323496cddf14cdae6fd4f24bdc244df0a04f714",
@@ -8002,16 +8001,10 @@
     "8a601c2ebe6c7a1ad85db8dbafdb0542fc189d65c836eaf5b8b6b3a707cafeef",
     "f99e81b070ce0ef83463e1db9cd170febb664e1e6e26b91ed2d50f92602c321d",
     "7541d2ed6fcde6155dd001bf8bfeac93a6672c2fb43959c05b92ee2e544f513d",
-    "fa1b9b3332ab7379ce3451041617dc129f5769ec0e76cb0ed90b1aea19f65969"
+    "fa1b9b3332ab7379ce3451041617dc129f5769ec0e76cb0ed90b1aea19f65969",
+    "b240db230205bbaf4086e08709a9fada77ae16d4cfaafae3ff9e7e481bf0a934"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
-      "title_ko": "WhatsApp은 지속적인 보안 위협 속에서 iPhone 사용자에게 iOS 업데이트를 촉구합니다",
-      "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
-      "ts": 1796415780
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRAN HAS REPORTEDLY SOUGHT UK NATIONAL SECURITY ADVISER JONATHAN POWELL’S HELP IN REVIVING STALLED PEACE TALKS WITH THE US, BELIEVING EXISTING ARAB MEDIATION EFFORTS HAVE FAILED.",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 해군참모총장 \"중국, 미국의 이란 작전 주시 중\"",
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
       "ts": 1796566537
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Attorney General Blanché: investigations underway into Nvidia due to its identity and associated companies - ABC",
+      "title_ko": "미 법무부, 엔비디아 및 관련 기업 대상 반독점 조사 착수 - ABC",
+      "url": "https://www.financialjuice.com/News/9881973/US-Attorney-General-Blanch%c3%a9-investigations-underway-into-Nvidia-due-to-its-identity-and-associated-companies---ABC.aspx?xy=rss",
+      "ts": 1796566748
     }
   ]
 }
