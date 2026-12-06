@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796590418,
+  "updated_at": 1796590569,
   "id_hashes": [
-    "1b1ca55982f1cdbe877f3931ca2a06541032abc9e9ffdbc48ed1d7e463d12b7e",
-    "d920bb95b0fc94e0f62f9b4b396dcf53aabbce623950f84574e676cafb5cd4f9",
-    "f07ba90b58e8debf591b081c774cd385513db79fdc7663a43a0e8e67ce6846fc",
-    "25d5ded28e11e7efb7bc987b86efde156fd5c2c7f01c452e1a7eff8393043f5a",
     "366e98e016e2ea5fd61bafdb0ed5d8947b686bd0a7e5706564505e5d52cdaed7",
     "93b6d00d627c3df0863f47f3d30ea89447e10f8740de01a95f64a21912545f08",
     "afd4390a050e22083d062a0f8e30d5767865d7e14184d2562a3860ae4f1c1412",
@@ -4000,13 +3996,13 @@
     "bb635606c19e28c9c36a19c198c8f67a0e4f32d00c2ebe219a3f1bcdb7bfc7b8",
     "1e330d400c307800bad92c7524aba17dc87b55cc6c36cb49aaa15312007ebec9",
     "647c4c291166943f3c60a99f5f199f1fe47adcfb0cc5f6e394995a8bc58d863b",
-    "06938c870c1c69b45790c5e4a4b223c0a46c501b2c78547bdf403f0914ae5b81"
+    "06938c870c1c69b45790c5e4a4b223c0a46c501b2c78547bdf403f0914ae5b81",
+    "6c645cd7cc9f542fb846c26cd413c7523363c15eda3435376330eb072b66e982",
+    "3ae9869691ae06118e8d0a17540feac633e04e32bc505cb5a03705cfdb806209",
+    "f41ce3e943642fd7ec2701ae302120c9595d80d37ae662fc3bba9a6d5d70ea70",
+    "cd0f9c06f4da70e7a101f532dff730be5c979f41dbb20d6252315841f74e5180"
   ],
   "title_hashes": [
-    "76ddf750993d16dd0f5d7f942b2c3a6bb4c1ba7932dfcc06f22afffc678f3a51",
-    "5d1905ca30277646055041ac61006608de873aa4591cb6ab6479239c2836aeae",
-    "b38129ee57918e0a9875f97ebe08e8429dedcbef776d9b32ae75d27e4d22c8af",
-    "bf632902578a1ded1dcb6a72931e1b019f423eb3a14aa6cff90bcb1a4a1bcfce",
     "bdee48303a263f97c75f1bb921bb5b96d3f30679ddf30a121cc1614d4e56fa30",
     "5417b339bec12536c177f938c6eb78e25bab5c44588195c9f1686db8e04b06ac",
     "be1f3676c42413e00433ec8e09b80dd8aeb51b3aa1f19f6d894d0a31d1fcea90",
@@ -8002,16 +7998,13 @@
     "fb7026f7e874f982f926497aa4e37b3df70df0a4f23380be45dfe287b48330c7",
     "94233b85e850f97cbacf91be1a1ee70bbf5ba464d228f8a9038702cde13e0bd7",
     "1f667f64325da27cd674c24b94e6dcc2be904a6354ab25c43648565991c895fe",
-    "ae576a103ddc9f42e69142bf01472bc19762c7b487d8e7952fd57a66a465025c"
+    "ae576a103ddc9f42e69142bf01472bc19762c7b487d8e7952fd57a66a465025c",
+    "a7c98a17409b8a6c1abbe14921ad62adb9c69ff2dc3e9a158495a05ede7c3cc3",
+    "ebb48fda911a5faa297d51e649f26c84dcdc04f056ae49f65b78526977af53d3",
+    "79e814a6abc88295d811f81282856ffef5e285667a9c87fc074606ee252023b2",
+    "6c14957ab6cf2457f2e53fade7499b18fbc28d6b0c59c9452974938958202284"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "We Found a Use for AI: SEC Filings",
-      "title_ko": "우리는 AI의 용도를 찾았습니다: SEC 제출",
-      "url": "https://www.barrons.com/articles/ai-sec-filings-investing-eb7cd191",
-      "ts": 1796424746
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: $1,000,000,000 LIQUIDATED FROM THE CRYPTO MARKET IN THE PAST 5 MINUTES.",
@@ -15004,6 +14997,13 @@
       "title_ko": "비야디, 영하 30도 중국 최북단 야외 충전소서 2세대 블레이드 배터리 12분 충전 기록",
       "url": "https://www.g-enews.com/article/Economy/2026/12/2026120705391383482bd56fbc3c_1",
       "ts": 1796590417
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "美중부사령부 \"호르무즈 F-16 추락, 아군 표적 오인 때문\"",
+      "title_ko": "美중부사령부 \"호르무즈 F-16 추락, 아군 표적 오인 때문\"",
+      "url": "https://www.news1.kr/world/usa-canada/6377732",
+      "ts": 1796590566
     }
   ]
 }
