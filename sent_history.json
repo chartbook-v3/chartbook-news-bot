@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796542577,
+  "updated_at": 1796542729,
   "id_hashes": [
-    "25436fa8180996c92a0286d4635e59541a80e09214ef9b2d6fd2461aa31df5a4",
-    "69a07fb5b1640be3a98eb48162ff1370342c588dce91116f94ca8eaabfb1037a",
     "2b7d4b5a01997643c2e16d194f232b86d9bc294a61abc0fa7bf60895ecd42d37",
     "eb7d488b1fbb2b305db9b461730b4c4c48172e65d44bc59eeddb8fc89028ea06",
     "c358e172edb5e4c1a35211bb628728e692d1e934efeccaed945e7206181b331e",
@@ -4000,11 +3998,11 @@
     "4452c1f56453c0745f456918f20da41daa8b901a80049b4134190fce89391494",
     "62bccfb45e215612f74c8538278bca17b619417c04298369cb9e57cb576361d8",
     "ced6c28f8d25aa9eddebbfdc898b9d2fa60de6c98d0324279019ff73e7362666",
-    "3b85089799cd08516603b64254212ea720ae51174f15821b064eb5983faf9261"
+    "3b85089799cd08516603b64254212ea720ae51174f15821b064eb5983faf9261",
+    "7a95dd1a699f30e310528b19238f10d4766a55d7340b4cead12f5e74575f4692",
+    "2ab80c36e14a8575423a08cea9448ff265652267e1dbadba4563c495b6f6526c"
   ],
   "title_hashes": [
-    "01fde821b8dae4fc798c27b75e5ae3a83b25e97268f87eb2074948ec726eb2c4",
-    "3dfbe85a2a8fd23ed0d404aa103e4d96b50fe8df00e3c40d93f7fc005f21c232",
     "6f8e21fa031d0aab0aa2f1a3935eeddebd14ed505364f83adc3ee9f681fa10dc",
     "6396d3d71fd1f93bd375a54b9d39ef53a1d4d105715c340d419af553c713f071",
     "2a1fd81b4965b2233a86713d369ab5cb262ed8beacbd57d7e69ea9d663024b3b",
@@ -8002,23 +8000,11 @@
     "9ed2875a1f1dcb0a8d0129329774173f83e2ce14083ad9053925a8cb97f653b3",
     "cdc81a79548c7ed03ba95e0d82e441d9429e4db4aebc4a29a0f4d7a0bfbc8ff9",
     "96a5a9f0ff6552dd4c346b613f27d1618dabaf78a33065e1d282172dd6169a79",
-    "8741542c3ba8864be3dcbab3298a6333f5c73e7024086e1c77d01c12cc13749d"
+    "8741542c3ba8864be3dcbab3298a6333f5c73e7024086e1c77d01c12cc13749d",
+    "3cb23a5de38f62d077724094837d7a5dabbce4bbee10f2c64f749e5121c57525",
+    "f0197a6b6cdfded9be75f53306d2dac1d64af7e5d7a1e1647b5aa2bb487246b6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
-      "title_ko": "Jensen Huang의 우주의 주인 이미지가 국회의사당에서 무너진 날",
-      "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
-      "ts": 1796403711
-    },
-    {
-      "source": "WSJ",
-      "title_en": "NYSE and Nasdaq Are About to Open Overnight. It’s Only the Beginning.",
-      "title_ko": "NYSE와 Nasdaq이 밤새 개장할 예정입니다. 그것은 단지 시작일 뿐입니다",
-      "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
-      "ts": 1796403765
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Russia sees no European readiness on security talks - TASS",
@@ -15004,6 +14990,20 @@
       "title_ko": "분기보고서 미제출 엔비디아…\"젠슨황 의회 증언과 회계 불일치 우려\"",
       "url": "https://www.news1.kr/world/usa-canada/6377598",
       "ts": 1796542450
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "\"금리 인하 기다리다 더 힘들어진다\"…전문가가 강조한 대출 구조조정",
+      "title_ko": "\"금리 인하 기다리다 더 힘들어진다\"…전문가가 강조한 대출 구조조정",
+      "url": "https://www.fnnews.com/news/202612061541509535",
+      "ts": 1796542725
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "소프트뱅크, 中 칩 밀수 의혹 불똥..인수 AI기업 수개월 만에 매각",
+      "title_ko": "소프트뱅크, 中 칩 밀수 의혹 불똥..인수 AI기업 수개월 만에 매각",
+      "url": "https://www.fnnews.com/news/202612061632117240",
+      "ts": 1796542728
     }
   ]
 }
