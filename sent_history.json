@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796567754,
+  "updated_at": 1796567904,
   "id_hashes": [
-    "475265d1236f5bfcb4ee54f856ead5872537f1df97d62e863149883b389e510c",
-    "8f406d0952092256610e2e510fd13848f3483227fb9a1e56a2c6da333224598f",
-    "5262850af87db5a57fdea744818df7419b01dc2fc15e1ff3b9da321f298a04f9",
-    "dbb11082cecc5324f036d9b95a53cfd047b430cf29d3a4f87b38929a90d5024c",
     "bba4226e83f8aa7113c740f875df226933bb3f7400dd3670829240e4d0c04144",
     "e2232716ac46bd676cec6ac8e985ce85b72fc28b805e47bb420f84580022ed1f",
     "bcdcf2082ff9633753cf2cd45509a9980373363b663dac7a383c31e813034ea2",
@@ -4000,12 +3996,13 @@
     "13599bbfd05d057fb641a61ab7b1c4576baaf80d99841bc5cfe928cbb5fe6602",
     "5b60d11f88be523c0e0a6b38143cc2eec5fef7980a5e56883082c40bba1d1b13",
     "81f2d32540045cdfebe40eb46028536bc5970eadc3d2ca9ce348112b7971d780",
-    "305a5ef35b0ca7999d3860edb1473e6b425175ffeda9e053eefa31f562d69871"
+    "305a5ef35b0ca7999d3860edb1473e6b425175ffeda9e053eefa31f562d69871",
+    "cab4f0674d0bb09aa19a77d4c428fbeeffce925b29ff35a066fd199b3ab717a7",
+    "2be9e908539a1fda0faa8ebf9fac5ee382e067cbb2e389d18dbecb1d9f54eb77",
+    "13b39467ecc8d6921489e764a10f2d2b09c3d50b76918e3b897e13a928927080",
+    "43bfb172fadc94d7829ef3a71e51fcfec565dc4477be3b08a35702cd13756ab0"
   ],
   "title_hashes": [
-    "d3849b8582318ec97acee36c2d6065f4550509bd3734ea614ffb012a94babe69",
-    "1bd57b0371c6c0a78098996d868d9508818ec56f4f6d84e36b191e8e83e49ba3",
-    "1ad558cc5b8bfef529ca97b8afe6f1ea27b345b364f65a65e4abcee4f8e2b792",
     "afe938d14c77f930962bb079d4772b719dee1f8885e3b0269edbb1292a57a07f",
     "ac5e1d9218664388960056d74afcb8e3444eed743024436d95cd289e53a91af7",
     "3dfc7b32f54f7cade90e9f7c785b4caeebab88336dca848072416778b76eb559",
@@ -8002,16 +7999,12 @@
     "b47b226c50c4841f418bb514e30991a105000fe3ba4662092af337cf21a9a72c",
     "0ecd13d00bd51879e5e1ba1c335db963c8b269415e5adb695411072f1f7216d8",
     "836e4420b8fd9dfc12371cf5b2f08770ccdcd8e084ecfdd9dd3b5bb2c96636a0",
-    "a1b89b0d1b7699c88889cfaf34cc1e18a892684636b52f381c029c9063bf9535"
+    "a1b89b0d1b7699c88889cfaf34cc1e18a892684636b52f381c029c9063bf9535",
+    "8cbff8b317394e36342be34dfb9a9ec971bad4568284d3e17daec0412d5a476c",
+    "a0c0d9cda16b778331766af6c07bbf9a4f9780f7496a95870bae82e55bc75854",
+    "6815447a969c70abbfe61b355e2c28c8b94a284b3193396fe69d71336585e282"
   ],
   "recent_sent_articles": [
-    {
-      "source": "이데일리",
-      "title_en": "[美특징주]엔비디아, 분기보고서 제출 추가 지연 가능성에 주가 급락",
-      "title_ko": "[美특징주]엔비디아, 분기보고서 제출 추가 지연 가능성에 주가 급락",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01167686645675568&mediaCodeNo=257",
-      "ts": 1796416346
-    },
     {
       "source": "Reuters",
       "title_en": "Intesa clears last regulatory hurdle in Monte dei Paschi takeover bid",
@@ -15004,6 +14997,13 @@
       "title_ko": "고용 지표 부진에도 연준 금리 인상 기조 유지 전망",
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
       "ts": 1796567283
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Ukraine's Zelenskiy urges US to change tactics on Russia",
+      "title_ko": "젤렌스키 우크라이나 대통령, 미국에 대러시아 전략 수정 촉구",
+      "url": "https://www.streetinsider.com/Reuters/Ukraines+Zelenskiy+urges+US+to+change+tactics+on+Russia/27441084.html",
+      "ts": 1796567903
     }
   ]
 }
