@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796556650,
+  "updated_at": 1796556804,
   "id_hashes": [
-    "5edc5826565f23ee939f9ff5d3cecd38a45830c7ae442f1d4d75e94fdfa9afed",
-    "9e4df7924f92882d51c5d31840dc591d7b6b72bcfe8229f1473dbbc8b8f24ee4",
-    "c00e0800d382c7290169a5c179e7a598287ef8d8b0a3210fe676a43539a5fddb",
-    "ce1022886be60f6df835f1f3138dfd989d7123ae6d38f78afba0ebbcac5c97ba",
     "c0caaa45693c265d6763299b1cc51aa4231b73f06b83a317c2b12e383b30d176",
     "a103178b652c3b22ddf1107513d9c9cc3545a36902c53585326ecf0a173810a6",
     "e2161a42bb3074de0f88c5c274f01ef52d1676939e798f5257628c54ea001aad",
@@ -4000,13 +3996,13 @@
     "ddfb3b19ba773864765552204c2affd7eaee57382faaa0958c445f9a10a22c63",
     "8aac665c72ff9f1ac882878d69b25f0c4dc0375099416dbdf1cb91dcbf704626",
     "fde7d7e30f20f2c3e64a3d3147d5d55df57153fcbb40fe928efad979c88a2183",
-    "26894b8727224d934c3b2811817a3b9d5f3c2bb63735960a8399ce69b9d902f6"
+    "26894b8727224d934c3b2811817a3b9d5f3c2bb63735960a8399ce69b9d902f6",
+    "69b3a5c573bcfb91b4cbb94bcf67469c2f4daf7952057476cf7350e60951728d",
+    "c8d9d860c333c30e48761f6976b38bc268d0d7fb79d65fd6e227e5254e321ee2",
+    "17c914b16cf15faac281b14eb102bb5d8c686d0224033bb0ec0491ffe4fb4346",
+    "a3d855e3afa4e9662fb0321dc78fe27b7e56f03fb922df3f6f3157de3169e6f6"
   ],
   "title_hashes": [
-    "a2d8b0b0672a65db157da29e5afbe7a131007c152b50b444c421062a8e90d5d1",
-    "a04ced9f1683f8ae26989a8cce05b10b28175739c3f01d72a6b704050dee5f3d",
-    "96cdf26140c9fa53796a2dc29b5147b090f1a57eb95d76cab60b95247f39bc3c",
-    "5aa21247c8576ac49c9ec1f8e06d0b0baefc3db45ab5e1d5a26df33346529c1a",
     "890b7635b7cce50cb0aee5a9dfee65b042e6e8ff2776bd4c2bfa87c5abfa7ef1",
     "7fa4c4aa0e77de3a8a176569d922a7cdf43455bb6fce577d6e053c3ffb488233",
     "f7b97b681a1389f7b0e6fb407f07c741fdc6fa19ac8eabc34318c8807f17db61",
@@ -8002,16 +7998,13 @@
     "7512e534f30724be9f9db56ca1b2ded968d96519ef853e86a320401d685624d8",
     "fbbb1e4099b574b44e6113ef5deab782237ccf65c0b3d4e9672efa021e40bf08",
     "f9c6bbe5da0a2280673074f66a63438f197607774f52a2e6c024d945fb29aad5",
-    "796400b215db2df1f7787b16fbded0648ad709e5cf2b2fd2c4a4157f0d02d050"
+    "796400b215db2df1f7787b16fbded0648ad709e5cf2b2fd2c4a4157f0d02d050",
+    "72a15bd496e5e2922575bebd275798b57d942ff3aae88a9b3d6cb00f51117806",
+    "6f86ebcd3106f016d3e196cc95a4bd562eeeab35d9b42766a1c450e7a4d6eed9",
+    "2c58ef2b49bf05199cc2f1e0b5995f713b83336e535c4b150d13f6fcb91cd597",
+    "f0fb075ee413e8848ad488120b0df8546b5aa229e4fe9af1d3eb103078725dcf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Wall Street Is Preparing for a Stock Market That Never Sleeps",
-      "title_ko": "월스트리트는 잠들지 않는 주식시장을 준비하고 있다",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/wall-street-is-preparing-for-a-stock-market-that-never-sleeps",
-      "ts": 1796409365
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Optimus Gen 3, AI labs, and NASA star at the Humanoids Summit",
@@ -15004,6 +14997,13 @@
       "title_ko": "[속보]박정훈 국힘 의원, 한준호 행안장관 후보자 향해 \"인공위성 알고리즘 짰다더니, 또 거짓말이냐\"",
       "url": "https://sirens.kr/View.aspx?No=4345684",
       "ts": 1796556649
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
+      "title_ko": "[단독] 너무 비싸 안 팔린다…하이닉스, 고용량 모바일 D램 생산 않기로",
+      "url": "https://www.mk.co.kr/news/business/12227327",
+      "ts": 1796556803
     }
   ]
 }
