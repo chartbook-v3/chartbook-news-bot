@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796595824,
+  "updated_at": 1796595976,
   "id_hashes": [
-    "9b8b6c117f80619f7ba4bde1281321ac4577c3b3b2aaf8cdf8a831887740617e",
-    "891b6cde444e271e86738f07650978a7ab339edb8968d1a38b33a240f7ec9a3c",
-    "d5eba8ccae667eda420c970348af7ff590f1d9d8a7a11c9485f2e0840df58a3e",
     "bec0a7badabbbbd5a2fd1acfe3efe5931c969da6a8eab5e128859ad15927fd90",
     "6046a741e9e5df4aa3b58d3a44ab312d51ca5650e81c9e4fee7cbdbdf18d1be7",
     "a611f01464e4e3116da5a372ab645863674edfd89d69d401243d069e8f9ba179",
@@ -4000,12 +3997,12 @@
     "1c299c62852b8104a50c9e9dd05fdf47b5f68b50707d9e0c68a47e086b7c5130",
     "cec831c16ae99e804974217c5e19d01744cde9b1f1d56cf82294f49e048d1fb1",
     "bd27ca82ce74529c498764f6d1f061de8c060f14f85c0767643837cc6f43fb66",
-    "3cc9ddc7681bba5406c26539d3bd2d5bb1ce7cfe725182dfc25205a4728c6729"
+    "3cc9ddc7681bba5406c26539d3bd2d5bb1ce7cfe725182dfc25205a4728c6729",
+    "b05d3af170c81ef247d945c7609af5468ade6c9d20612439ed9976177eabf688",
+    "eb947ae6fe4938e4cc282331f701eb363d3d363a0a91b8ee5cdf8c83ef6bb2b9",
+    "85be6f08bbc21bd9c8cbb102747593a2a83111eb9f0030f008258239d5080050"
   ],
   "title_hashes": [
-    "fa79a422bd8241c595404b34f2a58ab4421b0bd4972857d1c79739e9574f7f34",
-    "1432e944c76acdcc27c37d0d203f3845f147ede1b86278272f5ef7f4d525d3d6",
-    "58dfb0b9d1fa5d5c305d5ec80b7e59b05af2863b28ca4fa328ecc58e1be25569",
     "2c226c2a673722eed0fbe30b56b3f3e57eddd9b9a1c07ba8dda942813f7acba2",
     "52acaa6b8231d681497741ba94dd11efc0649370ee6786e8cb1a0ad3331de352",
     "60e1d862bc9bff722d9b239b4c463d8d806e4270236aff026d116dd0f440885c",
@@ -8002,16 +7999,12 @@
     "1a9f1218f8a87fa42ae748fc89a803e6b0718d0674a65625469c49d8c7b25aee",
     "ed40c9181b13aedde800d678a2ebd4392b1827b767b900a6994cb7c7a987514a",
     "ad0fc7d59054006a52ed8aaba2872dd71f01b38524af5463a08a5c3a25edef0e",
-    "fda5d805468243eda1a257e2341bf4cc38da81e4928776c7bb442b0267c0b179"
+    "fda5d805468243eda1a257e2341bf4cc38da81e4928776c7bb442b0267c0b179",
+    "377f294a7cd5ff9bfbad5eba8835ef0d7fd5020097425eb1d18ee39bd2fe5d3a",
+    "dd4a046359211e04028b641d14e685cc0f6d9395e988077da63ff4b1717fa845",
+    "5fc28a478890ad48f44ef12622294aa9926d8bdd262870b4dcbe13faed846608"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CNN, CITING SOURCES: AIR FORCE TASK FORCE TAKES CHARGE OF PILOT’S TRANSPORTATION",
-      "title_ko": "CNN, 출처 인용: 공군 태스크포스가 조종사 수송을 담당함",
-      "url": "https://t.me/marketfeed/1091001",
-      "ts": 1796429318
-    },
     {
       "source": "Bloomberg",
       "title_en": "Read Jensen Huang’s 11 Hours of Testimony to Congress Here",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아 칩 1426억 원어치 러시아로 흘러갔다…순항미사일·드론 잔해서 젯슨 검출",
       "url": "https://www.g-enews.com/article/World/2026/12/202612070706225596fbbec65dfb_1",
       "ts": 1796595823
+    },
+    {
+      "source": "딜사이트",
+      "title_en": "美 배터리 물류 수익성에…우리PE 트레일러 500억 투자",
+      "title_ko": "美 배터리 물류 수익성에…우리PE 트레일러 500억 투자",
+      "url": "https://dealsite.co.kr/articles/174160",
+      "ts": 1796595975
     }
   ]
 }
