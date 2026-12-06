@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796567131,
+  "updated_at": 1796567284,
   "id_hashes": [
-    "ce65b6cd78996b227b7ec869735e214f6ce0429dc5d998b6db151aaa0dae864e",
-    "22e528bd495ad3cf63d8cdde85a615cc51c5c48a6bb37405f6d62e169084f9f9",
-    "3ff3e4c18014b87fa80c547c683b8a10ab8467344b31852975b13fa418eebd07",
-    "d71c306b374e7b7cfd524cb1beb3f98f1160b599c223a08e5495c8db6d3d10d6",
     "851bae63198c2289614e9f7372a52703d431ddd4a2998dfffb7e62f7662653ee",
     "c376e84e71b75dc094f438c119615bf4dedf70abe21edb771cb5b26737525cae",
     "865382e66b35a352ab64def2c2054d87f7d15c7c82baac31ec8ece1a9d867291",
@@ -4000,13 +3996,13 @@
     "b64f05a050b7ed8f5585652654ec90191eeb19545050f8ac89b75bd7294b0726",
     "43052d6bf80ab938fe91c4c6c676871b43c2919c730da26955febbb5ac91d48d",
     "6f3b09c4a10eb5cedc7b9265341e75216cb1be818d6153f7f1970dfd4d41db76",
-    "1298884ec7842549e6c5e768a499a01aefb3b66530a5db8f7a50263ae6c5fe94"
+    "1298884ec7842549e6c5e768a499a01aefb3b66530a5db8f7a50263ae6c5fe94",
+    "57e84e066428669094516b48becced36ca1ef38e47add11398ac05cf38d9e768",
+    "e0cebab27c6bb8a6bebb3ed130e6c9311b6ec9914fba93e52acdd1d25566c7d9",
+    "c618aec5764d48524487c75aa9fa94d1f3c380152254a2e33ca828a09156257a",
+    "bd4dfa6ca18b7fd9665c4b9f77303b4b7af15ea16a98411002194f1f239f8ae8"
   ],
   "title_hashes": [
-    "c49fdc5db306903361527d8ffe56abdcc9cb14cc1ea842d06d296492d3aa2fe4",
-    "95a51ac089836b3331472a018ce4454243818e035e9d3df15d5c40aa7926f1a7",
-    "8d77f95ad4844bcb29c6b0512c7855b5a31e4db498e090b4015f88235b534e7b",
-    "4b2f9c8e87aebfce2b25e7995527b66e4018e31d97e286ebc0f3f083c0013e52",
     "4c655f0db30a1eb33298cf139bdf913f1285ef6ad36087ea2660bf228507062c",
     "1b1874fab13c7da2d29bb42bce35aae56fc165708118a8b3ffb36f8f9961aa71",
     "517be5488b4eac62e7083036afdf05dd9b41dfd234b7d4ea295fba7ea71073d3",
@@ -8002,16 +7998,13 @@
     "3894ef4c03817e117aaaae0c7b0728f15ba755d9f9650b5821f7eddca8cf1069",
     "5b8b524d5579966ac336d74838f63b50d663f5c390a20457562ff46e5d34e4d9",
     "4a7694afcd40dbdc8aaf428c59cf9ab21c4cbb63240bad8097362f34d62f92b7",
-    "adafcb42b7c8f7b1df6cfdd3be78526936d55f868aeb3ded983cecaea47b0ca8"
+    "adafcb42b7c8f7b1df6cfdd3be78526936d55f868aeb3ded983cecaea47b0ca8",
+    "262425c4bfe5d4a7ef9e9100556c9fa6ce8c184c82fd5a84be7d3d1fa49cca08",
+    "e7075ad223a6092d36514fb790be3cb5d1e025727c04a8eba1129ae69b5591ae",
+    "fc2a193479a0ffddd7ed59cf1169b3c6d5e5e93b9b9617bbfb875a937f3ca7bf",
+    "fa5720dc4764930e20eb4cc5ddba90238412f4bf8a7fc630654453e7a14de083"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国商品期货交易委员会（CFTC）：12月1日当周，投机者所持COMEX黄金净多头头寸减少7,962手合约，至92,562手合约，创七个月新低。",
-      "title_ko": "CFTC: 12월 1일 주간 COMEX 금 투기적 순매수 포지션 7,962계약 감소한 92,562계약, 7개월래 최저치 기록",
-      "url": "https://wallstreetcn.com/livenews/3210875",
-      "ts": 1796416259
-    },
     {
       "source": "이데일리",
       "title_en": "[美특징주]엔비디아, 분기보고서 제출 추가 지연 가능성에 주가 급락",
@@ -15004,6 +14997,13 @@
       "title_ko": "스팀 게임, 밑바닥부터 GPU 직접 설계하는 공장 시뮬레이션 출시… 논리 회로 교육 기능 탑재",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/steam-game-lets-you-build-your-own-gpu-from-scratch-title-turns-engineering-problems-into-a-factory-simulation-while-teaching-you-about-logic",
       "ts": 1796567130
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+      "title_ko": "고용 지표 부진에도 연준 금리 인상 기조 유지 전망",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+      "ts": 1796567283
     }
   ]
 }
