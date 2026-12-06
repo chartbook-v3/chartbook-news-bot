@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796518660,
+  "updated_at": 1796518818,
   "id_hashes": [
-    "1cb7a9b342d7330c312fd27bce81620956dc7fb401f86f866e16b602e41dfda4",
-    "8a62334b6f7b5325e51c938b94fb2bbdda7d26dffd2be209e798b9c0ecf419ec",
-    "f442959f92f56ef7bfa62500177fed0c73be3c52e99c023aacfa78dc4377b43d",
     "a90d58c2b6b6c7920d8c864275b0abe40a63dcdc07130730d40c0a350d99405d",
     "51aebe0b0ad9129484c069873f2871273636d9bd703651ae0271fcba08187f3d",
     "0fb88c503e3b429c6d5e88dde5ebf34459e124716459049c63126122f0409cf8",
@@ -4000,12 +3997,12 @@
     "b5bf0f70e837ecb9119d2a148729c0d910cccaa84272be7ad2597b3fc4c820c9",
     "d373b431caa916d77b4e4fa941a0db5ff771bb1ce064622d4346ea63a9eed097",
     "7af76f9de9197f13928027a677199296dbcfc3fd43beb46176335702f973d4b0",
-    "5a6c98420fc9706c97784b20c5e5e97b721d5250d2e4d18eaace49557920bf1b"
+    "5a6c98420fc9706c97784b20c5e5e97b721d5250d2e4d18eaace49557920bf1b",
+    "a27ed308aa8f95d3aac658ddab6a21234531df5ba5f0b5d2f475397aef3d895e",
+    "28cdd18cb34e8be9ce5eb5ec687afc1c2269ac81f85d233e20191430ecea558e",
+    "6d713c51dee2d8911dae89e9bd94e2c19c6aa1e228352e4113a9c7accca1665b"
   ],
   "title_hashes": [
-    "c5f338edcae767a8f61ad886276a34e1ed9b28e376c81454bdcd790e92112e24",
-    "86f34eeb7793ec2ad7cf96daab88a0797a113e196d49fac1d281202cf1fc4aa0",
-    "4f630bc2ff9ca8a7f999038454842665b312bc6cb6d2c2170c22f0baa248a71b",
     "f3c8ff9dde4cc1765e52f44ac5d927377555869b33e4384d72b2d5359551c100",
     "03ae55afad339643cb7221fb451c14348d238bb22e285361021eeba08e051484",
     "5a8cb95bee348545a3b0fe136312d2289e081ca5c4e1145216192ca65ffcc993",
@@ -8002,16 +7999,12 @@
     "00b61faf1f87f8877221a06c1993a422c8ff31e10838f5f56d6c48a1b43f3afa",
     "ea8c1d2034b9b1ae99efb8bd70c51233eca2fa35f3099890e9838a0141c9aac3",
     "d5b92f9858f04d304781265a16723175dfe5818d1e800667156ee01bc0fc6fa6",
-    "79ff0a0d5b1e9b7d0ef76706e5ff18e6b64faa51a2b00b860fccf24fd0b24595"
+    "79ff0a0d5b1e9b7d0ef76706e5ff18e6b64faa51a2b00b860fccf24fd0b24595",
+    "cb913f2c1cf7683db7e268f40726e9cef4e3e4e1de81e72997361391a3c3cb61",
+    "e6e9884bd79e4a242be411c32c44a6a4e063dbe4815c735d881f489a31373e6e",
+    "b2fb54616121c3b445299bd527f5063625e7b1a7572febb53123377b006d644c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "WH SENIOR ADVISER HASSETT SAYS PRODUCTIVITY COULD BE INCREASING FASTER THAN 2.5%.",
-      "title_ko": "HASSETT 수석 고문은 생산성이 2.5%보다 빠르게 증가할 수 있다고 말합니다",
-      "url": "https://t.me/marketfeed/1090736",
-      "ts": 1796397458
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Oracle slides 7% amid broad technology-sector pullback",
@@ -15004,6 +14997,13 @@
       "title_ko": "美서 싼타페 두 대 중 한 대는 하이브리드…현대차, 역대 최다 판매",
       "url": "https://www.fnnews.com/news/202612060949085686",
       "ts": 1796518385
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "반도체 29.9% 늘고 비반도체 1.5% 전망…관세·칩 통제 겹친 2027년 한국 수출",
+      "title_ko": "반도체 29.9% 늘고 비반도체 1.5% 전망…관세·칩 통제 겹친 2027년 한국 수출",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612060924181478fbbec65dfb_1",
+      "ts": 1796518817
     }
   ]
 }
