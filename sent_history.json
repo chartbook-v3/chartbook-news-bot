@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796566510,
+  "updated_at": 1796566661,
   "id_hashes": [
-    "aff3ae0f4a1978e55a67a72afb61f5a4da4627794d47428061b2aa72acb29104",
-    "0cf3be9856b7ce37fb2d7d5b238a3a5ccc4372cd33795c8409c17e4d607c4b7e",
-    "1c5ec8ab4d11d248c8d4293d3ea8148daf27f9bc2c833d4d51c69a728b2879db",
     "2960d851e7eb9a8a92afb0105a697f3fc627d10b294d44cc6f97bcae5e77858f",
     "724cc1a4b5ed2965df3a316526a1e70cfe30c38cb6462073979825b25295e0ea",
     "8e61575755c9a611b6c789d4a79c641442381ff772a9737761cb861ef5b8ab2f",
@@ -4000,10 +3997,12 @@
     "0bd42716b9d45da36ea1a008705bb238dec6aa5c8a2637940d889f62ed8ba281",
     "17a9a5f36769496a3450970820dd4e004c9adcc9e3c195c0538111cfb348017e",
     "9cf50543c03928ae3735cffff7dced5eafc0cee3ee58893f10b15f49e8421dec",
-    "066a5f0ee3f8c92efd91c08d7e465ba228cd6f16312823009234139dc9db11e7"
+    "066a5f0ee3f8c92efd91c08d7e465ba228cd6f16312823009234139dc9db11e7",
+    "b935b4d070677be38acb7655e8f2c1570c9bec1a614247b3988da41d95eef844",
+    "36a9ee47f0faa7af69875724593ceb439a1ca4e574465546f74f03fd88890c9b",
+    "ded08eec6bf2bdefec5ab6c92d7bf1e531598b5deee90f34e50ad523e7fbbfec"
   ],
   "title_hashes": [
-    "cbf53e04ae6f6e69ae6eca3dc5f2a00f86176b808818e428c693e363c97635cd",
     "b61e232fd3dfbf5bccb1ec719d4bfd466900c7ee4b3e8c5ab3c689b36e899f9f",
     "90308f5691e36801db19fe84f8aae828276721f283d63142cceb964a4c8059c5",
     "3d081809680ac6e0d2991a97e01ec9a60eba090dd100d56f8102fad1ea57e57d",
@@ -8002,16 +8001,10 @@
     "00156dee66a410be9a93e4cf01c9f5f1bcaa86c25eaa49f5eed53ba9e84fa61a",
     "8a601c2ebe6c7a1ad85db8dbafdb0542fc189d65c836eaf5b8b6b3a707cafeef",
     "f99e81b070ce0ef83463e1db9cd170febb664e1e6e26b91ed2d50f92602c321d",
-    "7541d2ed6fcde6155dd001bf8bfeac93a6672c2fb43959c05b92ee2e544f513d"
+    "7541d2ed6fcde6155dd001bf8bfeac93a6672c2fb43959c05b92ee2e544f513d",
+    "fa1b9b3332ab7379ce3451041617dc129f5769ec0e76cb0ed90b1aea19f65969"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "俄外交部：美国在太空测试武器暴露其谋求太空霸权",
-      "title_ko": "러시아 외무부: 미국의 우주 무기 실험은 미국의 우주 패권 추구를 드러낸다",
-      "url": "https://wallstreetcn.com/livenews/3210869",
-      "ts": 1796415655
-    },
     {
       "source": "9to5Mac",
       "title_en": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
@@ -15004,6 +14997,13 @@
       "title_ko": "IMF, 우크라이나에 약 16억 달러 지원 예정…총 지원액 39억 달러 달성 전망",
       "url": "https://www.financialjuice.com/News/9881968/IMF-Pending-approval-Ukraine-to-get-about-16-billion-total-payouts-reaching-39-billion.aspx?xy=rss",
       "ts": 1796566509
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Navy Chief Says China Is Watching US Iran Operations",
+      "title_ko": "미 해군참모총장 \"중국, 미국의 이란 작전 주시 중\"",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
+      "ts": 1796566537
     }
   ]
 }
