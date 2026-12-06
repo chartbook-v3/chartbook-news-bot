@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796561093,
+  "updated_at": 1796561245,
   "id_hashes": [
-    "6c40869833898878f60b6590e269085207ecd68b74a001feee687b96abaa0087",
-    "80d94535903d65b5d191102c5590b6335a3b8eb273adbfdbaad0a7b93494528b",
-    "0907c07df34926d5e636a5aed8f417890592b79b06e89531cb44b1270fbbb9cc",
-    "5d9fff19cd0c353ce35a73beb597e05c3a67885bbe3c93a5c9b5e4b511e41b6d",
     "15de3cf90cb244d0f5b331136f8747b14d7aec19b02c9c20f3ee62338783e5a4",
     "e5e8e2ae06a97a6887b6593eac7f1b9833a8c7483fd35b718ffeba451cdedb7e",
     "ada5fb5b6bc594c45fdb1758cdcbb3e62bfaeb85c318e5dc05db5fca2ec4fbdd",
@@ -4000,13 +3996,13 @@
     "047bac0406e241797a49e457f2efa1f679a0e384dcc9396d129fe1524a8e3364",
     "5f6aa6f524fecae937f68e8f46dedd57787f6f35168fa965b6e40f9aa3afc2c5",
     "5ba71d23f3f8570a5d7f566427eec44a7000fabfe4772a3053c8f0ce39e9d783",
-    "574d5ff6a8be83d156113a4f03c54916e9ad8d8916bde74fc2a3c0fca3956991"
+    "574d5ff6a8be83d156113a4f03c54916e9ad8d8916bde74fc2a3c0fca3956991",
+    "e18d91b80aa6c476ba63caa767b4da08de97dde16f0485b906c25e7a08d5b562",
+    "c22924cc52a75d61fe00daa08f6b8a6f916338da3e93fe03974f112067cf6a3c",
+    "a8d1418d19416d97885b91635287e621e41cbf7f98b1916bdd7593c4f4a05ca7",
+    "99ccf24b398d907769de26c17d122e4abc11bbfd194b56eb4df7f65743e45679"
   ],
   "title_hashes": [
-    "15ee4ffa086113e5cae35835693d5d40874f6bee4552834fbccd2fafd8e65d1b",
-    "792879cd27acd5ac00bf42668e3d5f6c4f2d57c9f83c280fcbc9f9d383a35e11",
-    "5a3c9abd2715d1fa772fbddda9fc002712ea39a65f455c5b1f2634401ce31736",
-    "ab0626de458785576bb481420ca85291ca70ab281bb8e395c11a4636c0a813d0",
     "e48e13a7709ad9808381fc712b9f0a5ea79dfe8030f5a4ce29244728c53c688c",
     "0ce452f77fda5bddd29baa34882953e27e397c72b4f405e299e0ba64fec1d18e",
     "aefdf04825c49f6f98b3503338a1d5f67cec27eaaa58678fe04b59ec2c6da9d7",
@@ -8002,16 +7998,13 @@
     "d9f1198f22d536d5cdd7edf496a45a5fc5bb7b6e7c1107767f10399b9af3a28e",
     "b2b90f845a7fdac22d04ff7051369eee72dd3ae3b097fa75a8e89067930e1a33",
     "648dc5737e3482cfe05fadac4b592948f31c8931940208d9f05669b8f47f6054",
-    "9f43f0fe903ea310a65d4f796277019bdff6c3a779186ac99c13bc9610b1f1d8"
+    "9f43f0fe903ea310a65d4f796277019bdff6c3a779186ac99c13bc9610b1f1d8",
+    "79f46337d7640d617677ae5f8d49cf9e6896c2ab0d3524d7040a908472314174",
+    "87c19014d0e6804a2cd8e19a9a9c08a9abe4d3a22d62d0270ce7173e9affaffa",
+    "56e6942b73dc03b0be466fb521f31b8c4d94a0a5423048eed6f2bd7472c4904a",
+    "1f7164314a4637dba2669f3ec6898ba57f57f08bde3c028767fa9d8ec91395a7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Felicis - TheInformation.com",
-      "title_ko": "펠리시스(Felicis), 디인포메이션(TheInformation.com) 인수 추진",
-      "url": "https://www.theinformation.com/topics/felicis",
-      "ts": 1796411885
-    },
     {
       "source": "Bloomberg",
       "title_en": "Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
@@ -15004,6 +14997,13 @@
       "title_ko": "YTN 공기업 지분 매각 부당개입 의혹…특수본, 추경호 11시간 30분 조사(종합)",
       "url": "https://www.news1.kr/society/incident-accident/6377690",
       "ts": 1796560792
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Intel Could Bring Back Hyper-Threading For Hammer Lake CPUs After Its Removal On Core Ultra Processors",
+      "title_ko": "인텔, 코어 울트라 프로세서에서 제외했던 하이퍼스레딩 '해머 레이크' CPU에 재도입 전망",
+      "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/amp/",
+      "ts": 1796561244
     }
   ]
 }
