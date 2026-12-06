@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796536173,
+  "updated_at": 1796536328,
   "id_hashes": [
-    "bcccaea535c6c3533bfaab06d47d7d758038ae6067272d30f54dda7164f317f5",
-    "a9eac6df9945220d15a10bdc40f61fa1e129511d841b5a853f77dcedbbe8953d",
     "3db97d8e76a150b93fcbf4b14885276a544a2c01402d7347c087ced4ad97f2ee",
     "927f38afde93fe5e7d30c75e6b66db109f29d559c9164f4e3009c6518a4bbb23",
     "9117cd109e4524c09dd2ef32f8bb4b8fabb5fd76304fc3256af14690c9cd3051",
@@ -4000,11 +3998,11 @@
     "b3121a17f950ae9f11c0635c7926232ebccde1823a7514e37ae14c9a133094ad",
     "cd5257c10046ba46c1830745aca86822c84e0a55ff8b34154110ef9f8323e8c7",
     "f5bbe6297b355168548e3eaecc5d4d99f4f9b800dbef03f2f47e7ad6ad4f8720",
-    "f1a7ffbfaa174166a1abd75b218ca71cc8f54f3ab6427a9b7d5494ac40812b1e"
+    "f1a7ffbfaa174166a1abd75b218ca71cc8f54f3ab6427a9b7d5494ac40812b1e",
+    "860ddd7d4fd5031016c6f5a7f29ff504f5c878b475d6366df595bb2d18d14c46",
+    "d422a619eed42cbca4623c454b596636b95bd3ffc87dc2f4b46e5ef6caad6d68"
   ],
   "title_hashes": [
-    "3fc51368224ff9c9f5f2c4d5c3e2e9da6a73bafff98c97740f8582a86b2cdb15",
-    "095d5edb5598735c3dc966a7a6cfcfba3586d2014d0b3a71d5e0759f4e54af3c",
     "98ad0b2ad51f207cb6f101691ebeefe43657232fb16677262e474962a28ec045",
     "609fb287f055a8243f31e006b1ca1a571b1b1be5969bcdca3a88a18ed5d05a8a",
     "e3a3f64518875b017a711b5ba34ef52e0657780fe24b4bd8d5127fd212e40633",
@@ -8002,16 +8000,11 @@
     "b301b845f0840316aff5ecd98b675e3c74a12e768238413bbd917a391e71f0b7",
     "eccc486a69ffc0118e6464e7a65cbc0eb7d98e4c61ac9694b4c0d7e90c8d34d0",
     "02c672f5be010c4e0a5713f2beda9e5c606fc8ce7aed3600f4c045479f572935",
-    "33da40b25cb829b0d06349636a36d0fcfc3e93562db9ecb6464a689af2dad5be"
+    "33da40b25cb829b0d06349636a36d0fcfc3e93562db9ecb6464a689af2dad5be",
+    "53b7f7eec6cd36e489162c5f23651ed408ccba29666214a8f12671c2941fc2e8",
+    "2b8b44b77c4e3d2d871f1168a14daefc8d1f7006f5c2b55719731e3b6ef08644"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Nikkei Asia",
-      "title_en": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
-      "title_ko": "일본 보험사 Daiichi Life, 사이버 보안을 위해 Anthropic's Mythos 배포",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-insurer-daiichi-life-to-deploy-anthropic-s-mythos-for-cybersecurity",
-      "ts": 1796401102
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Nasdaq drops more than 2%, and these 15 names are fanning the flames",
@@ -15004,6 +14997,13 @@
       "title_ko": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
       "url": "https://zdnet.co.kr/view/?no=20261206142902",
       "ts": 1796536172
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 英 채텀하우스 “韓 경제안보 전략 배워야”…조선·반도체 경쟁력 주목",
+      "title_ko": "[단독] 英 채텀하우스 “韓 경제안보 전략 배워야”…조선·반도체 경쟁력 주목",
+      "url": "https://www.mk.co.kr/news/politics/12227081",
+      "ts": 1796536327
     }
   ]
 }
