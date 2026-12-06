@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796585704,
+  "updated_at": 1796585855,
   "id_hashes": [
-    "adcc00aec84e2bf799d6ab7654401a7ba07c76cfe352abcb1905d109b0e44e94",
-    "22e5a801d7c867789cdead7fc7d1b28dba3a3a32b3fb5037234b3a323f4249c3",
-    "6589c0ebe0329ef439f8b5e5868d872c709ae3517789ef0684a28a1688934a91",
-    "54384e9dcc15f618a68e7d338789e17c5fd6e57f4f41cb5945444276927c00a8",
     "740fdf96b99438097bf577dfbdb30360a8c183ebb2c2ea9cabc34e7f7e134f28",
     "0cc944604519d3b37f7ad7afafd78691a9cd4ba2da3ac851b2408fbf76fec0ca",
     "40d2bc245d1464c34c62fdd6c9a3d771d74619eea1f237386f712629a9a3affc",
@@ -4000,13 +3996,13 @@
     "b7ca0ea08e38b8f549ec4b34471e1f915e422f97ac47fd8f52ca6886970b57c7",
     "4ab794037494b7f459499e148d5f64e15e54de3b86f02ad84be8aa36d5bdecb7",
     "7de91b2a334ec720ff63860a58b4def802ccf84073703977949ca723c8d8fe43",
-    "19f0b7f992bb47a9def465e8f7365823cf08cd6f1a2764ab31ade410e4ec9278"
+    "19f0b7f992bb47a9def465e8f7365823cf08cd6f1a2764ab31ade410e4ec9278",
+    "a00bc64411ee4197dd075a949a5d4117230717ba8b9ef1282555f9ee82c194e0",
+    "0b45824c6643e88179fc65f72aa3c5b586ecb8201248e1e22e7ad3aa66d03daa",
+    "9ee7790925c607bae6c4ef4d97ca380f3b8d9c5de01aaa622f2bc62021a59e9c",
+    "ac12155100b521ad84dc3de8f42e3927953bab055560853add69d7eee5216dc7"
   ],
   "title_hashes": [
-    "bc1e03abed388b032db03f125c3cb290cebe8c219c2d5540c8677aded5e4ae9f",
-    "02bb94b3e5ef0359f7fba3dd663088b47f6c7f5f964d534c51519edc6b3b7aa6",
-    "a65af2352025279efd7f414c39749465ff9f1493a2fb3f5774a02423d7e35b1e",
-    "5262f1b272f095f0199ffcf42e15f9f973fea4615930e97f5ec384e411e67a10",
     "dff48dba88dc96b0db63fca249f0c48ed312a275fbabef633838f47b724ec880",
     "2112cadd763a325aae8591357b4584400fdc7556c8195484088dc380d7177ce7",
     "4c367ac8466f7babc281a384ff3fd9d362526d5fbd719244b1998f4c38fb4748",
@@ -8002,16 +7998,13 @@
     "a8470a5068806cd5acc5dd153300c8ba28c98746e065ffeb98c2920f6f4a07a4",
     "65252e12fbe32309b3aa22f208eea9399507ebcbd3da598af00475de4a0edbdb",
     "0770335e64ab53a876b8e1c5d8c4d4760b2547e915102e77be8c424f3ed2f569",
-    "300103ae0a162e84805a5e75ae7661fa5379a79e7412153ea2a4ec421859aa41"
+    "300103ae0a162e84805a5e75ae7661fa5379a79e7412153ea2a4ec421859aa41",
+    "60bd0aa249272f7304724df07bbedf94075bd771a67aee2b7ab8f0f272423c41",
+    "05d6dff8535a89df57449bdae64d7a7b6c5127058a2909f22c25b58b329943ac",
+    "f344742886e89ab200ba9529c36924d2554a60a241abc38477b30ded535f428b",
+    "36805623ba5d77081845f085d1c00c9adbf7127833f20c59c56584a13504c0ce"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Nvidia: Former exec Puri part of board investigation $NVDA",
-      "title_ko": "엔비디아: 이사회 조사의 전직 임원인 푸리(Puri) 엔비디아",
-      "url": "https://www.financialjuice.com/News/9880889/Nvidia-Former-exec-Puri-part-of-board-investigation-NVDA.aspx?xy=rss",
-      "ts": 1796421457
-    },
     {
       "source": "WSJ",
       "title_en": "Wall Street’s Jensen Huang Comeback Party Is Running on Fumes",
@@ -15004,6 +14997,13 @@
       "title_ko": "비트코인, AI 암호화 우려 해소 및 일론 머스크 발언 힘입어 반등",
       "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
       "ts": 1796584652
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "SK Hynix, TSMC Reportedly Look to Cut Dependence on Nvidia Amid Jensen Huang's Woes",
+      "title_ko": "SK하이닉스·TSMC, 엔비디아 의존도 축소 움직임 포착",
+      "url": "https://www.benzinga.com/news/26/12/63902152/sk-hynix-tsmc-reportedly-look-to-cut-dependence-on-nvidia-amid-jensen-huangs-woes",
+      "ts": 1796585854
     }
   ]
 }
