@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796582667,
+  "updated_at": 1796582832,
   "id_hashes": [
-    "f5eb8870585c7a2807b1468982ca8252395724e365edead691cec56c0716b1a9",
-    "63c6f6844dbeda9585d13d5abfc4677654ca7ef5864c141ed4ac3466af95979f",
-    "38b6898d654b8ad50ae01dcd1bd4f90ffb4213e7f61b32b245d5a03ac3887311",
     "3944a7f82d0a903115e46487d15fb3dd6fe29319f28fbecc4c22c7bd6e7c125c",
     "b1b1615086e40c5d529324cbdd0cb44f6140fd68b375f527ae572dc86cb579df",
     "8c01e8407c1a94ce6bcb58d45d56d4eb528a620a1b363ff8c69b4ef94c3ad5f0",
@@ -4000,11 +3997,12 @@
     "df028de828a062c9c899f96a8f01a9300273db8f9fc928d6b8d9d3b6d160de49",
     "62eb7755defa14fc31adf29d923228648b34db859d6747a0dcad72cd811ffff7",
     "05bdcf68ee4fc1088e6c89bf666c9c8d2066b8c863737bc5308c8a45ca613745",
-    "48e58e7dc1bddf3a58fef0e7a6e1ce164256228b54d9cb5ff4bb87517077f843"
+    "48e58e7dc1bddf3a58fef0e7a6e1ce164256228b54d9cb5ff4bb87517077f843",
+    "4a16234afd41f03a30dd46c0427d772c3150db88c36ef766eb40fe622ef9a6a4",
+    "04e8aea0a410a51e5bdadb6084f0276e1dc2617f32e83fa086a9d9c50cef4f03",
+    "62ee3c3b95ad72eda791123347ed02549301aefe354280a73c8eda2bc25e67b5"
   ],
   "title_hashes": [
-    "88d44d57c2e28743980697ca236ca1156980c0cc6e879e9d4ab9376c1cafd444",
-    "9409437378bc22a71c089d990e676b68975f3be06ae45861a4d274ed0adbd36f",
     "829baea1fbf250071dc74d0c5d9f727466623a025090a3454b1f2e530c5feffc",
     "5c5a3a37cf0b595279a0319a5cbb9aa1ab6ffccfedc70ed09e716f18c9906ebb",
     "faf11ecadaa5c94a7e5e61ecd11f5452abf3d9cac273b5d56079c21da69c5cd6",
@@ -8002,23 +8000,11 @@
     "3e7750813f8fe37b7d2904950d30fb63ce76e08fab104abb03d8e702b332f30a",
     "224fdccd0aba70ec336da01781974757c59b4c2b631e9e1b81a644a4b4f8bd17",
     "c5bc36691aad9c3c56c7a4bc3790558690a3218ae79f877082bd7f03acf48c06",
-    "a1e2249f1099a698ad5525f8f8a17f204a196cc573b60c2d73afb35ecb1effe2"
+    "a1e2249f1099a698ad5525f8f8a17f204a196cc573b60c2d73afb35ecb1effe2",
+    "794885fa9e665a04fbea87fa6b4afc9eed498fed0d05af19fb1ba4dba2c705d1",
+    "a06bea953e9a00c585f2202fb9518d84b92e4d558ae96c71a239b842dde0284a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BITCOIN PLUNGED NEARLY 12% TO ITS LOWEST LEVEL SINCE EARLY 2024, WHILE TREASURY YIELDS EASED AS RATE-HIKE EXPECTATIONS MODERATED; HOWEVER, MARKETS STILL PRICED IN A 25-BASIS-POINT FED HIKE NEXT WEEK, WITH BRENT CRUDE AROUND $91 A BARREL.",
-      "title_ko": "비트코인은 2024년 초 이후 최저 수준으로 거의 12% 급락했으며, 금리 인상 기대가 완화되면서 국채 수익률은 완화되었습니다. 그러나 시장은 다음 주 브렌트 원유가 배럴당 91달러에 달하는 25베이시스 포인트의 연준(FRB) 인상으로 여전히 가격이 책정되어 있어",
-      "url": "https://t.me/marketfeed/1090951",
-      "ts": 1796420890
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "REPRESENTATIVE MAST SAID THE US SHOULD SUPPORT NVIDIA’S SUCCESS WHILE REMAINING CAUTIOUS ABOUT CHIP SALES TO CHINA, HIGHLIGHTING THE STRATEGIC IMPORTANCE OF ADVANCED SEMICONDUCTORS.",
-      "title_ko": "MAST 대표는 미국이 중국에 대한 칩 판매에 대해 신중을 기하면서 NVIDIA의 성공을 지원해야 한다고 말하면서 고급 반도체의 전략적 중요성을 강조",
-      "url": "https://t.me/marketfeed/1090952",
-      "ts": 1796420892
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Nvidia Corporation: Material weaknesses did not result in a misstatement of Nvidia's previously issued historical consolidated financial statements. $NVDA",
@@ -15004,6 +14990,20 @@
       "title_ko": "카타르 총리 \"외교적 기회와 무기 포기 없이는 분쟁 중단 불가, 군사적 긴장 고조와 협상력 확보에만 집중 시 진전 없을 것\" 경고",
       "url": "https://t.me/marketfeed/1091508",
       "ts": 1796582666
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "QATAR'S PM: THE QATAR-US DEFENSE PARTNERSHIP HAS ALWAYS PROVIDED REGIONAL PEACE AND STABILITY, WITH THE BASE AND COOPERATION MEANT ONLY FOR DEFENSE AND REGIONAL SECURITY, NOT FOR LAUNCHING ATTACKS ON NEIGHBORS, AND THE RESPONSE TO A THREATENING NEIGHBOR IS NOT TO ATTACK IT.",
+      "title_ko": "카타르 총리 \"카타르-미국 국방 협력은 지역 안보 목적일 뿐, 이웃국 공격용 아냐\"",
+      "url": "https://t.me/marketfeed/1091510",
+      "ts": 1796582757
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "TSMC 美 5공장 착공에 카페·은행까지 따라갔다… 대만판 '작은 신주'의 현실화",
+      "title_ko": "TSMC 美 5공장 착공에 카페·은행까지 따라갔다… 대만판 '작은 신주'의 현실화",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612061746293030fbbec65dfb_1",
+      "ts": 1796582831
     }
   ]
 }
