@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796546494,
+  "updated_at": 1796546645,
   "id_hashes": [
-    "f7bf2bf4f55e16113a6232ff9e44db5c8b238aab8907e340bbecf50ead5e7633",
-    "0cfeb67325eb2a8408a915e1825ad3b1f44fd2ac16691cdfcb54e05a1db7d04f",
     "a6c318e22b95d0c6c7568a5bb66368bd77188217f6d26d2efa11b134f0394f05",
     "021286a84c87f106a1755309582f104a81d3ae06d8db18350f2982ccccad725f",
     "c987bcc435b2b3ad221c56b26c9fa8d822ba9219b18eb9228bdd61863572247d",
@@ -4000,11 +3998,11 @@
     "6ebe73221897e6e59233d85d2a6afeb5a829113dacff3ef92847644c31aa288c",
     "2a24c18fd35ba8d539ccf3eeff1d3b6d1f8b2950a1daeba29ec440b25ba4f927",
     "1a69d10fa00d91a2a6f52eb9f39045481ed0a07e4dc50957a77f17629a0f1f7a",
-    "92fac745d008d8a3b3244c7443ba097c85ee17b67d1de8efde47e84048acc77e"
+    "92fac745d008d8a3b3244c7443ba097c85ee17b67d1de8efde47e84048acc77e",
+    "5dbfed280e0ae977b63e7f0f032c46a7d8109e9795e1f43bd82c9352a76e875f",
+    "ea4fc07ab348029a9140a217de51dde7cc398980687edb7065ea24ec134354f5"
   ],
   "title_hashes": [
-    "648ebde13e9332abfc7bc5acbda8523dc107f4d74622da647660d45fa16706cc",
-    "a169bc19729c59f4781a21aa371586a86527c4ef33b5c28ec824259ce409a01c",
     "97621bb9e09c13871994e30a64fa113ed2dabbe26eee34d2da69c4331e460812",
     "d178cb8da417e56c7754e8a5f59ffcd64d59c475de3e5d55c85dd7228bd94f73",
     "4c0266591d7bcd569fb463a3279b0407ce269e156e18353c717a87b64fedefff",
@@ -8002,16 +8000,11 @@
     "7f213cfaadee6f551eedbe687c24a640776caef536d6dd7c64055af54409cead",
     "08eb6246422a065adc292d04bdb6b51b03c028146e154ecd6025b2d1ee764bee",
     "8a10dabf6d7065f0c8417d6f20e94611220601d0c84a3dff3de2bfd954c473ea",
-    "1ca5884761e1a6a187f1280664de07571e7ca6ba7433b4f97808917d0869fa70"
+    "1ca5884761e1a6a187f1280664de07571e7ca6ba7433b4f97808917d0869fa70",
+    "5fd8c36535ae303dff4d0c3362c9f81b25d1040f0443453bcbed7ba006e0fc87",
+    "e6f7cdeaa1abedde11dfb25f933170f77f9129c8281162ddb3132550097e9b15"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Jensen Huang’s Senate Hearing Shows Nvidia’s Woes are Far From Over",
-      "title_ko": "Jensen Huang의 상원 청문회는 Nvidia의 불행이 아직 끝나지 않았음을 보여줍니다",
-      "url": "https://www.barrons.com/articles/jensen-huang-senate-hearing-nvidia-stock-49cfae9a",
-      "ts": 1796404954
-    },
     {
       "source": "연합인포맥스",
       "title_en": "분데스방크 총재 \"금리, 다소 제약적인 수준까지 올려야 할 수도\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "환율·채권, 연말까지 원화강세 지속 가능성",
       "url": "https://www.hankyung.com/article/2026120623291",
       "ts": 1796545900
+    },
+    {
+      "source": "한국경제",
+      "title_en": "단순 사육 넘어 '기업화' 가속…해외 수주 따고 스마트팜 구축",
+      "title_ko": "단순 사육 넘어 '기업화' 가속…해외 수주 따고 스마트팜 구축",
+      "url": "https://www.hankyung.com/article/2026120623461",
+      "ts": 1796546644
     }
   ]
 }
