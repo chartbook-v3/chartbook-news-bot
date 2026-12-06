@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796584499,
+  "updated_at": 1796584653,
   "id_hashes": [
-    "c406fffd1d25f7fe17dce9bd8a9586eda62610a1bc07724f625a1ae55e32a41d",
-    "f5662e170de1313e7fc9bcab8213d57910b0e48f726f161074d71a7c81d95c66",
     "250df0e30fea1db31ef9204d2a5577946fce9ef02f752ee5824dacdfdb257ee5",
     "359a3d0c6e0f5ab665ae588aa17afffeb416c7b85b0598ada077423e50f19f2a",
     "e0f334e606387ecdc5350e6beff86f411417b1124c038269ca7af239446c7ac2",
@@ -4000,11 +3998,11 @@
     "3cf2048b9e1e61b0723bc20dde40fc3bd99b081665fddded0bdac19fcba0db83",
     "89353d317026329d8b3e44f53006d8dfe38e50c61688d91f6e3895f4442dec66",
     "31b65ed268b3fff24daeac7ea66608aef0b52e845c3883ac139de268d9c4dd85",
-    "75e118e537d4388bcfdfb7b7859ee3c2ed53eb35cc17690e47680db48666b2fb"
+    "75e118e537d4388bcfdfb7b7859ee3c2ed53eb35cc17690e47680db48666b2fb",
+    "f64f9b407d794c15d4f86744588caa2cdf6e6f61052bd05d6cd1dccb70feb260",
+    "5a2e48e96de80ebc6143aa3c137bd5b933d80e47fba6a348110b348c3809f732"
   ],
   "title_hashes": [
-    "1903a0eeea87c9de389f89b3a8fe053512dd14f3982ec88aded9f2bdca8c69a5",
-    "4883bb007c97371c63c53b0b47ec4f6574f844ec452fe754dc6f2c5714799a85",
     "4380b436a22885b75403095668f9e81ebe85c19a2d53c37edc7a32d2ecd4c836",
     "6554d8bad148eff9854835a051a5b173f7704d6e7bead539b03c1c5d8551af9c",
     "d5fedb10dde924c5757cfd8e39c3259a06a665040cdda3a68fa87b60229043bd",
@@ -8002,23 +8000,11 @@
     "16d9757b273cc88f301f36e18e948b8eff31c3b5a1c041b6c5f77415f631b3f7",
     "00b4e9c21a7cba133aec51238cbfc1b88dc1f75de19c7cdcb919f844e887a640",
     "3c29e06ba369cc8d3d5da681405ac8136bb102b5ce8d98f890cc685b08a90a27",
-    "4dee6066adb3d5cd526749542c337ff0e23ebcfc1049728564e9b6b0bf22f4b5"
+    "4dee6066adb3d5cd526749542c337ff0e23ebcfc1049728564e9b6b0bf22f4b5",
+    "e11db746df373b2d999ee96125b5e99855d034aba62271c3a4c34c626ec3ad5c",
+    "93b7146e33ba8d30abe186afaec78e302d5c89ed3fc89c97ba3601b4f59fabc3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NVIDIA PROBE INCLUDES PURI'S RELATIONSHIP WITH SUPER MICRO EXEC",
-      "title_ko": "NVIDIA 조사에는 PURI와 SUPER MICRO EXEC의 관계가 포함됩니다",
-      "url": "https://t.me/marketfeed/1090961",
-      "ts": 1796421453
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Wall Street inicia operaciones nocturnas: qué cambia y qué riesgos hay",
-      "title_ko": "월스트리트가 야간 영업을 시작합니다. 어떤 변화가 있고 어떤 위험이 있나요?",
-      "url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
-      "ts": 1796421455
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Nvidia: Former exec Puri part of board investigation $NVDA",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프 \"연준, 금리 대폭 인하해야…인플레 아닌 디플레 있어\"",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448224",
       "ts": 1796584498
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’",
+      "title_ko": "ECB 물랭 위원 \"12월 금리 인상, 필요할 가능성 높아\"",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/ecb-s-moulin-says-december-rate-hike-probably-necessary",
+      "ts": 1796584649
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Bitcoin Rebounds After AI Encryption Scare—With a Boost From Elon Musk",
+      "title_ko": "비트코인, AI 암호화 우려 해소 및 일론 머스크 발언 힘입어 반등",
+      "url": "https://www.barrons.com/articles/bitcoin-price-ai-anthropic-openai-elon-musk-bb560082",
+      "ts": 1796584652
     }
   ]
 }
