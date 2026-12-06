@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796558654,
+  "updated_at": 1796558807,
   "id_hashes": [
-    "44de9c76de4894196de0000a01086e110018bed47aeac4f6e8f7e083f228e1c0",
-    "8ad5ce468570e61eca6a63c8781cf459f957790a41640ece3700ed0a2d620876",
-    "9f9f5b24c5ed6f82884bb9995de71edfc3ae7ecd9f4cb6a87a39c532405adca3",
-    "afba994e37c488452ac972a429705aa0728d6b6d9d471ab6f8769d68bb4a4555",
-    "bc32f44a7a006a6a6a7af66fc3adce5a773d5c6cf04ed2c04eba0097c06a5383",
     "a9419a4783ed041dd3f7db89fdb23fce2a10dddd6fe84d322d687a2ec30bb44f",
     "a0b6ce8e12f31a4dce25dd63bbd9a48ebbd29c2c7f2b92196877b93fbeef2438",
     "5314df5443ba370f0f511292466c99d3d68c933228a8466a7332e52f42ddee1f",
@@ -4000,14 +3995,14 @@
     "1746a8ef1c71e006928a9061880bf4f3fcc147350c40170a4eab3002f24aaf77",
     "48f43810e7cd249712025b8ed7f8700d75a8502a5f89f8fd0f57343e43eb2b68",
     "bec4c5d8a6a7346b87ad88d82444a5cf64fcf229d58a72f65966134da7c583fe",
-    "b0fc043d0e58d1843d01ace5a8e580e6b42d6646d046b3afaa77d45fc08b191a"
+    "b0fc043d0e58d1843d01ace5a8e580e6b42d6646d046b3afaa77d45fc08b191a",
+    "682b5909e57f90d1359efb9c7bb76040f2a0621a3c912a54f47f1814112e0086",
+    "a470ac532201ac5d9b59011056813e79895270b762f72c7df3c3030527f7162a",
+    "2e1cb4c8973fae9ffe97b83129202a55cca7896a098140243dd147009b0440eb",
+    "bc22449a96ad754eae3da3a5db23ec4980851fbcd42e2ffd6046093afe00c3c0",
+    "7b53011439011e097c090d8e78c950287f3ed16f8c78bfe5f03a807a69bc529e"
   ],
   "title_hashes": [
-    "7c4f4dee9e6454ad3a69db74a7709b4196684c65871b94a63f7eb8d5a27d2fb0",
-    "54c829238cafee93f35cc0ed8bd327c68481c12ae6a888e7ef4059cc63fd89cc",
-    "77bc1894ef4e7838cc1cbc7fb19517ff3fab0a3d70b417d1bace4eb74fa72fcf",
-    "32d144d54f21b8fe05b937c3161384321738502d26e9e0b4012181aef18d9b4e",
-    "3b4bd02dc6b495af29e896f54f64e009a356f3b7904c736da483cdb41b35b7c7",
     "5f52010d6e59ed215bf148ad9e56357d0297c50093057fc9d71b8a9c53ac1a4e",
     "8fec062ef1669b4b4d61263c6e91b56813a008548cd2797ad157b712b818cc71",
     "21704e2664828b939532942e56dd510b5602c933e4a175c85267559cbc1f9606",
@@ -8002,16 +7997,14 @@
     "0ee7fd0753cc781e4556704369040f477a3d4e704ee203f8cb9f6b98d4736ccd",
     "8856daaf9440260bf1f849f31e09e07eae5323bf9df2cb70b0b4c5a366390124",
     "fa423e55289efc4d458db61ed8849cb2cc7913210907c88cf405accc6d4c5b7b",
-    "5fd05deef6946ee2a9db8bac0b6409e0ea3fe4c04856c7218369ad386858197b"
+    "5fd05deef6946ee2a9db8bac0b6409e0ea3fe4c04856c7218369ad386858197b",
+    "e3ca3e228448826632ef943ccd4192624df958959d1e6295749743010231198c",
+    "136cd46c34e4e5990cc7037a3a3b6627092936a5962c42e927dab92dca1dc37a",
+    "8d456ef13918ea5637f85fd7668144439a8f0fdfa1345b28a916fe1674269174",
+    "9bf558ca82904c427438ef3fc21ea8b90cbd43a758ffc680c53aa4720db398fc",
+    "ea561e60853ace149b6368907bea80d2f02279338fc854d17854689c9e1cd74d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: BITCOIN CRASHES UNDER $49,000",
-      "title_ko": "방금 들어왔습니다: 비트코인이 49,000달러 미만으로 추락",
-      "url": "https://t.me/marketfeed/1090863",
-      "ts": 1796410734
-    },
     {
       "source": "WSJ",
       "title_en": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
@@ -15004,6 +14997,13 @@
       "title_ko": "윈도우용 오픈소스 엔비디아 GPU 드라이버 공개, 리눅스 수준 성능 향상 및 기능 제한 해제 전망",
       "url": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
       "ts": 1796558590
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Apple News: Meta Rivalry, AI Shopping Push and Michael Burry's Bearish Bets - Apple (NASDAQ:AAPL)",
+      "title_ko": "애플, 메타와 경쟁 심화 및 AI 쇼핑 강화… 마이클 버리는 애플 주가 하락 베팅",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63901582/apple-ai-shopping-meta-device-rival-michael-burry-bets",
+      "ts": 1796558680
     }
   ]
 }
