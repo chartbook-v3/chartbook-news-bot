@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796536022,
+  "updated_at": 1796536173,
   "id_hashes": [
-    "ce1d47003e979942d0d036bffe7366bd78d9da35e1a4d91edff0ccdd968b7fdf",
-    "5435ca99d235ac4c1b7c4f7058a3938d45284d52795b43bd49095399799f3e0c",
-    "6bd784e54205e9dabddf8dd810fed6bdb106aefc05df356ed1783d193fa1c874",
-    "aba8d06f0db45635fdc860b220fdad44e0e3fd25aa6cc3f09438e0cc7548ae92",
-    "8b4eaa291a36eef0fb5830c62fd9026f1ac90cf9436fa67b082566b0de49ea53",
     "bcccaea535c6c3533bfaab06d47d7d758038ae6067272d30f54dda7164f317f5",
     "a9eac6df9945220d15a10bdc40f61fa1e129511d841b5a853f77dcedbbe8953d",
     "3db97d8e76a150b93fcbf4b14885276a544a2c01402d7347c087ced4ad97f2ee",
@@ -4000,12 +3995,14 @@
     "6299ceb8e24ac939c6e2282d5024faf62fd8cfaf6612ec145a16146d4525d10d",
     "3d9a5f65c47841a33252cae1b1f198580780709be8205ae8c8abd2a36d48c022",
     "a7bb70ada62195a27f0fa0a3b1c19b03144c8bdf68f920618abdb92bd0383ee0",
-    "f64eaa6daa5da260861a699f38a0d21c2c8ca4edf06883356074e176df26bd90"
+    "f64eaa6daa5da260861a699f38a0d21c2c8ca4edf06883356074e176df26bd90",
+    "578d72dfa246de092462ff2e806dbf62f7d252c87b33c34b0dc75de6e94e5679",
+    "b3121a17f950ae9f11c0635c7926232ebccde1823a7514e37ae14c9a133094ad",
+    "cd5257c10046ba46c1830745aca86822c84e0a55ff8b34154110ef9f8323e8c7",
+    "f5bbe6297b355168548e3eaecc5d4d99f4f9b800dbef03f2f47e7ad6ad4f8720",
+    "f1a7ffbfaa174166a1abd75b218ca71cc8f54f3ab6427a9b7d5494ac40812b1e"
   ],
   "title_hashes": [
-    "77a8ae10854c6b53c0ee54b4e9d8e20e7e1bdaafd81b914a8622288983dd4b5f",
-    "e91dcee6edfe010a617c6096a3afa2887cd19cd54d75d9990d66a71a419b7b5c",
-    "ff1120afc0b0b66e7424aa40af63e592735aaf03262cedbeb145b97c4c61d7a4",
     "3fc51368224ff9c9f5f2c4d5c3e2e9da6a73bafff98c97740f8582a86b2cdb15",
     "095d5edb5598735c3dc966a7a6cfcfba3586d2014d0b3a71d5e0759f4e54af3c",
     "98ad0b2ad51f207cb6f101691ebeefe43657232fb16677262e474962a28ec045",
@@ -8002,16 +7999,12 @@
     "cfb159c6a8f5bbaba66b8eb77d254b678501ddfcf718b18a22daac085efff6e6",
     "d2566b64a6275a6a81c44db8d22a727f59f4d8af9ae7e13b7c24605dc38a27ac",
     "d646a33dab95535a414a76c480bbbec534673f66cbe2a3c192ecdfce14bff4b3",
-    "b301b845f0840316aff5ecd98b675e3c74a12e768238413bbd917a391e71f0b7"
+    "b301b845f0840316aff5ecd98b675e3c74a12e768238413bbd917a391e71f0b7",
+    "eccc486a69ffc0118e6464e7a65cbc0eb7d98e4c61ac9694b4c0d7e90c8d34d0",
+    "02c672f5be010c4e0a5713f2beda9e5c606fc8ce7aed3600f4c045479f572935",
+    "33da40b25cb829b0d06349636a36d0fcfc3e93562db9ecb6464a689af2dad5be"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "英伟达：高管们将代表公司出席台积电在美国亚利桑那州的活动。",
-      "title_ko": "NVIDIA: 경영진은 미국 애리조나주에서 열리는 TSMC 행사에서 회사를 대표할 예정입니다",
-      "url": "https://wallstreetcn.com/livenews/3210789",
-      "ts": 1796401042
-    },
     {
       "source": "Nikkei Asia",
       "title_en": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
@@ -15004,6 +14997,13 @@
       "title_ko": "내년 조선업 수주 줄지만..가스선·플랜트 파죽지세에 호황은 지속",
       "url": "https://www.fnnews.com/news/202612061440332953",
       "ts": 1796536021
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
+      "title_ko": "자동차냐 배터리냐…유럽, ’중국산’ 규제 앞두고 갈등 고조",
+      "url": "https://zdnet.co.kr/view/?no=20261206142902",
+      "ts": 1796536172
     }
   ]
 }
