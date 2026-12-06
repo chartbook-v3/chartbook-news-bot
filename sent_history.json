@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796573431,
+  "updated_at": 1796573580,
   "id_hashes": [
-    "2b8fb9e67c252cda4a2790897557eb1f95d662ca64bc6ae7c408099891d14ef6",
-    "20d8730e397ee3382a46c16cd29cc092a092f67c8e61ea35c0fe9241487bdd8b",
-    "aa8c11481a5b4d09e6a5999a3e49d352948e729e6ac2889e1b5e2e099083e124",
-    "4d80a45134d951eeeca79ebe468c153272dabbe853700008fcf04bb0fa870d6a",
     "d82213f8884d20ca77b66b0b1a16709e932f8ad9c24b3bf76af19766d3527593",
     "d2ee16a1edeac745366222f385bbdb844eb306a836c2dcc3c43c9aaa94f49de3",
     "cdffff762b1d57dcb4b7dcb2cb6dac71b63a14cf6a34c29742b15a766d8f0eae",
@@ -4000,13 +3996,13 @@
     "cc504880511a4a211c339022711da22fefac3336332e0b830ff6b7aefa48057d",
     "57dad5b14918d2df35faf6ea4e1e62cf6c4b068273bed777469549bb530ab6d3",
     "15cb2fdd3a46bb50dfb66eb0cdb1f19142d65b59b20cfd1bc02479870522ffa6",
-    "cc7251391f60e2a180bc12a9b6cda94e0b519fbc204fa9eb783b78c2ae3d01f8"
+    "cc7251391f60e2a180bc12a9b6cda94e0b519fbc204fa9eb783b78c2ae3d01f8",
+    "7da01102b890376ad49fc9b1a516243d9e84bfd45b04743cdf471d833ef51397",
+    "730615945bb2ecb3382fd6eff99cba1fe29589068596c7b50470409cd66df113",
+    "6d1e6e85d3da86633d29141c9fd5e97b812a5e24dc47e178900da096b436eb59",
+    "d43a08c8fbfed44b50caa0908c7bcc00cff0911be8d4cc44c4f8b39376cbd40e"
   ],
   "title_hashes": [
-    "8d68bb6ede8f4a290e39344043cb461e329e79b299bb12baba589de3ef9e0281",
-    "b9a1a985faac92ea44e7284b699836032e823b38fe2d1e2b5b904d532be112f6",
-    "08f19f40675601ca34e760f0b69e76fa3359c9574b0476d580a9d11f4ed9392c",
-    "2be2926adf8b2191debb00a08779007921abdd2c77da408a0f67651e8ec13be5",
     "f44c889fe5ea3df147e682aa2569d098d71b5e76322b14616143fca29c753137",
     "17e50b084dd54f8601bc7d2fc35f12e8170fe0fa595e217146d8ed591d40b4ee",
     "dd1cbf60310e3edac6cbbe49deeff392a369740e1fe52177c2d1ab641259db7e",
@@ -8002,16 +7998,13 @@
     "43ebd331bf731b793efb37171beaa267813c042cc2a557268a26a8103335e907",
     "4f508e661fab7d7668693975c9a7f8c7d6980151938cd21def46ed63967a1992",
     "506e085d7700542b62432a3089897bac96156cb3a383396987e10b3323650b2e",
-    "9067c6c1b8dc6e6d926a39bd050ca6678050b592d0cef7ab31a694191b823091"
+    "9067c6c1b8dc6e6d926a39bd050ca6678050b592d0cef7ab31a694191b823091",
+    "84b7d1180f2c893e709b286fca8ac4ed220be27d4b0debae40c9727b213e7e05",
+    "f2ebb327a9c1754485574e0d2ded2075d2ba9b1c95646b92995f70d355bdc6c4",
+    "ce4b526303213b2e557b38c3af2b903e33d95f8ca3a7685962ffcc90323607cb",
+    "9e2321c3cb06f3c3e72970c25607d12085e931212348e77c7e04f3fc2802d2ad"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "PlasCred Circular Innovations GAAP EPS of C$0.00",
-      "title_ko": "플라스크레드 서큘러 이노베이션스, GAAP EPS 0.00캐나다달러 기록",
-      "url": "https://seekingalpha.com/news/4679721-plascred-circular-innovations-gaap-eps-of-c000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796418643
-    },
     {
       "source": "뉴스1",
       "title_en": "\"앤트로픽·오픈AI, 중국 등 국가 차원 해킹 공격에 취약\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "앤스로픽, 수익 창출 vs 자금 소진… 월가 전망 엇갈려",
       "url": "https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
       "ts": 1796573225
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions — chips later found in AI drones and cruise missiles, Jetson chips discovered in wreckage",
+      "title_ko": "제재에도 300개 기업, 1억 800만 달러 규모 엔비디아 GPU 러시아로 우회 수출…AI 드론·순항미사일서 젯슨 칩 발견",
+      "url": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "ts": 1796573457
     }
   ]
 }
