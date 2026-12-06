@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796599058,
+  "updated_at": 1796599212,
   "id_hashes": [
-    "88f03bfc2f72b21576f8a6414442efbfd4538b106143e2490a9a6c8a364fcd1d",
-    "edb5a7dfa85832a043eaab3ac58137bcd2d4566348b3c1d5cf93f99cd29b245c",
-    "edcf7d7fb99f1131250b81b216b85ec0922c7de5e896741235a7e722c3e4bda6",
-    "0f4921f51929e08c265d11771dd1d7a58f87aa8cc299ff41c015282403268580",
-    "73e3e5089363955768f0c4a2514a63a64c0ebcc0c4cc503abfaa21e308c47c26",
-    "d3c50140eecf8a0479786cc3f7fafabe18997625c1e7b8e2441d0c59624e98b0",
     "a6f0f11da63d041ee3b49ea00ad6764e5c9e258a39a27612e5efa9c33f57c354",
     "881c3db74b1dc7168a59b8481dd5de27097fb71c621e147789951c2ea49a549f",
     "049b41157e6f938f2a810e65550eb2bd3a8570e093f5001598eac541f56ddbf5",
@@ -4000,16 +3994,15 @@
     "c42418879e09e1fe7435fd6d75b00d89cd9bb55554fcf5e7e2c07f7bee2a66a0",
     "fb938e5a42bcc9dc841bbf0b460cdb1ffb3a7fc616905f449cdca3dcd980d066",
     "2b571f5b5d27af32f1889c384cfd592a3b9876cc130c051758bdf18fed922071",
-    "5ca35b80b3891a702e93f2c028e0ab225fb739d11b16850b741737a3b56f338b"
+    "5ca35b80b3891a702e93f2c028e0ab225fb739d11b16850b741737a3b56f338b",
+    "08e59478903500266e454b06ed43892e42d77079e6445a935edb1439be2deff5",
+    "715799bc56ddd284cd2571fbe83e6ab3774c179eddee3db658ebe0499d21728d",
+    "dad11d4da21655ae02c3f706b129741414e59c2efee4c727eb7b39f231f259ba",
+    "9819e9ce16055d843fdb8c9d0b038063008cfed48ea3b512890ec033df0114da",
+    "2da894bea7bbd8d5580fdf02b9a0f36f5107854c5a17a93fe2bd7f3a15451576",
+    "ac417a1778be8127b8f92f78e66b88b4e353fd2bd687b1a4f83540f30caf025f"
   ],
   "title_hashes": [
-    "7ae5f3b56083e57c48464c7b21f7aa440eedf4dbbf3591788c54b7607981b778",
-    "ade7c25971f7fc193f1e1cd244d23b780ca60dbd9e44b5f7016c0c3c3a416c2d",
-    "c748b649943d462663c8f1ef4d0b001dd1a015efac966c77340c82c08aa90f40",
-    "16623c8340077ec062c0e715c681020f8a73f50ccaf3fb50361aae65a54b38bf",
-    "8a837df4aeec141525afa128e84dbb336ce00a663347dd2ac9ab77bbd48f2d04",
-    "4a291cd81b2c61eb1ea973e68e48cda3d39c91aaf7c84ea248ae8b79710462f1",
-    "61edda589d3ad659de4290bcf12047a4c5edff262f7df0ccdbd21fea519e78bd",
     "2192cdc4ef935cb0541992894aec5800c41e194929030595db2afc88dbcdd307",
     "73060013c912f71eabbf5ab0c24beb40331aed8ae14b39a8b5a9a01f004b563a",
     "55bf7b44dea010b00363f99c0c3646a75fcba4cc9106f22cd54699e1bf1add91",
@@ -8002,16 +7995,16 @@
     "6d77d2f34bd79adbeb41bc862d7da71da56c9b2234d29f9653490fdb16cf5b33",
     "e55d200543b97e7fb6c03b67e80d639be7960a40b343b9f2af8823b92341bc23",
     "1c27aea18fa340a4b90d1c813de77d744b57fa07b3ffc9271e385fb3b5748d7d",
-    "54a3095439230130fe0d9dc9d90fbdac9dd3c77045beb07a36db6e96f53e56ab"
+    "54a3095439230130fe0d9dc9d90fbdac9dd3c77045beb07a36db6e96f53e56ab",
+    "5e982c80f2a8cf54c92163e3e01c83c0de110c64ee8ecd51bdd9165798f80c6e",
+    "99aa533009e414e10f2aee622e0d5c45d6688333732e2b9b73c507b10494a79c",
+    "eb26ece481a83924c0eadddc951403c4f0f2e376f71ea6f763866783c2c09796",
+    "e35fcb947667f6c3affb500c4e43ede24a474cbc9b69a6da957e9ef75f75531a",
+    "cd1b6e5b259980a276d014e30e9484c9dab9d02e6f249ff0545b42085c205a74",
+    "c3530a745c7a9a30db0feb6c60d43c98d6e7b89bc0cac017c958ccc787e49d1f",
+    "039f8020891d6735ce92c7ce6911c39e06db926f54bd8b15d82ad62e2118f836"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "한국전력 3분기 연결 실적 비교(7~9월 기준, 단위 억원) - 2026년 3분기 수치는 1~9월 누적 실적에서 상반기 실적을 빼 산출. 자료 출처 한국전력",
-      "title_ko": "한국전력 3분기 연결 실적 비교(7-9월 기준, 단위 억원) - 2026년 3분기 수치는 1-9월 누적 실적에서 상반기 실적을 빼 산출. 자료 출처 한국전력",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWxONy82b3RIQU4zTElDM0p6TnZIeUJVeEE0SFZuWElIdVpvd2h4WFBxeEw1TDFNTFZibFAwakNmd1B2WkhPUHJGRVVZS1RyS1lJbTcvR3FjVERTcFNmQk9HTThKeEFJWTVCT2h0MHJCNVhlWkx1V2lKbkljTVM1SDZVVGpvM0VRbkFKRk1rWFpVN3dOcVowVWI1TEVCa2U3WXd2ZGFMTDJGMUFEZzh2cVhuK2pNNlFtTmdiUWZaN3cyNXRCTU1PVXpIVERyT2MzRXM0d091UVlleFVMSWVsR0RlN1JiU0E2cFAvNHBqaWE1YlZsNjA5eFFBclJRb1pBYXdTNzF2cVozQjVWZ1NLSU1KL2NoSlR2amlWT1g1U1J1cEhtUE12L2Jobmp3TzZWU2pxdHdpRExTTit1KzQ0MUVaeG5Tak9tTVBSanZyMlRldUo0MTAzRUNaQVpERk82UEN5ZTF6enprOUtWRWR0Z002SzBDZVU2VTFYaGY1clB1NjY2bzdyUEp5ZGtLazFlcFl6eStWYmdJMCsxQ2FkRnJ4UTU3U1FDWFpwb3RXbk1SZG11RGlTcTBQTjUzQXY1eEVzeG1RSGh0b1VWcWVkakwwRWN4UXIzTWNQa1hWazRsc3VYb2N5VjkwdDF4WVB1bHJHRlhldVBOY21hNk5CL0tyelh5RXlZVHYwY051TnNJdUdFN3VtQWxBOWg0eExLcmNpV0M2Z3ZXR0UyeUxJblF4Tg",
-      "ts": 1796433751
-    },
     {
       "source": "전자신문",
       "title_en": "(왼쪽부터) 오세기 LG전자 ES연구소장 부사장, 조성한 GS건설 미래기술원장 부사장, 최동훈 GRC 한국지사장 이사가 데이터센터 액침냉각 기술 공동개발을 위한 업무협약을 체결했다.",
@@ -15004,6 +14997,13 @@
       "title_ko": "증시 조정에 3분기 자산운용사 순이익 전분기比 93.5% 급감",
       "url": "https://www.g-enews.com/article/Economy/2026/12/202612070747012552923c501012_1",
       "ts": 1796599056
+    },
+    {
+      "source": "뉴시스",
+      "title_en": "[오늘의 증시]美 엔비디아·오픈AI 악재에↓…코스피 반발매수세 유입 주목",
+      "title_ko": "[오늘의 증시]美 엔비디아·오픈AI 악재에↓…코스피 반발매수세 유입 주목",
+      "url": "https://www.newsis.com/view/NISX20261207_0003897804",
+      "ts": 1796599211
     }
   ]
 }
