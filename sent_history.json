@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796576180,
+  "updated_at": 1796576334,
   "id_hashes": [
-    "81ce32b90b6fe46375b193c0af51efbb4b28db864cf4fdc14789eb207406aa7e",
-    "e53aa8bc7c2884454a4f98f329af2aab379ec7e56ac1b88c0eb4987900fed7c3",
-    "75f5f3cf659fbefa9627c03a14934224fcf4f4633f1e0c9e962fc446f3178ef0",
     "b794b6cd8e9385d1e3aff6b1af0679e70c0a7f3323ca14e5b6f5bc03b07b58ca",
     "05bde72e620bda7ba37395ce610f29b7d8de80d3f55695ca91eaf352510f17c4",
     "3e7e69f14ede2e26c5fd2445be6d9dd39fe1a6675c023a166a2c03f8167163b4",
@@ -4000,11 +3997,12 @@
     "5bb5054ccc2d70e23f1d5d28150a6858cbc05c834d0695ffa834e593a78772e7",
     "f1c849de753d0aee31fe1954e4b1513844d4368da2c3058589f6292c39119024",
     "effb60cc7f68f16e5bccd45daa7eb59102eed74f4c0e08f5635f4c3013b50e59",
-    "ec5598d87fd92853f336ab0946b8cf3798105a40112f503e804744c59f3ed554"
+    "ec5598d87fd92853f336ab0946b8cf3798105a40112f503e804744c59f3ed554",
+    "48a5062c79b3c22c5f9f5f3e88a254a13a77c1163dfe245b3e8a198a0acd387a",
+    "01cb86c17819ef7c1affcfa46d1df3baafa7b98efa992b714ed2d72c6da3d08c",
+    "b4f9168d5b5eb2968cf581c1ab3c6cc7ab8c93258c171b39b8ce58b229cb9de4"
   ],
   "title_hashes": [
-    "144ac806d9e24a9ff993c6de8b905c94ffbbace26fa9b79e175e3dec163d2a43",
-    "8a6a9214f1dc3adc8258076153eab497886c2126d2bda07c8591d5f270cde98b",
     "61244b5488775ce53dc9829b05f8132db0739d8dd7515d99be28e219697f5250",
     "3b0a1787b05efc11f5906a123332275f808a4cf4c9fee3c341e38c7f0bf5af3b",
     "bd6de0e2ca1ee45be6ce8ac3cddc0e1b7380a95b37bd41a9f0e31897c2465ded",
@@ -8002,16 +8000,11 @@
     "085afccc045248eed36d4dba340324dd6db6ee78231c5ac69285e286fec8e7a8",
     "6a19630156b9dc2a997dbc08aa8842b5a26c32008d4a006f2a48d4707b59f3b6",
     "ef4e827acce1536ea8b31f372bb43e784aee7b563523da24cc76f8c4e1e66ab2",
-    "313a1a26525b4e35cbb488b91a590d4001ae94311c7e799d085f5b24cf2633a9"
+    "313a1a26525b4e35cbb488b91a590d4001ae94311c7e799d085f5b24cf2633a9",
+    "3317df3dbe4554b9a4317461d500801346efaeb9b882293ddae4225b34ff2111",
+    "1f39adca6c763ce739d579de9159701c58af77addb7499d3eb9b1e856fdde7ef"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
-      "title_ko": "뉴욕증시, 엔비디아·오픈AI 겹악재에 하락…나스닥 2.4%↓",
-      "url": "https://www.yna.co.kr/view/AKR20261205008900072",
-      "ts": 1796419176
-    },
     {
       "source": "Barron's",
       "title_en": "Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It.",
@@ -15004,6 +14997,13 @@
       "title_ko": "서울시, 중국 선전 로봇·자율주행·드론 산업 벤치마킹…수서 피지컬 AI 산업 거점 육성",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=49971",
       "ts": 1796576179
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "금주의 로봇 캘린더(2026. 12. 7~ 12. 13)",
+      "title_ko": "금주의 로봇 캘린더(2026. 12. 7- 12. 13)",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49972",
+      "ts": 1796576333
     }
   ]
 }
