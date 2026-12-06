@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796527522,
+  "updated_at": 1796527673,
   "id_hashes": [
-    "31ee954e594a3e616d71ab765afe001aeb3ed1c028a7b8a7a4ecc08c730fdc9e",
-    "2d049a831ddd62830a49f7c364e101df38c09202624a495459e59e125815004e",
-    "ea55764f22665b439896ba99cee299e8df731491145ccf2a88790f5b1d69795c",
     "af3168f0c86b3f2c97713957381e419f4927aaceed2f185c62b95a19fe42ba0a",
     "021564ac8f0c34f948664ee32da3cce0b689d2dc55fbb96688c933aaaad2ea4a",
     "3953bda424b7cac6db1b82637d77fd3b5056407b6b58835288d3bf8b377303e5",
@@ -4000,12 +3997,12 @@
     "613c5d22e007de24824ac4c4aac0c35abd3893d8fbc1d25efb03d5bfbf981341",
     "8a5902889a4d38b0662c1045f4ea0fecadf557d5ca58c8fafcd5e99467c3d203",
     "8dc2b9e895026bc2b07f824e35fe1df35f127dd8339c8930eeff34dee2c24796",
-    "57cd39acc0aef736569353f4e11959760ae8082081372a70379a043014e023bc"
+    "57cd39acc0aef736569353f4e11959760ae8082081372a70379a043014e023bc",
+    "54baf68c02f00ed6c9a9be3fd9f5655833de4383e059921701fdf214227bb122",
+    "f85b524b4e6668875380e3f6b8d3468ef17220085ea5aa8bc761723a13fdc016",
+    "cf90bc355f1ef1afae6fbb7cc4ebcb694861264a6a59f0e6c74c9e46588c7798"
   ],
   "title_hashes": [
-    "edf152f182bf45b0edfcadc8e920337cbf2828f4a16683dbfa72b9196d0e3960",
-    "8b3b46c957219079790d7920d82aff8032b9ec9efd6a928b2c9faf45ae4b14fe",
-    "ebc2aa7f20b368478e51a5c0ccf1270314ab4ee15c9ad70135256ff3a98b6cf4",
     "e43ea2aa6d1257c4d6660ba40380b8b7d6038d65e3a358460be04013c2bae01f",
     "4609d649971247688f4638867d48c5b31f4bd6f1d3406568736348868e494ca5",
     "98051cdea47dee5117fe523298d561b41186caa995ccfb0450f896fd56f23560",
@@ -8002,16 +7999,12 @@
     "39c06c668fd358c4cbc31b842f3cdedf2fa7f91c965e5bdfa69d4e36690680b7",
     "43963ccbaf987a3ba93065bfd1f3bd2ac874641209395f9683d942cc9dc81ac8",
     "19908db181605bfc858dc04c349db4b45e1eab87ab69344c1ecfc5653dd45f26",
-    "e8fad53bb164143bac0c2a097089a44c07893682864cbb946c2f7cce8e6beaff"
+    "e8fad53bb164143bac0c2a097089a44c07893682864cbb946c2f7cce8e6beaff",
+    "ceff2f8e11ebe3baf16dbc797db0799c486262e6d0a5e100e39d91e7343c693b",
+    "5d2b4e6284213fe4da807df9b503a7b8aa2599ce14655951fdf49bc9da8e2f2f",
+    "c6449d7c2f951c323ac69992097089b81648dcca917256ae8858b596b4cb834b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "英国国王召见英伟达、Anthropic，共商AI护栏原则",
-      "title_ko": "영국 국왕, 엔비디아·앤스로픽 경영진 접견…AI 안전 가이드라인 논의",
-      "url": "https://wallstreetcn.com/livenews/3210783",
-      "ts": 1796399528
-    },
     {
       "source": "Bloomberg",
       "title_en": "JPMorgan in Talks to Sell Barclays Paris Office to the UK Bank",
@@ -15004,6 +14997,13 @@
       "title_ko": "中企 차세대 CEO, 휴머노이드 글로벌 1위 '애지봇' 방문",
       "url": "https://www.news1.kr/industry/sb-founded/6376868",
       "ts": 1796527521
+    },
+    {
+      "source": "전기신문",
+      "title_en": "A·T·G·C, 이제 반도체로 쓴다… AI 해커도 진땀 빼는 ‘전자 DNA’",
+      "title_ko": "A·T·G·C, 이제 반도체로 쓴다… AI 해커도 진땀 빼는 ‘전자 DNA’",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375718",
+      "ts": 1796527672
     }
   ]
 }
