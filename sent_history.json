@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796570950,
+  "updated_at": 1796571131,
   "id_hashes": [
-    "04a580af52c3f3cf04853d778d27b157aceb454e5732df9096fdb11a49e2b5f5",
-    "49a1e01a375606a1154f870edf0582bfedf353c07e5a95ac1f62094dcf2c4651",
-    "d8bf9226d0b5a26eb44299e1acc1cb329b554d64872b35c4d13486ae0134fa86",
     "ce7edbca297c94392e081107151e9ae98e26cb1ed9dcb56c5c841c5c36016d3e",
     "5a618c9aadc9cf576f0c3d410d10b6ff2654f83e330d20751a1edf6f71e377ed",
     "0d14c36906b0db2c6394c649ca331106b15eee7124501334e3e82daab961e13d",
@@ -4000,12 +3997,12 @@
     "0c827c3fce50cb9e5671e4e83d0a1b58ae0a7eace672f782eeee862e69eb12d0",
     "06caf4c3f4603d347e61c4969893bca154e922efc18e993ce630ccbcd20087cc",
     "ec090358d3b3cbbc898eec320894eaad887ecfdcd981f17f986bf658c285a730",
-    "9e9a7f34841d294f3177e02c0ac15638a35be53c1f4463d72b1122d90957a082"
+    "9e9a7f34841d294f3177e02c0ac15638a35be53c1f4463d72b1122d90957a082",
+    "3b91af75225f259ffefb9dbbfaac705e17f6e85bb7b54985ccd830cccfed9abd",
+    "56e8a6e28f239c4e7033a447dd8f38575305c34c8a55e452f4aeaf5edb8f1e7a",
+    "4867ebcab604da89eeca1789332d20b33cc47ae0a9c3b4aac6da09ab5771187d"
   ],
   "title_hashes": [
-    "aacd874445aa2f10d740cff6cfd2ede7258a0934970e760615ffb7f60df99f98",
-    "3453b533d786412c1ffc38299d49b7c7b44f99611885f92039ce8855dd946fb7",
-    "7236c3f4db89cdcfb6a706b1280cbf28c7e330435175f21fd3c9352fb4392da0",
     "56ce36a52748d9d5926367a317f7f6dbb663cc033493287d962f84bf53db00e0",
     "7666b4ebb36755aa2489ae43cb185b8821750846f10bec4d9af42a45c477cd81",
     "c7bcd0f3497bb2a2f22ac8d6ea9ebe650bb9f345937dce162a9f7a72fd0074bf",
@@ -8002,16 +7999,12 @@
     "d32a9f51337580c3b84c67de97bbd22ea24e4d78acfcfb04e06851b6cb8604fb",
     "6d4a888c37e81237880cbc2bcbdb587ce7f5aaf58c59d2f1765814bb05520954",
     "c0781209a9461b4276fa2ca86b07a03cfb2a41c0113e675065057058dee370ef",
-    "dfce27311db7f960370ae6d1991b260391444448df71e9899d99204c123bcd3e"
+    "dfce27311db7f960370ae6d1991b260391444448df71e9899d99204c123bcd3e",
+    "30516ddf06c467f2d2086033bc80442afb62890aeaaadabeb182542a77ea9fdf",
+    "ae22f9f1aed58ca6a473ab9201b4f5eec7940d95ac42987952814d2b05adc311",
+    "3984faf62e670667fd5ad46c31bef9f3a6117099788d669407b448c57293ff97"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Grok Bot adding Apple Health integration in latest update",
-      "title_ko": "최신 업데이트에 Apple Health 통합을 추가하는 Grok Bot",
-      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-      "ts": 1796417486
-    },
     {
       "source": "MarketFeed",
       "title_en": "🔴 MOC IMBALANCE: S&P 500: 2950.9 MLN",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플, '테크우븐' 대체할 새로운 인조 가죽 소재 개발 착수",
       "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
       "ts": 1796570949
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Mike Waltz Vows Vigorous Briefing Room Defense of Trump",
+      "title_ko": "마이크 왈츠, 트럼프 행정부 브리핑룸 대변인 역할 적극 수행 예고",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/mike-waltz-vows-vigorous-briefing-room-defense-of-trump",
+      "ts": 1796571130
     }
   ]
 }
