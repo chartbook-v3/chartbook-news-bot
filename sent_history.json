@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796544981,
+  "updated_at": 1796545133,
   "id_hashes": [
-    "7cedff0afcb0904a605d62a5cba6d24544e74bf881c9d0bab86275a8a54ff2eb",
-    "326f399e196a0ac0e1a28cec9f27c959dc4019472931b93a75d6b026f9942f0f",
-    "8ed15e6502d322b56259785b1afc571857405e452fde8f1fef13da6c26284991",
-    "f0128a9c611d5865494478b2b07c2f1ee5cf00da2803e90c2f7af5b417ef0176",
-    "b961bece7c8f61eb31de1fbd6c4100acaaa54bc364a3fb91714720474163b163",
     "a6e795e24f179a78f64dfd82b7e2c870063cd6f0c75d3494f20200e50b1f5051",
     "f7f7a840c56b8a027b97bf3f34a073a886726e111486fa6829fc92b448c5f6ae",
     "2595062a784e9b9267bc6b57c6cf5f518bb8e6b9e3a12e67ac3cd9574a1d5b08",
@@ -4000,12 +3995,14 @@
     "693bd77a36f26cffde62a8bc509e37f2537169b209ecc810334d9b1288e841d5",
     "28cc8df93b83d3ebdb0763fd340924b2562b753ce635e475f1cb54c932ba3f98",
     "bda46c369544d5d7d7611c6b3b08d5d152f4a18ca5fb15ee429695d80b1816af",
-    "f3410dc6d1b5e8798bc0550e78116756a9bcb06bd470827abf012667dcfae599"
+    "f3410dc6d1b5e8798bc0550e78116756a9bcb06bd470827abf012667dcfae599",
+    "aeafa914c6a1ffc3b1b7526eededdd8831296039fcfcd1eb4e4d22f4811449ab",
+    "c547e602675a195c6b6c66090cc8209447ea0d7dccef37a21e8c6d15005154f9",
+    "b79280ed3b9277fd6479b80c3d2d3b88c78ef97e6df7993c566d64371f3ac607",
+    "311bc08a31cbd86af1b64793101eca2fbb60898e5f74a7eb03eeb38c1b42e7fd",
+    "86b05d6d64e5767919554b526e735d4c132f3aff9b390f8d596c98f197deb9a9"
   ],
   "title_hashes": [
-    "28280b36f5da60b105038bae0fc11c4ca03b90797c5b57988fe6f212474f4c66",
-    "6089aafe477f7d6e50e9e64f5bfeda8deb293ab84b2556b2235ba2c7d346113a",
-    "d86f3d956c394f98781465f3eae4e543a1905f5d70808b6d7cfee68a3c38eb74",
     "fd82c8c1fc0975ac7c82c49c7bf86fd2e47f7c2a7f0a3b51a0dc8d2e58867fa3",
     "ec5736aa8dd260135e3c03f119de2aebded2b6d332d3c0265a9dacdcd5749cac",
     "4871b70220977085403addb3daeba1a1f4d5d7a5c0ca1fd5d61e5933f997e15a",
@@ -8002,16 +7999,12 @@
     "b45ecce7713c0dafe9e0364d53f02bf52083beef99521ee5d45759205201641e",
     "58b73ac22768f47c40a3553c3f1d733e8742d9dce2170842f5ac0a2b29a302aa",
     "07743a116345b844d1db6f64f572ef4a76fef70983fd97179e5c9278afefd5c4",
-    "1fd8d9b9c150089085a992f5d5bad62d44c0d0f6d93d187ccafd86e235efe5b5"
+    "1fd8d9b9c150089085a992f5d5bad62d44c0d0f6d93d187ccafd86e235efe5b5",
+    "d9d7d998d0a2936a09bce15184d9f8080ef1a474a66cab4d933837d387fd9cc8",
+    "776d1de24f16594a5216e1b108ad32b23b125dd00ae16a143f043c2348074e83",
+    "326861cec7de3b2e801fb4c4cce87d249b5a90b2c2bbda465a0fcea9c3f2af60"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
-      "title_ko": "오픈AI·젠슨 황 쇼크에 AI 매도세 확산[박신영의 개장전 요것만]",
-      "url": "https://www.hankyung.com/article/202612050916i",
-      "ts": 1796404643
-    },
     {
       "source": "Benzinga",
       "title_en": "SanDisk Stock Moves Higher Despite OpenAI's Revenue Woes",
@@ -15004,6 +14997,13 @@
       "title_ko": "GS건설, 여의도 삼익 이어 은하 재건축도 따내…1조 700억원 수주고",
       "url": "https://www.news1.kr/realestate/general/6377501",
       "ts": 1796544830
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "GS건설, 이틀 새 1.6조 쓸어 담았다…도시정비 수주 10조 돌파 눈앞",
+      "title_ko": "GS건설, 이틀 새 1.6조 쓸어 담았다…도시정비 수주 10조 돌파 눈앞",
+      "url": "https://www.news1.kr/realestate/general/6377505",
+      "ts": 1796545131
     }
   ]
 }
