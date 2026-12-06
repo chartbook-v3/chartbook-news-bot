@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796562529,
+  "updated_at": 1796562679,
   "id_hashes": [
-    "56c521d4e147c3fd41ca0233e4f6cd3161bf50c0f1c602c0c46ec9d1d16cdf90",
-    "bf46fc1fe6055e3f56b14a2aa9917204dd2511cbf1c3811272b8ab60aa631e59",
-    "2f1f62e8eeeda0d6fb9f3c508a032942c6d067d4cedf0f3020abd215c78e65ce",
-    "1e55308338973d7ed04b374273f098390ae3871fbf8992fea1354773da87d126",
     "47503e9d7f79b4b32f9a3a632bbfbe295dae8a2d5516fd47bd4b419aedb2f36b",
     "0a8189f05026be496400bbc0397fef1b513052bf09a009d441d0574ce20347b0",
     "236c649ce5696b724281d8d99efc9a33eea0c860ce008a56f1b19de0ca6f495c",
@@ -4000,13 +3996,13 @@
     "8597ff424bb253f26abb6d89645a9659c0a6a7e2438c955e3dc5e79bbfa0ecba",
     "253f712dd10a154804cab8cd2b78b31bf085da496cc2d2f3d3e30666a04419c3",
     "3ccc82bad8f00075ebd31c25c7a37bbceee8cc000755801dcdb0e87333efc3e2",
-    "243ef8eaa149d25760799f5de1c722d302de3d98bafaaf5e9d519dcaed50772f"
+    "243ef8eaa149d25760799f5de1c722d302de3d98bafaaf5e9d519dcaed50772f",
+    "d97d80846a8e3fc0b73fe519ad2f1d755aa7f58e2802fac4a184e1e0f89b6fec",
+    "409ffdd24d69833badc3a7260bec0fe9bd3213c312521cd953d3c2ea9c75c3ab",
+    "d153d54889bb4ad023363aa2f99a8984dca010c1abe128a8737544ac38a64e22",
+    "36a4d5260bda376f61f24a4b60706882d99ece08df3753e09352981cf4c62924"
   ],
   "title_hashes": [
-    "0dce1765307c1cef90fe2312d3f8a2ea7da7f3d005d4d7ebdb3ef6f364f62b67",
-    "767e5fc814704f68938c060cf4ba0ca97ee16e800cabd51f97f7e929e3c9e8e9",
-    "5f7b0bced650e824aba731c30f38aba45d66810282c1a7865618f1fa4a25e2dd",
-    "28bdd1d4808567bb873ac9bfcdb02dd5c2fdc81e88f094ff1adf0da74b0ba6c8",
     "cbe536f338564edbcb0b03cafce762427d2d0902dff6b2e3b9a4d67cc32b2914",
     "f399c9e8ced3a9a0fe3f44aae716374ebe9014be148cb56d728ae8ebaa160e2b",
     "b96535b145c16efc2603ae4dfa27b5e18f4729dab71dc3713b56d5a61fa8fd72",
@@ -8002,16 +7998,13 @@
     "ac80106d53a62346f243147b32f72d2797980c26c5d374c32be484ede32899e7",
     "56e6f646fb32d50f9c17bcafd1566002f76c44f6404300b1f0996dd67d83f2e2",
     "2a8fd1a8d4182ed34d4b29873d8a849e9b0db89f6c0f3725c54bb82dfb38bdfd",
-    "844041127c1e50c6b9ccca8bdbfc4622f8fb0ff932e0a91d8fe4a8cc822d9141"
+    "844041127c1e50c6b9ccca8bdbfc4622f8fb0ff932e0a91d8fe4a8cc822d9141",
+    "320ed649a12cd0d5794057c18d003d35cb268b7437afd3dd8c4ef7e08fbf64f2",
+    "9baa75ed68c594ad91d5ef73707c68f8ff508796278fe0f9cca9d866d8108c73",
+    "2fdf51d1c97dc1aa41d23a5fa7efd18ea3f88d2a4bcfe54666a8bf5a9d3c8272",
+    "c10a146d6607d200cfa722660b3fa54391ba914b8732a3535748f97c71c9c44c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Microsoft Stock Plunges: What's Going On?",
-      "title_ko": "마이크로소프트 주식 폭락: 무슨 일이 일어나고 있는 걸까?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63890568/microsoft-stock-plunges-whats-going-on",
-      "ts": 1796412392
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "伊朗革命卫队：霍尔木兹海峡以东一艘违规油轮发生爆炸",
@@ -15004,6 +14997,13 @@
       "title_ko": "메타의 아이폰 도전·엔비디아 주가 급락·AI의 커지는 고민: 이번 주 테크 이슈 정리",
       "url": "https://www.benzinga.com/markets/tech/26/12/63901650/meta-iphone-nvidia-ai-tsmc",
       "ts": 1796562249
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Earnings Week Ahead: AVGO, COST, ADBE, LULU, and more",
+      "title_ko": "이번 주 실적 발표: 브로드컴(AVGO), 코스트코(COST), 어도비(ADBE), 룰루레몬(LULU) 등 주목",
+      "url": "https://seekingalpha.com/news/4679485-earnings-week-ahead-avgo-cost-adbe-lulu-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796562618
     }
   ]
 }
