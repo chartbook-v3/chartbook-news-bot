@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796571280,
+  "updated_at": 1796571460,
   "id_hashes": [
-    "ceb8b1bb2ae0c557f528420042d44d900f7da71619377373c8460fa46f584cee",
-    "c03722cd021db46ba42864cc9b17ab61aa6b36f1b21aaf4c8eb182ee4e369ac1",
     "683ad71e1d5199026ec5be686a9d275f887b14eefe7e960e2eedc569a6f07a0f",
     "d6b1da33e25ee9b0c839bf0342e7be7390adf23f131ae3d89c3082d2a739924e",
     "60fdab19be4011873958e06d83ab20ce2eb1cc9a7cb6eb92701fa862bbf80dda",
@@ -4000,11 +3998,11 @@
     "b912ee888b4912f3d9775a4609260c54ede678409264afd9364e3d1b1bd445a1",
     "0fc67bfa7afd461a265266a65fcae7807402e6569abb02390fc70be300ace695",
     "d5a58154bafa2ef3d07a09a748b2a21e587213a2314cd1637eeb2c9e99712dad",
-    "fe29c9d6134256389942a0aea2847908e1e351968269cbc565bda4ca871164ce"
+    "fe29c9d6134256389942a0aea2847908e1e351968269cbc565bda4ca871164ce",
+    "f1424d825feba5f23a27358b4f8d97ea96c31047dcfe074f42e2ac1d74ae3a15",
+    "dc673986e92ed40faea0271f9b8b3c4b4075bed50d638cede1d21fc240dc8adc"
   ],
   "title_hashes": [
-    "15b99404136a0bc39e67371687520388a64623629eb81c4a869bf0834dfb8e03",
-    "d6e542f5361b2b7403f137f34d538bb06a062cf1a5ec1d3c493446a3b5296a25",
     "a6c4e75c423123fe4f5bb2a88710e308f71b2d06c1e1981b055b33d803e66016",
     "aa7034066aaca0947e614c690cac94f04e7df0f902a89e1b87a7cdf0f8ca9bcc",
     "8b3dea9d324bf24bdd4300b423fe8dc7e18bdcbfd1b7fb0cb1073b8a3d307cdd",
@@ -8002,16 +8000,11 @@
     "3984faf62e670667fd5ad46c31bef9f3a6117099788d669407b448c57293ff97",
     "cc18e2d7bad14ad4bf7bbd1aa2cec9c2024765e3d278b6dcf32fd6ca17cde10e",
     "c5a338d435e3728297a8e5ec80f79fe20ec62a9cf1edcbaeffd0d5eafdf940d8",
-    "745ca4b994ff36e333adb10016c09faa290f9f9ffd56a45905303702834b21ea"
+    "745ca4b994ff36e333adb10016c09faa290f9f9ffd56a45905303702834b21ea",
+    "8c42ad666cc8ac373f7648ffd6f4fb9fd6cc8f008ced08c89d91ce76b048bbb4",
+    "a4e6d0915d7379d9eae912ba70e268ac822c928901cb2352bc12f74766bd038f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "🔴 MOC IMBALANCE: S&P 500: 2950.9 MLN",
-      "title_ko": "🔴 불균형 힘: S&P 500: 2950.9 MLN",
-      "url": "https://t.me/marketfeed/1090923",
-      "ts": 1796417571
-    },
     {
       "source": "Barron's",
       "title_en": "Amazon Bets On Trust To Get Businesses Using AI Agents",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크 왈츠, 트럼프 행정부 브리핑룸 대변인 역할 적극 수행 예고",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/mike-waltz-vows-vigorous-briefing-room-defense-of-trump",
       "ts": 1796571130
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQI INTERIOR MINISTER CALLS FOR AN IRAQI-IRANIAN-TURKISH CONFERENCE TO DISCUSS BORDER CONTROL.",
+      "title_ko": "이라크 내무장관, 국경 통제 논의 위한 이라크·이란·튀르키예 3자 회담 제안",
+      "url": "https://t.me/marketfeed/1091464",
+      "ts": 1796571330
     }
   ]
 }
