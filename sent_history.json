@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796578590,
+  "updated_at": 1796578740,
   "id_hashes": [
-    "ce0c5f3ae51b933d12560cb3a9232beafb86900d66998136c42c41ba7ed3571d",
-    "9c419fdcc14215c09404a8dba291c39ea2d14086900ebd6f3c65767b637c815a",
     "57c49dfdcef922e24dc64da6925c2a95073dd24fd2919bbe5e081b3e9e450a8a",
     "b0362d15304012b548d6fd2233ec8db674aa893183ea141bb3646da3a1cbbc94",
     "b6d0a5814bcc763f2e78c9d3ec3741cffe8dae5e33605409c9ef4d14aa21d5a6",
@@ -4000,12 +3998,11 @@
     "b6c69d208a54904daf7f94a54b6547cffd92b8896e17a105e11d0b3430997eee",
     "25357374df591473e881c28f79a97a7b2ce9f44c323781924a3310452ac66084",
     "2c5f404f427cd354d98a545a14e16b54864d5b98e70e33c1535450199d796621",
-    "69b06bacfadb1d9b8b35286c966a51bab36a440172113e743e97f35b95d9bc6b"
+    "69b06bacfadb1d9b8b35286c966a51bab36a440172113e743e97f35b95d9bc6b",
+    "d24beb5c11a4a290c4e6b77813a14d947a624bc3a2fd7b7387144872ecda134c",
+    "9c45a953fac3b980721db6f1cd7c2e7b1e669218741822de8612699ca8a39040"
   ],
   "title_hashes": [
-    "7d693a096e158913feb22e02a41d763d84653c98e4a70a050eeffec570f29705",
-    "014c35fdd5ee075f9be411a99b0456b1e8010c7784913b99d742f26d273be385",
-    "a1cec45b95b2cfa5797d95dfc3cfc86d258dbe0317d2d5af26ba3e895ad956ff",
     "2268356269eb8983f26fda51fe2f904f226b3af8966752865b74e38c42f63583",
     "1ffbe50d17d27d42aa5f7d8d959af836dcdab648464a1e92ca1ca1c31ff77ed3",
     "b9137d35de2d9fa33a7c50662efdf4adb658916109f1363ffbe4d328522e50d9",
@@ -8002,16 +7999,12 @@
     "197612208ea9fdfb452bf6c1a5aa2bcaaba101e7fb7fa222d073260fdfa995cd",
     "91cd2d4e7ab5d34d786a7a890985c9c98337deef43e12743066ae8bccada151f",
     "7915b18286e44e75be508ee7583a3bb9a2ded5135c40507c82f57c516766c391",
-    "6015edb1451820b7ea49d9a1eac6053cc9e2b63f2de4a12fd0bbbc45e91d5b9c"
+    "6015edb1451820b7ea49d9a1eac6053cc9e2b63f2de4a12fd0bbbc45e91d5b9c",
+    "ac2dacbece96dc3271388b0624f0b413e9a599d9a23fa8778416bc53490ac103",
+    "4ac42d0be02e6d53f1a491d96a28318f69f4f6327f1fac5db1f0b2a7f3fd5071",
+    "f37d6aea786752c870e90d04c853ee71c51f4ed5e70d29ab93bb51ce4e91eeb5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Analysis-As Huang falters before lawmakers, Nvidia board confronts governance test",
-      "title_ko": "분석-황이 국회의원 앞에서 흔들리자 엔비디아 이사회는 거버넌스 테스트에 직면",
-      "url": "https://www.streetinsider.com/Reuters/Analysis-As+Huang+falters+before+lawmakers%2C+Nvidia+board+confronts+governance+test/27439669.html",
-      "ts": 1796419817
-    },
     {
       "source": "이데일리",
       "title_en": "[오후장특징주]엔비디아, 오라클, 도큐사인",
@@ -15004,6 +14997,13 @@
       "title_ko": "비트코인, 약세장 12월마다 하락세…올해 12월도 현재 22% 급락 중",
       "url": "https://t.me/marketfeed/1091495",
       "ts": 1796578378
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week",
+      "title_ko": "S&P 500 및 나스닥 100 전망: 이번 주 주목해야 할 주요 증시 뉴스",
+      "url": "https://www.benzinga.com/markets/equities/26/12/63901994/sp-500-nasdaq-100-outlooks-top-stock-market-news-to-watch-this-week",
+      "ts": 1796578738
     }
   ]
 }
