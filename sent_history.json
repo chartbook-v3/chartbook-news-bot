@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796577400,
+  "updated_at": 1796577556,
   "id_hashes": [
-    "e6a36765c8b9d6d17d0e8216770a2921ade65edc8e6cea38999ad1cb368e58a8",
-    "4ab75dadadd9b9e9110bcf4df4511d84cbbdbc784749419461fa9439f8f4c5bc",
-    "392ab905067b174e4790d832503d078f95c15e79e2f0d9ed930940743064feda",
-    "2ee179f6232a9bc6ac55f84fe1e07d3312ecedb461418673eeaebc305bc41bf2",
-    "d759bdf5b16f9e33bbac6b8c5f6d210c9bb77d78bfca350b4086b7d3fa3c751e",
     "9d04ff2789b27e9407fffffab27be1b0dd2cd52b6872a7af494fe34f8eb4cfed",
     "f0f4e6edc28346b6ab35360cb9af894e693b530c4a70e708db7e045cadbfff62",
     "2bbb067c8360a26f000518b8df04209b9e76caff672cbf665791d5bfe3fcc861",
@@ -4000,13 +3995,14 @@
     "71406d06444059546388aa52669beae28555814199bb6c78f7cdef75396e865c",
     "81a905a64488faa11e9466530800364af546cfb4751a73827119317bd533b060",
     "3e1e78ff4bd6cb809073b734d7beef26e7d322c9b66d787b6f86548bc578de1a",
-    "f34bd64802b4084237778b61b13fdb1426b57c1c04cf9699a26c9b02ae7a3323"
+    "f34bd64802b4084237778b61b13fdb1426b57c1c04cf9699a26c9b02ae7a3323",
+    "6d22ee8e0721ad63070974d9abd262d51effea221b86a8be83040507ca09b303",
+    "0c3c648b66b88be825d69d1d993a1e081910106490e7ec1a077660ee24412bce",
+    "9b088881a785e3f82b7ba63a96804da3f215259c45c93a6d21dabb97f989208b",
+    "d2b66207db6ca00a0ccc8831cbc2000e770cf860cd2573139ff9bf684556966e",
+    "207f4262a5024b7f0a9188b08c9bdbf74cb82c3629397f571a64c090db2121f4"
   ],
   "title_hashes": [
-    "1976b30f44d38e96954a36c1c27209f072ea0f014346a66c9bb042a1a7986d97",
-    "4202b1789f7d4393ed7512fd4c815b23216474798be4868b0c5fca8183576c14",
-    "a22a5d254855adda33e1ca18a187d18e2dcb41d6069f45b8a0a9a3409fbf02cc",
-    "4d116c834a4ef4c42b9347d5b7525ade4d4c64e4019a151dde37c9c46dc36ccd",
     "582e57faebc75496558e2a9687c871df03bc8750e59af19d7e4de80761f12c8f",
     "062ab3c3b085157182adb0ddbb4b12327cce8c621c9ef1d40ba4e8277916a23b",
     "1b23f6fdd7711bab21f3504b21f3a084c65a7356ef923e4b8c7d78480c60a81b",
@@ -8002,16 +7998,13 @@
     "5031331e802aa0a0918f786679f8bc42e1f518528aaef7361729e75a37ca56ef",
     "28c6d3a61c17006f44fa0291db70b8a32a8caab4f99df9649ecd2cc8cf4a2915",
     "ce0bd038a6637309e6ef98fddb3ec94063cebcdf327c766a8935fa993b170e78",
-    "2520c880cdd63d7103f208af281400700fd7422814892d27ada1236ba40ab2d7"
+    "2520c880cdd63d7103f208af281400700fd7422814892d27ada1236ba40ab2d7",
+    "b79847359b6dcd23dcbd5a75a55c117e82ab67be624fecce22687e962511a482",
+    "8ab63de66f1ff29c694ba53382424f3422dd3c97e0ece83e33764677bfae75c2",
+    "fb4581929ed35a4e590f78fc8db409b53a2bb29b5a982de237cbaf6626c26371",
+    "2ffda326dc4df152a29be8c83f3f05d2abec257b166581167d6d756f13b90ae8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
-      "title_ko": "OpenAI 수익, Nvidia 논란으로 인해 미국 주식 하락",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
-      "ts": 1796419745
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "[속보][뉴욕증시] AI 매도세 속 나스닥 2.4% 급락…엔비디아, 7.8%↓",
@@ -15004,6 +14997,13 @@
       "title_ko": "노르웨이 난민협의회 사무총장 \"이스라엘, 가자지구 내 구호단체 활동 방해\"",
       "url": "https://t.me/marketfeed/1091489",
       "ts": 1796577399
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SECRETARY GENERAL OF THE NORWEGIAN REFUGEE COUNCIL: SUDAN IS THE WORLD’S LARGEST HUMANITARIAN EMERGENCY DUE TO THE LARGE NUMBER OF PEOPLE AFFECTED BY THE WAR.",
+      "title_ko": "노르웨이 난민협의회 사무총장 \"수단, 전쟁 피해 규모 세계 최대 인도주의적 위기\"",
+      "url": "https://t.me/marketfeed/1091492",
+      "ts": 1796577428
     }
   ]
 }
