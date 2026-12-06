@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796562228,
+  "updated_at": 1796562377,
   "id_hashes": [
-    "20f4d8e67120129dbff63ea17247ffaa78d01c061bd36dfd3aa627b00b2cd46f",
-    "6226e72071a88c5f261f19bef81df0eb14bf4a8296a4c47443204e06fa416494",
-    "82f5b46771e4eab6a0d7d738db62f73ff010e947fae1084bd2b59fbe1c4ffda4",
     "bd2687809f4aaea0a398f847b616d42b436c37f1ea850b0c8a3c76fb9bf52d76",
     "d056252a8b17e59de6c51dd0ad3c16b20a00e256458a53d4e0d36c1932e55339",
     "fdbdf15fd6a33ffb14e084d31b58951a3cdcaf141c41209b926b0486906f19ce",
@@ -4000,13 +3997,12 @@
     "fd8d446aa5324e6ad2f8a33efa7e56ce240c6a7897c9d2a8e94a0dd409ccf886",
     "5c18fd463a3e03b0adf05a6f095053caf954e5e325c7d55e5015600feacbff7b",
     "9ef54128072f4060bac340521e82b048dcfddf7714fc154e3cbdad4d8c0d70f0",
-    "b10ed4415e0ad4593f443576855d72a31fea0c98d9adf2d2b4318bec3cf1b95f"
+    "b10ed4415e0ad4593f443576855d72a31fea0c98d9adf2d2b4318bec3cf1b95f",
+    "85fb0bad24997db670e4149bdc84c88c7ecf5d89e9d65936ada5edf30a196100",
+    "64f1c19d26990d1c50e9282bbac90dad9e13d73f532a131b575a2cbf9c604d34",
+    "9a411a9d08e7d0dd9eb06c13aff8b48ccaff499d99d27f5fbc7ac56731566a88"
   ],
   "title_hashes": [
-    "1627765f9909cda1e4aaa7d75c7d7955395c9e82cbf5a8e25ca31501417074ed",
-    "e288393ca276fb9a9386f023fbafe0fe92c0a3f4b3a1e0826a2d08637d706653",
-    "a3ee73f9006a47f396359d601b557138af7ca811b0a1915828f697937fafcf35",
-    "eae8e402cf489751e2d59c50a654da3ca510bcc95ddab15061fa4f9c10c23391",
     "9f7627d83e93a2530b6a0193657abbb50bbf8b690f2133ba3d12cc690dee7867",
     "8ce72957720fb90dc91873baa18ebfa20147d3c0186816cedd02e3f9c508ad6d",
     "0552f980ea5bafe21c61553c34859d93543e3c2cb494af932ef283c3286fe44b",
@@ -8002,16 +7998,13 @@
     "da3560e9e391e40c6c02155f847ef11be2f7713c6b5ff20013c331858f5feec6",
     "9a455c8d9c99b10252fbea05415786bd12cc7a913a979e15ee945a82ab0e1678",
     "8e87c66ab65ac4b79ec830ba2c5aa1eedd488f5ae5f70ca7a9f8b287bfffc131",
-    "da0ecddb38c68c40d992fc8e9615c33d0fefb96531b580d6391e18fc4123cef6"
+    "da0ecddb38c68c40d992fc8e9615c33d0fefb96531b580d6391e18fc4123cef6",
+    "9fc8e25f86b35116b54d871caebee8f60cd66db68a8d02f44c072357a2dab07a",
+    "38338084c740e25fd70ec1a1e9b5fe3e451d5f80c07650a4831f120d0a393acc",
+    "b402923a471c5640afaec213cea15affe6c121cfd0157b614fb3358ce851d3b3",
+    "ac80106d53a62346f243147b32f72d2797980c26c5d374c32be484ede32899e7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "Anthropic：必须避免在缺乏监督的情况下进行递归式自我改进。",
-      "title_ko": "인류애적: 감독 없이 반복적인 자기 개선을 피해야 합니다",
-      "url": "https://wallstreetcn.com/livenews/3210856",
-      "ts": 1796412363
-    },
     {
       "source": "Benzinga",
       "title_en": "Microsoft Stock Plunges: What's Going On?",
@@ -15004,6 +14997,13 @@
       "title_ko": "러트닉 美 상무장관 \"트럼프 취임 당시 2% 미만이던 미국산 칩 비중, 이제 수요의 50% 자국 내 충족\"",
       "url": "https://wallstreetcn.com/livenews/3211105",
       "ts": 1796562227
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Meta's iPhone Challenge, Nvidia's Stock Rout and AI's Growing Headaches: This Week in Tech",
+      "title_ko": "메타의 아이폰 도전·엔비디아 주가 급락·AI의 커지는 고민: 이번 주 테크 이슈 정리",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63901650/meta-iphone-nvidia-ai-tsmc",
+      "ts": 1796562249
     }
   ]
 }
