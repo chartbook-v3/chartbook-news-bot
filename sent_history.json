@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796586768,
+  "updated_at": 1796586918,
   "id_hashes": [
-    "c944a64b37a60bfc021216daacc58f501613927188fb5723be79face22246387",
-    "63773dbadb4faed2a2d0802188ca921b68a783f3051ab2817f35bb5c4fa18b42",
-    "96f381dcb21530627462f66e6b0147700fe959116ec764cf93301b4a139dd4d0",
-    "4ec196bed0e930bceea081386f3a94332f0fda88998309ab5315b0dc7a06962d",
-    "b6ccd154a10202851570cc632630a496996d7802a1d21e02e2035103543e644c",
     "c81f6b7d95f39ca4ea7281c2f9dea0a9a35d5e984fc443aafaa62090faebf528",
     "a444837ecb26f0b1b0831410f01be3f228813f1f00fb8318a28d698abc65a29e",
     "fa929d41b8efacd8d77c7766cad25ca3993cbfa75b9712fb70d1cf4e434339cc",
@@ -4000,13 +3995,14 @@
     "d88e5fa7e32fa6948b393b5ac7b6ad6102b5c35b662cb99a973875250d2cd87e",
     "0cecba060db690bbcb56887369ae3edddadd9f08759bf2cb253aef4c3720c102",
     "bb4acbbacfa3be6dc5a79c811bebdcee1452d32b7eeda3364e7e284584d4402a",
-    "4f071519d65e4c2e79e4240f0e9ac165c7f55f2b502a0c8e39af1c8972b88437"
+    "4f071519d65e4c2e79e4240f0e9ac165c7f55f2b502a0c8e39af1c8972b88437",
+    "fb3a52cfdf8bf7324d2857e3fbed314f384d6b397232c170695bb00faf1ff932",
+    "0f976999b5a19f496bf160666badfee5abab16f3304ec57dff4a232f55f6634c",
+    "7fb7e057514d312a07ba93bc3195d9485b2dfd1f67741cf2c108175459b9fbe9",
+    "1ffcec5753f491a0d3cfe16b433844f5ceda998cd8873535a272a30c7fec52eb",
+    "4fabab3a7f67cdb9fca6ad8a1189fc2aad688e1be04d89b1f321f004ef06c777"
   ],
   "title_hashes": [
-    "9927614f4c0161f2fd36d91c2bd7499548bdd3db4f852004659d2566c097720e",
-    "df89239002d83b8d74fa19267e7bcc3dc748aa9fb8a43a81312a07742bde322f",
-    "336adf22f12b5d554325d19fc8fb801f8be67c912232d71336ba211746fe9a8b",
-    "8541f98a629f1e78fb570b60d3433127d2cf53bb0f762db916a4fb69cf90b686",
     "0be873e9f47bff505758792fd30a8291e23a9c9e4f001e105d884fe6a9ed59e6",
     "bf15d35954b7fecb9e1f015d750124b0e3ee25929bf18523c295d058882f280a",
     "5593b1e790bef3374c49ec56af8b36892604f096e940c09a0bf2c1d662e02646",
@@ -8002,16 +7998,13 @@
     "6891ace3c3929eef26f4a190b31332ce7d64aea87f84e7caf1212b9652644545",
     "dec27ece4526f77649900f280a60089f8a352c91a6e714bf7e3540fa2e1e7e9e",
     "37f843f1253979e135d929db59dfb59a985d566a186f4654a08c6a88ed3066d2",
-    "5e64c1c4a06bda51441c2d9bfd0464b925ac0a2d663cf1b3b7b2816b6128ac59"
+    "5e64c1c4a06bda51441c2d9bfd0464b925ac0a2d663cf1b3b7b2816b6128ac59",
+    "a87bc9a50a3e8e7bba7a190b96e56facfc6c774718fd972d9ac3e6343016eaa0",
+    "26a362cd8cd88db00faa10bee846c5f5d711898a3836a105be667a988e5588c9",
+    "c13cff88ee1e845b821124a02ffef21ccd3a131a07954b6ef467299c8d683a79",
+    "f140e9a844667f46bdb211fbbbc04acc0b720e0c6de4e7d49b694b42cab84676"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Wall Street’s Jensen Huang Comeback Party Is Running on Fumes",
-      "title_ko": "월스트리트의 Jensen Huang 컴백 파티가 연기로 진행되고 있어",
-      "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
-      "ts": 1796421687
-    },
     {
       "source": "StreetInsider",
       "title_en": "NVIDIA delays quarterly filing amid Huang probe and control failures",
@@ -15004,6 +14997,13 @@
       "title_ko": "SK하이닉스·TSMC, 엔비디아 의존도 축소 움직임 포착",
       "url": "https://www.benzinga.com/news/26/12/63902152/sk-hynix-tsmc-reportedly-look-to-cut-dependence-on-nvidia-amid-jensen-huangs-woes",
       "ts": 1796585854
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Ship's crew repeatedly ignored orders from U.S. forces while attempting to breach naval blockade against Iran: Centcom",
+      "title_ko": "미 중부사령부 \"이란 해상 봉쇄 뚫으려던 선박, 미군 명령 반복적 무시\"",
+      "url": "https://www.financialjuice.com/News/9882073/Ships-crew-repeatedly-ignored-orders-from-US-forces-while-attempting-to-breach-naval-blockade-against-Iran-Centcom.aspx?xy=rss",
+      "ts": 1796586856
     }
   ]
 }
