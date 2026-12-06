@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796516350,
+  "updated_at": 1796516511,
   "id_hashes": [
-    "d4e713d023defa963e8f2accbee4633636d8516919e33eb5f8e8ebc32707fcd4",
-    "d6f226e2bd00979ce076f1ec1687a0163d550446a01b454ad247bcba5401c5d9",
-    "6624a590b275619d442e40f7b0729d68b36a48da5ac4298e053f1f60367146e2",
     "9ea60f83d6e008ac50420376a9be32b6e2f3c17ec5b8c3cef4e34c6440748318",
     "6f81ad93b595a83ad5a8f9939953224cf9c1fe00a52aa0d48710259fd90540d2",
     "3242a4d77de0e99d1c6d273a008712fc17c3a44dc6614229e37756e54b9c8ed1",
@@ -4000,12 +3997,12 @@
     "3da0f0ec2759fc178c83a63feffa317ab907b5c3c0c817866ea25c0138eb9230",
     "93ce5cbdafa9cca25e0cbb7b3196a77d8cc9ebe846e061ad11580654b7cb935e",
     "3c32ef0596bdc9f9b57a9d606d87a1866111555b363e70fb70aaf4e52f667df0",
-    "1dd745c41d0093523f90d62d2c543fc021b57951d6179fe39c1a3ef5534ea649"
+    "1dd745c41d0093523f90d62d2c543fc021b57951d6179fe39c1a3ef5534ea649",
+    "ee6fbcde8f53f2ef6c3045636c09699acef5adb53f4760051ef6401b77526fad",
+    "377dee30f4e93b8c7d1dace818227e4875616dec77e552a992a7a2c7d039f5b0",
+    "01db50af0e0caa669bdb14d02e5855c4cefebe9e3cbc969e14c4515118eea75f"
   ],
   "title_hashes": [
-    "51182ea3257395311d23cda0061b73816d48e83be1b9548888c2511840778502",
-    "b0d6238fe31428fb2d2c41e69630b03fb569741eed896051f2f0690f5e9da8ab",
-    "cd9244d65945a45ebf60d36a9caf8e9fe06afe6797996d163ad7ae2d9b3c94bb",
     "3a82c10c22fe2a6d3efd1b1e800a65fbb2adee17256efb9ab6c1f143690625e8",
     "674dde6dfe02c8ebbba1b27e11a8d09df002079316e74865995418747f349379",
     "9c918417b015a679249cfd44be03a7d96dea1173fd90ed55d78984ce599de76e",
@@ -8002,23 +7999,12 @@
     "72a0ee7f745e0ce1d26be2090dd0271ef5a8a15b6988dfd3c93e2c1d96e55bcd",
     "be9e14f4d58845169e98b48ea5b5d5813de97f7d330cf374e217aed791917ced",
     "eebcd97bf3030bbe88aa953b0a1b3eb9ad809478d4f03be18f864dbd07772d0d",
-    "6aa5718fefd1c9eb5e0882d8eda24205200aa07977bede59803aae0049e34469"
+    "6aa5718fefd1c9eb5e0882d8eda24205200aa07977bede59803aae0049e34469",
+    "c60eb55745bc5b171b4c57e68680ffaaaf9917e886ea5db7a195988593983fcb",
+    "04a258dc070cbb6d2210c68d4342db6adef4ed62a674da49315eb06897f10f6e",
+    "e7a4f438b2f3a1214545649fc65d2d212e7d3b45f12afb8c57d2ea7ffad66e21"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Bank of Russia to Extend Relief on Corporate Loan Restructuring",
-      "title_ko": "러시아 은행, 기업 대출 구조 조정에 대한 구제 확대",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/bank-of-russia-to-extend-relief-on-corporate-loan-restructuring",
-      "ts": 1796396869
-    },
-    {
-      "source": "The Information",
-      "title_en": "Why the Data Center Bond Drought Puts Bridge Loans in Focus",
-      "title_ko": "데이터 센터 채권 가뭄으로 인해 브리지 대출이 주목받는 이유",
-      "url": "https://www.theinformation.com/newsletters/the-information-finance/data-center-bond-drought-puts-bridge-loans-focus",
-      "ts": 1796396878
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump Allies, ‘Inspector Gadget’ Creator Join SPAC Dealmakers Shrinking $2 Billion of IPO Plans",
@@ -15004,6 +14990,20 @@
       "title_ko": "우크라이나, 러시아 공격으로 주요 댐 타격 포함 사망자 12명 발생",
       "url": "https://t.me/marketfeed/1091324",
       "ts": 1796516349
+    },
+    {
+      "source": "FT",
+      "title_en": "APOLLO AGREES TO SETTLE ALLEGATIONS THAT ITS FOUNDERS RECEIVED PREFERENTIAL TAX TREATMENT",
+      "title_ko": "아폴로, 창업자들의 특혜성 세금 처리 의혹 관련 합의 도출",
+      "url": "https://t.me/marketfeed/1091325",
+      "ts": 1796516440
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BLAST REPORTED IN THE IRANIAN PORT CITY OF JASK IN HORMOZGAN PROVINCE - WSN",
+      "title_ko": "이란 호르무즈간주 자스크 항구 도시서 폭발 발생 - WSN",
+      "url": "https://t.me/marketfeed/1091326",
+      "ts": 1796516510
     }
   ]
 }
