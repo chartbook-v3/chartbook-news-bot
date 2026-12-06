@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796519124,
+  "updated_at": 1796519276,
   "id_hashes": [
-    "521fe506fb5fbe3bf321c865a9f73bb567f4431254b662c7d67614a776e61357",
-    "ca459dddbdaf96e8b7b86386740066f5cd4469f35d8dc00dedb57b0905b1b05c",
-    "f2ab17d674d4fd1a3a2a3dafeeb7b8069c93cbd9659d34a12b172c33a5cc1b55",
-    "d1cb254257e035e801fbe26c8f4a9fce9b71f3ceb86d2a7a4c3b7eeb1a5f0015",
-    "857dd33b1d1bba433dc097b69d4529196772df2835e50bcaf09d8971dfde86a0",
-    "4f41f3640d54660e7fee63ac8a1d08e044de3fa1f6b90d293253a4f8687ebc75",
-    "e81099c8643a50492b0e108cd41a4f10ae762a611bfd97080fdd8f5bea7600d4",
     "0a60e1fd1cf286649bb6e96942ffb0f8448c600c4540c2e83b1e1d3784322902",
     "d44111619a3547847fbba60edb6daa26513ed11dd1242fb44d0839fbebd28712",
     "14c65f888b9bb97068857c0e61e2009537facc2a86df05e91a729f00acec67cb",
@@ -4000,15 +3993,16 @@
     "c6dde33572ae5737fa232328a70f5bba658068652de3eaa1fa121c7924f22087",
     "83e8b74391d48b58de0877bb9437d8657c912f325ee6e906c12929d71eaf3975",
     "6f0646c314d1bd414648300f1d96c7913175d53ede0a3a66044cc5ab5b9f5955",
-    "b0567edf471c4a0028936e74c15af96cf44241e38c0c71dffe692ec596561a24"
+    "b0567edf471c4a0028936e74c15af96cf44241e38c0c71dffe692ec596561a24",
+    "d4636b7836d7754682688c9698d7a28f98a6e152e7de108801529bdf1f31f69c",
+    "0eedc33cef64e9a5d5ee1a65961e96b072af26cfe7b49930861636a1e1f578a3",
+    "9ccf142761fb86942635b58c769451c7983e494ecd78d20a3585b7c0e0fbd0a2",
+    "a41658efbcb8f6b07dd91ecd508f92171fcb75141a6dc4f12ce47eb18c6acab7",
+    "e63a6c099c97bd851c0b4388202aa4438429509c629320b84cf3416322469115",
+    "8106043e9e858bb4b1023a451e5975e6fb83f45825f6083c97d5e801a3e5fd62",
+    "615277bf7fd36267ee556d4f91b683292689c7cadcf583e97f54cc9c83e4cc86"
   ],
   "title_hashes": [
-    "2af75a7ceae87437d6eadc2d1a62baf9f3defb18dd4e9f2fbf48fc2da7be904b",
-    "f8971bcb90815ad7da87f98ccbbc09023bb06485d8cb6c66bf9d0179c53391a4",
-    "ffa712c49c7e211ed01ae16393b777035991086f8fc7ab8eb4ca316927c4dd11",
-    "7b9cedc47d1d1b4e8ea5e05d509f50aecffeb353eccf42d0f5899d32e0d4c144",
-    "1d446c9e17c1f057e55b0192a6f96c7884c203c873e568bd84590c27e9438b66",
-    "b08f64f7158a10aa2e2fc0ac7e58064af3038d8812e3b1d080d35e1442255a7f",
     "72e65f86ad1417053af17e3cdd1d929c05ca1413a3367e15d57127b5557d4b02",
     "81d692ebde741b106c5ed77b923ca35a1a203a12c1bc98e8144e9300729ac2c4",
     "846e580003b6f97cdecee06906c43734e3c82dba53e7392e5cebf028be659a68",
@@ -8002,16 +7996,15 @@
     "5b6f9ecbd455317634522b001083017e6fcd42663616d9f98823ed047a7afb7e",
     "52e8d44c94b09f5a115d8e4bebd5e1ca41e1000b24630715870888d7e3b41c71",
     "0400f5f24869c5fba71820044e37d7a4d260cc14f67bd18f0d14888ea19fceb9",
-    "5c85c4e88be42261445a58de6f4cc5dc22c83e076ea117adaad613c55f81f2ea"
+    "5c85c4e88be42261445a58de6f4cc5dc22c83e076ea117adaad613c55f81f2ea",
+    "39226d45a442a7180ca0e21bf68b0b75cdb078188320cc9c48855294ee85676d",
+    "2ad474091f3e4507cbe5200229f7998bb3e037efab9aa6c1602bd2d6034b7ac4",
+    "1db56ea2004fa8e3417e71b721ac439a9ee7d8e471c9e5a642cf8772fb39cf46",
+    "7637d8fff4bb5c07c93bf6c9a9944ffc6f467e9951998b614cc6a2b4b2100d98",
+    "62d3f2523576eeffb698c464723acc0e259e6e1f96aeefe07a79fa9861543d28",
+    "f68283144587a1dce13ad9d2ad1fb81fe5afd91a4a9b34c2d33c6497cc2ee255"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Tesla stock drops as SpaceX merger silence and chip news weigh",
-      "title_ko": "SpaceX 합병 침묵과 칩 뉴스의 무게로 Tesla 주가 하락",
-      "url": "https://www.streetinsider.com/Investing/Tesla+stock+drops+as+SpaceX+merger+silence+and+chip+news+weigh/27438104.html",
-      "ts": 1796397754
-    },
     {
       "source": "Barron's",
       "title_en": "Fed Interest-Rate Decision: A December Hike Is Expected. What Comes Next?",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아, 젠슨 황 논란에 분기보고서 제출 연기…“내부통제 중대 결함”",
       "url": "https://biz.chosun.com/it-science/ict/2026/12/06/FCBS5L6A3JA4TEFXG4L32J6JFE/",
       "ts": 1796518968
+    },
+    {
+      "source": "이코노미스트",
+      "title_en": "구리선의 한계 넘는다…AI 데이터센터가 빛에 주목하는 이유",
+      "title_ko": "구리선의 한계 넘는다…AI 데이터센터가 빛에 주목하는 이유",
+      "url": "https://economist.co.kr/article/view/ecn202612010070",
+      "ts": 1796519275
     }
   ]
 }
