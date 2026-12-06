@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796581158,
+  "updated_at": 1796581316,
   "id_hashes": [
-    "4fdca2d48f8c6339a24077a177739adb3fa5ff86b611c64fe8184a0eed99f53f",
-    "48bef0201465e4ebeee7cc60d4f3c5b0d2fcc5392df3cad6dac7a002c7699b64",
     "c77d6c272c9c84d9d8a4d7fef8e920bc64a7112c10584b59523b9dc34aa0c775",
     "8706d55ec588449c60b98e47af9ae64807c20a4e43ceccde98f9252c2a172a3d",
     "aa0cb8e192b3ac78fff6ff6d763d714dc479be4ebc6d4309fa64254a1378631c",
@@ -4000,11 +3998,11 @@
     "75ff87239e068fac6f9e512fc477c417bfdc4da67e1f5353f23d5325a70747a0",
     "640225ccdf993fec8db69418adb7f08a280fe69d9e9719d09a0d96913de00450",
     "5070da9bcfb921172f677c408aa36d81f616202cf0f9471367f4cef78c087fa8",
-    "ee3aadedb0f25c96023ff55a97bc451c0f8a6062648300d76aa43ce21560716f"
+    "ee3aadedb0f25c96023ff55a97bc451c0f8a6062648300d76aa43ce21560716f",
+    "d2f20bc713ad90364241334ab367fa788e81c5d0e617521486bdf70c3495e556",
+    "d21e5e4ad4eac5cd268893737189b8bf0719cacf9b6222268b10c82d4ed8b83d"
   ],
   "title_hashes": [
-    "d06a1bc013c6e334bba2c57fb0d167da1bc01a545feb2326a788e3249b3078e5",
-    "b8425dd59a1a78d30cd47598e0258b8f9674d76b2311a4f092e6558717faf887",
     "72b163bba62cf3be0dd9206fcc00a66c6087831c9c3c18497659b10c4860aae8",
     "6f46dfd27491c463caa41a8b8728490b654b5c611b5c4c6fd51c7ca06a035da4",
     "9861bf5726c29678ece6b36810ba10d461fa651ff17895ea97e1d070f71ae782",
@@ -8002,16 +8000,11 @@
     "6132f040f8733380df01475e4c8550786dd0ad3954100f96bacf2a53931e2699",
     "6391f4eea370bd88dbcb77e42544035efc6f78513715dd201c3d212bbd83c991",
     "de6a0d8faf45984a3859e5a0b53542bfae6b607cfdb07e915bc767c6fe9a81d5",
-    "9a311f7360f93fab631f40c9cf95112dac050476b99b9e5b337c04f477306bfc"
+    "9a311f7360f93fab631f40c9cf95112dac050476b99b9e5b337c04f477306bfc",
+    "a1f83b38efb62ea5aefaedb0211d49e0d4b0185e03f9fa0e1a96ac57a1102870",
+    "05e10cae82005e8bfcf5a5ce11b950c89a3d5afcc97fbc48711a1dac84ce6c69"
   ],
   "recent_sent_articles": [
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "[뉴욕증시] 엔비디아 7.8% 폭락에 반도체 '패닉'…나스닥 2.4% '뚝'",
-      "title_ko": "[뉴욕증시] 엔비디아 7.8% 폭락에 반도체 '패닉'…나스닥 2.4% '뚝'",
-      "url": "https://www.g-enews.com/article/Economy/2026/12/202612050630425929e250e8e188_1",
-      "ts": 1796420275
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "[뉴욕증시] 엔비디아·AI 매도세에 일제히 하락…속슬(SOXL), 19.8%↓",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 \"미국의 적들은 실존, 테러범에 굴복 안 해…끝까지 찾아내 제거할 것\"",
       "url": "https://t.me/marketfeed/1091504",
       "ts": 1796581097
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "이란·러시아, 두 달 내 10개 분야 민방위 협정…수동방어 공조 본격화",
+      "title_ko": "이란·러시아, 두 달 내 10개 분야 민방위 협정…수동방어 공조 본격화",
+      "url": "https://www.g-enews.com/article/World/2026/12/20261207031607562520990b2dc5_1",
+      "ts": 1796581315
     }
   ]
 }
