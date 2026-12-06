@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796551991,
+  "updated_at": 1796552144,
   "id_hashes": [
-    "9a7a443d01017249541e25e86da6ac341cf10b1f842f3c832f540b06e0b281e7",
-    "06f524836bb4f3e5bff7439d6a29c67fc47ed5cc480334a122dcf56146c349e8",
-    "1efe68f91ab4b869707631d5e3e19140b6cc7674abc1012d47db4af9c757e0ce",
-    "2eb63abfba2b6b2b06a99a8da7ee077047f19221692e6166bac9861912519a94",
     "9394a39f90ddebeed0380e93b78f83d2d33623f206d510d263921a1aefddf31a",
     "792d3a03d78d7e1e35e3b2bc4cbb938e3ffc996703cb2d86d5d2e738d146531f",
     "6709f79fa1f5c523abad3e7bbad47e551477f45da703d72d10558f4b47828d72",
@@ -4000,12 +3996,13 @@
     "63d57be3727c3d0585901451cb41d254bcda9d39adc61331a061f6540ec84760",
     "6d8275440cc3412cef573758d8204fb1cb51202150d432ccfe27ca73f0b2c6c8",
     "fd8832c72e67f8edf0ab95135403405bd072f2a8e39e5619538e2fe9e789ecca",
-    "50211691236d3338d738a9c4e006059de7b84e6aa523c630137d02cbb858f90a"
+    "50211691236d3338d738a9c4e006059de7b84e6aa523c630137d02cbb858f90a",
+    "83b77ceb567b5303e1578310ef94312ded0938e9a374f7168fe22226b9a61a41",
+    "6be00b57c00d32b3c8f54ed525248a08bb5465ba2c5aa9b27c6b4b04e8bb230f",
+    "846d729712aacb3d0d71c4802ff9a0ac16833f43cacc0974d256187fa69c9c5f",
+    "80d0d6c6f1381d7a3062230a671e67d1e243b110a4b911a6ea1a30a99dad7f64"
   ],
   "title_hashes": [
-    "4fde2a860d4f823d288ed11f769aca9b335d02032fcfe8f0c3684eb70dd3d12b",
-    "a9969b3e0a5e8c726ba2c1b03da663f508b66c36d62afa88041ff70cd687531a",
-    "98bc719c3fc73f22081f1e98ed59c6e94f0921cb109b29756b1caa79ed97997d",
     "47c8b5722e8ae78e02ce532d536f9190c163842bf804cff122265de7e14479a5",
     "88b50e29c3f53b0b82f39f2c116c31eebcc80d62e02edd49dd58f0e3f164e3df",
     "dbcd57158ce03c6b19c48bc194962dab119469cd403cb87e807cd1e6496df8f2",
@@ -8002,16 +7999,12 @@
     "3088ca06576a4e6ae3dca59c83ea3ac0a767f60b995b6eacc496620773b7d74d",
     "9c1c3ac11fa728ca92bd56944a3271ca164415e3b1a1fcd199cd62fe19be94bd",
     "099dd1caec33dab7f8cf6fd3063929eac5174c9793666ffcc0956b2cfed5f712",
-    "9c61430667db5d20887e861c545cb1a7c8aae81a0f607c6f3f9fd28e3d6af690"
+    "9c61430667db5d20887e861c545cb1a7c8aae81a0f607c6f3f9fd28e3d6af690",
+    "35202f3436f99acc5844149c8d746f7af39e6917f9e01c90819829705a0d016d",
+    "b03f6e73e4c2a9ce3e23f7805bf7e473abd886427d95adeec11115268fbf170d",
+    "20d23f1189e9044a86476830e63a230beffb1f85e2718702b3083f80f5d289bd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "퍼블릭 폴리시 홀딩 컴퍼니, 캐나다 루비콘 인수..최대 1억 캐나다달러",
-      "title_ko": "퍼블릭 폴리시 홀딩 컴퍼니, 캐나다 루비콘 인수..최대 1억 캐나다달러",
-      "url": "https://stock.mk.co.kr/news/view/1211867",
-      "ts": 1796408292
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Anthropic, OpenAI face EU investigations over agent breakouts: report",
@@ -15004,6 +14997,13 @@
       "title_ko": "주말 정치권 이슈: 볼턴 선고·엔비디아 조사·의회 예산안 갈등 격화",
       "url": "https://www.benzinga.com/news/politics/26/12/63901448/weekend-political-news-bolton-nvidia-congress-spending",
       "ts": 1796551630
+    },
+    {
+      "source": "산학뉴스",
+      "title_en": "114시간의 데이터로 스타링크의 15초 뒤를 읽다…시작은 대학 전공 수업이었다.",
+      "title_ko": "114시간의 데이터로 스타링크의 15초 뒤를 읽다…시작은 대학 전공 수업이었다.",
+      "url": "https://www.sanhaknews.kr/news/articleView.html?idxno=22096",
+      "ts": 1796552143
     }
   ]
 }
