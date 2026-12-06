@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796536781,
+  "updated_at": 1796536928,
   "id_hashes": [
-    "bc512d8fc1f037df9f0d6c6d9180921ab58ba03198d5fff1b1955f4e776bb0f1",
-    "4102063f24c9d2e02df675f196ea07a7fe8cece13e922bd95928d482c23b310a",
-    "576d794fe593cd8cd270da7e1cf1be1f01c6ad395063ae0a842663a543be9e0f",
-    "354f2d34327ec337bf55c316a2cdcba1850ae2b6f6a229d547e3adb9e0b99cda",
-    "601964fdf50f9d02f6f9d18767591946d14472cd5f5f803dcd3c7026cea2989f",
     "20ec1c4f56b9362380dd45460a02d73cc53d7eba4c71eac3a9ddd877be039bab",
     "8a0db744c0835d3edb330e1054a872d2129b71e89957c016c6599613e1e2799f",
     "e349ae388020a3a664268a88a27e7cb0288db767358e21f90f142244ee0df549",
@@ -4000,13 +3995,14 @@
     "8f04ffdb5c33c3a5b2a8abbda2c90e1e8832601f14b8ff17acc079c0d729f54b",
     "e5e6a75e8ea3e0277d1bbcf92b78042e0402f950262355de4b42e892b97018de",
     "5fd5ecfac39c34bac2b58329c33819570e91e21a3e5c1285a6950ee3fa0bfa37",
-    "91107048ccd524b26142f069842450aaa75c7af1312fa83af222f9a9d147537e"
+    "91107048ccd524b26142f069842450aaa75c7af1312fa83af222f9a9d147537e",
+    "e82ea8be762eeebed19fe0bc0e392771d5f0e1f62b7928d8178c35aed3da70e2",
+    "a7e9a7784e142a9e0ca89507a0bef0ee46cfc137148a71e6b8d7d1239ee51eb6",
+    "eef256dde809f9ac679715d99f4a2e77b9ea79435dc19c93f3f317eda4aeb39e",
+    "426c0d3a71405b22c5680202fb455666ea9aaa78b87bdf1f9e4521a76a0ee52a",
+    "07f1fdcb875eb671f0dfc9e293d8fb8d22f3c0927ee35adc812995442bb3f312"
   ],
   "title_hashes": [
-    "1fb2b0ba35e0f649a01b0349dba14a6f82911d889b7ae3e61a8f5dbd75ded546",
-    "8907e15bbea1ef5040bf4b0de564372657437abc5990de62099b7997ed06d808",
-    "6cc4f70f4dae2c908a02c827eb1369db535b570e3bb896949880f2d82e9743e0",
-    "86f61ecfd4bc60b11c3983d6b62592618681295bdd4b563d7ad6de38a7877f12",
     "c548c797e4038f067aac4c40d06c841550b4980af80818af834f3f6a4fcf568d",
     "c8b5d3d86dbe89cf577d0821ace2d43252a188328eedd9c585d2bbf203140c9c",
     "367ce5f6abe30040f51b350feb29ded1b1812a15f91d0596bc89046395f75a0c",
@@ -8002,16 +7998,13 @@
     "f8f5af035c9a98cb3967cd2f44e0f65014ab230dec1b5da042bb3c7a01c3953e",
     "b454c5f702c3c89eb8b340a6cb69de32f236debd1bc65717ba681df84ec3a619",
     "ce021cc7cb2629933eaa9437f8f9257eee45075cef5098ace9d72a170a289c2d",
-    "54416f09b9d40a9ad8aedf2737ca87a9e489a0114187cb80739423252fd43906"
+    "54416f09b9d40a9ad8aedf2737ca87a9e489a0114187cb80739423252fd43906",
+    "cd01ca66a1babc6d213b6762c592ad5e91ecf4de6dbcf75d2c1b0907c9be7d2e",
+    "b32acf7a28fa225de0067577a9d63e4915eedb85069748819902d93f38e45111",
+    "558f075dd735ecc1ded591c2a88642b11e302ebac60b67455b34970e0eefba05",
+    "2270d2a8965e75314e07be7221b00e976629599c8545ffb08a283d6cbee02fae"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nvidia: Tom Lee's 10X Case vs. George Noble's Warning - Cisco Systems (NASDAQ:CSCO), NVIDIA (NASDAQ:NVDA)",
-      "title_ko": "Nvidia: Tom Lee의 10X 케이스 대 George Noble의 경고 - Cisco Systems(NASDAQ:CSCO), NVIDIA(NASDAQ:NVDA)",
-      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/63878594/nvidia-cisco-tom-lee-noble",
-      "ts": 1796401197
-    },
     {
       "source": "CNBC",
       "title_en": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
@@ -15004,6 +14997,13 @@
       "title_ko": "선박 발주량 줄고, 中 경쟁 심화… 내년 조선 수주 17% 감소 전망",
       "url": "https://www.sedaily.com/article/20123245",
       "ts": 1796536486
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "https://x.com/MarketNews_Feed",
+      "title_ko": "제공해주신 링크(MarketNews_Feed)는 특정 기사가 아닌 X(구 트위터)의 실시간 피드 페이지입니다. 실시간으로 올라오는 헤드라인 중 하나를 예시로 들어 번역해 드립니다",
+      "url": "https://t.me/marketfeed/1091355",
+      "ts": 1796536867
     }
   ]
 }
