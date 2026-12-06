@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796565578,
+  "updated_at": 1796565727,
   "id_hashes": [
-    "781c389d3a44c749ff16a7ef071082c5457c6cbcedf297e890a1a4b2effeb51c",
-    "68b243f160aab8e22bfda43970cb40ca56faaefe19e71856cf3129b474656283",
-    "993ec8a7e43212cbd69275701263e137a62f80f338845cf59d7b5d2331e4f38c",
     "fd76f06696896998959c64c523ae5e65062e8057be64e57d802cbb34bc15bab7",
     "8ace01342a1f9583fd99027db6f7c395cf8aa47affd4e7d810f24c0375f205af",
     "21ec3937014940801823f2f7f687661f852459bc6c4e31c153cd1a50da87f3f1",
@@ -4000,12 +3997,12 @@
     "a0a1c76189a206105986833011f061887cf5de26cd0edb9c58417d435a7b3b7d",
     "725ec2eaf19a48ed301202120053b5d53c9511f309222f7faeca85df9fecf25b",
     "d2b77ec9d2b5be56bbb8a4f80538f8fe01cf17710a050c41a0343296f507560a",
-    "2f51aa0d90da8544bec268a8371401d242f6945415593e0e26c45b70cb8a0749"
+    "2f51aa0d90da8544bec268a8371401d242f6945415593e0e26c45b70cb8a0749",
+    "6e17355614785485cf5f1521e2962107e09e33d8418f73ddf5525f5c0d2bd476",
+    "de74d40dd6ad40954d2e920c3df744d94e06b79f8d1cf2ec0c9e6e995e359e75",
+    "487174e50f1c8c58e13cb9aa519e7c7626cfdb15921d462c9d6b9622e791915a"
   ],
   "title_hashes": [
-    "064aa4e7964b12dd630cb7b8f5327f7e2776de04660436d6987c423920441c18",
-    "55bf0cd463d659a1239c069e9915e421328fec79a4bfab24e5e7cb546d551f97",
-    "9bd410dfb27f974fdd487dc8a23f149703a3c9ef2d4964aed6c729a580037d83",
     "3c39c2d2088d63a1cdb712ab4ac92eeadc47af40807225ed3701c28d7afb72c0",
     "6d89dad01e63c28a485c040e9b3dfdf5433d1107a91ec13a87da80a2165041e4",
     "7152fd1d6dbe3adb5cec4062d34f4a534339693b3d6ee739144d0a17f41cf96c",
@@ -8002,16 +7999,12 @@
     "785e60b856acb514eac9e97d1009685f938e227cf13c58782689634e27e98b8c",
     "63a1166e49cf3f640b6751b2023f9b1a2ca9d89971eac75e113c4cd8cc4c5cff",
     "228122fea0dd2830258b8c94bfbfdfdd5202acbc8dd18ad7e34c9196f3880969",
-    "d1abf3e7cb9b5ddc1f006a1e27be91b63edcc97a8261efa0ede4284430c6f818"
+    "d1abf3e7cb9b5ddc1f006a1e27be91b63edcc97a8261efa0ede4284430c6f818",
+    "2dd88096f8c0478b71d2b5c07e792b8efe31b90fcaffa0d6ea557f0caf312558",
+    "cdda12b9e87843763fca930b598678033446625c0fb86204fa57301f9cfda390",
+    "6b9f0a109a061fc6e9df314ba46db1ea3feb1e59de41f699a695348cf5ff5b51"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "FOFO进军具身智能与机器人市场，签订最高300万美元的机器人训练数据协议。",
-      "title_ko": "FOFO는 구체화된 지능 및 로봇공학 시장에 진출하여 최대 300만 달러 규모의 로봇 훈련 데이터 계약을 체결",
-      "url": "https://wallstreetcn.com/livenews/3210864",
-      "ts": 1796414505
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "GE Vernova slides as Rothschild Redburn downgrades, slashes price target in half",
@@ -15004,6 +14997,13 @@
       "title_ko": "佛 슈나이더 일렉트릭, 개방형 SW정의 자동화 AWS 클라우드와 통합",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=49965",
       "ts": 1796564959
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "국립재활원, 오는 14일 ‘2026 재활로봇 심포지엄’ 개최",
+      "title_ko": "국립재활원, 오는 14일 ‘2026 재활로봇 심포지엄’ 개최",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49966",
+      "ts": 1796565599
     }
   ]
 }
