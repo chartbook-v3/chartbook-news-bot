@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796530421,
+  "updated_at": 1796530575,
   "id_hashes": [
-    "53f2ed8f6d2d9fa32e1a9e78498f06675a05fcfd4a0411fbf3a35dd20e7b9433",
-    "2917e2a848155635094f6e64635fcf24aecada795d3d23932f35446173da1521",
     "d9bf0bb13eca34e7eba51405fab345c1b8cfcb5960900de94f6db0c3b814c38f",
     "ab4f9184942a7609411d5781b590e3d71f4e4fa2299d148e5995ac8f5262f27a",
     "bf3730658e912f5d4b641659e8c6909ab9b29ba8044ee190dd0b849bc7af1acb",
@@ -4000,11 +3998,11 @@
     "414187d1343d27b51cd0d9e75b37eef3c4d1742278a48772c93d5c7a8adba4bc",
     "52dfa049e5cd0a412ffc9044b1f9c1d3700f0c550ed4baed1c8da8758a25feaf",
     "fe82f77f63321422536deeb47bea325ebd284bf5817536bef98710075348d672",
-    "30f83ee8d2cfbf7bdb355650127bb0c417ee05c08d660aaa72b3f5e761c7ec9a"
+    "30f83ee8d2cfbf7bdb355650127bb0c417ee05c08d660aaa72b3f5e761c7ec9a",
+    "361a82d7850d8d8df520d6c3cd88e830a84d4ad09992f3ea92832ff97495650c",
+    "83a97647f29d0138e793233a622ec574cfbe72b123a1f3c3e91e50592d0c83b8"
   ],
   "title_hashes": [
-    "a63d2e33bdf68ce9c2d9562bc4ed9dc4cf6ec35199a7ae8c3d8bff97956930fa",
-    "f17a5da54f41b264aebf04669bb972b376918d72befa84d3c04e2e444cf03285",
     "26cdf4df2cb0862d4b54d4503e09e6b5b8704e451cd391e5449927b5390cf855",
     "599a710cf0503d9e2c0347f5a12232d6f8f6d2490e506c6c480f95745dc9b692",
     "e3c36c9a9e17d334ab99a23a4f394d1b9f2542eb294b53a6a522d2a9810758a2",
@@ -8002,23 +8000,11 @@
     "d144d5de8d48d9613c060b6914e4438bff12397db06f960f8db755041d89ca7e",
     "60372d6787950f1336978fbe16c3d8dd947e5c47c2efcd8f91270309d4deded3",
     "b3e7486aed5e11a98afd0ec84b9d50e6f328dcdfd456bdee78213d4fe5a6d7c5",
-    "86f0842d1cf488eb977da544a5189a68397d404afc0fb1a1cdfa99899e3ba676"
+    "86f0842d1cf488eb977da544a5189a68397d404afc0fb1a1cdfa99899e3ba676",
+    "a6162236b1fd5f5d2aa572ce17a2cd8ef50035653a995837334db368461b937d",
+    "ed923172dcc90cdb4ea8fcc3d05d2f2246318eda3525feecd486350a99ac0ba3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "白宫国家经济委员会主任哈塞特谈及黄仁勋与英伟达），称：希望所有信息都公开。",
-      "title_ko": "백악관 국가경제위원회 위원장 하셋, 엔비디아 젠슨 황 관련 \"모든 정보 공개 희망\" 밝혀",
-      "url": "https://wallstreetcn.com/livenews/3210785",
-      "ts": 1796399707
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: NVIDIA'S $NVDA KEY STRATEGIC PARTNER IS PARTLY OWNED BY THE CHINESE GOVERNMENT AND HAS LINKS TO THE CHINESE MILITARY, CBS REPORTS.",
-      "title_ko": "신규: CBS 보고서에 따르면 NVIDIA의 Nvidia 핵심 전략 파트너는 중국 정부가 부분적으로 소유하고 있으며 중국 군대와 연결되어 있어",
-      "url": "https://t.me/marketfeed/1090758",
-      "ts": 1796399734
-    },
     {
       "source": "MarketFeed",
       "title_en": "HASSETT SAYS THE US JOBS REPORT FOR NOVEMBER IS CLEAR AND NOT CONFUSING.",
@@ -15004,6 +14990,20 @@
       "title_ko": "한화시스템, SAR 군집 위성 개발 사업 수주",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66416",
       "ts": 1796529817
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
+      "title_ko": "[단독] 센트로이드PE, 잭니클라우스GC 인수 추진",
+      "url": "https://stock.mk.co.kr/news/view/1212127",
+      "ts": 1796530450
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "구미 찾은 장동혁 \"반도체 팹 기반 완비된 구미 외면…불균형 정책\"",
+      "title_ko": "구미 찾은 장동혁 \"반도체 팹 기반 완비된 구미 외면…불균형 정책\"",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6377483",
+      "ts": 1796530574
     }
   ]
 }
