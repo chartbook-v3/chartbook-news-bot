@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796546797,
+  "updated_at": 1796546946,
   "id_hashes": [
-    "9c2d8e6a6ec0cdb718957b70dfd7d9a78fc66aaca80fba7cde28ef5ac6c2723c",
-    "72062ad21d42e2ae11a7c58b0f24457e11cf64e8e8e94627a4f853f19f58d928",
-    "1b672f4f0a9196338b6b955a742295bcf7571dab9566bc61403bbee37a9b9ff4",
     "681cadab5b261d0f31deb7d34bbe9cd3a5174de71877740c00a631f12394013f",
     "8377516975175ab2c585bdb03633e289062676583ea623664c1073713d0dd1cd",
     "688892e478fd51e6877ebee12473869194562533baae6b26c8c9b2d8b418fbc2",
@@ -4000,13 +3997,12 @@
     "9a038b7a5bf2c5cf90881aa6687a20165590742b0e08268d50fb7bdb8b991b96",
     "19d22e09ee6299cfba0f7168f1a0c0df12b789f6ed3282744993bcfd2b21f086",
     "3e089fa034c49df9285d236cee01bd89eefab85e88d10afac5143da4531d95e8",
-    "a899ab7366fd924bdd304870854138b0c46f8cd9f525011489eea96a2b485ea9"
+    "a899ab7366fd924bdd304870854138b0c46f8cd9f525011489eea96a2b485ea9",
+    "6f0331c09a0764b431830e40bc48a4a82abbe2fd99e1d7593e84460a83acc37e",
+    "377e6e7ab929ddd54dd7a7401bbb5de55d8e6aceadf836055cbd16f3ccea9a08",
+    "2e546ab61b50c4bf012b8936001bd1df3c7a1ae63e3a4ffb4cdbba93b6a9ee58"
   ],
   "title_hashes": [
-    "271543f2cfe203df73ae009d2fe4d29bd017845e2abf0b19cf89d7f9a657c003",
-    "87321c90c84e7e508fff82ae57a8c7d2d96620e46d5a0bb574e61269e9996efb",
-    "36803e2846704acfb220cf7a7f4f86dd784c169c7c6fae076419fddd8ac77d7b",
-    "17ae07d4b1f017a095c59e23bf9f00f7ff96bcd1d12b8e17ebbb498f356a5fbd",
     "d14995e5fb2f0ae4dc8bb3387e1ce7e1822a3b4589ac9e845503fbd4a44553cc",
     "c39ede4ab3baf374be430c6a1084386804c7d3fe3483bb6ec54b8b83de384ff0",
     "965ebf933ecb24b8003cbeb2f5a5dd1dfb695e98595e8deb8f18b000ba47a88d",
@@ -8002,16 +7998,13 @@
     "bbebfee59ad31a54b29fe8c628306114b85c03f94885556ab78449f84d637b98",
     "6e8e2a0c51080a6bde42fb098a3ef64fedc0682f3d8a0d6b120bf15c5dfcb47b",
     "a37e65378c580f3b482b07ad38eb99805ae4f8bd8da535e964cb3a93bb9ffd19",
-    "4bcee89bbe051b84edc2ce949a126677dc9e3182f28fd22180b755f68d23f66d"
+    "4bcee89bbe051b84edc2ce949a126677dc9e3182f28fd22180b755f68d23f66d",
+    "b378917e0927fdd7fc7abd970afa957c172df0730abb9cc309b72de848d1651f",
+    "1b2c15db0387b58f1c3d9338eb8d2b0fb174943fd48cdb5ed72b0e4c831a81ee",
+    "2dad5f74c3d388f1c0020abe6d3b66413b15c122ae6a8853769c2e855b0d5940",
+    "a9f02dfe7b636bf4dc9dc967092fc5dbb04f7b34584f0e07d3448ba6967eaeb6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
-      "title_ko": "엔비디아·마이크론·브로드컴, S&P 500 이익 견인…잠재적 리스크는?",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
-      "ts": 1796405047
-    },
     {
       "source": "MarketFeed",
       "title_en": "WEF VOTES TO OFFER POSITION OF CHAIR TO ECB’S CHRISTINE LAGARDE",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 또 '관세협박'…난감한 K반도체",
       "url": "https://www.mk.co.kr/news/business/12227309",
       "ts": 1796546796
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "GS건설, 1조6000억원 추가 수주 … 11년 만에 ‘최대 도시정비 수주액’ 기록",
+      "title_ko": "GS건설, 1조6000억원 추가 수주 … 11년 만에 ‘최대 도시정비 수주액’ 기록",
+      "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/06/OJ3UHY5RMNCX7CXLW5HG6UCHPI/",
+      "ts": 1796546945
     }
   ]
 }
