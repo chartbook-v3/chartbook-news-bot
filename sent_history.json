@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796570346,
+  "updated_at": 1796570499,
   "id_hashes": [
-    "e713c5468974f9efd93c3ef58562933b1d51dde2e351abc7722ec2711e921116",
-    "e4216b7e1ad96e736ab3e50935bac95e3cd776c712d7b65407e416d8f4d22712",
     "328da0b96c9f1583982be84f0006b9b2648acf1e3699ff21752a4af6f1480dfc",
     "4ccbcf4487fac8ec6298c9e05da126fe0ef0b6c201c92fdc196104a5e4c8efb4",
     "6a59eff9c9e203afaf4593ccd672f1f8762d2a724761a2bdf213d5a5dd4a56f0",
@@ -4000,10 +3998,11 @@
     "60690469f5f2ba7dada9290d05f049019a4e6583db69a4bd04ac5c2a38e1a5c6",
     "fd3ceb4da575ebf3dd64dfd5609b4a1021c924f46eb4463d3bf626e84ef088cc",
     "78917750dbfcc5798f38c5bec5504806730b4fd0163e24b11d5f53521957436e",
-    "de946f43a48e1f279929a783c1820dc12631c72c181fa98e393403204da21b36"
+    "de946f43a48e1f279929a783c1820dc12631c72c181fa98e393403204da21b36",
+    "b1ebe5f467b2f60903da92799610c568c3e0909c83e8e334d9eb3c046b474e5a",
+    "12e4c60ea8396a4cc33d79c66ae150899308697cd94ad8ca8a34534492b7c434"
   ],
   "title_hashes": [
-    "2ab2239ac8d48864ee38e7c88cb1a8eaf73ba7a282722ab7c80df89455ec6270",
     "095a1cf0fbb7bd9b1786ab3be5ce23fd541c2744a3eab296afbdc894a39e3009",
     "733a7fe6d9142889db714a97ca38418a82f6536f8b97bd62c467aa34907adea2",
     "8c1c35b92f250dd64e554e040d88b589a41a5ae7fd38ac3ba4a9615f66adaac5",
@@ -8002,16 +8001,10 @@
     "49884b6857195cb045420844fbc7bb9b201126fadcd0cfd2f9d153d061b5bd60",
     "8bd8e160911776125af5d169ddda0d34afb42d0bb306a51e86bc67ce2ba73cd6",
     "d5f2799e23e15de0b56eadc8f9c0c61acddea181c4ca39fdf6f389321774ca95",
-    "eb20cab4bf3eed524106e8dd6323c504f19d80dfe96e9a06378b3deca9a5e2d6"
+    "eb20cab4bf3eed524106e8dd6323c504f19d80dfe96e9a06378b3deca9a5e2d6",
+    "de8cfc6bbc9ff66e55b9286630a512b8bb8747331db8253e8f75c050fbce43dd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-      "title_ko": "OpenAI는 직원들에게 공개 회사가 되는 데 따른 '압박'에 의지해야 한다고 말합니다",
-      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-      "ts": 1796417262
-    },
     {
       "source": "이데일리",
       "title_en": "[美특징주]코히런트, AI 인프라 투자 둔화 우려에 주가 8%↓",
@@ -15004,6 +14997,13 @@
       "title_ko": "GH 배당 367억원 감소·입주 불발…오지훈 경기도의원 '세입·주거 관리' 개선 주문",
       "url": "https://www.etnews.com/20261207000001",
       "ts": 1796570345
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Ukraine's Zelenskiy: arrives in Britain for talks with officials, Crimean Platform meeting",
+      "title_ko": "젤렌스키 우크라이나 대통령, 영국 방문…정부 관계자 회담 및 크림 플랫폼 회의 참석",
+      "url": "https://www.financialjuice.com/News/9881992/Ukraines-Zelenskiy-arrives-in-Britain-for-talks-with-officials-Crimean-Platform-meeting.aspx?xy=rss",
+      "ts": 1796570376
     }
   ]
 }
