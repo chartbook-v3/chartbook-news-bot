@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796519745,
+  "updated_at": 1796519904,
   "id_hashes": [
-    "a91016f46dc8336736680372f949a224c1a0877e67dd28a22868b3227fa49b25",
-    "807bb8fb4366b7f24191b469339ad296f269820f6a60973e6187f279b3b88937",
-    "bd1127773f1577e497cf413cf5174d9e2b03c457539a27c37e33bd5ba57bd32a",
-    "2d408f3dc5c8b5548995e0212c6398670a94b883f5ea0539c577af8120ce3f5e",
-    "eedcf3ddffbc716d291d87f02538ce2d2c867ec5de43e619fc2604396da0d734",
     "fedd90d4599cfb02cbea7d1bf6ea95616cebb85a846127c3c9910bc208831348",
     "e5eeb53bd2682be0805590983958917af77fe3f220fa7c9f5aa02310678a9afa",
     "0cddbe6795095100c2ad13c33f8f7c48de4c618f817caa78dce3b9bbd1da56d2",
@@ -4000,14 +3995,14 @@
     "f3b64636fc6e416a3fdca3bcfbec80cd0f9caa4e3c8d03821def0b0a7a54b1e7",
     "b79d6187d125c8ca5398707864076c84a1dbcf35a125805d60aee687c4fdbc3b",
     "5b90f698988836a15c5e9cb01547211a8ff3d93d787862aecb5cd9929923defc",
-    "c67897b7a36cae5531ef9f1810b9a927acb2ad4bd03309cd72b630a4c65160d5"
+    "c67897b7a36cae5531ef9f1810b9a927acb2ad4bd03309cd72b630a4c65160d5",
+    "e033e55d075290e01a3a309d323f430009535f95d18aa0fa81d3420a4b2c0934",
+    "b083a60ebf06c39ada5a755b1dfc1c1999b4fe624970e4ba30e6b7360b8ff121",
+    "39e8ac39b4b642f6e31a4f2ef49f900bba9cf8f93b82acf72e2a991d745a7ef8",
+    "4a774bd6a6593168aa38e9759127248c572908a86ce5ef8933e9ba1d47b03ca1",
+    "7ac46bb16aaddf5894330d6c3ebc66d656fc607dda7640d15d2c3373a469956e"
   ],
   "title_hashes": [
-    "122a7166147d97ca9a0d164d4c178b5e56c29a4212d54667d85f7541b8d5ea8b",
-    "6a6a8e3db5786ed358a16681756b247897392b188253de1d14afa85c2a0ef648",
-    "ae091f77c133a87d92984b5738a6e39bbd2e7b7a59baf83b630d7f17f06603b9",
-    "7422ff900c9f53160d884b360d98584e5f2c0f574d963f5892f8613a901df5e4",
-    "29926453c02676bc0eda069e88327f5ac4678d4217133608d7d187e9d4250a8a",
     "a3045e7aa99a14eac180c769052be560c0434df2d0be56f41e2db4b64df525cc",
     "ac6ff4a100f7687e2a80f49dd832b168be4b355567abe77436eb04e352ac8341",
     "945c4ceb4e78648cbf0294d405296cadf7556e4549fab1a1002b96f72a2810c4",
@@ -8002,16 +7997,14 @@
     "736bcac2d3ef9510ae62fc0a1e2582d8458a9bf23d4506feb569b78970ca6040",
     "dcdd3309b2555ceadc44c0a13dfcd0ae22b54dad64332d8b9684cdcfa77299e7",
     "5fd237c51122b42ffaaa6061dc36e91854f935667394a5091d7933303a712c5e",
-    "24acb427f5a598e3f03d1a69cd8849e8bd218e32a5e46314314b9ac99ed68219"
+    "24acb427f5a598e3f03d1a69cd8849e8bd218e32a5e46314314b9ac99ed68219",
+    "3e5bdf21ec1a6bab056d30ac8e359aacf3ae1b5c194a247bb78698a81a972c91",
+    "282a13a9852c3f2a8927a8fa738859a94a92d88a68bc87f762f1939b14e11ada",
+    "98e43bf36ae3a5317acf1184679285c8a131bc4aaea4d142a497eddc74b18c08",
+    "5d24556b531a1bf96d3d80b01e1d36d9deefe0e904ee364482fb7f6c1d992922",
+    "6eb546defa3b6a2ceb2c2942ed0a617f9b0cfe5ad0bd0091aed99dbe1daf5a99"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Marvell Technology loses 7% as chip stocks pull back",
-      "title_ko": "Marvell Technology는 칩 재고 감소로 7% 손실을 입었습니다",
-      "url": "https://seekingalpha.com/news/4679576-marvell-technology-loses-7-percent-as-chip-stocks-pull-back?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796397851
-    },
     {
       "source": "Benzinga",
       "title_en": "Jim Cramer Sees 50% SPCX Upside as $111B Unlock Looms - SpaceX (NASDAQ:SPCX)",
@@ -15004,6 +14997,13 @@
       "title_ko": "뉴욕 증시 23시간 거래 추진, 아시아 투자자에게 미칠 영향은",
       "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
       "ts": 1796519434
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ OUTLINES EFFORTS TO EXPAND STATE AUTHORITY IN TALKS WITH SAUDI ARABIA, FOREIGN MINISTRY SAYS.",
+      "title_ko": "이라크 외무부 \"사우디와 회담서 국가 권한 확대 방안 논의\"",
+      "url": "https://t.me/marketfeed/1091340",
+      "ts": 1796519839
     }
   ]
 }
