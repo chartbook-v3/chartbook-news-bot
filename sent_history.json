@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796538128,
+  "updated_at": 1796538288,
   "id_hashes": [
-    "182a0f0c044f74deedcc7865f3deb0b31213f7aca727c28782c206b5e1dfbe18",
-    "c3d7d4bee28477149dcbe8d274e70fdf6057addda2615dca9d5b3494563f806e",
-    "a0781f091e87898d29dc5b0cc019ec67a14ddd34442280979100a976e737a611",
     "ed5b1d7e9bd83f253579ca071678e56ad276ae233e52651e2b2934936a20f623",
     "498c50fa9eec401cd3df9513aa9138f9d0a4908a0b864f561639603d33d24394",
     "8eb1e278fc8e0498270552ea53e024e4cc45afc58c2e6490d43e61c836fc3a4d",
@@ -4000,12 +3997,12 @@
     "4eb1db3c3a98c1c639f66bc99d9e428119787916a8027dd4d3ee39a84351b1e9",
     "bf0048013ba211901b1078bda7a965ed780d0c47ec12cd97e6160e3f0245f0db",
     "193522e83782a09e8c873f9fe5ec5d391e72316e7df28d6045fb2a30c6254ec6",
-    "c75c3d0c038058e7a32314991d07f94b3c8244c327f3af16fe611c4bf9a979e6"
+    "c75c3d0c038058e7a32314991d07f94b3c8244c327f3af16fe611c4bf9a979e6",
+    "e1440c7b1f08bd44691e1378d70ca6301112f7c1844e465886d08ccaba009451",
+    "7c918dffb4b8b6bc728e0984fe1ff80b1c1a355b639a364472596295ae197ab7",
+    "4207d89b01215dee1fc01ac5458a3a02067eea48d9d0f37352c66e3cf91643a7"
   ],
   "title_hashes": [
-    "2a66a06596b66adfbb8144b7bbec5cc5a33369223f65c0e68d14f02a6346fa12",
-    "d227206d3ab666a37d4eba4f44e91173f9b2de9fb1cfd9c6dd1b730eab745303",
-    "6c41d6af724eaa9aeaf63587d29fadf3712d3504f0ccdba267ce1e26aaaf8449",
     "da6bdf20517c519754fd5d0ba0b4609b47f5080f95a19d15dee19294b7c125c7",
     "bb70ad52b8fb107d390d07122d60e6cf548bfcb4d08de69e3fe3c251112eb548",
     "4dbc11574c6453ea3059691d222f9fdb7d9cd3e4a90bf115e06735e3de0d0694",
@@ -8002,23 +7999,12 @@
     "64f191c814ea63363266612b79004f9cfe470847ee2f768244b2cb9d9aeaf412",
     "d79c05708e60d0a40db06edb0a9432a2b79fd594070c4bd621930dd22abee01b",
     "09892f4ab0988b977df3dd344849d38e7da7f889ae89580b055721e14e8d4990",
-    "aee554ffbff926d1b364377519a4a00b96caf12bba6e00bf4f609f78c42ebc8e"
+    "aee554ffbff926d1b364377519a4a00b96caf12bba6e00bf4f609f78c42ebc8e",
+    "04b67711f01b8ea1584794e752a14e6913e31f4afcf7261168f0f36f93d71f33",
+    "68d214adf48e3498acf9cf35552e2c9e6ee68e7bb9c36f9a8cc531419137aae3",
+    "6ba005db40e372dd10096847a71c15bdcd09f29cc975e78dc79ea34cdb6c142c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Exclusive-Bank of England urged lenders to upgrade quantum security as soon as possible -sources",
-      "title_ko": "영란은행, 시중은행에 양자 보안 조기 업그레이드 촉구",
-      "url": "https://www.streetinsider.com/Reuters/Exclusive-Bank+of+England+urged+lenders+to+upgrade+quantum+security+as+soon+as+possible+-sources/27438413.html",
-      "ts": 1796401329
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump’s Doral G20 Venue Divides World Leaders on Where to Stay",
-      "title_ko": "Trump’s Doral G20 Venue Divides World Leaders on Where to Stay",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/macron-declines-trump-s-invitation-for-a-sleep-over-at-g-20",
-      "ts": 1796401361
-    },
     {
       "source": "Bloomberg",
       "title_en": "Ukraine’s Ex Defense Chief Plans to Raise $1 Billion for Startup",
@@ -15004,6 +14990,20 @@
       "title_ko": "일본은행, 12월 17-18일 회의서 정책금리 1.25%→1.5% 인상 방침 정부에 통보",
       "url": "https://www.financialjuice.com/News/9881856/BoJ-notifies-government-of-plan-to-raise-policy-interest-rate-to-15-from-125-at-next-meeting-on-Dec-17-18-Kyodo-reports.aspx?xy=rss",
       "ts": 1796538067
+    },
+    {
+      "source": "부산일보",
+      "title_en": "경남도, 우주항공복합도시 특별법 제정 총력",
+      "title_ko": "경남도, 우주항공복합도시 특별법 제정 총력",
+      "url": "http://mobile.busan.com/view/busan/view.php?code=2026120611201509126",
+      "ts": 1796538229
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Jason Calacanis Says America Needs Jensen Huang to Win AI Race Against China - NVIDIA (NASDAQ:NVDA)",
+      "title_ko": "제이슨 칼라카니스 \"미국, 대중국 AI 경쟁 승리 위해 엔비디아 젠슨 황 필요\"",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63901320/jason-calacanis-warns-america-cant-afford-to-lose-jensen-huang-as-nvdas-china-ai-battle-intensifies",
+      "ts": 1796538232
     }
   ]
 }
