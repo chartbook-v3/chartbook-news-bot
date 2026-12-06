@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796535265,
+  "updated_at": 1796535415,
   "id_hashes": [
-    "933a1ca24819b71ef279dc8816abb27bfb0b872640989634b367f8ad788c35f7",
-    "78f3c5b6506b2de9b12756713d2e372a25b44e377a744f8d3bb89032b402d9f3",
-    "7c23d5d5a8303fa9f96bf6746d5000c792873605103aa6c79bd4b8616697aec8",
-    "bd2aca3588b6224d7f89dd8ca2bb76d2d2a79d1b7f1af4a5cde4593744fc3767",
-    "4c794147ffb3cb021574a96e1c2c2f35d407028a60bd8feeeef23622e436b0b8",
     "9e4a3a8cf9bc0276ef4ce9f0c4aea6aba2a007c40ec2c45f46e1066a3b87d59f",
     "5d8120ed90d856d2cf0c9d3c26750ac21899edbc62a1eec81923ab1addf8a25a",
     "27943bbca7c4d9bf7e7640f94da46e671f89c3fe2f1ad5fb0c7d1cbca21bb5c3",
@@ -4000,13 +3995,14 @@
     "700217111ea8bb5fbe5e7ca470ddbc2c26b352a96733db2c389eedf46174dbc8",
     "4f8419dc8195db11bf63c94c7e14d19afe98fe1837e5021fff4d495dc5957dc1",
     "02857a3e68f333d2bc1628ed993a77a1db1e6bbdb414dda7c34f95fb1b63689b",
-    "500308769b86c5732abd29be2740a54d906354840ff28797ebcd8e9791d239e7"
+    "500308769b86c5732abd29be2740a54d906354840ff28797ebcd8e9791d239e7",
+    "4bbaec0ec95e3459b58ecac741efc8cbf377e5604aed8679ccc003b7e3dd499a",
+    "4e61c2158807fd291aa516cd3bb2751587805c6c5408e9e1b3d8961da28f985f",
+    "e0324885eab54d0129c7cef87957779832f285567180cdf7c0496d9540e6b27d",
+    "9c837ea19c36521a4115a4905df570e5f58c8ed2fe887c42e51a2169d7971bc9",
+    "ab551a597560b17c944518afada5570e06469dff970f21c9cbdd3678ca73e9ec"
   ],
   "title_hashes": [
-    "91ed9a1b211f2a7e71ac4573758eef1d9ef67c07d7e6a80974cb0ce259bceac6",
-    "724957e15cb5619360d0c7285e1c529c317d1d25b06dd411185a617b5ae62803",
-    "897e2cfbfaff9695a115816917df8cd2afe8ba9b5affb5f9ad5e96725ce79f06",
-    "d1885a002b2d2cf754cb3de2b7af90b7bc0fd4d78310eac6f4fbd5853d0c4235",
     "a54866a5fdf4f356ff911caa69e32a187ad44437c5a05b80adf1b932c04c50bb",
     "bdb17bd7b4616a3f43740b9a0f3daa93bebd4be75b5affcc9679ad2a7ae58f98",
     "eb59a3bb9f94b013931c0c7a456fcdfa5e6564e8f9134928947b89b7e53ade08",
@@ -8002,16 +7998,13 @@
     "e312f63bc1c9f23f25048315a96e9f2100f76c035261e56e88d00625c2fd17e0",
     "fdfa5113d3e529232947b9becdcbfd20e62e0fb9c174c4732fbb59201f509506",
     "48ecb2e9246788b25153fdcf7080b44532e6d2c462e8f6a652c373b162ef1306",
-    "df108688ce18e4352d4f1cfeadb8a764c6a0a24b674997a1600d8f538e4fc5ea"
+    "df108688ce18e4352d4f1cfeadb8a764c6a0a24b674997a1600d8f538e4fc5ea",
+    "239f97ce71865aa8d8ff416241050e60bdcf05d6934776d061b05736619b59b8",
+    "1dcb9d3021fa2fd9e0202c480d0b68651ad7d5639c868c14fbbf2ca7cd5904c9",
+    "0cceaa7dd663afcac03769b0a31585ec3c5e8eb11f9aefdc69e17914a25fd49e",
+    "3369f218233a60ae557512af8ac1215260b05a3b8f6227a5c8c4e407df248594"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "AMD Stock Sinks as OpenAI Misses Q4 Targets",
-      "title_ko": "OpenAI가 4분기 목표를 달성하지 못하면서 AMD 주가 하락",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63878024/amd-stock-sinks-as-openai-misses-q4-targets",
-      "ts": 1796400667
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Victoria's Secret & Co. gains 10% as it rebounds after earnings slide",
@@ -15004,6 +14997,13 @@
       "title_ko": "크리티컬 코퍼 마이닝, 실적 및 향후 전망 발표",
       "url": "https://www.benzinga.com/quote/CCCUF/earnings-forecasts",
       "ts": 1796534747
+    },
+    {
+      "source": "국제신문",
+      "title_en": "사천 우주항공선(진주역~우주항공청역~삼천포항) 건설 청신호",
+      "title_ko": "사천 우주항공선(진주역-우주항공청역-삼천포항) 건설 청신호",
+      "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261206.99099001725",
+      "ts": 1796535414
     }
   ]
 }
