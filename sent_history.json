@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796533599,
+  "updated_at": 1796533752,
   "id_hashes": [
-    "de5f3f9c16e12af620877bc8a17b408913c639f2e6118946f9c7bd45209a7e93",
-    "4dcc28a60a46892324eec26c8ba9516886a43a4480a5606540a5fb8c26f63414",
-    "88d85f07088c44ef3e7f2238e93c72852e2e4cf31cc57d2e74c4f68704228bc6",
-    "b81dda9e618b0fc0b6f53d8580b449001a94dd709f882bbf653ca8430bfe3d34",
-    "7aa0e056ff8e578d5ff130dafe13ec3a4f7e38a4272813488f52f061ff62af17",
     "62215b5faf5784ea7c78603cacc7833142114b005f7262c74a62249ae945293a",
     "d247bc75cc1e44986d6dc226dbb41c227db5fbf0e33aed1aa19fff94ee292177",
     "a4b64471caf00e18b32966a72b053b0cf660a3db9f04e732668641131c152307",
@@ -4000,13 +3995,14 @@
     "0aa1851699fb0cc1187554eb51e00b5250570322770090797fb2b145fb215af0",
     "4a78ee2a51f595ef67ab437aa167ff669b4057b832b4fe362f715b85a9b34db2",
     "6c3ff2d24ea59f4259e00355a65f5fdc10a74de04dd55e373cb9e1ab1dfc3cd5",
-    "f2548c52c82549883d1d50e71ca1e51c0e4b1ea4ed92e3d21b45b0bf386b0887"
+    "f2548c52c82549883d1d50e71ca1e51c0e4b1ea4ed92e3d21b45b0bf386b0887",
+    "97f82f80f84fbbc50e7107051ca3e19b523407f879060c84016e15d707e81c60",
+    "28dc03835c6132bd0c490ed6527a6f02b8aadc09cbb3199b96fc1becdb849646",
+    "7b25608ac7d877d669fd1af2858602be6bdd193b718bfacc537782cadcfcd328",
+    "3bd09ab4c13b0684d31a7e8c6088dacb369558f32f3c07a29d70e1b9c726a48f",
+    "a2075369f30d57c98e4eb111f495e5a47c97d6bbbbdd039a284d874a1c646151"
   ],
   "title_hashes": [
-    "bd85ee6f0f3d7f7a9fccde7566188ae96a007d70130a0331e9b8f6ffcb2fb4cb",
-    "cf896f91eaeac7fd80bed0ace54fc7d0e4f73914bc1b826eec66f6c66ea4707d",
-    "00eac1d0fe976d68ff4c959988b881edc7890d2587af6d5c62355d7f790fefdb",
-    "f440f10d6b0994718458d7fe3d6e9661dda39c310762b5ab801e4970065ca0d5",
     "4dd059f3ec934b55dee4eea2a5aaab8c082bfca885119fa930e91dc0d5006dc3",
     "3b0b52cd39107d09b318d28ae5493620d913f48cc57b6982e8f8d387c25f392c",
     "7b3e777d05c307d0f285b5b79fac95e336cb39688e510097310137bb616af819",
@@ -8002,16 +7998,13 @@
     "1d6c4248e863bbbf29fc114504d483372250f15960e13af0f83b427d49a717ff",
     "ebc9e1c9c3aee6eecb62c7f74fdd603cacb7f90e9c27ebc1f96698335a5037af",
     "3c25e2b8a12d2c9993307a15ebc2cad148ebba565e1635b55513b35d5dca8362",
-    "4e37cc694a4c9b3cec9e2904f31cf105037776fb475fa3fb77eb2a5ee25264da"
+    "4e37cc694a4c9b3cec9e2904f31cf105037776fb475fa3fb77eb2a5ee25264da",
+    "297e7d865fb2b8893e3bb14146dcc8050db890d9ba2b6bd16e70fb088af2fef9",
+    "fde32746117a8aa425fc01f405b0d6105791eeb01866e404dc1c31052aeea95f",
+    "6200fc5b0bc0e431a2c692ba6b578bd7ec87a7f5e31540ab25d848406e272fd0",
+    "5c7f5f7a3990988e52c55a64da54f65ec50ca8b36e67321f5960e09c89f9dea4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA'S MILITARY EQUIPMENT SPENDING REPORTEDLY SURPASSES U.S.",
-      "title_ko": "중국의 군사 장비 지출이 미국을 능가하는 것으로 알려졌습니다",
-      "url": "https://t.me/marketfeed/1090770",
-      "ts": 1796400281
-    },
     {
       "source": "Benzinga",
       "title_en": "UMB Financial Short Interest Rises After Q3 Earnings",
@@ -15004,6 +14997,13 @@
       "title_ko": "\"오전에 1억 넣었는데 오후에 8750만원\"…삼전·하이닉스 무너뜨린 챗GPT의 쇼크 [머니 시그널]",
       "url": "https://www.fnnews.com/news/202612061358160708",
       "ts": 1796533396
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[단독] LG화학 '여수·대산 패키지 재편' 난항…석화 구조조정 해 넘기나",
+      "title_ko": "[단독] LG화학 '여수·대산 패키지 재편' 난항…석화 구조조정 해 넘기나",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01495686645675896&mediaCodeNo=257",
+      "ts": 1796533751
     }
   ]
 }
