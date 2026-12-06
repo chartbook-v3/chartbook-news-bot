@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796552144,
+  "updated_at": 1796552305,
   "id_hashes": [
-    "9394a39f90ddebeed0380e93b78f83d2d33623f206d510d263921a1aefddf31a",
-    "792d3a03d78d7e1e35e3b2bc4cbb938e3ffc996703cb2d86d5d2e738d146531f",
-    "6709f79fa1f5c523abad3e7bbad47e551477f45da703d72d10558f4b47828d72",
-    "103bfb2267473665e67307c0c5ed938c866fe82261dbcbdb0374a18a72ccc02d",
-    "bf45fd0d8dff4ffda8d71d7c6176cc707bb82deea5b5f35784bd9659c8f5f1b6",
     "c2d34db082e4c7712d0e0b24530b508b19775da4917b4a404517bf7810a4fbbf",
     "6888afb13f70c63fa1054a73440732bf20f4a2f8b47b0b7b4652df433ad82c64",
     "a1bc08c0683b3d95d7070c996a056ebb8e9ec3262adb0755715ea3c7524609f9",
@@ -4000,14 +3995,14 @@
     "83b77ceb567b5303e1578310ef94312ded0938e9a374f7168fe22226b9a61a41",
     "6be00b57c00d32b3c8f54ed525248a08bb5465ba2c5aa9b27c6b4b04e8bb230f",
     "846d729712aacb3d0d71c4802ff9a0ac16833f43cacc0974d256187fa69c9c5f",
-    "80d0d6c6f1381d7a3062230a671e67d1e243b110a4b911a6ea1a30a99dad7f64"
+    "80d0d6c6f1381d7a3062230a671e67d1e243b110a4b911a6ea1a30a99dad7f64",
+    "90035bd7098c9653c4e6da5ee7a8356a45d049b205bafb965bd289d7fb66466a",
+    "d7bb7d3cb6b39056d0df59f0ff840ca201a3cbb0e8d55a8ec101b17258f4d15f",
+    "a7123bada278f824990bf3d4eac1b95d94998a6eb0df7429ec033a69b5d91b3f",
+    "bd661e9cf30774c89e85b0c6def7114a147e67817586b56ec3b94bb4598abd97",
+    "cfc644d41a338431f7dd430e41edb42756003548247e85ffb3e59ceef133feaf"
   ],
   "title_hashes": [
-    "47c8b5722e8ae78e02ce532d536f9190c163842bf804cff122265de7e14479a5",
-    "88b50e29c3f53b0b82f39f2c116c31eebcc80d62e02edd49dd58f0e3f164e3df",
-    "dbcd57158ce03c6b19c48bc194962dab119469cd403cb87e807cd1e6496df8f2",
-    "906938de38f8406d3a2191febb1ab865892998813c5e001df0cb81f4640e0311",
-    "e28671e966526b52302aac9b30a7692cc3c35592c702c9e18dcb32a5b61a1970",
     "cfd7699b670f34098fbe9e2733036c1e6a92b9eb281d1f300a07332f5ec5764f",
     "837abbdb80bb6bce5adede43ccfc45b80e0c965514f15516c99d5ba24ad2a90d",
     "249ddac58a12343149daf9b09293ce8f24484ebeb29ce97013f6b3acad72a8a0",
@@ -8002,16 +7997,14 @@
     "9c61430667db5d20887e861c545cb1a7c8aae81a0f607c6f3f9fd28e3d6af690",
     "35202f3436f99acc5844149c8d746f7af39e6917f9e01c90819829705a0d016d",
     "b03f6e73e4c2a9ce3e23f7805bf7e473abd886427d95adeec11115268fbf170d",
-    "20d23f1189e9044a86476830e63a230beffb1f85e2718702b3083f80f5d289bd"
+    "20d23f1189e9044a86476830e63a230beffb1f85e2718702b3083f80f5d289bd",
+    "8a0a16e43c0e99ce23278b9da08a2142d3f36284f680a548130ae01c5838f6bc",
+    "87e9d4aa0d214a6b1ab9fec523cf7e392296d7defccaf333f867c1f01358e4e4",
+    "219a97086fef39168d4c9e938004bd2fa19c14ad189d4fd3439fc063e3edfedf",
+    "8b5cd2d15862f13a668d45172a3a136d692cd9ff67443c3e56b9211a2cf66d19",
+    "f87a795dc0d78f43aed9bfa32957267b9e6c25c61fd27283291c0384d8d2e539"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Anthropic, OpenAI face EU investigations over agent breakouts: report",
-      "title_ko": "Anthropic, OpenAI, 에이전트 탈주에 대한 EU 조사에 직면: 보고서",
-      "url": "https://seekingalpha.com/news/4679685-anthropic-openai-face-eu-investigations-over-agent-breakouts-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796408294
-    },
     {
       "source": "FinancialJuice",
       "title_en": "US Representative Meeks: Also wants Lutnick, Kessler or Rubio to testify",
@@ -15004,6 +14997,13 @@
       "title_ko": "114시간의 데이터로 스타링크의 15초 뒤를 읽다…시작은 대학 전공 수업이었다.",
       "url": "https://www.sanhaknews.kr/news/articleView.html?idxno=22096",
       "ts": 1796552143
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
+      "title_ko": "중국 증권감독관리위원회, 기업 지배구조 개선 특별 조치 진행 상황 발표",
+      "url": "https://wallstreetcn.com/livenews/3211084",
+      "ts": 1796552304
     }
   ]
 }
