@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796527067,
+  "updated_at": 1796527221,
   "id_hashes": [
-    "741a5cc0b061a836895ec6f1dd49eeba966aa197fda9cf49488cd34f3349f624",
-    "b5ee616f21f78080b4f8eb958f48aa7f7bb5e9b0fe6bae767fdd2e0c3945b704",
-    "7f6f2c5c09a4d2c3750b29f0f5c3074f5921c0139eb233551dc2d90bd0ff9478",
-    "02c0e8fc36267f7ea131adc63699746bd9d86c9688fdd8361a4dd01e0f4a3aa2",
-    "ae135a856ba4046fcb3cd55b833d674d5594cb230f2ec4df6524b891650396ba",
     "b43676424669d956ecdd09d1df790aad8edb3156ffa59dfc938f7fbb7b770c8a",
     "5b0c69784fcbcac452559d71e779dc53c91f788f9edf43e3411f6bb7fa2e6121",
     "3b6845667bd9bb416e61c7939d60d17b53cc4e294ac4efd0f3c435725df6f675",
@@ -4000,14 +3995,14 @@
     "8f6c45f885fe6ce714a78500c9d371812d4f82cb39bdcc73f6280d7febd4f110",
     "16a53aac447ec8183ce93cb73380fdfd3fbe6f533af12bbfd8a2be693a357836",
     "268539f20d6d2d0a778f79e7b2b1247fcbb92f853473d10ba646cdac8002daba",
-    "35acc1cc1a0cfd467798a2928d24a5a3b791c68ab4127bdfc333b500f6341a26"
+    "35acc1cc1a0cfd467798a2928d24a5a3b791c68ab4127bdfc333b500f6341a26",
+    "0dccf41346c828b95b4e52d19af1f12986e153867e83b44449e74368f04c45c9",
+    "0eb4348a01e05245d1e33860c81e20b272bdc715160c46c140fe9d00027aedd1",
+    "a3dbbd78ef62762b45c4b65bc38fd613f63d29f9daf4dfa9a5c13bf5f6e9b543",
+    "8f7f8d49f1aa201afe6eca1613737768856631fe8fbab39482a922ad669efc11",
+    "3b911ae2258441f3a58b78de4ae6f831444303e64354fef1a5f92595c6b7779f"
   ],
   "title_hashes": [
-    "a5a5a422528d572dd7600751df98c16a1ee85e341f4cdb0ebfb66d80a7d16499",
-    "d86b5580a9267a33d3bdb1231fe620ed37d23c5eca917f367680afc24fe5a692",
-    "3034add17abd533c5d72f8a6b687ea3ae4685849acdc5ea1594a5f711b1ed26c",
-    "594f037be6941fe185371bb725cf0608246700765ebcda6db9eac02a0cc0a6ed",
-    "928196c7549e4f311527f61b3405f8d99f6f85ad9b49879a705b9341f55e829f",
     "0bb32908d8136b40f22dccae211e16df94af204b44cb83a43d2fa66dba7cc65b",
     "6f57172e1cf966cedaa059a7d405364ebe17c083d9aa1e5ed39d746cb2af64e2",
     "936b17518fb7d9d51fcd9f24cfc86233c848373343e748919ac52f7f1d14e898",
@@ -8002,16 +7997,14 @@
     "6c61c72d50aca861a97a2247440544dfecbdfee7ac6dad82c0c9be1f6d93f655",
     "19b53fb63d1db2de38895694d28ffef28ce8daa12169b33504eacc0c8973e67e",
     "56c1e31dbb4cfd1e5baab2035eb6f9e283940b4fcd1287ed1eb49c49bc6db475",
-    "35ad54e0fc8b4798099603d4f2283a25ec96c179e021ca3b930cc84872bcfd3d"
+    "35ad54e0fc8b4798099603d4f2283a25ec96c179e021ca3b930cc84872bcfd3d",
+    "88674478fbcb6d0293f008603f680ea9bb5b6f1807980ee728525f7684d20325",
+    "299681953778c3b43a93f2dad6a8056056ff320ee531689aae02e1c60fc49fac",
+    "131d3a7f22249a551db6059a3546039de08e5d45f0d271cadedc62c85099935f",
+    "c7c85a90369e228af3a8a407db86cb8fa158a3611f79b9ea4b27b25443f5cfd2",
+    "3cb7d06458b09ed6b2b7951a68a67bb8f478a56deb84016c0c931f4269c442be"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
-      "title_ko": "RR 도넬리, 브라질 법인 관련 SEC 과징금 1,700만 달러 합의",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit",
-      "ts": 1796399456
-    },
     {
       "source": "NYT",
       "title_en": "Silicon Valley’s spying problem goes beyond Nvidia.",
@@ -15004,6 +14997,13 @@
       "title_ko": "전남광주 빛그린산단에 380억 규모 반도체 대기환경산업 거점 추진",
       "url": "https://www.news1.kr/local/gwangju-jeonnam/6377479",
       "ts": 1796526919
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "기후부, 중동 3국서 '물·에너지 수주' 지원 나선다",
+      "title_ko": "기후부, 중동 3국서 '물·에너지 수주' 지원 나선다",
+      "url": "https://www.news1.kr/society/general-society/6377224",
+      "ts": 1796527220
     }
   ]
 }
