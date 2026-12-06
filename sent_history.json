@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796564808,
+  "updated_at": 1796564960,
   "id_hashes": [
-    "d960d0f1a3b62b1ca0acf5ec3c452be5eac906bb35445eed5bf95e86881dbb3d",
-    "f2c228df0427151c0613725dc11caff9ff190c6b4f8effd675464c0626ab7efd",
-    "f3e06cc7249aab1e9890f0772d4e44df24d6a511dbf05600b77650d4451ad632",
-    "54f169cf3c869c488625910da0219c011aca02ec0be95c0127feecfc65b2b98f",
-    "3542de61796575bbefa61f2a536cc224b42625c3a2f3a4a47ee181c827ec1a50",
     "638c86bcb93bf690c209aa9f060721891eb6b96f77ece1f1a84d24abfbd07604",
     "1ef415db29a49db2accbb192c375e6ac798b584dd686a517efa4607a1b52a7ec",
     "fcc6bc92bfa81a4d9559ae8d0a5d828604545337f1f1f68ac22ea2d50e2fc3bd",
@@ -4000,14 +3995,14 @@
     "f25975f834fb9cb53381e41bedb124aafa8110b3599007f405845822f495db90",
     "1f67f1fa1a009ed72e95610d3191a0c8a2bb730277d5a0ab6c99acb84e422325",
     "4116fec94e382f69c0e79c74342c877c2204c3e8839c4b22c6dc14c88500f623",
-    "e8d13365b0f368b557e668f6d7bca474a504e9a89b1d37952a711e3049bb30bb"
+    "e8d13365b0f368b557e668f6d7bca474a504e9a89b1d37952a711e3049bb30bb",
+    "7a0bc719476a6d2c559e5f22fb38cccfc717f7a2e0929661c04cf2b2a0b924b0",
+    "b953c816ad5e7ad0244d7ca9e407e8aa94e9d159ff6bf5fa9c4b00fc999e8bc5",
+    "fbc70d241d0efdcd5b8d50b3544117b0e01de7a9f1a66076a67b8724da75f271",
+    "47cad6b74d53755ab16604ec7b44219df406e0b50bc4832f15d408a43619f1f5",
+    "ff5978705652b19dc648d29debb9cd07167279a6728c0a9cf00f088039b75d53"
   ],
   "title_hashes": [
-    "3c971f0b61e10c0cd0ce96ebc1067206519b8ae48f8cafe3fb0367c6096a16ae",
-    "97142499c587b2182c2b0c73732c1abefdb069b6f26f5f72ba215f8673ef645e",
-    "82ca308decb48322283c2cf18eb6b6018373c81df937cb7cb92d0d3987fc92f8",
-    "bf4cd7916fdbd2ea921ea3556041e9a7eb0412047ac48d1927d109ddfe9022f5",
-    "c0d3f6dc555cd7b932912d928be0851f1f4da6b798dc82ced621bde96e5d71cd",
     "de54a7bc0c93c74768d5ae81b56e9dc2fe239f39fef6723ed918fb0bd2abd0b4",
     "5ee286ecdb4efa6ce585bb24d397f4ac28a1cfa46f67cbf9ff6fbea3a010cb65",
     "81cfbf3ce9cb697212a11126b4dd814932f8ad8a1a69650aa53dc22e533425fa",
@@ -8002,16 +7997,14 @@
     "c9537cb446a1803bdb0d3be96df29b012ca3ad00d1eb1f75a817b3aa246da258",
     "59758f258094808ff88320451de066bd24d527fcaf14f703966a1c028c07ab35",
     "8720d2b7e5757284a6e92ddf3a0bba15e866a38dde7adf9ad57fcda685c0731b",
-    "8088a681068a01b2e0f1812addb7725b86a53ba0cf7e0a7b423978496c8310d2"
+    "8088a681068a01b2e0f1812addb7725b86a53ba0cf7e0a7b423978496c8310d2",
+    "59a10bed1bca7b94217c3dd0273ac41e02b74015bdf34150476743ba95ce19b9",
+    "a25d41420f63164e63279f297a5808569e67fe0ed5dfc3a95667ac80aa0b41cc",
+    "05024671e857671f383f4251b9fe73d688839ccca1ac67fc9b3f1896990dcc98",
+    "485145827df48cbebb8f4941f2103c7864f23886bfba7c87c66fe6bc65de3ff3",
+    "c2483364e3e85b8d1a249bb035414d9f097f7b51eccc9bef8ca1588ccb0de8ea"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Power On: Meta’s Design Chief on the New Muse Charm",
-      "title_ko": "Power On: 새로운 Muse 참에 대한 Meta의 디자인 수석",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm",
-      "ts": 1796414503
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "FOFO进军具身智能与机器人市场，签订最高300万美元的机器人训练数据协议。",
@@ -15004,6 +14997,13 @@
       "title_ko": "브로드컴, AI 거래 시험대 직면...세일포인트는 역대급 변동성 가격 반영",
       "url": "https://www.benzinga.com/markets/earnings/26/12/63901683/earnings-volatility-watch-broadcom-ai-test-sailpoint-ciena-lululemon",
       "ts": 1796564122
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "佛 슈나이더 일렉트릭, 개방형 SW정의 자동화 AWS 클라우드와 통합",
+      "title_ko": "佛 슈나이더 일렉트릭, 개방형 SW정의 자동화 AWS 클라우드와 통합",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49965",
+      "ts": 1796564959
     }
   ]
 }
