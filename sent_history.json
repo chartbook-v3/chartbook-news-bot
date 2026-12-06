@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796558807,
+  "updated_at": 1796558965,
   "id_hashes": [
-    "a9419a4783ed041dd3f7db89fdb23fce2a10dddd6fe84d322d687a2ec30bb44f",
-    "a0b6ce8e12f31a4dce25dd63bbd9a48ebbd29c2c7f2b92196877b93fbeef2438",
-    "5314df5443ba370f0f511292466c99d3d68c933228a8466a7332e52f42ddee1f",
-    "d5333687173d8f6bbd3c7a84e3408e2f3418cc0320006c57d4ae39fd82fac0e4",
     "3d160a4758fca2fea96cc69ca4a5819a10185145605c64a26804c4adc59b95db",
     "e6acbcc3ec48c53ab4c18f383a3e0c29fc85c60bd5380e2ec2cf665fcde8c18c",
     "0b7665b656507783f01f791d7a6c7e4e263973738afd3d124aed747bb915f447",
@@ -4000,13 +3996,13 @@
     "a470ac532201ac5d9b59011056813e79895270b762f72c7df3c3030527f7162a",
     "2e1cb4c8973fae9ffe97b83129202a55cca7896a098140243dd147009b0440eb",
     "bc22449a96ad754eae3da3a5db23ec4980851fbcd42e2ffd6046093afe00c3c0",
-    "7b53011439011e097c090d8e78c950287f3ed16f8c78bfe5f03a807a69bc529e"
+    "7b53011439011e097c090d8e78c950287f3ed16f8c78bfe5f03a807a69bc529e",
+    "2bde4c30e796a69ba8e1b10876654432c266bb0d2bad87a2bd9b3128c3dc1280",
+    "f5b8b9d66d691c85d952093f6df6d9ac470043b6eadc0f414a95c3a2977550a0",
+    "5a52260f562c33d701468e5694344a8332c74b65a943203062622e801b786577",
+    "e85b44e0aab8319202e9a3c7d0bd4a1fcae97aed83249bcef43ce9e8628b0384"
   ],
   "title_hashes": [
-    "5f52010d6e59ed215bf148ad9e56357d0297c50093057fc9d71b8a9c53ac1a4e",
-    "8fec062ef1669b4b4d61263c6e91b56813a008548cd2797ad157b712b818cc71",
-    "21704e2664828b939532942e56dd510b5602c933e4a175c85267559cbc1f9606",
-    "525b9d64d3f267722a289d2ec216e46ee4a1bee7edbb2bcb949060c3566a3a94",
     "09c59d1d0bc825c46fd26e5a683e56a4075ae1a34ecb923113d01fe050dddd12",
     "dbbc178e2170941f2674e809245366be017785986fa18934c2ac0cf8b3ac3056",
     "d0aaeee9758c82afd0570134d72f22a013dca028db083a359e85dd5ae43ede3e",
@@ -8002,23 +7998,13 @@
     "136cd46c34e4e5990cc7037a3a3b6627092936a5962c42e927dab92dca1dc37a",
     "8d456ef13918ea5637f85fd7668144439a8f0fdfa1345b28a916fe1674269174",
     "9bf558ca82904c427438ef3fc21ea8b90cbd43a758ffc680c53aa4720db398fc",
-    "ea561e60853ace149b6368907bea80d2f02279338fc854d17854689c9e1cd74d"
+    "ea561e60853ace149b6368907bea80d2f02279338fc854d17854689c9e1cd74d",
+    "7d5696661973f567f6b52c6897443fe50a2b21ed46e37bd876231c83ef0526a2",
+    "09434f80d74d3ac3863d1d9031e746327bfbb0fe3843cac8dd679b0d27ecd43f",
+    "9237d04729270064a385858412ae6d6aad7a268d7195dbe1bde459d7d3049f06",
+    "544e8fef9cfe9de432db6eb1b02cc7e44d7c1ef20b28b2152ecdc7565b1ed241"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says",
-      "title_ko": "SEC \"인기 IPO 주식 접근권 미끼로 40억 달러 사기 친 증권사 적발\"",
-      "url": "https://www.wsj.com/finance/stocks/brokerage-promising-access-to-hot-ipo-shares-was-a-4-billion-fraud-sec-says-4fc1ab04?mod=rss_markets_main",
-      "ts": 1796410885
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Xerox Spinoff Conduent Faces Bid for Board Control by Darwin Deason’s Trust",
-      "title_ko": "Xerox Spinoff Conduent, Darwin Deason's Trust의 이사회 통제 입찰에 직면",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/conduent-faces-bid-for-board-control-by-darwin-deason-s-trust",
-      "ts": 1796411111
-    },
     {
       "source": "MarketFeed",
       "title_en": "WEEK AHEAD: ECONOMIC INDICATORS 7TH - 11TH DECEMBER (US)",
@@ -15004,6 +14990,20 @@
       "title_ko": "애플, 메타와 경쟁 심화 및 AI 쇼핑 강화… 마이클 버리는 애플 주가 하락 베팅",
       "url": "https://www.benzinga.com/markets/tech/26/12/63901582/apple-ai-shopping-meta-device-rival-michael-burry-bets",
       "ts": 1796558680
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Jobs Report Today: Nonfarm Payrolls & Unemployment Rate",
+      "title_ko": "[속보] 오늘 밤 美 고용보고서 발표: 비농업 고용지수 및 실업률 주목",
+      "url": "https://www.benzinga.com/economic-data/jobs-report",
+      "ts": 1796558843
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "AT LEAST 80 PEOPLE KILLED BY GUNMEN IN SIMULTANEOUS ATTACKS IN NORTH-CENTRAL NIGERIA",
+      "title_ko": "나이지리아 중북부 무장괴한 동시다발적 습격으로 최소 80명 사망",
+      "url": "https://t.me/marketfeed/1091417",
+      "ts": 1796558964
     }
   ]
 }
