@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796528425,
+  "updated_at": 1796528577,
   "id_hashes": [
-    "e2da9e8df3cd0134b6ab0569879e2a58a8d4ff0778f91f3f0df31fe57af2a246",
-    "23ef128eed225757887f70b1aa5ec837934845c68e8b142050778246c3b6ca3b",
-    "7d95ccb2fa6956069e2c1786778c34a36a51419a7cdfaa0b40058fd265ac0f8d",
-    "bf7fab18eac5068b3b8b7c1c1e39a565f29082961572801bd85ec9a2936b3f58",
-    "6f35b652be349de2e80c24cbf56528092686fd6b45aaf4c6b386dea3dda4191b",
     "b39ea9fc81a90c5ff20c05be1c965687d83f78b6cfb94af00b466a82a574193e",
     "d469b3561168aaab5e4802b7d9b8a8cc49e682105ac1974fabb822fafbca66c7",
     "ae5634f41039d5be584d16bad549dd6338400273116aa6fee0d700d1fc0d52db",
@@ -4000,13 +3995,14 @@
     "8ac3fd0d63a9af7d4c2877a6b419327122e7506c4d4c5387cb5477d40c4105bb",
     "f7f134382d02f7ca941451ed8b1fef525e7040a6197f3ea4ff15dddc25b50cdb",
     "17058d0a567014346679e16dcff1d226e6a01586561b4f67e11863e72fe9c6f1",
-    "2c455ed352e52829c86d735817700c2e59f87ba272c5f6ae48f9c33f6ed7a15f"
+    "2c455ed352e52829c86d735817700c2e59f87ba272c5f6ae48f9c33f6ed7a15f",
+    "1504a7213b013d0ab1f0e754ea24eb9674486629f44f70b9243358d8a1b7e31f",
+    "3ac4b0900a4a3a5db71be626990d98df2d740f330f2c58218242bbc5f79db139",
+    "9d0460b7efb192c3006be38e35a3a7f0c3715bf1d1e45a110480cc2d47bba7b4",
+    "a75c55d1635d82cfc2f5345ce59d7cbd97dbd8c1182fe73a5cc7de0e954bf6bd",
+    "6edb5f26fc6a95807640c9fad07fa9d2539dc39527de5b68d2c02c446a2456df"
   ],
   "title_hashes": [
-    "c29c4655063d27bf4eab3c4c64d7affb6ec88383161245772158fa488a358bdc",
-    "b6d63fb2199ede75a9ac64386f53cd9d0ea838578b239f14c394644dfb35eef2",
-    "f090e7ce09af2c79562b258780213bf07ee1eb8e5b0f724f4ea402db20a0879f",
-    "97e7cf7104ec2abb2af17cb7c334825c121c507dfc88ea2b7091ceb3b8a00a20",
     "827d716dd4b7dd370cc088cb3937fb04e46278d7d01af679f3cada341133d26e",
     "674f856d54149e4fc9a1f56fbb099c896107801eadc4e3c21ccb0232f86635a5",
     "cc41422f40e1168ba7365f0597668b44292880d6e4caeb72fd56d37fb76541ac",
@@ -8002,16 +7998,13 @@
     "7cc55213837f1a986fd6c7b62752e819c3502f9978491362ce68497f3d24a3c5",
     "28eef6359e544a35feb4bb84f1438f46c57d235a95f6b6c2e8acde95756e61c8",
     "653032f8e1ecf7e494c880699278352a500f105eb04ba66e203e5fc514219001",
-    "9d0c6a5969769c1352ed8271295923cbaf0527c00d697dba07b189865b113997"
+    "9d0c6a5969769c1352ed8271295923cbaf0527c00d697dba07b189865b113997",
+    "aff8f42b6e41de1905d08a8350cba582b8042ba6896d9667fe966ae29326ee6b",
+    "f36b7754d4e57cef4b4a1e2ecdbf43fbb97ba87d81700e7792ebeb6ae166e75b",
+    "85d60beab65d6f9c2d2f5c48a93f5e8ad5693301eb612b23d33f0d8a3d34fa9f",
+    "2579b2d932309f639b1c024c7682578a580695ab4b5bb040c3d5300fe96e997a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Iranian president says Iran is ready for dialogue with US",
-      "title_ko": "이란 대통령 \"미국과 대화 나설 준비 돼 있다\"",
-      "url": "https://www.streetinsider.com/Reuters/Iranian+president+says+Iran+is+ready+for+dialogue+with+US/27438256.html",
-      "ts": 1796399693
-    },
     {
       "source": "Bloomberg",
       "title_en": "Nasdaq Ignored Pump-and-Dump Risks on Microcap IPOs, SEC Says",
@@ -15004,6 +14997,13 @@
       "title_ko": "전남광주시, 빛그린산단에 반도체 대기오염 저감 실증시설 조성",
       "url": "https://www.yna.co.kr/view/AKR20261206026100054",
       "ts": 1796528277
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+      "title_ko": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
+      "url": "https://zdnet.co.kr/view/?no=20261206123836",
+      "ts": 1796528576
     }
   ]
 }
