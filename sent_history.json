@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796542272,
+  "updated_at": 1796542427,
   "id_hashes": [
-    "fc246ab55a2eb1d4e9e0aabd80b9072267008b67678fe971eb931f00a6dddaae",
-    "6ea9a4d4c8184bc7fb8c72a5efc7505689f9c0d86540e1a10364d68125abea69",
-    "c82c0af33549884537e5b9b39f0320d468ba0233edcf54606dbdd61b25efcdf2",
-    "b4c0d55ffb98f96ddc76be3de9634fcb6065ab7cfbb3972e0030cebf441fcd76",
-    "07bd0ec159bd19eb6e187453a8a3966c67c4612a18ef375edad795713823428e",
-    "c6daab1aa7adedb3e4c2959f24c49d6687a35a7d4cf8970643b40c746284bbbd",
     "dda538a385ffe297fcdbf776db97ea112a316c3848f36f0b6fe36a01ac7c55d3",
     "3a55dd4f30a6441044270f1036dc2d609110eaffc950a01688ebfcc22b1ba5b3",
     "a5a7024b3c3e380a6b5ccf42e5922f86d06e85d34de5127d61844c38df27505a",
@@ -4000,16 +3994,15 @@
     "1856c9b216d0a859d39dea3d23687104f99041a4cf89533ea826a0ee986bf00d",
     "8b2f3c07d2a870cc48a9d418561b10f51594f71eb5930b25167ecc40020d9f5b",
     "1d456a95faf4f8192ebe8085af2e673991a0a1bef859e47c026730671250a30d",
-    "1c37107a7051d6a9978fb63d58589c10b42eb925f11668f38daa175011aed332"
+    "1c37107a7051d6a9978fb63d58589c10b42eb925f11668f38daa175011aed332",
+    "028f1ce552798c73e8246d143d9366a9502eff9516deccbd84d50fa4221fe24d",
+    "f66331238aa735765d14ec932e222ee2462397055c58d6cf7daaf0bad86de45c",
+    "1e609a82ed996a7d1448ad803600c00fca8d063abe9b02c2550ce868a568f8e7",
+    "05bdedcf842b342274a8f416d7cea9c8d69e9fbed5fc5a06e2a143b72e097148",
+    "65a6e301f53fa1476516cdc004bdc188c5727f3d03d15c40bd8ecc84e44b9f15",
+    "51f2d6516aa9b98976bffdf33329f0fad796cb3a604f95f91660d729b3f7803d"
   ],
   "title_hashes": [
-    "d1b681dff2d7a715d141f9c2072e4bf7bb08f4bcead1e5f96293908a42191e68",
-    "b5c40cd3cc1b6a6ef5bd4e606f7d05a0e04b6b8b9b26ed0d7c49f42ede614e5e",
-    "29a23b4cc450cc97affe45e0f5dfc58660f76206c9e426e45d3c03eb019f51ac",
-    "65b27cd11650d6d1675f2a309156311194ade34c657ea4be0fdd901f379683e9",
-    "a757f5005f965b0d90a5d07dae06ee196f8930c9260ac76d0f3dfb15938fcb86",
-    "e496357b12383848ee084c9e2e591d78ed89b832d10cf5c98a2641847c04b5f3",
-    "5479e55dfb622d952994d13a54a790912e7a10bfff4c7c3e345c3709fd1871aa",
     "da06149dc6daa7489647f5692f1a656c464a6f6f8d63882d8d2fdaa3bef7743e",
     "895b8a4967d50aeca747295383c317de4fb92a2b2a3e1650022e198f3702c31a",
     "01fde821b8dae4fc798c27b75e5ae3a83b25e97268f87eb2074948ec726eb2c4",
@@ -8002,23 +7995,16 @@
     "2939d7fc02b12db0507bc2bdf00bb3567955572080d02ee999f1ed612ea0dddc",
     "be72f3add94a13e7dc1d264860e3043ed937b670ab973e5bc4b73c1cf989a46b",
     "96012ce0cc1da80019a0a77c2580d6fb24c52c3c445b2560b7246e2b1fe7a5f2",
-    "90f859568f45668e5e68a078222fc714dbffee2cb48dd96d4ec06d8bdc560eca"
+    "90f859568f45668e5e68a078222fc714dbffee2cb48dd96d4ec06d8bdc560eca",
+    "7d269f1f6cc3739761c9260a8f1ecf147fcd37b791b82d824054e3b4af3f70ef",
+    "89238e18873265cae11720fad23232cc9e2727a25ba256a3c70a6d94c09cd809",
+    "747ba12a0a2a1e39d202b0140a168f98e6c84d26eb7cdac011ff1d480505fc4f",
+    "b8f96caf3f2171136e04745cd845cb6f186f685cf7ad4ba1dc2b4a5f41df53cd",
+    "988e6a33965112bb8238fd80a0e809d178c644b2bd4861e8db81efca95be8582",
+    "9ed2875a1f1dcb0a8d0129329774173f83e2ce14083ad9053925a8cb97f653b3",
+    "cdc81a79548c7ed03ba95e0d82e441d9429e4db4aebc4a29a0f4d7a0bfbc8ff9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "英国10年期国债收益率在非农日跌约8个基点",
-      "title_ko": "영국 10년 만기 국채 수익률은 비농업일(Non-Farm Day)에 약 8bp 하락",
-      "url": "https://wallstreetcn.com/livenews/3210807",
-      "ts": 1796403677
-    },
-    {
-      "source": "전자신문",
-      "title_en": "3분기 생명보험업계 실적 추이 - (자료=각사 취합)(단위=억원)",
-      "title_ko": "3분기 생명보험업계 실적 추이 - (자료=각사 취합)(단위=억원)",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWdyc0p2TWtkU1hRMGN1UDkwaVdJLzdBWFJING9JYVlYMmhKVjExb3RFd1J0d01IdXhabzg4MytUVStOakliRTJqRVVmSVRQemwvM3JMRzIxUGtTcE1mOWZmaWdrb2ZrbVVHdlVuSUFKU3JJM2E5MWsrakVhK1NGLzJGckdLWGpvK1NuVGZINnJYUWtzNmxJZW1sTkdXMkxackE3RDZmRW9XSm5vMnAxaHJsZzlpNjI2bGNGaThnYmxRYWdaSlNHUHlpQXlOY294SEsza1RKMDFROS9kelA5Nlc4ZnRJYUJFaTdnZm5pSjkwM1lsV2s4U3daR1daZWFqQkhKTWlIMm8wZmVCcU1LREpUUkgvZ0l2NlhNS2VuRUFKQ1A1ODgwdENtd0h0RGxWNFM1",
-      "ts": 1796403705
-    },
     {
       "source": "Benzinga",
       "title_en": "Nvidia Analyst Ives Still Bullish After Huang Hearings: ‘Road is Bumpy, Thesis Does Not Change’",
@@ -15004,6 +14990,20 @@
       "title_ko": "미장일 하던 청년, 멕시코 법인에 입사…'무역아카데미' 미래 수출 주역 키워낸다",
       "url": "https://www.hankyung.com/article/2026120618351",
       "ts": 1796542218
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "경남 햇빛소득 마을 조성 탄력…전력망 접속 문턱 낮아진다",
+      "title_ko": "경남 햇빛소득 마을 조성 탄력…전력망 접속 문턱 낮아진다",
+      "url": "https://www.news1.kr/local/busan-gyeongnam/6377596",
+      "ts": 1796542423
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Gwynne Shotwell Explains Why SPCX Separates Starlink and Starshield - SpaceX (NASDAQ:SPCX)",
+      "title_ko": "스페이스X, 스타링크와 스타쉴드 분리 배경 설명 (NASDAQ:SPCX)",
+      "url": "https://www.benzinga.com/news/space/26/12/63901349/spacex-starlink-starshield-military-communications-separation",
+      "ts": 1796542426
     }
   ]
 }
