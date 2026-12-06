@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796558333,
+  "updated_at": 1796558503,
   "id_hashes": [
-    "14137e31a892f61f6b51d1d87d995e9f0a8e8f1fff0f740b10e6f7173565567e",
-    "a50425e732fc82a3478451f22832b38661767566d8fb95d265d1b5c3268aeb03",
-    "fdcc3e951a60dff0d8e8a46e49786222644de5fc56ce9f208e66ca6adaa766ab",
     "be969e19d699e454fdefaac25c22fb6d7095901733f4d7eee0cdb40b4fc581b3",
     "aef568a93275abc47a6145823a3ebd9452ced199f48423d7fbf45c77f67a00d2",
     "3274bd870f606595f84e72128ca8d2b1b945059712f213aa54444980f20ff51e",
@@ -4000,12 +3997,12 @@
     "48f4230d768dbe0eb3699884c4a84d379a3847d70804ec801c78858c032ea2b1",
     "9c31c89b13f9945f9d79e2da8a2ab8bbae1125ffab35be7ba88e0061d982a078",
     "f563eaeff828ac80ad28330b415f4074f12faf51afbcaf4f8b55271a00ca7cf4",
-    "17a4b15dfc528b06c394cb0bf1204d88ad505725881c31e556f647278d1651d7"
+    "17a4b15dfc528b06c394cb0bf1204d88ad505725881c31e556f647278d1651d7",
+    "95d8115f5490a11b0f5a9d92bf7bf671dcb4c02a418af945a6084df819a67e0f",
+    "86451f687655f32b87511f9a9875ba1880fcce34d624cd77c2536037798b84df",
+    "055a7e18b3108f8a6e089d7e0dc3a7741bd7ccaa850794bf6a706167d6ff6a8e"
   ],
   "title_hashes": [
-    "5fd9aab1f301257dba5234656bae2612429d6f235f570e5596a5a39c9f641c08",
-    "f185e9af927dccb1b9791f31a4689310125628a2fb38c391f08af1140ca856f3",
-    "a3277705bdd01f07344004ed3cc0e5ecb9e3f9f688ecf97215463d48107828be",
     "c7d97aa91e6c77f0ad1c323e5ab4e633c3e45693d7cdb29b4aca05d96e5774ad",
     "58afa3c214f91d1057cc279e81903b49c1322a347e26071b5e0a852f641f7e9c",
     "a89668f8909628d90b3a0287cd0aa494ec1b02b4c67fe4b182425ca8643328f1",
@@ -8002,23 +7999,12 @@
     "76962387fac30b6f0ab6dd02469c1345660f35d28ca8f29a45e11bf2745a1cd8",
     "66f37befb23a7d914343943e96fe380481e90f6ce204c7aebe15a44a7606537f",
     "6990207adb839d1498bf1d8a69756e1b798667957b23094ffd864f4a9db83d49",
-    "8b61fcf7217556012a03b7450896fa89f636a163238aea11cda75cb8d43b387a"
+    "8b61fcf7217556012a03b7450896fa89f636a163238aea11cda75cb8d43b387a",
+    "d738a2dd88923cfe23ff5b6bcc22cd8bb7371f8a339b6493a9ef3e8a42df0e7b",
+    "fc79933b53137697aa296f97ea0cb7ba79e2c32ae48fe17e4071962eae581de4",
+    "0ee7fd0753cc781e4556704369040f477a3d4e704ee203f8cb9f6b98d4736ccd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: ELON MUSK SAYS ONE DAY TESLA $TSLA WILL MAKE A CYBERTRUCK V2 USING AI AND OPTIMUS.",
-      "title_ko": "JUST IN: ELON MUSK는 언젠가 Tesla Tesla가 AI와 Optimus를 사용하여 CYBERTRUCK V2를 만들 것이라고 전해",
-      "url": "https://t.me/marketfeed/1090861",
-      "ts": 1796410200
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia Shares Slide as Huang Faces Mounting Scrutiny",
-      "title_ko": "황이 정밀 조사에 직면함에 따라 Nvidia는 슬라이드를 공유합니다",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video",
-      "ts": 1796410440
-    },
     {
       "source": "전자신문",
       "title_en": "호세 무뇨스 현대차 사장이 현대 N 페스티벌 2026 시즌 최종전에서 금호 N1 클래스 입상 선수들과 기념 촬영하는 모습.",
@@ -15004,6 +14990,20 @@
       "title_ko": "박정훈 \"한준호, '인공위성 연구원' 아닌 '전산 담당 자회사' 근무\"",
       "url": "https://www.newstomato.com/ReadNews.aspx?no=1323183",
       "ts": 1796558177
+    },
+    {
+      "source": "WSJ",
+      "title_en": "I Tried to Review Apple’s HomeView. I Ended Up in Smart-Home Hell.",
+      "title_ko": "애플 홈뷰 리뷰 시도, 결국 '스마트홈 지옥'에 빠지다",
+      "url": "https://www.wsj.com/tech/personal-tech/apple-homeview-review-smart-home-1aa915fe?mod=rss_Technology",
+      "ts": 1796558498
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🌅 Market News Digest: [Dec 5-6, 2026 EST]",
+      "title_ko": "[12월 5-6일] 글로벌 증시 주요 뉴스 요약",
+      "url": "https://t.me/marketfeed/1091415",
+      "ts": 1796558502
     }
   ]
 }
