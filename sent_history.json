@@ -1,7 +1,6 @@
 {
-  "updated_at": 1796577556,
+  "updated_at": 1796577706,
   "id_hashes": [
-    "9d04ff2789b27e9407fffffab27be1b0dd2cd52b6872a7af494fe34f8eb4cfed",
     "f0f4e6edc28346b6ab35360cb9af894e693b530c4a70e708db7e045cadbfff62",
     "2bbb067c8360a26f000518b8df04209b9e76caff672cbf665791d5bfe3fcc861",
     "f486112673266ef91c3cfd76d85ccb3fb80418e81873c3e4f5484da50e2d92d2",
@@ -4000,10 +3999,10 @@
     "0c3c648b66b88be825d69d1d993a1e081910106490e7ec1a077660ee24412bce",
     "9b088881a785e3f82b7ba63a96804da3f215259c45c93a6d21dabb97f989208b",
     "d2b66207db6ca00a0ccc8831cbc2000e770cf860cd2573139ff9bf684556966e",
-    "207f4262a5024b7f0a9188b08c9bdbf74cb82c3629397f571a64c090db2121f4"
+    "207f4262a5024b7f0a9188b08c9bdbf74cb82c3629397f571a64c090db2121f4",
+    "4df1bf2c8a8f746b4ed08c180261b1263ca62d573dc4c7ca70ba96ec5f6cc233"
   ],
   "title_hashes": [
-    "582e57faebc75496558e2a9687c871df03bc8750e59af19d7e4de80761f12c8f",
     "062ab3c3b085157182adb0ddbb4b12327cce8c621c9ef1d40ba4e8277916a23b",
     "1b23f6fdd7711bab21f3504b21f3a084c65a7356ef923e4b8c7d78480c60a81b",
     "52acd6e85a449045fe0b995464c8ece5d6a35cefe500011f214df829c5856a3d",
@@ -8002,16 +8001,10 @@
     "b79847359b6dcd23dcbd5a75a55c117e82ab67be624fecce22687e962511a482",
     "8ab63de66f1ff29c694ba53382424f3422dd3c97e0ece83e33764677bfae75c2",
     "fb4581929ed35a4e590f78fc8db409b53a2bb29b5a982de237cbaf6626c26371",
-    "2ffda326dc4df152a29be8c83f3f05d2abec257b166581167d6d756f13b90ae8"
+    "2ffda326dc4df152a29be8c83f3f05d2abec257b166581167d6d756f13b90ae8",
+    "02b89ee9f56d1ba6a69827bb83b378cd1061ea9d7a774bed24f0691f1026e86e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "[속보][뉴욕증시] AI 매도세 속 나스닥 2.4% 급락…엔비디아, 7.8%↓",
-      "title_ko": "[속보][뉴욕증시] AI 매도세 속 나스닥 2.4% 급락…엔비디아, 7.8%↓",
-      "url": "https://www.fnnews.com/news/202612050601132823",
-      "ts": 1796419810
-    },
     {
       "source": "디지털데일리",
       "title_en": "EU, 앤트로픽·오픈AI 조사 착수 전망…AI 에이전트 해킹 사고 겨냥",
@@ -15004,6 +14997,13 @@
       "title_ko": "노르웨이 난민협의회 사무총장 \"수단, 전쟁 피해 규모 세계 최대 인도주의적 위기\"",
       "url": "https://t.me/marketfeed/1091492",
       "ts": 1796577428
+    },
+    {
+      "source": "Barron's",
+      "title_en": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
+      "title_ko": "스페이스X, 그록(Grok)용 AI 컴퓨팅 자원 확보 추진…앤스로픽·알파벳엔 데이터센터 임대",
+      "url": "https://www.barrons.com/articles/spacex-ai-data-centers-anthropic-1d743370",
+      "ts": 1796577705
     }
   ]
 }
