@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796572669,
+  "updated_at": 1796572818,
   "id_hashes": [
-    "186dd97b87adeca9bc30e3abcdfc8900bbe2ef10dfca080a4c47e48a463d14e2",
-    "d96d22402bf8c0e225a8fa50ce9a9407faab63554361e750434fd6ed70088a14",
-    "191c2d2bbcc6028477eab7aa59a93d9fa0ac632a5e7d3cf6f1480e138f2a6ef9",
     "af401aca23ff1a2e62466c0849e9b01d997154179d6e55c2513b23d0ed8f9787",
     "c72161db875dc49f76f0a3722b5e91178d982437134d738433c70edd28e7fb38",
     "10aacc51722966a76fbf4e1e007d22c1368ad8dc694f2ccf57d04b65fa752013",
@@ -4000,11 +3997,12 @@
     "517c306cfdc3915ab73f04707263689daabbea38b76566d553539c47a4ce415e",
     "f60c4a904b33554be8a35e559ef6961ac3ccdebcc606b5c16138db30fba0c2df",
     "c435998525c4d07b6b3415241ca5cce8461aba29c5ba08735d805c46bd7104ce",
-    "4e1da8caea310e06437cac4224db9d9beb36b822af2e7da3999d9d02fcb87220"
+    "4e1da8caea310e06437cac4224db9d9beb36b822af2e7da3999d9d02fcb87220",
+    "5c6866f5146577d981e9a2eb64a3b27a79c342993569d8b7fb7ffeedf82cd2e2",
+    "768c7c2605b003dc673c86d2fd32e9b909c2677133912128c3f97adb2c117132",
+    "fd844978143c6e7d80ca9c8b704c80d47c36d648f9f4dc6bf1da0d1efd4d4e59"
   ],
   "title_hashes": [
-    "2c1ce7c3ec2c1d02949e03ef66a2615a35a1dee4ef474a705ce34b9c1aa46561",
-    "692797fd8601d060c8b47576177a7c4bef6e89bc5cf3493f0d82a82ad2f31db6",
     "0bbe63f4203eddc57325f4d1f7481ef793ac3de7c14f03294b76d1b27d9a67a8",
     "f9beb99ad845927c0b8604e885fc6f8642446e405f80559f3253501c2a20945a",
     "ee728882b1f04859e42d76e2c065dd2a635f737e67cd0152044ec153d57a74dc",
@@ -8002,16 +8000,11 @@
     "19fcc2be18ead1c0202ceb97e0f6fb01ebd8a56ce976965b606857a796b3e6ab",
     "191d475425fb083073385dd4e3d8a6a96da2eb7628e8d3e4c5213be8e06fa8ba",
     "03ae55afad339643cb7221fb451c14348d238bb22e285361021eeba08e051484",
-    "c886344bc2d3b9e8d719c311ddd06ebe4d6dcf43cdfb6e402d5dbc6391893efb"
+    "c886344bc2d3b9e8d719c311ddd06ebe4d6dcf43cdfb6e402d5dbc6391893efb",
+    "18bfeeb15e4d45c3a81750bbf051127cae5e3f8eff6ef78127d93e02e67960b5",
+    "d1d60d7e25b7ee31ea8bb85a860d3a9d515d596ef57a069265fa0bb5f190d804"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "英伟达股价收盘下跌7.8%，创11月20日以来最大单日跌幅。",
-      "title_ko": "엔비디아 주가는 7.8% 하락해 11월 20일 이후 일일 최대 낙폭을 기록했다",
-      "url": "https://wallstreetcn.com/livenews/3210885",
-      "ts": 1796418333
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Huang closed-door interview transcript released - Fox News $NVDA",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아 젠슨 황, 증시가 직면한 여러 악재 중 하나일 뿐",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=fc06bcde-c2a0-4187-9cef-5e7cc7e8d77c&mod=mw_rss_bulletins",
       "ts": 1796572668
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Jensen Huang in the Hot Seat",
+      "title_ko": "엔비디아 젠슨 황 CEO, 시장의 집중 견제 직면",
+      "url": "https://www.wsj.com/tech/jensen-huang-in-the-hot-seat-37df7997?mod=rss_Technology",
+      "ts": 1796572691
     }
   ]
 }
