@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796542427,
+  "updated_at": 1796542577,
   "id_hashes": [
-    "dda538a385ffe297fcdbf776db97ea112a316c3848f36f0b6fe36a01ac7c55d3",
-    "3a55dd4f30a6441044270f1036dc2d609110eaffc950a01688ebfcc22b1ba5b3",
-    "a5a7024b3c3e380a6b5ccf42e5922f86d06e85d34de5127d61844c38df27505a",
-    "0ae5a5e96fb9ba91314169f911e77e8c82d7b296e5b70868d7f36c7acd0bb44a",
     "25436fa8180996c92a0286d4635e59541a80e09214ef9b2d6fd2461aa31df5a4",
     "69a07fb5b1640be3a98eb48162ff1370342c588dce91116f94ca8eaabfb1037a",
     "2b7d4b5a01997643c2e16d194f232b86d9bc294a61abc0fa7bf60895ecd42d37",
@@ -4000,11 +3996,13 @@
     "1e609a82ed996a7d1448ad803600c00fca8d063abe9b02c2550ce868a568f8e7",
     "05bdedcf842b342274a8f416d7cea9c8d69e9fbed5fc5a06e2a143b72e097148",
     "65a6e301f53fa1476516cdc004bdc188c5727f3d03d15c40bd8ecc84e44b9f15",
-    "51f2d6516aa9b98976bffdf33329f0fad796cb3a604f95f91660d729b3f7803d"
+    "51f2d6516aa9b98976bffdf33329f0fad796cb3a604f95f91660d729b3f7803d",
+    "4452c1f56453c0745f456918f20da41daa8b901a80049b4134190fce89391494",
+    "62bccfb45e215612f74c8538278bca17b619417c04298369cb9e57cb576361d8",
+    "ced6c28f8d25aa9eddebbfdc898b9d2fa60de6c98d0324279019ff73e7362666",
+    "3b85089799cd08516603b64254212ea720ae51174f15821b064eb5983faf9261"
   ],
   "title_hashes": [
-    "da06149dc6daa7489647f5692f1a656c464a6f6f8d63882d8d2fdaa3bef7743e",
-    "895b8a4967d50aeca747295383c317de4fb92a2b2a3e1650022e198f3702c31a",
     "01fde821b8dae4fc798c27b75e5ae3a83b25e97268f87eb2074948ec726eb2c4",
     "3dfbe85a2a8fd23ed0d404aa103e4d96b50fe8df00e3c40d93f7fc005f21c232",
     "6f8e21fa031d0aab0aa2f1a3935eeddebd14ed505364f83adc3ee9f681fa10dc",
@@ -8002,16 +8000,11 @@
     "b8f96caf3f2171136e04745cd845cb6f186f685cf7ad4ba1dc2b4a5f41df53cd",
     "988e6a33965112bb8238fd80a0e809d178c644b2bd4861e8db81efca95be8582",
     "9ed2875a1f1dcb0a8d0129329774173f83e2ce14083ad9053925a8cb97f653b3",
-    "cdc81a79548c7ed03ba95e0d82e441d9429e4db4aebc4a29a0f4d7a0bfbc8ff9"
+    "cdc81a79548c7ed03ba95e0d82e441d9429e4db4aebc4a29a0f4d7a0bfbc8ff9",
+    "96a5a9f0ff6552dd4c346b613f27d1618dabaf78a33065e1d282172dd6169a79",
+    "8741542c3ba8864be3dcbab3298a6333f5c73e7024086e1c77d01c12cc13749d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nvidia Analyst Ives Still Bullish After Huang Hearings: ‘Road is Bumpy, Thesis Does Not Change’",
-      "title_ko": "Nvidia 분석가 Ives는 Huang 청문회 후에도 여전히 낙관적입니다: '길은 울퉁불퉁하지만 논제는 변하지 않습니다'",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/63882098/nvidia-analyst-ives-bullish-jensen-huangs-testimony",
-      "ts": 1796403709
-    },
     {
       "source": "WSJ",
       "title_en": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
@@ -15004,6 +14997,13 @@
       "title_ko": "스페이스X, 스타링크와 스타쉴드 분리 배경 설명 (NASDAQ:SPCX)",
       "url": "https://www.benzinga.com/news/space/26/12/63901349/spacex-starlink-starshield-military-communications-separation",
       "ts": 1796542426
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "분기보고서 미제출 엔비디아…\"젠슨황 의회 증언과 회계 불일치 우려\"",
+      "title_ko": "분기보고서 미제출 엔비디아…\"젠슨황 의회 증언과 회계 불일치 우려\"",
+      "url": "https://www.news1.kr/world/usa-canada/6377598",
+      "ts": 1796542450
     }
   ]
 }
