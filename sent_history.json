@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796556200,
+  "updated_at": 1796556350,
   "id_hashes": [
-    "42742a44369c575f10e918bc2837b9c6830c3cd42dfcf08bc46a0c53eb3cb898",
-    "2572a24a3161cb772b5aadf67cefedd9266a1c37d8dba09c1bbab0c9f7d957c7",
     "7fb504cbb6ad3dc49fdcc3af6407b253df55b29092517df0af006dfd043b1354",
     "710ff65e7cde34b787b9625ce008da00a1d7a05c9d4fbe8a6edbe1114ea1b311",
     "df1820992752fb676a48a8451c372d990afe12e4b52366d77572f335a0e12325",
@@ -4000,10 +3998,11 @@
     "305b12d6556ac81699d467cd85430815c66bc3b65e36ad27d34ba31764cd2e00",
     "ef804f18f6b1d989c1fb3d0f699ee6953d7069133c9d99c9ed5ee0a9937cfa7d",
     "57d71253dc60bcd65378be2c7ad2630936a490a1f79435fb1feb7db5a12669a2",
-    "cc83749d72e43f1f7c04256a3abc0ff9e60d00e890306a43901fcd13fcfd4e55"
+    "cc83749d72e43f1f7c04256a3abc0ff9e60d00e890306a43901fcd13fcfd4e55",
+    "bdde942d1fdf3d20b86ea67a2995140cf148e6178dfa7ee15738a55d68d311ca",
+    "a92ff13aa3811082647544299cdba6e9b0c0a1deb59d378d80c97d1ff9c23e4c"
   ],
   "title_hashes": [
-    "39f912fb7ab87684abfdda3ddcc5cd693ed1e9e99e95efe110a51cf5922571a5",
     "2de4546324041c06fa1a2a88fd293ceb9650baae5a56e23048fe040f7a3201c1",
     "f2bcea601da7458cbeb7858aae72598af53fd47d98b93486748224975e818207",
     "2f3053f7a80f10a9ba8e2b802f39c400fde11741c761efb87335c433b00f24e2",
@@ -8002,16 +8001,10 @@
     "94a48e28764627ecfb3e7ed61f6fc425c26c371444576ef2c6a542b264b61005",
     "1f92798f67492c085a7cefd9568011c2b7b2a386830948a22fe232926dea2935",
     "a827e90a9b27ca567d537f79f9953b630eca380ef30802d2df2b5d983bc0f98b",
-    "570c8a2fc2093984e0df4415d1902d748cb16688f47130cefeda4583413cb108"
+    "570c8a2fc2093984e0df4415d1902d748cb16688f47130cefeda4583413cb108",
+    "1df20d7f520db67e2643342aa4b880bb40c554bb716c02d3a84f21757463d57e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketWatch",
-      "title_en": "Kazakh billionaire and international chess chief hit with SEC fraud charges",
-      "title_ko": "카자흐 억만장자이자 국제 체스 최고 SEC 사기 혐의로 기소",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3936f713-a85a-42e8-99d4-bb878251b570&mod=mw_rss_bulletins",
-      "ts": 1796409281
-    },
     {
       "source": "Bloomberg",
       "title_en": "US Leisure Jobs Set for First Non-Recession Drop Since 1940s",
@@ -15004,6 +14997,13 @@
       "title_ko": "월가 강경파, 외교의 기술을 배우다",
       "url": "https://www.ft.com/content/fce2a8dd-6945-4c78-804b-d2fff646dccd?syn-25a6b1a6=1",
       "ts": 1796555639
+    },
+    {
+      "source": "FT",
+      "title_en": "Trump is running out of time in Iran as Democrats vow to defund his war",
+      "title_ko": "민주당 '전쟁 예산 차단' 공세에 트럼프 이란 대응 시한 촉박",
+      "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1",
+      "ts": 1796556293
     }
   ]
 }
