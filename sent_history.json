@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796561245,
+  "updated_at": 1796561406,
   "id_hashes": [
-    "15de3cf90cb244d0f5b331136f8747b14d7aec19b02c9c20f3ee62338783e5a4",
-    "e5e8e2ae06a97a6887b6593eac7f1b9833a8c7483fd35b718ffeba451cdedb7e",
-    "ada5fb5b6bc594c45fdb1758cdcbb3e62bfaeb85c318e5dc05db5fca2ec4fbdd",
-    "75a166ddce241597c70b4ca301564dc51997b261c139d09e1587fed19708f580",
     "cbbc23e6689fdc5bd9e06e30c08412882dfe33502082d050d83328bf35f6130a",
     "6254d7a44e95afc017220ee5c68dd458aebed10c0fccbda46ded2da27363afca",
     "d9aff9c87a2b767a8798b42728574cad4a8094986dab465325f26508be372847",
@@ -4000,12 +3996,13 @@
     "e18d91b80aa6c476ba63caa767b4da08de97dde16f0485b906c25e7a08d5b562",
     "c22924cc52a75d61fe00daa08f6b8a6f916338da3e93fe03974f112067cf6a3c",
     "a8d1418d19416d97885b91635287e621e41cbf7f98b1916bdd7593c4f4a05ca7",
-    "99ccf24b398d907769de26c17d122e4abc11bbfd194b56eb4df7f65743e45679"
+    "99ccf24b398d907769de26c17d122e4abc11bbfd194b56eb4df7f65743e45679",
+    "b8f6f320060ca40f6c15b57c831fac5fc14e4901dc20c3e369a93eb82a9a1ad2",
+    "9aefdb7e614c783495504a04cfdedb8637aa984ebd81527279ad130b4c4c49e4",
+    "364fa9fff5c0ed897328b9dc3ec83176ebe1e4405320fa5cd6b0905635851dd4",
+    "03862daf41cd985ea8a19c679d8dec06835b47e2be0c2ad59367aed8b0e7db84"
   ],
   "title_hashes": [
-    "e48e13a7709ad9808381fc712b9f0a5ea79dfe8030f5a4ce29244728c53c688c",
-    "0ce452f77fda5bddd29baa34882953e27e397c72b4f405e299e0ba64fec1d18e",
-    "aefdf04825c49f6f98b3503338a1d5f67cec27eaaa58678fe04b59ec2c6da9d7",
     "5bd03e7cee941dea85888cc62748b436389d109076681d3c5400b89b28dc3b8a",
     "46a5e03a5ed9c5d5ed2ac07fc4f539e51313907ec40f0aa9095bce053e8e0e15",
     "5e816fbd46e3776b5c3eff404668c53e7309a20f0d3f9b55daf02f8c0e048ceb",
@@ -8002,23 +7999,12 @@
     "79f46337d7640d617677ae5f8d49cf9e6896c2ab0d3524d7040a908472314174",
     "87c19014d0e6804a2cd8e19a9a9c08a9abe4d3a22d62d0270ce7173e9affaffa",
     "56e6942b73dc03b0be466fb521f31b8c4d94a0a5423048eed6f2bd7472c4904a",
-    "1f7164314a4637dba2669f3ec6898ba57f57f08bde3c028767fa9d8ec91395a7"
+    "1f7164314a4637dba2669f3ec6898ba57f57f08bde3c028767fa9d8ec91395a7",
+    "07459a34e8433282b4e357541da8acbd85e003f19f4bf021e55f39caca78cb63",
+    "e395a4c0a0aa218f74991967ceab2d8d098816fde9140676b471959a24c87e5c",
+    "ceb03eea3f81634d74eaeccfec89ca60c19cf79e8f8167f7113c01d0f9a54346"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
-      "title_ko": "제프리 클리블랜드: 잡스 보고서는 '연방준비은행의 압력을 완화한다'",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/cleveland-jobs-report-takes-pressure-out-of-the-fed-video",
-      "ts": 1796411887
-    },
-    {
-      "source": "The Verge",
-      "title_en": "Amazon may have cracked down on some AI toys — but it’s still selling the one from our exposé.",
-      "title_ko": "아마존은 일부 AI 장난감을 단속했을 수도 있지만, 우리가 공개한 장난감은 여전히 ​​판매하고 있어",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050639/amazon-ban-ai-toys-but-not-eiliko-after-verge-expose",
-      "ts": 1796411889
-    },
     {
       "source": "전자신문",
       "title_en": "자동차 특성화고 학생들이 현대차 수원 하이테크센터에서 진행된 'HMG 미래 모빌리티 테크 캠퍼스' 초청 교육에 참여한 모습.",
@@ -15004,6 +14990,20 @@
       "title_ko": "인텔, 코어 울트라 프로세서에서 제외했던 하이퍼스레딩 '해머 레이크' CPU에 재도입 전망",
       "url": "https://wccftech.com/intel-could-bring-back-hyper-threading-for-hammer-lake-cpus/amp/",
       "ts": 1796561244
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Enthusiast showcases their lavish 100+ graphics card collection — shelves of GPUs span every era with 3dfx, ATi, AMD, Intel, and Nvidia samples",
+      "title_ko": "한 수집가, 3dfx·ATi·AMD·인텔·엔비디아 등 100개 이상의 그래픽카드 컬렉션 공개",
+      "url": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "ts": 1796561274
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "푸틴, 북극권에 '전시 동원체제' 구축 지시…나토와 긴장 고조",
+      "title_ko": "푸틴, 북극권에 '전시 동원체제' 구축 지시…나토와 긴장 고조",
+      "url": "https://www.news1.kr/world/europe/6377691",
+      "ts": 1796561405
     }
   ]
 }
