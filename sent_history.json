@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796571915,
+  "updated_at": 1796572065,
   "id_hashes": [
-    "a10aebb2a1b2e60a072952914f78487acfe07f727efb53d50fc97341fa9c78d7",
-    "03cf215ce8fb17f29edee88dcbb650bc6e0f7744d3094d8763efa01d1ece294a",
     "d459a25e1e4ebcefa93f1482d84aad690e9c040fa8c24512d2204b18f23cf9cb",
     "a7ad247e3f30ed1ec849c75737482379ca87aae4445c890ef8f51b36e83472c9",
     "cc8c21051b8da318c48ba7942be4a58d739d9687272bbf78d318ac090a2fcb0e",
@@ -4000,10 +3998,11 @@
     "b96f2fb2e98327919f91c1a619b9ba0fd27f37854e3afea13d3c464448d832e3",
     "c4d7ef44b7423bb1efeae3c39903d5155f1ee32b68039c37d810eb734455da9e",
     "b0210f7a3100080bef61886b69a16d7c7114fb8fc4d209c32e72986c7fc14837",
-    "6362083f67e16d7e61024335d6d334370ba64778477df60598cbebd0a45b2387"
+    "6362083f67e16d7e61024335d6d334370ba64778477df60598cbebd0a45b2387",
+    "65c3202b84e4ab99ca45f096133df06e9b8ae71fcfec4d7be3cea833c2eeffd8",
+    "5f9f662fc1b3fc3ffac13741dbf157479d2e5d32d39bd005771f9fb4bb847fb9"
   ],
   "title_hashes": [
-    "732cacb665998f58cab5b6e9965a3ec7cd81e3c709d6763556e053195f1f9d68",
     "f66aaf2ae7bb7f7abbb9d1303c480308f35f8c1cdc8df878b97b62139b36f72b",
     "97116a8d9de242cb0705d632703f49a2e7b628d11ffd160050dec45b8fbf483b",
     "36806285cff773bbd21dcf6dd21fe352dac853e8823554e69b9b4880c095c768",
@@ -8002,16 +8001,10 @@
     "04ef9c62691517091a08677e48c1220817ba208bc1264a59d4c907a9883cc487",
     "d5b90b0887f6871ee34fb9aec961885b6739ee361613c393bc9eab2628784998",
     "a1f4917f10a21d0bff79365aa47c65aff285af15f5861322c3e4dcc08f3119c0",
-    "5f8638d96aa79ae534d3676249478d2c20d0501088e29f25835750810f55a934"
+    "5f8638d96aa79ae534d3676249478d2c20d0501088e29f25835750810f55a934",
+    "d8bb959f248b612aa9aaf03e7ad915d2df67f6ec0132b2e68e16d442dfeefbf7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "다들 엔비디아 담을 때 “난 벽돌과 시멘트” … 버핏 시대 마지막 베팅은",
-      "title_ko": "다들 엔비디아 담을 때 “난 벽돌과 시멘트” … 버핏 시대 마지막 베팅은",
-      "url": "https://www.mk.co.kr/news/business/12226318",
-      "ts": 1796418180
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "非农就业数据令Yardeni大跌眼镜：放弃美联储下周加息50基点的预测",
@@ -15004,6 +14997,13 @@
       "title_ko": "마크 워너 상원의원 \"엔비디아 젠슨 황, 칩 유출 및 대중국 선적 몰랐다는 건 전혀 신뢰할 수 없어\"",
       "url": "https://www.financialjuice.com/News/9881994/Senator-Mark-Warner-on-Nvidia-Jensen-Huang-unaware-of-chip-leakage-or-China-shipment-is-completely-not-credible.aspx?xy=rss",
       "ts": 1796571768
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
+      "title_ko": "엔비디아 CEO, 중국 관련 미 의회 초당적 조사 직면",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
+      "ts": 1796571938
     }
   ]
 }
