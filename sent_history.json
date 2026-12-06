@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796575251,
+  "updated_at": 1796575408,
   "id_hashes": [
-    "8e71a32ee37d30226c26102278b0c8f43e145b66d0f7eb3688acb59a3ef21506",
-    "e7ada60a38fc9ceca26fae5f476709e05720c446ab0a3cc2557881075a97a303",
-    "049b30bee11a954ee822c9610a3a07f0bd5c54bae75c8707933ab76f45bac2ba",
     "80de6881ebada4b65cd7587fd647b1a6bb72dd4c60d91a57bdf2cc2f76166ad5",
     "1d4c5627b4cc56ab67bfa9d83de6c89e373317c07507858685639b285ebee86a",
     "81fbbe407ba94487c9a38c7fd49c8bff3230073e879da041921728d8de871f8e",
@@ -4000,11 +3997,12 @@
     "ec3ff6f3cb60fd7ccf0fcb05ca790d9ec0ddc25d750e7199092a61bd136da266",
     "81f409600b404e4442323f97010c037dab02df8581664262aebeebe224fce5bc",
     "101fabfbd7e88ec9973a9d8c341a6ca823fe5fbfe16dc49b8f2cbee3541ee6ac",
-    "7565a85317db6fe09ac55b793fa1a7229c8d06932b3e816524edf373f94249d1"
+    "7565a85317db6fe09ac55b793fa1a7229c8d06932b3e816524edf373f94249d1",
+    "b4d41169ebab9f5fedde128b91d0f03dc3759a7025ca53782b565e1a633a876e",
+    "4ed0da1e57a43bfcb9020dba07d1982fdba71e1f0cd206c4b0ec8893fffca69e",
+    "a767d93b2880cb220d8b1268c9ade696268faf4f1aa8b15498103542a9a91463"
   ],
   "title_hashes": [
-    "a8f14fe5065c3434b1ec8c9f9513981f71c4a40b1e1fd393893ad34f3ec32413",
-    "4ce67986b6d4069c611e5fb068f0d722a9a014aee6847de9635fee273e717628",
     "102a140fe3a941ed417d63ad607278203c002f8632006c8b7bd866ecdc1924da",
     "11f1dc48d313837db9ae528333764abd36bd8c80b465b703d372e0fa68bf50a1",
     "4c9e03ec05d3660eedf853c29d412205cf3edfa38285e584d4ef9fddb4aa94a4",
@@ -8002,16 +8000,11 @@
     "8c62be23ef12b5ecc4b76ffe698dbbe7354b83637ab70d932290831dfc03cb5c",
     "f2cc584b070c6aa77c42181380f6da840713d115dc23d4dffb3a7827db5edeb4",
     "4b297f7b171ccff46e86c1d1edc1340022b03c260595ab3ee00c96cb8e79fb25",
-    "f36348f17cc3d6ce3f587e703a2d2afdd7174313157ba4470d539ec4a73c4977"
+    "f36348f17cc3d6ce3f587e703a2d2afdd7174313157ba4470d539ec4a73c4977",
+    "71e5cc6ff4b0bd08069221eed53ebeba2beb94c8ad944a5e951c1af32ae2aeec",
+    "cd662ad69ed9b9a6029f23a4f77b8c09deab9014d61696abccebcc5d66990d12"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Nasdaq ends -2.4%, Wall Street bleeds as AI trade tumbles",
-      "title_ko": "나스닥은 -2.4% 마감, 월스트리트는 AI 거래 폭락으로 피를 흘림",
-      "url": "https://seekingalpha.com/news/4679710-nasdaq-ends--24-wall-street-bleeds-as-ai-trade-tumbles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796418861
-    },
     {
       "source": "9to5Mac",
       "title_en": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 에너지 인허가 개혁안 서명…미국 전력 시장 영향 주목",
       "url": "https://www.benzinga.com/news/26/12/63901911/trump-signs-energy-permitting-reform-what-it-means-for-us-power",
       "ts": 1796574951
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
+      "title_ko": "댄 아이브스 \"엔비디아, 주가 반등 위해 10-Q 보고서 조기 제출 필요\"",
+      "url": "https://seekingalpha.com/news/4679792-nvidia-needs-to-file-10-q-fast-to-get-the-stock-out-of-the-penalty-box-dan-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796575345
     }
   ]
 }
