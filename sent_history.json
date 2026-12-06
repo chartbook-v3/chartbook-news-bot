@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796574639,
+  "updated_at": 1796574791,
   "id_hashes": [
-    "7bb358ff83dd64238c642d71ce413a058577a5cbb9780652fc17f3d8b648a8dd",
-    "c25ad095dcd154efaea61c1b6db0e6cddd3692d16302ca5be6a931373a71c8ac",
     "ed83b2a2dca79e66f3cae8dacee9e619f54000a76ccedac48e8b3e010baabdb1",
     "d57bafa49ff3d2f8c83e80dcfe86f0afaa6b305063d4744bcbc6695514c3de54",
     "85e48767129ee6d5396be37aa4233d085125a4273cb30c56493e4e5005b9c29f",
@@ -4000,12 +3998,11 @@
     "6d2c774181ef8f206719c489fb042ab37fb2e6d987ed6196a7936dfeb710dd65",
     "e40cb5b6063fbc2062da8c93738a5df3c333b7a75b79263dd45fa87623092ffc",
     "aa45be435779e67a62402291f08116fd545b3035b98ccd45c2f5956bbd42c8aa",
-    "81a1631d78bfe3a6a79a1a706bc32ade553b89ffcd1f0f8c298677c5abdc218d"
+    "81a1631d78bfe3a6a79a1a706bc32ade553b89ffcd1f0f8c298677c5abdc218d",
+    "8d07afc9600f1e6326cb09f47ff3155c576917e1d54be9d6342da20f9dd9edf8",
+    "6c078482d3c5c7727e693d311829f4fce2d136a46fdc1c32696b106b1e11ab1f"
   ],
   "title_hashes": [
-    "7c1cc4860c5c26206e40e97616856b47fa3d0eb491980d9597df726c62372c8f",
-    "b2939464e8d1d2c30f669639afc3dbf7dde4228512971de21d5a18fe529c19cb",
-    "83c118f543647042e0dd883bc0054892effd7455954e785ef978d36fd3a476ae",
     "58661c1c39b2099b9fa04da4b1caaa2bbe5127be1b241d319a77e8bbcc9a9f98",
     "903a91ad269420c6601403273d49558c85c89f245ae13c1ccc99f0cce5865d1f",
     "4a02da2c47bb2e4b404746463870d068fae18c32cac4ae47360e77f2ffcd2205",
@@ -8002,16 +7999,12 @@
     "00fcdcdee6624ca968e8e36e4f6bfe2cfe66d51f8ec64163120e42744c37787e",
     "a6e1b2885335ee7cd7d291b5268b15cca0d96fe7a1ad0506d952db4b6de4c719",
     "9beaf23f5a4ff1ddc23cb30affa91514a742ea9d3d4c50edaa2765e8610b850e",
-    "cfb97f180488d515013a295eaaab1efb6ddebbdc3ccf313dbe9b825c361566ac"
+    "cfb97f180488d515013a295eaaab1efb6ddebbdc3ccf313dbe9b825c361566ac",
+    "f614ac7bf359be16853be085aafc0632bf5871c2a46e130fad9edb31b58957c0",
+    "cac5cb3d6e5da30b9dda0f58fd9c8ee9cbeda8701ecec20aec65200a2a8f255c",
+    "ba46ac4748f5c49a7a5c515087c9845c2748d30d0cabd09e05fb5b741da26a83"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Samsung Is Said to Near $15 Billion Deal for Modexus Solutions",
-      "title_ko": "삼성, Modexus 솔루션과 거의 150억 달러 계약 체결",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions",
-      "ts": 1796418793
-    },
     {
       "source": "Barron's",
       "title_en": "OpenAI Finances Under Pressure Ahead Of Planned IPO: Reports",
@@ -15004,6 +14997,13 @@
       "title_ko": "연준 규제 당국, 실리콘밸리은행(SVB) 사태 대응 실패 논란",
       "url": "https://www.wsj.com/opinion/silicon-valley-bank-report-michelle-bowman-bdeed3fb?mod=rss_markets_main",
       "ts": 1796573740
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
+      "title_ko": "미 법무부 \"엔비디아 범죄 혐의 증거 없다\"…칩 수출 규제 조사 확대 속 입장 표명",
+      "url": "https://seekingalpha.com/news/4679790-doj-says-it-doesnt-have-any-evidence-of-nvidia-crimes-as-chip-export-scrutiny-grows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796574790
     }
   ]
 }
