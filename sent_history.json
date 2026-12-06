@@ -1,7 +1,6 @@
 {
-  "updated_at": 1796564029,
+  "updated_at": 1796564178,
   "id_hashes": [
-    "e1432a6f74295393c739d5938f60dcc059dff254ed3478fb47e73053cc9ecc61",
     "2201d240c34b098fc3ed7116f9402e7da4026dba4f6a1295ba8ce44b1c98316a",
     "58035d3cd337448b00b44ab9f40856b6b44fdf070aaff4f60ba6fce51374f047",
     "e33e16e7a9dee6598953935faf573990aa1033ed8deb8026653aa41b8e731f43",
@@ -4000,10 +3999,10 @@
     "c6f1ed3a3af84518d7650a4efb17bb9972e100b1846fc81abef1cda395032ee4",
     "bf833a8e9270a2b3c4a4fcb42b62798d2a7e978c09ab49ca390b384238723f4e",
     "bf6fcc9c6fb99ece2945f1bf830cc7a369232d40fc5f0e47de2d61ee67541a88",
-    "7dcb894f01231b44d0569db24f186fdd9c5eae222ef300d61113d505a4ffcbff"
+    "7dcb894f01231b44d0569db24f186fdd9c5eae222ef300d61113d505a4ffcbff",
+    "4bc73d1846661088ef2c12e6f9fa095f600dda3092fbf793fd12ad808001b1c5"
   ],
   "title_hashes": [
-    "68f5fafa74e39eb73efaa396422df7c9ed775519570e0d5e33d8818f71118b42",
     "7534abea0417ed25e9875cc5b49a0661c5b3a9969b027d8267c0cfbcb9c0e22f",
     "66fddf558fd4fdd958ac0bc266cd2d8656c0df696d0dbf9da08b4204e7be8ce4",
     "f01eb62358cfaebdd9e4cf2dae14cf554bc033fad5b446b917e37c1ae2c89a97",
@@ -8002,16 +8001,10 @@
     "2d1d90bce166d1fea2294ff1454970fcbb2cbb0f561092a1b130557ff21d7dbf",
     "e5bf51c93e89eeec670405ed16dcb27f2505e610b464ee32351e0bbf359520bd",
     "ade0e1b7a7ad462b504f6b5d4de6c24a67d9567b3582eb5438a29ae83e901a46",
-    "f28a4e99f7a40781590f66dcfc08f160580dbab2f07b7d0318d312c379390e41"
+    "f28a4e99f7a40781590f66dcfc08f160580dbab2f07b7d0318d312c379390e41",
+    "c099045c019d7d79ea40656e63e66ba2c8d2869df7118f5cb28aa53e8ed64741"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Form D AI Chip, a series of",
-      "title_ko": "Form D AI 칩 시리즈",
-      "url": "https://www.streetinsider.com/SEC+Filings/Form+D+AI+Chip%2C+a+series+of/27439194.html",
-      "ts": 1796414050
-    },
     {
       "source": "Bloomberg",
       "title_en": "Power On: Meta’s Design Chief on the New Muse Charm",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 의회, 엔비디아 칩 수출 통제 허점 조사 착수",
       "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
       "ts": 1796564028
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Broadcom Tests AI Trade, SailPoint Priced For Biggest Swing - Broadcom (NASDAQ:AVGO)",
+      "title_ko": "브로드컴, AI 거래 시험대 직면...세일포인트는 역대급 변동성 가격 반영",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/63901683/earnings-volatility-watch-broadcom-ai-test-sailpoint-ciena-lululemon",
+      "ts": 1796564122
     }
   ]
 }
