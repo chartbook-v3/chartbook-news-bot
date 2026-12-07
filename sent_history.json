@@ -1,30 +1,6 @@
 {
-  "updated_at": 1796641292,
+  "updated_at": 1796641458,
   "id_hashes": [
-    "9b73fa6aba6f411417f59215180be8b8f38404473b7321ceb613b3014097c6a8",
-    "ba9f7dd245ff1ad71d5d773c5e1ac4f7d7e7227f98af98fb4b337a9d5de8022a",
-    "db67e2f6883fc3242f5c8ccf6450a57ddaf62207102f79cde0c383c2f8ee53f1",
-    "fce20993df571bc409e8bcf83d201b8fe8c3f0b5d480089bfe69c08237667812",
-    "d5a8f3a536aa03f023627f76baa0ae38b723fa2ec2da328fa09ef7635b56990d",
-    "3cd67c6e1a8902395b8b0af93bf178dffda3bd34d1d2742a20719c3fd945d3ea",
-    "8d61fe4bb4cde0e5d1f692f06c984780fc012cf30a0d52b7a2ef26b277bb8979",
-    "dcc323adb387f6782cc1a39c05d84ad4ef11bfde770c60ae7535ceb4d4e5120b",
-    "0c1b6a7807b0b80f6410f4cabb04e262d70ab1ad15d70f2de4479d9777332cea",
-    "f66738c096fe15b2120fb4ba4cb620177dede246a43579132f480f174f543857",
-    "da45a5f33afdce0ed2be362da8c49cc0b01cb3d72cfefc942790e1addccb2c8a",
-    "4725909b5c0c9170b67e3dbca3f67536f396a4b66d681ed3d14f86af3e806961",
-    "c4668799c940f3d4b472aa31afd24e510c55c7fc8ef28a295e9474cf247a2465",
-    "24aaa3c354798d1fe31529cce835d19636e80504a75b4a00799a54c46ff828e8",
-    "ebb6f23963da2b8c4432637e67adeccf842f9eddd63e8b2cda21ee564dbab060",
-    "fed455ada0208d8dfb6a7800187f3de73c1dee5fce4b5b01bd45ac12fe47af8d",
-    "a1a52ae40738df64407d61d41d79d16326e5daf8e1315927f7460783fcd94ccd",
-    "d8b71a2d6144983cafbafff733d1bfda7dec94753360af0c1dc084a2c7ee2868",
-    "a1529c80cdc3ebbe10d3f269a677c66d82147943046b502e96ed730464810785",
-    "d5ac057ca24ad72ad8b08ca3bb0bfd2fad72e5f2f68475a330303fec0f81c960",
-    "652ab427616b5035f46e2c3a5daf373c3c5b63c9dfa37eaa2ffad7386ab736ad",
-    "c7b86fa6e061b3113468e7ed36fe25d8d8ca71822dbb7619fa4d742ebf0e4a2e",
-    "5ef9abc52a2427c416da73199d02a69dd2301215a7e7088d556748ef3571489a",
-    "26cb442764f347afa232e3ec45c935e8a02d44d597373cda063979c5c1f8b1c7",
     "7df507c07516f655953c5f0bd818e391b6d3de67b053099b210b3f4fe100fc6a",
     "ff696feb72d786437c722ba7c634faddd832588ecddc13a7b2b963ad5a7c8e53",
     "10555bfbb53cf86e6027f504176d3907bf3cbe2d234570287eb37e1cfc54eae3",
@@ -4000,28 +3976,33 @@
     "220e4c3f9568002cd991db4eddef17a3426b3a6090605719fc5a43251765e5da",
     "ad7e82b92e58645178de082ba6a5c8cc418d289b38a2b6976c249b842cfe50e3",
     "ccfd98873713a4242019d7abefc7f78a65b79d36dec5dcc845cb050fe3c9db27",
-    "8df7cd28ed567bf928c5ebf74fafbadb5d74e21084332630c25f88e4ca0d8d02"
+    "8df7cd28ed567bf928c5ebf74fafbadb5d74e21084332630c25f88e4ca0d8d02",
+    "83bd850bc4f698cc83f6136cb3da125d7c043a892754e1ffddf9935ed7e0a4c7",
+    "968eb368bd223f9f22d0361c3616b289abba78d741f05239e65de5ede8097fe3",
+    "e59bb52dff091e28da237b288a1dadd57cef9344bf2e368b884de60c7045dfea",
+    "9f7893c97f1faffa907d2f846484fffa72eeddfb293b39455900e535a50d356b",
+    "966d9039ad550f25511c1fcd80d22ec5b2bd5be7a30ff7ad296d0340144b47d5",
+    "a82d3449a4be816e06db91eb6a3803a213aebb5a45b0527f5015859705fcf220",
+    "b5f00db48d841b665a737668c9427c75745311f5b88f254df4d209aa0fca5833",
+    "df9bc66809565a34f4c7ec397f95c6b6cfc3207081bb2f24529bc25e88c93d5b",
+    "d93b4395f8494f3ba06336947180ac9af314a4b93833b8c91f9113d264fd64f7",
+    "e666d8b5af6a36ba4bcc1c0d37a2185ec67cc7be7942e234e8ba1f64f0f82639",
+    "d71b91feafa96d6c2affb328863d072ab0637fdc917d493fceee7281f54d20c7",
+    "be49aa386aed6e1bbc6aa59ec5fe5e155df30c270050be84324fa50e726b4abc",
+    "5751eccdd333b21fdcb849ff74301018e347866a254ae19533d7ea0e036cb164",
+    "2e08c78a282c6b368be96448befd84135ffa7f26b10ba45231dd3d132c0aae08",
+    "5437fdb4aa47fca24b7d54b1706f84e2ec2e6ec396d74013fbcf3939e93283f9",
+    "499120677d40879d8bd16f2823566fc0d4db39ca250b5705d3e6dcca3a3dff66",
+    "24baf8a49373281cc31d650a6cbb4b1edd3e65b5083090f76acdad2506e69830",
+    "f4481c427b63208c77fd4cda699aec840372d0303ecd5bc63ffba9dab7f6e0db",
+    "b06106b2262d287ceb9de18280f50108a86201849559ebd524157e705b05c1cd",
+    "6a46720186c1c74c0c6ffa74ffceacf78cf4d6c087ce08e1afe9065004e001df",
+    "a861187a90977394ba3a85958e764eaa97cf3c9223489af433a1b13b5cb04192",
+    "64dda1a224d860517ad440ece323a0f66dfe4f54e920562aac07ccc24e3bd2d7",
+    "c14d8097ee81c32605a6e8069851300ad66799b3896bbfbe6f1a2e42e02c243d",
+    "8ab29b06d91804e024be298d2dcae8593a83553f2e191c1d1481c819b4d20de2"
   ],
   "title_hashes": [
-    "9b7f1114df2f3017058463506abca44da5517307a1a434ff6bd8d1da1c9da42a",
-    "1d18a660efad34a027218dba65677529f1843f0fb9b8600e3dd1aea1640b2eb1",
-    "2c1eff411a7837aed5287f1e07b3f29a973462187b6f40886843ecb40941293a",
-    "f227b3b608670c86904fb91827c855723bf0a27386677e1bff13500a5d258ff5",
-    "d44d1c0e1d2623308f9dcb43f63729b9f43486cc5ebee93624a643a8b6388619",
-    "8453be4e066f8dfc6a08d08676b140a0114d60a15896d342744b3370dbe8d577",
-    "b6d96144097bedc402101c69d7066299ce35a55ee6234f2acd304b49efd035c4",
-    "92e93d85365af48449224da9b22ddbd67157cdc6bdca2bb46aba86c6d479d28b",
-    "0b4c866ff669dc6092ba90144505af6bad3d8b4e1598f3c498bb1709c53f7106",
-    "fdaaac83fc7f3d8cea269a881ea3ec337148e58103b32408dbe96d2855a1e26b",
-    "789a1153794346ff57295be784e4d3c7102d8427070e7ae7cb67ba955334cb65",
-    "4ee40961d16852c6f027902b29c2bc84e82ea1009a12a8354a053dd1fafbc0da",
-    "826f07d755e47b29c5ed41511233f779e81225080994fbf0589c8fdf90d0e91c",
-    "4734b8305660487a8c73647e2a3f42f8160eb90772b3969cacff8cc74fc9ed27",
-    "2cf61ab9d8932f7964b11bdc901f7739fc1adb3e9fecac3cee0518f89ff79b77",
-    "7a155d9398febcad148ce46fe6ffcdc3f867dd9535bf392c9478fe379e4f8c69",
-    "f6d923ac1ec6d958fdcd86f7ab153cf781835f02935dceeb0861c94c2bb05c5e",
-    "4b02157b8444197cf1575165786f843afb526e885177e5cb5d484dce6a76a8d6",
-    "7d57f56bd6de6f7c1c0f026ca24c5ae50f54d592ef949ce59fe30204837eca24",
     "353176a8e9c2f3a872614d2cf2bc46afbd8f7ef82948ee9e27ff28c5fac5075a",
     "9623aa66e8c380dcba78682e910b39aa4ec6fc1675427eb2fad32efc51472c78",
     "ae67f671e3e27c99e0cca59badc6e313011825acf124fac006c1d8c2954cc71c",
@@ -8002,51 +7983,28 @@
     "c8e3b4e740d369b7acb1770ea14f13837279a09de7608d7df1ab73626726917a",
     "e275f9f5fe6a883d200083072b1f0b4fb99f6ffdd9c005e532aa64a928e0051f",
     "9e4ffb6e39c01ee6db970152d3e4672cbe9379edcb05f5fd2842892a5defba23",
-    "41b70a317ca63dad49ecafa43e33649082e9a0b94ab03a397471481a8381a352"
+    "41b70a317ca63dad49ecafa43e33649082e9a0b94ab03a397471481a8381a352",
+    "697300c4906af2328fefc5850fcd3d1c912e4ba6aee41f70f9c0d9b77d1168e2",
+    "e79e0e78cd4e1fabe043c276b9a9d57056284053a8c393bfe7cbda2591e78e29",
+    "de227b66e0701fd256e20375caa755b0d01e907c2e273c93e12346d7ec4b1056",
+    "67ad0269ea3565a0adc7376f67993ec3e83ea7aeb738c5491c72cb7f6a55b904",
+    "fb0ba935d2f37200ea5cd1c4e4e5461cd91acb7be125e60dbd931f1418afd690",
+    "0bc25fc21d68ccc4f4072c4929cb1dd86d1b68c732e4a522fd4fec97dac238de",
+    "758c54a6fc9c29a5dd070db46493ac1034a0602fcb8c3b08632e2832727452bb",
+    "3f7120a7c534300f4b1aa168834f73a8b305bfc22f7d44c2d9f54fbd414085b2",
+    "be4c5c5cf4cbd49ffaf8d17daabe73f8808d6f7c32155e706a664d83b3cbed43",
+    "6746e53bde9105453dd83bb2d9dddbb92d4e353634ff8303da2775de7fcd3649",
+    "09d6e4d515ec9e53c97d922d378ddc9ceb68059feaa9b64b262f16639041b89f",
+    "346190cf06945f87402f5db2265e82b18d9592626d66d2c94d0849a59af140cf",
+    "260aab0eb0f5ebb58deaaf36916f452bcb17d9dcb25e51a1cbdad3d445be7da6",
+    "01a6db0dad02f5753e98f211957f83939d62f7e40c14da43dd820442d92e27ed",
+    "bdfb7b42531db731fbb37dc6650c848f273da53a69a8d6932fb6d28b16f9c8d3",
+    "001652ce8a178adac77766126e0896b7f799424b372d9b23f32d4af64c758a01",
+    "0312b9fd1d650ab21a995fc6216f49125ffd2d584c332440231a698125214df2",
+    "8fe2661d84c8b2d6792688e4e89083e86c59efb6ce076c62580974678c1cff7b",
+    "29bd4d0f70a2f8381c1d3599c6b3470a4e83b87db619b881a7da992fb287203a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "SpaceX Wants to Rent AI Computing for Grok While Leasing Data Centers to Anthropic and Alphabet",
-      "title_ko": "스페이스X, 그록(Grok)용 AI 컴퓨팅 자원 확보 추진…앤스로픽·알파벳엔 데이터센터 임대",
-      "url": "https://www.barrons.com/articles/spacex-ai-data-centers-anthropic-1d743370",
-      "ts": 1796577705
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "DECEMBER HAS BEEN DOWN IN EVERY FINISHED BITCOIN BEAR YEAR. THE LAST THREE BEAR-YEAR DECEMBERS ALL CLOSED LOWER, AND THIS DECEMBER IS DOWN 22% SO FAR.",
-      "title_ko": "비트코인, 약세장 12월마다 하락세…올해 12월도 현재 22% 급락 중",
-      "url": "https://t.me/marketfeed/1091495",
-      "ts": 1796578378
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week",
-      "title_ko": "S&P 500 및 나스닥 100 전망: 이번 주 주목해야 할 주요 증시 뉴스",
-      "url": "https://www.benzinga.com/markets/equities/26/12/63901994/sp-500-nasdaq-100-outlooks-top-stock-market-news-to-watch-this-week",
-      "ts": 1796578738
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "트럼프 \"美금리 너무 높아…소폭 아닌 대폭 인하 필요\"",
-      "title_ko": "트럼프 \"美금리 너무 높아…소폭 아닌 대폭 인하 필요\"",
-      "url": "https://www.news1.kr/world/usa-canada/6377723",
-      "ts": 1796579186
-    },
-    {
-      "source": "로봇신문",
-      "title_en": "[Books] 로봇 시리즈 세트 전 5권",
-      "title_ko": "[Books] 로봇 시리즈 세트 전 5권",
-      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49973",
-      "ts": 1796579484
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "세계 중앙은행, 10월 금 40t 순매수…중국·폴란드 매입 주도",
-      "title_ko": "세계 중앙은행, 10월 금 40t 순매수…중국·폴란드 매입 주도",
-      "url": "https://www.g-enews.com/article/Economy/2026/12/2026120617561460769a1f309431_1",
-      "ts": 1796580238
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "달러, 연초 저점서 약 10% 반등…미국 금리·AI 투자가 강세 견인",
@@ -15004,6 +14962,48 @@
       "title_ko": "Magellan Copper and Gold, Royal Copper, 네바다주 Blue Queen 구리-금 프로젝트 인수 발표",
       "url": "https://www.streetinsider.com/ACCESS+Newswire/Magellan+Copper+and+Gold+Corp.+and+Royal+Copper+Announce+the+Acquisition+of+the+Blue+Queen+Copper-Gold+Project+in+Nevada/27441620.html",
       "ts": 1796641291
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Organigram Global Receives Clearance from German Regulatory Authority for Organigram’s Acquisition of Aurora; Boards Unanimously Recommend Shareholders Vote FOR the Transaction",
+      "title_ko": "오가니그램, 독일 당국으로부터 오로라 인수 승인 획득…이사회, 주주들에 찬성 투표 권고",
+      "url": "https://www.streetinsider.com/Business+Wire/Organigram+Global+Receives+Clearance+from+German+Regulatory+Authority+for+Organigram%E2%80%99s+Acquisition+of+Aurora%3B+Boards+Unanimously+Recommend+Shareholders+Vote+FOR+the+Transaction/27441640.html",
+      "ts": 1796641313
+    },
+    {
+      "source": "Barron's",
+      "title_en": "OpenAI and Other IPOs to Watch in 2027",
+      "title_ko": "2027년 주목해야 할 OpenAI 등 주요 IPO 기업 리스트",
+      "url": "https://www.barrons.com/articles/ipo-stocks-openai-bb5b79ee",
+      "ts": 1796641386
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Elon Musk Tells Tesla Shareholders Superintelligence Will 'Solve Essentially Every Human Disease' in Any",
+      "title_ko": "일론 머스크 테슬라 주주총회서 \"초지능이 사실상 인류의 모든 질병 해결할 것\" 발언",
+      "url": "https://www.benzinga.com/markets/biotech/26/12/63905485/elon-musk-tells-tesla-shareholders-superintelligence-will-solve-essentially-every-human-disease-in-any-benign-scenario",
+      "ts": 1796641395
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ALPHABET'S WING EXPANDS DRONE-DELIVERY TIE-UP WITH DOORDASH, WSJ REPORTS",
+      "title_ko": "알파벳 윙, 도어대시와 드론 배송 협력 확대 (WSJ)",
+      "url": "https://t.me/marketfeed/1091787",
+      "ts": 1796641397
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FRANCE-GERMANY 10-YEAR YIELD SPREAD NARROWS 6 BPS TO 125 BPS",
+      "title_ko": "프랑스-독일 10년물 국채 금리 격차 6bp 축소된 125bp 기록",
+      "url": "https://t.me/marketfeed/1091788",
+      "ts": 1796641447
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Iran assigns ‘risk’ rankings to 'non-compliant' ships - IRNA",
+      "title_ko": "이란, '규정 미준수' 선박에 '위험' 등급 지정 - IRNA",
+      "url": "https://www.financialjuice.com/News/9882815/Iran-assigns-risk-rankings-to-non-compliant-ships---IRNA.aspx?xy=rss",
+      "ts": 1796641454
     }
   ]
 }
