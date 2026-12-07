@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796647945,
+  "updated_at": 1796648104,
   "id_hashes": [
-    "d8d39c3b41e1329ad4ddc0d3e1b60da37b74fa83130197a676dbcbf77cc29f93",
-    "2ae5dd37465c18e0611ce274b79eabef418c350d877449ce3010ca5d2f171730",
-    "9dc8706f351ee2656d1efb670491a2b7819f6ec82cad18887d48734b78f20dc4",
-    "1827f3229e361a6942dedffa2a85c136443fdfaf275c853c2fd5d2c3fbc3918b",
     "c1dbeb88f770c01b9e162e416b02a24e1819f6263b39dd8fe89d64e05d6175b1",
     "01bcc8e7633bd80e0cb3a4efdd17743e96822222d065d05c92a69da26ebde692",
     "a0823fda0122c9d30d85c8988f21863672cc9ff520a501b9b188ed58cc265222",
@@ -4000,14 +3996,13 @@
     "6332a5929717853abf5de30defb3e2ed18a31099657dfb9077125c07bd557c92",
     "a78278af4efb97b8c81654dfec409ba97998f316ae3d46b17814ce22779d0bdc",
     "990ba16f6f78b59df3b32581479a80d62be8956fef85bb6c32f807e26f0c8e52",
-    "ce26d3173ad025869642c24c674bea965e7dad533009cdd8c86bd0bd12c6eeb4"
+    "ce26d3173ad025869642c24c674bea965e7dad533009cdd8c86bd0bd12c6eeb4",
+    "efd54cbb9e84a472600b27dacc2cc3bac2abb3d870ff2a327eaac5d8562db7a2",
+    "677ce208dddf45007d629a89a1361be7732bc7724d98b15317ba351b710cf0d2",
+    "8811daa4d2e6e584ef9fa58831067c75390332795fa16f89f40f7ab484ae6e5a",
+    "f55a8fe2dc53f1b7266c4bc2a29067f3f272e88fc54753afe4ed50fc23c2c737"
   ],
   "title_hashes": [
-    "752833614deff754cfdbfed8e05b0657eda8d2b97fa4ae523948378631b05cb6",
-    "a2309658fe743a0e3db8aaa22a3f580ece6c6dffc82eaae380397da1df863121",
-    "f4131c73629ee3adf0d922a7176b8a68e6fa40a4967eb38113e7529428197b37",
-    "8c14f87cbf5ee37c561e8be5be110eaa2d9ba481a4e8bd000a6c7ba53395f49f",
-    "5f6b1835849db0d54c28a602394880fee3fd14163b150068a83d939a2eef1cf8",
     "0bccd4c2600f46c753e84e72acbbab2eb8d7c84e98b00ef365f6f33d7e5fa12b",
     "86f8c52ee38cf466765fa9194d8cb75d80a746f3c15e3260b3c11d766e3a2ea9",
     "8aa449acf4a18ff1cd2056f1bc21516f4c84b14b01e5ca47034152fdb83843f7",
@@ -8002,16 +7997,14 @@
     "3a69ac7b8730ca16e0047798d5932e264572aa23196c1ee733dcd835e0f74a20",
     "1c1dac18309db291c7359961fe36d4d6362f770dd5220d097aae07fd0b29c7a7",
     "ad23969d61cadfe4a3fdc546e0dd2174825e65662bed0a418dd004d3ddba9576",
-    "6a2286e69a10f8f1d65d1e3d31cb9d0d4ace63103f7ffcaf40fe8a62b9db471e"
+    "6a2286e69a10f8f1d65d1e3d31cb9d0d4ace63103f7ffcaf40fe8a62b9db471e",
+    "ba2626d2dbeafc0fa7dcbd376b6c61d1736ae8420c962ea4f2fdceb746481bbb",
+    "4ec1a4d263cf1b64840f0e25453c75441333d03f222f004a6df8ccc5ddf39c19",
+    "34b1e7bdb04d0f742e835307a8d6f331e81cf5f4d89e00898d27e7e8ceefce12",
+    "25aebbb60ce59c689538c0e189585e0bf01746f3ce7a0229c9adc044a0db6d99",
+    "3cd565fb80752dccd95cf58bb66dc28661db468a4630e0733e385df956ddfa53"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "\"티엘비, 4분기 매출 처음으로 1000억 돌파할 것…목표가↑\"-대신",
-      "title_ko": "\"티엘비, 4분기 매출 처음으로 1000억 돌파할 것…목표가↑\"-대신",
-      "url": "https://www.hankyung.com/article/2026120728096",
-      "ts": 1796595450
-    },
     {
       "source": "뉴스1",
       "title_en": "[단독] \"이틀째 야쿠르트가 그대로\"…31세 프레시 매니저가 홀몸노인 구했다",
@@ -15004,6 +14997,13 @@
       "title_ko": "Meta Muse가 EU에 도착합니다",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051155/meta-muse-arrives-in-the-eu",
       "ts": 1796647944
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Intel lists Hyper-Threading bug as 'No Fix' for 12th, 13th, and 14th Gen Core CPUs — an abnormal thread delay can cause unexpected behavior, but a BIOS update may mitigate it",
+      "title_ko": "Intel은 12세대, 13세대 및 14세대 코어 CPU에 대한 하이퍼 스레딩 버그를 '수정 없음'으로 표시합니다. 비정상적인 스레드 지연으로 인해 예기치 않은 동작이 발생할 수 있지만 BIOS 업데이트로 이를 완화할 수 있어",
+      "url": "https://www.tomshardware.com/pc-components/cpus/intel-lists-hyper-threading-bug-as-no-fix-for-12th-13th-and-14th-gen-core-cpus-an-abnormal-thread-delay-can-cause-unexpected-behavior-but-a-bios-update-may-mitigate-it",
+      "ts": 1796648103
     }
   ]
 }
