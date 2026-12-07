@@ -1,30 +1,6 @@
 {
-  "updated_at": 1796644924,
+  "updated_at": 1796645082,
   "id_hashes": [
-    "1ef89694dad7ae38c8df62c2211076c1fcee706cdb487ac2e0f1aee32fe92e98",
-    "7bd1388f23936d08df732dcb16e8e44f565066dc0c55d45b74bf8add70952ca9",
-    "d942a2f1c15dc8a9d87bdcc6c614b3d898578bcb3673856db2dec6b1e931276c",
-    "55e775c717a83698647ddb94fb2947650ca72f8bff605aca0ea009c6c9a6c41b",
-    "fefee0236d5f3e9721e2cecfd262b2d9d95e7b5d4f4b874e42373201aa72a3e9",
-    "12dffc1490af4a0212e9e3da950428a61acf2af86fdeee9e872ca6d0c0af3289",
-    "1952a0fe0f6f9e13a7c174ca444d38ba458d83e79a71af9047ae09b3b29a6bba",
-    "ac267f5ceb2b34fd07a94c058d73eee42b9bc7a142d7116836deda93e685c933",
-    "20ab47a68b9938b813ade52563e9768e27579364ef348c3cca3ca3170f0c86ae",
-    "845519dc5968f3a0ffae386f60668c7f692d971fe2ba53e6e721278b84143e98",
-    "dbee5e73a393c444b115a1fc028e8161b9005826795de089f3148c07c3515d38",
-    "8a898c50ec602ca86ba7fd18eafeaa7419eeea23f6d98245107161619e5628cd",
-    "b2a505ec57885c9a4f747cae1749bd1947d0956013bb0df3616b94b996ac0a41",
-    "c4bd961fe73a6e15ffb545c8a13853efa577a615dbf1accda459e42ad11a9bce",
-    "8f1e8b7de462309481984127a07710ca9e00443e9fb70497973655106f5858fd",
-    "a9cbd394478caf2e69e5e96f869827028a753d8bf6cb7d483dd1f9d2a0d08cc4",
-    "631bb6e9b71ceccf0ea96c829edaed81f0e3ee769a01f07bd310f43faaeb2fa7",
-    "977aa6beaf5fc11a65dc435c9097b0b971e18ffc2c921462fca7b60e1b244dda",
-    "bf9de7ef110310b7605d38236a3c4df46f3764eb9a07a1744cc14c9b274d98aa",
-    "855c5ee75e4aea555492aba69fe9dec767b36486d6b482d050b8a3288af2a8b5",
-    "5eeb55ffcf65b34fc84f0420e554b841573b078c1397d5b014947ebfda16982a",
-    "9764c805ad4c7b1cb25aa6b7eda5de503e96a37b485f4fdadeb3c3261484ef8c",
-    "a652caab40df69b940eb0e7cd49d08905912e6871a372b6015ae0d9e95a270ad",
-    "7715c1131bc943dba3dd30f8e5e596701ac6ab7c81426db066e4e883b77f3fe7",
     "99f9ab77152a65a38e19b0da4397a339f892e7df3f3d5951783f920768b45d17",
     "6864439b994be4dfaa056fa07b28124c873b04d5b971fd70c96d10b5eb7ef0d4",
     "8b503a081550c3a07afd09b04d92272f9b87cf739542d0b5d3c44009780e1196",
@@ -4000,29 +3976,33 @@
     "4f5cd7960779dc2ca6aa4c8823ea4483dbfd096ec387bdd80857aacfcf757b2f",
     "efccb63fcd4dcffe3b3f1b93e6357330c8a14f2f9e452a476182e179cedf4180",
     "74e8f9d7cd0b069122b9578a11a72cc95f7e9695d5243836f52039f2892bb634",
-    "be82c96f6f3596d87789b85ee08b2d968303876287af7a4741031369c5861c47"
+    "be82c96f6f3596d87789b85ee08b2d968303876287af7a4741031369c5861c47",
+    "0c00afdf2f41bb286d65049122b264c9371a26fddfb9766e245bb5893ebbfb30",
+    "6fd0f64cb36541ba6b305935860240beca4da9a4331f5e2fe2c8de8acf8d001b",
+    "11048da944906321e52b2af3fff7fc6062f793ac6ace0503ee1281580924fa23",
+    "2144fe78a25adc34b987f814a2afce77a507d1bc340a3ef74e2bca7f063ce0b8",
+    "ea52cdb91c62d6997cc61d8601f29b41a8500d4f8dbd3610134838dacbd67e49",
+    "991353f8f8431fcbf099c588b5b7a423c46d7e3f7a25e2b053c061aaf060c102",
+    "af30af94043fed0716f87aa4bcef6cd7d1c55ce0f6d724b7643cd4e62043d881",
+    "7078ebd969295af42478d52a38d6f436b35ed1fa48ea6bd21a385eae43758c20",
+    "85125ca12b8b2e5e0e4e0889776e239c88dac304c9ae1e529ee945a1b7f73555",
+    "2b0f80ee2302c23c835c8ee7903e83270ffeabadd7293d851890c3d2dc5330b3",
+    "0cf37f9d4d408421632687a339b40247c0e4c06a43943e0b2a82599bc1db9b9c",
+    "95159f0de26918c8ca9b22d6bd1535c5fbed4140d36ccf6253191623d836952b",
+    "4331e57472120afe86dd8dcfb1648cb5995caf6b913dc5ec58638845f0719f84",
+    "366c4f6d80eac94818841186578602cdadca53071aea97228782a120641db3a8",
+    "4e58086adbafbb1a7fbad82c312f71589d5421899bfa1a2ce6317bbf51569a38",
+    "fd41dc4624fd6a1a90541207218465739cfb9ca8930ffa80a5c890d6c68bee90",
+    "9b2f958c070e2603cca61bd2991665663bdd0ef75a677fbc3a0ec08f8fd2cacb",
+    "d1d69b50de04527d9dda551c666b1833c53bbb12e2fbe9b8006e64878eca9ae6",
+    "61bf5989972cba6a6a5a74ce5681675daa740640436e989ec1fb5b4e4e23016a",
+    "a0ab2311c94de692a098d8dbf2353dc6084b617adb50311eea5b69fedf2b0911",
+    "e6542eb926caa2f28e2ed2d604dcf6636d8daa3b55fb3c28424f68b4c9569078",
+    "02d3497d1f17489c8d8bc727307649e20f330fc7768843b142c7217eb618f630",
+    "157a331b6c299546cc5ec7927322087b959a0d7b59ea339ed1df599c9ad6a041",
+    "72b3bec1f7184ba28dcf155c8a7c3d896a917070a7f2f9123745b69af46bf369"
   ],
   "title_hashes": [
-    "cd4e987c81320d12ca16beb51ab73290593de0fe850e10e2bb718803992a16e8",
-    "71b10695d035f41c3a16cdd0ac9aef0be9f58ab2efc94a7dad8570cffd95b8f8",
-    "8a9517d3bfe90f5db465e9527074c406ab6b477dbc0ab31dca84bea2c6956968",
-    "e66609e758392b53b70c2b610a6a15ebcb16f5e323c5b5c7c298d442f76e346b",
-    "fbc0d832a316123d0ae415d52af28e2380d07a73a4aaafa3c27fb3b5e4d7b964",
-    "8a7c38d9df8de2c711fc98eaa36c05d25393d7c12026ddc93b69811790e8792d",
-    "da13fbed5457675d2b60f68a0d6d542e4c472d2498e58b28e17e16cd811d6664",
-    "0980d57c4b2337a0e29d83dba307f78dfe216e0bf41c496d5c4570f801b38305",
-    "ec69dd8bf693bb899b37652019999a3d5a37c4f677abcd3a6cfed681d099b2ad",
-    "a8293894c85dc2edf084954afcca688133339ac732a31736dd92f62561fe1325",
-    "544271f5a966eb156f5b6c17c66a00dc62d55131458220ce589cffe07a85c37d",
-    "c7d8c763d16650437af8408d73ab8841324cbd07f851e7b3e2650131f5a96934",
-    "560c5ab7708635d02e777f4f0ff2cb37fd4c2c865a1bfac71d11d1368eae437e",
-    "ea2df351d68f7e8cdc584c132d9d17dcfe1e2b55adc9b8d454b09fae96c8c002",
-    "259e0259b1046a83a5a43453c4c9021d4555cc60a63815832247d890baf345ed",
-    "5d58c7b46587827ddc234d774ff9ba2660396e767fd20f931ebfc51225a17bef",
-    "63f29083d6e315a836c93a4c4f2979a9fb0c1d8b4a749a21c9f9721cd49829ed",
-    "4e3804facd73ae33816d79ac2a5377c2b8ff2518a77ca55386d11192d1970a3e",
-    "4d7a919c272efd4a6c0c9cd997eaba1d42034421178ed48dff4a8877b9413566",
-    "144d7455e51d08e63e341b52e036c1c3b13f2e1daec6a79033c0d3c867e44601",
     "ba603a8c56718fea9ab4ae29ea0ead8f22e4a597c6ddb2e802d48fcd68c3f3a8",
     "91828d5c880a314596b99b401474ba54ad7c6955b93837ed69e9741652d1aa5c",
     "20611653455fa0459fc0807fa6deee64d67bbc194adc6541b5e0ce9c64b61c73",
@@ -8002,58 +7982,29 @@
     "e1d8020d45393dd12b0b35c82d8d76a8b5bc8ac1bd3958ee0eec9e4bfd000baa",
     "7c76fee5dfa782d5640be86016dabdf8adf5ed95914743007046f05d5e95ebd8",
     "a6581fcb01a2c576b77f99b09f660ebb05d6ebb8292b80931f858b57861cb3a5",
-    "d97abf2d71637112fb21679c76774975f383a5f02df6131824bb927d8ab594fe"
+    "d97abf2d71637112fb21679c76774975f383a5f02df6131824bb927d8ab594fe",
+    "7db87d0ed3f3ad570ec0d5a159ec01faba2df50962851aa3bfa312b87a39018a",
+    "1b35d0c88bd2f0e64a4b6bd6984c5a2621db4acd3606cd62aa52cb8e5bb8e699",
+    "3dd0af18c41bad0993c89119521e6eca0baa9b4cbd5af17de3e0c2866dfbe097",
+    "5e370e34b95af696296e758019688e594b72316135ef88cda5dddd791567e9d3",
+    "90d0344656d01837c27097a88bab607e0f5c7d92c81b4109ff8d2d745d44aeca",
+    "f0a882537ab401df863c4a5d525e5ae3f0ec1f6ea49ebf3722089edd97726bf2",
+    "9a71251e2b968413778f9f8bf9f1408e0ab863f02577aaf770dc1acc0641a884",
+    "b2a43efe5095737444173adfd513aea44dfe6fcd7675aa005cbd45d3ecf8ad23",
+    "f7e61a781df9f31d857296db7edb63442d0be1526da88556b7b2c34c5794198d",
+    "d44f7785fcc8b871cf9b7c6118eaadd5d7d80c7b27c21c66048b6d913b2ca73f",
+    "3491e30058fd86eb1dc525d5863d7f846f572978427e7de087f81b1b319c5710",
+    "857799266705edf6b7e87cf681a14efc56602d1f216730890163064f9bba6f36",
+    "5915bcbdecd004b9d91a934280fe67850f961965b02dea37aeb6f1a7cc6843a1",
+    "f68f78837dabd8c9a018011088b141b37d6a15e556bd0090411d2f738e34257a",
+    "088bbeb4a72fdd55ebea4d2a8a8fbb80e57a0aea9792389bf7251b39d6973799",
+    "cf3e6570dd70a7897426b01cc064f3a22681245e3018742c3c613c4300e283c6",
+    "decbb7e4e7eb9117da0b79d45a5aed7788545d4890949143624e86b683a49965",
+    "279bba801983aa04b7ac3fd62d020e81f05368252e28e036b07285e78d09783e",
+    "58874ffe04a2879b3ba6436be30a6ef65e97f67f87acfaca26de42ee63a74218",
+    "5eeb67e3834ac8920deaa1a54296c83307c7555ef16e5033315d8af6e41b2113"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US MILITARY DISABLES COMMERCIAL TANKER IN THE GULF OF OMAN ON DEC 6, CENTCOM SAYS, WITH US AIRCRAFT STRIKING THE ANGOLA-FLAGGED M/T FOGAS WITH PRECISION MUNITIONS AFTER WARNING ITS CIVILIAN CREW.",
-      "title_ko": "미 중부사령부 \"12월 6일 오만만에서 앙골라 국적 유조선 '포가스'호 정밀 타격 및 무력화\"",
-      "url": "https://t.me/marketfeed/1091531",
-      "ts": 1796588293
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 NSA CONSIDERS REQUIRING US GOVERNMENT SECURITY CLEARANCE FOR AI RESEARCHERS WORKING TO BREAK ENCRYPTION.",
-      "title_ko": "미 국가안보국(NSA), 암호 해독 AI 연구원에 미 정부 보안 인가 의무화 검토",
-      "url": "https://t.me/marketfeed/1091533",
-      "ts": 1796588594
-    },
-    {
-      "source": "전자신문",
-      "title_en": "차세대 칩렛 표준 'UCIe 4.0' 나왔다…AI 반도체 메모리 병목 해소에 방점",
-      "title_ko": "차세대 칩렛 표준 'UCIe 4.0' 나왔다…AI 반도체 메모리 병목 해소에 방점",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWo0YzRoU0NRUzVEUlJWSmZCN0dEL01IS0lVQlA1b0w4UCt1WkIvQTNkSndFcHJMZ3VENDF6UXFMdVFxeGVBeWlmQmgzMCt6OE12QmRhTTJmL0lBZlpVYUZiUDZ5ZHFhYzdMN0tjVUw3azBtd0pnbFp4REJ3SFo5bmpiQmg0dldsZ1B4SnlFYWZienBITXM5RUpxa2pnUkpZUTkyWEZpVlBWbVhVcW12Z2JxY3RJdlBSYWM2NE9qWjJnUnIyWC9nbjJTSitZMFg0Q1RQT2pYbHorZFVyb1NMbHIxd01Ec2pDbXVPUytiTmxFRzhNWWhnenZKZ1lLRTJ4cm1FbVBrUU8xUzJ5bWNleUJ2ZGhqRThTTUdVdncvYVNQS0ZVY0RPN1cwa3daVVFqRmFJWUowVm9ta3VybnN4T2Y3cEt4STQyUT09",
-      "ts": 1796589076
-    },
-    {
-      "source": "매일경제",
-      "title_en": "손정의는 왜 엔비디아를 팔고 오픈AI에 650억달러를 걸었나",
-      "title_ko": "손정의는 왜 엔비디아를 팔고 오픈AI에 650억달러를 걸었나",
-      "url": "https://www.mk.co.kr/news/it/12227111",
-      "ts": 1796589078
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Gold Price Outlook: GLD Inflows Rise Ahead of CPI as Trump Urges Rate Cuts",
-      "title_ko": "금 가격 전망: 트럼프 금리 인하 압박 속 CPI 앞두고 GLD 유입 증가",
-      "url": "https://www.benzinga.com/markets/commodities/26/12/63902218/gold-price-outlook-gld-inflows-rise-ahead-of-cpi-as-trump-urges-rate-cuts",
-      "ts": 1796589352
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "NSA Mulls Curbs on AI-Powered Cryptography Work, Reuters Says",
-      "title_ko": "로이터 \"미 국가안보국(NSA), AI 기반 암호화 기술 규제 검토\"",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says",
-      "ts": 1796589587
-    },
-    {
-      "source": "CNBC",
-      "title_en": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-      "title_ko": "젠슨 황 엔비디아 CEO 의회 증언, 엔비디아 불확실성 심화…투자 전략 공개",
-      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-      "ts": 1796589590
-    },
     {
       "source": "뉴스1",
       "title_en": "미군, 오만만서 대이란 해상봉쇄 위반 유조선 공격…\"선원 부상 없어\"",
@@ -15004,6 +14955,55 @@
       "title_ko": "국제 결제를 위한 AI 부문-은행에서 무질서한 시장 매도 징후가 보이지 않습니다",
       "url": "https://t.me/marketfeed/1091811",
       "ts": 1796644923
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "덕산넵코어스, 지상군방위산업전서 항법·항재밍 14개 품목 전시",
+      "title_ko": "덕산넵코어스, 지상군방위산업전서 항법·항재밍 14개 품목 전시",
+      "url": "https://zdnet.co.kr/view/?no=20261207210044",
+      "ts": 1796644951
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Nvidia, Sandisk, Palo Alto, Modexus, and More Stocks That Explain Today’s Market",
+      "title_ko": "Nvidia, Sandisk, Palo Alto, Modexus 및 오늘날 시장을 설명하는 기타 주식",
+      "url": "https://www.barrons.com/articles/stock-movers-f82f4495",
+      "ts": 1796645012
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Jensen Huang and trade and Congress",
+      "title_ko": "Jensen Huang과 무역 및 의회",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/jensen-huang-and-trade-and-congress",
+      "ts": 1796645015
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BIS CALLS AI MARKET SELLOFF A HEALTHY DEVELOPMENT",
+      "title_ko": "BIS, AI 시장 매각으로 건강한 발전 촉구",
+      "url": "https://t.me/marketfeed/1091812",
+      "ts": 1796645018
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "SuperQ Quantum Highlights ChatQLM 3.0, Unifying Its Decision Vector Machine and QLM Router Across Multi LLM, Classical Optimization, and Quantum Compute Resources",
+      "title_ko": "SuperQ Quantum은 ChatQLM 3.0을 강조하여 다중 LLM, 클래식 최적화 및 양자 컴퓨팅 리소스 전반에 걸쳐 의사결정 벡터 머신과 QLM 라우터를 통합합니다",
+      "url": "https://www.streetinsider.com/Newsfile/SuperQ+Quantum+Highlights+ChatQLM+3.0%2C+Unifying+Its+Decision+Vector+Machine+and+QLM+Router+Across+Multi+LLM%2C+Classical+Optimization%2C+and+Quantum+Compute+Resources/27442125.html",
+      "ts": 1796645028
+    },
+    {
+      "source": "머니투데이",
+      "title_en": "[속보]테슬라 \"스페이스X와 합병 논의 중단…기업가치 합의 안 돼\"",
+      "title_ko": "[속보]테슬라 \"스페이스X와 합병 논의 중단…기업가치 합의 안 돼\"",
+      "url": "https://www.mt.co.kr/world/2026/12/07/2026120720552166867",
+      "ts": 1796645075
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia Feels Heat to Take Chip Compliance Seriously",
+      "title_ko": "Nvidia는 칩 규정 준수를 진지하게 받아들이고 싶어합니다",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously",
+      "ts": 1796645081
     }
   ]
 }
