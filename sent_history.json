@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796661311,
+  "updated_at": 1796661462,
   "id_hashes": [
-    "fc99a9eac9ab696b005b52a23cc0fd2221215d337f8a891df801ef93c8b1c72f",
-    "a32b17706d2db656089f72985016b390a83ed673795486d34f7ffce3d547708c",
-    "93d7a43b02ecefc098660934d8b8b872962360385618fceb67a8417b6047f5d7",
-    "ed3d02367b4ae62142d4ab462023830cc26f472796c86a652bec33879de90586",
-    "4c3b9f458ec8ce9abd0e6649fad09fd8981d04d42e6f7401bfc3dd8f74102dd0",
-    "f62375d395d2647c0ef2db4bdc7c57b593b087fe1746d07c2305a283704a10a3",
-    "bd129d9b3888f8c3506798005c3432a450e72763384f85e9b1a64ea70e93340e",
     "f7ae16287c72e1ab209c3773613bfcb1a3d99cd1a6f5a18d5e8b428a92b19db2",
     "ed770bc9fb021251137972b84180c6767ec6d613e3417310608e9507653c1f8e",
     "4ae971803a260416585012bb6a1f8a3add0cab208f8f99a42f40c01f892beecf",
@@ -4000,16 +3993,16 @@
     "78de8cd22363f704566f102e900b2abedc848213b36424390016bafe1aa33ef3",
     "89fcccbc98a471c15378bb8bf25ac84cae19c3c1ff3b07418ea7d8469eeeb992",
     "b4363d0788d95a2ba97d10a105d9518b6808fccb73aa97d353eadbce8010c867",
-    "95f85cc02bea108607dfdbe16d9d25f3d11439bfaa2df6dc50b9c18b04ea7bc2"
+    "95f85cc02bea108607dfdbe16d9d25f3d11439bfaa2df6dc50b9c18b04ea7bc2",
+    "b67e32de72b4a96e0eeffbbd5be64c96a7339ed94787055911d422af4f4e4d93",
+    "62933b287883a95c3c5d151084b51843db8497a699db1f6f1e1237410384c681",
+    "a11cad5c41ee2a855f0282ad2ab2ec446f60f2883f6a4b6100ce1b47bac6ccb2",
+    "c3a580ba0c3a2ffdc213cdcf6f476b67e8dbb645e76b4630414e2f4fa4228780",
+    "f58d12dfe58c30b7e7c629b183b55c2d80b5c1e8184dca43d2b523ceab03ad92",
+    "f8e805d34480022451610fdc649eb15f4e8ae5b89d565c615969f3b1a1c2531b",
+    "0aa61d20ce5d698d380b31f2e9a318fceae26548821c1e5bfcba4b09dc0f2d8e"
   ],
   "title_hashes": [
-    "3c6754ce1a9a9e5f019c16a183b354475b8b65ebc67c97fb88db761df433a7d2",
-    "19941dc37f69afcaf5074919188eec815e8cbc75c74b0243b7f5725a068e3290",
-    "44979d0e4f7808952564183eb88fdb7e63eea9f0096a9902cf6dab81af84eec5",
-    "2c122eb73428c3bef3f5e49e4bbbc15653db9eabd8165a1374f3b719db864c7b",
-    "8e823fb14982217c6b7f062a97192c4c0c4764c161c3b2720d17fe2b9a892007",
-    "552c92fbb054f2de44201a84910ad967d93ca1bc5031ecb3006438eb74204ee7",
-    "b5ca6a1fa07615d1580dae9790137dadf06188f751e6bb91cf98777c7755f0a1",
     "658b7e6a1c725a1ae53ee4885003bd588f3d9ae7dc2e146cff18a43c3673b05f",
     "ba512cfc86ae7abeee62d397f714691698693ad01bd0f778a4b20f1544f9b1f5",
     "a65be69a6f4c4a95d28b41d7b891745465632c1c2749546c76c3a7e8e8fdda04",
@@ -8002,37 +7995,16 @@
     "583dcc5cb1b18868c6fe956fbebaa7e4b31a2a4224fccd426e1d655864b17daf",
     "b8874c14520bdbd6cd9bd02940bb9139dfdefa03973f61dc57c4f62d696f0174",
     "ba591fd73181311658927f3177749255cdfa23c73c8fd51f5a5af533567ef396",
-    "b3748bede22ebf53bef57c0a907c90376ba769aae0a7939a9d8aca6d2914a19a"
+    "b3748bede22ebf53bef57c0a907c90376ba769aae0a7939a9d8aca6d2914a19a",
+    "25d03ba53871afb96fcbe01a44eed96a8c1195aeaa517ad23708badfddbb87d1",
+    "648fa497837d98c1e3d1c01aa5109ec7875ba0a5ed837b0982ed42baf9895e01",
+    "d6322e1db3d8178019604082aac345d775707b703b1f5599d93584f118907fad",
+    "36c65b4f514ca27ce9c22bc3cf26f5545926704ab279d5ed64884d5fe4a35987",
+    "8c7b6b8e8d9ec0cb6517d71fe32f9a287cdde1c1c1622722314ab3e725326cac",
+    "f320ab09f65a003fe4e4584fb17a1c7d5502b1ad263702a62c27c756b332a302",
+    "f23c2d65a56823ff8218ae94fe4209b2146d2657b804327bd8aade2a49ed8e47"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Nitto Denko invests JPY42 billion in semiconductor substrates for AI smartphones",
-      "title_ko": "닛토덴코, AI 스마트폰용 반도체 기판에 420억 엔 투자 결정",
-      "url": "https://www.digitimes.com/news/a20261204PD233/nitto-denko-substrate-materials-production-2026.html?chid=10",
-      "ts": 1796605897
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "㈜두산 디지털이노베이션BU, 아마존웹서비스 MSP 프로그램 인증",
-      "title_ko": "㈜두산 디지털이노베이션BU, 아마존웹서비스 MSP 프로그램 인증",
-      "url": "https://www.yna.co.kr/view/AKR20261207038500003",
-      "ts": 1796606009
-    },
-    {
-      "source": "인포스탁데일리",
-      "title_en": "GS건설, 실적 턴어라운드·데이터센터 성장 기대…목표가↑-한화",
-      "title_ko": "GS건설, 실적 턴어라운드·데이터센터 성장 기대…목표가↑-한화",
-      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219287",
-      "ts": 1796606053
-    },
-    {
-      "source": "매일경제",
-      "title_en": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-      "title_ko": "일자리 줄어든 미국, 빅스텝 멀어졌나…증권가, 내년 美 금리 인상 폭 주목",
-      "url": "https://stock.mk.co.kr/news/view/1212393",
-      "ts": 1796606269
-    },
     {
       "source": "연합인포맥스",
       "title_en": "월가 \"美 고용 쇼크에도 12월 금리 인상…내년 긴축 속도 조절\"",
@@ -15004,6 +14976,34 @@
       "title_ko": "미국 3개월 빌 경매: 높은 수익률 4.255%",
       "url": "https://t.me/marketfeed/1092041",
       "ts": 1796661310
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
+      "title_ko": "iOS 27.3은 제가 정말 좋아했던 새로운 기능으로 다크 모드를 업그레이드합니다",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving/",
+      "ts": 1796661339
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Academy Sports and Outdoors Q3 2027 Earnings Preview",
+      "title_ko": "아카데미 스포츠 및 아웃도어 2027년 3분기 실적 미리보기",
+      "url": "https://seekingalpha.com/news/4680053-academy-sports-and-outdoors-q3-2027-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796661401
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Nvidia Stock Looks Cheap, Earnings Outlook ‘Exceptionally Strong’ — So Why Did This Investor Back Off?",
+      "title_ko": "Nvidia 주식은 저렴해 보이고 수익 전망은 '매우 강함' — 그렇다면 이 투자자는 왜 물러섰습니까?",
+      "url": "https://www.benzinga.com/news/26/12/63922307/nvidia-stock-looks-cheap-earnings-outlook-exceptionally-strong-so-why-did-this-investor-back-off",
+      "ts": 1796661404
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "明晟公司MSCI北欧国家指数跌0.5%，报409.13点。\n\n在十个板块中，北欧工业板块跌幅最大。\n\n维斯塔斯风力技术系统跌18.5%，在一众北欧个股里表现最差。",
+      "title_ko": "MSCI 북유럽 국가 지수는 0.5% 하락한 409.13포인트를 기록했습니다. 10개 부문 중에서 북유럽 산업 부문이 가장 큰 감소를 겪었습니다. Vestas Wind Technology Systems는 18.5% 하락해 북유럽 주식 중 최악의 실적을 기록",
+      "url": "https://wallstreetcn.com/livenews/3211647",
+      "ts": 1796661406
     }
   ]
 }
