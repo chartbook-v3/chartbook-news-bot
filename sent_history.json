@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796636178,
+  "updated_at": 1796636370,
   "id_hashes": [
-    "b1ec23245e7c1c150b4229017d6f182fc816ea41bb558e0e14afd1c26bf11939",
-    "4687c9ea5449437156e9784ae2cfa535f9d8b5010a98fc8a1e185600e6f46afb",
-    "b25919406f105839700bea61bf6ba044c60d2112ade4e3612d6e9b120759eceb",
-    "72056c7edae0c667fbe7cac8fae5cd583cc8ded853a24a30fc868b4a5bc4924f",
-    "ceeeadd0ba975c60a26ee1ec57def830d7be4d021228cb55f51243af21f5a6d5",
-    "ea76fd8215815d35fc22db0e8f6beb0d13b5aaa122d446a288552f5a5aa0a0e4",
-    "62573cc3de9704d1efcfac7b68151c23cf6fd0a36139793e415d3666bb273ab2",
-    "07ee23816e502ef5317cbab6be7dd49d1ae0df9b228b61a86bfa2f37d1943d52",
-    "d6520f3e01259df375df158bbd213eb056b654e9bd6a6a6394461813658daa89",
-    "eeddde4beadf0caead7205d1be6c18c92b85f6c9ed3db81f8e448b3378a3a815",
-    "1e212af7b2ec6a4ed8e5a6796e416052c9297671b560e82d5310c3541996e00a",
-    "5564a89a8d0719ad626d1cd9704044a2e7fa9b414a38f5394b370c5da37af1f5",
-    "44b6a90e8b69e33a120b9918136d56c72fa879ea2939e09bd7a7b3e0909404e7",
     "9b9e96cac2c764c7eaf647655e4491e8345d0b4f3193be5f60b19ec5b0d71614",
     "9b04fdc298d0947d1f9e58555fcbfc8237b8070eab110083670b0d70739b4854",
     "9d0cd7caaf08dde8b04b1e3bb60075b4a6fb298a3783bb719f4687801b64496b",
@@ -4000,22 +3987,22 @@
     "ce8ca14d02dae79fff4b7447684c907bb39ff9af2a46ea3ac85f11cad6e456ce",
     "4298807b6da9c1cc2e2864cc581c16f539352c49a559b0ff6cd3d68087e571c4",
     "fb4099ccc6e10e6beefc9bd6ffdd0af9e97ab451333c8668aa439ed7636bf3fe",
-    "7412d3205f6342efee16ffd437c47f21181e8b3831e09eee0081abfdaf21a141"
+    "7412d3205f6342efee16ffd437c47f21181e8b3831e09eee0081abfdaf21a141",
+    "beca962fa4de96a64a4d29b3a1a3c19e6ef149bece7665fcc2ab342ab9a5ea61",
+    "aad9836f96d8c1c85a93bd21c302fc9b69cc3c12bbc51674ded9dd4452e089fe",
+    "1f0f1f93ea207322abb47075f01c862157ecb929c45a8470b27dd941980fce81",
+    "95dcb0c5bd9adab26341f8fc10007655b006149a3d08c1ddf0029efb8a43cdfe",
+    "5d4bda0f25c8a2e8e278f23998b97e58da8030265692d6ac08438c3dadd8d98d",
+    "288bbf63cbf3b4cb97c6d9d19a7a03040ff9219d3fd3921da135684bd95c27c8",
+    "3ddc8b892104dea5064662ece9c8295dfd45c05e555f38c4b1291b6633c0ca56",
+    "52458048d5fa31c70c20e4f3f01335cef47638109bd49235897a95381b5c8385",
+    "14c4aaa49dc2ae6975e005bcfaf40d3226bdf05367f63c7d0dffd5b7d1f67258",
+    "8c48ebac8117d20e216aa084575720e3608b64ac45f4e9ff6e40297e04b632a6",
+    "eb718b56412e37d3c2bd931aa9fedebe094bd54bc6298488cad40514467385b1",
+    "4793d4465241a779dd5a4ba4c34e59a12fbf4e3fac8978c50c706082233ce03c",
+    "23bf2fa1ba4ba7b4fad3ac725916321436824e49767e8625d97c3062306731c4"
   ],
   "title_hashes": [
-    "153312a304622c61f5a85843fbe66d12c5db11ee4aa9c72ca6fc0b21dbdd83ad",
-    "96552eed743b26166aec5fd0c98c3c5e95ba8bfbc91c487471e6955d23298d2a",
-    "e8e95f53584238f971d036d7dfb54b01746c1f95f443d67e0e07ab3444e0d458",
-    "d264e4c513fd55b74ca2d8fa0659360f61e8723d57f4e9891725b502fccc7c0f",
-    "6ab7a4e0545b8ca7730f45ee00135ad75fc283b8543cd80b1812cdd2cb10b2b4",
-    "8b8077ea779bedf8bfa40b0ddf967ac83a5d31baeeb2fb7f7f6782f84fd8b1ca",
-    "3bdc3bf7d2c936e01f8445f49809ce66419774cab537797d496e58ce7697b43a",
-    "47a3a7f1249419cefc3e3b400e9324a7ed10d9f38de4315b7bb113f3a81f755c",
-    "3c7fe3dbb2e2a108c6305918317e0c1c5acc0d49d2136f4995beb38e4f4d7fbc",
-    "822e84e26835f72e0e856868e1393080d8056500ee0d8e571659ef6ea70f6019",
-    "aca31949f5d6e0a235caa4ef8ee0512e575dcc1b0ba114b03826267cf2f76aa2",
-    "195f7630604ccf815ee097d8249491077b60301e95883594f331189cb2b55667",
-    "6244cecc8dafa4a46db34b9ae9fa197e30f5cd5c9a3fc75aa2768d24f26c520a",
     "cfbac4d724533f6a13c895ada44e7e2643ae79aea1d519f6c3e06b8107bd303d",
     "90b236aa9f9cd8d7f8ea618a0236e3d9516736a18021137c872ad16d07785d11",
     "56340dd7f78c1fcaf6fe569da4f84ffab735a3dd4f764354a8180f0739a31cf1",
@@ -8002,30 +7989,22 @@
     "5842e3de0455f66db4030eb3ef6c026ee7ff62d2216fc79c5340f014f9378e64",
     "5c7da1d674e3a0e0bbafcf699f06694e5d218aef3d9faabb6eccc7624bc6031a",
     "6ba341c47cbf730db0ebb650f1ad5a40235d7ad4dc06044f36994351b1517538",
-    "36e3cc3c334e90fec6e0c4d8d5429043c3396b093f648db5fa7c12caaa87c8e2"
+    "36e3cc3c334e90fec6e0c4d8d5429043c3396b093f648db5fa7c12caaa87c8e2",
+    "fb3dfdcb88b546ab2f756046099d1d03169e944b7b14eaad77fe8b3f342de369",
+    "1ceb5853bfe7faf46601429381e5deffde54af95b3cef9e6af7b409de7e72bcd",
+    "cc89e0449f7095ec9373a124f220f6323793fac729e700b7b2268fa56ccdf170",
+    "c0b99e5c0a0f85ef5a51eb5b648ef241b5d50999ea5a9bdbc96f7c431ebecf81",
+    "f7afcb543beddaeb7614be30591407753b78997fb956273f0c99f86c02c51188",
+    "55611f6d3b738d608bc48ec4415314adea99e1a5046d86cdf0dbc4ca2e2ce89c",
+    "70366ca1cce93a1a90d90bcd073014099163e2ce51047f300c4456675e6a591b",
+    "a6eea08b8f30a22c6e488c0525b35f98a1cbc65e929f195a1d9c4986f5482809",
+    "205626865bfa008ccfd0c094473abd0a4e2865d70f187d1210e72ddd92adae2f",
+    "eafde68e517260b59d3f63c10da22cc19a273d50cc25e621e7a5e82237f0defb",
+    "87ed850ac73c8a645de88905d40d5d639c0eb0682d267b76a6e8c9566e8db906",
+    "cd83520a249802a8296de3816247abb4024b1a3ce7ab391529a6993aaeee6aea",
+    "30b17f8a97838b4c74977674bdc777d313b1d809b6a4e5504f1234f08fd41c25"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LEBANESE PRIME MINISTER: WE REJECT RIOTING, THE USE OF FIRECRACKERS, AND ATTACKS ON SECURITY FORCES AND PUBLIC PROPERTY.",
-      "title_ko": "레바논 총리 \"폭동·폭죽 사용 및 보안군·공공시설 공격 강력 규탄\"",
-      "url": "https://t.me/marketfeed/1091428",
-      "ts": 1796563365
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LEBANESE PRIME MINISTER DURING HIS VISIT TO THE MINISTRY OF DEFENSE HEADQUARTERS: THERE IS NO CHOICE BUT TO RALLY AROUND THE STATE.",
-      "title_ko": "레바논 총리 \"국방부 방문, 국가 중심으로 단결 외엔 선택지 없어\"",
-      "url": "https://t.me/marketfeed/1091429",
-      "ts": 1796563368
-    },
-    {
-      "source": "로봇신문",
-      "title_en": "中 노린코, 휴머노이드 병사가 폭발물 운반 늑대 로봇 지시하는 모습 과시",
-      "title_ko": "中 노린코, 휴머노이드 병사가 폭발물 운반 늑대 로봇 지시하는 모습 과시",
-      "url": "https://www.irobotnews.com/news/articleView.html?idxno=49963",
-      "ts": 1796563600
-    },
     {
       "source": "로봇신문",
       "title_en": "佛 인볼트, UR 로봇에 3D AI 시각 유도 SW 기본 탑재",
@@ -15004,6 +14983,27 @@
       "title_ko": "엔비디아칩 中유출 의혹 파장… 美의회, 러트닉에 해명 촉구",
       "url": "https://www.fnnews.com/news/202612071830184346",
       "ts": 1796636177
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "SNT그룹, 미래 무기체계 앞세워 글로벌 방산시장 정조준",
+      "title_ko": "SNT그룹, 미래 무기체계 앞세워 글로벌 방산시장 정조준",
+      "url": "https://www.fnnews.com/news/202612071835183255",
+      "ts": 1796636295
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Stock futures mixed as traders look ahead to Fed policy decision",
+      "title_ko": "미 증시 선물 혼조, 연준 통화정책 결정 앞두고 관망세",
+      "url": "https://seekingalpha.com/news/4679875-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796636367
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "\"선박·데이터센터 등 비정형증권이 토큰증권 진짜 승부처\" [토큰人사이트]",
+      "title_ko": "\"선박·데이터센터 등 비정형증권이 토큰증권 진짜 승부처\" [토큰人사이트]",
+      "url": "https://www.fnnews.com/news/202612071836599353",
+      "ts": 1796636369
     }
   ]
 }
