@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796665725,
+  "updated_at": 1796665871,
   "id_hashes": [
-    "555eb3b07e9cffdad8327cc549f6608e963516fede9f923da483b8371cd5e42a",
-    "1e4912ec5cec572c4ba08ef89606b779fba432712ea8f98ea5224b8e671f521a",
-    "6694f55f26e06048fa24445b8c59f381739fe6fe10c63bd5065351c5e1b0b787",
-    "e0dfda37049daf1c013bb1ba36da9e178d58dd9f04e0378dbeb03fa9b36d1767",
-    "6ec1fb99cfde5933c52005258065b5f26b8f64feac3446d8d8147566a84ecdb8",
-    "e8aa9bc1e6d22a3a747bf0fb5c90421ba400ac81c59cafec1dde548343ccd62d",
-    "bb587354a1f89d722eae061a8653d9181917f0e394fc4ef63dd0f39bb0f98189",
     "6cbaee405becb70c3627b6898b230455d7ae7629f846f022a5b73da1b9d1951d",
     "428113aa924fe6c2e295e1aab19d2f8fcc9d1ea1ad6eb4d8884a6c71e6f0789e",
     "3ab8738bd6a53f2899584eaf349ea35c50def7edb0d1fa2c222365a0108b6a70",
@@ -4000,15 +3993,16 @@
     "47e0a842283b9c417792c33d1125696a17a992bb7b358f6c527f51b2da6fb108",
     "228dd5a0bd534d5dea0e568ba0915033d0330c06f5cf54ffd5cb4c1ad2b32564",
     "8093813f33d4d15aa4cbe742a545a432b54e6a0bef70ac72ad5b0fcb954adc06",
-    "c049f06da15e107f75486bd7c27c0345da0fc1c732e91416705faf285cfa46e9"
+    "c049f06da15e107f75486bd7c27c0345da0fc1c732e91416705faf285cfa46e9",
+    "195bec27ede60a966f3bda982bcf874cd8c32a573125ff1f37597d1fadb2e050",
+    "1931fb4018b4a12a24b17cf78b6210eb9f13549c276eaee2795385ab196fd34d",
+    "a78407efea40d08d49f54b1be2780da7dd25dd35cbb50adf86405b088151cc81",
+    "c5bd7c0f95ffdaeac05747a6584ccead664b48403aecfd18c0288389e341655d",
+    "426b9d51eb6a64db4546fa494a8da95c0e330daeffe968c3832679c7cc6107ca",
+    "5814a2b53d90068b266fdf80b5cd7fd2016ab87a1da64d479b98ae9a4bf4cf81",
+    "5d9b7d1129b765df93ff9533b7bb0c3cf4b4c6993666ecec7a6a507106c26093"
   ],
   "title_hashes": [
-    "316e25da24af250ab3b89670963672e74ab82434f9409bf674dbcb55c61afd67",
-    "5c2256b56407a7ed4108f77aac08b8d5f9c84fe3733c70ea9eda157bdab19d0c",
-    "5562fd5631783a4e52fbaed4e39a0bd596c327c83dde64c9079d07123446c671",
-    "5395bf0ffba1e022f9d67e469c170d3fcb152b0ad2c6f7b5657e8cd1368b606b",
-    "d165ff3fc036059ae120cc0ebad658fa574432441648da721abd0d8f1caa9872",
-    "c53969a883b92cd4d57f0b5cf086a9eee1ace306f3d716e4f455b3199eaee947",
     "3ec649071362cffdfad04b97f517d1a776c2a71f5010fc15b6bf6fafb1c78cec",
     "8e3e839de605c27cda52e4199377dc1d998e3d7dda28c0d2d0935d85de001d4c",
     "ab0b51f7225b307a047aa98e4e8a22844bdfd12bf78b10a32d791f980e3cc780",
@@ -8002,30 +7996,15 @@
     "ad63ca3f6f1ba1d3b5d28030c60b1d6d9d812e4dbc4a9de5ae747ae7fa6b27d4",
     "e9b90869ea99cfdf3b800c846fc9bfd1dfa53f169afdcd65d78406f5755b3cb6",
     "358fc22cf5240e8889d732783db897f2ad5d751d41f2780fa4b2f0109900dbb7",
-    "a791267d1c03755ce8ae191c37d4d2a6d9933fd41b3794ef75f4bdd8b1b0aa84"
+    "a791267d1c03755ce8ae191c37d4d2a6d9933fd41b3794ef75f4bdd8b1b0aa84",
+    "ae2f9560bef3918acc955951e4f6312e0a80c0157cc51ee4856a8910a03f1463",
+    "70714f7599ede3e898dde8459997a0459ab12b8496d9cca97b459cccc29ddae9",
+    "67d8625c1143eae4f3d394eebca7e518e8b321bb89b2ad16366bc2d1d69af04f",
+    "587e47f0bfb152620520b6e33b9878a6ab401b37d4e0d480189828eb04d41f4c",
+    "b902acb6190f7bb0298ae8e14f00de93692f409601c201351fc67b549d3e1393",
+    "6c41b12d1ab6b63c76ab3d4ca455273cd0289176f96f58bd91c34855f3f158ab"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
-      "title_ko": "정의선 \"2년 내 자율주행 추격\"…현대차, 모셔널 앞세워 속도전",
-      "url": "https://zdnet.co.kr/view/?no=20261207105224",
-      "ts": 1796610184
-    },
-    {
-      "source": "서울경제",
-      "title_en": "드론 탐지부터 레이저 요격까지… 한화, 통합 방산 솔루션 공개",
-      "title_ko": "드론 탐지부터 레이저 요격까지… 한화, 통합 방산 솔루션 공개",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFcFkwQk5ONk11TkEwYjBwOVUweTl5ckZJRlYzMU9HZHk1MEV2TVRHa016LW83MmRQSE9FRUhyVXR5WkNkMEJFVDhfM2pieWtxVVHSAVNBVV95cUxQRUhHWlVFOTFtaW9PWkVQa09fQWdKUnFZLVdEZTBmUV93cUdfamdnaU1zTnprSkpERENiaG40MkpGeVYyNkpvMncyQmhpOTNDTkJLUQ?oc=5",
-      "ts": 1796610351
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "퀄리타스반도체, 2·4나노 선단 공정 IP로 美 AI 반도체 고객 확대",
-      "title_ko": "퀄리타스반도체, 2·4나노 선단 공정 IP로 美 AI 반도체 고객 확대",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PRi1CWWxXU1FnU3R1d0tXNmxzaWRMUEZoTm81X3lRWEZhSFJzbEh5cUZfZzlJaTBtcWFIY1RRMzM2NVM1TnQ3MU81WGx5WlZWSjZ6VXZR?oc=5",
-      "ts": 1796610354
-    },
     {
       "source": "한국경제",
       "title_en": "GS건설, 이틀간 정비사업 1.6조 수주…11년 만에 최대 실적",
@@ -15004,6 +14983,27 @@
       "title_ko": "ELI LILLY 이사회는 최대 300억 달러의 보통주를 환매할 수 있는 새로운 프로그램을 승인하고 2027년 1분기 분기별 현금 배당금을 주당 $1.99(초당 최대 15%)로 발표",
       "url": "https://t.me/marketfeed/1092086",
       "ts": 1796665608
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ZELENSKYY SAYS HE MET UK PRIME MINISTER ANDY BURNHAM IN LONDON, AND BRITAIN HAS DECIDED TO PROVIDE ADDITIONAL STORM SHADOW MISSILES, WHICH HE SAYS WILL STRENGTHEN UKRAINE'S RESPONSES TO RUSSIAN MISSILE AND DRONE STRIKES.",
+      "title_ko": "ZELENSKYY는 런던에서 앤디 번햄 영국 총리를 만났으며 영국은 추가 폭풍 그림자 미사일을 제공하기로 결정했다고 말했습니다. 그는 이를 통해 러시아 미사일과 드론 공격에 대한 우크라이나의 대응이 강화될 것이라고 전해",
+      "url": "https://t.me/marketfeed/1092087",
+      "ts": 1796665808
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ZELENSKYY: THE TWO DISCUSSED THE WINTER SUPPORT PACKAGE, THE FRONT LINE AND DIPLOMATIC EFFORTS TO END THE WAR, WITH BOTH AGREEING THAT STRENGTHENING UKRAINE'S DEFENSES, ABOVE ALL AIR DEFENSE, AND PRESSURING RUSSIA ARE THE BEST WAYS TO GIVE DIPLOMACY A CHANCE.",
+      "title_ko": "ZELENSKYY: 두 사람은 겨울 지원 패키지, 최전선 및 전쟁을 끝내기 위한 외교적 노력에 대해 논의했으며, 두 사람 모두 방공 방어보다 우크라이나의 방어력을 강화하고 러시아에 압력을 가하는 것이 외교에 기회를 주는 최선의 방법이라는 데 동의",
+      "url": "https://t.me/marketfeed/1092088",
+      "ts": 1796665810
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ZELENSKYY: THEY ALSO DISCUSSED SANCTIONS TO FURTHER RESTRICT RUSSIA'S WAR MACHINE'S ACCESS TO INTERNATIONAL MARKETS, AND THE PRIORITIES OF BRITAIN'S G20 PRESIDENCY NEXT YEAR.",
+      "title_ko": "ZELENSKYY: 그들은 또한 러시아의 전쟁 기계의 국제 시장 접근을 더욱 제한하기 위한 제재와 내년 영국 G20 의장국의 우선순위에 대해서도 논의",
+      "url": "https://t.me/marketfeed/1092089",
+      "ts": 1796665812
     }
   ]
 }
