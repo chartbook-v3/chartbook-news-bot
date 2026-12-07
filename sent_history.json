@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796667171,
+  "updated_at": 1796667331,
   "id_hashes": [
-    "9984083f1ee3556a06234d75c30ee6473b36b0d54600c4411a11dd9709356073",
-    "a62bdf9dda3f75ff8e8fed89add231b55aab523d57e1171f8d9cae7e22245a6f",
-    "16a23bae4fca3b08c8e2422abcdfdab802726db8958db52c7281e78f0e0ee93d",
-    "3989e7fca3cbc81c562425c64f34b5e628faee5a1003f3645d362b8ad473689f",
-    "afca94936c30abca5022768cce74ea2db92d51fb58eeaf3d9bb67736188bd6c2",
-    "0313b8cb42a8ddc3085791e072a181828c9aa11cb8c78ac071a46948b4754de1",
-    "ee157f29a9e39ac2ee623673bede382353e7de2d4b894f7f9a53b82156faff12",
     "6f64f7248e39b2d01517ec224c387a578eff7477215aba192b1d3dc55868adb7",
     "eabf39575dba212cb9db15ebca7d822c826e69d7ed95dad786e88bac2e1d53ff",
     "3e972200fadbf94e0d725eae66c7432465fdaf449b98442dd613fd52ef3d122b",
@@ -4000,16 +3993,16 @@
     "d32c012ccda56b5f1f9929ae8244661be9d49bbbdd5759717a1897222a2ec53d",
     "d3c27dabeeab64aa813860b0bc700face68df8e9fe22d4e22520607bf81cf3e5",
     "df307cb77282f4dc1c710218ec263a470b344815185f2eeb9be73b51cf6bfa7f",
-    "bc5ecc81a7b0807eb1e80a9267005aaebfed6f57e22b889ac9b39a6f0a66acd5"
+    "bc5ecc81a7b0807eb1e80a9267005aaebfed6f57e22b889ac9b39a6f0a66acd5",
+    "bd0a11fc7b0b9b6c2a5269e9680a7032f1ff6565a610f0244212f30af5a4a52a",
+    "baa58a5ef54371a867daf42b877898220652bed278286a15018ad88207fbee7d",
+    "b4f79ff3399cb79c35680b09ade9d848726de0bd4b9c1c7831c64fe1b17aaa56",
+    "436798ff5176b328bf9bf5b008438b116e456087a26858da2af4dce3e5cab9c0",
+    "c2e7bdf11ab7bc916605a3c26d05d67f37f9947d5ff5966b63ed4991b0e7cefc",
+    "b203679bab0562fff5a232e2c831f36589ccdab9f51198736d1e9e2a24469a7c",
+    "86ce187484d383c8f281daa61c00e980aff5b33d86bec7468c44d9ac099a6802"
   ],
   "title_hashes": [
-    "6d645a6eed141eb6547bfd3a02cb5ab4904d26b2087ec244c069481e6f2f8a63",
-    "3a7c67c4214c1899609a01bae0444b3c4ebcbe9ca4591795d88a98933a074e54",
-    "20cd174f38c2029c1d1e8def73dd876a5690a8a3a09aa5502fe7ddb7f196f0db",
-    "bdadb6591e389368237643761f33bec7b612b905612591d310bcf1b14094bc8a",
-    "43073c948d8372acf2327e8e27113ebe8498ed19a50b4310da502376716a99b9",
-    "dc19c56363a252d9aa9426064419e21c9f7f0307f02cafdc4d7beaba6d994010",
-    "e2c39cf6053535fe12e2f71542fbf75225d1398ebf846571cc26622f898e3231",
     "e02dee9fadfd6bb6f275fbbc75fe3b486b5b620a3be6e91c46dc2f16a2a7c342",
     "f47f0b27bf7602824f0456f85b0f6622c4e108addb433dc8f1c181802c80565e",
     "050b5eb47f23519b3a88e500c671e1c22ad30b1189555d6c4da39328154163d4",
@@ -8002,30 +7995,16 @@
     "1cbe4072d810c2ea7db0af410b6a0036d540e6eb7703e1f92456cfbbaeed0eda",
     "f7adafd6c04e67bd96142a0a742bbf0e1c8edefed4d350182ed768634071c976",
     "48fe2b78b68fba6dde7781930e4d4f8251bb25202ae7bcbadfd2b90e392beb40",
-    "2574f9ff85f49439d4264abcbeab8f6f7fa9194e4c532df20b936d5b569b0413"
+    "2574f9ff85f49439d4264abcbeab8f6f7fa9194e4c532df20b936d5b569b0413",
+    "de08fe251fb414441d5def71b894a8e1af7a32a62530d705480121f7aff513fc",
+    "d13bade080234341bf7fce2506dbb0a61d3944a0a5e41a4bfe75abed8eda49cd",
+    "f5e440d77e54c6e6c5af82da0f78edecc78525e2ca7af1516ce89f70cfd70134",
+    "a8d6b14a286ecc812061437288f195bb7f27dec16f9c0b602a13cc11168b7fce",
+    "02533f8a625e1ac5028e67325c83cfd22c6fe598299c720145f046254c9666b0",
+    "9b52a3f9fdaefed4411df05053ffb5d8a28999379ff59346edee0b2cb2746a97",
+    "9e731fed04eb838062129d289cd43952e14bc443aa9f4a820a5dc0de74a40cf0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "PRESS9",
-      "title_en": "한화시스템, ICT 사업 확장…에너지 인프라서 새 수익원 찾는다",
-      "title_ko": "한화시스템, ICT 사업 확장…에너지 인프라서 새 수익원 찾는다",
-      "url": "http://www.press9.kr/news/articleView.html?idxno=87773",
-      "ts": 1796612555
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "가짜 증권사 앱에 6억 송금…금감원, 소비자경보 '주의'",
-      "title_ko": "가짜 증권사 앱에 6억 송금…금감원, 소비자경보 '주의'",
-      "url": "https://www.fnnews.com/news/202612071132331704",
-      "ts": 1796612577
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "금감원, 발행어음·IMA 정보교류 차단장치 마련 주문",
-      "title_ko": "금감원, 발행어음·IMA 정보교류 차단장치 마련 주문",
-      "url": "https://www.yna.co.kr/view/AKR20261207068400002",
-      "ts": 1796612640
-    },
     {
       "source": "연합뉴스",
       "title_en": "금융위, 신산업·정책펀드 투융자 면책 확대…대상 442조원",
@@ -15004,6 +14983,27 @@
       "title_ko": "미국 CIA 국장, 우크라이나 겨울 버티면 푸틴 외교 선택지 검토 진단",
       "url": "https://www.g-enews.com/article/World/2026/12/20261208030728945320990b2dc5_1",
       "ts": 1796667170
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "title_ko": "마이크론은 전쟁터 주식이 되었습니다. 황소와 곰을 나누는 방법은 다음과 같습니다",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+      "ts": 1796667259
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Authentic Said to Weigh Zuru as Partner If It Acquires Mattel",
+      "title_ko": "Authentic, Mattel을 인수하면 Zuru를 파트너로 평가",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/authentic-said-to-weigh-zuru-as-partner-if-it-acquires-mattel",
+      "ts": 1796667326
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "The Fed’s December Hike Is Not Free Money For Brokers",
+      "title_ko": "연준의 12월 금리 인상은 중개인에게 공짜 돈이 아닙니다",
+      "url": "https://www.benzinga.com/opinion/26/12/63928793/the-feds-december-hike-is-not-free-money-for-brokers",
+      "ts": 1796667329
     }
   ]
 }
