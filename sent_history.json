@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796664791,
+  "updated_at": 1796664949,
   "id_hashes": [
-    "0d67837deb462e44cb88254b47f4335f57c0faf8a25b43a98057b7735440481d",
-    "5f16f66c7b1ff34812d6c7a75fb77338c542f1e177946e9b919efed9736e11bc",
-    "92c88504ef978a082c252eb02680d7409fbe71f80149a79981130f9dd625c93e",
-    "b8d935e2d199305a3e86e2e938017004c304e755dcbb4c8578ac2902bddcfed1",
-    "3a0c0f1109c8693c49431b242c51c6663d5298b4a0bfb9e00ba8f7e347846878",
-    "8f499784266fbbafac654078e2caffbcc0d091d7a78d0e121b4b43015aae0b35",
     "63547c93e6d2b66d7c181d83e8b5d126a1c019e657aca4228eaffa836db0d7e2",
     "0142f5df4d4471bebc5e653b29320af8c79af1e1f31f1406c255fdc62a55e536",
     "225c62885cab6609c9bcaa1f9bb6106269703b4029fa1fa5eb51d2d5649e954a",
@@ -4000,13 +3994,15 @@
     "781218d103d1857eae0ba9ced12fdabe469271ce52ff5d85aeeedb007f6393f7",
     "deb7dc077478a2aaeed5714cd4e92bd3171e6ac86caf55065a3fb97eefb712ae",
     "708676fc9b5a5115ee8174fa144632b68b59b7e86aaad6168ca2efb8a10c391c",
-    "92271b566b0b978c599c1b22fb1592d6e636c9369257733050cde3f31b8c5ea9"
+    "92271b566b0b978c599c1b22fb1592d6e636c9369257733050cde3f31b8c5ea9",
+    "149d763349d51b5a4a4664feff4897ac7e5a55a2d31b6f7fc4d2e8bd872e2558",
+    "75c65e09f2247383d9411bd499207244c4a823c5778163c3e8a99d4a7e2c9548",
+    "437c7ad043eb1a2999d5a500a3be54a34406f07a36cfc89ad8b8918776d7078e",
+    "e405b95c6bb4ed1548d1447805ca389b81c9e9ddf2ce13c75eeef06f4b2370e1",
+    "06cd0a754a367674f0e2b60a7b35bdb87a1e1853d8a219baffddcefe29bf1035",
+    "e0cec51be4296927b37bddf08a5dc85694a49582d637a1c880449165d31be9cf"
   ],
   "title_hashes": [
-    "b06539e783f25ff52000d3d2483f1a7639929abd32f75957acc20a222226cd80",
-    "9bf44cc305a37e8e4355b47443acf0d9f317b99b41ba87f04478d08753dc2194",
-    "86614d129b927e7d2ad5a956371d1121f2c5d634f4654d7ae546b2da79bab025",
-    "cd5ed05d9093d95d993cd9f1baaa7235ff59f42424896841576b1556ac7e241d",
     "dc2b960e598b321f02cad9bc6641397a8e434c6574797a696c5cb9d7857fb85a",
     "6a0a75c5da1fe27b35eef08f3c1e71c70b25463f80c9ab154efe2943273a3cda",
     "bccfae366b19de6c952ede86ecea95abad6c1abe7cc3e92cd463bdcb5a75905d",
@@ -8002,16 +7998,13 @@
     "e842c452c49be7f7789ca1723b91702052bc1838875159c3d2fb717172732498",
     "a3a7857f602f607974513dece4b0568159581115dab626e61e1e1b538e0f4ea6",
     "2a7327c81e400e73b2d84cf4bcff4aff53727c8c7f9af32f31ca436a28c6fbf4",
-    "4af0b8c6a79177093af47ba79ee4523adbeade51cb1acfa1a0ec92f691b6968b"
+    "4af0b8c6a79177093af47ba79ee4523adbeade51cb1acfa1a0ec92f691b6968b",
+    "a231373eaf58dbf07cb15aed9e2907772852f00548849f01113a4018d303d81c",
+    "ebd32d51a808b678ac823ba6b933ddb95c8c02f1922e71a02d1942e9f193bb51",
+    "e2115d29c19b788722ba2e8b46dd6684a714e0393047d7d089ba30cf4258de23",
+    "4a6735d945a70e9e289a018c84ad18ca2a2144cf8e96b90262d0bc4d8a703d50"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "전남광주시, '삼전닉스' 출신 반도체 사령탑 2명 임명",
-      "title_ko": "전남광주시, '삼전닉스' 출신 반도체 사령탑 2명 임명",
-      "url": "https://www.yna.co.kr/view/AKR20261207069600054",
-      "ts": 1796609233
-    },
     {
       "source": "MarketFeed",
       "title_en": "OVER 500 COMPANIES TO PARTICIPATE IN SOUTH KOREA'S LAND DEFENSE EXHIBITION, PRESENTING ADVANCED WEAPONS SYSTEMS AND NEXT-GENERATION MILITARY TECHNOLOGIES - YONHAP",
@@ -15004,6 +14997,13 @@
       "title_ko": "Tesla의 다음 단계는 무엇입니까? 별로 좋은 것 같지는 않습니다",
       "url": "https://www.barrons.com/investor-circle/community/whats-next-for-tesla-it-doesnt-seem-much-like-good-150",
       "ts": 1796664789
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Apple Watch’s always-listening features are capturing at least one state AG’s attention.",
+      "title_ko": "Apple Watch의 항상 듣기 기능은 적어도 한 주 AG의 관심을 끌고 있어",
+      "url": "https://www.theverge.com/policy/1051344/apple-watchs-always-listening-features-are-capturing-at-least-one-state-ags-attention",
+      "ts": 1796664948
     }
   ]
 }
