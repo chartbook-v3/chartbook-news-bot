@@ -1,14 +1,6 @@
 {
-  "updated_at": 1796656359,
+  "updated_at": 1796656508,
   "id_hashes": [
-    "98765c10941d811e61e8b88a24d0fec25a999963781a6af9cadda1fe8b2c21bc",
-    "d028cc11bdbb60cb09414ab17715a47169b41ad006d77825a9cda131461cd985",
-    "1ad4331fc2e092e1b961f3aaccaf3f767d6fb8dcd4c62d68eec517c884baec2e",
-    "333cb6721428a8e06ef32a6e1b69e6873b1cfa4dbc467a7dfa584a69010cc780",
-    "ea53252a4a0f389199451cff08e1785a16cfd87d50b55c6117f10ee4ea829e8d",
-    "df26ea6952fbc5a3b2a6c5afad91cfe3750693bf2a46e67f133de455cbe89c8e",
-    "783bd43c9a7c85045ca54303f8d50abce3e297b10a861ec858de4e5c23ee495a",
-    "9da1d69e260c07a4eff7fdd8d0ebc4ae14da49bdeaf0829c8419359f2baa4e84",
     "a93646de699d8f54171eb50ff2df1bfd5497e53be74b75e222f38b1b79041159",
     "35ab92f49b64dc52cd19d2672ec964dd010b83bfad6c858693fe1507b8f1417a",
     "de87d23ba1b2a7bee244a1c379795df28a59cdf0bec5530b494f75b98dda0e44",
@@ -4000,14 +3992,17 @@
     "0fac5e3642a8eda292b9281e01709c701cd7da749bab84c410449860705e4f1d",
     "e76f6b51a0cd339876970d820a297291e9eb7ae66a92ab4fad1b6d589e6e94d8",
     "2997043da4ce8a36970fc75623a5468c5aac21b106518622d58c08c4d3cc01f8",
-    "0ca338188657fbc9813dd638d7bf63193a10b97fc64ca3365451712148e1f8d7"
+    "0ca338188657fbc9813dd638d7bf63193a10b97fc64ca3365451712148e1f8d7",
+    "5e0326a397a2ab8429a880e42fee517891dac12b7f1f6325d49f08ae7a9a8751",
+    "133c70bf885107d3424be2af313bae2abaef4cf29248239a2d4c8bd93c9c0b9e",
+    "21f7d2c47d63c3be719292d8af1df851676c9fa7fa661d6593744d6fbae8bc8c",
+    "059d495eabb03ad0c45fc9f9e96c4071bbec2d060556673b63752ed313356d9a",
+    "ff99a3087737261663051a57e9404b76b20f78c57444aeabaf0cdbd8af4baca9",
+    "e7503999e2b1dfbd9cb3afb6dd17a3f42ae97d5b10b5aecf21a0a8b104262797",
+    "31aed7546571c6e92e74285976903ae006708133ef249b51030ea18a48125fea",
+    "8490587ed00ed9641818a9bc3dffe41782cdcc04867ae10e437f73bed0b7dc26"
   ],
   "title_hashes": [
-    "b079ca6f7cfa4daead9cdf276a2c1d45c8b30e2dd909e20204eada096687eb20",
-    "0888a371ca7fc8421a91a056f58c73be1179ec3ce366d318ced0d648d5754f87",
-    "d61fc3e2b40e6795735014ceb19586647a620c6be6d879cdb187f5eeaffa11f7",
-    "b98ecfad8c55d057588764b6834cfa64ade88c756a3e93802a137dbd6863998c",
-    "2fbb4c9eacc3be47bf3aab74c021c228fc51ca1fb463b726b1a654b981f82b70",
     "26fd11fb289ef0cd20db95f9bfdd84a8da1d77bbb4c2539663449dba55f607da",
     "299b214588d7b1ddcc5937099440e9ce4b4a00d7ad6177d5f1ac5b99432e0910",
     "9ecb14aa318447888635e2b90eb961e74bc2cfa7509c630e0516498378de4959",
@@ -8002,16 +7997,14 @@
     "e2208bed5b2c57a3ad760bade64186df8fac6ff2b2d8b5dc1913ae3a1dba3b70",
     "eefaa3746d395c1f1ce31b0e11fdb83d7afb9ed2602e4467df26a808687fe583",
     "6eaa1fa74056aa0d1769419227422fd1b916796d48d8b164bfbcd3b6bcdfb4f8",
-    "25297bbd5d74d27d6648ddc05e425b084d24e0fd4c88182ea35214a6a24b70ed"
+    "25297bbd5d74d27d6648ddc05e425b084d24e0fd4c88182ea35214a6a24b70ed",
+    "4f40f019f200a4feab3da24a6cbfc96996554a911f771c8c1790e4e916023a6e",
+    "28fa2a2c5071f0c3524ac5c97ef57dfcda8e13967fe79ed6e9b6609261035bc5",
+    "5270487b66b8bb663e7417e8b8c27e9bef91fbf965957fb4e3d6bb6b310bfc1c",
+    "9fbaeb63a625cae4e34856cf59e245b0eac5c005e29f8910f01ebd0161c790a6",
+    "57670adaaea4bcfc0ad2ae61474451caa2063f91a5291a5c4c8d7868dcd2a122"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "OpenAI's Altman Says US Government To Oversee Cryptography",
-      "title_ko": "샘 올트먼 오픈AI CEO \"미 정부, 암호화 기술 감독 예정\"",
-      "url": "https://www.barrons.com/news/openai-s-altman-says-us-government-to-oversee-cryptography-a21ba8c9?refsec=topics_afp-news",
-      "ts": 1796603368
-    },
     {
       "source": "디지털데일리",
       "title_en": "애플, AI 에이전트 전용 앱스토어 구축 논의…iOS 재설계 기로",
@@ -15004,6 +14997,13 @@
       "title_ko": "AI 부문 우려 속에 인텔 주가 하락",
       "url": "https://www.streetinsider.com/Investing/Intel+shares+drop+amid+AI+sector+fears/27443503.html",
       "ts": 1796656358
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BITCOIN SECURITY CONSORTIUM, INCLUDING BLACKROCK, COINBASE, FIDELITY, BACKS DEVELOPER PLAN FOR POST-QUANTUM SIGNATURES",
+      "title_ko": "BLACKROCK, COINBASE, FIDELITY를 포함한 비트코인 ​​보안 컨소시엄은 포스트 퀀텀 서명을 위한 개발자 계획을 지원합니다",
+      "url": "https://t.me/marketfeed/1091980",
+      "ts": 1796656383
     }
   ]
 }
