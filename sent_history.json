@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796639376,
+  "updated_at": 1796639526,
   "id_hashes": [
-    "9e8403e7d3b7f517983457508d0e296cb0e1a5defad1383378a45c7b0878625c",
-    "70aad21745708311c57e10c28fe5d013c26577a62b03845a178aac51ae05191c",
-    "de598825b5d1fe843233fb0da8b3926acec7f754a2a038186540b758cc9272d0",
-    "fc505c3bdcb71960eda2f99e45c176e779db51e391fededf980c5b38c7e1943e",
     "3bcd682840400f1d175b4dacfa1c9b293911fe3c1b38071537c62367ab308f41",
     "ce511f111a11ed37031eb141959d1b482e4097b5ebfc3b2f8859d1598e5d7d17",
     "1a5a069be23ad709f345aa1c7e57482fdd7deed6d8e2574fc553964b0f4be8f2",
@@ -4000,13 +3996,13 @@
     "8d6b4559ff8707d00b92c8a2cafa02dc045b191b4cde34a072f98ce69c793449",
     "eac98c12d4bd7f90d8233d6b01f6dc5ca5957f52fd537d202e218e742a7e5e15",
     "dca07a95ba78c9776340dd509ac934d0da309531c405472345e1c0843d8e4062",
-    "67d200a5fe271e8074ba7fff89a60583ad21b9d0c947a8c4dafde8f11692d841"
+    "67d200a5fe271e8074ba7fff89a60583ad21b9d0c947a8c4dafde8f11692d841",
+    "1c638666d51303b0dcf185ae803b879d8321dd621c0d82bc0710c59d35da6ab4",
+    "0d280c88a503ad974c14aa75e64bd754ddc85be335b7db81972ff2087f64ad8d",
+    "932723f08bf607d168116648bc47900ee2409bf352d70c02bf0c2b63df6ff533",
+    "9b9cb291335581acc51d12eaae52516b5e326b668cd6d71b64d3da4970acd7d1"
   ],
   "title_hashes": [
-    "64e15d8a1b7b4adf0b23d0a2fbc3f36557b1ae236abbd1b58a26149e7a8fb45f",
-    "4e2de1a55dcd58790a602fa4f32f70ae9bcf9adaac0243da16ab75276d0f5e2e",
-    "aee37b887b103d809eb547a42d8af4c56007b961c0eb627eb6d555ff247334af",
-    "97b542996ac6e7c334ac6eebb515e0eb15bc93469a54870d80a0d9f7e3dd59ee",
     "f63810ccff08a5e1d7861e656b8a3cbe416395592cfe3d94a56957ab200b3782",
     "4e29d943fff18c3cb0c092c0e528eb63081daac00bcb8534a3cadbffdcc27155",
     "45d4237ec6629970ef6dd34c8aead9f7609e6df7f244de7d43159d94ab36ecc8",
@@ -8002,16 +7998,13 @@
     "95ab93b286655148091f88456ab29ae654df1bb867e8f727e9fc2134f7ecbea9",
     "9da25d3c8034776c5a6a8593d328c6cbc232b4cdb9605261713f9b0795da583e",
     "ace2c3de0554c11cde5f7292ba450b9435926077225652175ce678cd9de0837f",
-    "efffa5894698c6916bb81cd0334db6ac09e2274bf01e50a0f6ec1adde515b525"
+    "efffa5894698c6916bb81cd0334db6ac09e2274bf01e50a0f6ec1adde515b525",
+    "4a0eca7f153e27d7ce16c390157c288e3a86c4e509b502beec59520ff054ecc9",
+    "d539a0c2a092d34ae07cac0656f15cf4f4dafbecac455c101f0368b51638e5fc",
+    "49b245f5d199a75b2b6a1637f995bbad9d7089adb07402620a8807fed32c2617",
+    "9fa242f3e0ee762a6f0d12834af07f56d2317133fd8f162fa6b50586c5c9b549"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-      "title_ko": "엔비디아 CEO, 중국 관련 미 의회 초당적 조사 직면",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-      "ts": 1796571938
-    },
     {
       "source": "FinancialJuice",
       "title_en": "US attorney general Todd Blanche on Nvidia: not aware of Jensen Huang or any Nvidia official being offered pardon",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 대통령, 신임 석유장관 지명 - IRNA",
       "url": "https://t.me/marketfeed/1091763",
       "ts": 1796639311
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "IonQ, Rigetti jump on UK quantum deals, AI encryption push",
+      "title_ko": "아이온큐(IonQ)·리게티(Rigetti), 영국 양자 컴퓨팅 계약 및 AI 암호화 추진 소식에 급등",
+      "url": "https://seekingalpha.com/news/4679816-ionq-rigetti-jump-on-uk-quantum-deals-ai-encryption-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796639525
     }
   ]
 }
