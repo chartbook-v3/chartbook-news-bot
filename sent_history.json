@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796725442,
+  "updated_at": 1796725602,
   "id_hashes": [
-    "24dc97db1715393ae7dbfc705df5b29ecee5ca2e3ddce5cc6da823a5aed937ff",
-    "074c59d433e74514225ee91d56c7cc8c331ac825855f4e64531f92ef22defdee",
-    "fbb2972cc860a2c14516b84e807ad5d5a3b5b714006e84810b107910bd7d07b6",
-    "368261d1d1dee8611e19b3f9dc7df1038c1ae3ad28a6890c9c0d77ca722cd988",
-    "9210d1dd2017465a3653af870d76a93df1ba6525c1f2c4108b156a3957a7b705",
-    "d119c3c76ca3f903013832aa95dd3f2093721d6d2adedd5cb719feeda9271f79",
     "8e025a0c065878aaa15dd971b8f86a0fe9872782815b93e82e8301b5d695a574",
     "07364f8a9b2b853051a6fe6ddc0392724175c8780cd5abfbd39227593eaa8a88",
     "3f3d40b3b84c51ccfa533782b5d9b72b9278fb76bb98158831c48df78f363ed6",
@@ -4000,16 +3994,15 @@
     "216eefe88094869d5f17dfb61d3275f15e3581e4038082fb20fbe56f831d301f",
     "212bb1deee57a0673f26ac87e384f3bf05e8f2728971b1a42fef76feb784c04f",
     "671f455eb3d429621436dced0102be250a60b4e003321b5dc64c272f9920300f",
-    "686c1850f7e47a5a9c11f56f325609828bffd0ef75db8899674d6e2d1530b914"
+    "686c1850f7e47a5a9c11f56f325609828bffd0ef75db8899674d6e2d1530b914",
+    "72ec1fb68bccd0c39aca7006418814ce4248a6259e7488f4303b2de2913c5517",
+    "d03f32099fc0cc7fe5a0b09db91ac351ebf167c6bbf46d0233217f623439b55c",
+    "82c29a14cd30a2588e65df76ec9197ab9437b1f39f4adca200a21e13f8804d38",
+    "2ae5db4b4043051928c05241160c03ba0d179257bdec235a1d25a834bd34097e",
+    "83436fc32c638105a617ef6a51ae485065275913646bae6b970eeda2f4a9739a",
+    "ea7a8cf705f5325fa456b934b56d3d17804a0aa182ee4c9b0d797b3909d8fb36"
   ],
   "title_hashes": [
-    "0311e6c4ec0e44237588a8861eb9ccd6befa396867307fd532546a32e21795a8",
-    "be0b05a3b07e77ad69092ae061ab4032459e0808ab21d9a486bc0ffb6035f83a",
-    "760e58359ef040146dc03e4084d2ab2ada772478bf893198593499ee913bba9f",
-    "31944d318e83c47f1434a86bc4b7add8acbd0d96e9728350aa503db019b17ac8",
-    "03319d18080b5cca1349b0d25a96c622824cce146a400c6593a94911e2308c4e",
-    "9fbd291030e1929a87b7ddbba8600d7aa5639e291be9149bc01a208366a95bf2",
-    "ac35e077ae8e85a7e4ab13a798a27323434cd7eeba8a950412a7da6dd3540c4a",
     "73680461a9205dcf52a82ee420f0e9ece8f6eae317a9a6a3dac9a8d6ab2a6e95",
     "d55e43e723840345b912feb30e24a55403b48f22d9d7c87ea7eb735f1a05a418",
     "0cb41a7da02c605fa06763c463b727084a62539b977c5d2823bb405b615aa22d",
@@ -8002,16 +7995,16 @@
     "e77bc580bebd5e30321918bd5ad455b9573b9fb326f4538a733a9042b8e83e6d",
     "c87381314ee7cda137f7c5a0c234691184f881bff5e98a029b52327f32b28611",
     "247a83457f902fa14d9a0327d51b2c55d49ea3fa567379755cfe0db45ca9f906",
-    "e8c9f2d14f5141ffa8060d446aa24ae7d3ac0c74130613cb892933130d3675c4"
+    "e8c9f2d14f5141ffa8060d446aa24ae7d3ac0c74130613cb892933130d3675c4",
+    "27649e7172b27d22cf1625eb837c858be61c411056ba2e776e0a955e8cce13ac",
+    "7da429f51e8771e681f1183658155ca4193e15a605201b64bf0123ca47358f61",
+    "f8d90d8e5ebfd34079905cf4b3db45436e0794204d265d9d2e86f34b93633b65",
+    "fb4a10ee9f27b0fd947a379211843f003d593f5bcbe69b64383b252fc13feafc",
+    "6471cfa7e4f17fa3468a4936d129ab6caf75763847f63d5f63b0e62b57799921",
+    "12ba1c1ddb7f4abe3138ffc6634c82048a05d4610d92f2c756174efa489de835",
+    "24e1dc093f3733559332be5596cfd8a8c49b12f11f16aeb2733c49c35aea16e6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Momentum Acquires Samelson",
-      "title_ko": "모멘텀, Samelson 인수",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Momentum+Acquires+Samelson/27444505.html",
-      "ts": 1796668406
-    },
     {
       "source": "9to5Mac",
       "title_en": "Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out",
@@ -15004,6 +14997,13 @@
       "title_ko": "줄리어스 베어 \"비트코인 매도세, AI 암호화 위험 과도하게 반영\"",
       "url": "https://t.me/marketfeed/1092659",
       "ts": 1796725383
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "S&P 500 Ends Lower as Tesla, Nvidia Shares Plunge; Investor Sentiment Weakens Further, Fear & Greed Index",
+      "title_ko": "S&P 500, 테슬라·엔비디아 급락에 하락 마감…투자 심리 위축 및 공포·탐욕 지수 하락",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/63943721/sp-500-ends-lower-as-tesla-nvidia-shares-plunge-investor-sentiment-weakens-further-fear-greed-index-in-fear-zone",
+      "ts": 1796725601
     }
   ]
 }
