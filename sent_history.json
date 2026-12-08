@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796749343,
+  "updated_at": 1796749521,
   "id_hashes": [
-    "13240d39b10ead7d89d67385200bcf4c551ae48a3709354b1d6601fd52f6d2c1",
-    "2c276a3951de5f092159fd484f4e0f230cf07d208e4854df70cf27223a204679",
-    "90754e2d9ef5ad199747a269140b6d9c1b43a6438a95ff1dbdc5cefd45af4954",
-    "5713602e2471bb0e8d911e7101205a2e76ee30f1a5197e395577140b904b054b",
-    "21c924e4927cbd455b8d161702796554fab7e8fa8b1a653894db028b37417dfa",
-    "1667360a3f30736a8b453643cbf9eb9b936d7463254a993ff14e010e51e93b98",
-    "4c0bfec85df8a5fe14479dd44f2187d45fac984f39bcfceeb45ce78e7988e221",
-    "8ab75809e3265f2d608e7ac6bb1656be230eff7f97f976eb3a7ac3fad530d663",
-    "24b58f52948f0c814d6a0de6a3b068c9676d9145e65c685771e1e83ffb77c647",
-    "2314a009af9104466a37770174f143eab5acff88572c33b908996813a6ee522c",
-    "9fb3d1c5c57d0ebd9bc1f3c12d2146c9fd641edeead3632aa981dd7a6909b633",
-    "55f17e9379fc428e128df5969b2dec3051455f55e58f2f3c27219abe631c2a2f",
-    "8dc1976d31be242aa897a8f670a4e6b368c2aa210dbbd22db20e4a8649d88d72",
-    "f3abef081451f388b8859cc1a295b3d028af0cf2b0f2a70fa55a1438eb018827",
-    "0605b57f1f73dd0457ca8e3b956c8e11fac7aac56a530eadeee73a650f2e4c0c",
-    "62ec5e682693a4923b5ec160b7f1e3a8c47c01250600704de8d85ce16c87983d",
-    "65918c9dcfc21f000d2a83c8e14fe5823c425f4400c3dfd891f35db650d50b3d",
-    "a658a04b6d6fb20512568088782803af83b3f1df1aa40aca75f5d8c25382cda9",
-    "bc7e407da7eaed74db46f14af3bc3fdf95d45e01f53f24bb843f8f506571b878",
-    "2e0a759591f517022f56cc49ab5513bf571158b6b9775572089c88e23d3e6086",
     "599ad4ecbc4af0edc8c155917614c1853feacc927c8d37d22ec48747dbc9e4e3",
     "a8bf2cc0d2af66b5382b955ad18616fc0c801b5a586f964f7d9abfae01941922",
     "0c5641153d1555fece57866ab4ccdd4c5a680e24c058acdd27851f37bb158f35",
@@ -4000,28 +3980,29 @@
     "9426951e1023d3f73841af7bc24401ad9dbe994a189142fb716e90f3fece5b2a",
     "12a5ae8252ad192d67b5704b2e28b1a4a4cf999e06fc11fdf5425e6985d38abf",
     "ec65ffbfd6a70e9f557d721314a69fdfa10a953f7a17d69da68d5bae016736e0",
-    "1468cbc3cb95ae3a18733d43f742f7059b2fe62c4474631b0150102cbe704661"
+    "1468cbc3cb95ae3a18733d43f742f7059b2fe62c4474631b0150102cbe704661",
+    "b737f5bcebcf9b2dd6525c5ee705dd56a48b771d89be05a98fd7d146106ed354",
+    "77521c961ad6f0f1020600315b4d0eb8de9adca15db198a8c83e85ab6bc52fe1",
+    "7309a7ac1dd43f7e1593f515f0093a0c11ff3d29baa2e57bb5fc36a85d37dde6",
+    "84bc946e33f770d3aa8ca63eb6a6f05ccf3b4f318a56c5227c8c8c6d1a164ead",
+    "a65330ed8ffe3b7c1623ce70091e9fc732f2bf5a568d9c8f1f89560f38ef9880",
+    "5fede462ee75ccc9d4af246c6e8ba7809a75d10786a1f2b554aff6556122129c",
+    "90f3e1a87fd14c98d5e42c5b3d58f7a0b645589cbd2af43215a7b4455af34143",
+    "19d8ee96f8ee48c1af11edffe1e306d9284b7430785bc9cf03fe0a396b708f70",
+    "3e1d6b1b9a1d2edc7b807e76a00f120031c9edf31a678f6a8d302391b221b6dc",
+    "66ab3b8df9a27cee7b9592fa4c86b8bb67d8c1faf17d545532bede3aad3fe2b2",
+    "9e42b3c3a6830cf917a7a577b3e6a2567b0208c7a808ade3b04a05ed4abf4b28",
+    "aee8a809053f2daafc768492c8c9e470497a928c2568155b9d15778c9eb33b81",
+    "8a20078c6b41d8fd0d94f9df37ad4170841cc415a3676537cb8ccc2f71cf7a80",
+    "b4ae4755e1443bd4b271ce8fbe96c26a0192ad623e0394e29e796da9e89e3667",
+    "988cf542f17641ee2ec9fba06187f4cf7582bc44d2923d93f89f8b75c98e85cd",
+    "830e1c568b13cff89c3e28dd1e4280ba1391a1da6e311af5231ed4d1273b4e66",
+    "af92870e0ca74e3b60b1aa9ad4cb7722a4c82e17e7e51880584e7c5e5138a53e",
+    "9dc293dca0dd5b2cc182a40e4918486276c86ba1b6c4a269f9ee3f0db97f46a1",
+    "ae21f1c5881c8101b5892c23cb7dd5d3c1b9c86bbcf3f62cf4405e5695ff4b8c",
+    "a489f4a4ceb6b549282c4aa6c27adad85dc03837d44cdee56e1e876004b3bbdf"
   ],
   "title_hashes": [
-    "c89ff4d767245171d2301e9b9dc961dbf2970ee2a7e8bd5fb4814eb0bd26901d",
-    "d6109220ca516b15146436b3d3bc167f8d1d2ed4bfdb5793a758be0a78f7edad",
-    "6bd7ac3e7cc74d3f1e50a0d9e9c78a48a620c1a4d1a96800b83f8b4cafa9b32a",
-    "3ee5513158cb22e89f7fb8d67e2205e928100bd544d07f15b0df161a93391f71",
-    "a3d955bf4d1d2cd84704ade9bc502d1a9ec315d1ef083689a6fb9a7050535c8a",
-    "06f5e16fca3157c2bb76b31ebc48fd1238f053f15991af42b82793c5430991a2",
-    "9ccaac4954f67aedc4ccd119e62e25f85b20e08ff48abc3cde887c6354423994",
-    "84cdd70faab91ce93f855ffd56b9641e2744e3d5c8048e3cfca3e3dfbda647e0",
-    "4f8658ca51f8488aa3d6ab3f5e31eb12a150b010dba0e414dfa67668aa9c860f",
-    "c966f4e876ed3867a09edb60265352833d732ed4ad16fe4f55d08a67399a7b3f",
-    "60c9b506785c03b18f32447688b19d7e2441d5b128206f7b145297e6f74bd6c2",
-    "6fa95b883d1731153eb68002264c64bb6bab3149eac9f3a6978d93a708a254ea",
-    "b2b042777a2542e099c8de2c3d2a633424eb95ef711ffcfe12814ab2c97cd299",
-    "82630db707e09b790c7a7954bc56f9f814ec9ebac93b9f42e62453dff3548c59",
-    "76c3e59f95bcec4066a359197e4e1071de43f448d8aa2edd830154f713071eba",
-    "93fd52fe285a81c7161b624bd6879064fd00aad62704c7569dd3d60746b08f72",
-    "db1fcbc54329b3fc7787a795ad76ab27aca4894fece68c2a9164898e61ede795",
-    "92907adaa6dd1412f4be1c011d17d03a55f3aa4634b991ea7e0ae1b92f5dd10d",
-    "732fceac96b67b49c58c79db11142b36aebd7ded22b3671955fb4b34b302728e",
     "2f1d6054cea57b92937901df6ae4afda4b676a9e1fe4bb6866c0c039ea4c5ce3",
     "3fe0f527ddbc1a4c5e6524c66cbc4a0d622ab20193f1c283db728a02d687bdad",
     "40f1f111ffe53de9638c4f567cb5867a12cb0fb7ec3c61a4d7f1f43ae450c035",
@@ -8002,86 +7983,28 @@
     "3851ac0a01407e2956cc73090e0895999fa108305cc75b73f11e1f2ef0f4a0d4",
     "f9c4030b1b3fee2ab9ab627267cd7cf69dd4b6fb04368e3959f36e2125ddc13b",
     "239b75359e10cc1de6aa78d335a86a642bc34d680c28a04f32446987a9248870",
-    "901e5070fd3676aec585f22f9123b93dbfa2b3f7e60e07af96d5c9621df91819"
+    "901e5070fd3676aec585f22f9123b93dbfa2b3f7e60e07af96d5c9621df91819",
+    "6343b63acd14f5e9dacf47798fcf9e01bfdfe1694619154cc0e6a9161ba03f34",
+    "0f1d925b7fe5271dc3b3a3854f50f757a695e6882cd708c1c31dd455f718a249",
+    "351df8ca5259743824e328352f20e2032f56af0d9c019e2a7f24e6d5b269e582",
+    "f7039300102b86792e70198047ee48eb05893b3bd08a988605715dd6581a03e1",
+    "22512254114b173061c224080b67c13ea92f94da5db1319951d1a3bd469e84cb",
+    "490ffaa4db7f7c5fb3862856302a663ec43170277811168bccdcc014a0e46b12",
+    "2ee4af677fe9bc81795b17cd890a2ba3db5c6da4aaec5113255fa2b796ac7ac6",
+    "b2006329297e08752b3b5ad81b305da2e7d35945a216ff066650bf4bd65d473a",
+    "273bf13a541e596bc951dff686e5907ad1cb106b1ec459e0fc3964ba3b881b38",
+    "efc9987d71c828a4424eda6b293a55f38709a693b1a00a27995234c1c828547d",
+    "c47257f0a3538c2c544f914c15829c009225e2293908367c32724fdd4ebc031b",
+    "367b6836b8cbaa4029e748c9a4e03913cbaf986713864a596e7ac5b65e496cf6",
+    "1643038d2f863a3ccd220d5c768ec0e40ba130b1136d20d4090caaf93f07c93b",
+    "47e2e33edf31f8f664eba24e8c5ce9982e024713af6179e73a315d4d801fcfc9",
+    "c188161623b9fcd4c36017cf67b600b065dfe493b726ead0cac1f1622f794d40",
+    "c1d14c133dbee4890da506239b4f948d68358988a726635b36b15742fadf837a",
+    "b45d1956f0058a6d7e60aa158c0ceeab8582f16991fcf1685d13ac499794416b",
+    "c01b4c6e67602eae07a0f460bddaafac27274355146fda7618d9b4def9fe6ddb",
+    "8da22855fb5614413235cd4a68e6d0e7fddc04e5018eb5332bde758001c3e432"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "\"저스트 캔 두!\" 외친 이용배 현대로템 사장…\"K-방산 수요 지속\"",
-      "title_ko": "\"저스트 캔 두!\" 외친 이용배 현대로템 사장…\"K-방산 수요 지속\"",
-      "url": "https://www.ddaily.co.kr/page/view/2026120812393577153",
-      "ts": 1796702442
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Ross Gerber Says Micron Should Buy Back the Whole Company - Micron Technology (NASDAQ:MU)",
-      "title_ko": "Ross Gerber는 Micron이 회사 전체를 다시 매입해야 한다고 말합니다 - Micron Technology (NASDAQ:MU)",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63941520/micron-technology-share-repurchases-resume-ross-gerber-buyback-cash-flow",
-      "ts": 1796702446
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "LG엔솔 셧다운 매출 차질 최대 3천억대…美 선복구로 충격 제한적일 듯",
-      "title_ko": "LG엔솔 셧다운 매출 차질 최대 3천억대…美 선복구로 충격 제한적일 듯",
-      "url": "https://www.news1.kr/industry/general-industry/6379649",
-      "ts": 1796702448
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "'햇빛소득마을' 발전설비 전력망에 우선 연결…16일부터 시행",
-      "title_ko": "'햇빛소득마을' 발전설비 전력망에 우선 연결…16일부터 시행",
-      "url": "https://www.yna.co.kr/view/AKR20261208056200530",
-      "ts": 1796702473
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "30-YEAR JAPANESE GOVERNMENT BOND YIELD FALLS TO 3.920% AFTER STRONG AUCTION DEMAND",
-      "title_ko": "30년 만기 일본 정부 채권 수익률은 강력한 경매 수요로 인해 3.920%로 하락",
-      "url": "https://t.me/marketfeed/1092423",
-      "ts": 1796702539
-    },
-    {
-      "source": "한국경제",
-      "title_en": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
-      "title_ko": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
-      "url": "https://www.hankyung.com/article/202612086022g",
-      "ts": 1796702636
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Intel EMIB-T to ramp production in 2027 as EMIB targets 14 reticles",
-      "title_ko": "EMIB가 14개의 레티클을 목표로 함에 따라 Intel EMIB-T는 2027년에 생산량을 늘릴 예정입니다",
-      "url": "https://www.digitimes.com/news/a20261207PD236/intel-intel-foundry-production-packaging-2027.html",
-      "ts": 1796702771
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Ford's CATL battery licensing deal faces scrutiny under proposed US vehicle security law",
-      "title_ko": "포드의 CATL 배터리 라이센스 계약은 제안된 미국 차량 보안법에 따라 조사를 받게 됩니다",
-      "url": "https://www.digitimes.com/news/a20261208PD210/ford-technology-security-vehicle-catl.html",
-      "ts": 1796702776
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "China's supercomputing push shifts from capacity building to pooling, on home-grown hardware",
-      "title_ko": "중국의 슈퍼컴퓨팅 추진 방향은 자체 개발 하드웨어를 기반으로 용량 구축에서 풀링으로 전환됩니다",
-      "url": "https://www.digitimes.com/news/a20261208PD218/capacity-hardware-zhengzhou-shenzhen.html",
-      "ts": 1796702783
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "ByteDance, Alibaba Cloud expand AI workloads on domestic chips",
-      "title_ko": "ByteDance, Alibaba Cloud, 국내 칩에서 AI 워크로드 확장",
-      "url": "https://www.digitimes.com/news/a20261208PD201/bytedance-alibaba-chips-cloud-training.html",
-      "ts": 1796702789
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Samsung rethinks SiC, GaN chip plans as key executives depart",
-      "title_ko": "삼성, 핵심 임원 퇴사로 SiC, GaN 칩 계획 재고",
-      "url": "https://www.digitimes.com/news/a20261208VL210/samsung-gan-sic-power-semiconductors-business.html?chid=10",
-      "ts": 1796702793
-    },
     {
       "source": "DigiTimes",
       "title_en": "Japan targets physical AI leadership as Nvidia, Qualcomm expand robotics push",
@@ -15004,6 +14927,83 @@
       "title_ko": "Google의 Nano Banana 3 AI 이미지 생성기는 사용자 정의 스타일과 일치할 수 있어",
       "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
       "ts": 1796749342
+    },
+    {
+      "source": "WSJ",
+      "title_en": "OpenAI Is Stumbling at Exactly the Wrong Time",
+      "title_ko": "OpenAI가 정확히 잘못된 시점에 비틀거리고 있어",
+      "url": "https://www.wsj.com/tech/ai/openai-is-stumbling-at-exactly-the-wrong-time-4bce1c8c?mod=rss_Technology",
+      "ts": 1796749371
+    },
+    {
+      "source": "CNBC",
+      "title_en": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "title_ko": "'5%를 가져가세요': 연준의 다음 금리 인상을 통해 시장이 계속 채권으로 이동할 수 있는 이유",
+      "url": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+      "ts": 1796749437
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+      "title_ko": "AMD 주식에 대한 Jim Cramer의 조언 - 또한 J&J는 투자자의 날에 낙관적인 목표를 제시합니다",
+      "url": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+      "ts": 1796749440
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+      "title_ko": "AI 매도에 타격: 데이터 센터 구축은 이 주식의 절반에 불과합니다",
+      "url": "https://www.cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
+      "ts": 1796749443
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Google: Image model Nano banana 3 is rolling out globally in Google search - blog. $GOOGL",
+      "title_ko": "Google: 이미지 모델 Nano Banana 3가 Google 검색 블로그를 통해 전 세계적으로 출시됩니다. $GOGL",
+      "url": "https://www.financialjuice.com/News/9885238/Google-Image-model-Nano-banana-3-is-rolling-out-globally-in-Google-search---blog-GOOGL.aspx?xy=rss",
+      "ts": 1796749446
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Phison stocks up for 2027 as AI server demand outpaces a retail SSD slump",
+      "title_ko": "AI 서버 수요가 소매 SSD 부진을 능가함에 따라 Phison은 2027년에 재고를 확보합니다",
+      "url": "https://www.digitimes.com/news/a20261208PD233/phison-demand-2027-retail-ssd.html",
+      "ts": 1796749502
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "Samsung, Panasonic expand AI server supply chains in Southeast Asia",
+      "title_ko": "삼성·파나소닉, 동남아 AI 서버 공급망 확대",
+      "url": "https://asia.nikkei.com/spotlight/supply-chain/samsung-panasonic-expand-ai-server-supply-chains-in-southeast-asia",
+      "ts": 1796749506
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "엔비디아, 백악관 기부 5배 늘려…美 상원 자료 요구",
+      "title_ko": "엔비디아, 백악관 기부 5배 늘려…美 상원 자료 요구",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120820441689559a1f309431_1",
+      "ts": 1796749511
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Google's new image model Nano Banana 3 brings non-destructive editing chops with support for layers",
+      "title_ko": "Google의 새로운 이미지 모델 Nano Banana 3는 레이어 지원을 통해 비파괴 편집 기능을 제공합니다",
+      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "ts": 1796749514
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims — Eric Raymond says local AI is OpenAI and Anthropic’s ‘worst nightmare’",
+      "title_ko": "엔비디아 CEO 젠슨 황(Jensen Huang)의 오픈 웨이트 AI 추진은 섹스 스캔들이 아니라 게시 중단 노력을 촉발시켰으며 오픈 소스 개척자 주장 — Eric Raymond는 로컬 AI가 OpenAI이며 Anthropic의 '최악의 악몽'이라고 말합니다",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+      "ts": 1796749517
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
+      "title_ko": "미국은 Nvidia GPU를 Megaspeed에 판매하기 위해 전환한 혐의로 3명의 남성을 기소",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "ts": 1796749520
     }
   ]
 }
