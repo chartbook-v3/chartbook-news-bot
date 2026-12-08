@@ -1,30 +1,6 @@
 {
-  "updated_at": 1796754318,
+  "updated_at": 1796754475,
   "id_hashes": [
-    "b2c329ae80c3d4b4b386ec94a6e97d82f262fb512af9601997c867da05aa4ab5",
-    "6a35aeee5cc4bade0d1d1929c64a6cac87e638b40959460cf89bda34c3baad30",
-    "3cb2d89a7d58f5fe6648bdf1ea5c865aefdb07905d59994255b9ca552f095d8a",
-    "83f2c3d7f4c9c82afa61337b6a86dbc9a62e0034d710c2e1d7b18d1de0e9ecac",
-    "6aabe6b5af193a40ed6765ecfbcbf5b8ccd63ea57425902351eb9ad1b9dad616",
-    "519ac567cac7f18192b744e7cfa3cb3f01cb1b45be6e82ebf2f36f8792d8cfd6",
-    "cc015dc6b573a3fd64636d84219bb159d236b0aaef95c46d7ae0bbc0f5e76119",
-    "d13dafb47b55ce041d109cffc1b1d9c1635693fe5284d851ae1ea61ba011a43d",
-    "e9ac791788c36847d3ead4f517ea771a08faeafee273bd6e55fb16ae36b7f99d",
-    "7d3586a3350b41ff78506e196f07247fe070e3bfdfd79f5db240a9efa63779af",
-    "669a0e07ed10e89814408c7e38833ec34650ebd58202d8afa05d192d056610e8",
-    "537a5530c6a3ff158da6402d09a53f4f3c847ec29eebbd4bd27f6845dcc93857",
-    "6d1c6e324de54415ac4e373a723478b0b5b5f7a452a91a73d2807d2f7da50b71",
-    "7cb185a3416d05b5b6fe8443757116e48e8bf3b3ea37d804a1895351092148f4",
-    "843003a6ce1046d330361ca38187e62fc74a46e1c2f55ec7add1c366f3068e8f",
-    "4cd2502684aa17198093fd2645ca29e7297c0ebe6123bb5568c6144c88ab116f",
-    "f090d014c533522ab121d905cf5dc945be6faa1923c724c0e349bf4ff664bfd2",
-    "ca54673bbce6098d5b0c69d4a1c9ad46c852a238f8b28d941ddbde4b33b92beb",
-    "e45fe7fa7d3442eaa69ffe9c0d20aadd61f686620c13671b735b22407fac07a5",
-    "ba898b0da3465c1aff3a8ab8757d08a3fe3c5f9938708faf8ecb133cdb63de14",
-    "c0c918b33af37edfe6ae3c944d353b82831f2bf0a9845094cc7a798eda7ded15",
-    "cb0e16c1061ddc5029639a1f713a860f5a08e907b5e5d4144119e5eb7dc6f01e",
-    "0ba5b33ce532d8245dfca42a680400602e7c666722827e4679a62e7ecb24c12f",
-    "e869586b5d26a102e6338d88e9dfc291ff026a8f0ec1344749b7c076b3d2c03f",
     "ea42a81be9f1cdcdd0a4f6d9e6fa5974d3e4b11c5b10baae20d7663af1ee743d",
     "c8c355c835d1d284ee8ac64a449813cba72bc65664c82ddda65a56712e40470e",
     "0adade8b65dc56b0afdc01d572573427b5bb017607ee9a140c7263ce0f2bfa94",
@@ -4000,27 +3976,33 @@
     "1317904d0e88510cc105a49dbbefdad4f8d45706c5db0d70f69b648a622e24d1",
     "f2a42c90fbe79db70a5bce1bd16c50bed52d179bbf10cdb85e478e23b9fd28f4",
     "228489b6bef69cbb3e57ec7fdfac24e97169e5be9ebea85d5c912c28cc2755a8",
-    "bfdebbbc19b3f1643358f1dab8fe3c0c2a92de24fb31bf64490a4032901d0528"
+    "bfdebbbc19b3f1643358f1dab8fe3c0c2a92de24fb31bf64490a4032901d0528",
+    "fbb39983aa5d7d9bad5909243057e42a3d0daaed32fed7bed483ceabbfee9904",
+    "24047a64a536ada6a4d3575914435153621be3d483ab6910c7d06f56fed053d8",
+    "6c54e6d186bcfc759572a1225633b8dabc68b12bdf04e67992b88ed011b7112f",
+    "8308e3a1867373f5eb746fa6f725f5d24216f7ea035357221942328f0432d8a3",
+    "c474fdc0443a1afc8dea36262e5a7f22e01ccbc94a80b89e1986f824fb584671",
+    "487ffc5ae4073439148b48dc6e4c7df76d8f47f646b78eefbb3988cdd976b6cb",
+    "3618b14383c11b26d4ea25272019f74f25e41386cb9aeadb975ffd780e23fcf6",
+    "f36dcb148fd0c3b8465ad1cf3023047f4eadb10da0d9e3e6d2a54180bcf32575",
+    "5d19d70ffa10cb3e0090354b7c3b71570d6d5b316c256af3485be381ba76d6b1",
+    "ce3a02da2ad564b83ad672181c711ba9048aad93fdd0213e15842a7200c8b765",
+    "409b8409a83341b3ef07da117f6208544c5c8b520d53956aff3819894f8920ac",
+    "12cfab748e4011fd7e19ac3aacb8554ed00e436f089f54e7786a7b1bbfa8d4e9",
+    "9f6fe9b998913fc9e2183bc68fc12538b7e8f1605a39d7abf35a07e9d78865c0",
+    "215040e3bffd636febe2a555253797443d83b8f01cb06711ea010fb82f5ec0af",
+    "0ffb26b19e0538a935dce483ef4d2a92a304dd80d9875dff3b7418bd1af820ef",
+    "1e3a99e258fa17cf1f621640bc5b5371706b7a482fd8b6c04a6aaf3759dec432",
+    "7dfde36de030fa7c5bb9f56033952002ed8f048c3c77e9cc162c01328b3fcac4",
+    "ca7f3c05ce9de133319da8c09b14786a648fc7d8fadbc0c8e529ef341288c9ef",
+    "4c1f48ddf659b71ca365474416fd3699a2f61389a7584a93d007cbd264e42a93",
+    "e8bce64c22b8ac21d8c7552ab22cb66deaab0306669d9473b90f3761ce8835a0",
+    "1f7a6436589bf0cfcbdbd3deaabedc5755c1b6f0fbd56d0374e4c6f05f226793",
+    "30b6d18d1b9b6a5467a8e4f68cd47ec374d2368e9ed1d76ce4d32e813514bee9",
+    "61c04d88ff46d96984ae796df694bba78315b6e83e2feb4c52d77a54ac85b967",
+    "ed3c2d9bcde39691f2684f9f0b4af341ab7a4c4c66dcf9ce98c7ad457b45cd79"
   ],
   "title_hashes": [
-    "9647e5aa8496f9eaf0a4d330147e23f7a949275a2e0dfb9004a58d90019c3b7f",
-    "c8b2776d6317c4a71d53ef190225a866a4a3d9ca99dbb6b21d7eefca1d251244",
-    "99efb5e27dc5d4db4c29f617226b55aad3d4658e62d3d3ead897265398d4ed9d",
-    "545ef8832ec9e3ec4a18e88b6860e30719acb23cb1b7779f4d4eef5037cbe1f5",
-    "4fd1f5d468514c7754f3838aa483c2863f1d4e4d3deda9b0e529d000a44425cf",
-    "f8e07b6b565222b913446ac918744163dd22dd4d6b81656df6235e6ffeb6ee67",
-    "7ff6e62a1abece66dfc7611a404c507d332b2bf3e3f1afa1fca2edfc413071cd",
-    "5470f2b8d6e9a2c151cc9bbf72cde779226fa0701eafa934cdb26931e2995e6b",
-    "340331b30b728586cdd699ad75553acff33b44e04317a00611266df1831fc20d",
-    "50e3300e9519988b40e79044967b3cdcdcd2ab9eb8b1d5349617213e73733365",
-    "a894d90ce0f2cdbc012e8e0ab327a18ed5b12d8805025d583f8002619eacb05b",
-    "309b4f6b2a6c8cd7dcffb8cd4f28547753a015aebcf7c92d9fa89484f3e6095a",
-    "e1dd18b570a0846d14bc3307b65d118053dc77718268205515a750e743d8154f",
-    "ba0dee93d459c2656e0c13fac42172af44c89950a8b5ca8dd570b9f961579fe7",
-    "e8d81b0863ed45301af6fea65600223b183b7680c8f73b299f4abe211b3ad071",
-    "ebe5944a06aa5f6ead7da1f780faf88c80de0f9617713157f33096ae3b87e0ad",
-    "1411fe445e22f7d72c13ca8de76d13f02a8dcc4fd86e5d0466e6cbd41fb952fe",
-    "96edec4a6073b081fd0c97a375f8f907d53c3a7bd31089717f768499d307e7f1",
     "d1f52b3006ce10c1f154a7a7f273c2db560983a021ae38ae3839f61b44738a99",
     "97b483af6d32e391337c6464d073b71050725bb6f3a8d893ca7815fc1deca4fc",
     "dba5200d5f6f728436c790fb11751b769800e2773ab4b5e6d8e5bc632e8f685e",
@@ -8002,72 +7984,27 @@
     "75f412d4271702777622821e0a86b0e9033ca9a0886555ed7c689db74f653d92",
     "caeb8135c82b6453184f9d8f3b4ca81e15d99f76b4fbd6ac3bc3af745d8b6369",
     "c32c12964bbb0736e528c15c879477e871e3be03678cbb4fa58e35f66a14f29c",
-    "614cd18b88773d361b819092779c16b4181e3632780bd406bc34d0b6772dbb95"
+    "614cd18b88773d361b819092779c16b4181e3632780bd406bc34d0b6772dbb95",
+    "e999e5db5f77d04eefdd210bfa686931acd998f9361e02935451170129ac090b",
+    "9dcb83cc43d8036eee0ee39fd8377cbd83f3bbd465ec7993e8ccb8ceba65b582",
+    "89050e1aeb6366979455a3420ad04cc7e064e1f18d335b8b98aa1c0169450b20",
+    "e46b280b8132ba02bb56d5b458a611e77c12e656df98ad228315034c34796d65",
+    "5964c7ac50608171f2fcd5cffe2958b21312abd6e25de02149c50754b6758017",
+    "bcb88c06feb8365e9b91164e564d0d1f5a735c4c2087c93f69f05a094d8b88c6",
+    "b57505a7b293085ead2feee8524fa8b64ea5a758d9bf5307cf55db7b4078d5b7",
+    "7d953171500b1608cd10540fcab4cd700134afb5433b03b69df0be09fe6d0cef",
+    "6ac6a8334fbdaff4c7665d188bdc04b25818e7d99d850b1c9ae8c92e72b8e252",
+    "e5a7c82a486e57651f5765e5c1a79ecc4baea3b027dd258433edcd9abcda9e30",
+    "776e34862d325ca133e1328934330bc01d9a70003eb76bf32a6c93eaf38af4bd",
+    "0386292f58f1a09efc060cdaba8d8791cb521416be46bf1bbfa5f4a278c860a8",
+    "e2114f59869a6a2103ac4d28f061d382b9f544afcfdbf7327199511e6448d79f",
+    "ae1e25b0b46316bfa16028bdf08ef81787ffbe194967a77004c19622366d07fe",
+    "fdf1e2e8d6d77e52c06e817881b380e93a29f270cfb83260f7d30dd2f3e00985",
+    "cdbb92545150576f0e728687d821fd692937f53f962f94635c550115a9aa33b8",
+    "0b34849cd257181e117b0c35f66c3d518bc78c136592cbc2ebffcb2633ca7bc9",
+    "36693334bb02d61bd0066aca73a27b5d53e6cb060550f119d7c462c009014158"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FT",
-      "title_en": "CHINESE SMUGGLERS REROUTE AI CHIPS THROUGH EUROPE",
-      "title_ko": "중국 밀수꾼들이 AI 칩을 유럽을 통해 재배치합니다",
-      "url": "https://t.me/marketfeed/1092519",
-      "ts": 1796706313
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "India central bank allocates bids worth 1 trillion rupees at 14-day variable rate repo auction",
-      "title_ko": "인도 중앙은행, 14일 변동금리 repo 경매에서 1조 루피 규모 입찰 할당",
-      "url": "https://www.financialjuice.com/News/9884327/India-central-bank-allocates-bids-worth-1-trillion-rupees-at-14-day-variable-rate-repo-auction.aspx?xy=rss",
-      "ts": 1796706373
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "A股半导体芯片股持续拉升，敏芯股份20cm涨停，诚邦股份、士兰微、博通集成、瑞芯微、新洁能、三佳科技等多股封板，华海诚科、摩尔线程、艾森股份、盛合晶微等多股涨超10%。",
-      "title_ko": "A주 반도체 칩주가 상승세를 이어갔다. 민신 주가는 일일 한도인 20cm에 도달했다. Chengbang, Silan Micro, Broadcom Integration, Rockchip, Xinjie Energy, Sanjia Technology 및 기타 주식이 시장을 마감했습니다. Huahai Chengke, Moore Thread, Essen Technology, Shenghe Jingwei 및 기타 주식은 10% 이상 상승",
-      "url": "https://wallstreetcn.com/livenews/3211935",
-      "ts": 1796706376
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NOVEMBER RETAIL VEHICLE SALES IN CHINA FALL 23.1% Y/Y, INDUSTRY BODY REPORTS",
-      "title_ko": "업계 보고서에 따르면 11월 중국 소매 차량 판매는 전년 동기 대비 23.1% 증가",
-      "url": "https://t.me/marketfeed/1092526",
-      "ts": 1796706442
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Australia's Economy Weakens as RBA Battles Inflation",
-      "title_ko": "RBA가 인플레이션과 싸우면서 호주 경제가 약화됨",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/australia-s-economy-weakens-as-rba-battles-inflation-video",
-      "ts": 1796706530
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINESE AUTO EXPORTS CLIMB 46.7%, ACCORDING TO CPCA",
-      "title_ko": "CPCA에 따르면 중국 자동차 수출은 46.7% 증가",
-      "url": "https://t.me/marketfeed/1092527",
-      "ts": 1796706532
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "MEXICO SUSPENDS CATTLE EXPORTS AT AGUA PRIETA BORDER POST FOLLOWING ANIMAL HEALTH ALERT – AGRICULTURE MINISTRY",
-      "title_ko": "멕시코, 동물 건강 경보에 따라 아구아 프리에타 국경 검문소에서 소 수출 중단 – 농업부",
-      "url": "https://t.me/marketfeed/1092529",
-      "ts": 1796706535
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "AI로 신약 개발 난제 푼다…정부, 핵심 기술·연구역량 결집",
-      "title_ko": "AI로 신약 개발 난제 푼다…정부, 핵심 기술·연구역량 결집",
-      "url": "https://www.news1.kr/it-science/general-science/6379443",
-      "ts": 1796706596
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "GRT, 中 톈진에 반도체 소재 법인…북부 고객사 확보 나선다",
-      "title_ko": "GRT, 中 톈진에 반도체 소재 법인…북부 고객사 확보 나선다",
-      "url": "https://www.fnnews.com/news/202612081407023358",
-      "ts": 1796706634
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "코스피·코스닥 동반 반등…기관 매수에 오후장 상승폭 확대[fn오후시황]",
@@ -15004,6 +14941,69 @@
       "title_ko": "인도, Healy 방문에 앞서 스카치위스키 관세 완화 제안",
       "url": "https://wallstreetcn.com/livenews/3212337",
       "ts": 1796754317
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "AutoZone Stock Drops Over 5% Despite Strong Q1 Earnings, Commercial Sales Beat",
+      "title_ko": "AutoZone 주식은 1분기 실적 호조에도 불구하고 5% 이상 하락, 상업 매출이 상회",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/63968667/autozone-stock-drops-over-5-despite-strong-q1-earnings-commercial-sales-beat",
+      "ts": 1796754351
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple TV 4K got better in 2026 with these new apps",
+      "title_ko": "2026년 Apple TV 4K는 새로운 앱으로 더욱 좋아졌습니다",
+      "url": "https://9to5mac.com/2026/12/08/apple-tv-4k-got-better-in-2026-with-these-new-apps/",
+      "ts": 1796754355
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump Was Warned About Alice Huang’s Spy Ties Over a Year Ago, NYT Reports. He Still Invited Jensen Huang",
+      "title_ko": "트럼프는 1년 전에 앨리스 황의 스파이 관계에 대해 경고를 받았다고 NYT가 보도했습니다. 그는 여전히 Jensen Huang을 초대",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63968746/trump-was-warned-of-alice-huang-spy-ties-year-ago",
+      "ts": 1796754358
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "한화오션 설계 참여 21조 원대 캐나다 FLNG, 전 주 총리 영입·국가사업 신청으로 본궤도",
+      "title_ko": "한화오션 설계 참여 21조 원대 캐나다 FLNG, 전 주 총리 영입·국가사업 신청으로 본궤도",
+      "url": "https://www.g-enews.com/article/World/2026/12/20261209031710493120990b2dc5_1",
+      "ts": 1796754364
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "title_ko": "마이크로소프트는 '인류가 AI에 대한 통제력을 잃었다'고 말하며, 이제 이에 대해 뭔가 조치를 취해야 할 때라고 밝혀",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "ts": 1796754366
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix",
+      "title_ko": "TerraFlow Energy, Dell Technologies, NVIDIA, WWT 및 DG Matrix와 협력하여 AI 인프라 우수 센터 발표",
+      "url": "https://www.streetinsider.com/PRNewswire/TerraFlow+Energy+Announces+AI+Infrastructure+Center+of+Excellence+in+Collaboration+with+Dell+Technologies%2C+NVIDIA%2C+WWT+and+DG+Matrix/27450725.html",
+      "ts": 1796754369
+    },
+    {
+      "source": "elec4",
+      "title_en": "한화, K-DEX 2026서 우주·AI 기반 ‘초연결 통합 방산 솔루션’ 공개",
+      "title_ko": "한화, K-DEX 2026서 우주·AI 기반 ‘초연결 통합 방산 솔루션’ 공개",
+      "url": "https://elec4.co.kr/contents/article_detail?article_idx=38797",
+      "ts": 1796754374
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Korn Ferry Q2 2027 Earnings Call Transcript",
+      "title_ko": "Korn Ferry 2027년 2분기 실적 통화 기록",
+      "url": "https://www.benzinga.com/content/63967273/korn-ferry-q2-2027-earnings-call-transcript",
+      "ts": 1796754469
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "BOXABL Inc.’s (NASDAQ: BXBL) Collaboration with Sage Memorial Hospital on Workforce Housing Adds to a Growing Portfolio of Modular Unit Sites",
+      "title_ko": "BOXABL Inc.(NASDAQ: BXBL)와 Sage Memorial Hospital의 인력 주택 협력으로 모듈식 유닛 사이트 포트폴리오가 성장하고 있어",
+      "url": "https://www.streetinsider.com/Investor+Brand+Network/BOXABL+Inc.%E2%80%99s+%28NASDAQ%3A+BXBL%29+Collaboration+with+Sage+Memorial+Hospital+on+Workforce+Housing+Adds+to+a+Growing+Portfolio+of+Modular+Unit+Sites/27450730.html",
+      "ts": 1796754474
     }
   ]
 }
