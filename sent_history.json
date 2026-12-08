@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796698093,
+  "updated_at": 1796698250,
   "id_hashes": [
-    "0cffb8a37bdf9756e1d1acf9a7a48bc835ed93f17c7dbf2d6df42e2c206311ce",
-    "c17b57e2db93be97280901c5a37e87da6c3d74411cde87420ac71765557004ff",
-    "23acb2bc6f5cfac8cd5362998d7190473041a8461a9c5b80a6dc9f563c345253",
-    "a19d336f13cb12e60d8eecfb7457facd6cc49e336ee93dd48ebf29ddbdede056",
-    "3216ee12b28bc775744afb1eb0896e3fda508211df035602ab6a3842f66eb018",
-    "322e1469b79e7e0598ada4609fcd15d0007b5a47ba516a0762717e3570ef90d0",
-    "23ef27091a16898ef44c9329d78df9f1f60fd01cc30be86b2dc6233ab899f5fe",
-    "234aec7ab65d355c4a02ec5db420e6cf7d617c1ab25d8e6acbf64737eebd3d15",
-    "2e7aa2a03afa292a5dce8b975cc7ab5fe4800c64b54b5a23213e2d25f0322158",
-    "9da01e776bb9866b2ef9bc5587a838a196467c25c1869f430e18546436dd9ead",
-    "9c5bf7ec52914495bb518044d2ca0f4d9a66cba21420ed79f314532abc09962b",
-    "983cb660e2e41958856931e30618169e8f917b54232ce1a96821e92112a5aa8e",
-    "046497a0f25abdfdb21bf6ca2ca3163612e454f54b32f4d374d8e97b059bd49c",
-    "e0601885f90e1445b55f9d4409620978d603b7de57705e4434f5336aad41086d",
-    "d03fc70b89c0e234c27e75b6ab8120bc8e5e5d3c763950771c5d5998906b3c99",
-    "73a26ef390ea02425a0f8a176a9eacab67fbb05465311652b3325439bc8c17a1",
-    "02d19cdea47ebd6270294f02c2d3729282be669ec28111d03d9fdab755d67a82",
-    "71ae58310fd58aef14f6e2b6dd8c0c4a645bcb5bef8305b6914ff5798a2f582e",
-    "29a6476d6de851e5bdf36cc4a7234324ad88c52cdcaa592b3ac6524165c7f9c5",
-    "b6a8a676e903d5beca3ace7da046b30acb3bae398fb9e3b3dbf11c66d7ce8c81",
-    "557c5f47f1196502adc6678eb2d174deb1fd3985a1db93602bbdd2b4ce837788",
-    "24f492aba7d4afa9de2422246525ea4ebd84fb8f26bac2c716652d3a4cb27c23",
     "75fd0fdc8fed4a83846ec004296e932409dc994c460cb7722cea14dcd816f725",
     "a9fc579d57f6f88346b95672826eb5cd17873202f2220114414ddfaee8f3cbd9",
     "6b835052e0a52ebc4d56c4a4c6b8806d8a3623bc37d323a70134101daaab2a13",
@@ -4000,24 +3978,31 @@
     "9af1d9583a883ecac96c820097eec64967f3cedd9c383284313ac9aa0345fdfc",
     "d8cc493ebf8bf8fdbb909116df39ca95c853f9a777b0d5627197ffcd6d141847",
     "4d56056340e71c6c620565723638d97fbddd93386b37926f4db4775034d1ddef",
-    "73f2f4b674d10d50822110a1c4513682f56d85e5bf904ce11e21c9bf4960cb65"
+    "73f2f4b674d10d50822110a1c4513682f56d85e5bf904ce11e21c9bf4960cb65",
+    "20ad1fe127b3aa01cdd83ff86f11fef3a2c7151359dcc80bd3f3654bde2ecd07",
+    "bd07606f046f783290a6c7d6a5445e56006daad0e798b4014cfef4421c0ba0e2",
+    "ec124db5042d367bf5ee9c8eeb0beb11f2fdfa2273360cfce67091f631a754dc",
+    "69e16ea30098d34e28b0a84286c24715eb3ce142375d8a0aac11e8044ec8095f",
+    "b9bed4e9fcb5e7cf5a67c8734eaebc803c36da6ba23bcca1dcd1494db94e5609",
+    "059ea38668e1873f9eec59860fadcfe25b2677ba062b70314327caab39cf8bdb",
+    "1d78b2264f70243882f175d65c2e3349d22b104f7c92c9f5780c8db198c85f57",
+    "5d5a522a313e8de6f35d7793ef2ad6cd8b5f9f86ee033287abaa021ea27b1e29",
+    "c007fa1931d562ad93535d244052ed53f944fc03ecd0a124ad792534a46b869f",
+    "89ff53ca007e7a55586e14dffda6f6f94c8f2246c291379c2f633de13947ab10",
+    "0515829e4aa06e77fa4ba3cb6c51c21d5276e9864564e1d04a78eb46d149b074",
+    "f4be83df14504f8a6c947017b17aba17b8f8a585fcaccfa3310fc86f921da532",
+    "1ea3b4741b03f04ad717a5ba209be604a05f068562b5bc1952a15d6a09ad818e",
+    "635aef0a8841b167fcf1eb6c37969df7b1cba9cfba103e79c622deb921dfea6a",
+    "7584640c65db1c923d45422cdf6a6cc9fd16550d2ccef1291abc0c5e70bba600",
+    "6dcffeab3534be8af515c73323f035145ce3f058cd8fcebd0314192e4137a227",
+    "0dfd0757bdda648644af45401aaf723347c44390c65ce510b3eee515570be352",
+    "9a628ae68f951cbf644a4dd30942a303f8b784436a7a1032dba5b7cee46d5ca4",
+    "eb48d82b6fccc58df859e23d5af10f2ae486b724b067f7c04d7c022ef140d4b6",
+    "9f83e8a93807be16de639d635ffddfc1926648f2c6b6436f06eafa6f10e54492",
+    "5d3189a7b2a76b64270493f7dac51384f590bf2b02d13cfc4703d55d8a026cc9",
+    "47770bc0074a087f2a4cc23bb79b5a3bb3724158486a35c00554831527076a15"
   ],
   "title_hashes": [
-    "6a2a72cbd962711b60ba0014df15d07699d7b3f938dfa41cb399c82e90b54825",
-    "13a0efd28d06380369725d9584be441011026d55d566282217af68bf54f881e2",
-    "5d8a54b47d3b7f6f0176e14e89ec68cc26a87414dcdd6bacb87bc3a4b0a096fe",
-    "b5e59867c5db6231c3de37a607ecb4cd1b3fc9ff199a3d70cdb3aebe33041cd8",
-    "5ea7f263cea145381fd4b1c5f53b85887d07350d07bad402b01bbbb1d338686c",
-    "209bc9cbe6940c142bb7d1f2e06fc0e384fdc5165de41dcee64a30dc4f96a33e",
-    "fd20c4c754145b04606519d035c7c826e441daf27925baa2875f6bbe56a2a337",
-    "c5db7ba28a136bc30a95b0ee44dc71dacd53310a7ae3054f52f36ac6b8d2ef34",
-    "0936fffd54e296cbb7a82878f8c8bbb4ce9e40676f3a8bbf0387e07ced5ec2fb",
-    "f2418644de2ea7b434caab7443cac7681660a152c68df16d324caf0d16adcff7",
-    "6bee0e7cd0295981a297dfdd2433d82eff448a6f7ee845bd0e601bf7c3e34c03",
-    "21b5b2cd8f626fa1becfe9ff492df05419dfe5a60801de5ddcabe2ab30e588b6",
-    "83d137c460cb18957a42c99905b98d76acf24f399cde21fe89608b1a7c3d79cd",
-    "235b074aad1040df01a8c6bb8a62a57460650423c59d8810839aef7f072fa3d6",
-    "1b5e572134e7f190ca65d8398cd0c3b6238423db46bf8aa9144fb9416a27b5ba",
     "89103d82770521de206a6f9a4de991489ecae0b6dab8b277cde936cb4dc5c4f5",
     "6f12cfd6b6160441156db41ee240dd8c4e4374a67a2e52abf9dcf5f0f94fc212",
     "e10577242c7345b35bbf6971217dfeec01271b8626abc99ef8c5f8f0e58f8c3a",
@@ -8002,72 +7987,24 @@
     "4b6319bc1872e6339f3acc70d72b26b70688b06944946f022bedd46d1df71ec2",
     "ef903ad0a6ca311d39e3b15cf42f3605f7854f2a40917dc6eebd9debb3ce8b3f",
     "67c7b380a36f62a39e7c757fae1a9ffcfc1280f59918b5e0d3190f4287fe9b8c",
-    "884e6aefae243660dfee1a6494d8f6874762c0a029e220fba08b85d4f7e99cf4"
+    "884e6aefae243660dfee1a6494d8f6874762c0a029e220fba08b85d4f7e99cf4",
+    "be1e24ade26dac25b8306c4ffa233520a4d97b66f73e87bd85170c4d9dfaf179",
+    "88ae59fa26126bbcbf358a339e39f0b9a58677f562b09a07f84adf5e5765edef",
+    "17e1cbbd4ef61266fb5bef2584ab8343867388c4588a981d980f7f564af88798",
+    "9e0a23b3678728f74a461bdb70a634060934207fc308ba4acffdbf7655619586",
+    "589b7a3916d4a8b3c850e93efed011b7817ec129e6025761234841e64ab83aad",
+    "9659f0659efcafd93aa2c02fffba162ac2ef91c66ae88ab156a3afc579de6e98",
+    "6510b42eab1a32c3988a16e9bcb9a30141a8b29a7c982d4e8cff9306f1641741",
+    "73ff8762fd0feedac91b3b53d36119fb25372b49c5100e5f5f1688b41d240763",
+    "1eb4e8c28b4d3d162b492b5895781e9cb45709355f9df47e04c6e95aa0f7b0c3",
+    "1fd1afc77b1916e4cb1626c8d01a335377102beeea3288bee10bae46cf58400e",
+    "1a77fa525b9e4cdb93b914aac4ac27a65e80594ae613d602523f6cb8b4ca4016",
+    "db387529beee11342cff61ac1a8550957f85d0d02126570cecab13421972ce84",
+    "636228a9d54810efcd07c423cee6bfac5a454ce84c901e9747b2424d5f59ae8c",
+    "aa5d994247b5909961e3abba1116ef7cb2d83340eb62900604b33cd9e0ed323f",
+    "61b7ce6183fb524262334fd9f792a5d3a853a3142f1f04a5c358268d1afe3f28"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BOE GOVERNOR ANDREW BAILEY TO SPEAK AT EVENT ON TOKENIZED MARKETS",
-      "title_ko": "앤드류 베일리 영란은행 총재, 토큰화 시장 관련 행사서 연설 예정",
-      "url": "https://t.me/marketfeed/1091741",
-      "ts": 1796635319
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "BOE'S BAILEY EXPECTS PERMANENT SETTLEMENT FRAMEWORK TO BE IN PLACE BY MID-'28",
-      "title_ko": "영란은행(BOE) 베일리 총재 \"2028년 중반까지 영구 결제 프레임워크 구축 전망\"",
-      "url": "https://t.me/marketfeed/1091742",
-      "ts": 1796635371
-    },
-    {
-      "source": "투데이서경",
-      "title_en": "수도권까지 2시간..사천 우주항공선, 제5차 국가철도망 반영",
-      "title_ko": "수도권까지 2시간..사천 우주항공선, 제5차 국가철도망 반영",
-      "url": "https://www.todayscs.com/news/articleView.html?idxno=20084",
-      "ts": 1796635525
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "오메가3 안 먹으면 심근경색?…홈쇼핑 4곳 '공포 마케팅' 법정제재",
-      "title_ko": "오메가3 안 먹으면 심근경색?…홈쇼핑 4곳 '공포 마케팅' 법정제재",
-      "url": "https://zdnet.co.kr/view/?no=20261207175825",
-      "ts": 1796635552
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "BOE'S BAILEY EXPECTS DIGITAL BOND TO BE ISSUED IN FIRST QUARTER OF 2027",
-      "title_ko": "영란은행 총재 \"디지털 채권, 2027년 1분기 발행 전망\"",
-      "url": "https://t.me/marketfeed/1091743",
-      "ts": 1796635616
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Howard Lutnick Says US Workers Are ‘Building Great Trucks’, but Trump’s Immigration Crackdown Is Sending",
-      "title_ko": "하워드 러트닉 \"미국 노동자들, 훌륭한 트럭 생산 중\"…트럼프 이민 단속은 악재 전망",
-      "url": "https://www.benzinga.com/news/politics/26/12/63904560/howard-lutnick-says-us-workers-are-building-great-trucks-but-trumps-immigration-crackdown-is-sending-freight-costs-soaring",
-      "ts": 1796635682
-    },
-    {
-      "source": "한국경제",
-      "title_en": "올해 관세 체납자 258명…78%가 100억 이상 미납",
-      "title_ko": "올해 관세 체납자 258명…78%가 100억 이상 미납",
-      "url": "https://www.hankyung.com/article/2026120748861",
-      "ts": 1796635711
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "유진증권의 다올 인수에 우려 \"일반주주 보호 강화 서두를 것\"",
-      "title_ko": "유진증권의 다올 인수에 우려 \"일반주주 보호 강화 서두를 것\"",
-      "url": "https://www.fnnews.com/news/202612071824264081",
-      "ts": 1796635769
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "나스닥 하루 23시간 거래 시대... 韓 반도체주 변동성 더 커지나",
-      "title_ko": "나스닥 하루 23시간 거래 시대... 韓 반도체주 변동성 더 커지나",
-      "url": "https://www.fnnews.com/news/202612071825097335",
-      "ts": 1796635771
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "실적 반등·사업재편 가속… 장인화 포스코 회장 연임 주목",
@@ -15004,6 +14941,69 @@
       "title_ko": "수디(Sudee), 제63회 무역의 날 ‘수출의 탑’ 수상",
       "url": "https://biz.chosun.com/industry/business_info/2026/12/08/5PKA3DBWAZHX7PN7PIZVXCJHRQ/",
       "ts": 1796697963
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Nvidia's top lawyer sees no proof Megaspeed diverted chips, but kept it blacklisted anyway",
+      "title_ko": "Nvidia의 최고 변호사는 Megaspeed가 칩을 유용했다는 증거를 보지 못했지만 어쨌든 블랙리스트에 보관",
+      "url": "https://www.digitimes.com/news/a20261208VL201/nvidia-oem-chips-shipments.html?chid=10",
+      "ts": 1796698119
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Blue Origin raises more than US$10B in first external round, valuation tops US$140B",
+      "title_ko": "Blue Origin, 첫 번째 외부 라운드에서 100억 달러 이상 투자 유치, 가치 평가 1400억 달러 돌파",
+      "url": "https://www.digitimes.com/news/a20261208VL204/funding-amazon-launch-manufacturing.html",
+      "ts": 1796698123
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Jensen Huang told Supermicro's CEO he was 'very disappointed' over smuggling case, Nvidia's lawyer says",
+      "title_ko": "Jensen Huang은 Supermicro의 CEO에게 밀수 사건으로 인해 '매우 실망했다'고 말했습니다. Nvidia의 변호사는 말합니다",
+      "url": "https://www.digitimes.com/news/a20261208VL207/nvidia-supermicro-sales-jensen-huang.html",
+      "ts": 1796698126
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Li-Ming targets drone carbon-fiber components and AI server racks",
+      "title_ko": "Li-Ming은 드론 탄소섬유 부품과 AI 서버 랙을 목표로 합니다",
+      "url": "https://www.digitimes.com/news/a20261208PD212/loss-revenue-2027-2026-production.html",
+      "ts": 1796698131
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "日 경제 4개 분기 만에 역성장…3분기 GDP 연율 -0.8%로 하향",
+      "title_ko": "日 경제 4개 분기 만에 역성장…3분기 GDP 연율 -0.8%로 하향",
+      "url": "https://www.news1.kr/world/international-economy/6379600",
+      "ts": 1796698133
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "울산 고위험 산업현장에 로봇·AI 투입 실증사업 추진",
+      "title_ko": "울산 고위험 산업현장에 로봇·AI 투입 실증사업 추진",
+      "url": "https://www.news1.kr/local/ulsan/6379596",
+      "ts": 1796698136
+    },
+    {
+      "source": "한국경제",
+      "title_en": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
+      "title_ko": "서학 초고수들, 칩 상승·하락 양방향 베팅…마이크론·엔비디아 지속 매수",
+      "url": "https://www.hankyung.com/article/202612086202i",
+      "ts": 1796698138
+    },
+    {
+      "source": "경향게임스",
+      "title_en": "스페이스네트워크, 인도네시아 위성통신 회사와 협력",
+      "title_ko": "스페이스네트워크, 인도네시아 위성통신 회사와 협력",
+      "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311158",
+      "ts": 1796698246
+    },
+    {
+      "source": "전기신문",
+      "title_en": "중동 건설 매출 점유율 29%→12%…건산연 “수주보다 완공·수익성 따져야”",
+      "title_ko": "중동 건설 매출 점유율 29%→12%…건산연 “수주보다 완공·수익성 따져야”",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375805",
+      "ts": 1796698249
     }
   ]
 }
