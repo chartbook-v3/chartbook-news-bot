@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796751100,
+  "updated_at": 1796751260,
   "id_hashes": [
-    "75a2bcca1aca7ec8d2e56fb3655c792afe6a6754630a33c452467a8d09cc6509",
-    "08707280efc07a0ffa63cc2e244e044a969a75d30c6bcbb0fc495394a3788840",
-    "04d43b837a9e9c41fd3ed76f3b22fc4e73ce94b1326fc31c07448c973bc77a77",
-    "b85813110f0145d3b5b9725e3dd139ca95b9aa09e920d706e9607a6baba2f0bf",
-    "eddec27bbec36b912ccaf1ed6146518b0bc4f91fbe3f85afc67ba68f3da06bed",
-    "a60935b914de855e9e484a7d4e43f0a4d26a83bcbeb1b38d5f2f79c7c4712c64",
-    "440547bdfce8f4f5298afe2d9ded5946f5e87695a9cbde99c0fea03f644cdba3",
-    "aa64a58f346b84c0635d4459c517f47db6796a4c3b2e22221ea0b1a1d03afb4d",
-    "1b3621745f5781c25d9b4081fa959dec8900f73c202cb30ef01b19eba0623ff9",
-    "5c0c27dd1fcad883ca567ec68b01397d414ec8e7085ade62c99170f38073f8d0",
-    "42d25aeafbb1ad9b8a05bee56d520cb6596e88ffe2ff127a557e07e46e594ae9",
-    "ef1201ac6ba4dea72294ef55c8072ad22bb91d5ec338e528a9b13b4628011670",
-    "d8641f80bae96c57c8d0f8935094d0cd6c3813d59590789874f26ca91723feee",
-    "c4671a8ed72cfec8a9eb834fe387aca5116356eccf454f5147f3d7971a5a7be2",
     "d54cba94a6bb380c5ea77b3be9d84a2ac4854985d958ef2cfd62faf18fa76953",
     "51b6ca6934447f50376a1798b7da595bd15f0a4553683eaf0aae2a1e1a5a5622",
     "a27cebcf5d18005f48cbd27da076c60383f2615f6be15431a2d35184f9088c4d",
@@ -4000,19 +3986,23 @@
     "f4e7df208f190e8f27af6692501f3e71f2400a0258559179eada11bd7156591d",
     "2d4d6c45e773de762ae713c946b17b00b2fa912f9622d0e06805b6dc260d3ad3",
     "43340ebaed0ee28604b785ec21ec7a6eab077ce6c3936f87a87fb025a7432cec",
-    "076a89f48fe709f1a1b0e9d2bca4de757db187d7f23eb5ad50f1276c416e4b6d"
+    "076a89f48fe709f1a1b0e9d2bca4de757db187d7f23eb5ad50f1276c416e4b6d",
+    "3889c9038a072cce2f588a817621d25de2b2e2fedf9d43f3a0f4bcacc1af234c",
+    "d48f38fb57b39a6cb5694422284c4bf38368a55c90d29769399671033df996b6",
+    "b9fa4c4292c37db0d4ea6bde9b833bc9fe3f42edf15b5eb18866e5ce443d9e97",
+    "f2f3374065180ff731e6c742b4a466c51227b6f9d9502021efd2aedd8ef4fd7e",
+    "0d9b5ba4ab001ef580919cb7458f49fd987b32ec2432bb31e4ceaa5aded80e06",
+    "6e264e0a8cbc3471219325d8d5768bff64e755b5b008d4bc1a698a657040e4a4",
+    "c62ba1782f42205921929eb35613b696f3383034bc671cdaa5d77bbaba2b3571",
+    "20ee120998c0fbaad96f411f53bd07e5658b14df0929e679be50472778cc3ef4",
+    "da493b4f3e668d9c80d42fe4b64e1dc66e5698b1971efbdd30abfde172519e7f",
+    "14d0182992e455f3d98b99aa10cd66f71796dcc95be0b78857290069b274a490",
+    "733257bdcf451cbce8b2310000cd4771fd663dbfa1b6f900bfe3f87b5d5e25c8",
+    "4c9d76a25e2602b7b7bec67c1e7cf913ffc2ecd504614140072116e2be48d020",
+    "bcf4c3a47a3f7356b5133bc80c54a404a17bbdb9d62ac0363480e6bf6c462479",
+    "93c27482c71793052b57d1a44218ce960777cae7babbd953ab0b0bcbea91ca07"
   ],
   "title_hashes": [
-    "a547ce6bf2b3d9c01165498d8577f3350460d271ee12dafa2b50ba453a97d4de",
-    "74efea2370c06c1649d78459f28f524d156c1dd14a3ae4030791788d04663952",
-    "c9beae5936d5dde1f36e261181d0458e81fca1595df151272174f459bdc97e03",
-    "981e5d3b98a6303f27560afe4b9b9a009f464e75db54bd03d46444d4e3caa6d2",
-    "de8d922018e9ea71717fd9246fc56d57d1ee05d195d4a5f377de7769b1ab7e24",
-    "ff7c9358bb09589d94a9399d0c33013688c5ae66f16a6df320b1da06bb18cb96",
-    "1d8855399104d9d2ad1f595c220dbe008e29e6d3a708c38f179db6a5c445dea0",
-    "b35d2131385b1493c0b849401bc3db466bca6713abf69231dcf83e8b0fa1eb54",
-    "da6c98e6c003056c598fd0d71b142919620711f17d314c4c658c08732fbc0578",
-    "c7f325d654b52db08b2ef098b5ff3bc5b8bc576393660ad097991a158a1296e3",
     "4f9644cdff525fd3eaa85ff0bdcd9a47465387a6711a05a1625644b8303808a1",
     "10bdeda048708f9cb1aba1e7a70fe248c21f766a762c17b730e9e01c47ce6478",
     "2354645e37086a16e6ced8828a5e0179b0aee3aa76b92f9345537ed88bf45811",
@@ -8002,37 +7992,19 @@
     "4661c61cc64496bf6297deae001c8b7445e2bc25afd64e61fc60d80a5c92ab35",
     "0a8b45b0228325db74ab9ea47dd7df10df7822a8db6d42d1f54e457eed82f0f8",
     "e64c0967d372e5c150c26b919b588f883ae80ac6031dcfcbb84d19587f99657c",
-    "be9f90f21b4fdd276c5672b7b87db382b8c8e40de714ba75e0afa898609e054a"
+    "be9f90f21b4fdd276c5672b7b87db382b8c8e40de714ba75e0afa898609e054a",
+    "ceddcc1720acc011bb59f4311abffb441adcfe6b5436af039c42748dd27d3ea0",
+    "69972ac18d6faec4193203bff3a847d6d6bb841dc84115d673e68950235bb539",
+    "d535d51505f3697665191601d1faca8e302199e3a6aca6c8c658853a828833b6",
+    "00a52ded71b818e428e08488ac3e1cc8543072ae9aa8568ea06c6a131d4d3b0d",
+    "6d44e8d8ba9899f7c75709daa0e939e76c280ba5688ad6028dbceceddd1a9d1c",
+    "ecbf8a3c0cdbbb7c57206c01e0e9c372616e0ea7f3d44d1bd07bd6ea90f9812e",
+    "d599ce685da5ba17d67dfaf3b5364a9a11004325b111188881850c7f9c41960d",
+    "ecc630421327098c335ae5fd6562d416ef273115a8449c8579bdb337469f6e11",
+    "53b7c9e22a0a9245e2341cb0c26bb199d83fc668e8114bcfb759497e5481943c",
+    "13b53d6b8a6959a2c30d07d158e93472c02691e2c6e797742c404abe52fac3f9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Falling Gas Prices Give Trump an Economic Approval Boost, But Just 32% of Americans Back His Overall Job",
-      "title_ko": "휘발유 가격 하락으로 트럼프 대통령의 경제적 지지율이 높아졌지만 미국인 중 32%만이 그의 전반적인 직무를 지지",
-      "url": "https://www.benzinga.com/news/politics/26/12/63941579/trump-economic-approval-rises-as-gas-prices-fall-overall-approval-remains-at-32-percent",
-      "ts": 1796703903
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "[RM] [단독] ‘1인당 특경비 공소청의 4배’ 논란… 중수청 예산 24% 삭감",
-      "title_ko": "[RM] [단독] ‘1인당 특경비 공소청의 4배’ 논란… 중수청 예산 24% 삭감",
-      "url": "https://biz.chosun.com/rm/rm_legal/2026/12/08/FOXOSP3C4ZHXLCKPKMD7Z4NPHM/",
-      "ts": 1796703906
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "삼성전자, 푸네 국립세포과학센터에 첨단 공조 솔루션 공급… 상업용 공조사업 확대나서",
-      "title_ko": "삼성전자, 푸네 국립세포과학센터에 첨단 공조 솔루션 공급… 상업용 공조사업 확대나서",
-      "url": "https://www.fnnews.com/news/202612081303122434",
-      "ts": 1796703932
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "'Elon Likes to Tweet Everything': Ross Gerber Says Musk Sank Merger as $105 Billion SpaceX Unlock Nears",
-      "title_ko": "'Elon은 모든 것을 트윗하는 것을 좋아합니다': Ross Gerber는 Musk가 1,050억 달러 규모의 SpaceX 잠금 해제가 가까워지면서 합병을 중단했다고 전해",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63941613/elon-likes-to-tweet-everything-ross-gerber-says-musk-sank-merger-as-105-billion-spacex-unlock-nears",
-      "ts": 1796704062
-    },
     {
       "source": "Reuters",
       "title_en": "INDIA FINANCE MINISTRY: TO FACILITATE THE RELEASE OF BULK SCOTCH SHIPMENTS WITHOUT COLLATERAL AGAINST FULL-VALUE BONDS",
@@ -15004,6 +14976,34 @@
       "title_ko": "Citigroup CFO Luchetti: 4분기 시장 수익은 전년 대비 약 1%-2% 증가할 것으로 예상됩니다. $C",
       "url": "https://www.financialjuice.com/News/9885261/Citigroup-CFO-Luchetti-Expecting-Q4-markets-revenue-to-be-up-about-1-to-2-YoY-C.aspx?xy=rss",
       "ts": 1796751099
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Kong got an upgrade.",
+      "title_ko": "콩이 업그레이드되었습니다",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9abDdXRUZBdklrV1B5b0FJM2hYbjVza3lfWDRZdjlVYllCR1FZLWNBaG9KT1FxdWRpb1N2SnM4Y19lTkxqeVNBSUtES3B2RWxwTmlRZUpXQWh0VVl4RnV6NGpRTmZvWDVDandubzcxVTdqejRY?oc=5",
+      "ts": 1796751130
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: ROBINHOOD $HOOD OFFICIALLY LAUNCHES 24/7 CRYPTO PERPS TRADING.",
+      "title_ko": "방금 들어왔습니다: ROBINHOOD $HOOD가 공식적으로 연중무휴 암호화폐 거래를 시작",
+      "url": "https://t.me/marketfeed/1092931",
+      "ts": 1796751193
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Netlist Corporate Event Calendar | NASDAQ:NLST",
+      "title_ko": "Netlist 기업 이벤트 캘린더 | 나스닥:NLST",
+      "url": "https://www.benzinga.com/quote/NLST/events",
+      "ts": 1796751257
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "BofA lifts Pebblebrook, Apple Hospitality ratings in lodging re-stack",
+      "title_ko": "BofA, 숙박 재스택에서 Pebblebrook, Apple Hospitality 등급 상향 조정",
+      "url": "https://www.streetinsider.com/General+News/BofA+lifts+Pebblebrook%2C+Apple+Hospitality+ratings+in+lodging+re-stack/27450487.html",
+      "ts": 1796751259
     }
   ]
 }
