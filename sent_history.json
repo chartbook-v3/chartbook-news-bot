@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796756052,
+  "updated_at": 1796756205,
   "id_hashes": [
-    "b533a14ab301769a13641a49e52fdd7dbd04e80c41268ccc9c78a8d3722016fc",
-    "e119038732cffb11f217b3e0e10a8735f75bd8f9e69fbdf84395104d3b31c893",
-    "46f2d5c60f0c93b6f94196df53d48ba8d441e9e11457d30fafbe1c5dde8aaca5",
-    "bc7826d8616a925ca8b4248fa68c6c08d7a37e2846e37ee7dfb242bc8eb1d5c3",
-    "4a440f277cc525ee6985ecf8612bf77d77d9089e983591e46df50fb63e7cc5d7",
     "b475e510901f7a92f092f8cb7b5e6526499ab8569876162c012baa87429efaf1",
     "d3f052b89b8a4dbd0b2fd031ed8a4c21c6ec920b32b05091bb449825216512f2",
     "745cd68d6cf1279bb6136e291c1f26c7c298c1e777e3965cbec99181f1124d7d",
@@ -4000,12 +3995,14 @@
     "e54784d70ab15ac75cc4d9aa20d51b522e94bad6731a423a03092b2cca471d8c",
     "9874151dace53aba684dd086a689729fa53e817b969d3d59ba7495e6562aec1c",
     "eb78941a2a5f034f2d8ee8b0927b20ea1d217af1207648e88e7f96ea704bb780",
-    "359d28469bcab64534ff41c04cfaebeae7af4ded714a368848b8f00f45c64bd2"
+    "359d28469bcab64534ff41c04cfaebeae7af4ded714a368848b8f00f45c64bd2",
+    "5e43eac61527f9018092a305c776a6a559d272dbd9756ac4b1c3e491aa18309d",
+    "4f24a507360a2138d5be56fef4fb3eec857c602eab98e9c19f898b426f413a2a",
+    "b1e4d094d37946cd3188d7031af84e59ae50eee2fe7c2fdd166e39d62680b8a8",
+    "6ae0b9adda58c57f6aff754dcdaca86a15c55cdd00bbad22934d2135c8265211",
+    "5773a84750f943d70cb360f8b4d63e3f7f86f83d40f4e0a7599402105f08a81a"
   ],
   "title_hashes": [
-    "a4af9ad20eff188ce8336620bc3757e03e0b276ad8763d70f0fe15544267c94b",
-    "4b14d8d978c7a0c1f631a63ca909105e20891c57856429b9580c253c8e760959",
-    "434df08b19685286491cb798e1b6407afff8f58209413d00f87244d754905d1d",
     "7b0fdcba9bb542c128ec199353176432b429f062f37d208ac20f713056393f6e",
     "9ebd546a339f417a7b297134bf00cfa769fa185c105eb615816f91694ac04e05",
     "48488c7d1bea16fa0d4bfa94fdf690a0d7b4d0425a31e20737761608a8acc11d",
@@ -8002,23 +7999,12 @@
     "e1e9414bb90de68c1b2f167bbd8aa4bf9f5f146cdf4168b47c06c673fc05b2d7",
     "c8631801707ab2e01539225af6a8ed3415f573cf59e00e5118762c2812793077",
     "267b04c29383ed40b6f8c14ca5daaee93369bbb447e6027047ced0efe108809e",
-    "5e384a3464628f8e016a0fcf0fa640434879530f0cf2cc16d3e1471f42196379"
+    "5e384a3464628f8e016a0fcf0fa640434879530f0cf2cc16d3e1471f42196379",
+    "28efda4a18be9e6b2bdfb9f08f44ef70b6bc687c36baeb1850a4313c31e42644",
+    "dc4879ca1a17eac0415391cf001ef1d3270ebd3bf4e410092d14dea942f22016",
+    "dc4aaa9a5af254d13afed72dbe866fbaf8a8c420941dd58ffd36c96638a984c2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "전북도, 내년도 새만금 국가예산 8862억 확보…현대차 투자 힘 싣는다",
-      "title_ko": "전북도, 내년도 새만금 국가예산 8862억 확보…현대차 투자 힘 싣는다",
-      "url": "https://www.news1.kr/local/jeonbuk/6379775",
-      "ts": 1796708070
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "젤렌스키, 핀란드 방문…민간인 대피시설 확충 재원 확보 논의",
-      "title_ko": "젤렌스키, 핀란드 방문…민간인 대피시설 확충 재원 확보 논의",
-      "url": "https://www.news1.kr/world/europe/6379753",
-      "ts": 1796708072
-    },
     {
       "source": "스마트투데이",
       "title_en": "[K-DEX 현장을 가다] 韓 방산 4사가 그린 미래 ‘피지컬 AI 전장’ 살펴보니",
@@ -15004,6 +14990,20 @@
       "title_ko": "Nvidia: 미국 정부 및 법 집행 기관과 협력 Nvidia",
       "url": "https://www.financialjuice.com/News/9885389/Nvidia-Cooperating-with-US-government-and-law-enforcement-NVDA.aspx?xy=rss",
       "ts": 1796756051
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "美검찰 \"메가스피드, 엔비디아 칩 中유출 창구\"…연루 기업인 기소",
+      "title_ko": "美검찰 \"메가스피드, 엔비디아 칩 中유출 창구\"…연루 기업인 기소",
+      "url": "https://www.news1.kr/world/usa-canada/6380419",
+      "ts": 1796756201
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "谷歌公司向Google Meet的Notes、Transcripts新增17种语言。",
+      "title_ko": "Google은 Google Meet의 메모 및 스크립트에 17개의 새로운 언어를 추가",
+      "url": "https://wallstreetcn.com/livenews/3212347",
+      "ts": 1796756204
     }
   ]
 }
