@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796766792,
+  "updated_at": 1796766952,
   "id_hashes": [
-    "5d645a82257acee9ea91d2dbaed27e5e03e2535bb306e4c00a80bd5a60d582c7",
-    "aab611c2ffd4df1a6c101035e3abd10ec480223a4a5b88f5a76d89da9bdd6d67",
-    "ecafd9c24cf659d432eaf51ca85eac725ba6408a882d4673e49fc1e2ecf3af98",
-    "e3a67916b5509efa8741471c9e54c4551b60badbbfca2b82cf7f000c9752d3f9",
-    "a2e6182760c9b3812892c0f798e4a149def529a0a8861930a7bb6a66a680627f",
     "fe84f46b8ba9f9953ce5b348704946234c848c8eedc5875ae0af2b4c29ed5aee",
     "72cc18f5f4dccd21e63397002d60d429f4b1b97b1f3dde105b7a040d8be8b5ca",
     "a0f69f3b60e60a18cdf3747bd296ec90778995a211b9b0c0b6349792227135b6",
@@ -4000,15 +3995,14 @@
     "482b478094c698a2f66169af5606bfe5d5c95941aee53cdfd13645b78dd08909",
     "332fba528d00ca00332c263126f6cf64e2dda5442913d398724fc9f407802f5b",
     "0dba9916bd6ad6cc90d6fe28ae1cb9b5ffc958453babc4a2d57f27e3b246eecf",
-    "94ae4a64a3095bb4800293aa5554d6e552ba0270c3230958a330aadafe2dee7c"
+    "94ae4a64a3095bb4800293aa5554d6e552ba0270c3230958a330aadafe2dee7c",
+    "358a19091864504300d67272bde4294c59a8f4db84aad347daa2d91a189b9918",
+    "7325bef3e177df6796d59503ee3e28b2f836fcd8bfdd1285d5fc7300d9cdf0c7",
+    "ab93708a52baac22e1ee7c459ecc612b963b59709c46b193fc9031fdb78eaff6",
+    "4ea9364cc27954d6c2fe1f372b4eb525485daf644083f415011e31f4acbec168",
+    "bde6adffd23f0d6d617ccb112d548a21946d928a0cc99fc28c7bb31a249956a7"
   ],
   "title_hashes": [
-    "4ffb5b461c7f2ee084fd5be923493cf11f9b6bbb879d5c97b752df4f04839d15",
-    "9518454ea761c1570877b71868189d21952b69ed1606c29051a1dccc3a41f2be",
-    "025f73d75698bede723290428113b449826ef43fe498ab7c095a50b612a9a0c3",
-    "800e6f67bcc75ff7dffa9ed3e08d390f9a3242001b71a0cfe52e9e2ea76748b4",
-    "e82d39acecccb9cf80620e3a4474f6bb20560a49e544e65e93e6326419a192ac",
-    "7c65c11fc260e7d9ab8bfc4832ef30af5a7f3884c82cac3a6bf316abd83d1323",
     "e6e3dab4d27d3d1f50c7d07f750ead4c297ee20308648a9ead1ae9fac43024d9",
     "d0ffb1da3ba14cf698901f81d4490d58a8a0c3d60e7fa00659287d28a091b46c",
     "9cf6c43c046a1d168d5cb675fed5b9cac07148891fd84241b389335020e79dec",
@@ -8002,30 +7996,15 @@
     "f8db3f6ffb52c23861869779d72858ba91c1d66908cdae16851fac03d2fe92ac",
     "0f078b7236d7c852c1c18dd82686fd94ac136f116626703574ec7c0424ac7ac8",
     "25a422d13d1ff27e515da6b5a7f43de46eb89a86b93315ded99ee9196f6fb2d9",
-    "58e707a2a44399e14667bfce99c7e5528b1a9b1815922c51f3fe42bfe9b33e21"
+    "58e707a2a44399e14667bfce99c7e5528b1a9b1815922c51f3fe42bfe9b33e21",
+    "e638b44daeefab0817ac675015c97d22a624cf664d6a95628372edf966fe535b",
+    "908513ccffb5611f6fbb2bf21ef5b552397015a4b3b6b3706c695ec30ec0f466",
+    "066be54a9eeb8238fe5ed828b6c62ff11ff3349e87b27ebcc74cccf8097a2c84",
+    "36f04964defef904309400ec3bc98aa1a5496ce476c9f79a7b6bd8c25f484e0a",
+    "46837e9584640ad0eaaae22575713203a8a3d27e8848aad31265c31800ba31c6",
+    "7f6f475c34adec7c9318b2b52daf92363504e4dd0c96aa93f00aa17b22d11818"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "SK hynix Wants To Handle Simple AI Inference Math Inside The HBM Base Die Instead Of Sending Everything To The GPU, Cutting Power Draw & Heat By 2030",
-      "title_ko": "SK 하이닉스는 모든 것을 GPU로 보내는 대신 HBM 베이스 다이 내부에서 간단한 AI 추론 수학을 처리하여 2030년까지 전력 소모 및 열을 줄이려고 합니다",
-      "url": "https://wccftech.com/sk-hynix-handle-ai-inference-math-inside-hbm-base-die-by-2030/",
-      "ts": 1796715499
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "AutoZone Gears Up For Q1 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate Analysts",
-      "title_ko": "AutoZone, 1분기 인쇄 준비 완료; 월스트리트의 가장 정확한 분석가들의 최근 예측 변화는 다음과 같습니다",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63942462/autozone-gears-up-for-q1-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts-2",
-      "ts": 1796715502
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "GameStop Near Highs, Polymarket Odds of Q3 Earnings Beat Jump - GameStop (NYSE:GME)",
-      "title_ko": "GameStop이 최고치에 근접하고 Polymarket의 3분기 수익 확률 Beat Jump - GameStop(NYSE:GME)",
-      "url": "https://www.benzinga.com/markets/earnings/26/12/63942555/gamestop-near-highs-polymarket-odds-earnings-beat-jump-ryan-cohen",
-      "ts": 1796715632
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRAN DECLARES WEDS. NATIONAL HOLIDAY DUE TO FUEL SUPPLY, FLU",
@@ -15004,6 +14983,27 @@
       "title_ko": "AeroVironment 주가는 기록적인 2분기 매출 및 수주 잔고를 기록",
       "url": "https://www.benzinga.com/markets/earnings/26/12/63979273/avav-q2-27-earnings",
       "ts": 1796766791
+    },
+    {
+      "source": "FT",
+      "title_en": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
+      "title_ko": "이란 전쟁이 반향을 일으키면서 미국 디젤 가격은 2027년에도 계속 상승할 것으로 예상됩니다",
+      "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
+      "ts": 1796766945
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "美 증시, 반도체 대신 SW·보안주가 반등 이끌어…IBM 7%·세일포인트 11% 올라",
+      "title_ko": "美 증시, 반도체 대신 SW·보안주가 반등 이끌어…IBM 7%·세일포인트 11% 올라",
+      "url": "https://m.ddaily.co.kr/page/view/2026120906490443979",
+      "ts": 1796766948
+    },
+    {
+      "source": "WSJ",
+      "title_en": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall",
+      "title_ko": "미국 재무부는 연준의 결정을 앞두고 상승세를 보이고 있습니다. 유로존 채권수익률 하락",
+      "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
+      "ts": 1796766951
     }
   ]
 }
