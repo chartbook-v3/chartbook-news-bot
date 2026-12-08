@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796692524,
+  "updated_at": 1796692690,
   "id_hashes": [
-    "eac98c12d4bd7f90d8233d6b01f6dc5ca5957f52fd537d202e218e742a7e5e15",
-    "dca07a95ba78c9776340dd509ac934d0da309531c405472345e1c0843d8e4062",
-    "67d200a5fe271e8074ba7fff89a60583ad21b9d0c947a8c4dafde8f11692d841",
-    "1c638666d51303b0dcf185ae803b879d8321dd621c0d82bc0710c59d35da6ab4",
-    "0d280c88a503ad974c14aa75e64bd754ddc85be335b7db81972ff2087f64ad8d",
-    "932723f08bf607d168116648bc47900ee2409bf352d70c02bf0c2b63df6ff533",
-    "9b9cb291335581acc51d12eaae52516b5e326b668cd6d71b64d3da4970acd7d1",
-    "886ec42b26f41538d83d36643c75646f64fdb4aa638df8aab616834a2d4d4da3",
-    "88e8ceec0c7fe7b8e98252d994839d4922ee59148ce44f08317ff021f74d7494",
-    "18f19c81d3e459882a6b11404883830ecfe3c32e9d91fe03ce8a2c944119eb13",
-    "851af841a9b55ce5a12161c614a9ea4758f716d9b5861b9d2f9d3b0de794e237",
-    "ce511f111a11ed37031eb141959d1b482e4097b5ebfc3b2f8859d1598e5d7d17",
-    "cabdb782e2a478975edcb5feaff36446e555269648e167f3b3f568a23b45c99d",
-    "f8e552b5091bd05a4b989b8e033643bad107b34a93ca9d7bfb7fe3c806b7796c",
-    "ec7da276bd523258fe29722e018fd71ee756fc973fe855a5c2fc3a7723836775",
-    "56bb3b7f6fca0d9e016fd3b28cb6af5e41855b17a1ab06e860bffbe562adf97d",
-    "340b3eb243fa6798647419f5efd65dec571ca891246e2493b56523e038bf9539",
-    "dea8a79ec0d9fc5db5acb2e108e0d336d9237b1e013b540a8c940216e47c18d9",
-    "fd6230799fbb1e5edd6acca413b53f63b44c54085479a37c1bdae4361d115756",
-    "67431e2e3d02bc0ecd2f13b054a448977d9b8fe11ca01450095deab1a61a0994",
-    "fc45834c94e5fdfec64a174021d854420d0e3b9c485777d41b723c850afc3e8e",
-    "ceef04322037bf109694ba18179c8bf9bde9bdcddde24e49715b66df84c7b84e",
     "4c2910f5ba623017fbbca950702e2ee4852825f7920cb378be59cca84c0ee965",
     "31666d901f6dc81106181a1148860252d72c75f93b5e998282eadb5cd0b874c2",
     "c96fbfd6bf19262ea92a82db75cad821be945b3555a4cab9c68abe7948d624b0",
@@ -4000,28 +3978,31 @@
     "29776b7f0a84fb7080a2fd7bf771e8a7a76a8e4853bb675c92c8a86de7bb9633",
     "4e81585137417fcc6607f748888bd9dece989589a82452f2a8b5f4d315b7b63c",
     "3d65d904927fcebd7f5e92286141571a50ceaa6266b03f1d7621580a6b7b0893",
-    "83bcf8d6a418dbecd1dc3866f4d359ffc1af092942d82e6093cab9a92ca83f83"
+    "83bcf8d6a418dbecd1dc3866f4d359ffc1af092942d82e6093cab9a92ca83f83",
+    "6e06a80c4a534087295e1d497b34e4cce19245e425099088a8348694cb937e71",
+    "d9c800a78026af6315951d15c2ff3a7569443cbed9b75d16262d5382ef6f3c36",
+    "be57dc0817d8e370be837ada4a4dc0fc35ca948f97cd489d4850d0989276f796",
+    "d940d64260b0e0da8e9d53cf18059b4c0fc73dc134ff04c2bc64de50e5bc2b8f",
+    "fc11b933c5ec0db3c92f75c864bbdd37c8fb84e3b3f666d912d6eced2c41787b",
+    "e5c43bf0aae2f1765f1f2e515b6591ffe04d6ea1cd99873c376cebd9e3e44a90",
+    "681bc6ce8b00756fddf0987acb58fb18a8701cdf0bd52df2a4802f755c5da358",
+    "72d27fae5943dc821eaed3f7acd921a2a6568b60dec1ed4160fc5ac73a912d26",
+    "50649fce7eaa418245f60d22405cacca397dc868ed2fc8faadc26465a6da76e9",
+    "0664b8eae9f5d9a4cad4e35957e2bab3101e179cee7e765f02140a6783c4a604",
+    "36062fdc86c2e418dd02fa11f852be155c1e11713f2240c3cb352b2f8fec5622",
+    "d6076a9c80c09af706e1a8dd4a9c30dc681a99ebc4c847379de47393647f2c0a",
+    "44a4d880072b9e85843ef050a3de5a55a5335d61d77a30ed1825c68553208fa0",
+    "45e26c1169010f648a8c3f84cd8114ade4f065875c55ecc80bf5ae60bd92231f",
+    "251a84fd5d8b43912b218a3861c21b6df71d0131477d11e140b179d1bc602a03",
+    "88a0e9ba09b8d0e74a912ca9184764b186a9b0d0d976bc05bca252e97bf97c9f",
+    "bf258e7167422f3a067c4ad1f3633a0a86730f4e1fc982481fb3769d5d310fb7",
+    "891814ef7556b315a9fc0ac501a57c3d30c3271c986c33fdfdb91f4d1e89b501",
+    "9efc5c385ecf0560158be363e07549b5f322976bc242e0103d6a4e5f8df806fa",
+    "7c0987fb6e91a8e33ac052059e9edffbdfda6023806e070a1796c496bfaccd3d",
+    "f18f256fff756e30ac686bc5a19f489fda4b330f97512cfcb3eb446624e1e4d2",
+    "a5b140b9fe82718e2918bf1b3cb9207e83312ff35684167a2aa0bfda5002290c"
   ],
   "title_hashes": [
-    "4ad0bb5ceed1488036f58a3e9224b0910b5d0eca15ebfbe4362dc74b34dd01db",
-    "27ecc0e5efb66727fffaf0a89dc9a5039afd79892f53997c6f1ab1aaed75e00b",
-    "4a554b4f872c3861389b980f866e3122677a6717a0aec2ef6e8c29c2a97489a3",
-    "e69f58602770281368179ad6aae7d972d1c5c089f7e5f48028046c65487e5d02",
-    "4114df8f4c6cbed952602a75ca98c0df4bdf3f2d1490db7827d67a167be3aca1",
-    "e9ca61b64f5f4a1501e974d618f145fb7c3cedc855bc675dcf1799904f005e20",
-    "37782810089fde94cfa2f988dbc8efd949c2198646d94525ffeffb7b26e8e037",
-    "477a5d2b3506a702eb8a3ee4c3aeec0ed11ce379f57a96a04da58c10a966aca7",
-    "b13a9becbd8f4272d0ad884b628605b4495cd9c449143132a6696dc0cea75c32",
-    "981a7d8c2a94eb3acc2ea92452ec5c5f82520aa2fa85a0683d1ea6da8c2b2bfc",
-    "5feb61a25c2ce74e88669be151e23b02dc6079c8ee8086c29eecb89fe9ea2dcb",
-    "544c2add059b273c5557a1c6efa7fc8924aea7a3c021d86d0c6018ab0f92bfd5",
-    "65bc1ae2af297fc0674a41d77ad9a37e0ee14c7feb8c8600153b7ce79c1add1e",
-    "b72a6fface6c510b449d2d3ccd1c99694e1aceb1e48c6094926d54322af13eda",
-    "ea0014d07ad67f30634fc82e6602dfc4ed3c963f4318172a9f57f308c9d0cc75",
-    "e2dda3fb0670c943687a4a551477d06fd4aaabe08ff8639e702fa823d2593d98",
-    "71ce1c379ba6c59b9f1d9e2db59425f83561f21b8297105561c0ccc4ff4f3985",
-    "b972f84e830fa726d19af11162e232f24706e65fffce1abb4746f0d853aee26c",
-    "59fbb64546d97a17033662cbb49f7533a8692a461207fd2069729e5c844de377",
     "ed6388f23feb0220206849d382715c44c146e0bc177c234fe2eabbc1fd58044e",
     "479f3dae624afbeaa0f86d4ebacd2dc50f56a6455ce97ee5e4a909b641f74823",
     "9dcc0a9e5c4b00bd31ce56a163a7c9928c191f994886d9088e7cb42a658c6eee",
@@ -8002,44 +7983,28 @@
     "85b3b15c4f94dd6da2ec6e0d00c3556be21736cb7816101c54e20bb78056ec36",
     "b812ffbf5b911567eeceef8106d308a5c0d3da7ad11c4e7712549763d467c810",
     "750acb5b987995d2be23e159dc5bd9e5d021269c23114a92a88107a77a12c05a",
-    "d6cb218f48129621d5698c9b6332353b1ee498ef021dcfe74bacf48caa551674"
+    "d6cb218f48129621d5698c9b6332353b1ee498ef021dcfe74bacf48caa551674",
+    "d9d8de2d4e6f16f7b81584c8010375809472b121287de780b0364163d1d37f73",
+    "fbde51870d0fbdb541f8c473af267a1aa49cba9423931da49d5e6d5338062af4",
+    "e6dd459ee5e38da38ed5d487f5edfa7da24e442f2a9eaf1f6f90b6da1dbed590",
+    "7f8a156c2bb33696a3cdf374ed3b507ffebae7b20bc791c9cba09d88708f6ca4",
+    "9eed6c19ce0f416309af9a4144206d8b35db91dd77ef5e435d251bd2ca82f6ff",
+    "34d07a308a0f8fca5e095e76a97c6b5aa2e8089f59991648313176b56905c778",
+    "12361895e5699aa1d0ce189e702c134790d0b81e787b197065122c864ce642a4",
+    "732af9f13f830a8ad6f7c1349a10aad9ae859e1ef775e6322aab2a99467d5c5f",
+    "38db6a1c6e9108b0856a4183dab80a064e125a02e27c223ec0404ce20191f292",
+    "cd3257b0dee0afd7cb7569422f666a34208aa4e25045cbcb4f61fc6eaef68eae",
+    "be96a2f642779da06ba80f905fd4b2e7949e54a10c728fdc4c3119beb969b333",
+    "01b9eff1fce4057e346c588bb3dce3fb89185cd9f0804a73b401bf1bdc231a05",
+    "c47d5e13ce1e04211e6105b48eda565661bbd30a51e942996bac168eeacd46a6",
+    "498e5ff7f6025c8cd8860650e1b2419cd1737a93f73186b5192f947dc346bf64",
+    "450a120529be51f75082e6fa0c4f4bd6a45aedc6a0c04ef54817802b578ede48",
+    "619b684d3ab642fa07a2931c9725d047090ff3654de31fc339e6b696a6e26b37",
+    "169fa3ccdf2191d960efdfa82a0172d907a4a09626e78968a029a50ceb370501",
+    "adcd1a212211c63226d7dfd11a8618514e7017b80df97a151a64031faf2607d5",
+    "94bac67611fae207daf8cdceecec8faa2ea83122bf6e7610bf671e6bd8a5443a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "서울파이낸스",
-      "title_en": "드론 띄우고 드론 막는다···K-DEX에 모이는 방산 기술",
-      "title_ko": "드론 띄우고 드론 막는다···K-DEX에 모이는 방산 기술",
-      "url": "https://www.seoulfn.com/news/articleView.html?idxno=645171",
-      "ts": 1796630746
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "SK Hynix to pause 24GB mobile DRAM production in 2027",
-      "title_ko": "SK하이닉스, 2027년 24GB 모바일 DRAM 생산 중단 예정",
-      "url": "https://www.digitimes.com/news/a20261207VL224/sk-hynix-2027-production-mobile-dram-shipments.html",
-      "ts": 1796630751
-    },
-    {
-      "source": "전기신문",
-      "title_en": "“발전공기업 가스발전 광고는 그린워싱”…시민환경단체, 공정위 신고",
-      "title_ko": "“발전공기업 가스발전 광고는 그린워싱”…시민환경단체, 공정위 신고",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=375780",
-      "ts": 1796630754
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "2027 서귀포시민의책 30권 선정…대표 도서 'AGI, 천사인가 악마인가'",
-      "title_ko": "2027 서귀포시민의책 30권 선정…대표 도서 'AGI, 천사인가 악마인가'",
-      "url": "https://www.news1.kr/local/jeju/6378771",
-      "ts": 1796630757
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Qualcomm acquires Taiwan eye-tracking startup Ganzin to expand XR portfolio",
-      "title_ko": "퀄컴, XR 포트폴리오 확장 위해 대만 시선 추적 스타트업 '간진(Ganzin)' 인수",
-      "url": "https://www.digitimes.com/news/a20261207PD230/qualcomm-xr-taiwan-startup-qitc.html",
-      "ts": 1796630796
-    },
     {
       "source": "이데일리",
       "title_en": "[단독]소방·주거복지에 7500억씩…행안소위, 담뱃세 재원 배분 결론",
@@ -15004,6 +14969,41 @@
       "title_ko": "모빌테크, 90억원 규모 물류·제조 로봇 통합제어 과제 주관",
       "url": "https://biz.chosun.com/industry/business-venture/2026/12/08/UTZL4TMPFBBGLEXR7CGROE45KA/",
       "ts": 1796692523
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "'해킹 셧다운' LG엔솔, 생산 재개에 5% 반등[핫종목]",
+      "title_ko": "'해킹 셧다운' LG엔솔, 생산 재개에 5% 반등[핫종목]",
+      "url": "https://www.news1.kr/finance/market-exr/6379368",
+      "ts": 1796692677
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "모빌테크, 가상에서 배운 AI로 ‘이기종 로봇’ 한 번에 움직인다",
+      "title_ko": "모빌테크, 가상에서 배운 AI로 ‘이기종 로봇’ 한 번에 움직인다",
+      "url": "https://m.ddaily.co.kr/page/view/2026120810014885332",
+      "ts": 1796692681
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "9개월 만의 대표 퇴진…한미약품·한미사이언스 8~9% 급락[핫종목]",
+      "title_ko": "9개월 만의 대표 퇴진…한미약품·한미사이언스 8-9% 급락[핫종목]",
+      "url": "https://www.news1.kr/finance/market-exr/6379358",
+      "ts": 1796692683
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "미래에셋, 'TIGER 코리아AI전력기기TOP3플러스' 누적 개인 순매수 7000억원 돌파",
+      "title_ko": "미래에셋, 'TIGER 코리아AI전력기기TOP3플러스' 누적 개인 순매수 7000억원 돌파",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219315",
+      "ts": 1796692686
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "人民币兑美元中间价报6.7062，上调11点；上一交易日中间价6.7073，上一交易日官方收盘价6.6651，上日夜盘报收6.6662。",
+      "title_ko": "미국 달러 대비 위안화 중앙 환율은 6.7062로 11포인트 증가했습니다. 전 거래일 중앙 패리티 환율은 6.7073, 전 거래일 공식 종가는 6.6651, 전일 밤 6.6662에 마감됐다",
+      "url": "https://wallstreetcn.com/livenews/3211815",
+      "ts": 1796692689
     }
   ]
 }
