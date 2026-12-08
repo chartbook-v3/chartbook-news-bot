@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796730342,
+  "updated_at": 1796730491,
   "id_hashes": [
-    "26fd2f5cfaa228f8f758f433b3c9384490b5b589c92b602888dd2995eb7745dd",
-    "cb563389970ce886d4cfe2b5f99cfb014237d2abf79bd2aad6aea527ff9a02ff",
-    "fe711f0980bc5ff08b3c5c2d824f034c985160a73e0abbe95d35d79a15e611e6",
-    "54e76420f71be2d50673821f382623a6fb13764e859921ecf4bec3736bc72d82",
-    "a552ca8e67257df65768690aa998b0de0a1f9701ed92d1d4c0d491925af8849a",
-    "a0d74205266cfcfc3c9d59fba354055354ebdfdcf2e3893a98067d43406fef7c",
-    "a3f2dfafc7afb2aaaeaa56e742c467718ca452f70203b7862c9fcd2fac8c6436",
     "b4536895b303841c7a5f01a6dd4fe95cc55c413b56b577a16b03f4785c4b4a84",
     "ff12ed833b6f3eba25effaefd5d57414a43d602dec7644bd79fd0a7f00a9e669",
     "73a0acb158983bbb52384ec78519df511daafcbec6c78684de95a3e4e14afbd2",
@@ -4000,14 +3993,16 @@
     "ee1c9ddd7d800e7d8fce50e46dc7af7285e65ff7c7189fb9aeedfee42a543575",
     "14550b61eee9926ad9d35378ecc09bc89c6993c4c33f51f6dafc8b92ccbb7149",
     "3ca436588796c7fc0e515aa17d605e709a0a716f6e252419e06448be1f0c3c7d",
-    "407f31a1ee8c72df45c8543c363e13fae2aa29b0c85d38681618df8a7b8a7c22"
+    "407f31a1ee8c72df45c8543c363e13fae2aa29b0c85d38681618df8a7b8a7c22",
+    "b9920225d89ffff8501097999c798c7b9e62a6a4a0005ef3ff3cb6d125f3ec79",
+    "53534c790597dd1dcb44b6fc314d1c4f0c41a5426d4b92b97c9c51ba5f3b7f9a",
+    "3cc2154b65f5b9840edb036422d8fe6d4783b10b7741b780a1473b5bb3714c4d",
+    "961aac5141bb1737c52caec14c9418575815ad35e27da9a7a5b1e799dbd6e3fd",
+    "cfcb053da774d316ceb7f780b6ac15da40e98510ad6850e48a7452d1453b9d97",
+    "aa12d3ef9d581c8f2142c37d7023c3bac72b0594ab0ea6fdad8ba0be581d1159",
+    "f7c8abe91a3211c547365d301720384c219d2df4cf92f605e58c286526f4bc9b"
   ],
   "title_hashes": [
-    "aec08522877a845435e1275b248a37b0b5812de0dbd482d853dab33e080eee7d",
-    "b010e85fc59a444849bdd851c26253dbeb34abee2d307f01fa9758b43d7f799f",
-    "89c586dd0783eb427bff76cab3490979677470ec9f1a3b17f93c7f497083f048",
-    "a6757a3a01bbdccd262957e6b4066ecdaf404d531cc077652710398afc66d02a",
-    "47e96181cf70e4a3545647def50835d4eeca029558c2cee74a31f2499cf1209b",
     "ee30d0197b8acee840d95247396d71a104335574ae58c71142629ffdfd841923",
     "12d0e38ca1effe3ac4f11557523c80283f6ba981bf9aba37c28cc2474fb538f6",
     "e2fb691c2697977b5a0fd7d1c3ad8c54fe507d4f495782a63ebf42535e70efa3",
@@ -8002,16 +7997,14 @@
     "51167b77d9e967025451cf969d5697f4fdd9aed7c9896d49bd17e207550c199c",
     "b81f0e65d737feb4a7a46144b20272fe0e2091e62b6f431cdd840a74a70127e8",
     "a3ce38b887db9cb584e0f240e2d6cfd0b7fd01cf1b6bdb2581d10cc5f34a4cca",
-    "2b7f2e6c240fc2688f3521430e1a5de3f94ab5b15ec9df1a094fed14eb026e7b"
+    "2b7f2e6c240fc2688f3521430e1a5de3f94ab5b15ec9df1a094fed14eb026e7b",
+    "95071e6c442e56d94227aea84c7f1fdeee9f2fd8572f2a088d65420eab196098",
+    "35f6f3618773fca5acbaf02e23a1d1292cf70e1a2e95111e01f1bf17a3b8b50f",
+    "8fb85feae868a7f10234fdb47c077072398b0ad144ad9a51ebef0087fe4b5274",
+    "d37bb76ec81ce9ed818ca3564fffcadbcc04cdee979f7a1c793958cf398cabf2",
+    "710775c67496a1cc0cc8b00979e9fd6550295d9257c8775f24a15a263542fac1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "DEVELOPERS RELEASE COMPREHENSIVE PLAN TO ADD ADVANCED CRYPTOGRAPHY TO BITCOIN TO COUNTER THREAT FROM QUANTUM AND AI",
-      "title_ko": "개발자들은 양자와 AI의 위협에 대응하기 위해 비트코인에 고급 암호화를 추가하는 종합 계획을 발표",
-      "url": "https://t.me/marketfeed/1092243",
-      "ts": 1796685779
-    },
     {
       "source": "Barron's",
       "title_en": "AGCO Says Cyberattack Will Affect Upcoming Earnings",
@@ -15004,6 +14997,13 @@
       "title_ko": "일론 머스크 \"10% 부유세, 스페이스X 주가에 악영향…로봇과 초지능이 인류 미래 결정할 것\"",
       "url": "https://www.benzinga.com/markets/tech/26/12/63944837/elon-musk-says-10-wealth-tax-would-hurt-spacex-shares-predicts-robots-and-superintelligence-will-make-money-obsolete-universal-epic-income",
       "ts": 1796730040
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FRANCE WILL BUILD EIGHT NEW NUCLEAR REACTORS, MACRON SAYS",
+      "title_ko": "프랑스, 신규 원전 8기 건설 추진…마크롱 대통령 발표",
+      "url": "https://t.me/marketfeed/1092701",
+      "ts": 1796730427
     }
   ]
 }
