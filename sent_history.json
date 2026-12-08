@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796736111,
+  "updated_at": 1796736265,
   "id_hashes": [
-    "30d88426b788def1169b1be44b2fe79a46ab80d3b21c10a8727355cea9a0594d",
-    "922c7ab09746ccec12ce53242885d287e67c74492bf9d2013a823cc1b824cfa7",
-    "0fc9bc998a98fe0ca1051e2e0d293ce3d0f1ac1b5dc808d002920cab10bcbaf1",
-    "85fdd7e53f4dde2fff05731de7b36df6f6c5ee678564d313274c42b8fc433683",
-    "02ede65072e1496fba214be4c1f87c07a055c399361f49acb62b557f690e9b73",
     "49f985c254a704fec50ed80afb7e43b1e52856377a8605daaed751f41fa45026",
     "aa231a5ca8f5c96447b8c9672eb6f609167fac0983df4bc8fb32ea4ff4196107",
     "b278251ccb52d315952a2e3cb6b7fd9eb6b5a11abb60ee26105e964767e15dbc",
@@ -4000,13 +3995,14 @@
     "e828a1097a592c51e36e6b4ff37e535bc5d8b330049cd9bf6a181c8ed143ecd0",
     "7f03281dc6151fba94739d33b252cfa0de9af504e8b78160fcf88b0f281f88b0",
     "2aa9fc878407c87d231986f863cda46dc6cc72e967cb7b16374a54cfaa26f705",
-    "00ab62f34b937ade5e711386faac6e72b31ff7025cd612b432f9f9de2c99356f"
+    "00ab62f34b937ade5e711386faac6e72b31ff7025cd612b432f9f9de2c99356f",
+    "6698e24829f7ccfe7322ac9b1fbcce9a472c79cc6f3e68086159ba4ab095398d",
+    "27da607d3a4353a6490e79280a9222663dbb847b84df9117e7e09b67591c4c33",
+    "b1555b8c916c0a11385a03db91b2d254a036a2192de07cb8c13247818c365e90",
+    "29c94c60d2f3963adfd4d4a7eb336d90492c50dec1626bf8dd1d50a6b6ce3dcc",
+    "26b3f2f5be337fa4d433f43a7cb75779197679ae2f83a74a84f44bf943cee6ac"
   ],
   "title_hashes": [
-    "76b45e5f9ce45f3075817523d356acff34876ea134e5dbe8a4baa3bc014618bf",
-    "acc3a797433bd7ac7da359a1c6b65d4dcfd2d5c3a67840737423e37faf49ddd9",
-    "6cd9704600a2e0b4ba6903bc5d92707af4887906f123ce0aa21b67d96766b814",
-    "73d7d7062c70f72630550332c20fe503f128bde99f011a6a75989f9466514a7b",
     "7ab5860e5e7103070055260aa1435a93132425786e5c85e78d7ac3ea34b85d59",
     "379d00c04acaf199bae5f24688d3528f135f2d42ac6c799f0efbbd85850f25d9",
     "b4077a4c28edae2e0c098cb2a7657847f31291dd33fcbc56df7468e12cf568c1",
@@ -8002,16 +7998,13 @@
     "1858160ae43d869915822a836e238e892539cd7227e91a53fc0cd389b061d25f",
     "17431ba1f96a0b181983a192b69b4e3c3f28c874b8eee483e42d324663c4e113",
     "5d8609913dc641057d86f634cd98a7d34c6453026d9075483345ed34881098e6",
-    "60177a51515c9f70e619ddc4f729972b643d693de1b3d1f2e77a057b8a5b16c0"
+    "60177a51515c9f70e619ddc4f729972b643d693de1b3d1f2e77a057b8a5b16c0",
+    "70bea7af9a1a01410c34b575e3f13f4577301beb9cf5a60df749670090cc54d7",
+    "772637c34bb21c3fab8bef90e663e699ec4624297295fcef07e45f833a18e137",
+    "e6c0c23c24b82fe98b0dc446c6ae457c01552b5bee05a8b8ebc80be1d7ff1f6c",
+    "65e8cb526e4b117cdc57a312d794133242eddb79a78814485d38dc83d867f98f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스인스페이스",
-      "title_en": "민간 발사체 기업들 “발사장 늘리고 정책금융 확대해야”",
-      "title_ko": "민간 발사체 기업들 “발사장 늘리고 정책금융 확대해야”",
-      "url": "https://www.newsinspace.kr/news/articleView.html?idxno=2436",
-      "ts": 1796689466
-    },
     {
       "source": "Reuters",
       "title_en": "US FARM BILL POSTPONES CONTROVERSIAL FOOD AID PROVISION, BENEFITING DEMOCRATS",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플, Qi 무선 충전 특허 소송서 파워매트 상대 중간 승리",
       "url": "https://9to5mac.com/2026/12/08/apple-wins-interim-victory-in-powermat-patent-claim-for-qi-wireless-charging/",
       "ts": 1796736110
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Antalpha Platform Holding Company (ANTA) Misses Q3 EPS by 19c ; Offers Guidance",
+      "title_ko": "Antalpha Platform Holding Company(ANTA)가 3분기 EPS를 19c만큼 놓쳤습니다. 지침 제공",
+      "url": "https://www.streetinsider.com/Earnings/Antalpha+Platform+Holding+Company+%28ANTA%29+Misses+Q3+EPS+by+19c+%3B+Offers+Guidance/27448496.html",
+      "ts": 1796736264
     }
   ]
 }
