@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796763359,
+  "updated_at": 1796763509,
   "id_hashes": [
-    "16f550d14444a87cdf946a06c6b1e0fa84ea74521f17f4611be8472ff3acb390",
-    "a8dfe262c2dce75e0ed0dea0e61be622ef30d61c4b7334e16fecf87714332d47",
-    "361954e278dca80e9aeb7b5396b21df8b6a9d8322771d3c05b664d9086da1aff",
-    "13f9024e3880ed14db44d20538d3dc7ef877e714571831bed53085ebb3f91434",
-    "7e5c8f42a1e0f1e391e2f7a63007d22cddc17117d1f0567a363b861a25a6d298",
     "d306ef1c7b3b71d60b9b28c5af4ca58e05772b396665896dc5f851cea260c72d",
     "8801ba49c28fb6a8191964a70c7986e881e6d97f059bc717c662685cb8464982",
     "fa86c338fb3e1c129d600f0fa25b0f9912628b3324667037a020cdb849e33dcd",
@@ -4000,14 +3995,14 @@
     "b1bd33f7c64020b9667b5b3214e505c9f7ee304812ec625a5f9f38423017ee04",
     "2843c3e72eab8766e0f5901f4b06ef22d7da7f4380dcb4bdc6ee0604897b8c52",
     "5a39361a43fc6532b31a5fd7296a1015faedfe83560c1ff8935baf69217f6f89",
-    "7c3281ce2c7143cfd2250764a4470dd6e5ecbd78b9db339ef33f30b3686e5125"
+    "7c3281ce2c7143cfd2250764a4470dd6e5ecbd78b9db339ef33f30b3686e5125",
+    "7114bf6842bb759d652f5175311d826a85ade43779422c940a48add83f2a8b41",
+    "35c4ea71d6676e95d127ef973513dac3339da9f915ae4f3f838e4e307293b3ed",
+    "744012698aef4308ac41acc25a2daf39bcdbf4a80c3ded425f51b83afb1c03a1",
+    "00e0cf75ab8047b1a43dd834942491ef3c0c33bb79342eba19b4e0fb7a77bc82",
+    "8e433b6a4ef3bea2f9527609562fe1554d1f6728f50bd44094615dff983a458f"
   ],
   "title_hashes": [
-    "cce3c012c4b37f72e796912451e6631c3b6fcc88d9c2dc2d82b3160e99aac904",
-    "95e6d92f26a2ad70f02d8cac6850d98c00d1987139245a94ea6a67d590bafe3c",
-    "9028efa24a92cf96effb4c6bd84fe4ae76e0aec6461a9dc0cac6cefda0784acb",
-    "36775e71f985d6eaed674ec2b5de66534682013682bf2c7d5fd4d1f0f6a268af",
-    "f5315e9a14a5522035a29ea4b8e3044333a713b1140613f3f6e006ea492ddb8e",
     "d385bb2706ce81fce4fe4fb784e3443369d59fe35f897f61f258f744a3af8347",
     "734a43cc3814aa4ea3a88bbc25f4ee89d6b55ba624a8f1718371d902eb89201e",
     "1a5851160bd6cf6964b6d3f0df1fefb5cf05e570513093c1ebe383ad6ffc1442",
@@ -8002,16 +7997,14 @@
     "5773a65cce0bdb999f8289811c7e3b746c4a82545ea31a6507981a08bd9e4794",
     "3605e4a483df5438583f570e94d53f3d1b54dc153bc4dfe0bc69cf845722abab",
     "48586cebcc4962b07c9707bec7fdbcf56468a3778078245fdc2b5c4bb7865bf9",
-    "67bf7ddd026e36d4b6062a939f6db9a43578e98776c806f349ca5caae223e3cb"
+    "67bf7ddd026e36d4b6062a939f6db9a43578e98776c806f349ca5caae223e3cb",
+    "09c1b9b3a51a14a1e6594ed4820af346c21340c58c58db8e183f22cb5dfd2633",
+    "0291ae8a11ea361dcacc6dd5978ae57a3c31dce0c73f86efb57322484ac17bc5",
+    "dc3c647126d428d6ef097a1fbd6b2cd2b40a18b8cde6a916b8d05b2ebabf9f69",
+    "2dfcdda6062521961ecf82689d0a992a2d09fd515c4d5a5bc5419235cbd88229",
+    "8e6237c331e104c7f7fc56f07ac431885190392051ef68c0ae50928a6e828dc9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "SEGG Media gets Nasdaq compliance warning over delayed Q3 filing",
-      "title_ko": "SEGG Media는 3분기 신고 지연으로 인해 Nasdaq 규정 준수 경고를 받았습니다",
-      "url": "https://seekingalpha.com/news/4680198-segg-media-gets-nasdaq-compliance-warning-over-delayed-q3-filing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796711822
-    },
     {
       "source": "CNBC",
       "title_en": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국 전력망 운영업체, 이틀 연속 전력 공급 부족 경고",
       "url": "https://wallstreetcn.com/livenews/3212377",
       "ts": 1796763358
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "红杉资本：特斯拉与SpaceX合并失败源于数学难题",
+      "title_ko": "Sequoia Capital: Tesla-SpaceX 합병 실패는 수학 문제에서 비롯됨",
+      "url": "https://wallstreetcn.com/livenews/3212378",
+      "ts": 1796763447
     }
   ]
 }
