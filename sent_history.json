@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796772801,
+  "updated_at": 1796772957,
   "id_hashes": [
-    "c28a21140ba89863773f2dbec6a38418eb762d436b43d444adbde1a4be85954b",
-    "92780c96426bb00dde3883ec180086fa9d31a226d7a87d140a74f4ca92d7c732",
-    "995110f883c1c10367ef647650b5004dba215190ef9093f9ef2abf4560421758",
-    "852c2afb4ee8737c34978de6ac317e45a40ceac46df9b5cdb5011ae03beefb78",
-    "dbdf6c1fb5f60d121ce5f889e40371ab44a4a0e7f3543f057d12a4b6098873ca",
-    "4b6f1a3c59253d85e76ae56d6c05498c319b2e1ed1291d69dd6cbbefb8644300",
-    "82b798eeaf6a6dc650c170457f9478fde689cdcdde15ffe4c91b8e3dae1062ee",
-    "6748f3cc313225ba7fe342b1601c68be533803e45597605992268283e39276b6",
-    "554ffedd529715d8ca3f499ef9322d44302777375771ef51190d871a5bf6dec1",
-    "cdc1c072d488e7d25254f6b0033bc21744fac747d9a3673e273350bcfe0ee6a0",
-    "9aa5a7e4e62bcc40c5f1d876241deb3136962671801d03caf3ea040e8c3cffeb",
-    "061943bfcba54c0c46482b15dfcf1474e80ef8f03ab4d24e755cafca9952b31f",
-    "cc3af4f2c09d114e07f626c84e67701fd11d904c5c1fa86c30ebc0c3c6b3f0a0",
-    "d42d72a9c4b25688e4d87a206880577607a6c07de4fbb758a846bbfadaf9a243",
-    "530b50541d0784e7d96435e418a23f5405fd3becc07ccaf409c9af91f7666ae9",
-    "cd86f0607a75438491d9f602f12ed3c6d847c2a5ad8601dbb701a22908617125",
-    "15fc5f1aa1dd4c8b9ca4944bcd00d4f87772d096a720ccdce62a540f4bc27d0b",
-    "7d6685bec22b0d54766839ad97d57eb3d2aad0533bb2c499744af45a0ff1b981",
-    "a675a10564c70c38b51ba6b3a43a6ef07d76c5ac1d34346fc2e609176d9c120d",
-    "2efe8d3cb21da8da385a7e7ef957858f02e5c5fb634782a3936d0abcc33c47fa",
     "3917e865ebf114fe105fe24bde82ed749c28580166b5a98da45d61f48ccac94a",
     "c4da77a6e3d77c0c7b9f970d2334c055f2a2b2894c66a8b195323d696a5701ae",
     "cd0111c3c65deda891619e675d0b144cf8ef0dcdaad16276cda76f46f520f854",
@@ -4000,21 +3980,29 @@
     "b988ca5603744f817f22f93a487712232aa9dd8691f731d3bb73386dfb2ae589",
     "3d069ff67de079cef0c63439f5eabd82547e0f2b8499ff00a47cc1be6ae128a3",
     "be08c1ddbc0d902787640e5c92422ab1339024702a03635955bef514efe50e18",
-    "583194cf62748f1b2eafb30109becfaf4e381b0aa630e760519a6be9601263d5"
+    "583194cf62748f1b2eafb30109becfaf4e381b0aa630e760519a6be9601263d5",
+    "c73c89a50607e3d294dc88aa06d24303933c30ad0d09b99691252b4a1fb9f4d2",
+    "f87fa212a0bef93da52c59f18565d2765d63575db14a9d62145bdfa3fcdcb1ff",
+    "e5fff260a30690a29f2fad15e3caf6469d87e9f3766e97a079c29731f33a4b72",
+    "4caacd94a44494b186988a871aa7365fd60ea6414e99d2b84e8d09e99e18b486",
+    "b2797872ccce5c5abbfc13a2c91cb1636f50ef68ccb1b300bee0511e7e3e210b",
+    "8c16abfd71e260a9dc8f842f4dc28f18da1777d039efd405c82c9baab973a3a4",
+    "b73daa7fd46b64fd858500413adc2bf0b77131bd1bda094b4c286281a7065c30",
+    "077f4de7fe478fc58606300783f926d1617ea2794f7cea1e5decb8c650231067",
+    "d5a49ced1fae2a207e81279c2b65a258fa148dc50e8a96ab613b25e7b33c33e5",
+    "38f517622e246a4127665c3a60c108c16dcf79a139599e2e57c2f5be47f6e217",
+    "67b3eb053d2161e7fdc707fe03c39ca52f565afaa04df8db239731dcc41179a5",
+    "73d90dc598dde34198e2b57696fbb926c53c3d0daedd9ca5b9ee742c73f62ed4",
+    "e4f35f7168076c558a5308ae9a6cd2e2d2e225348cf8f1394311c09a725c8b16",
+    "2167a06d9ae74e7842473fcddbc1ce6f92e0813a8fcf41b8473fd115b19d517a",
+    "1df3a96351fcd07305d85221accd7f516086954656a1b442a063faecb5ab8c4e",
+    "a014a148d2696d57785de4bdc0b798d78069661a4a19f14b44872ca1d3ffc36a",
+    "aac3dca5ad27b73b8936fc6157abc9d4a7f18dc7ded5c331e94c8b6f4d1d570d",
+    "5ba07c9d1f12b254d5d96bdc28eddbf69891771e36272c7d85afb5723e15b039",
+    "2b9c45dc5a0a12d0a2909b87ddf7fd9d75e97531390090191e33ea15a421cf79",
+    "0b7d3a278e0cd3be56ac0c1204bcca8e98b6009dc0b76ebe1d60b147729ef990"
   ],
   "title_hashes": [
-    "cb8d659d904c81e434f2a89ccc8122761498d3c98fc095420f485a5c7c4dfa98",
-    "2b9fa196f724629ef5d35c9e1d65ac3e233994bc2c129410f2698b62b5462591",
-    "8c1348b29a70e264ce58d7d0681d8d2f90f82bb3c1ee75208f19eff9e1f006f8",
-    "e2e4c11efe1506910e5ec6d40879fdc9db1437d2bd2dbe2370a074d472373da3",
-    "6693752548cc6406a2b358f13b4a0643e3c4fbe2ecc496bb0907a0cdb7dc7fde",
-    "577fbe6509801bf51ce6a483f7ce1110b611b890f59b899f88884e61314a605a",
-    "d9a758d93f44de1776f48912b87fb8154950b74fa8628b7447452ed71003ef33",
-    "3e149644510deb5e56208b6d89bbc571d218f1015f75d910d884fc0763d91ae0",
-    "18c6d4178d779eed8275c9db734c4e0f77a4b9ddeb8a26d11be2ce911b25b32e",
-    "11f52d9d23d4322919aa4a2bd743dbed5faf25018fa43a2e35ebd041bbb7443d",
-    "3ff538724929978cfb92ca7e43abab2e169d53c3347497d977481cab7a47c73e",
-    "c4304e8e28dd9d39a605b318771bda4d379d6ff6c1d03ed273572c3126eb2b40",
     "bc284ec4018b21434884c10f17901fa26522c163e1a0d950a80ba2ed89c42552",
     "d2461ec57a5c5ef3847002ac671c2697789446b78f879103c88d3adce669aac5",
     "92fb34d59829282001cfb3e5527976ac427d35ccde2f5234a4b98ceb9739dcc7",
@@ -8002,37 +7990,21 @@
     "79004a8549987b1cf3c44097278f893b47103c28bc5680f3b0a2ef6fafa9197a",
     "b87c0db987a119f827e6e2506ede392312c9360efdadc7d4ee6dd8f25f8037c8",
     "599b0947fcdd15debe167419af2763d6ccfbaa2de598caf3d78d22e762a36a82",
-    "d32bd57c753a4576d02e3868eb460d4429f455a3ec9558ef3d9bee9cede6501b"
+    "d32bd57c753a4576d02e3868eb460d4429f455a3ec9558ef3d9bee9cede6501b",
+    "87f8d3de35f95ba37aeaf6fba246a28669ec1ec11c4a592034f2e33b3916cf8c",
+    "5f71a8a96d6bccc6520a67f49a7ec0010d6cd9666be9ef094acb842c1066a37b",
+    "cce77b274238f01f8a7bc4e655cd2ca0a8a5ef547785031618afb9b74437f7eb",
+    "fab02be1a2d773bfcb20e946634a9c2f4dd1664d659528305b50a9b341a2e931",
+    "96b52fa59767b9c2bf455942d16f2f15ef57825305ecbb63bcefafa298fd5b27",
+    "44914c53139d40937581c028d368e5c95905d13b57b10b7d1ed030ea9126c437",
+    "878a056c67875f058bda9a11d67076499f54ef6d2e3e3396daf394ec9ecdf44c",
+    "54a297935dbcf01196c471f3a9234aabb750b87b9b33370544c89985349542a7",
+    "ca4e1e3cce1e24c05b511758282ce4a9a676386ae2433a66c16372b8aa1f4e28",
+    "9ecea882ea24ba45cbd5e681cd153f3bb0e26a27478708216e48788c1873c064",
+    "08a67121b10b2ef14ae35a7d04eef58404a245672101c761ad76949c270e7123",
+    "f2572b9cad981f7795f71498890b5a99d6867ffca6631142f227edd612e2ffd6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. S&P 500 E-MINI FUTURES UP 0.5%, NASDAQ 100 FUTURES UP 0.7%, DOW FUTURES UP 0.3%",
-      "title_ko": "미 S&P 500 선물 0.5%, 나스닥 100 선물 0.7%, 다우 선물 0.3% 상승",
-      "url": "https://t.me/marketfeed/1092635",
-      "ts": 1796720866
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LME ALUMINUM ALLOY INVENTORY UNCHANGED AT 1,500 TONS",
-      "title_ko": "LME 알루미늄 합금 재고 1,500톤으로 변동 없음",
-      "url": "https://t.me/marketfeed/1092636",
-      "ts": 1796720870
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "LG엔솔 셧다운으로 최대 3천억 차질… 美 ESS는 조기 복구로 선방 [랜섬웨어 비상]",
-      "title_ko": "LG엔솔 셧다운으로 최대 3천억 차질… 美 ESS는 조기 복구로 선방 [랜섬웨어 비상]",
-      "url": "https://www.fnnews.com/news/202612081807178407",
-      "ts": 1796720933
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "테슬라 베팅 서학개미, 하루만에 3조 허공으로 [테슬라-스페이스X 합병 결렬]",
-      "title_ko": "테슬라 베팅 서학개미, 하루만에 3조 허공으로 [테슬라-스페이스X 합병 결렬]",
-      "url": "https://www.fnnews.com/news/202612081808170269",
-      "ts": 1796720958
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "宏碁11月销售额305.7亿元台币。",
@@ -15004,6 +14976,34 @@
       "title_ko": "[김대호 진단] JP 모건의 변심 \" 코스피 목표치 42% 싹둑\" … 대체 무슨 일?",
       "url": "https://www.g-enews.com/article/Society/2026/12/20261209082358479906806b77b_1",
       "ts": 1796772800
+    },
+    {
+      "source": "한국경제",
+      "title_en": "초고수들, SK하이닉스 보통주 담고 레버리지 던져…변동성 강화 대비",
+      "title_ko": "초고수들, SK하이닉스 보통주 담고 레버리지 던져…변동성 강화 대비",
+      "url": "https://www.hankyung.com/article/202612098069i",
+      "ts": 1796772823
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "상상인 \"항공업, 유가 하락·겨울 여행 수요로 실적 반등 지속\"",
+      "title_ko": "상상인 \"항공업, 유가 하락·겨울 여행 수요로 실적 반등 지속\"",
+      "url": "https://www.yna.co.kr/view/AKR20261209028100008",
+      "ts": 1796772826
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Lululemon Stock Drops After Q3 Earnings as New CEO Exits Footwear and Lowers Guidance",
+      "title_ko": "룰루레몬, 3분기 실적 부진 및 신임 CEO의 신발 사업 철수·가이던스 하향에 주가 급락",
+      "url": "https://www.barrons.com/articles/lululemon-earnings-stock-price-dbdccc13",
+      "ts": 1796772954
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…캐릭터 상품 매출 350%↑",
+      "title_ko": "세븐일레븐, 헬로키티 크리스마스 굿즈 4종 출시…캐릭터 상품 매출 350%↑",
+      "url": "https://www.news1.kr/industry/distribution/6380503",
+      "ts": 1796772956
     }
   ]
 }
