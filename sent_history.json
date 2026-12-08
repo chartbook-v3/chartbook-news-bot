@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796765822,
+  "updated_at": 1796765981,
   "id_hashes": [
-    "46b5435a7242ea1bf68c75c77ff2826ffef8f483d11b6d5fb9eb8c4950be8c4d",
-    "ec24c045745f603f84caeca2faebcab00dfee136763e6b319d23448b2adcae5f",
-    "a5bc9805b7e0dfbe7172ba3b32d634181fdbae32f12643b958596f62d7762611",
-    "04291b04b061069f5391a2e6760cd95c3aa381d7d64d4d6b84c31f23b8baa43d",
-    "aaf3b3821ca87b7a3d59d0fe60316036413afc4b44d12d9ed0f7cd2c0f3c55c9",
-    "f83a029f2a60d4823415ae80cc77dddf22dc272626179eee124e8655dd2a888f",
-    "f071d4184575dea29246c5fdb6ddd2ba075bc5f0b6146a9374ec44dd0e20574c",
-    "4e87ccdac699bd8e0c2f3970bd29cdc93619c5c8d09a11f990a85a8085ede265",
-    "32e66a13ba5bb735563fd1106bf5af4d5f5701da47a3cd06e2e2e9e16ea1cf6b",
-    "cee1bd3f3cfa80cfb4b4ad678aff8558d85ad637a02a1700775ab2b427dbcdf1",
-    "488a25bc8b8838bf68ef97561f64107058e650eb33c9e98a3bea605f5270699f",
-    "615e731b206c0f5d87a28890afbb9b91c5d789f623db2e855f0586dd95f3b484",
-    "406a3044e0089c5e5e6231331b45128b92ddccf742588acba0f2e1e8b157030f",
     "573c41d9434464eb52c9c96c80f7d367e1ab752f325b37086543e52e2e64567e",
     "dcae18519a7e1dfc5c79cffeaa1a68bcffae9b052b06929e4d6ba4d616dc1cf2",
     "f3bdd9e72728ef5573b38bd8befb5e508a909e1ae60d6a2d147e1b67e8525105",
@@ -4000,23 +3987,22 @@
     "b0def37fa58fde8de04050082c557d59a5ba1922435cd01800d3ddfa85b9e33d",
     "5850a76926a0935eb198c918aa5bbf79edfe20b5d14ecfc14c8895a17f4c7692",
     "11f3a4379c9c2f87b7f60b5f1287b4d90a45e5ec9dc41adf77c7c16075385d36",
-    "ecf57df1a652745a47f1e0e973bfe92667b70e261af5bcd69a37f93fbf08e042"
+    "ecf57df1a652745a47f1e0e973bfe92667b70e261af5bcd69a37f93fbf08e042",
+    "57ccc47e2a8ecaeb5b4a049b1be3fdbff2c614ffb230f2b817ccd80d2b4b0d97",
+    "e233d4642ba509df9de3f9a51f146eebe28abbfcd74d0ef591db5478809520c1",
+    "bb67b4f8961cdb509186da4934abc4f743fff98b679b857bf2b997b14c4878ab",
+    "21e16ccd0d0c1f3b35ce71e2ed5aad492bce9f23a11d01015a95553180a5f66c",
+    "8159162e62197e4672438f8709495efec445bf527415caa06156f262c6f698cb",
+    "f2895968e0351b25375f29a0f1b399eb96078083f77c6d7a11f39882f3327292",
+    "1408296cafb4b79568c512e88fce24dce9da1d8efc5ea4836241ea19f4eba810",
+    "e831c5a96c4be125ffba520b93ccce2cd4f90145974fcf0899804b38a0e6e76c",
+    "6f49e78e82d3f92b035ca7a20b9a086c0b85ad36fe25e0f2ea7dbfd34bd2fe61",
+    "ba48eaaca4ed6c4879d102e2966629ff9ad08cf80ad9233b28fc2cc5e6223cfa",
+    "84b83c32e8ecd3d257da8d624a0f6dc6897acd9131b4fbe829f8d4d942e5f81a",
+    "91b4bf1700dad81853afaeacf6e243371cc6b45494da554196f042bb9ae88d0b",
+    "ac2dfb56f138a55cefca745945513bb531686cd1e54ee843f07bef4fee7dbe8d"
   ],
   "title_hashes": [
-    "eee0ed3e579c0c8f59dd75c60565dc34d86a93d642dab72849759231efa9d711",
-    "05020d15ccf9f456788bd7e41e328f9008c8343a290c99d38fbed9d8c9e25ec9",
-    "4ad015653452cac608fc4a9f47843bce68dcc64b6332bfa6dfdc052ff1add778",
-    "1804dd2c96deff303ac7496997040620909b7d04a6b3fe66bb74f0340bcf493c",
-    "75c5870afec1bf5b20134d791e99166fd607327fdf32a43eebd128950a376d7b",
-    "d13eb3a9e471a7231fe9c11752f6e0ff812f0bb573d484bc1c3700c0e2d82a10",
-    "e23380b7c320170f47db0096c4ac87b23ecfea8a2301a03515fe60a3426e71b4",
-    "977fc89b4495377649f60d5369a939ff668e62e615edd4d4fe9349e315f62c37",
-    "fd6fdfbeb7873993474d1c432da8c332b2b203ebcc7f3cbd1823f110983308e0",
-    "93a8f8cd4ae17f120dd103acd51b47e77abf5f2c95d771068853a0691b57267a",
-    "8e2a9d8bbf02e6718b1db49c766a3aced2c477bb94f102456506cf355726dccb",
-    "45a66946a09c2a3f4d2b56e34eada9714a8dc1fb7d47d204f85a5a28610f51db",
-    "392475c6e0d6b5654d85cb50af15c0036fd028dd3911c1bd7e40dfdd53145064",
-    "64c75811ff92c5ba750a2d3968076dea33ca1d615ed8ff5caabfb03353ab65bf",
     "a8108031a15bff1906576d11faf70dfeefaf46984b91caafe7f19c0d5c550a8e",
     "b3161852347ad0242daf72c788dc619d4510bf4c924135257d38f5a0812467a5",
     "12ad3400728e90e7feefa26f0bffbf3c66848197edb2f217464945707de55a4d",
@@ -8002,30 +7988,23 @@
     "4e3391db11a23ec3c9c7a1053e8a8b5e21cc2ced412e5600711a7ed3b785b5f9",
     "83d430b9288ff6319c47d3a73f3a67e0a1afd979220c796ed7c70b87a8bee63a",
     "f057381ff45cdf69b2952b13e715c185a3bc0bda63708cc9f6857e37cf737fe7",
-    "a3f6272f81084880871d1a25989b597bad55891c58e69bbaa93f31b04ead000f"
+    "a3f6272f81084880871d1a25989b597bad55891c58e69bbaa93f31b04ead000f",
+    "1e3114d1040b6e47375525d31280df6aca3e71c0581a480211f71580e6f982b6",
+    "4eb4cd2da8c46da4f3dfc45a2560d8ae7faab6c0fc00a61ff55d10f770797c68",
+    "85c04126a6f87463845a5c3956435a612fa90827423152afeefb67f3eb926d76",
+    "f2e1e7e1f9c4e62208d9dd8cad612a6f97f2053806283f49b6afb7b7945a167e",
+    "8a2f8eb396955d2fba86ffc4261ae692c9d81a2bfb20c3bf0cd4f62ebe21768d",
+    "f84141720c4ac99030ebcffe079d431284fa03862eb84bf07af7dd8f64d4aeec",
+    "1bb5c3062949c7ee8fb7f04ac4ca833946f7cdbd19a4d7ff0a50f856638c4891",
+    "0e736df6ceb14490c8c192516f2fe8f2a552417d8063e5fb462f107428084315",
+    "d7d8bae0c4d82da7e6dad5b7fe0e8b896eb2b99b8e139bef0003dc9171e51519",
+    "7d6bfe898db3c57d7561043cd7fd49e6047430b9feb2278818199c0f976dfd1b",
+    "a1eacf40df347a65c3f83b41007be380603b85462328c069f6fc6dfdcd6dbad1",
+    "9d6dd39f413e09483ccf34fb73d8e2fb7d4afce18fb14a8630bd5df4a654cb38",
+    "edf4213cf4ed459ff60f8e132ebb83f9838c3c3a5899202501e218ce160975c5",
+    "b8ce561dc38f487684b28ebfebe2e356ef81e9856b86a321f15c7c870fdd4e83"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "ECB's Lane: Political, budget uncertainties weigh on France economy.",
-      "title_ko": "ECB의 차선: 정치적, 예산 불확실성이 프랑스 경제에 부담을 주고 있어",
-      "url": "https://www.financialjuice.com/News/9884477/ECBs-Lane-Political-budget-uncertainties-weigh-on-France-economy.aspx?xy=rss",
-      "ts": 1796715236
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "ECB's Lane: An ECB December hike would be proportionate response.",
-      "title_ko": "ECB의 차선: ECB의 12월 인상은 비례적인 반응일 것입니다",
-      "url": "https://www.financialjuice.com/News/9884479/ECBs-Lane-An-ECB-December-hike-would-be-proportionate-response.aspx?xy=rss",
-      "ts": 1796715241
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "인니 자동차 시장 올해 19.7% 성장했는데..현대차는 오히려 역성장 허덕",
-      "title_ko": "인니 자동차 시장 올해 19.7% 성장했는데..현대차는 오히려 역성장 허덕",
-      "url": "https://www.fnnews.com/news/202612081611241442",
-      "ts": 1796715328
-    },
     {
       "source": "CNBC",
       "title_en": "Nvidia investor sues board for damage caused by rehiring Huang",
@@ -15004,6 +14983,27 @@
       "title_ko": "XTI Aerospace, 이사회 전환 발표",
       "url": "https://www.streetinsider.com/PRNewswire/XTI+Aerospace+Announces+Board+Transition/27451986.html",
       "ts": 1796765820
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "‘깨어 있는 신호’만 끄는 수면제, 국내 첫 출시…8억5000만명 겨냥한 ‘수면 신약 전쟁’",
+      "title_ko": "‘깨어 있는 신호’만 끄는 수면제, 국내 첫 출시…8억5000만명 겨냥한 ‘수면 신약 전쟁’",
+      "url": "https://biz.chosun.com/science-chosun/science/2026/12/09/HFSTGYJWHE2TAYJXHA3TIOBZGI/",
+      "ts": 1796765972
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Nvidia Stock: Hold Your Nose and Wait.",
+      "title_ko": "Nvidia 주식: 코를 잡고 기다리세요",
+      "url": "https://www.barrons.com/articles/nvidia-stock-hold-your-nose-and-wait-761199d5",
+      "ts": 1796765975
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "LS일렉트릭·대만 난야, 미국 전력시장 겨냥 기술협력",
+      "title_ko": "LS일렉트릭·대만 난야, 미국 전력시장 겨냥 기술협력",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120906294242598c1ed9d56c_1",
+      "ts": 1796765980
     }
   ]
 }
