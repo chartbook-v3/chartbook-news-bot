@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796726358,
+  "updated_at": 1796726509,
   "id_hashes": [
-    "59ae4f2444312875f1491394ada1638f77c7b24fff435cfac3163ea8be1d65e8",
-    "ea0f7a1006ae6bac865c2a8f7f3a3ad04517e30e7e2075bc2d2a3b64c142c2bd",
-    "e7ff2cb6ac8ee29e11da76ecdb7c0a0158ba4f599b5b26442d1e7a34659ca12a",
     "6e81e0ee9c8d9ff3dc92252bb0987198dd857c371c16ddfe20dcd28b0cb5fb67",
     "d89e4f49bccdec9f550e75c48b84e2a6e6195c075f3585188e7b34b2c6e6863d",
     "91e854959c73e01d3b6ad03c7b939a065e513e60bcfe6e995470f23df02218fe",
@@ -4000,12 +3997,12 @@
     "e6fa5eaeb6d4db82ef9445e94c1d66c2287be5c7b23af94341286b306f78c58e",
     "c28a21140ba89863773f2dbec6a38418eb762d436b43d444adbde1a4be85954b",
     "92780c96426bb00dde3883ec180086fa9d31a226d7a87d140a74f4ca92d7c732",
-    "995110f883c1c10367ef647650b5004dba215190ef9093f9ef2abf4560421758"
+    "995110f883c1c10367ef647650b5004dba215190ef9093f9ef2abf4560421758",
+    "852c2afb4ee8737c34978de6ac317e45a40ceac46df9b5cdb5011ae03beefb78",
+    "dbdf6c1fb5f60d121ce5f889e40371ab44a4a0e7f3543f057d12a4b6098873ca",
+    "4b6f1a3c59253d85e76ae56d6c05498c319b2e1ed1291d69dd6cbbefb8644300"
   ],
   "title_hashes": [
-    "537b573d23a5fbded9d78c7a278dfece58c9e0eb8494e70aa6337256b04d567a",
-    "bc01bda3c9c28cf37100a48d7486ab2787c4f0362f1c4106f7f3767559cc03d6",
-    "3be2d164278b17d41a4f3f8c3c80d61c4b2469a6d5fbfdf78a5067bf1ca35aeb",
     "0bc954f4ace6eba67fcd4c5d1583f72290bb205807c048b005f397213c69f284",
     "a8c62bae56833a9b77ab42973ba0a0bb539b7be9cd76a7087c7eed860f4e5751",
     "8767a5c9c29433b2ad082ab2322aab5054ca94ded4464cc3fd3d0b9dedd79871",
@@ -8002,23 +7999,12 @@
     "d136d83e45c1784ecde5728b9dd07662544ae8ea88e5b3c0f3e16cf9023b1ccc",
     "e705e23534a5a55f1d4428ab0e30ce38ec1c2a2450b98ba421e200b9d5862af6",
     "70d5b3200be95444b650cf1fb902964cfb0bf70a73466ed1cabd1b9d6f4d31aa",
-    "9b4292a8e6249f5986fdc26be2b823bc5a9a64175dbde922cf9c015b59b18c45"
+    "9b4292a8e6249f5986fdc26be2b823bc5a9a64175dbde922cf9c015b59b18c45",
+    "dca524fbe0e80b9a05cb1ecf889f3de20afdb2021bc2af52ea2ffb4a24032630",
+    "1cd5229d1a705c7abb847a1766f7dbd2e0a0dea5daa3dcd7a6a17e7f06d296ce",
+    "f6d3910b963e220c9c5c9901c3e1ed5c8e4041720a10d4eeeaf6486e9e9b763f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Quantum BioPharma (NASDAQ: QNTM) Closes $1.73 Million Initial Tranche of Private Placement",
-      "title_ko": "Quantum BioPharma(NASDAQ: QNTM), 173만 달러 규모의 초기 사모 트랜치 마감",
-      "url": "https://www.benzinga.com/content/63930027/quantum-biopharma-nasdaq-qntm-closes-1-73-million-initial-tranche-private-placement",
-      "ts": 1796669471
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Greenland Mines (NASDAQ: GRML) Highlights AnorTech Refractory Cement Development Milestone",
-      "title_ko": "그린란드 광산(NASDAQ: GRML), AnorTech 내화 시멘트 개발 이정표 강조",
-      "url": "https://www.benzinga.com/content/63930026/greenland-mines-nasdaq-grml-highlights-anortech-refractory-cement-development-milestone",
-      "ts": 1796669477
-    },
     {
       "source": "MarketFeed",
       "title_en": "JD VANCE ON THE DOWNED F-16: SOMETIMES THERE IS AN ACCELERATION OF ACTIVITY IN THE AREA THAT DOES INCREASE DANGER.",
@@ -15004,6 +14990,20 @@
       "title_ko": "'우크라이나산' 키이우 드론 기술, 글로벌 방산 시장 진출 본격화",
       "url": "https://www.barrons.com/news/born-in-ukraine-kyiv-s-drone-expertise-hits-defence-market-10468535",
       "ts": 1796726234
+    },
+    {
+      "source": "WSJ",
+      "title_en": "THE FED IS SET TO RAISE RATES. THE BIGGER QUESTION IS BY HOW MUCH MORE.",
+      "title_ko": "연준 금리 인상 기정사실화…관건은 '추가 인상 폭'에 집중",
+      "url": "https://t.me/marketfeed/1092669",
+      "ts": 1796726451
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Silicon Labs launches platform certified for Apple Find My network",
+      "title_ko": "실리콘랩스, 애플 '나의 찾기(Find My)' 네트워크 인증 플랫폼 출시",
+      "url": "https://www.streetinsider.com/Corporate+News/Silicon+Labs+launches+platform+certified+for+Apple+Find+My+network/27447241.html",
+      "ts": 1796726508
     }
   ]
 }
