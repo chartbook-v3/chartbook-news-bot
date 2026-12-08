@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796754137,
+  "updated_at": 1796754318,
   "id_hashes": [
-    "7efee402479464df094aac1147abcf8a606e5fab7f36d4461e614de9cd536f7a",
-    "b747f3c6480fc90af1a0621029d45f101e12c65171a45a4e57a77da68e6da44d",
-    "576a875ef1dbd6922c6836695eda01b394dda8a01ea36c08411b93bfed4529b5",
-    "8881bf7ddf051a95b5854abdbab01d19f53be9fe097d88f24fe6fc849145d399",
-    "4e9ef872236dc32ea0c94e259951ec23e509ce95cdf8a4505ca5697f56d3c703",
-    "20fef5fc6428c43f2a4dcb0b4fa9be507c4eb68582df4d5cf1880895d7d09f65",
     "b2c329ae80c3d4b4b386ec94a6e97d82f262fb512af9601997c867da05aa4ab5",
     "6a35aeee5cc4bade0d1d1929c64a6cac87e638b40959460cf89bda34c3baad30",
     "3cb2d89a7d58f5fe6648bdf1ea5c865aefdb07905d59994255b9ca552f095d8a",
@@ -4000,15 +3994,15 @@
     "6d52017f287ef992a8312c54bb14ea83b69d768b42ba3ffe90e651d09dd36200",
     "266c854ad419e732381c9809f8e05b4bb62da0db7d6c0f87d9cef82c8a8e8010",
     "7c5063e33b4f8c248390ecf7fa852bc49e4f7da6918d1bf01a429d2151a03957",
-    "bff7f3c2ae98c63eb27f5c16cff7c7e460eaedd24a5eb0fd952e3aa689a5e77b"
+    "bff7f3c2ae98c63eb27f5c16cff7c7e460eaedd24a5eb0fd952e3aa689a5e77b",
+    "8ed62125378d49458920929a9c32472ff85b1d2617df6b4bafee04395ee86e7e",
+    "c805db3ad6f71cf47e5b5eca258eec9f0697e2ca7b53dadf98134ba58bfd3a7c",
+    "1317904d0e88510cc105a49dbbefdad4f8d45706c5db0d70f69b648a622e24d1",
+    "f2a42c90fbe79db70a5bce1bd16c50bed52d179bbf10cdb85e478e23b9fd28f4",
+    "228489b6bef69cbb3e57ec7fdfac24e97169e5be9ebea85d5c912c28cc2755a8",
+    "bfdebbbc19b3f1643358f1dab8fe3c0c2a92de24fb31bf64490a4032901d0528"
   ],
   "title_hashes": [
-    "dd626be63d21fd532e2284299d25f5d7549ca17f741e7698ce4569b265cbaf99",
-    "3c600b9422e54a96da1704466ad8b6ac4a775eedae3927877307fbf9848d03e5",
-    "06be18d2a235458cc0cf2c2b0591b9a9558c015a51c086319ce61c18a5bece40",
-    "01c395adc9085b812cb4725a57bf1e285cf2ba98c312db622235b826f026eecf",
-    "7de8348bf724c947e699aa0c98f9915d5721368d7b74854ba1d57c90ccfb568c",
-    "d9de1999bb81b47a2ba6c5fdc2e6642dd1ae685d34a4cb63c20c167886b9a7c3",
     "9647e5aa8496f9eaf0a4d330147e23f7a949275a2e0dfb9004a58d90019c3b7f",
     "c8b2776d6317c4a71d53ef190225a866a4a3d9ca99dbb6b21d7eefca1d251244",
     "99efb5e27dc5d4db4c29f617226b55aad3d4658e62d3d3ead897265398d4ed9d",
@@ -8002,30 +7996,15 @@
     "fa0fc1b8365dfe695b94cabc1a82dd7a09b7543210f7119f5f0dd67b6346263a",
     "037d7475d8a1701af70283004cb09186c9a87cfe8389aed867ef5f97e39be24a",
     "3cfccee773bc8266fc9f685e4ed9155eec568181c1ff90acf42d4becfe9586b9",
-    "6895b9ca9b26eed129d960fbd2f66689bc6e1feec69277d7ff7f719b0da6e0c8"
+    "6895b9ca9b26eed129d960fbd2f66689bc6e1feec69277d7ff7f719b0da6e0c8",
+    "092bc2c047b8f0c665538a6e99803c1a3d0ebe76737ea20bbf241c1b055e41c0",
+    "38d8e9fa5b74430c52adc7dbe85bc64bc6a29a49493a3dc4c7ce5d9f90f351df",
+    "75f412d4271702777622821e0a86b0e9033ca9a0886555ed7c689db74f653d92",
+    "caeb8135c82b6453184f9d8f3b4ca81e15d99f76b4fbd6ac3bc3af745d8b6369",
+    "c32c12964bbb0736e528c15c879477e871e3be03678cbb4fa58e35f66a14f29c",
+    "614cd18b88773d361b819092779c16b4181e3632780bd406bc34d0b6772dbb95"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "RBA GOVERNOR BULLOCK: NEW INFORMATION HAS GIVEN US A BETTER GRASP OF THE DATA CENTRE INVESTMENT BOOM",
-      "title_ko": "RBA 주지사 Bullock: 새로운 정보를 통해 우리는 데이터 센터 투자 붐을 더 잘 이해할 수 있었습니다",
-      "url": "https://t.me/marketfeed/1092516",
-      "ts": 1796706284
-    },
-    {
-      "source": "FT",
-      "title_en": "GLENCORE AND FIRST QUANTUM IN DISCUSSIONS WITH US TO DEVELOP COPPER SMELTING FACILITY",
-      "title_ko": "GLENCORE와 First Quantum, 구리 ​​제련 시설 개발을 위해 미국과 논의 중",
-      "url": "https://t.me/marketfeed/1092518",
-      "ts": 1796706286
-    },
-    {
-      "source": "한국정경신문",
-      "title_en": "[현장 쏙] 한국항공우주산업, 미래 공중전장 선점 ‘박차’..무인기·AI 조종사 국산화",
-      "title_ko": "[현장 쏙] 한국항공우주산업, 미래 공중전장 선점 ‘박차’..무인기·AI 조종사 국산화",
-      "url": "https://kpenews.com/View.aspx?No=4348530",
-      "ts": 1796706311
-    },
     {
       "source": "FT",
       "title_en": "CHINESE SMUGGLERS REROUTE AI CHIPS THROUGH EUROPE",
@@ -15004,6 +14983,27 @@
       "title_ko": "컬퍼 ​​리서치 쇼트 APPLOVIN",
       "url": "https://t.me/marketfeed/1092975",
       "ts": 1796754136
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027",
+      "title_ko": "월스트리트는 2027년에 6000억 달러 이상의 Muni 매출 기록을 세울 것으로 예상됩니다",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-sees-record-muni-sales-above-600-billion-in-2027",
+      "ts": 1796754183
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "ChatGPT Told Alleged Canada Mass Shooter She’d Be ‘Worshipped’",
+      "title_ko": "ChatGPT는 캐나다 총기 난사범에게 그녀가 '숭배'를 받을 것이라고 전해",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/chatgpt-told-alleged-canada-mass-shooter-she-d-be-worshipped",
+      "ts": 1796754315
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "印度在希利访印前夕对苏格兰威士忌关税提供宽限",
+      "title_ko": "인도, Healy 방문에 앞서 스카치위스키 관세 완화 제안",
+      "url": "https://wallstreetcn.com/livenews/3212337",
+      "ts": 1796754317
     }
   ]
 }
