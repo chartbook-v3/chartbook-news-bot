@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796739846,
+  "updated_at": 1796740001,
   "id_hashes": [
-    "fa6eaac23995e89cd5aa98144c94c476328adb5d16c6eb4acde7148502482f54",
-    "c9fef0e8366512f84a05d88e5ef1e2a80e55f8eaa478d2b1578613e45f7467d3",
-    "78a694da653196b66b08a739d4427538237033b44f44c5540341b62c5eaf7fe4",
-    "0be6022ffdff8f79608a30acd4bbb2153cf7e5c88ac7c2598d75aafaaa5e5ade",
-    "7f3c2fdc1e0afd94630ab7841b8868e9f4b1cbb58179d456d1f33adf576edf3d",
-    "4e252f48363fd62dc9d69cecee89722e6fa53266b1547589df7936e5c755ecbc",
-    "55cc410f86c6e15a7785ad5dcfac75a2e11f973eff3f825b0e1bd48600fa7749",
-    "e35ee4799421223f36e0f2801870524151a78854ce38283e65a8590e2c960e2a",
-    "e62aec70a668d269736dd69fa8aaff8937d4e1306d89404e940bd441d4e6d2db",
-    "61a8c89c5b2389cca605d70dc2be06dbd2a9aa27932629f0add8c08b9db127d9",
-    "d9fd1d8b601a0d4065c04fd6ad2420c29274d93e51d8f4dd3ced88a3bfa64d3a",
-    "799143f01c17d1cfb7f612b8b2609f8234511bffe3756e381cfa7a687db0f84c",
     "9cbc29c40d4e52c85be1c3f42877f84098b379fa164319f994b21eca045251fe",
     "fa3ffc9567c2194923ea34bcdda3d4fe857e7647bc8179dbb0e4edfb924a9cb6",
     "802ab127b438291d19aa3063c9d77f61a3468faa0dacd9fbf2ab2992028a7f67",
@@ -4000,23 +3988,21 @@
     "52fee20651d78afd785f322872cf0171219a59ea15d1668e03ed32b6de8eb612",
     "efc752f351958457109289ec5718b7c3e800b9b8cfea2f84df73b76efd37e111",
     "12db93d35d5c565018e8266e4a7c844c4b73274e8a1a0768c1f2fc7ae28a66f1",
-    "82aece7ddf7e7b68d08139beae19f4a3a26ae97858ae7ae683e32947f8dc213c"
+    "82aece7ddf7e7b68d08139beae19f4a3a26ae97858ae7ae683e32947f8dc213c",
+    "8442f24b58673f669acb3ae5654708d7a076119ae9af3995ce29f183d80d6edf",
+    "3d82b1b3b4c2ae9fe2e6838b59b3b3ad5b047ae443de352c96b75d93daa9f408",
+    "e441e29dc9f161e5eb5b8a8d5ee37bab09de7077a4c0a813b3561603abbaaca7",
+    "f53c3e323945895ae9dc0466d9a6d8d7559400ff77ed062da58e5444a18ea9f3",
+    "9931b9efef309049115733742b82f104cfe38ac593efc4c544fc0f0d53fa3b1f",
+    "5910e6185788d96794aea9615fc6f8974a115b75c33b7bdfc3621bd886029280",
+    "8e677085aa9207394f011cdca126c01d922ffc73d3a59fda2a62d440cfb2cf86",
+    "de8b081906f0100b8ea8f63630e7a60416423884b7124bdd2e8f0ccca9ffbdc2",
+    "52ddf639a2a3e686767da7efd6249f1e003fd140db00808d4f455a7319fc3747",
+    "215b07771587d9dcaf4ea843821ea214ccb820f9d1c4c3320ff862a2a0f030db",
+    "1d7e191d61ce232a33a67e1800c90e866966d86957b04ed8c2834e98b552351a",
+    "a82923c0751e869b9a2f96c542615eabeb0aa8df50e64cf26629c0949d12f4fe"
   ],
   "title_hashes": [
-    "66fa6a92fd0af253beda19b587705ec8acd75a2a8484e2aa88a9b80ac27106fc",
-    "1251518ee6927c2ac6a2ed31a006495d0cfee485410443e6dfde8d2f60961a97",
-    "e93b979595bb780b021ead2ba943f2dde5cd18c3233e27f7da80d6edcdd1cba1",
-    "be50bc2488ae7dde4fa72eb9f98cc16b69ff0a56bb502d4e5c8ac4c18ecf2574",
-    "69bdef568c9aec08ec3b7d8e1250b10ade1a5aa055ebd2a00dead13455885e07",
-    "2b3eb3a4d50672d052f2b33af0f9a06ff2790449394f85dab338f0142da2b8dd",
-    "9cb1514992b48bb73f843bf356f7ba6c2df36d1c2444fbf52977bb04d79349fb",
-    "599443a4f95ae2eb17523fb0c89f09950df1417927cb632a3b393e085fa7a2db",
-    "2c2357b050752831ce4838e1fa99131eaa39b94669445258147a5e7acfae0e21",
-    "f7801a239f09fe5396eae4df5a17677546ed345eadf45bd8e56bb33f9022c0e1",
-    "b75c803f494ddac20e9b8f8f32e9d6d5ad77ddb26d4a91ae529861a1cae74590",
-    "6ea42bca1c4fdeef6b6da3d64128c7ab6ccba137bf4b9405b52af7307d8a76aa",
-    "e11467f2c4f66786a9012c8fac6d846a1e6075c81f553fda4c76d367e7c74048",
-    "af9766b0494ba24d425c7d1e324a62a0100b2371cb950970f89d102a5bd176f5",
     "9053e0244ef39fcd9defcc3e768f78ca43d87c01884b1babf18eb3b1ec8ef37e",
     "037f1eab250681171954ce6851b3110c9a90c540d2f0bc97c4ddde4fd5ce7721",
     "724b5fb7264467497f91af375864a3bc665bdf3587935201a4602e74e64d6e6e",
@@ -8002,23 +7988,23 @@
     "e2d1781298d302cfb23eb5800f6003193806574524ff325f7b8cfec602308e1a",
     "c41b541bdf82b60d357847be734d9314baf899f7dc4e3f517043aa9b7474a5ac",
     "8e98066926e3507d2c18719d6f198c76ea47c7071ec8f05101f19478406f6a31",
-    "6af9dc00cf238188389213ecd50b781b1865c2af3805c35382035b97bbc3cd8f"
+    "6af9dc00cf238188389213ecd50b781b1865c2af3805c35382035b97bbc3cd8f",
+    "d52ad49196101466008630dfb597b99512ebc11eef1b8e323f5cea881318bfd4",
+    "b505ddb580371b31ed6ce0bd037f30b23a94893d02e82e1dbbfa9a46c4954d10",
+    "7ea3a0e3625d4801415b96131900c9662d09f3f608c763721fd3619be302b070",
+    "147fbf298c949783c7800a0da4bbf09b3bf53322db4b2652abec8aeb7d4088d2",
+    "3127fc3e6caad77a5ad15c03fc6cdfb94d4d426e5f5be43470ef129bfce0a8e1",
+    "d0d57bcb0053f850a6290f223d6f03dbe89807fabeb3b2599dcf95d398302277",
+    "dba1ef72e88f5c146d56a9cad011d55fea6822eb0c0efb14dde1944a2db225fa",
+    "89ede76179b3ff4bc5318ae7e629bc847e7654814e11d0f163377d4e19444290",
+    "5acf23cafc0b5c0fe0dfe9d27657db69784426b6aada96a0048479d2b2a5738c",
+    "11822a525c37be574df0b83278b1672c7da4cea66b39de3fc15e8e99eff678a9",
+    "78c43d1050f84b8169a0128c3c7938051761ea1a0fd502c49c4786dd01778b5a",
+    "4caaec3591126b6f3080d43ca0d3e29dbc47f8e4da2276d7e38d7ba7cfdf1948",
+    "5df78eee19441ef60fcfada8e0452d8490300c51faf5dd6af539bf06ae7c83e5",
+    "a1491e07f58bc36ecc39696a00e7fd30fb9fe24f95384f9021f8d8b9f86cf640"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체",
-      "title_ko": "'미국 반도체주보다 낫다'…월가가 찍은 한국 기업 정체",
-      "url": "https://www.hankyung.com/article/2026120858426",
-      "ts": 1796692162
-    },
-    {
-      "source": "연합인포맥스",
-      "title_en": "\"AMD는 제2의 엔비디아 아냐\"…월가, 대중국 수출 통제 리스크 선 긋기",
-      "title_ko": "\"AMD는 제2의 엔비디아 아냐\"…월가, 대중국 수출 통제 리스크 선 긋기",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448483",
-      "ts": 1796692166
-    },
     {
       "source": "뉴스1",
       "title_en": "피지컬 AI부터 위성통신까지…국내외 기업 6G 기술 한자리에",
@@ -15004,6 +14990,20 @@
       "title_ko": "[세계] 스페이스X, 스타십 첫 ‘플로리다 발사’ 준비 돌입…슈퍼 헤비 부스터 케네디우주센터로, 39A 발사대는 연 44회까지 환경 심사 통과 - https://www.sisaworld.kr/",
       "url": "https://www.sisaworld.kr/news/articleView.html?idxno=27042",
       "ts": 1796739845
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Rising Attacks Outside Hormuz Heap Pressure on Gulf Oil and Gas",
+      "title_ko": "호르무즈 힙 외부 공격 증가로 걸프 석유 및 가스에 대한 압박",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/rising-attacks-outside-hormuz-heap-pressure-on-gulf-oil-and-gas",
+      "ts": 1796739998
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Treasury Secretary Scott Bessent holds news conference on Iran war - WATCH LIVE",
+      "title_ko": "스콧 베센트(Scott Bessent) 미국 재무장관이 이란 전쟁에 관한 기자회견을 하고 있습니다 - 실시간 시청",
+      "url": "https://www.financialjuice.com/News/9885000/US-Treasury-Secretary-Scott-Bessent-holds-news-conference-on-Iran-war---WATCH-LIVE.aspx?xy=rss",
+      "ts": 1796740000
     }
   ]
 }
