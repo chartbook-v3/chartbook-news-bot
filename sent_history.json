@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796768703,
+  "updated_at": 1796768862,
   "id_hashes": [
-    "f8127bf4aca88e4567d04d299ed29c7a4a6754d13170aad353c638111f7d266e",
-    "1d8c54ffd67e3fe2cf34b19708bd95b53d9abf722c51c03b5139a5d51cd40a37",
-    "277b159904f47cf53ac25a63d2cf33306d2178b7ac751d84586b5680fe3fca1d",
-    "55ea0230a1e40c05d18331f178bcd096e93fb9c76ed9bd7d0db8bf8875d05709",
-    "38889b0ff4ac16f35e00d2ad45bd363eebac51a1cc824b7ef438235bdfc94939",
-    "d51a5958d206e07d3d0f8fa7084406b479b9473f4c082ecca3801a5b2416bbeb",
-    "e73b0234e4ad4308d7b39bb1991708bc33bf831e6eafa7c04062c90d893fee3c",
-    "659a12c99ff06e1066e3d7d6507285885f6b11fda8325ce01f5a3327dfed98cc",
-    "4e4b71943f8d39489039004276e5b2b4ec19c0a522111d4ff5aa2ab4d0b86b18",
-    "b46627a2fa5dfdbfe38187c4e8171ed1ca5ed850b12c5e1359c5c9e0f4236915",
-    "7395c09f8a91816a2150ad6815964435abe9534a2242f93b548193d187fd51f5",
-    "9b96fe153419d2eeca15cdc6242b6630607b0c4fa1eab2fb462883c5f9e0d7fc",
-    "9969cafc76b04f3c2289674a0a1be473c618af9590640190387dc9e310675c28",
-    "ee7c198e186e80631c963b17b6bb79b2cdb78f4ef45b3b76a0d1133d4ffa93fc",
     "ba28bd2b32d0a014bbc373eede6381ed660f06fbea991f8524d5bfbd2cbfa010",
     "92c01c77dcd119e8655f63e5ccd73b0b6dc1a1f7707e49b4b65b17e0994d1d97",
     "31d4438bc974cd3a721d0457bbb63f67e44d9f9c203dd3cf7ab067cd33780c40",
@@ -4000,20 +3986,23 @@
     "ccfe5272cf8a6dda6cb6348c1eef22a68d9bf96e33aac3d4a17083092a941893",
     "44c45282de10d9a851a5f943faaff5d604a0961d27b3dbc4b35695c7eff37cd6",
     "294e197dbaa54bd29e926d150ca928df5b20075f5d393b3bf9a4c1bb7fd27d51",
-    "47ad5b0b2cde6036e7365bbd242c1834f254aaf43d014c5c3bc38722c5157f77"
+    "47ad5b0b2cde6036e7365bbd242c1834f254aaf43d014c5c3bc38722c5157f77",
+    "1cf1d03ce4ac84274dde8b7930283b3a079ed40f3b7e6c85be451e62d6192813",
+    "95663ca40f015ebbbdb521c485a7f8419aaad17170c40b119f0c83f23f04d567",
+    "5f5d6e7fa1d6120d1566ef27a63c34d69c0c43c4e6f8a5d22c009f98a7e60c71",
+    "af6ae50f5335dec08149b05a01ce7e1b18dc55e2a6f0fd4fea2ac3a40f9d64c2",
+    "8cf6f26f2a8159cdcc368817ffe34995feb98bf1ad93e5548bd3433d14800a39",
+    "afc9eebcc4bb75e99f3e26c0787ceac9ac539a6fdd16549f199e494c140b913d",
+    "594b8334e11b73efe56f362551d4090e4bc559b32028c2681fabc37f77d36ee3",
+    "386518b6286202920c1bd9a60b8ec4646be4857c629d7b9348baf3f673ae33d1",
+    "8e0aafe8cc4ac3825f43b52cb1c70b6e6e931be6d24fb157ddfbc32a2b99eab3",
+    "7ddf212dbd382f1173eb8683d7d338310a27e15a363f534df7fb39c50042db8d",
+    "05088e7e922bf0e06260ef83893563514cd9d9d8bddbd44f8ba69367e385a9dd",
+    "0ca47f6cf49a9866cfedc0bbfd1dc8675c9d6097806460dbd3c8d0ab666db306",
+    "ca283d797ab6b335e8868020ebb2d06c226e572026e9524ff97e23bc914b5ab1",
+    "0bdedac7ac4157967d792a369cb0a124ac64b1d908dfad13097b43268033aef5"
   ],
   "title_hashes": [
-    "d177ac5a259c41dfe05e3ed361add33cc7f3505f085af37f5fe6b6b035ba0e6f",
-    "e83bf6e28576006a93eb225b2957b614a2e6e9355ff1f67eafecf2c095543fd7",
-    "1002ebda01232b8190727f73d56594f20dd6ceed897790398ad62acda1b4c827",
-    "6006a0b3b7bab84a135c7657446990aae097b6fbdda3c5eadbfb546a4f94606d",
-    "0fc19b9fdeaf8946f5033bc06671fcb902a5ab4a395854783b7ebeed0604527b",
-    "180d18e785cc003bb8a9ad55c0e9041687d76f556863086c414ba47bd6999ae0",
-    "732519f17762ecf9616d69afa331348d37ceb6802b30119a7a7d56f0d50d0686",
-    "9842fe99da6b7c3605ae95af8474855739515c6b38a2652348f1170202fee642",
-    "7aceb8dd2c9eb9e3e9472627358c7cb0f02b449c046bb8392e8f9be6af9fc780",
-    "c0f2208f67824db42048a1ca1a409498c17037b163b2990a6a46eeb3fdad203b",
-    "9585e19eb30fb640a9cca0c80f91c473511da1a55d523dea069c478b4f34dca2",
     "2f055d670b9acfd1ffe25f6521e4647cc3fab679a9e50bcb63b8f52a9dbad665",
     "55495f404075a184e1fdf611caa56871db1f7d1f02ef9840209f2c8da29e58d7",
     "fa5718d1ce2a5c63041fb41356a1cd144194ede00b7789a1ec1721598ec55ff3",
@@ -8002,30 +7991,20 @@
     "25563c638b7e3245b70f28d704839fabf120ff95cde6909410b29c29c4a18ad5",
     "64917861f85dc7208f67e9d2f6e3998d69962f032c3a1ec0ba2167fe6396daaa",
     "a2ca636ed4563e2fa4397167333d77deb9e8ac52b2aa407a275c5af64fa3ee1f",
-    "96686eec3b26cfebe4ebbe7938bc77dd2d9e4ef3c49cbd7c39e87b3a9eaef069"
+    "96686eec3b26cfebe4ebbe7938bc77dd2d9e4ef3c49cbd7c39e87b3a9eaef069",
+    "48f5c97943530de0ded862fcbf7f558d6a2779ba8e809bee1bc79905f4707dce",
+    "baf406d75acff918456985b60e675a6b0c756fc5c00601f59e84194c8c71ec10",
+    "074f0c6632b11be8af92da40250b7ac96546c4d7c771667575df733147bb45b2",
+    "e070d50b3377b0cd2ad47560aca8568c55a1d0dedbb59b6557987df528e1774f",
+    "c3153d1de415c8452e2dfc0fdb6159c8809d73943825a78dc6b6c831c26a36c7",
+    "77a7753ff9f45fb503c877e741f6ee3e64402e2ad438ca7a9843423fb9d90e0c",
+    "0258a2147b265edd569da9e3ff5b995b77522f961c77adc1c91c507f13f9e414",
+    "7a5e84b90184c4157af5acf4dc53dff21bbbcd940ce17150ee22760b1996e767",
+    "99ae84b020c38439b64ebb4c6f56c166f6561d88bc868cba36ae4a61c2fa159a",
+    "23add1dd38a8283da73ecad9d6168982e6735972d3f1ef21480f8090c7962fa0",
+    "dc54ddb78e8a86815f10a2cb4616bf6d9d20a6fb092b6451c3dddc82ac5e00ed"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Why a Taiwan chip-fab battery recycler is expanding into lithium",
-      "title_ko": "대만 반도체 배터리 재활용 업체, 리튬 사업 확장 착수",
-      "url": "https://www.digitimes.com/news/a20261208PD213/recycling-ups-lithium-taiwan-vehicle.html",
-      "ts": 1796717080
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "엔비디아, 연세대에 'AI 기지국' 연구장비 푼다",
-      "title_ko": "엔비디아, 연세대에 'AI 기지국' 연구장비 푼다",
-      "url": "https://zdnet.co.kr/view/?no=20261208164603",
-      "ts": 1796717089
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UK GROCERY PRICE INFLATION ROSE TO 3.2% IN 4 WEEKS TO NOVEMBER 29 Y/Y - WORLDPANEL",
-      "title_ko": "영국 11월 29일 기준 4주간 식료품 물가 상승률 전년비 3.2% 기록 - 월드패널",
-      "url": "https://t.me/marketfeed/1092585",
-      "ts": 1796717204
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "智元联合华天科技、华智天成，推动具身智能端到端方案落地芯片封测",
@@ -15004,6 +14983,27 @@
       "title_ko": "법무부는 엔비디아 칩을 중국으로 수출하는 데 도움을 준 중국 임원을 기소",
       "url": "https://seekingalpha.com/news/4680514-doj-indicts-chinese-executive-who-helped-divert-nvidia-chips-to-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796768549
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "“红利+科技”打法生变，基金经理热议跨年投资新思路",
+      "title_ko": "'배당+기술' 전략이 바뀌었고, 펀드매니저들은 새해를 맞아 새로운 투자 아이디어를 뜨겁게 논의하고 있다",
+      "url": "https://wallstreetcn.com/livenews/3212409",
+      "ts": 1796768730
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "유가 내려도 美 물가 불안…월가 72% 확산 우려",
+      "title_ko": "유가 내려도 美 물가 불안…월가 72% 확산 우려",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120823555173639a1f309431_1",
+      "ts": 1796768858
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "提高投资者获得感，公募年内分红金额超1500亿元",
+      "title_ko": "연간 공모 배당금이 1,500억 위안을 초과하여 투자자의 이익 감각을 향상시킵니다",
+      "url": "https://wallstreetcn.com/livenews/3212410",
+      "ts": 1796768860
     }
   ]
 }
