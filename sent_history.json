@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796703436,
+  "updated_at": 1796703590,
   "id_hashes": [
-    "706eaf984e28655ca934ccda809edc1924bf142bb76adaa7ebc3e55a25b6b836",
-    "17f7af78102b42dcdc340dadcd529c4e1dd2ca554f2700217e7614ac63892b38",
-    "a8d035375936cf04072b850423488bc8d719461f7d24bf5235011effa4c1fa5d",
-    "a39608b58f13bf62c1c6b0cb2c3f23b125ffcfc12268ad2f52dbad40184ead59",
-    "5a7519d46e91eb40afdbe7d815d44a1c5bbf83161d2a5fa72239152173142d63",
-    "4e30e32d51b8af679dc9fcc87a33795d0d37ce2289eeed47658c1a612637f2c4",
-    "ddcb6e4b35ab68a3e60770990f06ec542cffcbe51eb50b31c2a3c459083a11a3",
-    "4f9d52e036d054c82e017bc47a0e8febb6c49c178c4dd2ecc8925f69c1ee9c7d",
-    "5bad04a768aec64460b9e868440653c4ea7d53194f86d706de545ca7edfc7c73",
-    "e8e290be659546bbd5ad63bf8d72828e7aaf1924551c293267563218e9750932",
-    "f4159dad4b682047846400419eec177a8ea2f63cf94c92e3d92d552f875d5503",
-    "93ab0e6e648dbd1abb3060b41d4e7e0c81a3b63c629ab0f4b7a1b462a874c6e1",
-    "01b2d331168b99181ed392255bb5b712d4c94773327110e31347f3b0d1f2c347",
-    "d87b02be639f46bc73bf9ec8b421febb08ee4789cdbc41d2485ef322bd0f89db",
     "cbd4cca8c33616f73ddfc89b19e890e8ca109a63aa343fb6fed77db4abfd1ec5",
     "49de4318dc4fbb7f4d42a12d006dace4dc46660ac90bebbd86c2b27bff05299a",
     "4f6c798d7e04f7a9418b8d20bfd25ae9db93454ffd87f0842b746c00e48dc65f",
@@ -4000,22 +3986,23 @@
     "fd709324070e7392cbe74bbe79ce6d0ed1adfcbfcd29f1b7d617a7e86cf14f1d",
     "7b143773a64096ce3273d24418374eaa4ac515a0425093334b00257cf1953ab6",
     "c3d7f4ad8dcf81746353151868ef7fc42a670349a94ac961d62e4b3e2b9a0e41",
-    "5a7b2310abd83c97aede6ff8335c695c3223c0184c999ec1f033c32d5c0ecd1e"
+    "5a7b2310abd83c97aede6ff8335c695c3223c0184c999ec1f033c32d5c0ecd1e",
+    "1ee0245b1f7fb885e6449183fbf64451a736afc0bb26056b53d660a7019014eb",
+    "a9614fb0e82cd2dcc3058149b88982f0f3a7e9da70eb046d2b452cec4e90896f",
+    "e4f0db3d03660630f6be2e6825d8d898053025f33e2e643c5c5bdb9e164acc68",
+    "f4bf35a8554a16d32a2c7b700079c8402ea52d3a80f49d0e6d07820ee35055e4",
+    "9cbd3b0afc54acd43e38777d936183d38649b0efaed7bd7ba6b1d5ff0cc99a07",
+    "dfde395111fbb927d2fa888300b144daf11f272a4cc9b211bf6ef66d82d952bb",
+    "c7c0e4898910bc2a9a7018fd4bf4cf4ed554b23c37ea53b1b0254d2afadc6f93",
+    "f8bf1c7f64997609dc7679330fbc676ae4bbbd2783055b4fc090e2303aed1f74",
+    "2964ed0ceb3214640a9a1978e2f6780b691c40fdc63df0f77984068bd9b3777e",
+    "6075c93e6bd92ad16f3141f3f8a49db16032f9afb7682c3c900c1a82269748b5",
+    "899e583132902a445e2fca1576590f90cc47f70c46d3c3bf8c473f2c1b539d92",
+    "903ed2826477b1eb8648039e361014c066258eeb4621e124973063cb15d4f71a",
+    "16732a20d0d8442af6ccdb3a7b51b3806f858c90ac29f5f6e324bb1c9f6fadab",
+    "4ef0f5a436d6dccf70a89a3dcf1c3d538ec52cac73de9105ad5fcffd00bd98c9"
   ],
   "title_hashes": [
-    "5c335c14eb9d5970d71a503fd0ae7c282d2742071aaa9762ac2c2949c884f793",
-    "f7a3f7a7c155bdc61d0ecee78dfe319b807eff62738182185fcf8eaf94912cfc",
-    "2687fd46aeef80e79e559e67d30d0ffa8154018c18f9933cea0a0fa6fd355962",
-    "7b8c5c2099b35f9285f4095e0ed76cc597b3f4616c7831cb0a6d8bb15cd5489e",
-    "06bac70be505e69eabe8bef30e7fa2cd552f4ee4b4457aac8deca2d12a887ea9",
-    "e8645e7c01beb5a55a779fe100a739f564011d9fe96377b934f02357128e2ce7",
-    "d9af9d4737febd2dc2304de4fb0dcb1b5ac5d6fefdfed117505e4cbb4ac4910c",
-    "26f7bac2b6e23523edd918865189d654e1cf3defb038691f30c88660548a20d5",
-    "f5adc235bfd10c86b94b5ee18b58243314a694b66e0e3bdd1c4003b21dc69c55",
-    "0e1ebe8ac99d4b884fc2a91623b4c32648c9de429e6d1e5ddd7ed250a95d27c9",
-    "a4c990e9de8c2a556737786d7db633f310fc241dda93fe43fce47c7f1f4d5e2f",
-    "6034266c68c35299a9a15719571fdc1cdd4afbca0d3179e7f00b90e1543382a0",
-    "5b6f9ecbd455317634522b001083017e6fcd42663616d9f98823ed047a7afb7e",
     "6e7b76cb476d7254bb2f98fea6a3bb8e30660be492d56ede7bf2bb9132e6564f",
     "fd9525151a2288d4648696493d7308cb9b5d59f2c30e1aa53bf22a9e75132c56",
     "2dfea3d3fa12495af855673ebf1127229d0a61f4ba59116cfad5b7defc1471a5",
@@ -8002,23 +7989,22 @@
     "fa5f1771765f8265089acfd075849638c0bef18f526806ed43b0138c5c77be72",
     "8e39bb068182b7e336a06061b0fde30dd1973509b5095a458f99b55f5ad1abf4",
     "d5427bdfd56f7bc04311beeb465b4f6bf07d99f79f21919b54af38867c02f00e",
-    "26bd30694ac120b58bd370a1aa0b3e9bfe881faf4decca4d81cb03f8efaf7b47"
+    "26bd30694ac120b58bd370a1aa0b3e9bfe881faf4decca4d81cb03f8efaf7b47",
+    "0c1a58fc25127bfd1541040d8ddd2b94c59569ee071d951e96aeae81dfb03403",
+    "4d1e9d51c6187f9c940d3ac9929dba3a65fe0a3cd7aa8f20ac3b820a2b055275",
+    "1ac0a56ec62440f0fa2a0661a3df9db066d9da4e1206166f4a189c518b6e0c4f",
+    "4bb05874a031e0194a7c302eea030ce40cc51a70ccda8548ea60852c6bec6183",
+    "f2cfab8eb05b920eedb27907c31cfbf29cb944effe2e0b2385afec004fa6c3b0",
+    "78bc5d327d5955bbca364c8f9081b854a393496d9a4a32365a43240b20826ec6",
+    "9753c643b3278670b68bc358b4f5efb769b0a243f5d8bed2f03167fa9843e236",
+    "6f0dcd75639a08e72c2b7e5a7388d05efe54de8e5fd9c728d88c3b161e599f5b",
+    "98ad522c72493e0d800f4b36a2439ac7b4c61aafe93173e17bffa46e95f41ef4",
+    "b3d3e88fb15d8bc2193151ba77c6745ecbe9bf2b1933412caeec9887d25b73a1",
+    "cfab043b2047f45f03bf5bd6fb77eb2b35e88425fa6cbba3693aa23757d20a8b",
+    "ff315ee3572361e63a2bc63bde0dc8a7467514ef38854ee1a281c7868c599089",
+    "69563185fc4cbdb6783a299fef868d91d632ac1f999956babba7ff71369c86fe"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US MOVES TO EASE MORE ROCKET LAUNCH RULES, AXIOS REPORTS",
-      "title_ko": "미국, 로켓 발사 규제 추가 완화 착수 (악시오스)",
-      "url": "https://t.me/marketfeed/1091790",
-      "ts": 1796641544
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US TO TARGET 10,000 ROCKET LAUNCHES/YR BY 2035: AXIOS",
-      "title_ko": "미국, 2035년까지 연간 로켓 발사 10,000회 목표 설정: 악시오스",
-      "url": "https://t.me/marketfeed/1091792",
-      "ts": 1796641550
-    },
     {
       "source": "StreetInsider",
       "title_en": "Nvidia stock target cut at Citi on stricter U.S. export control",
@@ -15004,6 +14990,20 @@
       "title_ko": "중국의 수출 성장은 미국 및 유럽과의 무역 긴장에도 불구하고 급격히 가속화됩니다",
       "url": "https://t.me/marketfeed/1092425",
       "ts": 1796703375
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JPMORGAN RAISES ROLLS-ROYCE PRICE TARGET TO 1,720P FROM 1,650P.",
+      "title_ko": "JPMORGAN은 롤스로이스 목표 가격을 1,650P에서 1,720P로 높였습니다",
+      "url": "https://t.me/marketfeed/1092426",
+      "ts": 1796703523
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "NIMROZ AUTHORITIES REPORT AT LEAST THREE SECURITY PERSONNEL KILLED IN PAKISTANI AIRSTRIKES IN AFGHANISTAN.",
+      "title_ko": "NIMROZ 당국은 아프가니스탄에서 발생한 파키스탄 공습으로 최소 3명의 보안 요원이 사망했다고 보고",
+      "url": "https://t.me/marketfeed/1092428",
+      "ts": 1796703588
     }
   ]
 }
