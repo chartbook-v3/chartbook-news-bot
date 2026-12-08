@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796759751,
+  "updated_at": 1796759907,
   "id_hashes": [
-    "bdb43dfc487fe4d6263198d71ab04d29acd75ee9591572991f440c835434e42c",
-    "64c325aeb89817dc858ebc8c290e015ddd63596bb253ae39fac244d958d1b1db",
-    "159b90170a04f396b416ec256058197e163da027b8f8536aadf1b9ce42355a77",
-    "5f5ee7a41b2c7786e10a2a6b1b79d9fe3bd0e09146260ed1a488be56ba01c8cd",
-    "6677a4195292b5adaeb9542a1678fb7d133e3f617bbf836964980062f41f1d94",
-    "92f4dbb2d633615c524c547e33699e213f5ad5bf10daeb403c983f3155dce555",
-    "d682da3689dfa41e71e688786a1b55ffc6412d825ea58608a0b8b68d98d2edb3",
-    "477ee9ff1daabd4d2e37b9798ead1bf3ca20ba0befd7b3142c6ffea6f9fdb19c",
-    "23c4152ca18cc91ee2566ef3824085cee64489c65d3edc25c64d22686393ef5b",
-    "33ddf5a31f15f8e7d8bb17ef08d781fa4f421d3a806879dbd83b4efee96bdbfc",
-    "d8ab04e4a388b3436869047ad24ee219bbd2f182d40e931c5a0d308b2c8b39c0",
-    "d2d4f5a251298bf3209dfe9f0ac4d454999e43c68aefc17e4d4745bd8fbd1cd0",
     "034b84d5417ee023ab5e54a09186fd2b28470f1124516c3b78d1d793ceccd31b",
     "cfa6ba42417eb7f3a27537bebbbcb9a2280e39f48f64bec0585aa73d2cd3dd32",
     "a23184bd6ece80a5d49d42f09159c754347903a0e4d946ffc58d7a0009ec7831",
@@ -4000,20 +3988,21 @@
     "a9c98251bed871508f5234a21d82fd8b3ec1e6b34f566a7b30836017f0e0706f",
     "cc6c22355709b6f76b5cdc2029bd8ee8b96118d8c13b0aa4e8121a9172d87057",
     "53dd3f1490d33f804325af6f5123641517200bec24536b4c867a6a25b8c7d9d6",
-    "2ec69dda158828b44e9c0fff71a0f7b497b1affef057fa06b5e448dccb50ba47"
+    "2ec69dda158828b44e9c0fff71a0f7b497b1affef057fa06b5e448dccb50ba47",
+    "3c99005a79a3f5084a2d1528c6e7dc52aedada3d6730d66a1d6ad5e3164fc7f7",
+    "5765b1572502d1e808e89c8b35d81e7b86b4231a472d61b5775096904cdcca47",
+    "28fb1c7f75f7c370c7bed57d1efabc65e74fd515f3dc0282289c304ff0f9b9d4",
+    "e2d0e30581c5acabb8ee690b40b124124f57a2e3526243f7c444311bbb6fa64c",
+    "0937a102d086ba1810dcda1add91f4e199a5ca7197e6287b8a8e20d7e5e64cc6",
+    "3e281c8477b77ba31f95dfd654d0a427d4aa8ad96eefe8e8992a0cef5fe2c2ba",
+    "b27fd46536e025d70beddcf717158e80ebf3b5167f1c200328195ac8862a97ee",
+    "7d4e9d75094f1209a4e4b5791f19fd1aa33b1b49eff022bb3d62d89315dedef8",
+    "3a076d111c923b56ab7231801d3a680f61777421c41e1cf82fe9ada6fd6b8888",
+    "65dda81d07e71624ca9bd4dd24dec8cac5a6ddfa73cf35cc8eb5dea2dd5eb1ba",
+    "efb24f4505e8c20ea36a29f8085c7505b0d72a919c058fdc42d45a17868752c7",
+    "fd99a99ef73d4640d3e3903330ce9d0339fc7136b1fac8f74f0f6efa2057296b"
   ],
   "title_hashes": [
-    "1085ee8de30ad281e043230159c2b259a53ed16037fdfd8342fdcaf27973e262",
-    "77524b8d8d58aae5fce57b2f60e0313e695497965992c5c5360e2178abd3fbd0",
-    "03325f64cb7e86dd45d9b699d66efce041344c93957169f3e3fbbdbf0ac5acfa",
-    "432ebd114e68e52667735e599a1ba2679bd17e7ffdc47c847325264d7a9e3f54",
-    "8b613619e75bb709e257d48576b914dbb0e64b75f0015fc26c5667d4c817f6b8",
-    "2e672b18bacb0e5f6bafc24efff135e2966246f59cbf997cbfd5ee4e7433a30e",
-    "4745a33e667d25883c999eb942d34a257777663e932015ceca89400ae6a529e1",
-    "6d37d02426f85b4c5918423026de4c95cb0f18e9892992457f8b004525d3f919",
-    "9700ae672003fdc6198b654b09f425681d12fdfc69654850d55721c1c9eb9d93",
-    "78717d0d6c68c25d4642ae40ac4685148ea9f560bcb00d9684a64224c840be95",
-    "40f08c9d8904c750635764d78e9dcbdac9144dfc0054cd6931c68d6db844d797",
     "e34ad526a2139fed38bdfdf0a64fdc218fea19e127e1a72cd1be9d3c8f8d7096",
     "906ba7ea74f1442edfc1df372272ac9fcf568a0d861924c58d90f1a81cfbd229",
     "8f8837999fff557bec44a20899e42faa2c7d0c01e8e65fd65aa88e446b4888c7",
@@ -8002,30 +7991,20 @@
     "e5ae7db22b40462da11308a72ad61f4acfce505a9e6f1180ec6267f438315820",
     "80d933d1c1f3339b623ece5596e636bee04e2a0007edc6c2878f5298cb8658e3",
     "3de64c1687e6f406d153d215b89ac55e3c49b57531c8fc1cf8f7012eb1d85557",
-    "1f1c37dfc4904bcbcfd301d77f4a08a7643b235adc14ddb79647db72f69975a0"
+    "1f1c37dfc4904bcbcfd301d77f4a08a7643b235adc14ddb79647db72f69975a0",
+    "17718f327c9d98fd007175a8f0ad1d0fddd278cb4f4a1fa4f0652b1ebe6f5203",
+    "bc35a1a4a05650562d2bc9fdea19630fd1e4ab03930ecdaf30ed490ae80113f2",
+    "187e3cb2a328ebdd1dfcc2a85ff53efdea41d80f6a5b591865c4c6589e9dd1d9",
+    "4823c4f023f880cb8f0c08eb21ff30af488b03ff0914da0056e3c1081f769c45",
+    "bac30125c0f218fb340058479983e60638c3ca5c3f8790aaeaa17098f4d8c146",
+    "87c610ca0a75cec487d7f5b08477202864889d9edf22f0b669b9f3871b220699",
+    "4f9f1878f88a0c7deaef230a37cc834989ff56a8b3fff4c2200e4840d9136aeb",
+    "916bc55497a98a3389d37ea6c82b4450102445cb57be46517632155d545e16db",
+    "de84a6802b623de85408da34519c923cb157f7eb5688f468927828eeccc47a7d",
+    "c32af8f27c64e8f60da8653ba2633a06ebeb646fdffdf9b3d647e4a35af7422b",
+    "b2c8b71d1ab9f29f014586d06ed9dde5d4f2d34842a4b7d04ff49ca1e3e39dca"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디일렉",
-      "title_en": "파미셀, 두산에 광모듈 CCL용 난연제 첫 공급…CPO 공급망 진입",
-      "title_ko": "파미셀, 두산에 광모듈 CCL용 난연제 첫 공급…CPO 공급망 진입",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66511",
-      "ts": 1796710109
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Stock Market: Will S&P 500 Open Up or Down Today?",
-      "title_ko": "주식시장: 오늘 S&P 500이 상승할 것인가, 하락할 것인가?",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63942003/stock-market-will-sp-500-open-up-or-down-today-90",
-      "ts": 1796710226
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "한·카타르, 에너지 안보 협력 강화…반도체·AI로 협력 확대",
-      "title_ko": "한·카타르, 에너지 안보 협력 강화…반도체·AI로 협력 확대",
-      "url": "https://www.news1.kr/economy/idustry-trade/6379808",
-      "ts": 1796710248
-    },
     {
       "source": "뉴스1",
       "title_en": "정점식 \"이차전지, 첨단산업 전반에 활용…투자·생산 환경 만들어야\"",
@@ -15004,6 +14983,27 @@
       "title_ko": "Milley는 아르헨티나 부채가 폭락한 후 국채 환매 아이디어를 제시합니다",
       "url": "https://wallstreetcn.com/livenews/3212363",
       "ts": 1796759750
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "SailPoint outlines Q4 revenue of $353M while raising FY 2027 ARR guidance to $1.39B",
+      "title_ko": "SailPoint는 4분기 매출을 3억 5,300만 달러로 설정하고 FY 2027 ARR 지침을 13억 9천만 달러로 높였습니다",
+      "url": "https://seekingalpha.com/news/4680486-sailpoint-outlines-q4-revenue-of-353m-while-raising-fy-2027-arr-guidance-to-1_39b?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796759901
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Fed’s Wednesday hike to be the last in a while, says Morgan Stanley Wealth Management’s Lisa Shalett",
+      "title_ko": "Morgan Stanley Wealth Management의 Lisa Shalett은 연준의 수요일 인상이 한동안 마지막이 될 것이라고 전해",
+      "url": "https://seekingalpha.com/news/4680484-fed-s-wednesday-hike-to-be-the-last-in-a-while-says-morgan-stanley-wealth-management-s-lisa?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796759903
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "AFGHANISTAN'S DEFENSE MINISTRY SAYS IT CARRIED OUT AIRSTRIKES IN PAKISTAN'S BALOCHISTAN PROVINCE IN RETALIATION FOR PAKISTANI STRIKES ON MONDAY NIGHT, KILLING OR WOUNDING 24 PAKISTANI INTELLIGENCE OFFICERS AND MILITARY PERSONNEL.",
+      "title_ko": "아프가니스탄 국방부는 파키스탄의 공습에 대한 보복으로 월요일 밤 발로치스탄 지역에 공습을 감행해 파키스탄 정보요원과 군인 24명이 사망하거나 부상을 입었다고 밝혀",
+      "url": "https://t.me/marketfeed/1092999",
+      "ts": 1796759906
     }
   ]
 }
