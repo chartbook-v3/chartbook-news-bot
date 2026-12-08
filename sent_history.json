@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796769020,
+  "updated_at": 1796769173,
   "id_hashes": [
-    "7eec99b7e4118396d7db3951e5e94655295397c3f48e1210cfe5780201660e6f",
-    "b9d53a5103c6727f1e385bc0e311f93661382f189008e3f27b7b3671d6bca99f",
-    "a88b15e0f2040474fcf03288ab833e3fb8322e230466ad3c3a966b2e1f6ab40b",
-    "c0b8fd209649cd43517573086f84f238301eb4d0aef7c23f2ca71ee14c6522c5",
-    "54f896665635f291d59268f52b05dd7c82d9888e1504aa24d5e8f217cde64038",
-    "9a70e06936e61df2f3188412e4f2fe65dcb430239a502f393b12bcd72402655d",
-    "105bf884f7c446aaf5d584312abe8d2acbeed2e22ae575a68f324d9d3298ae2a",
-    "09a052e835e8114a3e4bd1bc20ea169a4c8ef940c2162a52ae8ae90011f2afbf",
-    "5e3016ba1373d44b34d32384c4f29a04f9982ae9ebfccfe0efac6c7b904de268",
-    "3d306436d24f84ea913278c79aa9ee6ae077a4dc0024bd7f9d701603be2c53ac",
-    "3b9bc6a4e44630df835310f883e63c7945275d03a4581fcddf9de37faefb2ada",
-    "eb521de481a5a809886df798a471c21fa00103a7c4166e64358ea9f28b65e4f9",
-    "543a83efe1e3804b81966a0855e00d3c3e926ab35f3a78fca924f26b2d571e16",
-    "38454e1e63963eb99040987e0a818bff545f2bb48e233628618e1ec07f199579",
     "f3700a49da271ebd2360729c4f3579360ff62c1326244f05ff8cc1aa4f6e781e",
     "ae103f32bd08ab08670bd83c7182c00b082d930319c1b277804e18a8b8f46b84",
     "ceb2abdc146c44d3dda990fd674c1e9c60f47e47b775acf6b880f1c8f88baa92",
@@ -4000,22 +3986,23 @@
     "74dd52acfbe90c32f536f10dec6127b869925cb22c311cbd99e8625074aed587",
     "c50f0d3610b0aac39ad2ec677aba46a721d005517abc3829a6ccfb36b37fa329",
     "16bc8e91dd0ccd811ff5bddc748b162b899055283a80132c31609d11a5861e4f",
-    "f7c7c6c79e080c475f49e7047a2fab802a670afc58b13cd5640627f199b89ec7"
+    "f7c7c6c79e080c475f49e7047a2fab802a670afc58b13cd5640627f199b89ec7",
+    "7ef36b411200349884a9c3a39be145a0e8573c29f3ef3b2464ff603a676f8df5",
+    "4238cb6afe492d0f4fea941961875e02f010c8e5fef970f74908c7f3b44268ad",
+    "111e8ad9e145afaaeab6aa9fe24287c1794e1f0933ac5e583aa212c60ae09c33",
+    "43131c8f5e4e30c3d77dac2b803a7dfe5632516d0cea5bf558fe483f21e56ccc",
+    "851e762120830a643210dd823ad2c71a03a72878ccc242df73395e1f87ac28fc",
+    "b3eafcc95cc7edc89198ac07b5344e18a4718a88ace7168c1ac5ce5940b57689",
+    "a979209f21ce6897311bf3825b61adefaae05c5b2ee83e4c0a3643385c2a9f25",
+    "5aba0d1445ecf3546c48feb76664f841a64b539f1905333208f8e5ecb8c34e99",
+    "7e2c681f3312e4834bbc33bcd251db4a5756df0fc425b4fbf034059789cc48cd",
+    "e1cd0c225e6c78d8a8883fd9f78619621df5c32644244c82888848d0fe3448da",
+    "3ba04999262911eb81f1e46e41ef8fcad0fe6561c2040c28a996d6761ee31025",
+    "653dfd122f4c335910b64da41d439d9337b356c679eefcb7d524003f579551e2",
+    "e3df72d385e15c316a472dd13fcef10824445b9b206165a31a178f2218a617b2",
+    "5dd66f45f03a9b3e53e8a0005639a97bd49bf4535bb482fb17db76f2e519ce1e"
   ],
   "title_hashes": [
-    "add62e65462f421bb2a31567d2b3f96f17ee0705b58de9315f6a58b99631f199",
-    "660d5e4f15c62e133ff0b1bffa615e5740b1493f5c462a0a3e16977d27c7280c",
-    "ebab53d54d83f6bdd9e34b15000babcb16d2516a0631cfbea5cfcddbada532fa",
-    "1023750ec530b58d865dd3f620e895f69f95422210bbc8d02aa51fdef9ca33ca",
-    "da23204e5d00ebd98a258c0109308767c30a290ac78002c401b53a23bed101be",
-    "aa0a64f492a8d96d4aeeb8e51395a1ef35748b708f06874f770306f289458513",
-    "2d75e1c9bc9ace583db4d582d84fbca15519d98273249b5c3601264931a1fbab",
-    "1b4108cad3571c0ba948afc774c42c652560c1c9d0070097e4ebef43e9eb0cd5",
-    "658d4e2aa87b540085bd5271ecd67124091e888a75e730fe1423a495d9cfcbeb",
-    "5e4a28e29df9da53bd25accfe0c092f124513fd8564d146ea444aa12555d76d9",
-    "d7bd362ec9478f2d7f6ccf3fbaf318d898f4a9ad80e2583c10fa6ccf47e177bc",
-    "1d62b771fa7ea841c5d820ca263f590f103ea587377bed68f76167f899bc46a8",
-    "3d3343722313d277ccaeb00c7cef76b2d4cda7c2c29f98e8b9d629ece740645d",
     "8c07843851d86073c8fa63402318f64f7a78e1f1b701a333c46fe12f2ab48251",
     "e6fe5fc574bbdce4217ac2780d15c161d00ec799d6e43927284bc25a64432f61",
     "ef38293c4874f7d1383744e5b7cec7e3bee0efb0a9aa12e4fc084bf30083a452",
@@ -8002,30 +7989,22 @@
     "c23731152d95ad7111e28c15a8b9899aa0106a8dd7523c2db11600d8b979f1b9",
     "3ea8e0024631cd96a25b12343a486ea4b9eba70a4205baab97c673411fa91d40",
     "9c8d248dc4965cc6e4070000fbc5db0cfd92088b24569ce4b383246bc5449d5f",
-    "9fea08dbaac34975d0d5850d7651629f636c0a72211705510044ba4783248d4a"
+    "9fea08dbaac34975d0d5850d7651629f636c0a72211705510044ba4783248d4a",
+    "24ab280a723b4c233d5baded03012ce40ea07a600f43ab7e2016922da0bbfe09",
+    "333cf673a1312c280c1b34681e7ba26966fb0fd32269616203c5537b49325be3",
+    "9bec12903b61d646c2e2e315a259b8d674a970b3870ca0856cb3691ea272421b",
+    "d4b3bf6586a63259ab8d271d54a2df2720335f5e876585368942f833de844557",
+    "7c17a1f857897a4c289ed3ac62eb51476242877393c2dcad3bd1ffa81e10cb92",
+    "2e96d4928ebef83ffa8da7479113336a08220cef9adc789af8c9802867566da1",
+    "9fafbf4d395c9989a368282dcac9517eb0d0844c33680cada2edc4da72f6ff2e",
+    "682c04e7104d5f2850fc0534a2720ee5052f440ea197c50a6d46fe12c19b2aba",
+    "b379e23361dd31e926dce92bd643e3e218816e0f5135155420dc6a8bfe7ecc32",
+    "e65c5ea736430fe85919b43603a723ca36d783ea11778095ab9b8a8a6be7ca62",
+    "563697b434ac74501e7a1044b42a5a9a1045a5a8f84d3ea50f072404054aa38d",
+    "c6df998d12260940904c5e72e27c00801f16337ab487617c3892e40eec7554fb",
+    "7ca7b65b9e3131750b045e12eb20c5d58516cac68a7fe4736668af38f3bc605e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "인스웨이브, 39억원 규모 거래소 시장감시시스템 고도화 사업 수주",
-      "title_ko": "인스웨이브, 39억원 규모 거래소 시장감시시스템 고도화 사업 수주",
-      "url": "https://zdnet.co.kr/view/?no=20261208170720",
-      "ts": 1796717377
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "EUROPEAN NATURAL GAS CLIMBS AS MUCH AS 5.3% TO €78.47/MWH",
-      "title_ko": "유럽 천연가스 가격, 5.3% 급등해 MWh당 €78.47 기록",
-      "url": "https://t.me/marketfeed/1092587",
-      "ts": 1796717380
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "EU DECISION BRINGS PAIR UNDER DIGITAL MARKETS ACT SCOPE",
-      "title_ko": "EU, 디지털 시장법(DMA) 적용 대상에 페어(Pair) 포함 결정",
-      "url": "https://t.me/marketfeed/1092588",
-      "ts": 1796717383
-    },
     {
       "source": "MarketFeed",
       "title_en": "MICROSOFT SAYS RULING DISREGARDS GOOGLE CLOUD'S GROWING POWER",
@@ -15004,6 +14983,27 @@
       "title_ko": "美, 한국과 무역서 296억달러 적자…3분기 두 배 이상 확대",
       "url": "https://www.g-enews.com/article/World/2026/12/2026120900155859439a1f309431_1",
       "ts": 1796769019
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "BMO US President on 4Q, Fed Preview & Bank Outlook",
+      "title_ko": "4분기 BMO 미국 대통령, 연준 미리보기 및 은행 전망",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+      "ts": 1796769104
+    },
+    {
+      "source": "전기신문",
+      "title_en": "KTC, 대한민국 국제지상군방위산업전 참가",
+      "title_ko": "KTC, 대한민국 국제지상군방위산업전 참가",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=375845",
+      "ts": 1796769170
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Investors are anxious ahead of Fed’s interest-rate decision. Here's why.",
+      "title_ko": "투자자들은 연준의 금리 결정을 앞두고 불안해하고 있습니다. 이유는 다음과 같습니다",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&mod=mw_rss_bulletins",
+      "ts": 1796769172
     }
   ]
 }
