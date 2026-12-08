@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796745563,
+  "updated_at": 1796745722,
   "id_hashes": [
-    "1fc13bdf43c1b4a10b72023966a263e2c0c1de9ffce4ab6bf59c5e497069852f",
-    "b578ef341c4d39c1689a2a00d2b14747b134c8b1ad1625d4037fa9e54b269df6",
-    "af862f9e3092cc21e69f5d516c1c496c4a0d46b65091a2ae3b5cff26484f1553",
-    "2eb7b208fa28d1ac614e7959f0a7fe6a9618c7fc173d568d72b18599484dd0f1",
-    "9f3a173bfdccd917cb67c33aea5f87934ac6e6e8c2b68a6201732963e29699b5",
-    "3642620531931cbafdf03eb6f3a705b5452d40b2332efbdffda5a45cb84942ca",
-    "85b590b6629fbf4ae24f0472157c41ca3387ab6b0c74323ac630759774c535c9",
-    "6940a936edc2811cb6770afe59500088c9bbbe1e0196a5439c6d6d0e9212233c",
-    "5dcee2ac02841e145624e2ddd166cf292af95c9d05ce67b08234d3afe15657ff",
-    "f0417476127af496b9774a4c044189cd4f5eb7e2f491248e9428c6e0d85e71ca",
-    "53519c3da58767d83f6263ecbb09c9de7f5e28ff1cdf7a6575b638e50196a78c",
-    "b1fc19be6c66fa7213cc310a778b735deda3111e4d280d9367f71077b7e2cdd8",
-    "030b53a5575a8063f1897e706176b3d0e6b99e2b05f39ae2fb7313690c805247",
-    "2d3d0e3e122b467632ebf53b9d9ec768483fa08e452ec135fd271aa33d7a1346",
-    "666e7fa31d1bcf8f1caab4077996864d21e03137c30a699da36234f716203363",
-    "41baa787c2594785387365c89ca8e73714f8a45b01ea3bab007f6acb41ac8e38",
-    "fda20e8831af8dfe2d04ae65d23a27d803efa6321959d52dde54e38aa0c714b5",
-    "40206ef741ce48b9d28a39a065c4a31cccd0b3da01c99e9d5cb0ee552bc057ad",
-    "05d38cd35816cb00a5ecddbc6b2a77e4b4bfca1c0fbe728b8ebd7df6cf71997a",
-    "7c472934498330738bd9503567407c783e32bb195675f5f67f52692ec4a02c24",
     "f45221e211556e719f3637ba3e2e6e6b607fb786ff25c425d64e7f9f4bbcb50f",
     "a816ae1c61d44b8a708d714c0f4e4aba6a41b6701648e06fa132a23a1972427d",
     "37e8634613fbeb77071a9b886e082305bb13c1c8dd5808133da9ae9bed0762e0",
@@ -4000,26 +3980,29 @@
     "797e4349810cc93c07a0b7e1bb0bd075e294bbae46755d6ecc0a6041dcb1ae82",
     "5f72ce87467367fcf43a97d3ee0d81d89ac8891181d959bd61a91463940c6ff6",
     "42b37009e2cef7b0cced5f048e89c27e527faa0db945e14044bea8324fc54063",
-    "e6da613ce521a5eae61518a2ba1c3c3e1a81355970ce7f2a04ab0a49462e34a9"
+    "e6da613ce521a5eae61518a2ba1c3c3e1a81355970ce7f2a04ab0a49462e34a9",
+    "0270693f46853f9924e5c09ab70332b69ebb4d29a53f4cc391e29e99b8769cef",
+    "ffbc37abb3b2edd59b799cb99440295d55c5207faca41ff2dd7e24764d5fa06f",
+    "a029c11b27521bf70e7f602dcf57d95f864177eba6c96dd93cc2c076850e0cb3",
+    "a728755ed0b38a5ea82d2d51895a60b9f6a8504c43b33447c3e8c6153b2b3ed8",
+    "2f5f8492634a1e2d1fb8f1d2bb74f402d9cdf316f74d20631c7b42876487b719",
+    "2589e746e05d30c4c272995a1d078e68fb5d5cb6a557ede9f2dfa954e962cb14",
+    "988ff349dcdada1f43193cc900a1f978d785538ab41331bdb6d49d839416e5f9",
+    "02fa6dbcb8a840edf5c78631c21b63e3ebbfd270cdda841d18f103cb63da27a8",
+    "558013e6dade0a0ea03bbae9e0e2f87ca627a1777a7a95a3fcd6ae6bbd8bafea",
+    "54954b96b73f2c59c8c9e2ab312ae5a2e0fe8b0df885d65c3b75dd97769f242f",
+    "4ae59c5a4168db8585d7ae615795b9015d7bde90e59be537444f4e2faf6afa45",
+    "7463d233e269781f6e303205638b9eb9bd1931f110f6b7d8a0e0a59b25cbf0d6",
+    "b08a81f8f914b5693c1a8a9aef004453126081188eb2c5d269d42598d248ef3b",
+    "f101bdae97892ef74ba59819a39b34619212ffa0eded1cd791ecbd1aac1b1f06",
+    "9d43fd03fedfb71fab1031fd3c902e666a5097a5b907ed6a01a7c8cc6dc950ba",
+    "84436811f76bff7e16ffb8c17f1477d63b9a7773e1c9c62c9dc8b982e8cfb97f",
+    "580cb7fbd43ae0322300cf0b71ede2b413eac51cea0df0f5cd8c848f465ca5d2",
+    "a3dd39495a20bbb3dbc63665fc86d01822edf092196a79b9b89f2520a8af857d",
+    "d6d2a68fde4912ea140cd0712046f2c54de318e18c50bda565308797e0a52471",
+    "1f4195d7137dd02ce8dfc4aab0c186b63c7ebe6c1612ffbee8b43402a63b2b41"
   ],
   "title_hashes": [
-    "1b62076d649cc3a71ccce22d2ac6dbbd5ade324ea9d6a352a944af38d05852f8",
-    "e77b96e2b6898e1e324f4a86cbbd48fdaf6dc959877d2b37ef2e474996208a73",
-    "a43526e575332402a794b2c9653a69ab5438052e3ed1493e49ffa0d595aa00db",
-    "a6385fcd52c3e302f0779d8aad28ca1281f9cb85a0360e1fd2c2b744fb7130ca",
-    "053e5c7bb8808677fe1e56c3a08730a2520b8bb2850f3cb2dae33e351604c597",
-    "7783c53bbc5623fc704482545b621d7871a2acefe623c406d0fe74f7fe17cf8b",
-    "b93fb6f416565ba546e298e0fc5d18a5911fb3c5226b0696e64b6db2a6dc81dd",
-    "215973959a71b1efdcf1e07d4cffe2bc555923eb0907441de79d6dee055cbf3d",
-    "f70f809a55f744cd95e177c59c867abf0df29ac2e3251826da908e12365c7d35",
-    "247f8a9ac2fd761ad1a53eab5d90dc0cf680764180c5908c2712af95ea186128",
-    "e6bd2ee1e8b3cad2550739a5206a2e53a5144eaf16f9f7ba5a482809d3c26685",
-    "d9e209efb976964cf858545bbd375705f7e317cb6187c728834e79473762ef2e",
-    "d554d84758450b1f954e46a711a97933c6e160b8a71002fdaba83140fd51c2b6",
-    "360d8c08bae50b829729ec4d8bf5a0547739cbd6b3362e92ce76ae826747a80e",
-    "6ef68cdd86ef27eef3ac47508f7fb2051075513bf1894ebd435c68d95f89451a",
-    "3d41e0d2a0abb0cc3810a98d9ac83905c4151c7d008993d16d91ba21f54ae907",
-    "a0faf367051926f7a8d2e45fa3ca6b16cdaf6bd7bf631e392f4f916778ab4c55",
     "63ddf21fc3b21c18fbf2205d07822cb6e7a77f20c6afad88ae6b437be9985981",
     "1adfd1390acea1ad528b08e84cb80fa8bd7716bfd66e5a1e2e781f4d25684703",
     "9f31fad63ded3ce371738cdee95096b8fb51139276e8fbdbdc11d27c53eeeb29",
@@ -8002,37 +7985,26 @@
     "82a80533e56a21d1799acf565163551499c28e2912621906013dabce15e82003",
     "0d599efcc3213ec9221e6d3b67e97543f289672bf54d70a6b037dc0239faa209",
     "569359c78bb61b9ea7dbbb457a638730b15810dd50214985594ddc6108a80568",
-    "6eb73cdb26c98b2ffa0170fede300d422b84b9f1daf7fe7244ab05f13768c4c7"
+    "6eb73cdb26c98b2ffa0170fede300d422b84b9f1daf7fe7244ab05f13768c4c7",
+    "a96b7a9d18e38214849c7debdff901a5934763887b21a9da59df19490058e38a",
+    "5e5da2dc275b76c02b16cb2daf756edcc0b7dde74ba95477164082b9a57ed527",
+    "12b7f4c65da765c7b954b3c78a8149be5557692e1dee027078ca6f1737b7421d",
+    "3c8c8cfed64b9cdff788a3283b41e455f147635f0e75a09a5b14cec668ede4ef",
+    "4cabf939b2e5ccfc30f5b8bd9b69515ff0f45541a7bc59ceb9760427426b641b",
+    "1708b8343c8a81f7b3a2aaba26aadd885174d44590d2064ffbb5a082ada4f2f7",
+    "6c2f8d80dfa18b887eb423b1c953d150fe683c6f92688c520f92943f97bdf23a",
+    "7daff1ff342d033812b1e095b7bcac8183415dbb83fe985c7979ceff96f4ac6a",
+    "3001f0a6776ccc01c048fc6665cd0046690511e2582d042610b4772ac9f30e0b",
+    "1f85d7ff5df7ca81cce6f5233fbf602635275a5a199937d8baedcba2edec86b0",
+    "424556c40da4abcd16408f4066c518169173d15e8d0ca3f7bd2641593d5bba4c",
+    "6c3b363c49cede263a1829bcdd0cd78c9eb94b96234808c696602927c3c3bb81",
+    "17daec2392eeae6bffaa91917f1fc0262571a35bf89e163ee751c5880ec7df11",
+    "ab704d967ee6756713f039849e41f37f6919b606cb75e28b1380d42d36da70e9",
+    "77a938de4a56f43a605c01231be44ed58ca5b3ab974e494dab4a6ccd04d69c69",
+    "a8bf6e032d31b47edf5723a6b22de22c0af29b235741c0387d9804bae104378a",
+    "3ab817cc5888df49076f141e45d65ec8c366098428c772410a203b9eeadcf17e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MAI 에이전트",
-      "title_en": "머릿 메디컬 시스템즈, 보스턴사이언티픽 색전코일 7억5000만 달러 인수 : AI해설",
-      "title_ko": "머릿 메디컬 시스템즈, 보스턴사이언티픽 색전코일 7억5000만 달러 인수 : AI해설",
-      "url": "https://mai.mk.co.kr/news/briefing/commentary/12228228/stock",
-      "ts": 1796698551
-    },
-    {
-      "source": "서울경제",
-      "title_en": "글로벌 IB 목표가 하향에도 삼성전자 담았다…SK하이닉스는 순매도 1위 [주식초고수는 지금]",
-      "title_ko": "글로벌 IB 목표가 하향에도 삼성전자 담았다…SK하이닉스는 순매도 1위 [주식초고수는 지금]",
-      "url": "https://www.sedaily.com/article/20124050",
-      "ts": 1796698852
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Trump, Hegseth Raise Stakes in Government Shutdown Fight With Troop Pullout and Ukraine Aid Threats: Here",
-      "title_ko": "Trump, Hegseth는 군대 철수 및 우크라이나 원조 위협으로 정부 폐쇄 싸움에서 지분을 높였습니다. 여기",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63941297/trump-hegseth-raise-stakes-in-government-shutdown-fight-with-troop-pullout-and-ukraine-aid-threats-heres-what-crypto-bettors-expect",
-      "ts": 1796698855
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "메가스피드 판매 중단 놓고 엇갈린 젠슨 황·엔비디아 법무총괄 증언",
-      "title_ko": "메가스피드 판매 중단 놓고 엇갈린 젠슨 황·엔비디아 법무총괄 증언",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/08/6PFCHR3QH5GLNMBKXDVQ35FBVY/",
-      "ts": 1796698857
-    },
     {
       "source": "조선비즈",
       "title_en": "공정위, 대리점법 위반 혐의 시디즈에 시정명령",
@@ -15004,6 +14976,34 @@
       "title_ko": "Apple TV: 역사, 사양, TV+, 가격, 리뷰 및 거래",
       "url": "https://9to5mac.com/guides/apple-tv/",
       "ts": 1796745562
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Un magnate en Venezuela quiere convertirse en el petrolero estrella de Trump",
+      "title_ko": "베네수엘라의 한 거물은 트럼프의 스타 석유맨이 되고 싶어한다",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/un-magnate-en-venezuela-quiere-convertirse-en-el-petrolero-estrella-de-trump",
+      "ts": 1796745653
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Meta: Muse Ember is now better at business tasks; Muse Ember 1.1 priced at $0.07 per mln input tokens & $0.35 per mln output tokens. $META",
+      "title_ko": "메타: Muse Ember는 이제 비즈니스 업무에 더 능숙합니다. Muse Ember 1.1의 가격은 입력 토큰 백만 달러당 $0.07, 출력 토큰 백만 달러당 $0.35입니다. $메타",
+      "url": "https://www.financialjuice.com/News/9885156/Meta-Muse-Ember-is-now-better-at-business-tasks-Muse-Ember-11-priced-at-007-per-mln-input-tokens--035-per-mln-output-tokens-META.aspx?xy=rss",
+      "ts": 1796745656
+    },
+    {
+      "source": "웹이코노미",
+      "title_en": "[KAI] 경운대·시너지IB투자와 산학·민간투자 협력 확대… 'K-DEX 2026' 참가, 다목적 공격헬기·무인기·AI 조종사 선보여",
+      "title_ko": "[KAI] 경운대·시너지IB투자와 산학·민간투자 협력 확대… 'K-DEX 2026' 참가, 다목적 공격헬기·무인기·AI 조종사 선보여",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1S1UycHRLZVBpMU5jMUNRM3U3Qi1fU3o4YU0taDZoQ2RHOWhqUnpVNWU0c0ZnbUs4WWhMM3dkS0U3bXdKbG9iUWlVaTNBalozaUNZMHFTVm9mVm1CS0hmWDdVZlFwWXp4aHVsem1Tc1VSZw?oc=5",
+      "ts": 1796745718
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$META LAUNCHES MUSE EMBER 1.1, CUTS NEW TOKEN PRICES 30%",
+      "title_ko": "$META, MUSE EMBER 1.1 출시, 새로운 토큰 가격 30% 인하",
+      "url": "https://t.me/marketfeed/1092872",
+      "ts": 1796745721
     }
   ]
 }
