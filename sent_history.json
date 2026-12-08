@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796755243,
+  "updated_at": 1796755398,
   "id_hashes": [
-    "5be0dc10f6f51b201225da333021bbd2928717d5d029fa374f47209f0f60963b",
-    "a9967ef780afb38608110bca75fd28f1cb79da411b8fec0f29660749ebaedf3d",
-    "b7e2dccf2cf2e215f3f37050a97bcaf52a7cd8ee59f47d8ac3ace289455cf1ad",
-    "6536a7d8ca6e3ec7ae01f45017ffb07ea15e4800108a56032f877afe3ffae536",
-    "c784de58ed50b0b5d8a8bca87e1d8417b11f8aef4f6d1ef5fa7cb063a0107e40",
     "272c49dc574899651bf267e39c48c91640786981abe819d24230301c51c86328",
     "a44bf32616b5c791a4e1cf53a502c3e92c614bae3c5866c4e322984b4077de54",
     "f57ed26d421fb94a80c757ce117d5cab42ab8479ad0a761549eb7d65c0484fd1",
@@ -4000,12 +3995,14 @@
     "b413227860436a6145d94d449596700620e4b177baa501d043001e7ebff59ad6",
     "07cfc0deeaf0a64a9dbf257eeacc7c07db35deea02413d2ee7e25f5ecfdd45c2",
     "c452bf1fc38b1ffbd114137b35edfe965ae0b32c1d6046b1a12d8300bc2b7ad9",
-    "45298889e43c3255d9c07c6e298460925e3c16e50fed844fd582b3e1f2831ae0"
+    "45298889e43c3255d9c07c6e298460925e3c16e50fed844fd582b3e1f2831ae0",
+    "2d2f2c75333aa612b6a25b4e85d0887c1edbc38eae3740c08d0721e299b06e89",
+    "6c9a37f2c3243774568013ef80d43216b18a9fa07c2e10d5bc8fa07817dee8e4",
+    "f602c903caaefa9876dccc88eabed909c6f6fc3a692a69af3f0478f1acf15374",
+    "98e7843a8c9b6a31d0b437e0e70ab461ce6bf2ef3e91e864085424d7eb1b3904",
+    "632c8c715c737e1ce2e6ae04c72634c66714b57cbd91d490e8532891fcd299ec"
   ],
   "title_hashes": [
-    "13fb94df33b3769a14a5fa171b76d47d95d4862972ab0a42ce968e69f02d3b9f",
-    "90a235a0138400c270ea18ad776c7b45854056e98abe9c906255d28a93499305",
-    "3ba36df6e3d3939423653e4f2ea278808b12e2e0eccf8066085caf27db81a897",
     "34bcbf47d3207ae9bf57dba814d0f1e1985758294612b84545e65a631480bf3a",
     "d00902501a1f1e17449afd18b6449ac494605cdf277591379c348954184a06e6",
     "25401d8526d96e7e356c2a7b5b3e2afa607fca83b7f4a267b38d33fcdb229541",
@@ -8002,16 +7999,12 @@
     "bfb998fa6255f15e78002fa2dc96d45b65dcc44c95a50e6ec79fae9cc2b2e943",
     "de5e02f20020978f10a47d86473ff26eb8b857d264085f704d9cd5185d4e3f30",
     "fe035399c1fdab477543ae499b2b3032bc9defaea8f1578727287ef60da55b27",
-    "d00882a37f4275b3b761d20c068eb971c21e2fd967f0415b316c8820d0e9d7ae"
+    "d00882a37f4275b3b761d20c068eb971c21e2fd967f0415b316c8820d0e9d7ae",
+    "f45582cc91a63adfd7c4ed68eae0f68a7a6a4a0ad0f70e776e1c08b8d299a7dc",
+    "9c2f1e6cd4ca146a64c5b650ebdeceb1ce49b7bd9471a5e9b944e70f1260ff68",
+    "c137073be9f512a07e0db879408a2d9662fa48603ef38dd482abc48b9da46c91"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "\"반도체 고점\"…번스타인 낮출때 모건스탠리는 \"담아라\"",
-      "title_ko": "\"반도체 고점\"…번스타인 낮출때 모건스탠리는 \"담아라\"",
-      "url": "https://www.hankyung.com/article/202612086671i",
-      "ts": 1796707554
-    },
     {
       "source": "MarketFeed",
       "title_en": "AUSTRALIA'S BENCHMARK ASX 200 ENDS THE DAY LITTLE CHANGED AT 9,135.80",
@@ -15004,6 +14997,13 @@
       "title_ko": "튀르키예 11월 방산 수출 1조 6284억 원, 전년 대비 66% 늘며 동유럽·중동 수주전 가세",
       "url": "https://www.g-enews.com/article/World/2026/12/202612081950018572fbbec65dfb_1",
       "ts": 1796755121
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple Music: New features I’ve been enjoying lately",
+      "title_ko": "Apple Music: 최근 즐기고 있는 새로운 기능",
+      "url": "https://9to5mac.com/2026/12/08/apple-music-new-features-ive-been-enjoying-lately/",
+      "ts": 1796755397
     }
   ]
 }
