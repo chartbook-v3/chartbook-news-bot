@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796727630,
+  "updated_at": 1796727811,
   "id_hashes": [
-    "d1a30b6ff31d322f434dc50b12b38b144ff45cc1a931589e2df123b6ec43d7ba",
-    "b31b3daae4ebca19ce20f25054c0021b4ed0349577aadec0a4ae7e205d780dcd",
-    "fd3bb7830b685ab63d1fb4370e263ca1f6c1fdeed69941c31bd1f200dd54676e",
-    "3642cb3d736f96cb90a1acb0fba48ea6bd040ef36f7becec672fafc7b0f54591",
-    "c9ac01ff52c3738039d85a842e3869c70a6aa2b77f0ad9e9d93af6e8bf4edb5c",
-    "016214712b4a10631cd9fcc44c47da295b758789c3fe5c0f9cbb2ab21c6588c5",
-    "b38c8c49abe0cd1edac2c6a7225a4b270e61ffc1d5385d571eb654cc17fdbf9a",
-    "7cbd596caa07b1de99b860cf7fb1a2a1f5184ef1c7c18fae1c1caa62d813b7d2",
-    "1bc7061716cb8758ee5ba825324cfed8838bd318cbad5d9aaea0f3c74adfe67e",
-    "f083757bc175f6953cabc249f51cecc332a9dfae6455c63f3775410a7a8e6a9b",
-    "6fcfa47d0da925984d80aeed1dd86866a990b286498413f519f419c75433ac21",
-    "9828ef85a4e28e1461feae42605290cf9097d9bc9f8571909eb13ef0618925bb",
-    "50af54bbf23af688d0a8509acc17e3d634eed8683121ba8e15613465f6d9602c",
-    "de82f52e0a30e376d3c1573717303b2b467025369d548b797c30c3910a6b8600",
-    "60ae1169425b2900fac3e8800c69991a87e478e73e05153bbe1cf21eab3a1d15",
-    "7a8feca0249c0471de9c40adc8ff4ce4180ea48cd603306eefd7ad8c9d24a13e",
-    "6e198749af3871b62127a75e0d5c99077318285fd352d9834a4b1ea476a84f9e",
-    "c932272f8e65dec42c3385b38adb371c822ca599b64424b3edb6fb5756d7530d",
-    "283543ebcba8ee023fa27781acd37800a7a17bec2f2970e36ce07401b1fa3171",
-    "0b577c24706f5fb831d43ed7be69c0c22334217bdcb04c4a0b94751503976183",
     "cdca484e2a46b858a61d7f804286d364da645ea9cf0ea9f129a121c762509387",
     "9a76a2808a2479ca3933fd44210bb66e0540589bb7610077afbaba4176aad993",
     "517661c2278567d127b540a796f8657a5cd1a78410f109fe42602b10695cc243",
@@ -4000,27 +3980,29 @@
     "c9f988de26a57d3741dd18fd0b650115695bed201c504c60196bdefb772ae7aa",
     "5481185bc8491c5fd3b2a9216214b22a423d50f15d8f4d8db125f9bb01b673ba",
     "2b4db0f18c591141773ce63447b6859868ef622f51c3f5735d03491bb9c4a1e5",
-    "812f4f7487de53a7e3488307d96e4ef15a2e00a12e5842c0d6579f478bb06ff0"
+    "812f4f7487de53a7e3488307d96e4ef15a2e00a12e5842c0d6579f478bb06ff0",
+    "ba7f9ac92d1d3edbd134fe62b3d965bf4d1bcb5fb8eaa6fd846c4c1dd8a2d703",
+    "43afd369cc3043c8993102beef47fcd88082ea04e936b2f687f2752c405f3aab",
+    "bbab96ca80188626973b33a5efb6ca5e835dfafb7d4861c3a86f4399d1e395a1",
+    "3b276e99b13ee72191242f99b8f17c4dfd30da03b9538a8be836494bb50ad882",
+    "55c0eb1c8d9a420e0ad02c035242dd57421571f159ee3e29b5d6d591eba4c353",
+    "eeef9b517f13da7a6d5f142e5a9927d84dbee24a382d4cca000de0cd733af4bf",
+    "3be4a658b6936655a4de6e09ec1b5bcbafec15e78f981a5158e20cb359589749",
+    "ed28e54dd4a423574c4faa0ee67018fbf87f190d6ba1eeb9ffc00e8d3d53bb63",
+    "70dbf940047dbd1cf0135a2dc16df794db342299078bc58fe63975ed5c15246e",
+    "c1ec7e06ef18679219d75bf728be1d18940ad2daa999909077f7c30f368f64c8",
+    "e970e674ef4522168681b4c1f7376127dce67075d4c52a8135476aabd3f21d83",
+    "bcfdd2f7a4c9781ba5d13ba91f6b2d9e69134636c299a537ceaf4b55fef8f1b5",
+    "7710f07ccee12af09e417c05696e85b07e76368e3c340f00f27d48326e03f5e1",
+    "b938220f4e20fdf4f29813bfac43f196ec14be5ffe7fbd27ca0a04f582e54aeb",
+    "6a4a8099a24a528708db60a3cc75e9151d80bc832d01fd9340c355ae1595ff24",
+    "6bdfbfcfe753c073d9982077f623989be7f710f47959765331180d1433672067",
+    "3865b0610d4a36e95106c9ee0e1a7078c039d3c2c0d1fe63dd8901f8c3b5e4cf",
+    "502952b1e21d72cbef28ae3efd71fab3e016ffff12d0c91e9c656058d7d2403a",
+    "9dbbab569cfa3624faf937fa15f40c6cf70021619e0689231c846543faff442e",
+    "b7dbbaaa11d25aa0c981bd4745a52e21a7890bf86fa64b1c542bbb71d493a874"
   ],
   "title_hashes": [
-    "a11f47c48081bd30229b3ff585c8271e90d4900264d07e00b98411d4e1a6838b",
-    "a8e1b99063c654a747132084a222fac9680ab5a62fc45dd7f7f222ae4f128672",
-    "58626c0aeefc7132aecf09885dacb45bbbbe635d16a657bae60cba5ad31c8c13",
-    "9a09401028b25cc302e8065b0e84cc08138f4286644c46f794e404381089f89f",
-    "c430ea422f38ac69031142f5a955dfcb570b601a7e329119914f1dfa8a428696",
-    "a73b1e5523b9bc32db7a7ee027b565fbd6978641112ed4082b67785a5f2242ef",
-    "92f9642392e151d5bc26fc9a55d3a07ecc3e4d0d60f9a1783ff0f3096630f8cd",
-    "a4c0552f44ad125690c214cb237fc262ca37478c2509015af2bf1f73249d859e",
-    "88568b737791f1d3285ff1c0d5983dc4159c51db91054ecd0be4817534114d87",
-    "970971e16bb0c2667a78f3f3ccacf277de7ce88b7055389480b5ef2987d58dcf",
-    "4e390e0052fb45124dab6305edde9e8e349c70d689d5bc0cfd23a80ae5a09976",
-    "69b5c8c87e2bf2882f18d2346600e37d70549e9289ffcb07c928a104c9c440b1",
-    "910bd98463076820860dd8e27482ee95034b775e712acb3ed2d758b4dac248fc",
-    "c2ce1598c0ee68d8094ad5a595252cd65435cebecbe94fa01fdc0b29114f2005",
-    "959e188bdac99ff1f830fee7576e16a98691a5b0521b7f1d35b7b2f79fc41e26",
-    "60a1dd4a46ff3bc9db26feffc297bb14f5de00deb78d6e1113db543dc4f6940c",
-    "209ffc94c16a3b5c07a28c73801db9196512f6de40b26b156d28d9aaec113fdd",
-    "c20ca774e3ab6ec8f9d5acfac2f26198fde3ed30e5e1072b0c0506ea34332527",
     "004b8bd3f585ae49c3d9c644f63ad826091b40632d2467f1e28c4a6e00fcdf9d",
     "b9afca64794cdde28381a97f6ecba05a9da75597cb1296ba54a3e5451b1fefdb",
     "97f6f84d9056764e5047a55b3ae9c621b4a77777e40201874c6f4a2ee1751fbf",
@@ -8002,65 +7984,27 @@
     "bb2b367714716c7c6730bbfe7cacd0630efcdb4975cb98de7b9caf77515ec840",
     "2e05a6d61f2998224dd825a5c8ab97939b2a86eb34e7feb6e5dd32cb813c4b5a",
     "98a69b91623dce5d45a0edc5e702a666b74c0cfa0ff60b9cc366a898566108c9",
-    "8f3bc9861b006ed15a64e86d03a11907debcc0c285474fbf014576802d7d525b"
+    "8f3bc9861b006ed15a64e86d03a11907debcc0c285474fbf014576802d7d525b",
+    "17907f3dcc2aab978865a5223ae1adb197ce620730aafbeb03df5d72e943db72",
+    "539425c5f684800f82d9a06f0554415b812785c726c5a3e8be3716b443be1484",
+    "bb2854a2f7c5bf2b980655f1ff2a6285b71a376b97d85b1f128559a5b5caa90d",
+    "903cb2f1ded455ddf9f7f375a9f13ccfc0bf3dacd0e24a87e72afe600b8db82d",
+    "85fbc2b0ba9ab3d280059e0c58e80cfe1caeda8d50fcf5aceee1675d024e5a48",
+    "b80cbd7d94a150829df52dc841e01649f61682ac88ca9df123c0833c8e76a263",
+    "3faf9e6c81bc4d7987dc8ab3a5a61debd6885c268e4817996c33260ba1af3dd0",
+    "9be61440e0eb07586e582f9ab0cf5974b16e05f136b9490d3fab70b09a78de3c",
+    "9f0c110c9cb4d350830aa7cfc454d4e6bf8ade941ddceef2a42abb684977ccbc",
+    "9d659aba071c96e606f83bd2c931412b0966879d550b2ab41d571bed1c5be70d",
+    "98305eef5775eb812106d379bd3db86e9bb03e0af3d7a0cd7aebcf580441df47",
+    "683ef9b4b1da6649d91822a14e6aaad5350a22f8a84d764703bd49215d1dcbec",
+    "ddeee6294e80681b46902efa80f8107732788d64e9663bb440dd10f23b96e6d2",
+    "8e7d37fe29b42112a50b34b6cd08aec9808681932560bca3f3cd991af258982a",
+    "e226bbf81ef1088ef4d0710484971755a9cc9078becda462349e339f9fedd2c0",
+    "51550437da4c438d4ad3778bfd8c7745eeb772576e910b6ed16a4dd153c19402",
+    "36f3c0be7c4b0e29003652eba69b1e53d8eae060d10536e97f35d0c982df1c17",
+    "3844278b0b8734badc9b882dc224506a0893709a48b8c358e37d351be5bda2a2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "DoorDash’s Instacart Deal Faces Antitrust Hurdles. That Might Not Be Bad for the Stock.",
-      "title_ko": "DoorDash의 Instacart 거래가 독점 금지 문제에 직면했습니다. 그것은 주식에 나쁘지 않을 수도 있어",
-      "url": "https://www.barrons.com/articles/doordash-instacart-deal-antitrust-1e061614",
-      "ts": 1796670733
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "삼성중공업, 2억 4800만 달러 LNG선 수주…싱가포르 푸루스 시리즈 5척 확보",
-      "title_ko": "삼성중공업, 2억 4800만 달러 LNG선 수주…싱가포르 푸루스 시리즈 5척 확보",
-      "url": "https://www.g-enews.com/article/World/2026/12/2026120720585826192bd56fbc3c_1",
-      "ts": 1796670737
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Dana prices $1.7 billion in senior notes to fund Eaton merger",
-      "title_ko": "Dana는 Eaton 합병 자금을 조달하기 위해 17억 달러의 선순위 채권을 발행합니다",
-      "url": "https://www.streetinsider.com/Corporate+News/Dana+prices+%241.7+billion+in+senior+notes+to+fund+Eaton+merger/27446298.html",
-      "ts": 1796685537
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "GreenMatter Biotech Completes 80% BioLogiQ Acquisition; December 2 Shareholder Update Outlines the Company’s Materials Platform and Business Priorities",
-      "title_ko": "GreenMatter Biotech, BioLogiQ 인수 80% 완료; 12월 2일 주주 업데이트, 회사의 재료 플랫폼 및 비즈니스 우선순위 개요",
-      "url": "https://www.streetinsider.com/GetNews/GreenMatter+Biotech+Completes+80%25+BioLogiQ+Acquisition%3B+December+2+Shareholder+Update+Outlines+the+Company%E2%80%99s+Materials+Platform+and+Business+Priorities/27446322.html",
-      "ts": 1796685540
-    },
-    {
-      "source": "The Information",
-      "title_en": "Kalshi Asks Supreme Court to Delay Review of Prediction Markets Case",
-      "title_ko": "Kalshi, 대법원에 예측 시장 사건 검토 연기 요청",
-      "url": "https://www.theinformation.com/briefings/kalshi-asks-supreme-court-delay-review-prediction-markets-case",
-      "ts": 1796685543
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 US STATE DEPARTMENT SHUTS DOWN GLOBAL PAYMENT TOOL AFTER BEING HACKED.",
-      "title_ko": "방금 들어왔습니다: 🇺🇸 미 국무부는 해킹을 당한 후 글로벌 결제 도구를 종료",
-      "url": "https://t.me/marketfeed/1092231",
-      "ts": 1796685545
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "BITKEY REPORTS UNAUTHORIZED ACCESS TO ORDER DATA, VIA THIRD-PARTY AFTERSHIP; DOES NOT AFFECT APP, HARDWARE, WALLETS, OR KEYS",
-      "title_ko": "BITKEY는 제3자 사후 배송을 통해 주문 데이터에 대한 무단 액세스를 보고합니다. 앱, 하드웨어, 지갑 또는 열쇠에는 영향을 미치지 않습니다",
-      "url": "https://t.me/marketfeed/1092232",
-      "ts": 1796685547
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "US senator blasts Nvidia donation for Trump ballroom as 'pay-to-play scheme'",
-      "title_ko": "미국 상원 의원은 트럼프 연회장에 엔비디아 기부를 '페이 투 플레이 방식'이라고 비난",
-      "url": "https://www.streetinsider.com/Reuters/US+senator+blasts+Nvidia+donation+for+Trump+ballroom+as+pay-to-play+scheme/27446426.html",
-      "ts": 1796685550
-    },
     {
       "source": "MarketFeed",
       "title_en": "AMAZON EXPECTED TO BUILD UK’S BIGGEST DATACENTRE ON OLD REDCAR STEEL SITE - ITV",
@@ -15004,6 +14948,62 @@
       "title_ko": "러시아 12월 서부 항구 원유 해상 수출, 일일 50만 배럴 증가 전망 (트레이더 3인)",
       "url": "https://t.me/marketfeed/1092677",
       "ts": 1796727629
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Philips shares fall as UBS flags China, inflation risks to earnings",
+      "title_ko": "필립스, UBS의 중국 및 인플레이션 리스크 경고에 주가 하락",
+      "url": "https://www.streetinsider.com/Investing/Philips+shares+fall+as+UBS+flags+China%2C+inflation+risks+to+earnings/27447288.html",
+      "ts": 1796727659
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🚨US NFIB SMALL BUSINESS OPTIMISM NOV: 95.2 (EST 98.2; PREV 97.8)",
+      "title_ko": "미 11월 NFIB 소기업 낙관지수 95.2…예상치(98.2) 및 전월치(97.8) 하회",
+      "url": "https://t.me/marketfeed/1092679",
+      "ts": 1796727668
+    },
+    {
+      "source": "NYT",
+      "title_en": "The Secret Money Behind Trump’s D.C. Makeover",
+      "title_ko": "트럼프의 워싱턴 D.C. 개조 뒤에 숨겨진 자금줄 포착",
+      "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+      "ts": 1796727729
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
+      "title_ko": "베네수엘라의 '국제적 왕따', 트럼프의 석유 파트너로 재기 노려",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
+      "ts": 1796727734
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Oil prices steady as surplus concern outweighs Hormuz shipping risk",
+      "title_ko": "잉여 우려가 호르무즈 해운 위험보다 커 유가는 안정세 유지",
+      "url": "https://www.reuters.com/business/energy/oil-extends-decline-surplus-concern-outweighs-hormuz-shipping-risk-2026-12-08/",
+      "ts": 1796727797
+    },
+    {
+      "source": "Barron's",
+      "title_en": "1-800-Gambler Gets Tech Upgrade as Digital Bets Soar",
+      "title_ko": "디지털 베팅 급증에 1-800-Gambler 기술 업그레이드 착수",
+      "url": "https://www.barrons.com/articles/gambling-addiction-helpline-text-website-e5b90966",
+      "ts": 1796727800
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Nvidia filing uncertainty, Fed decision and oil prices - What’s moving markets",
+      "title_ko": "엔비디아 실적 불확실성·연준 금리 결정·유가 흐름에 시장 주목",
+      "url": "https://www.streetinsider.com/Investing/Nvidia+filing+uncertainty%2C+Fed+decision+and+oil+prices+-+What%E2%80%99s+moving+markets/27447292.html",
+      "ts": 1796727804
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "商务部副部长兼中华人民共和国国际贸易谈判副代表凌激与欧委会贸易和经济安全总司副总司长雷东内开展经贸磋商",
+      "title_ko": "중국 상무부 부부장, EU 집행위 무역·경제안보국 부국장과 경제무역 협의 착수",
+      "url": "https://wallstreetcn.com/livenews/3212151",
+      "ts": 1796727810
     }
   ]
 }
