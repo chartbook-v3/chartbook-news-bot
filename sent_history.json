@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796734111,
+  "updated_at": 1796734269,
   "id_hashes": [
-    "0ef73cbf20e3bc4a43df7a4d91be82be1851f3e9f4d0629594f6e124a1fd1331",
-    "c4f13afd0eb07b035c98cdf7afb5aa2255f38b8293c6c7b9e7ed8491b868a69c",
-    "3dfbff60e82af95104852916fda782e77dbfdf46b8bf10b85769d895236de4ec",
-    "9403f098a275770c7ad5c636f3d009a7e6ea07034c06165d07bf248fcff8d76a",
-    "6d7437ce45d3c59864719ae8ff980e2bd3dbe5b726ecaae5f3e3a14da4db88ee",
-    "17c22237764107be45ce269cbbe7b613e50d4175627cfc1fcf0666f37499caf5",
-    "4406411d69a13cbdec622900bfde5e98b05e126a65d1ce193dd4e959ff2fe545",
-    "d29f2ec1ec433c988a497216ec4456f352217d43caae0baf015e264edcdb0211",
-    "2b5e34cf4712e38e15a4bc42b478857ee2ad78ff8e5221edb2eeaeb35483ad15",
-    "4c20abd00c223a2186cea50899a5d41103e3e5bd5b243f0f22d51663e22474a7",
-    "3c13404bba72e3a2be20befc313fef434c37ff27aed17c5c41e02ff2cd3563fa",
-    "dcf2ccbf2f8113ef5c90977db4dd523aee2a2feb987a5782adb2508824fb90f6",
-    "951fd6b2a4da0ece1636dc117b253941f99d0bbe09d03a014e1afda06d25de81",
     "6d883e91243feb66ccd85751ff11db90e21c41e0394728922da1261504ea1c02",
     "a43e4fd2fcb435a0fde36856edcf4d2c4e5107dc14d0699e06f82904d97a302e",
     "e7f6747c1e68278daa84cf8a00f908dcd30b98225a0b132d56e301f1d88d066f",
@@ -4000,22 +3987,22 @@
     "ee44a8ee877c268a41fb911df4b4e9f0f6fed6b48d7ef7eac8219c2a18bb6d4b",
     "7ef261f8ef12301526a197dce217556efa962d2f369d727232077b8ba9f51457",
     "fc0e5786412860805cfd7b8e7268c45591f817afb8e9ad25496c1da2a7ff7887",
-    "0b86720f4b365c87512d3122538edfe82c5a3f206eb968230bd963c28a6932dc"
+    "0b86720f4b365c87512d3122538edfe82c5a3f206eb968230bd963c28a6932dc",
+    "2c6689958e79fb5aee609d490848564764792e00b78d48e6bf3a0f5e4fe74804",
+    "956626eec70486a3c6c9a7db78c9a3914479b875fe12bb636a7b97cef29eac1c",
+    "943afa487a1f3f2e4cfaec88e0db02e4e9c656acb830b7084633d29e6bd1986d",
+    "889ddf37b7968fa146a06b9ddcee0bf91b1c2f1c91772805976ec34271aecab3",
+    "fea50968d434969b88cf82e626861c82bdcdc47f92fee6d20eabbf4c1901df83",
+    "3d70245754b3f558c864c6a6f0725eb3803c69b6d49b9b5cf943ba1814e9d4a0",
+    "307353ad418fcf3c19e007d0d2be9a143099ae3c42fd45c34647e1de691d7530",
+    "7a4fd865902b8156bb763c5c6be201be04bf9cf8b536ba01a576ff26d592eca2",
+    "c5199ae8f8def4f38b67f31b6dc56e6be52162c29bc3ac037bd14ecd62aac51a",
+    "176802c9317e811cfa6a58d7478b25b0dc0dbb4452fa0d0f79d74de1579ed73e",
+    "433001a7f476f8fae524f76318ff20b7dc0cd74150f1b47fa3d78fec7afcce64",
+    "09adfd022cf19ec5f049121e29c998f4955cffa91530823cf4dff12929da02d1",
+    "b5fbc2ab1daf742ed712c520f89c3b7dd99a97c7d7804425bd995e2771a7b283"
   ],
   "title_hashes": [
-    "8de89591a30fcc7f3b32c037f57a171e4011bcc685b17d3c7c7c4a119c857fa3",
-    "060c1a25062fc9f29d219aceda6d2819daf37dde13ab3d00d9cddf5b5a2e9780",
-    "bdb1d1bf3759125dd2eb8284a85495417d1750cd4f0afc370a80e0c4d7fdb4df",
-    "66430dec7a48610c4f50a1d5ce5d8750518c2864c47393cfee66b0c3b4c2c0f2",
-    "17686e3189ed7a27ec3703ef5cf640465f93a9a50558ada6eab4cb7a1829129b",
-    "4d6926b9af156c0b0c8a6ab7fa35416516c1bf050fd8c45ee588b045fbef32b9",
-    "1a6d558e9993aaf0cdf53539e5d21bb0a96c643df5e97dfa99e72ef83ca42461",
-    "530dc93324a5b29dc3680e1502ba46d4a91784d110df85cb4180ff2b367b2957",
-    "f9a7ac9fd5a29cc1b6b2fbb2426cacc753bb2e42ddbebfe652ffd625c0245ef0",
-    "46df4fb0647948d79facfbbdba2c162dce2a8c2ec79971e9fb64c5b6a7dc3143",
-    "eeb354d30ba75b30c7f097488e468cb9c5ed0a0147e2409c69f6de72cabd4df6",
-    "73430d4259ad501775b81092bde072798cd6df02def1c2c418e2759572a7948f",
-    "e133bf814482ae5a1228c0653441ea821da9d4e3d09dc39fb6a4f948f9117c44",
     "26094009435eb45b9448e659f214a3e9596d6bbef49d4188f2c4374a0fa78d86",
     "22b09d567faa83ced94d20785e5482066783c9f2a84c8cdbf7da9ffeb7998de9",
     "96fd11c51736c4b6f4e6396455879b13c823f98314508ef671b9651046d82c30",
@@ -8002,30 +7989,22 @@
     "de1c2b6057c17807da4d0ef99f85fa2afc08c7a155987ce4332540def8a8160b",
     "1c7484fa7beb20829265379f1ebd7a3b23b485a4da9db2169d49b3e32c9e38c6",
     "8b9c74207e5619220eb1eafb3c21750c7ad44cb8b93e3add01cd986e0bb62870",
-    "4f81af8168140f51e9b14a872a5d03a0bc9412a9204115ebbc3b5a497cfd461a"
+    "4f81af8168140f51e9b14a872a5d03a0bc9412a9204115ebbc3b5a497cfd461a",
+    "5fcd03e0690f5e64f9e00bc05f566ed8430bdaa58677aa77892213e6866336fe",
+    "b0c504f5cbfe64035463fcd3f5320f6f14b3546c250481537e7fd97c23102213",
+    "d85a22cdd63774f576bd00dec14e400b93161da978e10dde4b5bce0c4c995118",
+    "e4fa61b71ea0a62ecbe495fd18ee3dc3f82687466612840f785302bde10d5035",
+    "399a030d4aa96474d0ce9bda2e8ca001ef4d0e515c062c3d5a31cbadcec527c4",
+    "4faf96f241382bc9551993230ad0fc3386ed3e2fd54f119cd66b68b65593167e",
+    "adf6352ba84a8da85e16f4d37925e2b7447b8dbf955531dafc02fc395e836185",
+    "643815337bc8440805bc789881f304e570c5d734e54cbb4f8aab64b05a606f6d",
+    "60370f6cb7585dc5295c3178fa95163d10cc7648252fd6e160150a18d63cb85e",
+    "ac10704ff486604c805899ca5fd33fcbe2d586bd48fbe135f322430e5657f514",
+    "59d0dd541057814df7f0d8acf77b1caadab83e19183d275273fb73898012905b",
+    "7de851c7af96203377b82ff0d1283322bb74862554b17c649af63e58d38c5f93",
+    "2c2dd3593dcb0e5aea985a18bbe5ae3b67f56e48ccd4794c50bd94c204cb068f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "방산사업 팔고 로봇·열관리 키운다…현대위아 목표가 상향",
-      "title_ko": "방산사업 팔고 로봇·열관리 키운다…현대위아 목표가 상향",
-      "url": "https://www.fnnews.com/news/202612080847455414",
-      "ts": 1796688379
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "삼양식품, 중국·베트남 증설로 성장 지속…목표가 200만원",
-      "title_ko": "삼양식품, 중국·베트남 증설로 성장 지속…목표가 200만원",
-      "url": "https://www.fnnews.com/news/202612080859216266",
-      "ts": 1796688381
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "AI protection extends to endpoints as Lanner targets GPU-powered cybersecurity platforms, critical infrastructure",
-      "title_ko": "Lanner가 GPU 기반 사이버 보안 플랫폼, 중요 인프라를 목표로 함에 따라 AI 보호가 엔드포인트까지 확장됩니다",
-      "url": "https://www.digitimes.com/news/a20261207PD220/cybersecurity-ipc-infrastructure-2026-component.html",
-      "ts": 1796688441
-    },
     {
       "source": "DigiTimes",
       "title_en": "Taiwanese universities open new paths for quantum devices with Van der Waals heterostructures",
@@ -15004,6 +14983,27 @@
       "title_ko": "글로벌파운드리, 반도체 장비 우려 속 ASML·Onto·Teradyne 주목",
       "url": "https://seekingalpha.com/news/4680302-asml-onto-teradyne-in-focus-as-gf-highlights-trio-despite-chip-equipment-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796734110
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Magnite Bets On Global Streaming Advertising With Yospace Acquisition",
+      "title_ko": "매그나이트, 요스페이스 인수 통해 글로벌 스트리밍 광고 시장 공략 본격화",
+      "url": "https://www.benzinga.com/m-a/26/12/63947007/magnite-bets-on-global-streaming-advertising-with-yospace-acquisition",
+      "ts": 1796734135
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid",
+      "title_ko": "엔비디아 반등에 뉴욕 증시 상승, 트럼프 우크라이나 지원 중단 경고",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
+      "ts": 1796734202
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Thor Industries (THO) Misses Q1 EPS by 8c, Offers Guidance",
+      "title_ko": "Thor Industries (THO)는 1분기 EPS를 8c만큼 놓치고 지침을 제공합니다",
+      "url": "https://www.streetinsider.com/Earnings/Thor+Industries+%28THO%29+Misses+Q1+EPS+by+8c%2C+Offers+Guidance/27448105.html",
+      "ts": 1796734268
     }
   ]
 }
