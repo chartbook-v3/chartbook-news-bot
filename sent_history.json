@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796724487,
+  "updated_at": 1796724650,
   "id_hashes": [
-    "5c653616f65e66e521410fe6604fe08af1107b4ebb464f1a54a53196b9c00eae",
-    "6abe33480c08bf44b6988d64676fc196067536fc1d357583b40878fec57dea67",
-    "a123b92af881cb581592972f59c069cf10bbb6a820b7ac1fe2f0365a711a5b4f",
-    "79fc0612dd2ed5188826190ba4045cb988404ceee4a516e6d516c5b02fc58863",
     "b1fa23329ec27f2e733ecbdab26a39bfc4cce7849d1956601f66cd4d0d6d339a",
     "771c762eb630e90bfbd6f6a632c298b3b5e987f6870c455efa233ab3de613675",
     "69171ca30c0904a2e9132a6c59f723789e8a96118b459dba2555ad6c0a474b86",
@@ -4000,13 +3996,13 @@
     "01201499e6d80554cf6c4a8762e38c115fa2037e56fc6f38f51fc96cabf0c5f6",
     "77e2e30fd2d62f74a57101438741c3844fbce420626ec786c13cc2a2f8e83ab5",
     "01f6734d90472f427fb322818b185eb7bb60ec731d99a637a048e4d72cdf03b0",
-    "8890216911ebe64e578df1ce14ab5ac6bf742a4768757a13c5a6f48fa72c5004"
+    "8890216911ebe64e578df1ce14ab5ac6bf742a4768757a13c5a6f48fa72c5004",
+    "2caa5ace526197c075fbb9b08c6ab69f95b354a843ab4903ce4eebeccbb46f1d",
+    "a91c9a654809ad8b7a6b249cc9d760666bb8f88dbec1c985c063f7f45aff8422",
+    "90a5384ecc9dd0fa6a68d9ce3db69ac60cb78de7f5990397f425672158242ba1",
+    "12fc7502f20216d8830fdaac3b370549aed1de37ba7d6d42a447630b146931b2"
   ],
   "title_hashes": [
-    "c4ec92136b8163afeb80383711fe2d19b488d18f4982430364ef8ae5329fc943",
-    "527de550652851c9c8052c157e8ca3213146708f0ffcbd5f07d250ddc11b3e31",
-    "76fd35bbc71269f85b5445c9d0db983a450ad78b535861f74d4c7c10260bde6c",
-    "3a570a715b6f2dd301c0cf97e948e7fcb725594ce63f687328926e6b1617270a",
     "60cc3ff5a25adc721c9bcfa3c72ac557461522d6f79136dfca5b1423e7d7a75a",
     "0cdcfbb3c0b0d66392709b942c157a12d3547cf4e959940137fade0147aaf74f",
     "1f8545aa1b6e5dba62a4088e415f5e0dff007ee3143e7a86b25dfe6963a639c6",
@@ -8002,23 +7998,13 @@
     "8cafb93a3ae8f79ca02fb245fba0ec418abbf63cdc3463657295027b09f9b3d7",
     "abc2cd7ba8bcd8803d8f86f713988b2e4f4533bf60f56aef56271ae735a75165",
     "d85445dd1a23acfb8433578d92fe8a1a8578b9a496e7e9a6ca807e835bb8da33",
-    "daae75a30ac7543fe4a2f0cce06f474e3412a20ab5f16dd94c828ab5b8bb5798"
+    "daae75a30ac7543fe4a2f0cce06f474e3412a20ab5f16dd94c828ab5b8bb5798",
+    "53a30e9b9e8dc270ee8169ac65534d48adfbf913a809d2b747358f8ddd746069",
+    "6cc89d9f6ef47aed771417c972172fbb05b0c700eb444547045bc3356f3950ac",
+    "8ca68fbc5a6c3864935bd1420ec1bbe78ff7769601e2bb67029bf324f025036c",
+    "61c9feba4101d4aa78989adf16c9aa63e7f53cccfe61174b9305d456f7c19595"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "US Treasury Secretary Bessent and US Director of National Intelligence Clayton to discuss Iran economy Tuesday - Fox Business",
-      "title_ko": "베센트 미국 재무장관과 클레이튼 미국 국가정보국장, 화요일 이란 경제 논의 - Fox Business",
-      "url": "https://www.financialjuice.com/News/9883462/US-Treasury-Secretary-Bessent-and-US-Director-of-National-Intelligence-Clayton-to-discuss-Iran-economy-Tuesday---Fox-Business.aspx?xy=rss",
-      "ts": 1796667960
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump: If Democrats force shutdown, troops will be removed - Truth Social",
-      "title_ko": "트럼프 “민주당이 강제 폐쇄하면 군대 철수할 것” - 진실사회",
-      "url": "https://www.financialjuice.com/News/9883463/Trump-If-Democrats-force-shutdown-troops-will-be-removed---Truth-Social.aspx?xy=rss",
-      "ts": 1796667962
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国总统特朗普：如果民主党强迫关门，将从亚洲、欧洲、非洲撤兵。",
@@ -15004,6 +14990,20 @@
       "title_ko": "TunesKit iPhone Unlocker V4.2.2, iOS 17 지원 및 신규 잠금 해제 옵션 추가",
       "url": "https://www.streetinsider.com/Binary+News+Network/TunesKit+iPhone+Unlocker+V4.2.2+Adds+iOS+27+Support+and+New+Unlocking+Options/27447186.html",
       "ts": 1796724486
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Why Nvidia Stock Is Finding Overnight Trading a New Catalyst",
+      "title_ko": "엔비디아, 야간 거래 도입이 새로운 주가 촉매제로 부상",
+      "url": "https://www.barrons.com/articles/nvidia-stock-overnight-trading-catalyst-62c9b466",
+      "ts": 1796724514
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "俄副外长：北约军事基础设施部署应退至1997年水平",
+      "title_ko": "러시아 외무차관 \"나토 군사 인프라 배치, 1997년 수준으로 후퇴해야\"",
+      "url": "https://wallstreetcn.com/livenews/3212119",
+      "ts": 1796724649
     }
   ]
 }
