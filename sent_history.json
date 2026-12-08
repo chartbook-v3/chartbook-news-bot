@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796763671,
+  "updated_at": 1796763835,
   "id_hashes": [
-    "f9229acf8bc3469a423da2078ab3bf747d8bdb1bc17dd33b53a4f828bed13d6a",
-    "762357af09688bb1dfde292cd0eb839d9a1e0f879147c3960a349190597c93ee",
-    "a3d3d545a1eb8e4b222046497fa1d5ba72faf85bf87a28944fabb8ad6d6d034b",
-    "c9f38f8e6e22f0a86915714e953b23149307a302f8293f36b6c81853f48e6376",
-    "25ca6c12ce395b633f480a6e675335e9d4a3ba397a0deefc1cc4b4f00d4f2e84",
-    "ffbf3d4395f062845f8f5e35b7ca95fac80edf21992ce2f4c029536ebf7e0f78",
-    "a903b1b6bf5a71cc5e6dcee9ac0a45e2d19607300e4a11a2feb8ca871e8cd158",
-    "8c1c0d3db2931b8ae9d103560f784a62775e1e33a58c85b6cd69c8ebc8b191f5",
-    "9ff8ac01e6648f6a6a382835911e06a9cef055eb20f79216306f3116336ba0a0",
-    "b179d30d1805d4c514d7c50fdc8f310462ce6d7f7dbf6b35ce43aea44577bac0",
-    "e64882559d293074af73fb102d8c2806ba39d9710bb8f155e472128367dc647f",
-    "0014c1dec492b4d009cae8a62ae9295a01ae4df5cdf6bea368c827fb39bb7d1d",
-    "7b55ee5daba67e83173828576eca33ba2d7984636877cacf8ab09d64e30042d7",
-    "6d6c50f0908ff285e73c95235d53871e7562a4ee9db666abad2d1006f680e623",
-    "345414b562d22d4b21cefc12c739b1f56c236120bc0577fc14d94c9405176947",
-    "a29308131fba5d4e56e7c49f0fc89626ce50509187d57812712638c8c695a7e5",
-    "74ad6584087360d4500f4e7fca394bc49327ead0948c78fbd751dd14b11fbf81",
-    "2a06850e3293f75c7054586dc6316b558ef66df967f19ee09cc3f2947256841f",
-    "c80475b0bbff38a4b50545bcb3fa25f55256cb582629adfcac02324f32031101",
-    "3154462afde9406a0bc0c64d1283aa628f9a03ade7ee997537e122adb712fe87",
     "6b37a83bcdd5f8e51954fff4bf3f6f2a24b723633aad46cc5e00c96aa4405ca3",
     "bac7edfbe0fe996c1e920595da248fe7dcc9a4200ffd9a5d3035f123df060f6b",
     "f4439a4d0ef2ed9cc844e8a4d15eae48e95aa7a355f750a8376a0d58ac21ab64",
@@ -4000,25 +3980,29 @@
     "fe6ad3f28a5fa9107b62620e3bcf50ebcfe896f1cae745501bf1679234cfadcf",
     "3b65f47ed1eac2e32468fc54581aa03532dc7364e9a9d9624217167a2f879e04",
     "87d3dcf9bbd32312427866d21ba67ec2c7b8ec0448555bb54293a98deb268c8c",
-    "3a73c9202facad8d5d9a009fca933e23cb4ba85efbc5f39e58d817356552dcd3"
+    "3a73c9202facad8d5d9a009fca933e23cb4ba85efbc5f39e58d817356552dcd3",
+    "39a63a4f471d29ca11819c875c9f030244d4c8b152cd05517ecbc69f17a34773",
+    "62bf1fb9e0fce55797d9057874aaf5941ce42eab4956004a165eb2fec816c038",
+    "148785cc5ac4c74f98a6f70aa25a8d80386d14ab95d2656874edc44570d447bc",
+    "cb75b9ee119a92cd523a5874bc3fe6f63ab86c1730108823ff9d893b30f645f5",
+    "20d5fc910a4bf5945f57c23287a0351d7c6ce3a4c546e6442995e8e4240889a2",
+    "0d7d38cd807433b1ddbd61a3497f0722d0c46c34bea7aaf2edb114e69ac52b8b",
+    "3d5338b514c089ea9543719bee05eb3f5d775c581b7d4643fd6c3725679ae3b9",
+    "d4f0c296fb26793d78011222efc90003177f304738a8474bbcc27f0e6fbc9eff",
+    "d21769a315bc88ef6cedf1de1c0859ec16f2dbf728e1da2e3ec84a26b0934645",
+    "a53d86e6a7992b6fa32840ffd039dc9a70ef718e3255923fb753fe9d57ab5bfb",
+    "c0fa2b672c570412630a37d56024abf0a6753450b7a01f50649c420915014685",
+    "c09bd1bdc0729f0f0944208abc3665f0121c6709188a64baa7bb526383583151",
+    "d244b5c11fdcf17cf3750b76ef72bcb77a7fe72de3ca236d6469cddce9ebfaef",
+    "6c60b73175ea594af188558d5d98e257d960dd600cbd18bde8ea9db42a6aa417",
+    "6cbd599251c4928225d19aacfa3105c80656c6c4684b7e84c6ac18063f6d86ab",
+    "40ea7aaebd6475d3a021c0fe2032a784d8f750242f868f91888a671d40028501",
+    "a3f00860b07fbdf7854c0deac0f815d6d5f4d576b1cc2498f1c6bbe993814a0c",
+    "2229abbe1f7ec519b6d427dc02b96b4b0299d07a370cd155868472d9e1ddb973",
+    "c72d5683af8e0545318261bb3db7126ec78c12ef77c63c6885178f96c38f6b51",
+    "20f0744e8f312e55c30e66762261d7c61bc64057e506dfbefe9da051a8d2fef9"
   ],
   "title_hashes": [
-    "55f19ad6b16201a8c1c61bfca3dddd03fcfa9fdb64dbcc853cabad8906592917",
-    "141d38a803be2c287300d656241d47cb084e51f030c05609a566d90c3487b318",
-    "7a50e56be5ef801a7c8c52d3a690d94d289a99062d44a8fe0dc84c1b46ed6998",
-    "7fc4e6ad68f22e63ab4bb89034e6fa06518579124065136860abcb5cd3c8d30a",
-    "963a4971aaf7815a78995d8338486e88729c2d8ffffe07b86f5a715f08d114cc",
-    "69a16cd74574c1b13d6a53b81ad7faf7ef751f8b762ba17c32b8bec01afa37e1",
-    "d94abbe6a7cb96c97052f9b7a1d7b8e4a6d8368f5bccd8f4975b29e27f11d512",
-    "a5402264d213893132ced67d0c0c561fed6515f453283b7139b04703c4220692",
-    "3e6d70bfca60b244c495b06cda5a01533fc22ea958dd1edb7467016c0f920c39",
-    "35d2b370c85591965997e4ef213d4d6a7e15f7d49f6d0861a600b7040f29308c",
-    "168e1bfb6366b6522f2374d3e2627549c243184b4bc40f193a998f63538bc175",
-    "92eba0356044d596b21e2de570f7431378bc193f1a868d773f78bf5d515ff65c",
-    "e1778703b22a02c2abde81cbb0ae849638cd389b1f2fa9ebb77196abfc2e1ea9",
-    "f9f51b59017e1193ebe9194f4ae12872f3ec407cb731b8d7de51452f0ba97e9a",
-    "3cfe1b39a6c20b32f61f7bbe0ef19facdb983b8d62a257a37b84ff68654c38ee",
-    "b69361ca7915f315552ccb19307f3f283ddb937e5597a7b72730bd2e70107dda",
     "a543e57ebf31dd65b566d85f8a800cf23a57b6f1c0a2a5297e10e6b5955eb1cd",
     "6aac945de7c11dc58e208cbf17ea860bf3c7bf289c217454d55e7b38a3bb7602",
     "335f771ec46b377e4c0f314eb2b33f5753fe13030bb4aea01818d4b504f296df",
@@ -8002,65 +7986,25 @@
     "c93db7fa946a38024330782aefee9cb4658f7e0decdf1e8f3d1d103ea0dfa988",
     "85b4586c49ade7537f98296c2b595e3d20f33fba3315b6041e84441307295285",
     "f0c8dd8c942266e09572dbd1614b1dea7caff3086e4eccae7d013bc1034c96f3",
-    "5cc565671ab5310bcf23e75bd934f5621122269d137648c4bd3620ecfa7c57f8"
+    "5cc565671ab5310bcf23e75bd934f5621122269d137648c4bd3620ecfa7c57f8",
+    "698301268b48ed8950ab29c85e08d7d080c5bc15c99afe1237d423a548cf7f4f",
+    "0cbc60a5852c2940f25a6098160055201c4085ca4e778604e2b89ef3967dab7d",
+    "9432db3baf11a0cd6f195afeba62500534bf4e66153f22fd4111a57457ae5d01",
+    "8bd6f38a48f5b07c5ff72beffc7f2a59ed2145146c5db2e8cf6c2482ad5e4816",
+    "4881f9b18bf31fb4130eaef799a06e5ee445cf3589aa0ef649214d2d632fcf21",
+    "2a64034a10dbba624272f56faf13a0c90c3f3c8ea5f5b70cd335992221386115",
+    "fc3e6e08be9648ef25500defb69edbe76539b61e51f8be3e8513edfe697aafa3",
+    "bac385e1222f564838f734fafbb973e27a414be035013a020f50cdb45d1b9478",
+    "63d12ad99e21a5ab69aca0ece7c664441eeab37cbec0fe82236892d3632b8726",
+    "52560ec5012376cb923c71a5987f540934ec157e3320e901a26f7d2eca7a4d82",
+    "5b26fc4c7269e339257c28aaab64b6411a6db21c486d837a55d0470175840ea2",
+    "2ee28a83e3f5a25d19ce4a979c5dddf76c811eaec986d4240880c1d1c8711d56",
+    "b7428c2fdd25a0e35ef419e653104293c707b674a15ea60cb2d970e8fe224f6b",
+    "dee84ae9ba3e5344af2eb415f1b2531063d00e24c94786f8f37f0ad90cdb07df",
+    "0dda3ba33de13c903d00bc11a438699efb1b3fd8cdfee3dd4cf8042c3824bef8",
+    "949980a7c457294de6fd2d149afb8c23c161aaf1f6de4c7ea8568df2ac4ae14f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "edaily.co.kr",
-      "title_en": "[속보]코스피 2% 오른 5328.41 마감…'5300선 회복'",
-      "title_ko": "[속보]코스피 2% 오른 5328.41 마감…'5300선 회복'",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=03375126645676552&mediaCodeNo=257",
-      "ts": 1796712125
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "엔비디아, 창사 33년 만에 첫 준법감시책임자 뽑는다",
-      "title_ko": "엔비디아, 창사 33년 만에 첫 준법감시책임자 뽑는다",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/08/3BRUXZH5BNCDFNU6YEDAK3AGQA/",
-      "ts": 1796712148
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "코스피, 반등 성공해 2% 오른 5,328…코스닥도 3%대↑",
-      "title_ko": "코스피, 반등 성공해 2% 오른 5,328…코스닥도 3%대↑",
-      "url": "https://www.yna.co.kr/view/AKR20261208136500008",
-      "ts": 1796712214
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美高官：特朗普没有近日下令打击伊朗意图",
-      "title_ko": "美 고위관리 \"트럼프, 가까운 시일 내 이란 공격 지시할 생각 없어\"",
-      "url": "https://wallstreetcn.com/livenews/3211972",
-      "ts": 1796712216
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "관세청 내년 예산 7319억 '역대 최대'…마약 차단·AI에 집중 투입",
-      "title_ko": "관세청 내년 예산 7319억 '역대 최대'…마약 차단·AI에 집중 투입",
-      "url": "https://www.news1.kr/local/daejeon-chungnam/6379935",
-      "ts": 1796712278
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "코스피, 2.00% 상승한 5328.41 마감…코스닥 3.15%↑(2보)",
-      "title_ko": "코스피, 2.00% 상승한 5328.41 마감…코스닥 3.15%↑(2보)",
-      "url": "https://www.news1.kr/finance/market-exr/6379948",
-      "ts": 1796712280
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
-      "title_ko": "Anthropic Pact, 연구소 회사인 Tecan을 AI 약물 투자의 최고 주식으로 만들었습니다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
-      "ts": 1796712367
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Oil Holds Decline Even as Tankers Attacked Near Hormuz",
-      "title_ko": "유조선이 호르무즈 근처에서 공격을 받았음에도 불구하고 유가 하락세",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/oil-holds-decline-even-as-tankers-attacked-near-hormuz-video",
-      "ts": 1796712370
-    },
     {
       "source": "한국경제",
       "title_en": "삼성전자는 주주환원, 하이닉스는 가격 매력",
@@ -15004,6 +14948,62 @@
       "title_ko": "나스닥 골든 드래곤 중국 지수는 처음에는 거의 보합세로 마감했습니다. 중국 인기 컨셉주 중에는 레노버 ADR 4.3% 상승, 핀둬둬 2.9% 상승, 텐센트 2.1% 상승, 알리바바 0.5% 상승, 넷이즈 0.3% 상승, ASE 반도체 0.4% 하락, 바이두 1.7% 하락, BYD 2.9% 상승, 아이디얼 6% 하락했다. ETF..",
       "url": "https://wallstreetcn.com/livenews/3212382",
       "ts": 1796763670
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Regal Rexnord’s Plan for Unit Sales Endorsed by Activist Jana",
+      "title_ko": "활동가 Jana가 승인한 Regal Rexnord의 단위 판매 계획",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/regal-rexnord-s-plan-for-unit-sales-endorsed-by-activist-jana",
+      "ts": 1796763702
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "[1209주요일정] 엔비디아 분기보고서 제출 마감일 등",
+      "title_ko": "[1209주요일정] 엔비디아 분기보고서 제출 마감일 등",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219331",
+      "ts": 1796763706
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "트레이더스, 의정부에 25호점…매출 4조 넘어 5조원 겨냥",
+      "title_ko": "트레이더스, 의정부에 25호점…매출 4조 넘어 5조원 겨냥",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vSUpKbXBNY0J1NHZXc3Y1bnlGSXY5MEl3S1lXd2Y4bEV0T3hyWEVVcDhHZTFac1I1aGFaV2pyVE9UNlFXNEhoQXZ4aW05RlYzX3d6YUl3?oc=5",
+      "ts": 1796763711
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Morgan Stanley cuts Q1 Dated Brent forecast by $5 to $95/barrel $MS",
+      "title_ko": "Morgan Stanley는 1분기 브렌트유 예측을 배럴당 $5에서 $95로 하향 조정",
+      "url": "https://www.financialjuice.com/News/9885515/Morgan-Stanley-cuts-Q1-Dated-Brent-forecast-by-5-to-95barrel-MS.aspx?xy=rss",
+      "ts": 1796763714
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "美 국채금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세",
+      "title_ko": "美 국채금리 소폭 상승…연준 올해 마지막 금리 결정 앞두고 관망세",
+      "url": "https://www.news1.kr/world/usa-canada/6380427",
+      "ts": 1796763765
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SUPER MICRO COMPUTER - SUPERMICRO BLOCKED MEGASPEED IN FEBRUARY 2025; MEGASPEED NEVER A CUSTOMER",
+      "title_ko": "슈퍼 마이크로 컴퓨터 - 2025년 2월 슈퍼 마이크로 차단된 메가스피드; 메가스피드는 결코 고객이 아닙니다",
+      "url": "https://t.me/marketfeed/1093021",
+      "ts": 1796763768
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal — 8 units evade authorities, 56 intercepted due to documentation issues",
+      "title_ko": "64대의 Nvidia B300 서버가 중국으로 밀수된 혐의로 일본을 통해 라우팅됨, 대만 기소에 따르면 8대는 당국을 회피하고 56대는 문서 문제로 인해 차단됨",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/64-nvidia-b300-servers-routed-through-japan-for-smuggling-into-china-taiwan-indictments-reveal-8-units-evade-authorities-56-intercepted-due-to-documentation-issues",
+      "ts": 1796763831
+    },
+    {
+      "source": "바이오스펙테이터",
+      "title_en": "BioSpectator 어워즈 2026, 올해의 기업(대상) '한미약품'",
+      "title_ko": "BioSpectator 어워즈 2026, 올해의 기업(대상) '한미약품'",
+      "url": "https://www.biospectator.com/news/view/30573",
+      "ts": 1796763834
     }
   ]
 }
