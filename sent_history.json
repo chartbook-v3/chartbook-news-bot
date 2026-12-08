@@ -1,31 +1,6 @@
 {
-  "updated_at": 1796704537,
+  "updated_at": 1796704696,
   "id_hashes": [
-    "ba8b14571181be91e4b6278d67dedf2c586fa8f61c6324b2513463e10f888f3f",
-    "211d4eb404b3cd088800ce6e708df6288914f7de4bc79b63aa3ab76639a022d3",
-    "5c51cdfd65e2f295e4a113b676790e3276f1ed0e41127669e85a4db54b11e353",
-    "07b5b91d2378114db95853bb3882f682355ebd94d844fa93651799b42ac9388f",
-    "3edba7faee75c040a82687698617e8e3744106f667e069ae36def77dcb5ed2a3",
-    "d42a7a61bfa78514b886e4ec0697351e1ee716272f37ad8ac0770ed57d6119b1",
-    "fdf3f68ddcc3d7d76f1e07fe9ca04ed67281ea5e3c40945ceebf7d89c428d159",
-    "8a004ba62b037ea829a336a5ffbc2a514b5421e3dce63bfcd1a57fd46ae32874",
-    "6dcde3b00505cad24dc1217a8face52771e8b58981675ce925b034375e1704f3",
-    "5ef9fb1796876e2c06a9e5510d36e5bd8060107f4036d51abd191daba1a2bb1a",
-    "9863a34872ca47224d20d8b527bb6e105091d8d49284592275adaf997f4ad73a",
-    "87d43f76490ea37b6ec66d13ccc09a76a5c80b66f9a578198f1d13c370db4893",
-    "9e8c3b7a9bfee9687e37e94f2cb6356f7dadc1f4e02bb4d5e67fca4d77ab68a2",
-    "ae32977df9e07dec3711d4a645579f133662eb523710c9cb011500c7a23e7762",
-    "787a2d10ec50d1b54b9761801a91ab967f1b909c3e8e5f22455fb232dffb5aa7",
-    "35a792c26df5c22409c33cedac4d6bc3d00a503dc94d79fba74603d405d1a892",
-    "a3d1713a471833294b3bba7da9025729f70797f44d2d249f2ade888ebd56ee4d",
-    "1bb886dce6510bdc91c9e83cf7ab60677dddb68c7fbead08f031ab3d6afcb894",
-    "d37d44f5a7432c95ccb099bd48c109bcf2ccd68da8f0a60178f8011251c65687",
-    "c5678ee9b6ce738891455b0cb4c091c0a1052d5ec16e6d4e81c49470ff6bd315",
-    "4f91280e21417f3238b2d9eba5f99e0d576f0ee92d9db1f6590e17c40d8fd78c",
-    "43b8eef47e0f0a138c8764f0e6064eab69938bafce0da62a6c1ef541420d99c8",
-    "36fcc0ee10f84422f8476a5215bc6b8488f00eec8bd149e506d4d7cab5d9d550",
-    "0c6ad774e8bbc8855e5be70275bb4176322df7561500c34d05e5e4c8d70648fc",
-    "230cc185fa2814822132ffc1bae8cd368261d2ff955037bc50790efeb24dc913",
     "f044fabf24df47ed4cd46644c8b321ee4220fb24c6dd0d0f6df0f934015dcc6a",
     "bb519e41309fc6950ac0c3d473b428f25ddd8caaa8839f00834aff1a123fef19",
     "df1d9b5904dca7b0d472787e73c838c35fb60394b6925026896881e60cc177e7",
@@ -4000,30 +3975,34 @@
     "b3a1191411d9b291c775db1a73f1e8d06034e629218a3efbd047d6ba656298f5",
     "dc6c7acd58a57c990bbf0184291aca84755d51c49aa804051062ba69477a5683",
     "b97480347f2fcd14d3ca7721b821b10e55aae2906a6546a479cf6929a93a2088",
-    "a74869ee101fc06ec6d816ef1f2546c763a11a47dc691c840e8f48304dc0e138"
+    "a74869ee101fc06ec6d816ef1f2546c763a11a47dc691c840e8f48304dc0e138",
+    "37897ec8a77ded10c17fa7d3290443536ffeb1e56a65863d77a321c8ae294b96",
+    "566c0ebbbd47e7685d240e81d36adb96a7c2b216fb4acf39018623b6b30c3555",
+    "09beb499d70852afc63a8a163cfada4a6a249d3db390949865e0089d6f39fa6d",
+    "0c436568d5e5093df148535b11beb167207087e401e5f91379bcb64bed6139db",
+    "09733ee0cb3ce8332a3a359b1f4c6d6bb2a51a03a34d878dc6408584b7f30e55",
+    "eceefcdebf9aabe949719a65b7fe4940e120630a5058f9f4c9ceb83e888069c9",
+    "5129d042161988dcecfe92d0638b7dbda0ad8df9a8618cdfce06f3af2d08963b",
+    "a90c68f2989728c297a01d557e96fe017ff20cc28819d0575fdf9fa5ad334be1",
+    "213333d8af740714cc1a6703945af31c04a4ad3e9d712b9b6072688ca008e659",
+    "d8ccc2989019f1b07ba4067f70253c026ab86d1227852477329e53e9ca33d788",
+    "e9addf60e43002ba29cd3edfbaafaca8fcbe997a5c2475ac06b56078eab0f103",
+    "0adac44dcd980c3399f57be1e1565829ab592e275e0fb1bfd61a74adc9dfeced",
+    "905b9d6487f1b03aed6fbcc76cd2766f2b34e0a40cf2b4ec0c7f4bd7fae6530a",
+    "5eed081d01ad43a9b2db855136c0b66067d3c7be45176318f6b6b60e44eb1d9a",
+    "68176cac6187ce82eb796283f1cf9332b88b6ecca3a2592360059ccb5493ce04",
+    "26b43d24d86f884766a0f6e67fd5683c8e1dd6a28e56e55f16a742f2d6a0ce13",
+    "a24d42c92681d589b41759b13fa0b9b9cd8f6393eaa7efe8270a350e3226dab4",
+    "c660bd580c857ada838bcfa4d7312db9fcc83d0d85b99e12a51c29b480e079a3",
+    "1e1c36df95a1efe30838fb0c37116dfe842e37eb5e31809acdb4e9ea7e620d88",
+    "2bf86e9644da5d9485baa8964027e0e2a04b4877656d283c1ecc92056b679aac",
+    "766a0fdb3e4a9677de9ffce83947f7b41ac657a4f166f72fe2406174c61bc28b",
+    "ae3878aa1b6486ef18c4b65203691180d2be76da31d171177b817de1dcdfcfba",
+    "fa6eaac23995e89cd5aa98144c94c476328adb5d16c6eb4acde7148502482f54",
+    "c9fef0e8366512f84a05d88e5ef1e2a80e55f8eaa478d2b1578613e45f7467d3",
+    "78a694da653196b66b08a739d4427538237033b44f44c5540341b62c5eaf7fe4"
   ],
   "title_hashes": [
-    "acc478e474ac27a68991d92a4ca3960f0f75ca38acc8627abdfe9ff29859ef79",
-    "793ba751451c0c2e00f2fae35efbf58789a3b33404f53f0b96e5597b8b8acfe7",
-    "a8f9b5c6e6ae12a5063c4573889efcb2f988f749ee0b1b861bdf6abfabdcba61",
-    "c0b3b66bfa843fba1e2104b11bcf99b6721e7f16f0f454807364d4b0d4c0fca4",
-    "4e6e455591be60ede490b05d21e52b815bd05e123e6c7c8e636769d90f7efc10",
-    "0c340b3ebb1eaee93950615c204b24912ba9b49375ad9c6cc6f20c5c4e8bde5e",
-    "6bf8ab383fc7d040e3743418b701c43d1e560c61678cb7c3a65d8328fc473694",
-    "e5a878724f6af11b7940458e54c244c4c52f54bfa96d44c34c3dace397943354",
-    "e83433e0442557ad34330133cbf88a7f625ea262d0a5e8fe9831332410788ece",
-    "706d8045f61b039816829af7097f1daac4e0239d7bab269ea2dfb2367ba88fda",
-    "4ba7f0a8083b6bcb1a907c5b40efc2ba82dceb68af511934c013c8b0011da65c",
-    "31a54010b1cb2a95e8e67bd49b8b4ac17595ba7af9b93770dbb41eaa644fee77",
-    "fc783bd1893aa8a5cd04abe59d5c3fa56711957e7d7a113f047474060fa99d13",
-    "dc5f17aad341b9122f2a7da108a48a8ba6b016d08dbafe68b0f5e4de2d5c6b92",
-    "3eed8fa9e2a51ee211b848a75bf05756852d872e1cfd41fea8b46da87b7b45f7",
-    "ed278c9867d74a89edc84a056078bd490e7f80cf7e2350054139a709852e25fa",
-    "477cd9c64080dab8020dc18988609c544b96dff3c99061e945805a9aebad06ca",
-    "849370c99ec73e6de1f10c7382acecb01d84aeed046a482022d542ab24e73190",
-    "fed030d723ef726ec9ee9739982e8e978224e45e505cd8be77ebcf853f53ccd5",
-    "635f0f7f6fac93c298ab9ba928fc515ac018e7965f9ae24a55412a8b0d40f661",
-    "ed5fa62258df40bc3682793838aa52d3bf45436f6b783c0f0aee89e1f2815ad3",
     "5373721bc845bead0eea24551169437f68003f18fd19c0236b5ee12a3f9dd9d7",
     "c0fb73df4164a2a8862c40d50c14b3dbf79b223760ef1bf11f73790508773827",
     "c3789e479c5b11a04abbe36a5b0749311740a2431cb640e1aeef0a67fc4dbde0",
@@ -8002,65 +7981,30 @@
     "9ae7418d871fa3cf819bde59a5811ba77796b0203261f3a327f3a05ab92836f6",
     "2ce961e805be7e2d44a5d4c45f5047fa4a397d83970f96beaa7c4b056b7b0d00",
     "59915a893004a6d2a9685bd6499e0bbcc47d1b904a7f1e09675af80559f3f485",
-    "b4b4150632d62313deb6cfa408ec4ebe33886af5d88167c1ef3955e10533c73c"
+    "b4b4150632d62313deb6cfa408ec4ebe33886af5d88167c1ef3955e10533c73c",
+    "2aeedf9734f1473c5bf4a9d44ffafae55b5ad80cf0f76643cbd509e82a034620",
+    "06a97590d2fa98a5bb89343f363b95e38fa8c026dd57df22efd09cadafa4bf03",
+    "fef7f3d647416d0b98422b99cfdeff621f49c36809e3652d2e839a7b99047c24",
+    "5cc9eab30654dfdc05e4d1d2138301a42f7e8b69f7d0f59d48d0ad885f5eb20e",
+    "f41b997dd20c182f1a00f1a86d32a92aded80368472a9a3a079039223647f7e7",
+    "202ea38ec71d8d89c296c315450020ed1c429cefdc1819ef6fd86cf53961a880",
+    "366a2bb6c8afbced3a046479c1481d91b84bf0521cadf89ac2e021517ac67d2d",
+    "3663e61108400891419b7ce8e0123ffdfa7dcfc835d70cef02dc5724e6763ec9",
+    "6a78ebcacf9b37010fda3433518e4b8f03dbd8d6d10064ec0a6fddf6f0fabf91",
+    "efbb0c60a3f96c7feefbd67f044a40662320171b8778db1b8e304fcfbdf16289",
+    "1b56077b8e95e17f4aacd6984595cebc84d7314b7df8753708aa7e6f9c6a3188",
+    "4a2864e0fbb9578120b23e2acfff50b8967acad28d20a407b8c94cda24e79053",
+    "cf31e934913602b63ecbd6688df30f5e3e8fb42f5af465cfe8250d454c315565",
+    "f537776064dbc3cfd3df338f8a371da8b6fed00371086ef0d2da2d07c0773d68",
+    "91ae452ca4b05ba49a047fe33b59e7e88c1c1f0b304741ecc16c5038e2f00f61",
+    "da1cb6b18cb747f5d1c8e7185c72b92768d6c99eb75f4238ce9cbc1a8776f6bf",
+    "852d3e8746c25bfc10ae87edaf03101c57a08807a53467c7a3e0e20eb35d5b48",
+    "4f227e549a7598f6143b4733a72e6d48c7b296567181283630e8a4bd4c001e4c",
+    "b0d5de98dc1a9766cd0a89f829633bf3abf86f1846fa00a5e34c90d6b9f518f7",
+    "e83e3e996ddbd768f130888453d4db2af615001394be5abc248289befe792ec4",
+    "5e7e18d8ae9f51a5c7e09250a85d2cec4b04c5ad93922e92f638bece8f05706e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Wall Street Enters a New Sleepless Era",
-      "title_ko": "월스트리트는 잠 못 드는 새로운 시대를 맞이한다",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
-      "ts": 1796642901
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "$NVDA : CITIGROUP CUTS TARGET PRICE TO $190 FROM $240",
-      "title_ko": "Nvidia: CITIGROUP, 목표 가격을 240달러에서 190달러로 인하",
-      "url": "https://t.me/marketfeed/1091797",
-      "ts": 1796643053
-    },
-    {
-      "source": "한국경제",
-      "title_en": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨",
-      "title_ko": "소송에 제재에 몇년씩 허송세월…\"이겨도 진 게임\" 기업들 한숨",
-      "url": "https://www.hankyung.com/article/202612074206g",
-      "ts": 1796643075
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "中际旭创：完成注销565.31万股回购股份，总股本降至11.72亿股",
-      "title_ko": "Zhongji InnoLight: 환매주 56531만주 소각 완료, 총 자본금 11억7200만 주로 감소",
-      "url": "https://wallstreetcn.com/livenews/3211526",
-      "ts": 1796643146
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Morgan Stanley raises target price of Apple to $373.00 from $350.00",
-      "title_ko": "모건스탠리는 애플 목표주가를 350.00달러에서 373.00달러로 상향 조정했다",
-      "url": "https://www.financialjuice.com/News/9882838/Morgan-Stanley-raises-target-price-of-Apple-to-37300-from-35000.aspx?xy=rss",
-      "ts": 1796643154
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Anthropic’s Amodei Sees Global Slowdown in AI Development Coming",
-      "title_ko": "Anthropic의 Amodei는 AI 개발의 글로벌 둔화를 예상합니다",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/anthropic-s-amodei-sees-global-slowdown-in-ai-development-coming",
-      "ts": 1796643288
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Koç Holding to acquire 75% of Güntner Group in €1.685B data center cooling deal",
-      "title_ko": "코치홀딩, 16.85억 유로 규모 데이터센터 냉각 기업 귄트너그룹 지분 75% 인수",
-      "url": "https://seekingalpha.com/news/4679882-koc-holding-to-acquire-75-of-guntner-group-in-1685b-data-center-cooling-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796643290
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
-      "title_ko": "타타선즈, IPO 추진 위해 그룹사 보유 지분 매각 검토 중인 것으로 알려져",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tata-sons-said-to-seek-stake-sale-by-group-firms-in-ipo-plan",
-      "ts": 1796643503
-    },
     {
       "source": "Benzinga",
       "title_en": "Top Analyst Warns Nvidia Delayed 10-Q and 'Jensen Situation' Could Spook Wall Street: 'Worries Around the",
@@ -15004,6 +14948,62 @@
       "title_ko": "Bullock RBA 총재: 2 월까지 인플레이션 완화 경로를 모니터링 할 것입니다",
       "url": "https://www.financialjuice.com/News/9884234/RBA-Governor-Bullock-by-February-will-monitor-if-inflation-is-on-track-to-ease.aspx?xy=rss",
       "ts": 1796704536
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "웰크론한텍, 이천 물류센터 750억 매각 계약…150억 유동성 확보 전망",
+      "title_ko": "웰크론한텍, 이천 물류센터 750억 매각 계약…150억 유동성 확보 전망",
+      "url": "https://www.fnnews.com/news/202612081331384685",
+      "ts": 1796704565
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "RBA Governor Bullock: recession not our baseline scenario",
+      "title_ko": "RBA Bullock 주지사: 경기 침체는 우리의 기본 시나리오가 아닙니다",
+      "url": "https://www.financialjuice.com/News/9884235/RBA-Governor-Bullock-recession-not-our-baseline-scenario.aspx?xy=rss",
+      "ts": 1796704633
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBA GOVERNOR BULLOCK: FISCAL INTERVENTIONS ARE NOT WITHOUT THEIR OWN COSTS",
+      "title_ko": "RBA 블록 주지사: 재정 개입에는 자체 비용이 들지 않습니다",
+      "url": "https://t.me/marketfeed/1092456",
+      "ts": 1796704636
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBA GOVERNOR BULLOCK: WILL NOT BASE DECISIONS ON ISOLATED ECONOMIC READINGS",
+      "title_ko": "RBA 블록 총재: 고립된 경제 수치에 기초하여 결정을 내리지 않을 것",
+      "url": "https://t.me/marketfeed/1092457",
+      "ts": 1796704639
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBA GOVERNOR BULLOCK: TO REVIEW BY FEBRUARY WHETHER PRICE PRESSURES ARE MODERATING AS ANTICIPATED",
+      "title_ko": "RBA 블록 총재: 가격 압력이 예상대로 완화되는지 여부를 2월까지 검토",
+      "url": "https://t.me/marketfeed/1092458",
+      "ts": 1796704641
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "阿富汗消息人士称巴基斯坦空袭造成人员伤亡",
+      "title_ko": "아프가니스탄 소식통은 파키스탄의 공습으로 사상자가 발생했다고 밝혀",
+      "url": "https://wallstreetcn.com/livenews/3211916",
+      "ts": 1796704644
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBA GOVERNOR BULLOCK: A CONTRACTION IN THE ECONOMY IS NOT THE CENTRAL FORECAST",
+      "title_ko": "RBA 블록 총재: 경제 계약은 주요 예측이 아닙니다",
+      "url": "https://t.me/marketfeed/1092461",
+      "ts": 1796704651
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBA GOVERNOR BULLOCK: EXPECTS SOME INCREASE IN UNEMPLOYMENT AS THE ECONOMY SLOWS",
+      "title_ko": "블록 RBA 주지사: 경제가 둔화되면서 실업률이 어느 정도 증가할 것으로 예상",
+      "url": "https://t.me/marketfeed/1092462",
+      "ts": 1796704695
     }
   ]
 }
