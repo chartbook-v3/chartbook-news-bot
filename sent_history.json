@@ -1,8 +1,6 @@
 {
-  "updated_at": 1796847338,
+  "updated_at": 1796847492,
   "id_hashes": [
-    "c516ce3d83b1ee4b48236d694b065f72fad8ec3458b949aa61ce78a1a33a35f2",
-    "3310782271285dfc37c0d971dcaf90cad7d077dd6438810b2c727f77c92355ef",
     "3b111f749ff6ddc0c3604a9c0e9d4c4e3a8aabc0f55e7d16afc088d60ded903a",
     "e90f6ba1eb47f4ba96279d275c7d630f1026ed3716d9b6bbaecdc2e38dd78606",
     "92dbc2f34ca4dbbfc05f4d1c78b5e6c398cb42fa63c4cbff9c06d1d5da540acf",
@@ -4000,12 +3998,11 @@
     "3e69971cbceb0bfc0713e3e79c21280b8fdbbd71ecdc9e95111352ec85355540",
     "c75fb127064fa0d905c346ff79bc9f77eff51f2bbd0df857150cfae8dacff83a",
     "cfcf26dd57edf6578266f1ccce979b4df847840c56d45f5dda2c570e3c5dce0f",
-    "5960285ed6f850b68d785624dfa9520f8f9320ca5c136accf495074b680fb3ac"
+    "5960285ed6f850b68d785624dfa9520f8f9320ca5c136accf495074b680fb3ac",
+    "647abeff84c1ab320a888303c0d57002e0c1abd718a78e0e904e9f3f7fd27a2e",
+    "371628fa8f5d97d32c8509957732a78281547b1f602ea47008748318f435dc45"
   ],
   "title_hashes": [
-    "1d1d2ce60ae9c53cdd52f0692a39033053d6e67a22fe826f14ebec9f9072b7de",
-    "217af49b35b8b8562e59dfb244623be6c39823386113c48ad47cfb365ff5a4d0",
-    "7f2bb06555a9e09ca6328c223eeb23eb5b27a26a98baa0765aab648a16cfbcc3",
     "40f8c199d69867d05abe7547b80c92c81fb076c0f1a4437aff3f7bc4a52c3e23",
     "c5a7e98e999b80d700d5b802d3ed611e5abb1cfeaa174fd4f2e44cdc267ff6bd",
     "da1ab99b721bd279fc5a791e6bcf1eb81f74f975dc3c5032d0a2ec7c1b856dfa",
@@ -8002,16 +7999,12 @@
     "68f5bb8b1c8a8ebd18266696b499507672fa30478ce870372e446824fd177949",
     "0b2647786d0684957f5aa58f016ec96056126e369a9dc5ff7784b505fc4a8382",
     "884bc4e2f69e029bda90052d6de644aa2b30eccde0c455ef33d55c0bd130ac38",
-    "1331e04995ebed22d4e89fe337453487e326657b283f92b5b4ffb6bf0b476ba4"
+    "1331e04995ebed22d4e89fe337453487e326657b283f92b5b4ffb6bf0b476ba4",
+    "9a66697e396c9c6dabdc00fc77be21d70328cc1cfb790933eccbbe48a92c03e6",
+    "8ca9575c58cc0de54c1b68bf5f66ca9d540c8a614bea64cca3006562889fc52b",
+    "bc3477c7245153038831ef06a9ac92ae5ce4d8f370d704033408c86004528c57"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "전남광주시의회 \"광주 반도체∼여수산단 물류망 확충해야\"",
-      "title_ko": "전남광주시의회 \"광주 반도체∼여수산단 물류망 확충해야\"",
-      "url": "https://www.yna.co.kr/view/AKR20261209128400054",
-      "ts": 1796797870
-    },
     {
       "source": "지디넷코리아",
       "title_en": "정우식 원자력연 원장 \"차세대 원자로 연구 실용에 방점\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "우크라이나, 미국, 유럽 협상가들은 추가 평화 회담과 안보 보장에 대해 논의합니다",
       "url": "https://www.streetinsider.com/Reuters/Ukraine%2C+US+and+European+negotiators+discuss+further+peace+talks%2C+security+guarantees/27456685.html",
       "ts": 1796847337
+    },
+    {
+      "source": "매일경제",
+      "title_en": "“HBM 이어 로봇용 D램 뜰까?” … 대중화 가로막을 변수 있다는데",
+      "title_ko": "“HBM 이어 로봇용 D램 뜰까?” … 대중화 가로막을 변수 있다는데",
+      "url": "https://www.mk.co.kr/news/it/12229983",
+      "ts": 1796847429
     }
   ]
 }
