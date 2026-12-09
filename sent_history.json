@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796834509,
+  "updated_at": 1796834667,
   "id_hashes": [
-    "82ebc93f098306b021dfe23fd166b00ff7b66be6b8c324da69e0bb03ab7e5068",
-    "21cd077f2c86df979d3a853169c3ff786a85029fe2d2eb665ddc419c18ee2366",
-    "3e0ddf9325e49740af511bc7954047e2ba437d07324c14b16a9986d3a7ea8d6a",
-    "92a379ffa9322dfbb66da22924345875f311b5bc1d8b5c8a303f694974a37284",
-    "3de5657494dc95f216d5c6acb4138f750f05f44f532dcc8856a689b7e0577232",
-    "062018446a17d8d6b789b062abe01a037a0c412d11dccb4efc132f8b593dd93c",
     "933b2448609d521012d95a20c3acff4238ea1de53d396f19eb6a346d51b2a78b",
     "5a6971b0a1b1f641f82cf82959c7ddb267f0b6ce7c5c4bda21f36a61be67fcc1",
     "1290e4ba50b780d7d126d9ef5232b8ec53e01c8445d1717f3ea551f34494f1a1",
@@ -4000,16 +3994,15 @@
     "bc4d0a2452d9a90949afbb450f7aeb7cf6c72b3ce3787f19cdd40ba601fdb93f",
     "265b4aab60d1337dbdfb15466e105e7c6f6207ac96afd57b27f8daf2ef04f819",
     "ff4545d4f01dc0e5571844d183229fb739787697d8d468b40e1e31bad2c8a583",
-    "d732378d9670f255e2d623be55269f2d45e375d5496ed5c52594659c1ade962c"
+    "d732378d9670f255e2d623be55269f2d45e375d5496ed5c52594659c1ade962c",
+    "4b8753f194849b2d746806a6803237df432d3273123be2ed12a0df38e0777b5f",
+    "e75f725cef43ddb95738a19dc108cc98a64d0dec062e73078e1d7634d1505d71",
+    "1aa0a7a697b18d976e6271731723a986b7ea7a9c9db02e93f6f1573dc9594415",
+    "f62ed241eb2ded615ff3564fcdf900596f9953d5cb207a870fddda49c06f16af",
+    "92c8e0344d63c065eb0e5123d8c2b00a5b8c6a3c0d856fe0304eae306ac08b76",
+    "89091dca8ef71e9e817d0966ca195609dbbde0d89b8ff30bd5ee6bb200367a05"
   ],
   "title_hashes": [
-    "cfd42cf558800b3a72f716d6c9ab5959297095f59dc583ccac6af3f4c1dd351e",
-    "7d75e8644cad00b05602d7cef183813bdf9f9987b32df07b0d57bb736bb14f68",
-    "cd493aa0a43475a4af854dabf2be32a326673b434616873a8c780aa214af8d67",
-    "a431c087d74ccd896a1b2972a643f004492ac6c6c0687ced29c6444148b6456c",
-    "a90a9b1d76991b6c9a6f4d6d8a14451885477a7f1add60bec1df7696d9402f65",
-    "289ecc39b92024d9533b44db33fb674c4c595bc52c71259adf283d5f3fcdf739",
-    "5b583ebb2a07d5bb2a9a58751602cd96bce336b87c83ce662c9b691549215205",
     "6be20383b1771379d41ada593ea8d7811319c63d7d5c56f6dd72b9d899e75f00",
     "8c80b66691859a31d692c82c65fdfdbe0bb35367d611c3fd91b1c767a4c53441",
     "e072fa2fa23a28191b91d71ff20e99bdc4994b3bb8d941811d8bf8daf27e0e75",
@@ -8002,30 +7995,16 @@
     "0500f886a646bc9e687c870ab94998613656bb83d6f98b2a62c5c7b5417ffd19",
     "d710edda4070d0a350006cd69fb8c11720e136f2ea11629d93edb50e17fb2739",
     "c966c6ac1a2d83ece2a500cb3690d47df0724c8cae55bf543fcb9742c58f0209",
-    "0a8c30cf6e3edbc34a736af39b95e4d35d514d52a2baa8ba4dccee8a4b55c272"
+    "0a8c30cf6e3edbc34a736af39b95e4d35d514d52a2baa8ba4dccee8a4b55c272",
+    "18b76f18cab716b91faea885f192f6f47a4bb5b11a37caf0df63c8cea3d4a64c",
+    "beead5ec7f2d0ad925c682a71047f30b507e14513945a52003b3e8a34e2f3e0e",
+    "7a256fbd71c8f5d54b8cffb52fb0c77e643dc76af252dc3529bb7fe37e7d6238",
+    "d52d1b98fe0b588b70256128845b1e81570823226d0959f360109c75e81a7871",
+    "98beace927b8e2e3fce870e032ea596494d56e16830f8d9cfadd182991b1c4d3",
+    "265b417178ff5b48e0cba99708cdbc817369908c02c2b0164e8d3157fba18e24",
+    "00f96ec7c051f72f0e9c30e274631ee1e44d1b4e1fe75be320237de3d8fa7f7c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "AirTAC's January-November revenue tops NT$40B as orders outpace shipments",
-      "title_ko": "AirTAC의 1월-11월 매출은 주문량이 배송량을 앞지르면서 NT$400억을 넘어섰습니다",
-      "url": "https://www.digitimes.com/news/a20261209PD207/revenue-2026-airtac-international-2027-demand.html",
-      "ts": 1796781958
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "MiniMax says SSDs beat HBM for AI inference, at a fraction of the cost",
-      "title_ko": "MiniMax는 SSD가 AI 추론에서 훨씬 적은 비용으로 HBM을 능가한다고 말합니다",
-      "url": "https://www.digitimes.com/news/a20261209PD212/hbm-cost-minimax-ai-inference-data.html",
-      "ts": 1796781963
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "South Korea's EV market grows as imports exceed 40%, raising manufacturing concerns",
-      "title_ko": "한국 전기차 시장, 수입 비중 40% 넘게 성장해 제조 우려 커져",
-      "url": "https://www.digitimes.com/news/a20261208PD231/market-manufacturing-production-price-competitiveness.html",
-      "ts": 1796781968
-    },
     {
       "source": "DigiTimes",
       "title_en": "Aurona sees strong 4Q26 despite seasonal slowdown on sustained PCB materials demand",
@@ -15004,6 +14983,27 @@
       "title_ko": "Cleveland Research가 Microsoft 365, Copilot 우려를 강조하면서 Microsoft 주가 하락",
       "url": "https://seekingalpha.com/news/4680863-microsoft-shares-fall-as-cleveland-research-highlights?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1796834508
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "惠誉：若人工智能融资从由超大规模企业现金流支持的融资转向基于数据中心或GPU残值假设的融资，风险将会上升。",
+      "title_ko": "피치: AI 파이낸싱이 하이퍼스케일 기업의 현금 흐름을 지원하는 파이낸싱에서 데이터센터나 GPU의 잔존 가치에 대한 가정을 기반으로 한 파이낸싱으로 전환되면 위험이 높아질 것입니다",
+      "url": "https://wallstreetcn.com/livenews/3212908",
+      "ts": 1796834599
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "필레이 \"남아공 국민들, 노벨상을 트럼프에 대한 승리로 여겨\"",
+      "title_ko": "필레이 \"남아공 국민들, 노벨상을 트럼프에 대한 승리로 여겨\"",
+      "url": "https://www.news1.kr/world/usa-canada/6381825",
+      "ts": 1796834662
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "iPhone Duo now available for pickup at nearly every US Apple Store",
+      "title_ko": "iPhone Duo는 이제 거의 모든 미국 Apple Store에서 픽업 가능합니다",
+      "url": "https://9to5mac.com/2026/12/09/iphone-duo-now-available-for-pickup-at-nearly-every-us-apple-store/",
+      "ts": 1796834666
     }
   ]
 }
