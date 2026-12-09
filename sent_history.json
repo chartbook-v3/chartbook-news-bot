@@ -1,17 +1,6 @@
 {
-  "updated_at": 1796834180,
+  "updated_at": 1796834342,
   "id_hashes": [
-    "c33d8451377e23f8c544d05ff8c0a2d4af5d7a8a59fa1a17ac223dec1055ce2f",
-    "05f56a3666bc61e0f4983865e23d89d9886bc6dc3f424acf906da8eb879ab64a",
-    "5f088150070394606a5f336e83c2540391a608c50dbd510d6683da908abf042b",
-    "478037f5d6a87e305ddcb3986f49099ffd41c298fc1af83fbe495ac1c0e0294b",
-    "a130bdb1ad7eeaf8e11f2632c936f44faa79b82906e75fee0c2555a16e615f0f",
-    "c826b542478ab8a61a8bfec83bd0c1d8308fcff1fa51af046c46f89006557cc4",
-    "6b31ff6005213616481a187a27a12d7c8b316c4f3a5e9595ae048f144e765f6d",
-    "47a06ec43978e272178f6643057fbbdc2dca2a03ee4d90b1a2e7f3988d84993a",
-    "75465b592cddac74dfdaa9715c4d2cec32626039050099ab7ae273c4ba6ee2cf",
-    "37675e57a8a11ef68656ca2bb0655ddf059dc5bed6589949cc33a3afb8a108fa",
-    "0809a498c01f3eda5ee45e1d32f3c688b46f13c0e579bbe4f310e4a04fd8ff0e",
     "9f1178b5863be7dadc24ece65f5c17b82416d9a99b3fb587a55f31649a96bfb2",
     "b9d56bbad3b6b36216fa5a54432f3076c7f4ad19dc6d6e9c4717bf56c65e53d2",
     "b331e939a973e6f442bc4f2d03d18070a55d3d3e38ddef310a4fb23d95133826",
@@ -4000,19 +3989,20 @@
     "efc90fbf7ac076496be005632193ae7394a38af3ecb98b56d7f3cd79f10e40d3",
     "d38c99aaddcd8dceef7c5b6b40bd71d3c0d2152b8c50a0fcb530ee064218ecd3",
     "924d2129dc0d79e9f90684fbf2ac94d7d4f102c6a3e0cafa4939ff2da2148e2c",
-    "c79b5e41062a1c0254bd015a768e1b812cab9861d3cb7fe2548aecffb16d4283"
+    "c79b5e41062a1c0254bd015a768e1b812cab9861d3cb7fe2548aecffb16d4283",
+    "bf63b7f95cb4eff5995316ee483953a41397060e00a3359f368aad4f110a9597",
+    "da154e4ffef658879971dcfed3ca53ebaef9e723a8b009e78fae82c878e4eca9",
+    "b5f187f503789762f9b585ba6b964a53b1556c6d9b15d5c278f92f45c7a13c6d",
+    "2896939e57dc1873d741f72823f35b040b5ad1842e73b5a8503924884e995951",
+    "033aac9210e13bd0ba013ab2ae13e8c107321c587e239ccf347d5e8c8d7a97df",
+    "92c71e41b5ac7255870aacc52ffbc30815b015efd5e528199e12ddc19f40e326",
+    "4df613f570b5ce5c7986f7487eee4d0597b85c985aa6df3b23204d9f2b17707b",
+    "2782b35cfd18d0e903c532895b779b224a127dff7953391a81255cb243516bb1",
+    "f55bec131ffecb5acaace8f4261f2ae667c90fd3e46ee84e627163d8e8ad923e",
+    "e029e4eccb59db10165ed1f55a4156597f1ed71b9244c38287e19a60b9c1525e",
+    "05aa82c393167faffd38603c00b6a6714044baa8503e4e99d39405947e52e69b"
   ],
   "title_hashes": [
-    "e656c7a730689ce380c8237d61ad96f078f6fb796220f188c6796a2cc38fa750",
-    "909746218d3d5c278b91d4ba87fc7676e6d8048600b7c196633c82da9b4a5ebd",
-    "cbb8fe59011143ced78bf2d52d19d186e8910043a855e4960dc0f05820f6be3f",
-    "83744396c4c1137cc3bc7852a03c74bb6c75b9b53295e3fddb339681d5dae367",
-    "1b44d564122905e24b9b0ac654f0ebe132fdcaf55b5475a236d525d6b2441556",
-    "2ebfc74f5e9fe05cf00c8cf5486549d245d8c1a37d2267a2db34546c88bc3d10",
-    "e326b36d335d8a827702c81a5bd61ed60987404761b3185ec3d238b453886bae",
-    "5dab8b3758c28a3c0bd1ec6c9922a1f1cc0dd3d554243c5897ed68b34bd56f26",
-    "63f2a72a268157513b9122f90f2e6c6c2741a09cb3e18c09eba5b7f75b23952c",
-    "d02df516921f465ccc0a8f015835ef79320fbd4c0ab4201a573f47049f3d680b",
     "333417ad066e06ec7b46301536e8693b401e0d7529a5ea6ea333dcfc034423c9",
     "629750a5fba3a07e6c62bd8236b402ba00bed0bbdadf9ad9bf1dae86009567fa",
     "ea124b450b5248dbd9c8be1d475376fe62823edd1eec2ef5a6ce7ed7b7cc5122",
@@ -8002,30 +7992,19 @@
     "ff438109c7943058fa44787bc4b7785e1fca831d85262a5dd56d51a38f0233c4",
     "4db40f6612cb84bd64126593ab15a5b475b5ad9a6bf6374553a009dda85e9ba1",
     "c973f5b8b0d8d89454bb28f84c33024eb63ac8ac3f6c371ad4ea1885fe5fa937",
-    "11c60f7c65458c9ffc4abfb337908a0540e293508abf0b9b2b8e6830606362cd"
+    "11c60f7c65458c9ffc4abfb337908a0540e293508abf0b9b2b8e6830606362cd",
+    "08d57f43baf353224ff66e8c754be303165163a0711626e016fc41dd24301571",
+    "15c749fbb42b3868d310b3b15fe3bd35fcc0a62d78bff02804c87f49fb311827",
+    "1745c82e9aee4464b69040b1c71ae83cdc1fb042e007a7710a290f52b01e91bd",
+    "495b521d9b158931139851b554dc11caeaddb047ef6940d51d4f98f5b8ac3573",
+    "0ca821e2206a66aa0bfaecf752ecc3680e81f99bd13a22939f0f12778ecd7170",
+    "9cf60050faabf5219b551b76ed84edac3175d23dd3f6762556330866f3457a4d",
+    "f9c9533fc25f2f9280a7cd8b146cac7611b5f1b3c633055c49dfbaf0b18c3b1d",
+    "dd78c05dca738d2f5f21d49479e4e526b1a2ae197a3bccca17c437d34463ece2",
+    "92a3a8880bbb4f68809f12233b3153733dffb582be3d203ab2ad9fd85a009f38",
+    "e3acdf5ff42f237811519aaa6b3bd0f34334e28609948694ff2478407d461fb1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "제민일보",
-      "title_en": "제2우주센터 어디에 들어서나…우주항공청, 재사용 발사체 거점 선정 주목",
-      "title_ko": "제2우주센터 어디에 들어서나…우주항공청, 재사용 발사체 거점 선정 주목",
-      "url": "http://www.jemin.com/news/articleView.html?idxno=850905",
-      "ts": 1796781916
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "'농어촌 기본소득' 지급 남해군, 지역 상인 매출·농어업인 소득 늘었다",
-      "title_ko": "'농어촌 기본소득' 지급 남해군, 지역 상인 매출·농어업인 소득 늘었다",
-      "url": "https://www.news1.kr/local/busan-gyeongnam/6380911",
-      "ts": 1796781918
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "[단독] SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료",
-      "title_ko": "[단독] SK인텔릭스, 주방가전 이어 스마트홈 서비스도 종료",
-      "url": "https://www.news1.kr/industry/general-industry/6380913",
-      "ts": 1796781920
-    },
     {
       "source": "Benzinga",
       "title_en": "Trump's Consumer Watchdog Has Imposed Just $1 in Penalties, House Democrats Say. What Has It Cost America",
@@ -15004,6 +14983,27 @@
       "title_ko": "룰루레몬(LULU), 추가 상승 여력 있을까? 분석 주목",
       "url": "https://www.benzinga.com/trading-ideas/technicals/26/12/64001249/stock-of-the-day-is-lululemon-about-to-reverse?utm_source=googlefinance",
       "ts": 1796834179
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Stellantis in talks to buy back some Italian assets from parts maker Marelli, union says",
+      "title_ko": "스텔란티스, 부품사 마렐리로부터 이탈리아 자산 일부 재매입 협상 착수 (노조)",
+      "url": "https://www.reuters.com/markets/europe/stellantis-talks-buy-back-some-italian-assets-parts-maker-marelli-union-says-2026-12-09/",
+      "ts": 1796834335
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Women’s Sports Set for $3 Billion of Sponsorship Revenue in 2026",
+      "title_ko": "2026년 여성 스포츠 후원 수익 30억 달러 달성",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/women-s-sports-set-for-3-billion-of-sponsorship-revenue-in-2026?srnd=homepage-europe",
+      "ts": 1796834339
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "FCC's Carr: More data center approvals in space are coming. $SPCX",
+      "title_ko": "FCC의 Carr: 우주에서 더 많은 데이터 센터 승인이 예정되어 있습니다. $SPCX",
+      "url": "https://www.financialjuice.com/News/9887027/FCCs-Carr-More-data-center-approvals-in-space-are-coming-SPCX.aspx?xy=rss",
+      "ts": 1796834341
     }
   ]
 }
