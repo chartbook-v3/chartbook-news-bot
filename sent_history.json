@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796788226,
+  "updated_at": 1796788379,
   "id_hashes": [
-    "062aa954f1814bc7a3e63f65708e90fb88046e7ad77aab610e1467da299f7a6a",
-    "7a7e786a87553e01241415968fe611a2c05d7ba7670734204047608b042d87e4",
-    "fe702f1859437823193ad0e293f2136765d4cbebc8c5d20b14cbdfa774fb3bfb",
-    "f74edcc3284a839bdc0a75b61d8dd877c4f332f460764547c70ba5d99e742069",
     "2ecc46f2d6af0b16d8095d511562c8484e09931273ad5b24faee66e0b2d47177",
     "f631992991859681b48cf2bec48448380b1bf6feb52ef246e6a7622a4e8b5864",
     "6416f5e6e8de7a70d81bf6d39e44464390010fef12e4e37b140ad5800a2c2220",
@@ -4000,13 +3996,13 @@
     "37609d095b71f22d1972a56513e32090f0bd58a7ef195e04f77e8ddf631d8b44",
     "8845d1c75a622f9d83bb5c628fce84261d6fee61f2fe60ef47c69bba726d9a50",
     "e305e8ec3340e4d5c290b51bf08099ac8c3faf4358f31ce7baa27dbee6689653",
-    "e197515ab5d198cbdc5a19a9d5b4deb6b1da55f30cce2755736f82fbf7490269"
+    "e197515ab5d198cbdc5a19a9d5b4deb6b1da55f30cce2755736f82fbf7490269",
+    "2e58c5e0a8caa6de62ac5607b293cb05109152b59eb231e43af76daba781c547",
+    "decc6a7292e4eaf1f3bec3ca9bf1f080b5e9f4b43851a006fc82025f8ea719f0",
+    "a8a3db001669044c2813b06dfd51ad1dc6dd15e7867cad5bafd3d29b64b5dae6",
+    "353ac996da91c49e5ac68dd4a6442bffec7941a55f51517957d212ae569733a1"
   ],
   "title_hashes": [
-    "5df28b1771d6f3662e24e94c9f19bf0310641d0c96c689a41526e05612a72e47",
-    "a1d0301403b739bd3c5312c2f70038a169088c6438438f0387b833aa08757d4e",
-    "2c509c2235b7dd35d9b884b18933b38c150e2a562740a63adff12afb62793588",
-    "46a8416f337915dffb246dc818fa1b93ea099d91059b1d0cfd797dbb69d401da",
     "150ddbad980a0461aa7f8b4c78d90216cdf2b87d920e8fd9d76bbe92de444c8d",
     "55c447998cc104f468df6fc82568663b120a4cf7ecdaf1cdf45320fc9a69fbee",
     "2b587e240daaa2661ff5a09ceddf859680cb7bb9b213375a82fb95d97bab2281",
@@ -8002,16 +7998,13 @@
     "480f305d9d3f7710e1302bde0c570fa8962ef0db48121dcc5bddf1a677303f86",
     "411a9827c08790834c5a2206077e31bd58d25460da66286fa986721d8dc3f664",
     "941fa9c2ec0421a463c4e8d7580005ece11fa632c1490cba31b650d6a6c9ac76",
-    "c5016b10b8bef42c91223a476636caa63d826cd2ba890c674e0ff91a891d71d4"
+    "c5016b10b8bef42c91223a476636caa63d826cd2ba890c674e0ff91a891d71d4",
+    "d2b93e14935f6d963af8bb2c57a34334d953bdbc59a3d37968bb8d570536c69a",
+    "fd00fa74073900b62181ba59f998214b4cd73a855d37f9d313e07b6e6cf2129f",
+    "def8d4d5a3dc6f9b7f5c6bc3815e2f2ad262a9a8c3c64078d28daa85bf8cead7",
+    "e88a0407eabb20d775e4f97c549094152c2877ff4d51d85aff3e59bf96c31d77"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Anthropic and Intuit expand partnership, adding QuickBooks to Claude",
-      "title_ko": "Anthropic과 Intuit가 파트너십을 확장하고 Claude에 QuickBook을 추가",
-      "url": "https://seekingalpha.com/news/4680353-anthropic-and-intuit-expand-partnership-adding-quickbooks-to-claude?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796739400
-    },
     {
       "source": "9to5Mac",
       "title_en": "Reddit expands teen protections and recommends Apple’s age verification",
@@ -15004,6 +14997,13 @@
       "title_ko": "한국군, AI를 핵무기보다 강력한 전략적 억지력으로 본다 - SCMP",
       "url": "https://t.me/marketfeed/1093278",
       "ts": 1796788076
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "백악관 측근, 연준 이사들에 금리 인하 압박 e메일 발송",
+      "title_ko": "백악관 측근, 연준 이사들에 금리 인하 압박 e메일 발송",
+      "url": "https://www.fnnews.com/news/202612091206482988",
+      "ts": 1796788378
     }
   ]
 }
