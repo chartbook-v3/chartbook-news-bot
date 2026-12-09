@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796818070,
+  "updated_at": 1796818231,
   "id_hashes": [
-    "bc4dafc359219d6f3ba08387ead603b3f1b767450345d2d200834ffd4e4e8201",
-    "d9367117a722af3eede45587e6e59d973ac04ea391ace1ccabc1068119bf959a",
-    "3a758c3ae5ec480f9bf5fb29191bfac83dafbeeb67c36448d5d019023e120d09",
-    "52644faccbf2baebf26d43e30d1dee2e0236c0bf346ac022d011c726369f2a49",
     "a5fd02819c45c8e9e3dcdae5f74740b832c1dddd22f0d4e75703b44d8ce919bb",
     "3180423751ef9d7b5d8b50e677ddcf28ad80add41e5133ab98382bee36e3346b",
     "838a0709bae0890477dd67fc0013cf94106286bfc69f1abdb0120f73eb509c76",
@@ -4000,13 +3996,13 @@
     "57c1dd2e785c6bf7a580a0062e8a06453c5b79c121e0670deec49f11f8c419db",
     "b8d6a6c8d11a2740485b708ad338cb97d9445bed773b58f2df7467833f5a5e5c",
     "605a38b8f8ec8b76b1ced98fb56b0901c5a6a31dc14ad14b7a01669b32eb6ac8",
-    "46c611b19f4c054d83c98bfd4440cd29487be7f4b3b714d13a5353151aea4b6c"
+    "46c611b19f4c054d83c98bfd4440cd29487be7f4b3b714d13a5353151aea4b6c",
+    "c556815be99b8b5d1fb43a56bdaee8cffd6b910b496da859dbc14bb41ffc03f4",
+    "866a5a9488fbbeb43c4a5302c30d88f59d71080333583fca88addfd8cb78e2d9",
+    "28157d47acfcb59a4d7ebfdeafaa86acc53ef41ce07d8c7991691ad9a4ef24a1",
+    "b6cf1f7e9a4918634be1d86cee185172e72ea13b16c2b8d3c4f05a90877b59e3"
   ],
   "title_hashes": [
-    "2616030e2edeb477e00a88a1c985de1dea96c05512132f29ca6bd406621ab9c5",
-    "d90fc930c81b4cb42179747176eb225ac677342e831bef429b980dd0e4702dce",
-    "a72838fdb29ae24a422f45a48944afdede9fb8417200c8f45d0921098eba213a",
-    "adbded79f3d4687c09e574beab5a5518bafea1da2c98a35981aff4cb3bf5746a",
     "c328dccef459da6108385a68d719c16db3e094fbcc80fa91a9be4d78ee5355b8",
     "95f4d86543a368b46dc5a71c17d0cd71a3009e18f5d7769ff2338f8e3957e5ef",
     "fd5560b06b2512e35940c8134ad00796329e745b9fcba155255fa05396dffb23",
@@ -8002,16 +7998,13 @@
     "ac6b3ddd6d79e21d9931c4fde6778da1a815199e09fcc02a100341579e7d463d",
     "b1206b7923719e03550ba59566781e238539ba5ebf51237791fad3ace51afe50",
     "f3f2c603193826329b93daa5f8a988c1ec387edfe0a7be971610d41184185b31",
-    "9d8c2482283100f3b71687daa54f5e25b7d96b7092a1f7bb825bef7dd32fb592"
+    "9d8c2482283100f3b71687daa54f5e25b7d96b7092a1f7bb825bef7dd32fb592",
+    "fbda3b687d93053a1893d0696d7f842d5f415d4e73374229f556dc081a9ec645",
+    "debb945c11ce6c1c896fbe84c9f8be5dc443884f7a2e9085c29d99234a5d2c6e",
+    "12951d79d2a6bea4243678537267d3723e49ac94bde5478071966a47ab60e47e",
+    "415d88b983207bf831fe03001a0f9ed053fa1602c0a211a57762fe4cfe058128"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Democratic Senators Back AOC's Run for Schumer’s Seat",
-      "title_ko": "미 민주당 상원의원들, 슈머 원내대표 후임으로 오카시오코르테스(AOC) 지지 공식화",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
-      "ts": 1796767140
-    },
     {
       "source": "매일경제",
       "title_en": "어플라이드 디지털, 15억 달러 담보채 발행가 확정..금리 8.5%",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국-볼리비아 경제무역공동위원회 제16차 회의가 베이징에서 개최되었습니다",
       "url": "https://wallstreetcn.com/livenews/3212785",
       "ts": 1796817958
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Microsoft Lifts Stocks, Urges Congress To Pass Sweeping AI Safety Laws; Fed Expected To Raise Interest Rates",
+      "title_ko": "마이크로소프트, 주가 상승, 의회에 AI 안전법 통과 촉구 연준은 금리를 인상할 것으로 예상",
+      "url": "https://www.benzinga.com/opinion/26/12/63985826/microsoft-lifts-stocks-urges-congress-to-pass-sweeping-ai-safety-laws-fed-expected-to-raise-interest-rates",
+      "ts": 1796818230
     }
   ]
 }
