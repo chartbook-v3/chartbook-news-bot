@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796856697,
+  "updated_at": 1796856854,
   "id_hashes": [
-    "e01325b97f5970b3a8c8d1522293719a76b6b97f088bb377d0914b71abf14c49",
-    "1e488ca8a8bf9bed38faba7a9a560a45edeadb27c8386774dc86e4ad04e952a3",
-    "d9dfc821f60d4ba9c05c4dd6b01803fbf9c0d55e8dc2142f44a1ab0e6a8b22c2",
-    "74d23a1fae7624cf1e452a030d64c02a1e7f79866710f262b8c045297ec66dbf",
-    "e918fc0ae8282d7473e3556bc91b7160c7ce2e68d26266f729bcfcf7dc545b64",
-    "e499d64829ba99ebbcac5b1b892a66366c3f1c241975f3449b1c9f06a049502c",
-    "2280d097db6aa57317e15a0a36bb20d3be46308492e94428eed3b9be339333b4",
-    "b107f67c6642f329e4d43730a7f2883f5253dc6fbe97a8d5336e5cda9de1c0e7",
-    "d04c2bfbc75209be6318d3085a88cabdbb197d4c633f944efead5021f03a5701",
-    "c5f69552236386e76852ebdcfca347ccce34c529e03b2ae6ef8345025e926527",
-    "245afd322d4f1145e3bb8f4728966f83214313f8ae76bcc0b23ab9446cf6b074",
-    "9c72ff8fb3c4d2450f7a327ab0f27af6870a590b3689f1adca20ced1676e0a99",
-    "1eff5fbe9255ab49372caafb83555d4d25f8e1d725ee2137e9243e7e9de07ab2",
-    "cd1180d383862ebfce60329f3cd749a5804cd0ae36aaed0a2518eecda46e61fa",
     "011e1c1134e1751bbd351b548f3bb9f31686b5c58566e45fe1820bbe72861eeb",
     "d4512f909d057a3effe1ebda970d6ec242eb74f33bfb358cc45822cdedad5257",
     "d3c5b8337bf3741736e4f916ebe21a18a3170ccf3c06a764d472e29b46799bf2",
@@ -4000,20 +3986,23 @@
     "99cf196fe48e743b3f503ef987d4b291cc338bfda903145693d16cf916a6ded0",
     "90cee75263767dbcb6876d5c2f5292b096362a20d28fb57d87f91b32edebd89b",
     "7d272c445e6d7f4a314e2951a2500bd16cfc3f3d11d83481841ece9a389f3fed",
-    "527ae2a9b9b95fa5acc2a905ab68db79452aaa341bda6bf261847998aff09634"
+    "527ae2a9b9b95fa5acc2a905ab68db79452aaa341bda6bf261847998aff09634",
+    "4a17c57848898346ed61ac0d87089677c32860b600ba35d0b2b046908781b67e",
+    "7a607e32e77ee6387c810ebb757553aabf4c625897e9e021e787190ae2453709",
+    "36385bf7f38443125b4e53d2f1e8da37dbd579405ed751fa03fc7810531c7019",
+    "84509d591a20df09eefa338a644ac5f9b2c940d4a64bb4e2423524c7f84418ff",
+    "8470b73d0ff870870deff703be6398876958b225cae49d2cd64cc2da36d7aa51",
+    "45de07db4537310c175fe42052b2e62df56650b97248cb538506735f4c786e8a",
+    "a682a43c792310d6fbd735f1eb5c1e61196e672853a88dcb537d8f3f5320114e",
+    "6f6c40bbab11e457cc965cd63038defa146eafc0c74eaa568cbd92fb2fedceef",
+    "435daca448f1e06f0c64b1eab4baa5f3cf80e62d1435ae227d41307c66e263bc",
+    "0473b5262851232ed6eee7ac6e67dee18b19437ed3162fce27163601aa4101b0",
+    "dfc517fd0c8b55db7b48a6fb05435817b63a25ef4e3e7fad13aea90bbd44723a",
+    "b63eb913c9708af79b2b7cc1008829c89c2bf271f07657371153cefd20b35d03",
+    "19637329d53dba03cace3fb58f94d605d093bb1d53850281b7a6be6d4a6707cb",
+    "2bb57b9866cebbb69dee48218eed7b3643b304348c8c2789356cead5ed3b3f91"
   ],
   "title_hashes": [
-    "08018714e902c3db18fe15b767aed2f797fc7985768e74c24a1724fa7ca19a5d",
-    "af52a48c77cc5e3213e4775f8c41d3bc3c653156db0243939f190e01ab6a33b0",
-    "f2e606fb1556b59fe12ba5593fe38514ee830312726101aa43afc4af4b626593",
-    "6d3f5a1cc42e072216233136ae813c4f30ebf3193efbd3d31be09187fff75dd5",
-    "36ee51181b4c968a72dece42d64e2bfec92411e0ab9183ebbd539d6f6eebeec7",
-    "62e94c8c942733b25db06bcb9caf3956ab7701d7122ae674f3ce99875dede05e",
-    "dc582819822335d26684781f6aca3f4cb4a3fe29f1b120820e6ba76167976709",
-    "cb6f3c3c4db5e8c964c124236d682f8d05e30676d4deba05ffdd9676c4fb4f02",
-    "89241ed9a155e535c1c1514fca877e345f4b810b85802f90ef9b2f56e8f5da37",
-    "6905c7391e7bea2d8de51705237763c616291fef5306b1166b2b0f202819a744",
-    "fab09432680ec2cb326f276e1322a17b50504e4ca54fdd5dad920f9813c6399f",
     "2e742e91e27ad3367890317357572e6982e88f40374ea4241b0202b01236f7b1",
     "3dcfcdf50d658529f51535f08309e71a8c910edb3a47515fee0a50b9f65e0b09",
     "8ce9223ff9250f749316af5943cc303819e0fda7c372d77f8df742668110b45c",
@@ -8002,23 +7991,20 @@
     "d8beb60e6c1a855947b044200e9e9b71e1be5006b0fd1e1b234d0a36512f9782",
     "c90cb4af9a185ada5f82d4a059d2e32506b70b5e1b88ecf9c3251d9201917704",
     "40e4d7e717a3a909a908492a83779a505edd8f51d569a1c74453cd0adede8f21",
-    "aee2399d9c96de20407ffe56c1bc5126461780454ab95a6717948b9754d3c992"
+    "aee2399d9c96de20407ffe56c1bc5126461780454ab95a6717948b9754d3c992",
+    "b231285bdf5186a2062fa7d77f5c8b733dc5cd0232bb8eea2a70cee290b1d390",
+    "3f08ae58f0aa2b8352e544cf1606d1a5da7cf8daf9480c4087f0689927975161",
+    "0fbf9a1c73309eae4f740c17435974a06b1d4ea046dff72f3bead86dbc4f3662",
+    "f9ee068618cd7ce345e8246c1042b380aeeca053bada75d86527990ae75ef510",
+    "b7c8c5904829e1afc67c00d91a954ccd7219a2cbca4207080df5276e4523b426",
+    "afeb7ba977de2a06e62190d308e253acb5b4e21d02207371bec6fccc877918bf",
+    "26fd37eb41f87b47151e7ba2f5f5bc77cd65cfae7f6634f96252178e12c3b6f2",
+    "85dbce68c8767c2848b2665f60c85235b14e7f59963434585ccc4fe98906495f",
+    "15833f18c618d9e4f37332539410365a58e0280464f1b8b3379ac710bb022fe2",
+    "66f5504ee5b9f81aafc5cdc794eb0039036d4b768feaf96e6a30f72365fc01da",
+    "264b342b990b4b8004916b075fa8d3961fea0526891772022e6d86a2c2ab048b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "SK Hynix shelves sale of stake in China packaging plant",
-      "title_ko": "SK하이닉스, 중국 포장공장 지분 매각 보류",
-      "url": "https://www.digitimes.com/news/a20261209VL233/sk-hynix-packaging-plant-nand-testing.html",
-      "ts": 1796810013
-    },
-    {
-      "source": "뉴스투데이",
-      "title_en": "[K-DEX 2026] 한화에어로스페이스, 글로벌 우주발사체 운용 인프라 확보 나서",
-      "title_ko": "[K-DEX 2026] 한화에어로스페이스, 글로벌 우주발사체 운용 인프라 확보 나서",
-      "url": "https://www.news2day.co.kr/article/20261209500404",
-      "ts": 1796810016
-    },
     {
       "source": "MarketFeed",
       "title_en": "JAPAN'S DEFENSE MINISTER KOIZUMI HOLDS TALKS WITH US OFFICIAL JOHN NOH, KYODO REPORTS",
@@ -15004,6 +14990,20 @@
       "title_ko": "[투자노트] 예상보다 강한 Fed ‘긴축 신호’…“자산배분 전략 짚어봐야”",
       "url": "https://biz.chosun.com/stock/stock_general/2026/12/10/ZTENZFROYZHCXHEQQQGKQECN24/",
       "ts": 1796856563
+    },
+    {
+      "source": "The Information",
+      "title_en": "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additional Compensation",
+      "title_ko": "Jensen Huang은 급여를 삭감하고 다른 Nvidia 임원은 추가 보상을 받습니다",
+      "url": "https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation",
+      "ts": 1796856851
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "엔비디아 분기보고서 지각 제출…\"수출통제 위반시 상당한 벌금\"(종합)",
+      "title_ko": "엔비디아 분기보고서 지각 제출…\"수출통제 위반시 상당한 벌금\"(종합)",
+      "url": "https://www.news1.kr/world/usa-canada/6381871",
+      "ts": 1796856853
     }
   ]
 }
