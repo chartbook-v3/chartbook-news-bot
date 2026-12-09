@@ -1,30 +1,6 @@
 {
-  "updated_at": 1796853801,
+  "updated_at": 1796853961,
   "id_hashes": [
-    "d769b7bfae4193758bdce1d713c900fe5c189512bcd963d32b8c614cf9da2e15",
-    "81652509e9eb13699927004b26ecbf63f4452296ebfe34a0dd9190b1e0167df1",
-    "3a620e026d67123901d00b3eb64aee2566e77e6ef9de2637c62dc1881045f06e",
-    "f57c0a912a7e9f5cc000c661500d601a740526bfa64b67ae4c9b366166a07963",
-    "8df4d5c7921290c36efc12f25ff40fe04e9a97a8ff3ce0b38298c28b5d241143",
-    "42bc1d614c3deaf546b5ff7311ab5e2dffbf62751dd19a604367ca03d4ff3d03",
-    "90c23a19f91a0684b5ec6e206a8cf17cc6e55bac55009bf6772b22db8e7ed481",
-    "1fafa9a662d23fc3ff0e6237fc04ddc4df628d6523c842a7ab4931f174974e4e",
-    "7b823cd786bcdf42e93fe8ba26a12c5028b4162e07bdc4da8873795d9a5bdf4a",
-    "01830330e244db0a1dc7b25430a85439cd9a613bff21c60ac068f7ffd4cb9105",
-    "f6c5b70c53be5b0a6a8c2c49d32ab12698441b13fdfd46b4044fb3492fb08c62",
-    "c4cf398738f6a4ad838e84cb55abdda0277def559348e6670df23635e1060c7f",
-    "b51ec532ae0351e01647b942dfc4e92eef89032eed6e9319f135672690f5824c",
-    "0bfbbc657737b9c9a29463ef87ddeb20b050b301c2b4f7a5e7759b9e8be7a841",
-    "59b1e86e147fff2c3ca1f1829a6996b53f147cb378e702eb3b16cc4ad9da4db0",
-    "3aacea5fc41c24f9d132e23b2d2f06a830993d306021ee4dfc5a3d0262debe46",
-    "6d5b2ae97dffb71c43f24ba22f1226007b396be69099ebd90d0fde584c605a19",
-    "6ed4eae363782ffd7d2a61123291d4d934c9b5023188728f6d03f16085a3678f",
-    "795e1767b22823e184bb98da752c5b7b51b5fefc9fc456c7baafa2d2649fac7e",
-    "65d7178bd7634595f9391c71c5470cbc17252c639ada7dd8e54ea749e514e05a",
-    "4b1ba4f45703140cea0a1340e4e5986d87d9bd0803f487585ff5447db693febe",
-    "f12aa455456412927266c45b1edf1aea61ed49101b80164e652a626952a9f877",
-    "53a432cd74237bae73f32622d7a0c91948405f7d8052e24cf23358c8e0e03be9",
-    "528f6148d99c5b576ad7eb01b5bf98adb6953a9a3ae4a0c9cd22fbc87712da68",
     "9a8dca40f2fd7d756a9e2d50fd2893473a158b85c6e45125e4271bba3813b641",
     "0e5e11a39a21bab5f495e0e57acdad3b51c44e6db398471611cf877893d31359",
     "54ca3bf0238a10c34ae547b05336d4a73b060ab9a264ad8998095b7d375a84b0",
@@ -4000,29 +3976,33 @@
     "2d3f12540c4dd0b15a438d9d900ccc8f11a2584f5199ec0446684552fb5b3913",
     "1429d89002712cff154ba4d057b3d083863ad9eb30340f6b5c97b3f0403b6aac",
     "401ea9d71b6f70c320e6f02c7c4ca8d73cc04f5279a660e8ee86d2e054a5cc6c",
-    "e612460d3a7f845f27adc3c391095ea32e06b61b770569273361e191cc65efda"
+    "e612460d3a7f845f27adc3c391095ea32e06b61b770569273361e191cc65efda",
+    "7b6df53faea6f1bcd091f76e200c98e020f75bfbd5351add4219629cde333459",
+    "323d337c54b2a471676c4c9956ed3fc52f248b77854ee4e4eb529a9af1e255b3",
+    "5531e6a057510cfd2e74640645b09e05ba33240b552968699bcce35c917eea85",
+    "a7e9946a7e554c9449e9092785a3a261300ea5a154d1fdee1c3dc0e597bb03fc",
+    "8cd1d22c8e45fc15e95346d035af667b76600496d9732e4485cab5902d38d077",
+    "db0e8692b96c21b66115055093b12317cc6e23643eb2740b2c8e6719270af2be",
+    "f207a5fc053ec4954840b96702b6be2c8c15796b9e08d3856818cc9de78a436d",
+    "c348a0466ef68f2b8950260f9a18e3b05d4618b76d443924550c56442ca23d09",
+    "c53fe931da820fe23ebba5460f161d34689051681f1ee2ecbfcbb2cf31918fe9",
+    "69da5dede6fee624d291318cb3ac5f59d24180c162e4b4d3bbc192f0587bb0af",
+    "550b0b51d0fd861093c182fd0f4c7bd9044a756068b207295c9e93da209050dc",
+    "2e6da46cb9b8d4d65e01772b31f508ca806ae9872ee7a63081ad7a0acbe6c499",
+    "75d1084569d1db95c7a96dd4759435323f1bc9fb6a8000c437edff65fae7db13",
+    "0a8b36e1a3ed62cc87ccc62bdab6bcbd2a8e05fbdab860a6154ac683d42e5c7c",
+    "6d06a5e176a5f651c4edfeeb998d3dd99b04e5f456c5bd49c4cc7855819a494d",
+    "bb2f8247d0b714ecb1ddeb9ca9f730237490353a9067997284971c6c0d7ee1d6",
+    "818e6be9c4b01cb60d6ffca4a614b2cd290ad49772f0fb7d1b3ca59d38664245",
+    "f850ba8f0d031f753296728b47f20c134478a7f9b43480c8fe80626cd92d0180",
+    "560a769133e7e4f11cfcf0181225959d0bc5ee9ec5d3e950e47e3ca3b752fecb",
+    "ea05b069b7826f5b01f0f45a6baab960e04fd9a6c53d8b04ed8f31ad8b6b8436",
+    "8ed082fc95c0e739b1609a52919287e98069d9b178799d0cb82d62de889b5253",
+    "c541c5944fde61f1488c978f859a90215f45025f98038f8325f9c4e5ceb4d056",
+    "40c81053d36d4dc82cb51889f246b22ed562413854cf6960ddded8a551aba47f",
+    "6ce10192985f0aa3cb0f4c4932b7a99155288510f392ce403b09092b588a3162"
   ],
   "title_hashes": [
-    "92fb34d59829282001cfb3e5527976ac427d35ccde2f5234a4b98ceb9739dcc7",
-    "dfafdfd1c5c6ecf378b9159727f846dcdabb21ada2aa0793757e918e0a63f6b5",
-    "eacdfa234981204964810dc7217ed70a903b499c1284440f23c2d16cc4d6a685",
-    "9347c3528010f560e1de08b63610614324dc547734fe62b4959fc964d3d69bc9",
-    "e72094892bc6aaf085ed689d2f68e86cbe0b19e7e55db35bb1b26eb796d3ad58",
-    "a6a43d58ccb37aae934d1a456c67686592955f67c9ed9f4da2ffa0d796e8a2d9",
-    "d5ddf7ac28bf0effad4dbecfc2a2573d83c3ea02e3a69b9b88e7109500a2617c",
-    "8c13b3af5a6b4d9768e8be73e06e8bc9f79387626f1fb481d18578a4b20478e7",
-    "35c4e6a228b55d600a05c71a348a477bed670a499a1db48ece02693b18d720e1",
-    "25ea048692e151caac93e1d660b9b829009613329e90bbe558aa20ec36896c7e",
-    "c2d6b37eff3d190176a00ed75bc3cfb9567df9a56efabaacdeddc2d573eb08db",
-    "33b81c336666838914cd41b448b0d13812315f0761130ca15000dbf8b17ea9bd",
-    "0f5ccdaed1b411d02aaa0ae9429e1dd6665b7a64679c650a2de38af911303aad",
-    "f6f6025dd573fd425823122fba2113433d6d930e955258215cf8c55dd2879db1",
-    "a26a0c7a5e3ec7c29fff412954a9d595005f7db82a8d7d216e8a6837d3e691c0",
-    "de5c57e56a298854c01bd77378dc5e1d8bdd5d1acf6c4e5ddd632909857fc876",
-    "a163607c88e769def2eddfafc290aca97fbfd09cb738f2af4e3f02d2f148b02c",
-    "bd2330309b85839e298e1d5b87848a9af0998e3f58d21887f1082eb95209ba1f",
-    "2341d4f8eb262ba16abe0180499b8b8018933a2c4dad58bd4501d38831220c20",
-    "cc79803a64c9669f1820823544c9901b0a2da18bef29ef3ab619923a2a43232c",
     "5ae8b69de41c325f3e1354eef828713ae445198f48cdf46a83134e01379dfedd",
     "a8e379d8bf108de8fd199894708f3ab4fc8f1e757bb80dbc505bd2bbb1319980",
     "362b5b74217163fe159f2c723d01d647a8d23c2f240da16c131ab884369e575f",
@@ -8002,51 +7982,29 @@
     "57ed85a379105434a0d883706bceef97731c9947537b11f222126cb51771caf1",
     "144bd772966ae5c7fd034411b90a1de82a433905b7d4005815330072252047b9",
     "c922cd9d27714c1f813ec7b7afab8f32a39c6cfa952f3f5bebd4795a5928d1d8",
-    "530d5331028a69f9635b043d22bf4edbf3cd651e04b5a267fb4da46fde661625"
+    "530d5331028a69f9635b043d22bf4edbf3cd651e04b5a267fb4da46fde661625",
+    "4c29d1d7d07efb2553b845738ba480c2c85e4032718ec1ea7314cf5412d8d3c6",
+    "624390e594f627aa2a5fcd19322f4272f67ff7809db23fe01a6ce9f0c84007be",
+    "2c37481fff0cde626cbad9b342a43006cbe83938160a3ddb4d46801c417864c2",
+    "3db461721c62eb3654ae5332d35ba39fff4b25a76dbd9110f2499d2ea7edbda3",
+    "a29ffa726e7e9d4642a1ea605d840f6eb48f459b71dbb749fb16bd4f8951ad36",
+    "34bbb97959e4087de346979f7d6211cb92cef655fa1105de4f05e11457e6a7c9",
+    "ed4323a534d2b50b42c7c97c9a8d023309f4744c4c05b9cc80806aea698be1fb",
+    "baf8fea1eab4a634a6a66f73a8bb91f44d84dab4e4381855bc5487ae4550271f",
+    "c4a39e88de21d0342a5b737718ca16a91da92580920b77ed194e0f879b5b56ef",
+    "f8f655643758e7da1bfcba01cf740607e9b7469cd4afdfee331c69488f337a4c",
+    "78d626aed2866a5c626319afd952e0ef4456b0c4ba68d6a68555a252834b99a5",
+    "27dace437087b0a54166d8f696c3302700c551a12ffa5aa96e3074e8e3447524",
+    "5f70f3251397877fbe2e7db16c6b7624db353cd068a476cd43717399303c32e1",
+    "08d8499818d8b56dc5f3786ec43349a8f9d96dafe720f1224317a924bfbf8df3",
+    "082737db60626becc8d72feda81c353edb5a352e7222912c55d46ad7f218197c",
+    "50151182926e1c7594dc056834d7644be4b3e212cdc5016fcf3f7791178380b3",
+    "5fb1d71fe900dee278ec0f40ec41a32c065bf19e735dc6aac9635fbc8483494b",
+    "46d24fb0c26172c3959beb6700eaf7680ad9795973926e01db7dbae48bfed907",
+    "350db37082bf44e813d2a873ce49ce70f65982cfce35cb0792de4874a2261b4e",
+    "55cda53e8e4039a92b2f79e74a225a7a06707b77cd12441d852aa2a81e858e2d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Antalpha Platform reports mixed Q3 results; gives Q4 outlook",
-      "title_ko": "앤트알파 플랫폼, 3분기 실적 혼조세…4분기 전망 제시",
-      "url": "https://seekingalpha.com/news/4680664-antalpha-platform-reports-mixed-q3-results-gives-q4-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796807094
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US STOCK FUTURES SLIP, WITH S&P 500 E-MINI DOWN 0.4%, NASDAQ 100 FUTURES OFF 0.8% AND DOW FUTURES LOWER BY 0.3%",
-      "title_ko": "미 증시 선물 하락, S&P 500 0.4%·나스닥 100 0.8%·다우 0.3% 약세",
-      "url": "https://t.me/marketfeed/1093376",
-      "ts": 1796807096
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LME ALUMINUM ALLOY INVENTORY UNCHANGED AT 1,500 TONS",
-      "title_ko": "LME 알루미늄 합금 재고 1,500톤으로 변동 없음",
-      "url": "https://t.me/marketfeed/1093377",
-      "ts": 1796807099
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LME COPPER INVENTORY FALLS 2,400 TONS TO 336,525 TONS",
-      "title_ko": "LME 구리 재고 2,400톤 감소한 336,525톤 기록",
-      "url": "https://t.me/marketfeed/1093378",
-      "ts": 1796807101
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "Melrose欧股大涨9.9%后停牌，公司收到贝恩财团的收购要约，报价最高为每股705.4便士。",
-      "title_ko": "멜로즈, 베인캐피털 인수 제안에 주가 9.9% 급등 후 거래 정지…주당 최대 705.4펜스 제시",
-      "url": "https://wallstreetcn.com/livenews/3212670",
-      "ts": 1796807107
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "'2030년 78조' AIDC 공조시장 정조준… 삼성의 승부수 [삼성전자 19조 M&A]",
-      "title_ko": "'2030년 78조' AIDC 공조시장 정조준… 삼성의 승부수 [삼성전자 19조 M&A]",
-      "url": "https://www.fnnews.com/news/202612091805061862",
-      "ts": 1796807131
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "로봇·공조사업 힘주는 삼성 DX.. 모덱서스 인수도 노태문이 주도 [삼성전자 19조 M&A]",
@@ -15004,6 +14962,48 @@
       "title_ko": "WEST FRASER, 2027년 지침 발표 및 배당 선언",
       "url": "https://www.streetinsider.com/PRNewswire/WEST+FRASER+ANNOUNCES+2027+GUIDANCE+AND+DECLARES+DIVIDEND/27457832.html",
       "ts": 1796853799
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[속보]엔비디아, 지연된 분기보고서 마감일에 제출…자금조달 '자격' 지켰다",
+      "title_ko": "[속보]엔비디아, 지연된 분기보고서 마감일에 제출…자금조달 '자격' 지켰다",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01554726645677208&mediaCodeNo=257",
+      "ts": 1796853827
+    },
+    {
+      "source": "FT",
+      "title_en": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+      "title_ko": "연준은 금리 인상과 '매파적' 전망으로 트럼프를 무시했다",
+      "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+      "ts": 1796853830
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "ASML warns of ‘unintended consequences’ if US passes tighter export controls",
+      "title_ko": "ASML은 미국이 더 엄격한 수출 통제를 통과하면 '의도하지 않은 결과'를 경고합니다",
+      "url": "https://www.tomshardware.com/tech-industry/policy/asml-warns-of-unintended-consequences-if-us-passes-tighter-export-controls-proposed-rules-threaten-16-percent-of-companys-revenue-from-china",
+      "ts": 1796853833
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia: Neocloud partners experienced, may still encounter delays in fundraising and data center build-out",
+      "title_ko": "엔비디아: 경험이 풍부한 네오클라우드 파트너는 자금 조달 및 데이터 센터 구축이 여전히 지연될 수 있어",
+      "url": "https://www.financialjuice.com/News/9887548/Nvidia-Neocloud-partners-experienced-may-still-encounter-delays-in-fundraising-and-data-center-build-out.aspx?xy=rss",
+      "ts": 1796853836
+    },
+    {
+      "source": "스포츠서울",
+      "title_en": "한화·KAI·이노스페이스 ‘삼각편대’ 떴다…한국판 스페이스X, 상업화 본궤도 [SS포커스]",
+      "title_ko": "한화·KAI·이노스페이스 ‘삼각편대’ 떴다…한국판 스페이스X, 상업화 본궤도 [SS포커스]",
+      "url": "https://www.sportsseoul.com/news/read/1654454",
+      "ts": 1796853956
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia: after end of Q3 2027 through Dec. 7, $11 billion of new marketable and non-marketable investments acquired or pledged",
+      "title_ko": "Nvidia: 2027년 3분기 말부터 12월 7일까지 110억 달러의 신규 시장성 및 비시장성 투자를 인수하거나 약속",
+      "url": "https://www.financialjuice.com/News/9887549/Nvidia-after-end-of-Q3-2027-through-Dec-7-11-billion-of-new-marketable-and-non-marketable-investments-acquired-or-pledged.aspx?xy=rss",
+      "ts": 1796853960
     }
   ]
 }
