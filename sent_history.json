@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796840542,
+  "updated_at": 1796840696,
   "id_hashes": [
-    "900b06da632192c18c1f2ec316e15eb3b7f8fe8f4706801aa270317703a477ed",
-    "cf769fd1d9e8c81f0cc5655102af16e6f3876899ab0f311e16d582f8190164c4",
-    "4d7a92818ca95fc4aa043000e74387554695260e11a32882e42a488ef49df4a0",
-    "5e3cf500d2164ae8aaee73f59cefcfe3f940464724362a02c864dc6fffb81369",
-    "6e277084b8306a5f8dea65d2ce4e283c56406100ebeb6d879235093a71904259",
     "b7fdf2fa696fe3cac9bc8159cbd0022a004db2011ba1c045fda77ed26f66575e",
     "cae9243c33696d567322b950ff92acf90f2456aa3cfddbb86c5ff2d00833aa6a",
     "57d42cdb083219aab4f92e90a86bbc283666bf946ac3349b55836043d6831124",
@@ -4000,13 +3995,14 @@
     "c4d53169cec21370f965b492c2f16032cdec5f0b5d8e91dde0d7b9804778a5b3",
     "ba283478c8411ab0698ff1fb5a5ab9ff960380290c983f39798e1dd6abcac0af",
     "f85c0fe0f4414166bb1d432e7771ca866cd2bca55835889e5e0798cad9da4143",
-    "751edc352e211e9fe73e97c2ae9f9d6e5e0f3e449ea0d42ac5fb4b0b50e446e1"
+    "751edc352e211e9fe73e97c2ae9f9d6e5e0f3e449ea0d42ac5fb4b0b50e446e1",
+    "6e6dd8ccb19a8b4d5c1e4d24de5d50bba8589d8e5c7c2b2daec4fbfcb0c424ae",
+    "336338c1663dc473041096b1c854a0a604525261b9a18b58ba259ebab36df3f1",
+    "05ba11011d71084822ddef70364e5c51387b1cbf4a5f20609f7fd8476138202d",
+    "e799449553b51c7f2e4d79b9a573a6a8bb49b6e61374ec95e8a6946758f8fab9",
+    "7d1cceb10c791bd8539e83cdf194b9ae3f6a63be1d388e4f2e1a73bef1848148"
   ],
   "title_hashes": [
-    "d1720993e82c3327ee02b097092d0437d23ed40afa4cea309d570c4addab92e6",
-    "eb785c16e242cb20c768d3e71f5b494da935610f2efe71da282752999a92ef87",
-    "2ab2c05d6a50e2274b16feabc058b6fcc2b59a555cd5df6a2ae6a4cad9b0f142",
-    "b964872f6e77aa2f0abd8c8525bda6268462ac4667023bffd8396ea7ccda6120",
     "cc4bef967c404d52ddf871aa334c040dee8376a0468862911f3fda420596fcfa",
     "0ed412a2f78e8018f3735aa617c97cafbfa9155a8fd7e551046d32a78b78e81c",
     "4cda280bdcf93b7c428c62c73c69db7bee5a43f323f160ceff9dbd5408918524",
@@ -8002,16 +7998,13 @@
     "e50504f99e485ff5f81cf33644efbc8bb6690c9d1785a4eb623f1396ebec1985",
     "3a50da7edc8ced8d0beda48da97f47c3da190fdbcc4c6a145b38b2d47efa3ff1",
     "8f3f55e13862479d53be562be0d2ef3172ef0dbb18f1722b92d6523bf230ce57",
-    "a8e73b7677219636a2eab970d312e46276a722534f034a1f79c75adc27a05657"
+    "a8e73b7677219636a2eab970d312e46276a722534f034a1f79c75adc27a05657",
+    "ad2bd87a44aec980c855caad2e4e913443323b3eef3a273050cd33c33a55daf9",
+    "f85f8b3f6da93e2d125aea578d1bfbf375c0f1cfb3ba854a159cff3bc033f91b",
+    "e48a95031459298f2e1dace0a79bf1b9a0a832b67f4daa71eaa9e2da376dac2f",
+    "ffe7d5c6e295a396791fc00de7133fb9c0d2dcd9ac1a1bb27d58646a68825bef"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "부산銀 \"내년 평균환율 1,305원…반도체가 방향, 외국인이 속도 결정\"",
-      "title_ko": "부산銀 \"내년 평균환율 1,305원…반도체가 방향, 외국인이 속도 결정\"",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448750",
-      "ts": 1796785774
-    },
     {
       "source": "뉴시스",
       "title_en": "로봇이 나르고 드론이 배에 내린다…우주청, 광양·여수항 해상 물류 실증",
@@ -15004,6 +14997,13 @@
       "title_ko": "BOXABL (NASDAQ: BXBL) Announces Launch of Tokenized Shares on Solana Blockchain",
       "url": "https://www.benzinga.com/content/64007182/boxabl-nasdaq-bxbl-announces-launch-tokenized-shares-solana-blockchain",
       "ts": 1796840541
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPAN MOVES TO ALLOW NUCLEAR-ARMED SHIPS TO MAKE EMERGENCY PORT CALLS, NIKKEI REPORTS.",
+      "title_ko": "일본이 핵무장 선박이 긴급 기항을 할 수 있도록 허용하기로 했다고 NIKKEI가 보도",
+      "url": "https://t.me/marketfeed/1093682",
+      "ts": 1796840695
     }
   ]
 }
