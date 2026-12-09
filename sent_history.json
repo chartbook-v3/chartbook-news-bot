@@ -1,14 +1,6 @@
 {
-  "updated_at": 1796788379,
+  "updated_at": 1796788528,
   "id_hashes": [
-    "2ecc46f2d6af0b16d8095d511562c8484e09931273ad5b24faee66e0b2d47177",
-    "f631992991859681b48cf2bec48448380b1bf6feb52ef246e6a7622a4e8b5864",
-    "6416f5e6e8de7a70d81bf6d39e44464390010fef12e4e37b140ad5800a2c2220",
-    "92ffc40a172486170921168188a91c5f51ed8c5edabff22fd2ddeb9d3df14ab7",
-    "cb3d9af2e98fff63fad0816a84de1df1ee718446dad7cd899cba416de8a72626",
-    "e5b5f69705f1bd95993fb77334f22a54764480bd045c7bfccddee5b586f795fa",
-    "2ad8a31e707092c34336d4e1d847ddc85880e98c8d1ad0aa1e6c1bc4bfc1a79e",
-    "907e3563940e316cc44d5c1f5f18ef8573ccb75f2f85c6533b4e5079448de3bd",
     "faf4ebcfb667a18f639d59f86f5181c4eca782eb5c7def47cde8ba45171573b3",
     "f9852297f43d6abf2e48004425d1fc8dbd4b455bfcdbcbbd364a0102eb72f514",
     "61731ce352b31da25e9c03e4c00fd02bd416bb8ffdf33d84b7cefda28272750e",
@@ -4000,14 +3992,17 @@
     "2e58c5e0a8caa6de62ac5607b293cb05109152b59eb231e43af76daba781c547",
     "decc6a7292e4eaf1f3bec3ca9bf1f080b5e9f4b43851a006fc82025f8ea719f0",
     "a8a3db001669044c2813b06dfd51ad1dc6dd15e7867cad5bafd3d29b64b5dae6",
-    "353ac996da91c49e5ac68dd4a6442bffec7941a55f51517957d212ae569733a1"
+    "353ac996da91c49e5ac68dd4a6442bffec7941a55f51517957d212ae569733a1",
+    "73eedb7b7532deb9ec62e92aadd53691ae99e60fe1da4ba5927d1534ed8d0150",
+    "689bc9a00753f569f45175060a4c979a3686ba3729a886a01942e1d8adea6627",
+    "ae6a1ec93654250ebeb877f1aa1ff3355256c8b733a541dbe7de34f8ff5761bc",
+    "3b60c95f44efd2f9d29313668c6426e1a13c0bdf6cf4b86e9ca27667503a0c4e",
+    "3193933204029bcff8aae46bb33b58f53d8669683926a599c531155ddbfd8151",
+    "aff42ba329e92c3f345d6358b2ff104b42c237e238447f2d41540fc3f27bb5c2",
+    "9429d1573bdbb8a2e7b16b9fff6b9a61478b55b93edd2b6fe7fe35b74ad7861f",
+    "3bd54a0e798c4e613477c898952c025860d12d64218876fbc3af03a08cc5c82d"
   ],
   "title_hashes": [
-    "150ddbad980a0461aa7f8b4c78d90216cdf2b87d920e8fd9d76bbe92de444c8d",
-    "55c447998cc104f468df6fc82568663b120a4cf7ecdaf1cdf45320fc9a69fbee",
-    "2b587e240daaa2661ff5a09ceddf859680cb7bb9b213375a82fb95d97bab2281",
-    "879de0fef8bc64ca57ac89691202a85640e651572aaca798431cb0c6e9205793",
-    "de712805a2a9063edc621dea72794453c60eeaf8d9269ba3d1180580bdf7c9de",
     "be438b9f0f9079179614b7d6ada60525cede7c776a0d2b2c95e1c3f588243642",
     "ca5d59aa296bad0dbdaf70d6237a8460248cd129605e07274fbebfb5c8710abb",
     "46c74a9f4b3fcd04d40d6171ad8ce7db26d811c7d1346b24d8797a0a56836da3",
@@ -8002,23 +7997,14 @@
     "d2b93e14935f6d963af8bb2c57a34334d953bdbc59a3d37968bb8d570536c69a",
     "fd00fa74073900b62181ba59f998214b4cd73a855d37f9d313e07b6e6cf2129f",
     "def8d4d5a3dc6f9b7f5c6bc3815e2f2ad262a9a8c3c64078d28daa85bf8cead7",
-    "e88a0407eabb20d775e4f97c549094152c2877ff4d51d85aff3e59bf96c31d77"
+    "e88a0407eabb20d775e4f97c549094152c2877ff4d51d85aff3e59bf96c31d77",
+    "970a93822ae99cdd1d17cd0247ed24539f90d1e189576d0c6f170f69960590b5",
+    "e4c08e4a3f80c3eb6854cd3b19f3c735d486e7267280014437468a9491947aef",
+    "8ffc5a730a9b9e2bf88a79b08e72fc0b58d354ee7b085b2b0a6487b76bcf2437",
+    "fe4fced456ad465d9a084f6ff4d24f6f870eae36565907fb6de50d99f89140ef",
+    "ec4cb17a970bb8d8704ec85c524b94c0fbc7bfcc046f4beda333dd55c8ed3e3c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Reddit expands teen protections and recommends Apple’s age verification",
-      "title_ko": "Reddit은 청소년 보호를 확대하고 Apple의 연령 확인을 권장합니다",
-      "url": "https://9to5mac.com/2026/12/08/reddit-expands-teen-protections-and-recommends-apples-age-verification/",
-      "ts": 1796739520
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US TREASURY SANCTIONS NETWORK OF SHIPPING FACILITATORS TIED TO IRANIAN OIL, LINKED TO RUSSIAN NATIONAL VIKTOR BARANSKYI",
-      "title_ko": "이란 석유와 러시아 국가 빅토르 바란스키(Viktor BRANSKYI)와 연결된 미국 재무부 제재 네트워크",
-      "url": "https://t.me/marketfeed/1092775",
-      "ts": 1796739523
-    },
     {
       "source": "MarketFeed",
       "title_en": "AIRBUS SE SIGNS THREE NEW HBCPLUS INFLIGHT CONNECTIVITY CONTRACTS",
@@ -15004,6 +14990,20 @@
       "title_ko": "백악관 측근, 연준 이사들에 금리 인하 압박 e메일 발송",
       "url": "https://www.fnnews.com/news/202612091206482988",
       "ts": 1796788378
+    },
+    {
+      "source": "딜사이트",
+      "title_en": "삼전닉스 목표주가 줄하향…2028년 공급 확대 경고",
+      "title_ko": "삼전닉스 목표주가 줄하향…2028년 공급 확대 경고",
+      "url": "https://dealsite.co.kr/articles/174356",
+      "ts": 1796788405
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JPMORGAN LOWERS AUTOZONE PRICE TARGET TO $3,540 FROM $3,675",
+      "title_ko": "JPMORGAN, 오토존 가격 목표를 3,675달러에서 3,540달러로 낮춤",
+      "url": "https://t.me/marketfeed/1093279",
+      "ts": 1796788408
     }
   ]
 }
