@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796799430,
+  "updated_at": 1796799588,
   "id_hashes": [
-    "8728d112dd2a5f5770e4cbe0b30c4c2f0b8eae845483f4761568ea1fef3810e0",
-    "0b686562f11b3d7418825a8c24d1837266d749e5e21441d87f2d5267e48c791f",
-    "7cb0910f67b0075b6c749f18447237f0d019500dee6d0e42de6ca9f40ad6d8e8",
-    "921c29b01e1dbd878dfe19260397459f18d905cfa6679f864e66849f13efa835",
-    "ab97f7adf68959e557850ab55907376aee25046bf3b295a958c1b329282eb9c4",
-    "0e58bdd5ee57e34edd09f807a1fb69a21779c56bf7cf98e50713bf83254f88c6",
-    "83297f9caba16de18adc8655454b12df8fb461276e1d6d4d3568f135a718c013",
-    "54a291127ee3ff5b29a3d2f42d8b36e44c28d0fb40227cd8cf67d62f96c000eb",
-    "069381152ff67bf69121e805151b8c8770ba2185fbedfd3eeed21257a95fbaa0",
-    "e52ab82a29c95fa490864af06b72c37f1af4bd5dc57b054fc038ec069eb622db",
-    "cd46134e2ef6009353f1f9cae4910f2a04991ac48fe8ae0371f29c17749c9cb3",
-    "d72a259e2d0281f778c88db833066bf82d8b23fee0918b8df9672c4e659d86bb",
-    "fcc7814a4e7715f7bca7742740be7d19e2d1250038cdc3eda78aa8119b68de5f",
-    "a8a6001178a289bf2d39e7e9dec05b6fbae87cfa786264ba6b3a764c7b212119",
-    "6653678b644b4ce5fcc2c509675841f83a6426a373ff4170ca1dfc2434e2df3a",
-    "c2b92100421528550db3c94cc7223bbe011a8c5d78eb7354f746da2f2815e09a",
-    "37b0cc8a8acf60c0f61a76dc7dd15db8fecddbfed3911362b09bf29ccd4434c6",
-    "ae3a9d6ec9f4049581c8373545039496edf83d35de6a57ffbafe35430f1c5480",
-    "eaa2d68eb3644301c2d394459f149fa35c982e570214802725a4c9bac4b41837",
-    "019eb209d00b43f921a0bd64b594d72209adac52ace80ee228b933438484879e",
-    "d69bbfb30544dac0af67c92c2a371f6565da4a67702755975bda18373d2f6e8d",
     "d289e7a503201a6b8ebd343647ef8ad83ef5194b97efccca402fa6a390983a84",
     "9d496cdb29fffc5cf8d9ef5fd810c73ba493f2e66733601a51770655d5e59fd4",
     "69115ff4b5ae7e7cb85e3e2dca0ad639829abf490d4e50b42a78565506e80c71",
@@ -4000,29 +3979,30 @@
     "2d391405612047920637249b4e9a200212dab87010a1d02d5d4039dab789ca4f",
     "28bcd4b1d10150c0d966d48ef5efe4b8a74c8e476041028f1acefa95a07151a4",
     "bec2b5964483b333baa324295753f46ddbf2a5f295a0dcfa3b4337286c8e00f4",
-    "d2f48c7cb5df178568acffa59d8d0dbb0c518cdaae983e9aa3b98a06cbbf2902"
+    "d2f48c7cb5df178568acffa59d8d0dbb0c518cdaae983e9aa3b98a06cbbf2902",
+    "fd925cd35dddf339b3d9cd7dad73900c369f42b2560dca27b60e83a122ae4f5a",
+    "b47a27b6903133e29b43d8916ba346d7816ea61142a889e39f50edb7c4102e58",
+    "d311dd0faf15018319853e5abee4f6c7745af94652c4106e51cce1fd73780827",
+    "966a70af32c9adac59ac3863a79a008520941dd7f678e3019e39bdaa2c0e5f4c",
+    "04b7af75fff67f44f1156d360c8fcdbafafcaee359fa8d445df5954187e1b150",
+    "f9190becd125dab2b3f7007126920ddccac703848dd5e088bd04f483d00c6079",
+    "451923cc2264c857eacb3cd4be36179baa8a2a1bc4318cc3c12125df88f4d19c",
+    "4e338441f38a3c999368f57f954ded6cfee6cabb4008f8fb992e020286386ca0",
+    "7e5c95faba710456e71f73786c85a10e9111c2731431c2881b1fb99afb0f025f",
+    "c69045be16d0bbe11aa07677e1183e1eac57589be24d6e71c19b5e57acf7379d",
+    "2ec46071c384f83ed2fe946710eed91eb5ff0136f717062222608c7c1cf53e53",
+    "55f351dc79f4f03b64f59c771c17d4e04c5382aa135bade1144f786f992216d4",
+    "8f64b0c523c1442c1db7817f6bc85e7f57a35c4ed04b35433f762b5c9a0af356",
+    "11bc56920c6ec434f5c1864a291867d2cac86fb471112913a4be3a24514837b7",
+    "b5027c8368bde523a0cc4d62befee9f14b7b91fe6c6e3b4a869de8cac347b3fa",
+    "a03929a2227541e889adc7a1bc069de84e1d93b2c0c344f298f8780dd353c2ab",
+    "757b4197af04535afe7f62bbda992cc988653ad43c81be003ada862a1a9f551b",
+    "c3d0c87a674f52d475e0ef037cb77884fae00da1630145276e54c14348f4bc7b",
+    "95fbb5a69b2cd16c607acf6d44a55b0f32e59ca1b85c0360765cfec5cb741304",
+    "f8e54cb95e4d44112495339d6eb5440945e89cba66639d9f1f5d77a983d62473",
+    "59b6304dea4ce2609d68ae7625ee4164ca27a717415610243eb507a8feb91848"
   ],
   "title_hashes": [
-    "916bc55497a98a3389d37ea6c82b4450102445cb57be46517632155d545e16db",
-    "de84a6802b623de85408da34519c923cb157f7eb5688f468927828eeccc47a7d",
-    "c32af8f27c64e8f60da8653ba2633a06ebeb646fdffdf9b3d647e4a35af7422b",
-    "b2c8b71d1ab9f29f014586d06ed9dde5d4f2d34842a4b7d04ff49ca1e3e39dca",
-    "b2af7d8e65c1f0353cf28659f06051e51b1ae50f714bc13d16e8d92dc8b1096f",
-    "585240e52e33dac6c36a295f553cc3cefca0c9ec67195aae9a49525286ca697a",
-    "7b892b755d8405544828c1da5bc6b194cb632039620af943c6a1939a93008d0a",
-    "6e43991b637a529a1f640f83836be590e88f59e2cf768cde7b9a75cb48660ae2",
-    "29cd3151c5de0741a93f376d1def7741232ee8b40058e3310f8daefb70b0b677",
-    "5e7e67b4d4e6720b18787a8b9b79e5589b0c1754f07088af775071e906491b27",
-    "e0f4432a806e42d2f78084b335b86cb7141e177ab97716455540ff2d60ce65b6",
-    "a8d49bdce6cd64b46ceb67d3f7c2942f24936096e9c738a461f055e65d7c943e",
-    "b32acf7a28fa225de0067577a9d63e4915eedb85069748819902d93f38e45111",
-    "0e34a48b5c193037952fb502ca79b134ba9c5d0c1c09c1c95c8ad6a034ad9a96",
-    "5f037b341d19d6ee93e279fba613b4d46a13141e2dfc5eb7a4e63a736ba54243",
-    "da3f637eb329ff73d2d750a48d1b7650e9f48e936a0ea85dc67d95ade0006f45",
-    "c511ff349d20a81d9752296a2edd24ab3cf300ca6820800e0c7f47ae5bed5bc5",
-    "0b01184ff01d794f22fd2ed84286e24577a744089d42246f780abb572cc480ad",
-    "af08c67f508987ee0447499693620ed40ac62a39700272552776490cc33c0d5e",
-    "ec69b49cb60589a4f68060ed5e1da4f32237091332a41149b7c66620fd8ff70a",
     "915571838be60d54ae6e349ced2449d33974ff8bac0995c5cb91643f5a4aa244",
     "88d55d9a923fb58bad73302f71def0c059b367b7d0faccf28c950827d4b4636b",
     "4be45dbb1133328c7573054f92a53bc788bac831383e0fc357ce2fb2b45001eb",
@@ -8002,51 +7982,29 @@
     "9f0d2dcb4a655baddc00825e87583be917eb16d946a0088c845316941fb3e92c",
     "a6ced7a7c7118cab371f18ac9f327d3bf3701f12610fd250ac11e3d2f340a31c",
     "22f3786a17bc70954c6f3b7a59272641ec3f7be04fefdb0b3a1f0d6dd330e3eb",
-    "84b9aae96346e5184e1fd048de44a4d3f61a5afbd9855d525fdd4e04570c375e"
+    "84b9aae96346e5184e1fd048de44a4d3f61a5afbd9855d525fdd4e04570c375e",
+    "4d0d772d91914ab9378830ba77c731f3232e179f7ec7451bccb56a98b0f75d1d",
+    "31cd1e75aa507bde0aa2ff561bb9e19bbf86736c00ca19f2af6a11ba035de3ce",
+    "f96cae5a47b5b3d6bc40d50c8bcbff0ce878226e7021ff5e8ea2350c59b602b1",
+    "94a55a42fdb42eca364569c48fa1bec4b45a7674c09b2dd05a7b515a9c2b0809",
+    "75acf1939ef9c4422d3d966ad2b4463da24ed04ca3833016c1aafc4129a8c90f",
+    "5182243a7a0b4908738405c503abce43fc0c143fd1148d21c044659494f4eb36",
+    "7874bd8a1fcaccb054478d8688cff6de66129d4777107cc4ac3762a623e6c32a",
+    "4a92b72988e90206e061759de60f2c8c7a3f43ec76e2c9bf5ee251268dc4b3ac",
+    "3149919d3cc30bbde2d76202c15cf35bcd6b2a8cb2871868a3c32cc51f0518e8",
+    "6d2ef90a9101318b9eeb68dea36a67e32f89996326e6484363fe5a762dc1712d",
+    "093cf93085353973535364f1ef6b4c63c2805deb23fef6359db0417bcf397474",
+    "83cff2be2a6d9a2596fca6900e916df893d22c0fa896ab5104395a4446e2556a",
+    "871be135e5cfabf19c2c1f29ecf32625874c4c9b8d15d308eb713b6ef0f86e06",
+    "ebdf290d7db917cc72f87bd857304e59a9d3c2ad86c16b9d78b7b739b4ac76d6",
+    "d5f03595fa041852ea479d9a8f12d9de6da95858dfe14616106cb988cee2c3ed",
+    "01e9e436061d32adfd6fae3579111fdb64d3c3c1cef374e5c63c15453608e861",
+    "d9a70ed7d2915c7ee373c01a98a0f1ccc15b75ca59b2527135e71de3f6894965",
+    "998561b63b767a3d399926bc48847f8ca1a57f1d59f67e97d6bd77014d94d147",
+    "2f5ab20c4381ef529336dae9914de02b39f6acd81e433acae95178ef63313c8d",
+    "c63be9c3a3d02192dcb18a7a3dd44e3690531ecd8c881a77c4e67bd6c910b447"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 NYC MAYOR ZOHRAN MAMDANI PROPOSES RAISING TAXES ON RESIDENTS AND CORPORATIONS EARNING OVER $1,000,000 ANNUALLY.",
-      "title_ko": "최근 소식: 🇺🇸 뉴욕 시장 ZOHRAN MAMDANI는 연간 소득이 $1,000,000 이상인 주민과 기업에 대한 세금 인상을 제안",
-      "url": "https://t.me/marketfeed/1092899",
-      "ts": 1796748237
-    },
-    {
-      "source": "CNBC",
-      "title_en": "‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators",
-      "title_ko": "'사과, 사과' — Jensen Huang의 상원 의원과의 실수에 대한 격렬한 Cramer",
-      "url": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
-      "ts": 1796748326
-    },
-    {
-      "source": "매일경제",
-      "title_en": "골드필드, 노던스타 인수 개선안 협의 거부당해..신중 접근",
-      "title_ko": "골드필드, 노던스타 인수 개선안 협의 거부당해..신중 접근",
-      "url": "https://stock.mk.co.kr/news/view/1213738",
-      "ts": 1796748395
-    },
-    {
-      "source": "The Verge",
-      "title_en": "The Apple Watch Series 12 has returned to its lowest price to date",
-      "title_ko": "Apple Watch Series 12가 현재까지 최저 가격으로 돌아 왔습니다",
-      "url": "https://www.theverge.com/gadgets/1051670/apple-watch-series-12-magic-mouse-usb-c-deal-sale",
-      "ts": 1796748399
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "iOS 27.3 gives Apple’s Calendar app convenient new advantage",
-      "title_ko": "iOS 27.3은 Apple의 캘린더 앱에 편리하고 새로운 이점을 제공합니다",
-      "url": "https://9to5mac.com/2026/12/08/ios-27-3-gives-apples-calendar-app-convenient-new-advantage/?extended-comments=1",
-      "ts": 1796748568
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Intelligence Chief Warns of Iran Plots If Spy Powers Not Renewed",
-      "title_ko": "정보국장, 이란 스파이 권력 재개하지 않으면 음모 경고",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/intelligence-chief-warns-of-iran-plots-if-spy-powers-not-renewed",
-      "ts": 1796748660
-    },
     {
       "source": "Benzinga",
       "title_en": "Cash Burners Like Lucid, Joby Beware: A Fed Hike Could Put Speculative Small Caps on Notice",
@@ -15004,6 +14962,48 @@
       "title_ko": "'미국의 AI 기술을 중국으로 밀수하면 발견될 것입니다': Howard Lutnick이 Nvidia Chip Cha에 박수를 보냅니다",
       "url": "https://www.benzinga.com/markets/tech/26/12/63982333/lutnick-nvidia-chip-smuggling-china",
       "ts": 1796799429
+    },
+    {
+      "source": "재경일보",
+      "title_en": "[마감분석] 대한광통신, 1만 5,370원 마감… 전일 대비 0.19% 하락",
+      "title_ko": "[마감분석] 대한광통신, 1만 5,370원 마감… 전일 대비 0.19% 하락",
+      "url": "https://news.jkn.co.kr/post/1153887",
+      "ts": 1796799453
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "French finance minister Lescure: 2026 GDP growth will be close to 0.2%",
+      "title_ko": "프랑스 재무장관 르슈르 \"2026년 GDP 성장률은 0.2%에 가까울 것\"",
+      "url": "https://www.financialjuice.com/News/9886262/French-finance-minister-Lescure-2026-GDP-growth-will-be-close-to-02.aspx?xy=rss",
+      "ts": 1796799456
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Veru outlines Q1 2027 PLATEAU interim readout as it plans Phase II sabizabulin trial following FDA meeting",
+      "title_ko": "Veru는 FDA 회의 후 2상 사비사불린 임상시험을 계획하면서 2027년 1분기 PLATEAU 임시 판독 결과를 발표",
+      "url": "https://seekingalpha.com/news/4680618-veru-outlines-q1-2027-plateau-interim-readout-as-it-plans-phase-ii-sabizabulin-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796799515
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "철강·석유화학 넘어 이차전지·미래차로…광양만권 새 성장전략",
+      "title_ko": "철강·석유화학 넘어 이차전지·미래차로…광양만권 새 성장전략",
+      "url": "https://www.news1.kr/local/gwangju-jeonnam/6381402",
+      "ts": 1796799581
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "구글, 올해 국내 검색어 1위는 ‘제미나이’…민생 지원금·삼성전자도 상위권",
+      "title_ko": "구글, 올해 국내 검색어 1위는 ‘제미나이’…민생 지원금·삼성전자도 상위권",
+      "url": "https://biz.chosun.com/it-science/ict/2026/12/09/IIOHVM27CNDRHFNZN4KXNPAH6Y/",
+      "ts": 1796799584
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "France Fin. Min. Lescure: Budget deficit in 2026 likely at 5.4% of GDP",
+      "title_ko": "프랑스 핀. 최소 Lescure: 2026년 예산 적자는 GDP의 5.4%에 이를 것으로 예상",
+      "url": "https://www.financialjuice.com/News/9886265/France-Fin-Min-Lescure-Budget-deficit-in-2026-likely-at-54-of-GDP.aspx?xy=rss",
+      "ts": 1796799586
     }
   ]
 }
