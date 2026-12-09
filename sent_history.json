@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796819198,
+  "updated_at": 1796819356,
   "id_hashes": [
-    "e773472e075fcf77c4863adf8c047f942e249c3c5a58718743c0407050eae868",
-    "9e15d1411f1743ff4d26030c97e02bd61defde42d4f3db3550eb462482b60379",
-    "3963a2660900c6e2a6983eeccc745a881035d23e5fdc7b573e9efa768f57f369",
-    "202ceadd672d8f08cfb16c81fe493ea346a57d39412caa63b91d09416a8a0c87",
     "738e6f3160fd53de967d901345de30a04874a29433a9199869d79627422cdbc8",
     "11e87fac6af00493a1ce3ca5ffac856d194e46bb4bd9437018fcd447c3f10fd8",
     "019541634bb33b484ee6aef4c23686d31984453bab28f4410e7863a243af22d0",
@@ -4000,12 +3996,13 @@
     "502aa171f89cd4fec7d56d89c4172a6f449b0a45f406a641f046614b1dcd9417",
     "aa39d3afbf2dec8592e37d9136fdc96d12f802d259dbadcc915f167d4c8bac9e",
     "dbc4777305395f797d174fc018e69f27c0d8b718e7fa4d3aa28595a8d2cb5aa6",
-    "fcd3e1217337fc834ff893543b54714b090ad20589e4d7f4e4715d348b468970"
+    "fcd3e1217337fc834ff893543b54714b090ad20589e4d7f4e4715d348b468970",
+    "7357cb7d56588b7c03b000e22959405864b86287f9e54655b2959b5ccaa35963",
+    "7c92e61d1d1110a13290cf502007537398fd9bd1d9e37a913d0b9075cd94a0c3",
+    "b5f047450016fc0a02a28ad38117256f98c1d8221ecea45a6264cdb6e0f6fd63",
+    "858d06e3700cbd3e27bac0b800a82182c2f2c9b1b658ebd2199577df02dcb621"
   ],
   "title_hashes": [
-    "e27c487bace3abb3bd231c12a44ddd7de40d856d11091261db1627b099ba9011",
-    "9e536664bf0334f9b40404f238e365975721a69a5351961e82c1ab8a3dbba236",
-    "99f7deedca27b6f0da4f3494c04d4ee9f5c1f2eb07a348f23915d8b9ceb0cff0",
     "654ae73bb03cc80cf56ccac89e5bee025f6af49c055b4d5acb085ef51ecfc7e1",
     "518a746add98f08fa4ae3e271a18a37fb2b1c034d8fb7c896ba178edcffeeba8",
     "2023989a598d507fddbf3af77dd507947a1b4a669b88e8b5cade56f78d21390e",
@@ -8002,16 +7999,12 @@
     "e789c0c930503d03560701b206c5de18bf9a8ee95fc8ecef1322db0941769221",
     "f3edd3568257724aa51f75fd555df26a4db48f70763a66940fea1a39046edb9e",
     "c3234f05ae4881c660f3f41226c9bfc4292dce1cbb6496f15312465737f44f50",
-    "a019199bb6fd76f1de1943dac30b42bdbf5e5b7c9b3272478d1bc86dd6253707"
+    "a019199bb6fd76f1de1943dac30b42bdbf5e5b7c9b3272478d1bc86dd6253707",
+    "ffbd6e8df4afb052fdea1e4cc6d9295a4da030e2d1bba21f94504fe783404edf",
+    "671f54121e293b6dff570a6eaa156151df241802d64d74c71656eb3ddb4cce34",
+    "bf11eb36ef7f9850f5fdf06bd087bd5a5900aa2b0d66edb269493265c7cb98f9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "원전 지원금 140억에 갈라진 경주 감포…주민 집회만 34차례",
-      "title_ko": "원전 지원금 140억에 갈라진 경주 감포…주민 집회만 34차례",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6380440",
-      "ts": 1796767896
-    },
     {
       "source": "StreetInsider",
       "title_en": "Casey’s General Stores beats Q2 estimates but stock dips on mixed guidance",
@@ -15004,6 +14997,13 @@
       "title_ko": "멕시코의 인플레이션은 예상되는 Banxico 금리 보류를 앞두고 상승합니다",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/mexico-s-inflation-ticks-up-ahead-of-expected-banxico-rate-hold",
       "ts": 1796819044
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Stocks making the biggest moves premarket: Lululemon, GameStop, Micron, Nvidia & more",
+      "title_ko": "시판 전 가장 큰 움직임을 보이는 주식: Lululemon, GameStop, Micron, Nvidia 등",
+      "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+      "ts": 1796819355
     }
   ]
 }
