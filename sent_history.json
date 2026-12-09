@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796836706,
+  "updated_at": 1796836869,
   "id_hashes": [
-    "9b156fe6dcd9bb22758b83995f8ccf09ff0264d3f6cdff5b78972b8f28326b4d",
-    "46b38d1787ccd2ded221d70bdc2e63bc5e13400b3b087dd74bccbb9d433cd281",
-    "770271b46b2e4148c788fd49f7e6c02bb0df0eb0f004d2b2d8a2b97672fe7f03",
-    "0a8323fc3a2a41de1702f6ada612f0558ee7b0c08a92f4458411979a805d3133",
-    "03a38fd8f748d523893eaaf1c9d48aa9fdd4c5ac43ab320ccf37350f01b64812",
-    "80f78d45446921e153ecfc4bd91a76317feb7daae698ad10e7c4cdb06ec9ce29",
-    "948c450d8533f6e36855548bc41c849b16573171e2c800c8b6b94a850fad18b8",
-    "4b320715a35359dcdb053ca8d3a4a15ee1b1a3ca30d8c303009f091e9ea610ba",
-    "0a94c1328aedb9d1bfa7c3cafa81aa5e007a533df7221254488176c5a6846777",
-    "49f393da66398196a622e2fea163fb227fa59853318c3fa90e965198cc21c335",
-    "4b3eb3d9a56a9283b933825d2147f417a6904564cb5f7368643af8e154da2ba1",
-    "1ae30d894016333a9eb1e3adc1bb3b807809c75249e91fe3c26f1d08ed17983b",
-    "e2ef798603925d085f92261d7217750bcaaa0f17d6c78f9d13166db6279986bd",
-    "96d8586a43877b02b069868672e19313df68535e9a3af778a51a218bd7a411fe",
-    "4daa83b64995999bb1e00514aef4d6fde4ae088589a493ab516aa14c83584de9",
-    "7a2b2d9ad8b23e0cce612e69eb66544dd6f20685133f473ebc3e200ec0950fb1",
-    "ecb5ef4576b989e123493e10c6db83560a30cd402f819f65a346d4faa489e022",
-    "3cb26d2f16888719b42b7a19be0e0fade41be6d1fb5d60f811959377b0af961a",
-    "da639dec3ea000c04019c8a203bf5444e7c682e99bed27ed687812a47abf6d43",
-    "c9dd54ab12991f95bdfd55ecb8fe3a569e94d4743de2f15eedb61ac39e9d299f",
-    "dd31c54ce8a39e49210b335d8e90ee1fb0fc471cf486320196a6ccbe70d7d7a8",
     "c59fd530231c68d392fea2867e85dd9499aac71496c9e50046cd8883231070bf",
     "7d082059029c90ae5a9196e7d439533a20dddc854f351baf0f4ff747440297d7",
     "b3ed71836bfab0f2714264941fe681bb9845e47c062f3a11ff1a49f394f80302",
@@ -4000,21 +3979,30 @@
     "c9a26e50b6803fe0bdec9f5a87cf38db0d2c0c947c241752ed56e0508fd4d544",
     "3dc1ec0ee5bc4b0608d743992bf5c0774e9edb13383fadc20d3b7d5df16ce9c4",
     "33798b2bd55343cf5bcb55aa83032e47ea95c43947f4a20e0e6ed2625114b2fd",
-    "a19088bd5ab8695ce02dc7a875289e8b687f4b0ba26347a3baeb485dfaf37e39"
+    "a19088bd5ab8695ce02dc7a875289e8b687f4b0ba26347a3baeb485dfaf37e39",
+    "da1a48fd065a1c5c34f8beceb20cbb02f260537976ae32d3ae85c9d89ec7c1a9",
+    "fffa4683c07732ff678ba5a8d82f6b6b507287f0fa673d40efd8ed3482f42afc",
+    "b5b53a5b4754fbffec47d2c49ec258a12e0e74101b2edc20dfa25cea3595b419",
+    "8b5334e7119589d6bed1158b4e5a115c9f081a2c3611f4e5dbf6263e8612d870",
+    "145ceeaf569bd4ea5297f941d967559ad5c2a8643a2c8ef3e2946f77a794c69d",
+    "b06ef91ada86ea5dbed8b2d50961103c5871adc1d35c8b2fe536d51e842c366d",
+    "ca0920ff8e47f929d531f9513f1460742d1a973acb3b697a43542fee8a00dbaf",
+    "a550bef33bd250af99dff11ed753060561fb480402f80ef73a15dcc83cef13a6",
+    "8bc2d2223d81f3a941e8cf9d0c536177e1dafa39e3374deeff3c7464453ff943",
+    "6a470c2340ccd1a6b94ee9ca4ee00b66dd15740ce5f012136a02efb3ea7fe186",
+    "40f54dabb03af2c2cb22003c83c035fab05906bf1ecd052fe516b0d2d333b37d",
+    "6e6fa8aff44934006ca84f03b50a7b790a88ab8b732b5d25f49ab5706ec018f1",
+    "99758b11d853d49ddfa97d2583340aa0fe7f0284da643092025428b06b9106cb",
+    "889357ba3a7b0aecf2a01a78b08c1d42f41ed4549bf35c561c55275bad1acbcc",
+    "2a2fcfd8e826e67c3c9bd5e9633fccc3a34c8a3469d65d5c38164fbb604301f2",
+    "37044f82d0dafd742e710492884a56bb84539f92d2c2ca4a3f5a6ea20c619e28",
+    "46e894630f8e47cfab8346d6dc3a506103fad6183054897fce9ce0db590d1058",
+    "6d5dfbfe02a13922488349a6fb040fc9b17b8ad9436ec9e8c4260bededfe6df1",
+    "5e7cc079878c2c1b4f7223792e289bf06e6fc41b3e2223d95234cd16ece31ef8",
+    "f93e922c3cb5d5f363ea6f9d58ccecff35b58c2265f019c19f0f7d632d4b106d",
+    "6f86d9c1469cf0d1bfce19ea362ac0ea75ad87d626756682f619409e78599015"
   ],
   "title_hashes": [
-    "cd94c5e8f2ed7888a8e7b36e5b6e5cff9660afb3d63362746a27a195e5dc0faf",
-    "86066daa38ae5e68ab735c949a69374f308c18c15ed250fc442b53adcabeebb3",
-    "d344c9e9e72882fcf7884dac645c170c988b81afefe78aafa5686b083004e577",
-    "34bae711addcadf5d9ccdfb806100d7b83de93100f2f0973d97223cf6f265dfe",
-    "22d5def129115da27fd684613611af236fdab0df3a921f381a1f5aced38e2c44",
-    "6d93b8e0b258a6a4ef6b45ce687a5f107c1d45d0306e1e0460551eea7eec484f",
-    "232640957d1b92ca3efdd27cebcb4732c0515fe40c22431da8a45f92c58601e0",
-    "579e3838d851756e6d5b7400bfe48f659010e270bc1a16d3cfff10a8385d6813",
-    "ebf44edee651f68fc1da68d7f6b3d9f754672d9be56453b9e785dc8847531f3e",
-    "07e50b4f04f4f22f0e073f5e5ca30c83e2cb949780ba3b135eaa54e9a394eaa0",
-    "ea66b6f3fe73bc11c2dd133fb4bfc41da04b6eeb28c1f33c3b1d25ff46fe625c",
-    "15d48288816d86fb451bbe5beed3c7e3f143549b789293771fc6b326738f0269",
     "d706ee8cf9b35a223673bfedde0dca643c1c50fc7d2bb8f5ff209efa54648be6",
     "88e2703f1fb138c44c98a90252adf1090195f64b7b8171077c8cb858063558fb",
     "f174cbd634b6f1fe4d83855fde301399e5a2f555dda34977d8abddc8935ec078",
@@ -8002,37 +7990,21 @@
     "d29a8720e691a801c8fed69970b5dc4a027b0241551d238e28bc4852ca1c9296",
     "a008030ee4038045cd9e1a78e7e178289aa3803883ab4d7dfd1026c0ba399fb6",
     "885cde9bf60ca2d6623ed4560bfed1e845cae572d4fbe03a6adb5975773f5be0",
-    "dca7156a31cbbb3d6a947a86ff9f05ce4041d094cc02910b147c75eb75f0a92a"
+    "dca7156a31cbbb3d6a947a86ff9f05ce4041d094cc02910b147c75eb75f0a92a",
+    "44684f2f1319f5c18cabbbbb52746c9fe138daf7173923b388909e6d41d182c1",
+    "bd052d3892edfadfe1f574a40d43a2cdc1dec095db1ce412892a11ae33547227",
+    "81333089b048480739f93f85bdd22509c5d45d8a460343dcfc226a9502ecc885",
+    "cafa75aa25305fa99b6405b9e422f50ec106deb14661795dbd787d84ff1d65f5",
+    "888637cccd3f26af063aab5de35299375e6e20f83604499a93e43fba39e774bb",
+    "1bd1398dacee2b32f04c4d06649bd342d6e6893758f9a2408c41b922561d0bb2",
+    "0daed13f60282cb7d89b2c374bffc0f714d95b612921562f1d378fa2e8546860",
+    "1307eddbea9819be279de27514f76ae8a178811136f84c333ffaa6e9744d2be0",
+    "16b117d405e4210032c27ce1d7512bfc7be52721723531ab2646e9714c1a10aa",
+    "a67095e4220e5e7f35c7a8082e71e5acd6e24648dffc1464263353a02fa3aa9b",
+    "54581c3a28ef9bae9c779737f4106db51820f91ace672b1894bc3643b60cfd82",
+    "42ccd86aa9a38e8b46fab650f2a455a96825ab59c980d1d8b0307287ed21c7af"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "[RM] [단독] ‘겸직 논란’ 이임성 조작기소 특검, 법조윤리협 위원장 사임하기로",
-      "title_ko": "[RM] [단독] ‘겸직 논란’ 이임성 조작기소 특검, 법조윤리협 위원장 사임하기로",
-      "url": "https://biz.chosun.com/rm/rm_legal/2026/12/09/UCP2VNYOURBKLFP4CMDRHFVCT4/",
-      "ts": 1796782620
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "INDONESIAN RUPIAH COMES UNDER PRESSURE, DEPRECIATING TO 18,400 PER US DOLLAR",
-      "title_ko": "인도네시아 루피아가 압력을 받아 미국 달러당 18,400달러까지 하락",
-      "url": "https://t.me/marketfeed/1093234",
-      "ts": 1796782623
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "RBNZ ASSISTANT GOVERNOR HIGHLIGHTS FOCUS ON CURRENCY DEPRECIATION AND INFLATION",
-      "title_ko": "RBNZ 부총재는 통화 가치 하락과 인플레이션에 중점을 둡니다",
-      "url": "https://t.me/marketfeed/1093235",
-      "ts": 1796782626
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "SILK SAYS NEW ZEALAND'S EXPORT INDUSTRIES ARE BENEFITING FROM THE CURRENCY'S PERFORMANCE",
-      "title_ko": "SILK는 뉴질랜드의 수출 산업이 통화 성과로 이익을 얻고 있다고 말합니다",
-      "url": "https://t.me/marketfeed/1093236",
-      "ts": 1796782628
-    },
     {
       "source": "MarketFeed",
       "title_en": "SILK SAYS EXTERNAL MARKET FORCES ARE KEY DETERMINANTS OF NEW ZEALAND DOLLAR MOVEMENTS",
@@ -15004,6 +14976,34 @@
       "title_ko": "New State Capital Partners가 액세스 권한을 획득하여 성장의 새로운 장을 열었습니다",
       "url": "https://www.streetinsider.com/PRNewswire/New+State+Capital+Partners+Acquires+Access%2C+Unlocking+New+Chapter+of+Growth/27456076.html",
       "ts": 1796836705
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ECONOMISTS AT BNP PARIBAS SEE A “STRONG POSSIBILITY\" THAT FEDERAL RESERVE CHAIRMAN KEVIN WARSH WILL ANNOUNCE TODAY THAT THIS WEEK'S ECONOMIC PROJECTIONS WILL BE THE LAST.",
+      "title_ko": "BNP파리바 \"케빈 워시 연준 의장, 이번 주 경제전망 발표가 마지막임을 오늘 발표할 가능성 농후\"",
+      "url": "https://t.me/marketfeed/1093633",
+      "ts": 1796836808
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAN’S ARAGHCHI: US ECONOMIC BLOCKADE WILL FAIL, AFTER OVER 47 YEARS OF SANCTIONS",
+      "title_ko": "이란의 아라그치: 미국의 경제 봉쇄는 47년 이상의 제재 끝에 실패할 것입니다",
+      "url": "https://t.me/marketfeed/1093634",
+      "ts": 1796836816
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia Turns Positive Ahead of Deadline to File Delayed 10-Q",
+      "title_ko": "Nvidia는 마감일을 앞두고 10-Q 파일 지연에 대해 긍정적인 반응을 보였습니다",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-12-9-2026-video",
+      "ts": 1796836866
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "IBM, AWS Address Quantum Threats with New Security Services",
+      "title_ko": "IBM, AWS, 새로운 보안 서비스로 양자 위협 해결",
+      "url": "https://www.benzinga.com/markets/large-cap/26/12/64004347/ibm-aws-address-quantum-threats-with-new-security-services",
+      "ts": 1796836868
     }
   ]
 }
