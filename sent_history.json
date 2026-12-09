@@ -1,17 +1,6 @@
 {
-  "updated_at": 1796816410,
+  "updated_at": 1796816574,
   "id_hashes": [
-    "09a55752a250d80889a0aa4d84edec93aed2f19d7677d013f4b1cbd11a15fecb",
-    "6ede6ac5e334a079db7094c5cdfc66bd64fd2773c6f648569b5a47acf50e0122",
-    "4853583b6bd81a62dfc8753546b94c5a57fe9a1e767e8d9698ed5f7b03dc5dc9",
-    "032061a010bd8702aed0fcfa2d6427ac396b05379941d68a5d12d0dcb4fdcfc4",
-    "fa1150e97b7a09a6cbda236e5d22b51fc3bb678623a1226416728e9c8ca847a9",
-    "1f03fcb63bb460461799b8167cab5ea3d6f96a7a8f8d7030fae39d087b74d55b",
-    "993032940d80bc040704fd4b117f995d9cb9ee0217b98eee36058e13efc87661",
-    "840d95f8dc49dbdeda3c4c8fecf8a01aeb731cffff4a785ec03b5ee3a7530a37",
-    "e8b244339661f3045074dd647af5cb9475efa1749766895826c3272be91334e3",
-    "0fe6581630cb061994b541d949b446fd9baa0ec95e26991ee02ecdeaaccb422b",
-    "2e4fb7a74d53887f8232076a80c337c36f57455dd5c5b0dd78579f796fe59e7b",
     "5d517c0adf0ba0cb143ee001208e54bd548c9c8c70edf5cd107350a0bcec92b3",
     "24a4571df47f817eebf5faccf091bddce69533eb8c7f116ca59c32339c9d2f2f",
     "2676bf2cb6860ed393c10f73a2b255be210208ccfc64015a11377b9866b3b652",
@@ -4000,19 +3989,20 @@
     "372925f72642399a34ff6123763404ae77236d315ce09ffef18f6573bf5762a0",
     "0c1ee9ee3b9b3919809fb4a2943c314fa5e8504c6828e40afc278e4edd892584",
     "8a3f0236adea66f396695a1e7c5e8191b7f51a08e16785a598b7e74ee8f4d055",
-    "8ce04806dfa47f3aa4088e9b02d0dd9dba2ba12819eb8083aff12b16470b5621"
+    "8ce04806dfa47f3aa4088e9b02d0dd9dba2ba12819eb8083aff12b16470b5621",
+    "e01325b97f5970b3a8c8d1522293719a76b6b97f088bb377d0914b71abf14c49",
+    "1e488ca8a8bf9bed38faba7a9a560a45edeadb27c8386774dc86e4ad04e952a3",
+    "d9dfc821f60d4ba9c05c4dd6b01803fbf9c0d55e8dc2142f44a1ab0e6a8b22c2",
+    "74d23a1fae7624cf1e452a030d64c02a1e7f79866710f262b8c045297ec66dbf",
+    "e918fc0ae8282d7473e3556bc91b7160c7ce2e68d26266f729bcfcf7dc545b64",
+    "e499d64829ba99ebbcac5b1b892a66366c3f1c241975f3449b1c9f06a049502c",
+    "2280d097db6aa57317e15a0a36bb20d3be46308492e94428eed3b9be339333b4",
+    "b107f67c6642f329e4d43730a7f2883f5253dc6fbe97a8d5336e5cda9de1c0e7",
+    "d04c2bfbc75209be6318d3085a88cabdbb197d4c633f944efead5021f03a5701",
+    "c5f69552236386e76852ebdcfca347ccce34c529e03b2ae6ef8345025e926527",
+    "245afd322d4f1145e3bb8f4728966f83214313f8ae76bcc0b23ab9446cf6b074"
   ],
   "title_hashes": [
-    "ac7a2b7262c7a4a3b09751aa3dbaa9ba140225f514a376c6bcd956855ceed62e",
-    "a87949f26e37fd2b5bccc87d0972f96d200f54b955169ac51eea3d67c2c15c51",
-    "954a3a97daa415de5985a6974140d37ad954a89a2a9ff9033252bac22717b67b",
-    "258048f03762b0d40833c76d2fd34a0c344ce13a4c3b5acb22107d81e0d70e63",
-    "562b33b629ff37b8b5ff529cd5fff39b7656d26ca97ef9b6a238f16e9a3e2252",
-    "9326d5fc88e5e9a21428da01f0bbecb80560a7435f84a1c89f3c6b76f0b6d747",
-    "aa610488013a825a0a600c2c420cdd74c848f3d7c82ffced9355cad4d0e100b0",
-    "aa15854e8a4d6472966bcf80ff10725dce295b907a40b611b57a781b234858db",
-    "89a9cca7b5b5e06859437183fa950043267557b74a99d704a0f7e734cc2dfb3f",
-    "0e1ee87b494bceb510c0d742fd59f6bed5fe8bfa2d861775382fe9b2f652bf76",
     "fc672c44ed09c5b4b44c354019c26ed08ffa3fa1b97f2b050088984cbe7b3004",
     "da73e0d7419e856b63bb9a272bf4ca93f7b51d138dc73475191f35bf7d7ce1d5",
     "b69400fdfa842913158985ffa84224a7b6736f16ab6e9f476bb86122e727e1be",
@@ -8002,23 +7992,19 @@
     "f05445021cd9c7832cb8f2cb151dd6712923613e87d31538cf822f46e84fc18d",
     "8a3c1647669c9ca16ea6cbbdc4d987fc079fa1cbf2626c103b5668e146f4e81b",
     "1e3ab78591f1c632560a73e14d3c818d287ca27c73c6c14b9a21dc88d38a29db",
-    "c66c1a680956aca38fef352d5f1b57b05551385b35a42678c70685316ad780de"
+    "c66c1a680956aca38fef352d5f1b57b05551385b35a42678c70685316ad780de",
+    "f5e70f42007d36f778a12196986754427fba549a8cb00280bc70af5dda9776c5",
+    "d145893ef0b64c0fd1d91a96de5952745dc1692ea2d999528d3b929236ad22be",
+    "cbd77d5cf55865624605255d1434ef48d008566b8985d4dc061487452e3b596c",
+    "4b83b7184c94d9089ba960b40e41766db307711595c8d2ae4e1558b82d35c188",
+    "570c51e7fcee911e30c6ea8b7521309d18b14365207c7f2429a4abac9c5cf263",
+    "4cfe914a77259e50f3fb138804f9e7fb1ba0d2aa255fe567d517ce4e2ff1eb4f",
+    "c3514bbea6ece87f5b6ae1ca2e337360cdb5357087899137b7a38d4dcd311749",
+    "c8102dd38b257d3ef3dc9e2b2b9042685431eb2d9f6bfc41776eadb9ebc28664",
+    "40aa0d831fbea4462af39d5e25894b493f65a56ef046c0d710625baaf18ade72",
+    "59148b2f3b9f5bfa275c0d0c1b92f45f27cac28df6b7a8ae427d2f674f5007d9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "American Academy of Dermatology Association Initial Reaction on FDA Sunlamp Final Rule",
-      "title_ko": "FDA Sunlamp 최종 규칙에 대한 미국 피부과 학회 협회의 초기 반응",
-      "url": "https://www.streetinsider.com/PRNewswire/American+Academy+of+Dermatology+Association+Initial+Reaction+on+FDA+Sunlamp+Final+Rule/27451869.html",
-      "ts": 1796765690
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "與, 오늘 최고위 대신 '청년기구 연석회의'…고용 한파 해결안 논의",
-      "title_ko": "與, 오늘 최고위 대신 '청년기구 연석회의'…고용 한파 해결안 논의",
-      "url": "https://www.news1.kr/politics/assembly/6380277",
-      "ts": 1796765693
-    },
     {
       "source": "Bloomberg",
       "title_en": "Lululemon Trims Outlook, Turnaround May Take More Time",
@@ -15004,6 +14990,20 @@
       "title_ko": "엔비디아·브로드컴·ASML·에어로바이런먼트·게임스탑 등 오늘 시장 주도주 집중 분석",
       "url": "https://www.barrons.com/articles/stock-movers-2ef8674b",
       "ts": 1796816409
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Save $470 on this 1080p gaming PC with an RTX 5060 and 32GB DDR5, now $1,329 — budget-friendly ABS Cyclone Aqua rig ships with 20-core Intel CPU and a 1TB SSD",
+      "title_ko": "RTX 5060·32GB DDR5 탑재 ABS 게이밍 PC, 470달러 할인된 1,329달러에 판매",
+      "url": "https://www.tomshardware.com/desktops/gaming-pcs/save-usd470-on-this-1080p-gaming-pc-with-an-rtx-5060-and-32gb-ddr5-now-usd1-329-budget-friendly-abs-cyclone-aqua-rig-ships-with-20-core-intel-cpu-and-a-1tb-ssd",
+      "ts": 1796816565
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Celanese targets over 15% annual adjusted EPS growth over five years",
+      "title_ko": "Celanese는 5년 동안 연간 15% 이상의 조정 EPS 성장을 목표로 하고 있어",
+      "url": "https://seekingalpha.com/news/4680688-celanese-targets-over-15-percent-annual-adjusted-eps-growth-over-five-years?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796816573
     }
   ]
 }
