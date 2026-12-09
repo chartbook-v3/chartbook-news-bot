@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796853474,
+  "updated_at": 1796853640,
   "id_hashes": [
-    "0653a55c4eec8d4853bb0f4f7b0e250fe85336b8cefdd74d9e2c756c1d053b34",
-    "7f705907f6c3286a0c955c32857e6519315e1b48f4208fc7d4b25c48f4ea7dbf",
-    "30b7938fb2c1519ae7f94b54195df8bc0a0bf87d4b37a588887e2354c29f863e",
-    "93d1197b7ec636a5347cfde727fb42a0a3f5992e20031d7e0b89975be2aab416",
-    "a3fe59b272f1d4c8190c27b215f1c19210469ec3207c2aa904e6956e90ab9022",
-    "72e698d9500e69de16a0388135f90c9c7fb4e0d1752ff62e5dc70731f9772101",
-    "f0c0838174448be5cb78b2b2b2f46c601a8e05a0daa0b282731e4b37e64ecebf",
-    "d9586b52e9ef6628b6024387730b192b2a89e068e138c3085b46737c0189ed2c",
-    "39e8db9de3f32aa872a66527ec58ebd21a91e1a971af84497d41ec58afaa75ee",
-    "950b94ea68368c4047fb0559e1bd1ae72ade81e7959152fa202aca34c8ba674c",
-    "68ed72e2706390cadd9ea9847f60b5c11d807f8035b5204cadd7e8bd84ac9aad",
-    "37c4b7f4b165b1833c218b57d9d560cd66eb71ead9eda65c5937bb553728fc67",
-    "fac5a8abc90501de834495266ff2c9e0e22dc069769b8e9437ffdd0576e1c46b",
-    "e0029fcb29b58e95caff5f3d7b2b100b9f311ca95ab60a4e16c4e084901bcf14",
     "bf84e8ee2bd0ea4c04792476dae64efcc354b5da829ca1f012675b57c0d1b98e",
     "70f6d4d9883e7fa1df0a748032b56d6d367c559d3024d85d2cd176db785376e6",
     "64051255ede360ca08c6a9c581e9857baea1a30fc46a96230bf0346c3a5dcb99",
@@ -4000,23 +3986,23 @@
     "68d6573346066ae0fd5136d2f283d0de96937baf4c761cda3227a839379c57ce",
     "6d4a1c510533a73bf1b6edffb7a111c257c6450a61517f5f9a9c59000ccbb143",
     "7c4d6ba4e664968cd2275a884dc312e6d8016d4c340d24e1f4797ba6566e3d08",
-    "8f127ca72f6f0fd0417b3f8f2934eff14e28f7349e70bb8e23dae14710a5eb37"
+    "8f127ca72f6f0fd0417b3f8f2934eff14e28f7349e70bb8e23dae14710a5eb37",
+    "0225922a44b52653bb757c6e590f3c61be28680b98f47cd3a8a96f3dda7bff8a",
+    "c317a52f8bd54afc28d880cce0b14b6c30a327ba62b633269f1db6ab2a3f0895",
+    "469459d0e6d71bb4d5a342c32bbe390c4a5ce4e51417d295ee9d6af0919ab421",
+    "65d922e451760c2718686d0868359f0f3e833600cc3000e4016818b029690d53",
+    "57add9924104d1efc0e9628de3eb2cdb67650fd327e3d1b6d8e1159b965c8f63",
+    "f3692200ea50d7760bfce924e7b09b128bbe0203679951225d878af8f2263a01",
+    "55a0c663a6e6067a0d4333213c06f120f19fd2b8dbd4d61732fc0bdce1814f14",
+    "1cd162b7771c33886491bf30812f7b91df4af939d733ad9bd9c522790655b58b",
+    "80c79fdc5ee1f413e3e4dbae54a86a95f0b924854b7519bb9544008fc4be5c79",
+    "59ee0cd1325fc545f9ab147ddbd67c1853525ec73f01741bb9c14ba3b57822c3",
+    "d4ffb6b8fd3df81fe90c99f377fd384454cb735e79b41836044cef4dbee3e7a6",
+    "702ab36aa72ec97e92652c663f13fd9a5fa07e639f3d36be6d9218940b8340a8",
+    "cd75323e8ef718f9949ceffcad5a06a40c7dc6a8cdf461ddae6c3ef951c59a1d",
+    "95b989d01f208e8520bb29555ed74c00ca2ec7e5ebb4e93517b0fb05131840fd"
   ],
   "title_hashes": [
-    "c9333a40819679cd0275a2274fe17435757b0cda233c2fae3cac96e37652f1ae",
-    "bd86ff07d34a6ca6bd0b90457a72f44c1986deff134b175d537e2117d891c31a",
-    "a14b148dd125bd32f936281470ace67afd706362f80d365dfa44dc65f6ba7454",
-    "565b9c1087202a611449c992f21562d89d0f17076f0f2c2714e627b7b4710b36",
-    "aab96591472e002ea0456520976255aec4a239b5d26b3c1b34d1f08f6fe17323",
-    "58409455ee3639562da463a3640df8fb4a4a235da867bf47e3dd5a3f77570d60",
-    "8280c56c43839f3d092f2d1294bbc839f454e8d863f37aa13806b203b9b0d915",
-    "f66f9dbce623b32c391d1cd5e11915cbc4790a7290efef71ff735246061e126a",
-    "0e50adcf46ba25907f89b8e2c311c97f36a9c107bd20403bbd7cffe828b17407",
-    "c66ba3c6ae6deceb045b053221c5b964a9b56c728d12ddb2a9decd45d2673c6d",
-    "2f5926b34a4b2b16acdcf929d5aaaeddc9d3b54b36a312483b7de256bf5a792a",
-    "20fea40fd2be2e6f2be5672b674d72d18dee30d3d8f1a7306e3e68440dd46361",
-    "0ecbded6436a3ca3dd0d3e5a311d5057340b619f73097f8f822e4d4ee5c32154",
-    "b1334c1c6c0ab3860ee2b5cfddd28af1dd61e807429b5238906b31a6c637bd32",
     "8504ef60bb539157b5ed47cd7dd08fe32415c1817fa072886a37d3782f64d3e7",
     "03be164ca8e66d256b54bec1da7097f7e731ac07aab7cfae4c28a643df363feb",
     "015a30a055cad0acddc27fe74ceb1a476155de21e630dadec6bd9609b2e0644b",
@@ -8002,37 +7988,23 @@
     "69526228a27ccf58b246e748ca2e1ffad0ad93d302a4d2667a2a845d2a74f606",
     "49cc7c478b4df00dbdf06cd1c509464fc03580de0db9a7881056afc34447327e",
     "ca7e3c9cfccd8edbaa5a874d633392a113ed129c47f4f16cba2d66338a7da387",
-    "b12a7effcf4f7ec4e6016af8e6f65caf4b7fe16109b6081abf3af2fb9776f4b5"
+    "b12a7effcf4f7ec4e6016af8e6f65caf4b7fe16109b6081abf3af2fb9776f4b5",
+    "bc232ee7dac25339f0ab347a997d268045779719edb1caf386efdf302b392305",
+    "4fc857c88e7647ad90977b130b7ec1954eee673885a1eefb8c2fc1f9fd41094d",
+    "8a73a74846b830233294570deedf5a81fcafa5895b2230b01deb3ccbfbf74ec7",
+    "b24e70985190c5e717ff9d26590e49296504da12286361f8106745f9d2b11f52",
+    "a207d6d80776715b5b266aabde71406076769d8020db2c4eb966908312af8489",
+    "ccf77a37dd2dc47dabf721bc4ba16ad87ffa9d94345c146809889d00c5f4afeb",
+    "9157210bf0c9dbb7cc545aa7dfcfcefa239a305bafa3daa26c2e4e2fea7bb3bc",
+    "47178273f7e634f20cb601f9f5db3a9669f8c4520113b96e51e39b2236af2ba3",
+    "fa1d9a648072062baf1244d864c5484e9619d7e210b44e9dc74dd087b7c05942",
+    "4af92ce7e8adea09b50a59d8c88e247eaef9075f44e9f7fa5b20b4bd5720cec8",
+    "dd0cabb0a49d71516b84694e842bcec6086fbcb0bed44cd0487ba311a90633ca",
+    "dd2d0ae34c1559afcd96c7f04ec2c83048eac0828eebd3f00cdc7d9439b7df6d",
+    "e7d8772fc0ff34b064d4fdfe488cab13d5ef63cacbbc81662655c4900219fb3c",
+    "48ef1a23901d4c3c342dc035e301dd561a69b9dc74b31d1cca3790f904438d82"
   ],
   "recent_sent_articles": [
-    {
-      "source": "London South East",
-      "title_en": "Berkeley Group confirms reduced outlook as first half profit slumps 30%",
-      "title_ko": "버클리 그룹, 상반기 순이익 30% 급감에 연간 실적 전망 하향",
-      "url": "https://www.lse.co.uk/news/berkeley-group-confirms-reduced-outlook-as-first-half-profit-slumps-30-grddh8j1zu1ik6m.html",
-      "ts": 1796806442
-    },
-    {
-      "source": "FT",
-      "title_en": "US tech stocks under pressure ahead of Fed decision",
-      "title_ko": "미국 기술주, 연준 금리 결정 앞두고 하방 압력 확대",
-      "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
-      "ts": 1796806464
-    },
-    {
-      "source": "더팩트",
-      "title_en": "'제2우주센터' 건립지로 고흥 확정…2030년 누리호 세 차례 발사",
-      "title_ko": "'제2우주센터' 건립지로 고흥 확정…2030년 누리호 세 차례 발사",
-      "url": "https://news.tf.co.kr/read/economy/2399150.htm",
-      "ts": 1796806747
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "SOUTH KOREA'S DEFENCE MINISTRY SAYS NORTH KOREAN MISSILES FLEW MORE THAN 800 KM",
-      "title_ko": "국방부 \"북한 미사일 800km 이상 비행\"",
-      "url": "https://t.me/marketfeed/1093374",
-      "ts": 1796806752
-    },
     {
       "source": "서울경제",
       "title_en": "377곳 투자액 합쳐도 삼성전자 1곳 못미쳐…“AX보다 보안 우선”",
@@ -15004,6 +14976,34 @@
       "title_ko": "칩 디자이너 Cerebras, AWS 파트너십 확장 발표",
       "url": "https://www.theinformation.com/briefings/chip-designer-cerebras-teases-aws-partnership-expansion",
       "ts": 1796853473
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia: Annual report for FY25 shouldn't be relied upon. $NVDA",
+      "title_ko": "Nvidia: FY25 연간 보고서에 의존해서는 안 됩니다. 엔비디아",
+      "url": "https://www.financialjuice.com/News/9887525/Nvidia-Annual-report-for-FY25-shouldnt-be-relied-upon-NVDA.aspx?xy=rss",
+      "ts": 1796853503
+    },
+    {
+      "source": "서울경제",
+      "title_en": "워시 “금리인상 안 늦었다...인플레 조치 취할 것”",
+      "title_ko": "워시 “금리인상 안 늦었다...인플레 조치 취할 것”",
+      "url": "https://www.sedaily.com/article/20124919",
+      "ts": 1796853633
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "NVIDIA made $2.4 billion in sales from Hopper exports to China $NVDA",
+      "title_ko": "엔비디아, 호퍼 중국 수출로 24억 달러 매출 달성 엔비디아",
+      "url": "https://www.financialjuice.com/News/9887526/NVIDIA-made-24-billion-in-sales-from-Hopper-exports-to-China-NVDA.aspx?xy=rss",
+      "ts": 1796853636
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia: Receiving broad information requests from regulators, including China, on GPU sales, supply allocation, foundation models and partnerships $NVDA",
+      "title_ko": "Nvidia: 중국을 포함한 규제 기관으로부터 GPU 판매, 공급 할당, 기반 모델 및 파트너십에 대한 광범위한 정보 요청을 받았습니다. Nvidia",
+      "url": "https://www.financialjuice.com/News/9887527/Nvidia-Receiving-broad-information-requests-from-regulators-including-China-on-GPU-sales-supply-allocation-foundation-models-and-partnerships-NVDA.aspx?xy=rss",
+      "ts": 1796853639
     }
   ]
 }
