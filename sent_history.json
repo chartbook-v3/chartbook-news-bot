@@ -1,29 +1,6 @@
 {
-  "updated_at": 1796839402,
+  "updated_at": 1796839578,
   "id_hashes": [
-    "7a610ed27d60f8b020a5a99a90855a30ac312cbe0e04e234e0c63c43c6de7ce0",
-    "473b21d524c2000fb71ba1459d5f74e84782e046443be3e8c847e1a21c9e4e39",
-    "d341099cb85f924c603c9914ee94abf3c9ba22767a31f8f1e390a37c88821881",
-    "e68369a818e2d7078e6ead04df17d9a2c082d2d750673a4932e69c2c7d79d31a",
-    "f3e5770989e50662a8600f06c459f22c05037e02469240bd585d7315bfe7855f",
-    "2d391405612047920637249b4e9a200212dab87010a1d02d5d4039dab789ca4f",
-    "28bcd4b1d10150c0d966d48ef5efe4b8a74c8e476041028f1acefa95a07151a4",
-    "bec2b5964483b333baa324295753f46ddbf2a5f295a0dcfa3b4337286c8e00f4",
-    "d2f48c7cb5df178568acffa59d8d0dbb0c518cdaae983e9aa3b98a06cbbf2902",
-    "fd925cd35dddf339b3d9cd7dad73900c369f42b2560dca27b60e83a122ae4f5a",
-    "b47a27b6903133e29b43d8916ba346d7816ea61142a889e39f50edb7c4102e58",
-    "d311dd0faf15018319853e5abee4f6c7745af94652c4106e51cce1fd73780827",
-    "966a70af32c9adac59ac3863a79a008520941dd7f678e3019e39bdaa2c0e5f4c",
-    "04b7af75fff67f44f1156d360c8fcdbafafcaee359fa8d445df5954187e1b150",
-    "f9190becd125dab2b3f7007126920ddccac703848dd5e088bd04f483d00c6079",
-    "451923cc2264c857eacb3cd4be36179baa8a2a1bc4318cc3c12125df88f4d19c",
-    "4e338441f38a3c999368f57f954ded6cfee6cabb4008f8fb992e020286386ca0",
-    "7e5c95faba710456e71f73786c85a10e9111c2731431c2881b1fb99afb0f025f",
-    "c69045be16d0bbe11aa07677e1183e1eac57589be24d6e71c19b5e57acf7379d",
-    "2ec46071c384f83ed2fe946710eed91eb5ff0136f717062222608c7c1cf53e53",
-    "55f351dc79f4f03b64f59c771c17d4e04c5382aa135bade1144f786f992216d4",
-    "8f64b0c523c1442c1db7817f6bc85e7f57a35c4ed04b35433f762b5c9a0af356",
-    "11bc56920c6ec434f5c1864a291867d2cac86fb471112913a4be3a24514837b7",
     "b5027c8368bde523a0cc4d62befee9f14b7b91fe6c6e3b4a869de8cac347b3fa",
     "a03929a2227541e889adc7a1bc069de84e1d93b2c0c344f298f8780dd353c2ab",
     "757b4197af04535afe7f62bbda992cc988653ad43c81be003ada862a1a9f551b",
@@ -4000,27 +3977,32 @@
     "f9866a1a62bb9133a86c4b75ebc18011ca2407df081fde895a57d0b58634f59d",
     "571e0d2cb8b254f2701bf7f8f5b41b19c001792a4e4adc669a19517fe7f991b9",
     "d4c5b722bb7fa645be3201d24bfb9a6c45dd5dd2146fbc40a98462b6f4331bb3",
-    "e931284cf365c1a7e7d79cac4e4b229d6b5ab164548abf540353dffc1d69d089"
+    "e931284cf365c1a7e7d79cac4e4b229d6b5ab164548abf540353dffc1d69d089",
+    "e2efc381c22f7b013f3bf7108302bf7c6c480bf0b393556972aaa3297095658f",
+    "b1c4c1e257f418b8622f5bcfd57cc55854cc2cd399eac3577cd05a76e741740a",
+    "bdc1c193dc32e3048e0ae356fdd08743fe343089b32c650ef34e92fbaf3ebf4b",
+    "b778f1e54148677d0ca2cc3c737ada481e157799eaccbdd960b13753f8f2fc96",
+    "442c19745a35a589faeaba9ea92bc0570a00c7fad1f6ee8335dcbab2839b5f9b",
+    "08fae3f44ed61c55ef19be77dbefd4a28c3587b586dd73bd404a1d889ceeebb1",
+    "23670a005c23cad04d2538226a9a238e485a8186db5cd5c68f5f0d71596c4546",
+    "4ca136ad590a0ea53cd142080db6eea415aec700bf1343621c6ae20394076af5",
+    "f8f0ff3866bf68da64725aa869257a568f55af5a1ea46304c267483cfcfdddf0",
+    "67378fdc97bd3a757817d1159af037853b0545bf9c9af4810422a2064a925417",
+    "633dd1ee6a0b8c55162daedad0cea4733b33a23facc2c5c8ee087eb602c63a38",
+    "3a92413a8ac321dfc2762cdbb30b7072bedc7da2c35cb98c40600f01ff3846bb",
+    "93dde37859995fb59559caa19cb64badb02e73c6dfcb6108d904646d4dbec5cd",
+    "dbe9f2b46468d91ca46cf3923b7de055f25b5bccc9245f97aa0d6fda2e186960",
+    "0f5457365a496e05d8dd51e8ef097e9d914929d40197d469075acb015691f7e0",
+    "646e59f509d6f2cf84933bed7c060969f309e61e8fd30927a19b7f8a6d55649f",
+    "75e7a3cf2b6cb58d11101116fcad1604fcb540d268f50d144692e8c5e955217c",
+    "8a170aadadbf4cb8b8b4db914065aac1fb930ff67b17d9a1770a7ea18acae010",
+    "faa9475d900de1618b592a02252a1c6f8b41bef47afc98fd4366ff6cc92e9b8b",
+    "01fc2d9ed46afd4571d7c3e76b4d074603baf782caf2d7c5d013418decd439a3",
+    "b3f2b2035bab38a8d52b344367aadf08d082767caa7351882c046fc0c1414080",
+    "5d84afa0eda95de32f288b52b5d92fc072516bed76f169de05f44eaae7961a3c",
+    "57f01d6d80a625a4be8d464cbbc3d39ceefb9f148017e466e2c7745a17694b30"
   ],
   "title_hashes": [
-    "b1dccf45d143d7951b60ed6acbcd8258c43e6e3770ea23fcab04f558c3a1541d",
-    "7224039a3dc2e851794fca9be4c5e83f95dbceaed5b3ca07720af13f58feb1ca",
-    "67e715840f39742c1f7fd60a5d751b2376ca9c3714346223ca0873b87caae393",
-    "6b9408e269186fecceb0ea8f1a136ed5c9ecabc373f5ce2614e1ff5df8bc6620",
-    "b1d9778b082634bdf9803fa75555c592d88aa7a339f3dd272fd2dc0294b341a9",
-    "ba444fd4a20939896e455f047ec2da048c288a0aefcaf79fa0ebc38b42e224cd",
-    "a237f2337e9b18dba49cf2885f883737b9d79f24acdba8113d59861a58a1fbbb",
-    "911f2c5c8b7819bdb4e87c049b26f19b3eab3029dc4b212456c82373eefd34ae",
-    "e008439be982447b169aa4d88cc30ee0a7d691643f69dbb0b06a98200e0c83c0",
-    "12403378491bcd77ccefa1c25fd7bf544377046ebde61437fd1ea7e3b29e4952",
-    "4539d704702113ec0189509fc5f1d0239f6d68813b8e9fbfb2758ae4350423b9",
-    "1feaf6a847cbf194afc20ebb5a5d021a71187dbbc0b64fa6d2d46b57461c7202",
-    "3c8d57bb7c2f021f65e162e228bc3ccd51e1e420c9334915641eef8150c206be",
-    "a6a7fef7a12e9c3c9742e63f33d71252c408b915627b4ffb55e0b7d752e9a228",
-    "d1fef2350133b4cf55d8ae7ae811d7394073a272948a69cbb01b9524c32d5be0",
-    "baccbe1209d2fd51a197c305097483efb18496daaedc1ce2dc4a28d7c2edd5f7",
-    "680c1464478df83df9cf79e7d97f90ab8445f14571750193382507497ee475b5",
-    "8660b78bbe84c201f88f9fb4dd2cad68590ceb7c2ea4996f25399edcd86b905d",
     "d7b895e28c407668f57d396e6dbe9a617aac7592b7e5a701993ff91766fc389e",
     "41569532af79bd63fab77ae2edf096b1ff5c25d718f591eab2814aad46f409c6",
     "89f9db753b58c61e935e37602e731d28018101ddc1d601b8a95a9c2a843583ed",
@@ -8002,72 +7984,27 @@
     "4f57fbc95704c0da8c3a4e370c6eaf90a1c5eee808e442aea6c393f5d8f36ca4",
     "6b4fe806070c46f39e46b966564aa1480c0bcb66ac9a8c77d305592c89252191",
     "eb0ba9c71bdae30c88acad3fec4544a89073a9054d30b38bc52d6fd66a91dacb",
-    "acf299990f008870c0fe7788bff2e6f8d963a8dc4f492897b78f27c44a866c56"
+    "acf299990f008870c0fe7788bff2e6f8d963a8dc4f492897b78f27c44a866c56",
+    "e288cabe4519ec960c6f9190a2c58df06c624e6d96d41de7c30a57f478d3bc17",
+    "97590bb44d88c348d32e599aaccf21699b305688f0197d192eec6df784c0e4f8",
+    "d40769ace2d63ef2f75711dfce75abaa45870c66b701adbb74eb2f6370bda8ac",
+    "eece47a57435122a71dc4a2dc4b60556962b9675e58485cebee0a0de29bb45d4",
+    "a88557a024ce9330fd1bbcf269841867628fb2b39d606cb1928e05904fd4b15e",
+    "834ef01327db7699bcaae45feb7029f2c6ff8fee2315c080f87823585c6b41e2",
+    "93a1be6c8aa0b9279658bc962ef0499add25d870ad5530fd833c45dc6fabfafc",
+    "a80d7a65e317bced9a7129fb390cef47b9e1f17687cb97b008618e2fe79c4594",
+    "871f220ebd214050a9238edb65b7f4f7786b67009d4869aa13c0acf8e22762f3",
+    "6039f720b0039673c1ff4c186cf76251c2afa14c2d4887edd0609789a2bb321d",
+    "af41a0f72475efb0114d11486db2f9fd7b39fb3e6c57bb690f7d4f50291829cd",
+    "53c9759e7cdc95eff8597536ad371b9132a2de246f3581ea50e801352e5e8c33",
+    "9b8a8a8167ea4daa7d2a25a61fd0b14eee5c8db7e8a44258a96335714533a3ec",
+    "3b2b85fbee8b04e9febb3dc92710c19243cd73eb75c9f1a86da91d060c45e28e",
+    "6c119d795b1463bac9b23d75c24ebbf46bd4356ae856875269a4bcd612880a47",
+    "ac07bf189e33c702e6856294af4882c2932c4ce32131c38cc1b735eb559b4824",
+    "a88adfe657952d8246aa8d1bcd52e52cb3823511dabae1b9d78705d3ef9e4a9d",
+    "52b8354448cb296a2e427dd3bce226a5ecbc64ab6e1f4af2975d2d633871c645"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. CFTC AIMS TO SHIELD BLOCKCHAIN DEVELOPERS WITH PENDING PROPOSAL",
-      "title_ko": "미국 CFTC는 보류 중인 제안으로 블록체인 개발자를 보호하는 것을 목표로 합니다",
-      "url": "https://t.me/marketfeed/1093261",
-      "ts": 1796784608
-    },
-    {
-      "source": "연합인포맥스",
-      "title_en": "美 개인의 주식 매도와 삼성전자 19조원 인수까지 이시각 주요뉴스",
-      "title_ko": "美 개인의 주식 매도와 삼성전자 19조원 인수까지 이시각 주요뉴스",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448743",
-      "ts": 1796784675
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "GCAC Signs Memorandum of Understanding for Proposed Acquisition of Altavane Cybersecurity Intellectual Property and Technology",
-      "title_ko": "GCAC, Altavane 사이버보안 지적재산권 및 기술 인수 제안을 위한 양해각서 체결",
-      "url": "https://www.streetinsider.com/Newsfile/GCAC+Signs+Memorandum+of+Understanding+for+Proposed+Acquisition+of+Altavane+Cybersecurity+Intellectual+Property+and+Technology/27452960.html",
-      "ts": 1796784679
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "GENTING'S DELEVERAGING SET TO BE DELAYED BY SOFT PROFITS AND SLUGGISH NEW YORK EXPANSION, FITCH SAYS",
-      "title_ko": "FITCH는 겐팅의 부채 축소가 약한 이익과 부진한 뉴욕 확장으로 인해 지연될 것이라고 밝혀",
-      "url": "https://t.me/marketfeed/1093264",
-      "ts": 1796784681
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "국고채 금리 대체로 상승…3년물 장중 연 3.683%",
-      "title_ko": "국고채 금리 대체로 상승…3년물 장중 연 3.683%",
-      "url": "https://www.yna.co.kr/view/AKR20261209089000008",
-      "ts": 1796784703
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "삼성전자, 美데이터센터 냉각기업에 '19조 베팅'…노태문 체제 DX 新사업 확대",
-      "title_ko": "삼성전자, 美데이터센터 냉각기업에 '19조 베팅'…노태문 체제 DX 新사업 확대",
-      "url": "https://www.fnnews.com/news/202612091107355841",
-      "ts": 1796784831
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "[오늘 트럼프는] \"상원의원들, 혁신기업 엔비디아에 큰 피해\"",
-      "title_ko": "[오늘 트럼프는] \"상원의원들, 혁신기업 엔비디아에 큰 피해\"",
-      "url": "https://www.news1.kr/world/usa-canada/6381007",
-      "ts": 1796784834
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Schuman on US-China Trade Tensions, Nvidia Scrutiny",
-      "title_ko": "미중 무역 긴장에 대한 슈만, 엔비디아 조사",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/schuman-on-us-china-trade-tensions-nvidia-scrutiny-video",
-      "ts": 1796784836
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
-      "title_ko": "Morgan Stanley, 2027년 흑자 전망으로 브렌트유 전망 하향",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms",
-      "ts": 1796785069
-    },
     {
       "source": "Bloomberg",
       "title_en": "Garretty Sees Fed Cautious on 2027 Interest Rate Outlook",
@@ -15004,6 +14941,69 @@
       "title_ko": "Stellantis, 공급 확보를 위해 Marelli 자산 인수 논의 중",
       "url": "https://www.bloomberg.com/news/articles/2026-12-09/stellantis-in-talks-to-take-on-marelli-assets-to-secure-supply",
       "ts": 1796839401
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "US keeps defense spending pressure on Japan, eyeing China's rise",
+      "title_ko": "미국, 중국 부상 견제 위해 일본에 방위비 증액 압박 지속",
+      "url": "https://asia.nikkei.com/politics/defense/us-keeps-defense-spending-pressure-on-japan-eyeing-china-s-rise",
+      "ts": 1796839426
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "SA analyst upgrades/downgrades: NVDA, MRVL, MCD, GOOG",
+      "title_ko": "SA 분석가 업그레이드/다운그레이드: NVDA, MRVL, MCD, GOOG",
+      "url": "https://seekingalpha.com/news/4680899-sa-analyst-upgrades-downgrades-nvda-mrvl-mcd-goog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796839429
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Rubio on Ukraine: Told NATO allies that we should always operate under the assumption there is no quick and imminent end to this war",
+      "title_ko": "우크라이나에 대한 루비오: NATO 동맹국들에게 우리는 이 전쟁이 빠르고 임박하게 끝나지 않는다는 가정 하에 항상 작전을 수행해야 한다고 전해",
+      "url": "https://www.financialjuice.com/News/9887160/Rubio-on-Ukraine-Told-NATO-allies-that-we-should-always-operate-under-the-assumption-there-is-no-quick-and-imminent-end-to-this-war.aspx?xy=rss",
+      "ts": 1796839432
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "美 10년물 국채 390억달러 입찰에 수요 몰려…응찰률 2.64배",
+      "title_ko": "美 10년물 국채 390억달러 입찰에 수요 몰려…응찰률 2.64배",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120922134915039a1f309431_1",
+      "ts": 1796839556
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "美 드론업체 에어로바이런먼트, 호실적에 주가 약 17% 급등",
+      "title_ko": "美 드론업체 에어로바이런먼트, 호실적에 주가 약 17% 급등",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120923341956439a1f309431_1",
+      "ts": 1796839561
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "유럽중앙은행, 17일 금리 인상 전망 만장일치…내년 추가 인상 우세",
+      "title_ko": "유럽중앙은행, 17일 금리 인상 전망 만장일치…내년 추가 인상 우세",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120922225543029a1f309431_1",
+      "ts": 1796839565
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "넥상스, 44억달러 인수 발표에 주가 23.5% 급락",
+      "title_ko": "넥상스, 44억달러 인수 발표에 주가 23.5% 급락",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120923323878559a1f309431_1",
+      "ts": 1796839570
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "美 연준, 단기국채 최대 2000억달러 매입 가능성…자산 축소 구상과 충돌",
+      "title_ko": "美 연준, 단기국채 최대 2000억달러 매입 가능성…자산 축소 구상과 충돌",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026120922121557019a1f309431_1",
+      "ts": 1796839575
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SIEMENS TO BUY MANITOBA HYDRO'S PSCAD OPERATIONS FOR C$665M, WITH THE DEAL SEEN CLOSING IN 1H 2027 AND WINNIPEG TO BECOME ITS GLOBAL R&D HUB FOR EMT SIMULATION.",
+      "title_ko": "SIEMENS는 Manitoba HYDRO의 PSCAD 사업장을 C$6억 6500만 달러에 인수하고 2027년 상반기에 거래가 마무리될 예정이며 WINNIPEG는 EMT 시뮬레이션을 위한 글로벌 R&D 허브가 될 것입니다",
+      "url": "https://t.me/marketfeed/1093677",
+      "ts": 1796839577
     }
   ]
 }
