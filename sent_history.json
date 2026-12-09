@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796790565,
+  "updated_at": 1796790716,
   "id_hashes": [
-    "fadaea1625804fc9a96145c35d80e244e53e3de5ff3c2fee3cc7ef8f815b4e69",
-    "547b2d3f9b35f751fc5318ceeafd407be27db2a042df7a41240963d829062b2c",
-    "7b9b0e60233e3b860693ca47fe735cdbe94df5a73ded16809e1896444110853f",
-    "ffaa78f8c563d56ab369c0e091768ec736eac4732757efec0011b3899f0440b3",
-    "5d6130b6b9f4aa9c098343621bb66a7f1d2c0fa83e116bb0709f5530230abbca",
     "0cc971a553004fd5bb3c4b59fa1f7c82cb6d6455db241257b78125a137f03aa1",
     "219c93454e244440222a8a91092b3d32f6741cf9240802a829ff866c4a5c36d9",
     "5ec474082299c6b305de4de1f069a2ed05c52edc4b00eda6518fe34a81e7d28d",
@@ -4000,12 +3995,14 @@
     "b246f71499ff97d29c7c5e66200835e13735dac71dba77bcb9ee5dac35c0c1a8",
     "e8925997049a80d7d4a7e1ad9855c996a68bbd492b77c783cc000221b3a7f500",
     "c2cc7221436264906579184cc65537dd7ab58a04e8c5d4dde2d16fb596b7fbd1",
-    "d3bf93354c6cb5a8a6de4d802790eddb747fefbe10638aa1debc4bf35bc79601"
+    "d3bf93354c6cb5a8a6de4d802790eddb747fefbe10638aa1debc4bf35bc79601",
+    "393c52495a1f6a773a223c574385faca82088cde498a83a7678c99992b18e43f",
+    "621c16d447c210e044ca298515877ce4ce719a45d79ffdf40d05ea08afeba468",
+    "527e4d40658738704cca6c72de6929dff9fa97efeb9ca4bcafc19a6b95f3457b",
+    "c8b11425ee215e36c4a26316619ad10b8718738ecb1fad5f94c6a194daf142f1",
+    "86854bf7f710f695a2aa7a0b9ebc451c0fdbd6df3296dd7d41fa426f9731556c"
   ],
   "title_hashes": [
-    "1e6476390c6be19a5ce3eba34ac34e13de6aa56ade06e661193d81f2188f1086",
-    "ce87c76bdedbe03ea08ef0ad7b3c9878dd5bd4fe1dcd281822786e52e2f2eb9a",
-    "53f2800eb38189ac5432a7df2be5296e1a2dfcd0ab02372f389c9769616e519f",
     "4163052384d2a7465cfe73825545d49e7dcbb0ae2cdeefbd97baecdafc8cfd88",
     "b39b292558ddac9c7db03f0a9ea3003af9d91398a13fbfa61662c7e301397208",
     "e47f2b0cfcfb0e72480217a09dc76359137aea8e79dcd1f86aeedce071427954",
@@ -8002,16 +7999,12 @@
     "4f083cb6e95a00eb34296c4e4e1656aec887b23c1590aed42bfe2567ac40522e",
     "31647c6567efce3d6ee1b28f30985f326b73f74084d77a8dad6bfe4e469a798d",
     "83342e726237367521aac07d6f14aa7e58cb04c310b16209378c6acc6e0c84d8",
-    "2530ecf1c667cf69b1a23cb9b2dcad3b3fb14565ddcb416763bcca66b3a4ba32"
+    "2530ecf1c667cf69b1a23cb9b2dcad3b3fb14565ddcb416763bcca66b3a4ba32",
+    "2e5a9c788a2250d2eddf94c2904a244ca595ebe220664c2be12fccd51a373af7",
+    "c8677f37d2cb095877d6f4f48897de3a0584a12701c37e821804cde90df2df1c",
+    "51d595a9727868450849ae30f1397a2c2d6254a3691695fa351185e861c733b8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
-      "title_ko": "Trafigura는 이란 전쟁의 횡재로 인해 1,400명의 거래자에게 기록적인 80억 달러를 지급합니다",
-      "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-      "ts": 1796740541
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "金田公司撤回收购澳大利亚矿企Northern Star的提议。",
@@ -15004,6 +14997,13 @@
       "title_ko": "박홍근 “초과세수 국민배당, 검토한 바 없다”",
       "url": "https://biz.chosun.com/policy/policy_sub/2026/12/09/TBWVK63PRJFXZCI6GKJHXMB3DY/",
       "ts": 1796790357
+    },
+    {
+      "source": "FT",
+      "title_en": "DOLLAR'S RAPID ADVANCE THREATENS RETURNS FROM POPULAR CARRY TRADE POSITIONS",
+      "title_ko": "달러의 급격한 상승으로 인해 인기 있는 캐리 트레이드 포지션의 수익이 위협받고 있어",
+      "url": "https://t.me/marketfeed/1093286",
+      "ts": 1796790715
     }
   ]
 }
