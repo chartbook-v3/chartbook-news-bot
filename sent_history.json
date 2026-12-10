@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796898363,
+  "updated_at": 1796898515,
   "id_hashes": [
-    "ffec2f7b04e787be8ac2e4106296316cc3cde82f2322c30be396c27b96701bca",
-    "d7b3fb6347edc0851408cab813b340091661d3f5762ebec8f00a05723005f6a8",
-    "c2c8b1276520f30a84acfe474f96fe602736b7dcd487c0f1184d40f72880e5af",
-    "bdb1b0fb1094afb4b2fd304951809b958bfdd3b04158dd35615b84af8e0358f5",
-    "3a896bc9ce2b37bfce8412df765fb6c5f9f41ffbe85abb9dbc833b4a4ee6fee1",
-    "ae3f4c3cb8de50f63daee2e2d12c0edebdfc94da57233b252799ac1d74814823",
     "da710e9e7873889cb6424da5acf936fd0f7cb1a0373a008b8d3076cb1b6ecb94",
     "754fcf2fd4513780187561f6160db5756579c83f0542b715dbc055e1bbef641e",
     "727ea4ff10a91c66abd3d1c6b6a6ba9b4027e6e2880a13d2f8828a7e1581a990",
@@ -4000,15 +3994,15 @@
     "8c6db971fe2809364445321b1f25a62b616a9d73459d6855616d09852cb5aa0f",
     "388322f98b90f84b8383b92271e9c380716df1b5527ab9871862568f1990d8c6",
     "7c93ba7655bdb7cec794447ec7d7e63e75c3592bdeffa91a0d4c99247f761c8d",
-    "137f685fcf5a72fde2be09e99271d5a2cad574a9389d769016b51cc13e6c34bf"
+    "137f685fcf5a72fde2be09e99271d5a2cad574a9389d769016b51cc13e6c34bf",
+    "02a08fa8335b71a76c6f505b703b0cc74259aa487e1bd55ce47420c5f76e6139",
+    "110a5143af85a7fa7a8ac00cc09c6954b057223cbb8a2879877a921acf2dbb2d",
+    "502e7f0f842aa26f19938e6ba002fe40bdb0293c6adeb77dcaeff89f7b644de9",
+    "89e6520b8b9738a939c54d6fd6dfb64f65b24f521554d959ab140843f87c51c0",
+    "dc209306fdcaa3a298aa2249bbf2e46a912c8505ceb1b306519ae3a4dc77ea50",
+    "7e58b785e037fc1b249e6b20dab404aa883bfb48945bde14bb84769d300fac44"
   ],
   "title_hashes": [
-    "991b51660dc1e2dabac9dbff8809c9577c9658d4696a9d8ff04bd8033b2b9f3c",
-    "d77df5eab9e6662648b874d536e764e10d426c73adb712932156ca0ba791b254",
-    "5746369571508264278d0ab742dbfce0566cb64c2250204b02c1285b9ce40adc",
-    "d71f66b355a132c39f8367ac399f0cda6e878a0abb4e4723010803fe44d888f1",
-    "33598f455d4d285eb0b47da2ea50f7ede79d02aa209c78da777da73d74c8e9aa",
-    "734c2ce4d2006841c86c562055b78fb6c6abf859214b929c4fd9fb42a1ea52b4",
     "5535ab0e61ba9dddc44af3df4bc981b3df1852211c344d5bdb42946c868debee",
     "ad0b7e9cdec77f36f4aee6ea251cb5ce23406b9ad0b1e3750c26ecf80732af80",
     "3cd3f181a06a5f773ba81ee075f6bd3198c43c5a7317e44c1e8466a50c573648",
@@ -8002,23 +7996,15 @@
     "9244e0fadf19f057fa00bac36c367baec9f34990418f79fdaa682d2d8e06c096",
     "e9779d15d73cfa7c0373f3cf8f7a9241ac2f83261eb46b34d2ca4ecdbe6f0012",
     "76d37701907a9d067f51cf31ecefe21c650642a5c58f6502de9bf671191933a0",
-    "a9648126d420d0bd6b5de8ad93917da5326cf3d047d3991eb5bf8c4be4924994"
+    "a9648126d420d0bd6b5de8ad93917da5326cf3d047d3991eb5bf8c4be4924994",
+    "62a93cfc0441244c26267e11ba7081d8218f596717f6dd689de8df27e4fb5423",
+    "23a2ee373a53c1a378c2a7f8d0b0d9f3f7320c15da0a5976bec3b03965aacbb6",
+    "3d239463b9808c211cb54216634fa0ea6705f0bbada529fcb618c0a310686a17",
+    "1d6dd8e6866fdca2225aa344f4ad3a6bb44be9958d894e807e2d5d2f888d82d4",
+    "df24e1b18691717492c95c2b8f7c8f1c535ebe3db46c1192d7d371ac915b479f",
+    "687c6453da4b185828c81517e17836c2a460a3168c617dca2c68f210d81cb992"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Nvidia files delayed 10-Q report after missing last week’s deadline",
-      "title_ko": "Nvidia는 지난주 마감일을 놓친 후 10분기 보고서를 연기",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "ts": 1796852763
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NVIDIA SAYS IT HAS STARTED PUTTING IN PLACE MEASURES MEANT TO FIX ITS MATERIAL WEAKNESSES",
-      "title_ko": "NVIDIA는 물질적 약점을 해결하기 위한 조치를 취하기 시작했다고 밝혀",
-      "url": "https://t.me/marketfeed/1093959",
-      "ts": 1796852828
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Nvidia: Disclosure controls were not effective $NVDA",
@@ -15004,6 +14990,20 @@
       "title_ko": "미국 엔비디아 칩 사건에서 기소된 중국 임원은 회사가 정상적으로 운영되고 있다고 전해",
       "url": "https://www.streetinsider.com/Reuters/Chinese+executive+charged+in+US+Nvidia+chip+case+says+company+operating+normally/27458842.html",
       "ts": 1796898362
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "1INCH LAUNCHES REBUILT SWAP WITH SIMPLER INTERFACE, BETTER RESULTS ON 80%+ OF TRADES, AND 20% FASTER SIGNING",
+      "title_ko": "1INCH는 더 간단한 인터페이스, 80% 이상의 거래에서 더 나은 결과, 20% 더 빠른 서명을 갖춘 리빌트 스왑 출시",
+      "url": "https://t.me/marketfeed/1094291",
+      "ts": 1796898389
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "普京：俄经济形势稳定，2026年国内生产总值预计将增长1%",
+      "title_ko": "푸틴 \"러시아 경제 상황 안정적이고 2026년 GDP 1% 성장할 것\"",
+      "url": "https://wallstreetcn.com/livenews/3213404",
+      "ts": 1796898451
     }
   ]
 }
