@@ -1,20 +1,6 @@
 {
-  "updated_at": 1796920693,
+  "updated_at": 1796920850,
   "id_hashes": [
-    "abc5b4a8f048656bc09a65170cfbbe76b9a63d4db509c8e87826036160cc13d8",
-    "defb1f79b8fa6ab812b8a38a0b96a43f841896483e3bee7fa749339b2ef2f30c",
-    "f64204fc464878f6a529f08968a9f390b6eff95bb72644564c25f51b2b0faff5",
-    "18e0cf1f61063fe42c0b5098e7e56f01db56d6f84d2c99fd06cbc29795aea7f1",
-    "42410222bcc051c2bfee5ff8611aa6644716015ebf22d9b89eaab9bccaa1a636",
-    "8fce535002cb0fe5f56cdc3c49041409fb1059d4dd4312af4c8821192a5bd9e5",
-    "396a43b9f731253ac59dfe9eadd4a12702370fbea91e3fd9f6d039efaa2aa0d3",
-    "a911e3a9da8c331b44077af151da4acac52d045beff1e2a9c29f3441d89c456e",
-    "e5d381fc4f92f01ca8f945a4ad6e8fec8c7d8f56e1be2cb91575844b45ff6dc1",
-    "ffd5a60290fc8236823168cbde2d5181bf10de5c305db727a9d7e44c936041b0",
-    "bdb1b2a2577d2decdb5c0762fdd4cf68757f8d44ee0cdafb101350cd9fa29fb2",
-    "71e3742eb229732087defc0c3e4c2f6de8919841c5c5dc80f0e8bdfae2aafad5",
-    "abb8cde902e4dc7787f498e7008cc8f2331449a112786615f5a76447c3e8b647",
-    "8dd391f38a9bbcb950a4caa6bddcb579b710c80f9455431b7665367563da6c53",
     "5e3a3545bf3d3bd4eb5212a1341c8425f3910f7f653eea241bac75903765a2ce",
     "3cd6e33563a36c85552b7e3bbe57ac3578573d1c9f5ec2341334e7a1514ca911",
     "f2202b6aa9c54a61166057b76f2ab78aae35edd452d11a398f284ebce0aa10c8",
@@ -4000,19 +3986,23 @@
     "f6f0135776f8cf76fee29a347e13c74da7c2c32bfd945a7d1dab8674da84be16",
     "8126e9d9c4224d8a8df7d8ef934f4b8b013576eb9ec570add183f0ef3c1757a7",
     "2035a0ffeb3c99f9f04073c1ba9974ec8e747f17dd79b5d66ea0f8574f127c24",
-    "accc50df5da8e6abbdbc0d2dcfd2aafcae74b257f0771d883ccff195258cff0f"
+    "accc50df5da8e6abbdbc0d2dcfd2aafcae74b257f0771d883ccff195258cff0f",
+    "1bdb8cb6ef2db0a20cdb5301fc64f1aaadbf116eb2a78cd24a21d015e749ca0c",
+    "e7f25b9445bffaaa903efdbd3aaec1a5e96fcf0c1718bbfad1e6aa992f61efe4",
+    "dcc058d807e254b443d7590f6d5b86c11601de38a2f6705eebc9255cdde08c53",
+    "9971f7eaec7efea606dc46f3cc589ece1edb29e0a01ea64e79f7954bb63c86c2",
+    "4e10bbc9127e174a845ef4575f1baf3371873d895c5f3f58a4bd425b6b0320f8",
+    "e02e4955d2de3f3a015d7a4b626ed378c656e2ac38578a46076c910c962aab6f",
+    "a7c574b46fc045bbd32c3972481d83fa1a880b1765bc29bf15626654a8152ab2",
+    "4b34c19e8a0e15d6bba0352551372b5e9bfea33383d949b45b11584190dd2583",
+    "35994728a07d46e112fa0209f7bb02b2518a9ba66dccfb495420a04bee23a73b",
+    "583e7881e60501dca858282306aadda08e6bcf7f7b3ec69557207fd0b469fd89",
+    "47775b9f1a2dbcbd71e439857933c92a9f256cd37c1706c1adc56bbe1bcb7020",
+    "25bc1cdaa566aca6adc619f0a73721e31b79ff20ea57eef40c24fcecc671b9c1",
+    "9948f737c99709ead40ed8e1d5bdf699781d1c5a649f668b100205734370b267",
+    "f76116ca2b970a5a0ec6a1af4c07ae0a444c3b0d119aabce255e353bbf0540c8"
   ],
   "title_hashes": [
-    "c48e28e4a468125e9202be0f41da826fafa73f562fa758bef9ea43921098ff72",
-    "69a80cf4c60ae3220e47bb1bb8407ef740ef3bbd72889f0ed326aaad78e336df",
-    "ecf7f3a545e9ede70f66b66481550065035a93cd8b0a731148c90fc63a402153",
-    "d027ab931621d232b1cace82ce61426088d40da84f07b28c01f44fa018bb0998",
-    "83435f41bb6f040936243bfb9c6fc40c46870e59fb9c769e156edbbdd5282b09",
-    "7b97b668f15804db6841c5531b522e5d1b9db21ea7549d28792b2096a38fd165",
-    "75390ab065c24133839fbfb6e02b34951b3a3a57874a335b10d165688aa34524",
-    "7fd5d07be5b6842881f1229d36cd3ff7fa614e89055981025d401cacee21b1f3",
-    "825f9316677fcf3132d724b9bbf6f9e24b3c840e924f6c98b003b4951a468b03",
-    "674d698689d99bd68d49a3a5e987507c90d64bc2db89c0c7e7c09f7c764d66ec",
     "6e11e3b917b66db32e7960925b62dee6766d9386d3a99ba12a5a188886868461",
     "2d31fe60533dc0ef8a9d02971c69ee4ba7e18601c4d47a26409b474f32744d50",
     "9ebe7a37fb3003435068bd556fe6d19f64a0357048e663f5653c7f86fbdd9a52",
@@ -8002,30 +7992,19 @@
     "345081e61954f9a5f145e162074979931fd1f6863816428dd75ebc3f6e236994",
     "a1ddb529ddf0f76ee70ae32afce29427352572171944c7da68b32398dc2baf73",
     "c1f465f4306ad2595de169f66de4c398f1c422ba920c91596c93f79ff78c9ccf",
-    "37f7d6b322ca1c9cf9f46f0d37070899b139f3cc61a325cbb73eeb39c3e9fcd0"
+    "37f7d6b322ca1c9cf9f46f0d37070899b139f3cc61a325cbb73eeb39c3e9fcd0",
+    "83ae251691f3a472fbadb9a962fd881fc6d795e4f6f6cfb8d3fd65d299d43c16",
+    "cabf37061c6ce3057922e5eda715981525c66c7f9cdcf550248751f4509f70d4",
+    "d468dc3d70c45544f8499e938d876e2a4cbd329dfd9cca0ca69895ee8fe8af0a",
+    "56788db63f8308cbb48da0a3449bbe441cd13feeba84274a7cfc7b3061dc00de",
+    "373a55c46119cd84f90682967c363372993c36d53dd7988a422b0761d6f77c2f",
+    "0214cfb09533b38865a3631ef9a0f1b5927d2d48d0dd9dc5d177ae1d69732f90",
+    "7041be510790ff8cada84c7d721d13c7d92911d505e5f0185c61cf2b23ded35e",
+    "177a0ef8a4172b5952c9332241712dc45dd4689010dd2168f7d09a746c5115db",
+    "f1d63f40c5eae68ae9cd27311cd1a21a8ae59f2a2ecfb38fb8104323798d9c18",
+    "e9ac97fb3236d1dc59fe30ebedf1a57ae72e1c93a51c350ff8227bc41e9d46c8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Abode Parent prices $3.45B in notes to fund ADT acquisition",
-      "title_ko": "Abode 모회사는 ADT 인수 자금을 위해 34억 5천만 달러의 메모를 발행",
-      "url": "https://www.streetinsider.com/Corporate+News/Abode+Parent+prices+%243.45B+in+notes+to+fund+ADT+acquisition/27458414.html",
-      "ts": 1796873337
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "国债期货早盘收盘，30年期主力合约涨0.21%，10年期主力合约涨0.05%，5年期主力合约涨0.02%，2年期主力合约涨0.01%。",
-      "title_ko": "국채 선물은 조기 거래에서 마감되었으며, 주요 30년 계약은 0.21%, 주요 10년 계약은 0.05%, 주요 5년 계약은 0.02%, 주요 2년 계약은 0.01% 상승",
-      "url": "https://wallstreetcn.com/livenews/3213175",
-      "ts": 1796873495
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "12月10日午间收评：创业板指半日涨超3%，半导体、大消费板块集体走强",
-      "title_ko": "12월 10일 정오 해설: GEM지수가 반나절 만에 3% 이상 상승하며 반도체와 대형 소비재 업종이 종합 강세를 보임",
-      "url": "https://wallstreetcn.com/livenews/3213178",
-      "ts": 1796873498
-    },
     {
       "source": "MarketFeed",
       "title_en": "USD/INR OPENS HIGHER AT 92.5650 AFTER RUPEE CLOSED AT 92.53 IN THE PREVIOUS SESSION",
@@ -15004,6 +14983,27 @@
       "title_ko": "다우지수 1,000포인트 하락, S&P 500 및 나스닥 하락: 실시간 업데이트",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5f955e1d-2f4c-4b31-9b82-94a15a8092a4&mod=mw_rss_bulletins",
       "ts": 1796920692
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇺🇸 HACKERS BREACHED US CYBER COMMAND NETWORKS AND ATTEMPTED TO TARGET PENTAGON SOFTWARE SYSTEMS IN RECENT CYBERATTACKS, NBC REPORTS.",
+      "title_ko": "최근: 🇺🇸 해커들이 최근 사이버 공격에서 미국 사이버 명령 네트워크를 침해하고 펜타곤 소프트웨어 시스템을 표적으로 삼으려고 시도했다고 NBC가 보고",
+      "url": "https://t.me/marketfeed/1094593",
+      "ts": 1796920722
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "STOCKS SLIDE FURTHER AS S&P 500 FALLS 2%",
+      "title_ko": "S&P 500이 2% 하락하면서 주가가 더 하락",
+      "url": "https://t.me/marketfeed/1094594",
+      "ts": 1796920785
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US CYBER COMMAND HACKED BY FOREIGN ADVERSARY: NBC",
+      "title_ko": "미국 사이버 사령부가 외국의 적에 의해 해킹당했습니다: NBC",
+      "url": "https://t.me/marketfeed/1094597",
+      "ts": 1796920849
     }
   ]
 }
