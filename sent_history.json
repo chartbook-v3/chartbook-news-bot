@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796904558,
+  "updated_at": 1796904708,
   "id_hashes": [
-    "15f4b246e27b81fd51615a81ddc9d6385e2bd84ecd18fb5d36a9f0d1981a32e6",
-    "0913f9b56ee61409b7e28a4dd2d2fe8bc76a1b19ca5800f2e23720f607499596",
-    "1c86499223f20a28e974c20530307d9aa3f36efafe34e1ce9763c42aca539c67",
-    "cfd8bfee7f8073a4955aa1b3eb10ac91e5db7f9bcd484b6cbdab395e901eeb97",
-    "2e6ec0447ea498ea079ca05e30541f0218728ef6220f8f135d2c4bb4cbd69911",
-    "590d90446b0db876cdcaf8eca77248f1e52a9967527012fffeae40bea6fc290b",
     "907cbfc12322a27534483885001d161bc90cd019e81964073c0fb269b5bf2f09",
     "c9c46dd09caec42c2e00de48eba20504911fef92ac8930cd841fdebc57ffcf29",
     "d741de115a3976242aed3d411a49c33b383dafb4c5a61b932d1154977fcbbea6",
@@ -4000,15 +3994,15 @@
     "0e430ecb1ffe3dfcf9a0a28f3f14344b305ade1df56686d53675df304a9a1d86",
     "d90d1c770fb08545d0927bb41a00979bbd0595462481868c70586b2de8011596",
     "f8ba4985354fe1d56f9766ee0ae0c88fca903e34152f98753d6aa25866683572",
-    "7948b2fa2af70b4b79a51be93e8f2dccbf786b44bd9ac692ce9f75b4ebf261be"
+    "7948b2fa2af70b4b79a51be93e8f2dccbf786b44bd9ac692ce9f75b4ebf261be",
+    "0a1d69a9be682260ba4e2b05e97e2f5dff1ccc381c63f5095b989b2be7f1f0a8",
+    "3939ce5fd1accf3669bad6e540e8832090f1cab74f8ae5547e11c984558ef475",
+    "e5336f0121c6f04afc16b19c5c9b67059ae03461955429f88e365f08d46852f6",
+    "e6b74ece68cd20e7aa37925c8dc6f6b7c4a62cbfa890b2c36ccd5a3bb62838b4",
+    "4f9072efd38d2dc31d50e2385f20473ffd8de394f70bc0b6ca242e386733ed8e",
+    "84a5d1d811d0da16b9a4a3aace460cbe04af3b6364d110e5d7c2a0f606e4f317"
   ],
   "title_hashes": [
-    "a2c68713b03f5a9319a9a06a311a3a91bb11c19d3ee80508a54f1859bb39fd65",
-    "145d0c48e6fee3af71d24f0f4deb007a13eae85d26bd6d96e126db6729593bac",
-    "aa017d677e0479666a3b5012a2b158509f58095d36f022b77e48310f36ed56a1",
-    "0d4a5f889e0baa7f9320704e5934bbe1d32f6e442213ac0081ff1c2177932136",
-    "68fc8cb741c5b71f3e7f00f258289597999b1003facc9c8dbf7c75a7c3119647",
-    "0b6f9af89584f913343b77b0ac7431199b184222dcd038a51aea986611424c61",
     "e78ed2a95a7e1af47c6a17a54095543b92e30c54dca381c762e7d571a6a1af2a",
     "c24728a79e32e045627c0155db534ea83ec1e5109d375957ae008c95f24b0b10",
     "e34cb9a83acc8bec7ede30519849d9c4d3efa3c3bf08609c27fdf5aefba0ca69",
@@ -8002,23 +7996,15 @@
     "c3de2adf02c5d76b6ab4b20e147f5c7a5cfbb811cd84b248102ac4cd8096fd0b",
     "6d3f37a46e81a97f144bfba066e7334d39ff957d675d2db7f4dc56186b72ce25",
     "1697921edeb176a6539f71b0985a216e77c9d822c4c22bfa702ba22fdd11ec63",
-    "a0b790679191dc242d3212118a37ec8b1490339336dd0b90ffabe2c714f80093"
+    "a0b790679191dc242d3212118a37ec8b1490339336dd0b90ffabe2c714f80093",
+    "63404bc89fb350ff262e41a35124003698060bca454d69e54d1102f696793ece",
+    "f2c3c7bd6d938b71b6b3073914ffa0a8c3b282f90d56806457828e529e23ae72",
+    "5174dde5e26298162826b42f37146b2ee1e88b0e4f4e135e03d91781d0dd26f0",
+    "8817242f98e15692319ab4c45583a1659cc6109dd6528937e18491ad0061d4c3",
+    "7ef7054c9cc5cf311142f33f12f811994e952d421ebd8fffcc1899740496cd7a",
+    "fb17499825bf8a8a1970d1785e675e07662baca7ba9ddb4aac7f8f557f44b5fb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Jensen Huang Takes a Pay Cut, Other Nvidia Execs Get Additional Compensation",
-      "title_ko": "Jensen Huang은 급여를 삭감하고 다른 Nvidia 임원은 추가 보상을 받습니다",
-      "url": "https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation",
-      "ts": 1796856851
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "엔비디아 분기보고서 지각 제출…\"수출통제 위반시 상당한 벌금\"(종합)",
-      "title_ko": "엔비디아 분기보고서 지각 제출…\"수출통제 위반시 상당한 벌금\"(종합)",
-      "url": "https://www.news1.kr/world/usa-canada/6381871",
-      "ts": 1796856853
-    },
     {
       "source": "Barron's",
       "title_en": "Warsh Made it Loud and Clear: He Cares More About Your Grocery Bill Than the S&P 500",
@@ -15004,6 +14990,20 @@
       "title_ko": "이란 공격 계속되는데…美, 해운업계에 \"호르무즈 운항 늘려라\"",
       "url": "https://www.news1.kr/world/middleeast-africa/6383255",
       "ts": 1796904557
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Dollarama GAAP EPS of C$1.29",
+      "title_ko": "Dollarama GAAP EPS C$1.29",
+      "url": "https://seekingalpha.com/news/4681146-dollarama-gaap-eps-of-c129?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796904645
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇺🇸 GOLDMAN SACHS SAYS MORE FED INTEREST RATE HIKES COULD COME SOONER THAN EXPECTED.",
+      "title_ko": "방금 들어왔습니다: 🇺🇸 GOLDMAN SACHS는 연준의 금리 인상이 예상보다 더 빨리 올 수 있다고 전해",
+      "url": "https://t.me/marketfeed/1094343",
+      "ts": 1796904648
     }
   ]
 }
