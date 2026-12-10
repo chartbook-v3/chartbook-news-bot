@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796899648,
+  "updated_at": 1796899803,
   "id_hashes": [
-    "3e0a709c78a93325170ff8cfe47066dfc26f89757d88f98ba80079fd0e747555",
-    "6db2680e21f68e78e9d1974261cb7d63cf23b991c4a1d8011da2ee1b07622171",
-    "b48853b01e13f512b5e2d58905ac6eccdf074eac62ce1c1866be8e0f24790327",
-    "a8138227455a82d5fbe6fc9a90a81fa2d2d52e16520a484ae1f21691c42d3d4b",
-    "9b1bc520c9497d2dcdddbdbe18e9a53ae566d4daedd327614c794760c2b03830",
     "3646c292a3e7a613b957bd11eea883cacf7977e03f29a51509aa2622eedb4b00",
     "7e2fc05930721764e50567300e688ba857f73228c8c5849e4304fa2dcd8adae0",
     "aae2d0ef9cc1bd2823000af1876ed2d6da3b292a906a1b29669a552eee129d3b",
@@ -4000,15 +3995,14 @@
     "3cb23a797ae0862e8182aa5ebfc85174be61886c0348478c2ee6ad34fc220e37",
     "407b7e94e7f0c2ae050022dd87a3df9c5304950fd259cb2e792c42eec572a866",
     "885ca02ea7402f67d370c23bce047762fdefe8488a54f11f0d8a4dee0cc32c6a",
-    "e1d110cce8620d45bb0d068967a600b34c23ace3c6b1e133b9d14ff49921d89c"
+    "e1d110cce8620d45bb0d068967a600b34c23ace3c6b1e133b9d14ff49921d89c",
+    "e1c8981f858203b575faefdcb43ef27f5df616666857515a6cc7a04654c0875c",
+    "826d8d7d432e19959ef33a92ca0f90433c8c899b3a10197f991a2cb68f3af773",
+    "b0ee95128208898373fc6e1ed9b50e300277ae934f33ec3ff7a4f964e2ad9e00",
+    "fa96a747ec44a08ced47b9c714b7fabf4b2f9c9637db1a200e24853673da2b01",
+    "3d60a7edcb4b6aeb4d02db64d9181151cc154f202210b245eaab7e6517d96038"
   ],
   "title_hashes": [
-    "065791f45ec57bc06c5f3ff4ca031a6457aa4436eba1832195e72a97b83c579f",
-    "ecfdd8972a725e7796004b0b156f9454749c8d621cff8186de3702f8157ec2d5",
-    "da6983c655729ee9132b0ae9ee006eeb47220b253c5142b36ca49ff39552acc2",
-    "fc9e45da9095732e1be3ac5a57f4392118fd4cff2174eb4901ad3a436839b9d1",
-    "05591d796405c7bf450b8952da8820e154fa83444cd90849ba47272b08ee79c6",
-    "d8e33be93638149f4b5cc55970a629b3e2c83193c9c0ee7535bfad3bfae91ab2",
     "2b8576ebee97893b914dd19ea72d52979b000f2443545fe02e57dc1e79a66ed9",
     "8b1640b5a060cfcd1ced22443b01f70f2cca5a12aefb5f8afee0e2321aff8bd2",
     "ac0fd245f17689ad22caf1780f71baa8b9768fa5311cc51e1bd92ee86d2af706",
@@ -8002,16 +7996,15 @@
     "d11f1b6a50022034ae7921d2ad9e0c666c747620e8e9b090914de34c315dcb8a",
     "2ba6508b5d88eb3c0573ae6e9b2ae71bb60659898a286d4d2b4a585b6dd3f427",
     "2802ea41cfd06893f98bf4a4f0b1824b1d550f0873e1e874e4c6dc9bd41ad18e",
-    "e722953041f0f86a08b98ea35878d6640ff9068c7dc7d7815337618bca437e4a"
+    "e722953041f0f86a08b98ea35878d6640ff9068c7dc7d7815337618bca437e4a",
+    "45eacdbd0c92e691d27a506a42adaeeeed1b8d311506813da64e658ffbf6f875",
+    "3ea8692c0611e211988fe13b955c8c0b415d476f144d427eb8766e14d294624b",
+    "c79e51c630e98efb3722d4a640a3feac32cc3388c6fff0e6fd13b6535569625e",
+    "c789dea2c36bb1df4e6d44498ca7ac98c4143a0408390ebbf28ebc746a81a242",
+    "d05bc428e468bc61c5a324c404c5db781af3972b2477fe7411d6b3cb927fbd5a",
+    "da25f470c65086bd351561553321935844614fd3482f5651cfb8ec66732d27b4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Nvidia files delayed quarterly report as governance, China chip scrutiny mounts",
-      "title_ko": "엔비디아, 거버넌스, 중국 칩 정밀 조사로 인해 분기별 보고서 제출 지연",
-      "url": "https://www.streetinsider.com/Reuters/Nvidia+files+delayed+quarterly+report+as+governance%2C+China+chip+scrutiny+mounts/27457694.html",
-      "ts": 1796852992
-    },
     {
       "source": "MarketFeed",
       "title_en": "MARKET WRAP: STOCKS RECOVER POST-FED LOSSES AS BOND YIELDS RETREAT – US MARKET WRAP",
@@ -15004,6 +14997,13 @@
       "title_ko": "푸틴 대통령은 러시아가 정유공장을 보호하기 위해 대공방어를 강화할 것이라고 전해",
       "url": "https://t.me/marketfeed/1094300",
       "ts": 1796899585
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Duluth Holdings Non-GAAP EPS of -$0.22 beats by $0.10, revenue of $113.8M beats by $2.9M",
+      "title_ko": "덜루스 홀딩스 3분기 Non-GAAP EPS -$0.22로 예상치 $0.10 상회, 매출액 $1억 1,380만으로 예상치 $290만 상회",
+      "url": "https://seekingalpha.com/news/4681114-duluth-holdings-non-gaap-eps-of-0_22-beats-by-0_10-revenue-of-113_8m-beats-by-2_9m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796899802
     }
   ]
 }
