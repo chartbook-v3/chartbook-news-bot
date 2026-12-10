@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796937619,
+  "updated_at": 1796937789,
   "id_hashes": [
-    "4ace5fad828981ff5833d9cdd835fb65ab7816ce3c24671730b70fbbe6b9c30d",
-    "b5de3e40caea7836c13b974b4a8fc69aa8a7c9625e4f5f7b8377dfdf41e8735c",
-    "fde4de8b2b87dff276823fecb98b0f64b2bcf62bcaea4b2d03cdbf70c5929195",
-    "26c7ae90fc1fbbfb06dc1de556a74eef7297ebf12c2e12e769a046cd4304649c",
-    "70bb36aed3485caa1cebfb395d255b14a2d43263cbc2f74feab05d199a7e86e6",
-    "ba6bedfd2bd8b865575d4a6f8f8620b523218e8df3ed7b3a0bc79c3291576f1f",
-    "44b35931d98b1d3724215c32f2369527bbcdb26704594f417ac38c45ef3b8bfa",
-    "8da5afce7bfb9035407a889d6d6a37aac3496f194a2518c1fd4554b6ceb53460",
-    "01aed62d514230bac9a18c9170f36a3f3f2c7247f7c31e7c562ff760fac7c93f",
-    "866b8bda4bc942dfd714e1bbc0689d60335f8526113ee73cbef4cd50af5478f2",
-    "38ae06186c62f2d195fe821868a3f4c32c1151ab66c54bf52862dae01713c048",
-    "2b4a5fb8263bad514d9195a9bc4a179dd892ac35b64d29021fa6348d2635dd37",
-    "f227ec1fcb8711a2d40b96a9f88d7c4d391961c3bf3cfd149fcbb245f72367a7",
-    "a9ed54f11c83534200e1191228696cb459e7014f2c5b671b11e8917814668d90",
-    "1c6e9331b51b03b79bb9f8b1aa9641e23d8199d1affe4f6e58ba389f5a19e517",
-    "c4d05c8c63c945f41b92cc8c2883f3f8c0e1cd821ffba0752c7dc3a29e70df86",
-    "09bd8ba902d282a2c3c743d31f1f421dd9ce52056402b74343f64acd124bb364",
-    "10c6b5dcffc11cff49f8d21ec4b2468d55f2b7ec9c5f61ab25113e11f03de4b3",
-    "5eea97dd633541d00019eaeba09e4c5288193be213d5e4fff2762a4837d7c8d6",
-    "fcd20b5e546b583472ac34368b3459de0fbfaa33bdf7b431615c555da6b8dc21",
-    "1ba19d5a352d00d828288198e049b56d2b6198835282df4587acfec84ef9ddbc",
-    "cb0b44a28a83e31d2e4b985d4301c4ba1ae7d5e92a2782c314e2bddbe8a00504",
     "85b9000d0133eb9d9e9a46f8bf0459134b27d5a336acacdfb3852368d728b3fe",
     "a1861929eb661f5a9c48571cdf458895474188d93a33111618dc49bcb5a9b5ff",
     "a99cdc1008aed89aa31dc59ac61f43749378655d9704f78ebf31e98fba8be783",
@@ -4000,30 +3978,31 @@
     "45436fd1e5e912c5e55e3c0f67dae8fcc976534ee0e463cac120485a02927a46",
     "1c4b5492fd54a2dc2205eeefec566f5468e96beaffb6b0591890334030980db8",
     "003e595fb56f88507c126bb18d3e07a6670357a5af54657158a75e202d190376",
-    "53d4d3eae20e57a5a011bfbe4f40830797a6e7d7ebf93b4a1f8806ea8087ff3d"
+    "53d4d3eae20e57a5a011bfbe4f40830797a6e7d7ebf93b4a1f8806ea8087ff3d",
+    "89f62a9df64ad4afb4c0a873eb2137507589b7da1accf6cca87ac60eecd2e308",
+    "eed6f8df6bd1b0ab01978687943b2013a8dd64f5dd2e8605272c992ca1d90afa",
+    "9a1d3eb7b612d99ae37afd693e6cce1d57e337429197e12d200a5d217908362d",
+    "3a9aa1e4e66af65f1970c9f5ac0eac858351762d0bc900594a6f8c79e863fca3",
+    "222295fa612926061a10609a3a230499397a8dbcc6392304f3a26255be0f62a0",
+    "c999b6e04a1803a107b30ff41dc97620991070e855795c0492dfc8da80f8632c",
+    "c2fad5b74be5f1710ab73a4f115d9e1188dca7cf2e4d69ba0b9b95cf41869af3",
+    "d974a996cf8999c6155e750806647d5a2406d1794447ef7b4ddcbd7eea52d650",
+    "d9e3c499de817158272178fee35f2b621781712c93c2530480f8b8a5775c1dd2",
+    "619da6429fa3b548b82af5055e88f08957d41bff2b43404e6cf61414ad5f9af6",
+    "9414b9ce82803ff8a395ec9b02de57be2989dc5fdcbcfc007b6d2b936a190ec2",
+    "d75636c257d3cf59bbe994ecab48351e96d3e4cf3d5786dc4a774b6bfb4e74fc",
+    "81ce40cb17dc1e0aa4f5c6b2a9b0e5167057a1988480954cd038708648df1252",
+    "015d516c45ddd82b3e6402ccf658ea0d1db55364a392ca67893d136f9960c61e",
+    "8c927c169e24b878fd298b1fdbabdd23c65fee2d64e846ce2a249136d30ffc77",
+    "c3c59afd65d3e995345261065bce48425b79dd1d2c867339447e9cfaaa25219f",
+    "94d3b8510f1f9fe635f76fefb0940b53f33b59a81fb2fe1a78163ef7824f75a6",
+    "9d137b89df34dbd6dacc9f564106af59dd90ae6b2bc7547a3dbd4caa22983d83",
+    "edd75f1997a2164dad2ba9a6df9b0ffa55116158fec3073e5724d6edcaaa5ce9",
+    "fba8ab6ec7ee8048536d8d42f14669e32d76b634c5b4b34c07bb6dedae7f41ca",
+    "2bc44ecd413b8d17094873b1c157691a3fa0db598701af8cd04e2b5c76085a4d",
+    "99de0022e1794f4abeb656d795f0fb9eca97c553da0e1aa75e30193c0a515c91"
   ],
   "title_hashes": [
-    "1fe542438618d2cce8cd706a0de7c712482ed51f99eebbacee62fba5950f9904",
-    "afc551089904430419be320d4a589d249960d84a7691c7f469556a5437016d7f",
-    "35116d5fbbf6b1b3c1f2e3aae6daacaf9da723ba1d535bcf9a434f25a113326c",
-    "9eb4ee2555c6fc3234415a9b5a8cdb44fddaa35f1d946b6ce03e9da5f26fe276",
-    "fc608be92a30ba0b762b0a947371db7a1bb1605fe371088a304f3de0799e56e0",
-    "e8e25d190f51c80eede19c2551d67be835c9859cf82c3f964b84f9812ff81706",
-    "4a89c7f69b9d148d4d2836b3a3fc5f6024feb601770f42d8f5407309fdec763a",
-    "bb265ba271abb877a0429aa0fc4fccb275a83b36970b3ca2a9a3f99f4282be5e",
-    "32e796b4e034547b0caac5c99da050783818ab348a6bd7a1a71b1d6a710a53a6",
-    "1f72025e24d0dcca69da8240a24df12856220ae7c79f3c4fd23e8fa920fd4529",
-    "35334b9306ebf0150313ec2460a28280c515bf911eaf72ed6ad3484c7c0b9bec",
-    "9bab925ec8187342baba11be6fbf4c898856c4ffcdcd40b44a302959154b19b9",
-    "4b7c2cbda1e6529a82134a40f6243c2cfc2efeaaeacf9b9ed13d26dd1dedad0d",
-    "b8ce8cebad939da0a7fc3a0f519514a36021c657d4ddeb7dc0e5a231dde84afd",
-    "48f61b8a23bd4642759cf76fc1f7c22c93d4a48ce28554dcbe68903abff6bdf7",
-    "d98fd1b07aebb47e464a4b6f23ad5ba04de098bd92c922d83fb98fff03706fc2",
-    "b503989cc50014185672074813bb8c6b1a0e26bfe9c11aad816bc8c435a842d8",
-    "aa7d683e04e576a7fad3a90868c9d14baebd09af132cf92091f6a6e0398397ff",
-    "d7ee51042b6a0467380279154d750261666dbdf2187bf722f3def0979214d4dd",
-    "2206616de884beafea0991b846e064e91522c269e39ee8b872c26bc356852967",
-    "fd10c1b0bf680446bad0ab963353f2a03fc3cddc61fce571ed13289498513911",
     "337e1deaa8e6c935927b82a71a6ee5d6c3f4dd10d1d2a382ef75a032eb3d4760",
     "c84daeb55d4276095a6b9d1104518939a15f79bf90805ec57cb64387252eb1c0",
     "741e09b459c086582c14959aa8473fb75dbdefb62566c0fd83d9439fda3d06ca",
@@ -8002,51 +7981,30 @@
     "bfeee3fe562682b0777604c17a7e83851c22d520efa31e0626939757962db853",
     "aeda4857d630ec9c292f19edfacf1c5592b47defbb5b4f4c28ef4be599fe65ee",
     "4ba9fb3ead18342cd3eb5ab3289eba0325623565296e6319b52d5e50d8237372",
-    "a5674adb57915a5138caff86f3a8ba16506e918935ed5e68ead18b20b8d7fec1"
+    "a5674adb57915a5138caff86f3a8ba16506e918935ed5e68ead18b20b8d7fec1",
+    "26cae7a6d006fa5e2279e3d6102e085142270d92c745dddc1023011f90e9ee21",
+    "4285b62cfdad1d78151e8eb5b0c82063a8c910094be4400927eeec77c0820a8b",
+    "f7c59f40d9d4395eb1f7f37c3eaca11d69b73b53d0225dc9f2ed3be10c54f751",
+    "0ae179f5be828af6c4a47754bab83973a607c622fc97e2409da0c19bd2035a43",
+    "2066c95c1a094a1fc0397dffa01166559b28a1f22c7fd805069e750d65aa6c42",
+    "3e0b7c0b63427e8cf86b94c58e7ccd63d726a1b5caec5d0ef399afd261b21c87",
+    "9f24c19fb6d9ca6418c90330430a75c05a7528def9de935dbe5985508dbc2a48",
+    "3b40395c8371a317e3e015c68bbbb4c039a9d2c4bf60ceacc185136b79c9548d",
+    "304e0130f5fecded0d4743c6534cc656a30ec872d33208470a6b035193b8d23d",
+    "bad315b72083825b38daea7f85f32d8ce76912aa7f31c5f95e97dbb5b1412831",
+    "66c7eb78319a974534606b400d1025b8e9b4ce3fd747bed090979d0bf4a4cb63",
+    "a5406aa28f25e06e327a310ac408b141e00f5efc8b56162d4d87e273f80674ff",
+    "80d21fb2abe0d10e4e66dba7dfe40a8237302552b177f1afd32ed07f5ff325a7",
+    "80b651d99a3032ace95e2eb6cab4336be97e9964a8a554bbe773b31d4ab358c8",
+    "1a3a52cbfe9813d42d8fb813faa3dd74dabcccd3bb08fdb079e38428c58a6bd3",
+    "6746d0ec717373ab4c0020a1eea682cc93e820b965764290d34363b5461653d9",
+    "473104831ba9d237acdc8e51321d676f3d660113470fa5c8ce04220da6a99e18",
+    "5d0a00c9bbaff5cca7d7776be045b98ae3a6c48741ea6fdbe9ea2a39bfedf501",
+    "41125797aaad112b892248fd6e939c4dba80aa4307c844b6e11200a0b4f01761",
+    "0bf35bb8e0cf09092e1c8bec337aed95055d32446334567dcdecfdc7b284566c",
+    "fbca9ed0b6d8c484954e7962a952dc47f9aad2644a953ea350b5068838d52405"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Stocktwits",
-      "title_en": "SpaceX Denies Using Grain To Buy T-Mobile’s Airwaves — Calls AT&T’s Claim A ‘Laughable Conspiracy Theory’",
-      "title_ko": "SpaceX는 곡물을 사용하여 T-Mobile의 전파를 구매하는 것을 거부합니다. AT&T의 주장을 '웃기는 음모 이론'이라고 부릅니다",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spacex-denies-grain-buy-tmobile-airwaves-laughable-conspiracy-theory/cN5ZrhAR9DF",
-      "ts": 1796883759
-    },
-    {
-      "source": "한국경제",
-      "title_en": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
-      "title_ko": "獨 반도체 장비사 트럼프 \"'전담 기술 팀' 강화해 현지 대응력 높일 것\"",
-      "url": "https://www.hankyung.com/article/202612101820i",
-      "ts": 1796883761
-    },
-    {
-      "source": "Reuters",
-      "title_en": "ASIA STOCKS TRADE UNEVENLY FOLLOWING FED'S RATE INCREASE; NVIDIA SUBMITS 10-Q FILING",
-      "title_ko": "연준의 금리 인상으로 인해 아시아 주식이 고르지 않게 거래됩니다. NVIDIA가 10-Q 서류 제출",
-      "url": "https://t.me/marketfeed/1094158",
-      "ts": 1796883764
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
-      "title_ko": "Nvidia 지원 Nscale, 자금 조달 중단으로 인해 인류 중심 데이터 센터 작업 일시 중지",
-      "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=rss_Technology",
-      "ts": 1796883850
-    },
-    {
-      "source": "데일리바이트",
-      "title_en": "LG전자, 위성통신 통합 차세대 차량용 통신 솔루션 공개",
-      "title_ko": "LG전자, 위성통신 통합 차세대 차량용 통신 솔루션 공개",
-      "url": "https://www.mydailybyte.com/littlebit/news/23be84a0-f12a-486c-abc0-d73430c87d9b?iscd=066570",
-      "ts": 1796883916
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "오픈AI “생수 한 병이면 챗GPT 질문 500건 가능”",
-      "title_ko": "오픈AI “생수 한 병이면 챗GPT 질문 500건 가능”",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/10/A4OAIB2JU5HVLDFVAHILA2CYNQ/",
-      "ts": 1796883917
-    },
     {
       "source": "한국경제",
       "title_en": "브로드컴 \"반도체 부품 확보 위해 공급업체에 선급금 지급\"",
@@ -15004,6 +14962,48 @@
       "title_ko": "트럼프 행정부, 미국 근로자 보호 위해 H-1B 비자 임금 규정 전면 개편 - 뉴스와이어",
       "url": "https://t.me/marketfeed/1094751",
       "ts": 1796937618
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Nebius fell 10% amid Nvidia filing risk disclosures",
+      "title_ko": "Nvidia가 위험을 공개하면서 Nebius는 10% 하락",
+      "url": "https://seekingalpha.com/news/4681378-nebius-fell-10-amid-nvidia-filing-risk-disclosures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796937648
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Ellison Defends Oracle’s $27 Billion VA Health Records Contract Before Congress",
+      "title_ko": "Ellison은 의회에서 Oracle의 270억 달러 규모 VA 건강 기록 계약을 변호",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/oracle-s-ellison-defends-costly-us-contract-for-health-records",
+      "ts": 1796937713
+    },
+    {
+      "source": "불탑뉴스",
+      "title_en": "한국항공대, 항공우주 기술 국방에 접목…K-방산 연구소 출범",
+      "title_ko": "한국항공대, 항공우주 기술 국방에 접목…K-방산 연구소 출범",
+      "url": "https://bultopnews.com/news/article.html?no=22205",
+      "ts": 1796937778
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "日 안보예산 5년간 80조 엔 초과 조율…GDP 3% 목표",
+      "title_ko": "日 안보예산 5년간 80조 엔 초과 조율…GDP 3% 목표",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612110218128520e7e8286d56_1",
+      "ts": 1796937782
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Do you miss YouTube’s original iOS app icon?",
+      "title_ko": "YouTube의 원래 iOS 앱 아이콘이 그리워요?",
+      "url": "https://www.theverge.com/streaming/1054057/do-you-miss-youtubes-original-ios-app-icon",
+      "ts": 1796937785
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "RH (RH) Misses Q3 EPS by 85c",
+      "title_ko": "RH(RH)가 3분기 EPS를 85c만큼 놓쳤습니다",
+      "url": "https://www.streetinsider.com/Earnings/RH+%28RH%29+Misses+Q3+EPS+by+85c/27462976.html",
+      "ts": 1796937788
     }
   ]
 }
