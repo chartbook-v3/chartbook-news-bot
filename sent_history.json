@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796907054,
+  "updated_at": 1796907229,
   "id_hashes": [
-    "ba3afce524cf76533ed34f2203ae99504f1886b1c1ce86af351d53e94e289f60",
-    "0f6ff51ed50514b7227366a9c7491e89bad087a25699c7daa92e9849fbe878e8",
-    "22fe196e95ca2f0a747243579fe130fa6e5bd6ce7d03b97b8ab4073bdc3effeb",
-    "4f9113bc7226bbe06961ef668b513b98a19df0313e7a42e7b28867d36b6adc93",
     "c2eaf05e4474445b2bbb793d00f49dc78beb771884ee8215045e94580b2fbfcb",
     "695b06aeb4001f63685e2a86a51ebda8f51a34e40e097a70cd38476a6cc18b62",
     "e4ab242f27a0868ad53ff937ee7e9bbb7f216e3ca140db0a4daa221fc774ecc0",
@@ -4000,14 +3996,13 @@
     "1d8b042b2586571fc1771c662a43d3d052fa562b24238c338099b7aa89f52a9e",
     "9450320dee7115d3c4d80bd9c4bbb8caafde48ac0c022e28db6cc75e67184d50",
     "04c229aef06d686dd8263478f3ad9b4107045377b201b66530fda40e8d68a7c1",
-    "b182b7d82eac19e0967fccc457ee966bffdf4a00ed966ea37784bb70b92d2e1f"
+    "b182b7d82eac19e0967fccc457ee966bffdf4a00ed966ea37784bb70b92d2e1f",
+    "70833e467b1edbfc959a0aa51352e034df6f02980a22635fa1110600824f7cdd",
+    "1e3e7b6f32c91bbac037a485f1975dc609cd7db2e0e9de9d8cb96bcd4e6e5f85",
+    "0616d4f595f621689d2408f9c9fc8dcfc73244e003402d9848768be3a5d484ba",
+    "bef3298539ee7fbf316f8fecfab8e89a1464e574b73d6fc6c619489e41c3527e"
   ],
   "title_hashes": [
-    "d81ca4b1c4c30dd5a421d7b3b2ea3fb245a8e73cbf8c5a29ae18461f1d268f76",
-    "fd575a6752789309f4989b5d70a041abb756c62af6cf2c28c1eaaabebda7b675",
-    "0a94242944edb07eb42741caa744704c0f63340bf4679f7f123e378ad164defb",
-    "a569caff72262e1cc98a335f784d2829097236fd4818ecf0021e5d808c4241a6",
-    "6af2ea84a4271995d3e02047b30ad345b5bda8305b36459b5d474f2f46a96219",
     "f650cef403e6153557916fb594173858f29347672210a8655a40e9b96aedfb02",
     "ad09ebeaf9295ef83914639aa55492435f719d3890759ab7862fa3d152fccbc1",
     "54ab3983133d4c85172548d1113d4e075998471138dbef48e71fe457e3ca560f",
@@ -8002,16 +7997,14 @@
     "da8d211a0fc20f2b80c6b9877b9786c4ea32fb9f09f5f868366fb31a83a082e3",
     "d5ab41703042b3988904653acd05a8ead525760ca9d954263cedbacb42567cff",
     "35428994e3546de282e10fa13c8348f86e2f5a97291782369db1d9f5bd399fd7",
-    "c4679e15359ca81edc7b7ddf7fa819bd4480cbdff97bff254628ff007eac1429"
+    "c4679e15359ca81edc7b7ddf7fa819bd4480cbdff97bff254628ff007eac1429",
+    "4c65e159931ccc4a1d19d311ff624ab62bc82cfdfc520bd8d8edcb566148f0e8",
+    "33bd1411b50a2d5217c0e9ac7cba5f4cc5a1d48c8be26a77f00657c37dafdd65",
+    "f0ee82a36ce502f21541b74e36c8fece8df38ad92d42736dbfae8d479a78244a",
+    "04900b339102ee4b2d99cd61c065dd0017f326bf8ef689d6e6794d5b865e432d",
+    "7a9f69f71ee4baff3577b8c7c161828a437a4df10bc484c52c4b7ab3eeb1acfb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "삼성전자, 19조 빅딜에도 올해 '주주환원' 영향 없을 듯…차기 정책 주목",
-      "title_ko": "삼성전자, 19조 빅딜에도 올해 '주주환원' 영향 없을 듯…차기 정책 주목",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448873",
-      "ts": 1796859601
-    },
     {
       "source": "Barron's",
       "title_en": "Nvidia Still Needs to Solve 4 Legal Issues",
@@ -15004,6 +14997,13 @@
       "title_ko": "Nvidia, '중대한' 벌금 경고, Nscale, AI 자금 조달 부담 강조",
       "url": "https://www.bloomberg.com/news/videos/2026-12-10/the-opening-trade-12-10-2026-video",
       "ts": 1796906994
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "江波龙：已经与AMD、高通等众多主芯片厂商完成端侧AI存储方案适配工作",
+      "title_ko": "Longsys: AMD, Qualcomm 등 많은 주요 칩 제조업체와 함께 엔드사이드 AI 스토리지 솔루션의 적용을 완료",
+      "url": "https://wallstreetcn.com/livenews/3213457",
+      "ts": 1796907170
     }
   ]
 }
