@@ -1,33 +1,6 @@
 {
-  "updated_at": 1796912530,
+  "updated_at": 1796912707,
   "id_hashes": [
-    "633762626e9a122085892bda6e24b45ef73b900b951629ebc660981c93763d1b",
-    "3642620531931cbafdf03eb6f3a705b5452d40b2332efbdffda5a45cb84942ca",
-    "887bcf6d42108e5d3d3bc70465d0b0446e2ad3775288309a690853240db7bc2d",
-    "3e40e6faa9c4460c6c285bff2415d46fce76c0eb28e6ba9b4c8b8349e3852dc3",
-    "d4f193cf9c89c346dee4bd29fa860687ca053dd98acadcae72c3dbdd7ec6e1d0",
-    "b8f014da59b3040df08bd51ed91e62a205cfbc9f9fa9039ffc4e5a5255b4d3b1",
-    "4b470a7b34f6f8515400357732084f977dfa17946ab6f1245c2675bb6cea9c21",
-    "88faa732446ad7f20fd7bb9a798525c3ba4a908cd18d6d8f5306dba52f61b6cf",
-    "3d64a5f98a4bd1483ab3247fc49e6836c03c430e9c8965851e926c560915c1d6",
-    "243d6cefd19b14f380b335ed9fc805e125bfbe955eb94d5760bc272c7ef48a7a",
-    "ae792fcb0d8ccfd26b89cc840837f618849653b200bec1836fce855cc7d726a0",
-    "ef03d3a29f90382363eb398ce1c8d5a51d896b7a5d185782f8617e4b0349d333",
-    "b41879dd80ab5ae4f80d83222485de5cd65007fb142c026786495383513a4f10",
-    "4186ba83e1b80e3ab130792bcd3d1104c260ccd937df6ee3e515cc0ebccee4f3",
-    "091844f50aeecf74d6c99b2274c4b43fe6099a0bb734137fdfafc9a97c71d974",
-    "512e766084f74253ffa05780f0dbc84f728ee8d2a88e50458685afbab10f7161",
-    "40eb1754950c2ff2d7c305f3499788fba5abba48a62904426c6fe3a12a66c460",
-    "8938bd50bd2df615a9b387749446f71f2e84630cbf304aa5bbb8101148e7b371",
-    "b4351a64b95b9b8097a04cabe6ec612cb3b48fa3560acfe1edfd89ccc5631887",
-    "bf52634df4ac5d243725f5aa84b0a01027292bd3cecad67cca5bfcb7ffc10430",
-    "66ec0f4139bfae62f66acf0854d9b650bc634270a4faa0c706ae0de6891bc1b8",
-    "2ee44f21aa0dbc3184aa4d9abeff122a0bdf9dfcea2b0fe7ceae9448284a6766",
-    "aaebb5af1e07aad40e7dfd21289c7d3689c19cef00c98ae6808440313a175937",
-    "966b2a565fca6fe331522092bcae5a321a917c845c9978f65c8e2341d684c480",
-    "e230b953712b6821db43b80b76644c88eac69479abca346d98c7975ae2fbace3",
-    "ee84c9d8f4b0c83b2a6b9181b6869bd49dad428071f0525e82c5830ec4f32ece",
-    "c3691c6daaeef74a495a60d1d0c51995bad983db7d1e14a5a444e667f870ebff",
     "aab0b54979e579daaac50df01ee7869bd52ca151d383a206c9da921c308d64eb",
     "3043ae6b7f21120b813df124cfc38da419b7fb82b0fb368954ed7d1d6dd2b249",
     "cd01a1500cf39fc55d29059da1030d7290e3f54118bef64f3f10d9e4feb7c85b",
@@ -4000,34 +3973,36 @@
     "af5ef7e0256c7c5484accfe91df516786021652d98db1e42ff18a77ed4d16d15",
     "3fd90f03270322d25713525b5a9927a5370a5e3800dc6bc00a301ff9560c28eb",
     "b41126ccd3e9488adf26f33a377e19ce6e7400fb0cafd0802ea944cde02e870a",
-    "3e4ef5de14ba1cfd16c27cb376e845039b7fb0655f9ced96a7b38a314b552ba0"
+    "3e4ef5de14ba1cfd16c27cb376e845039b7fb0655f9ced96a7b38a314b552ba0",
+    "af75aa1adf32f0bdc71de94e5ff15189c41fe4af59e6c48b8143d918b7d833b9",
+    "79f0b0774471c28c5986c696753d71ae937045d026fdf94dae656f4c403fe796",
+    "d26205499a70d15d2dfd89913968699c40e93660c40a89b4e65eeed4c12de286",
+    "d41c6b4ac7602d3b68acac4396e854a34f85d034736d851caf4814b0c23a9208",
+    "487e1be1a052b3be79777bad93af1b6a4f0658bb35bd32b5979d7af3fd92bc7e",
+    "27f61f03225682174b8987f78b118231305a02d49a8e3a5d8d5ab5db321bb934",
+    "3569ff24f73ee1ef3e334078aa00775431d0b2ab1af587e60809ca0ec4b42ca7",
+    "9d8e5cf609c4a53a253a4b0466bac749a30f156c1da66f53aba47af5d34dbf47",
+    "ce20001cb3bdb73bc11d00ac5b545dd470217a9146f84916ec7063eb959ca537",
+    "d8773d31f53c26a6bc57f4a3c3a0bc55a42e23d48e3cb97ad0b1a10ee7df8197",
+    "6d11509d12a6a8b1e80fca3bcee4680a7892ba0e6580cf124d910b8d0094c4ad",
+    "f0c4392378452b61b46ab73a1351be45d7842358cda87e7a1663ef3e984e2d56",
+    "68e960cb87d06670672fb1f5865c7f9e4f145e7c1ff418555623b39cbb1a5266",
+    "7c721a9be4ff27c5b1dc330e6f10391279bd6893ebe8a3f9097216a9c12b82cd",
+    "62e27d29617339f3b0675e37bad30cbcfe4dca95e041da60801078d70c2dd49e",
+    "df53d51f60ececa4604f65271b197550f9fe19b9182467a0ab4324391dce9b72",
+    "9d9d06620013b6f3a95adb82d5fe2d45c16164ac46c9a47c335fdfcf4d77bbc4",
+    "80ef9116a38f4c98b7c1ec747d21b051124ecf732805a955f927a0bf6abde8ea",
+    "1b1c09b5dd37d844a9e095dc490cfe827960e5edbea69e4896d8ccb967354b2b",
+    "d6d9b945577220a47a0936fdf2ee722502e39e4e3309f1e5e6501b6ea32c9d18",
+    "dde716ed965a6da35e6782ef694cf45d257dad76e6183a6eabfff8a4a3671fdc",
+    "036a0e954e666675e50d8ea88813e52ca3abb28a521ec67d8fd512ac7d612908",
+    "756b3da4efd072b3754e8b7c4b84e491b178acd898591f6067cf5de75005afb1",
+    "22d17027d3a26a171b40d62b7a01a6a3a5546c45c65daa9195bd84bd08212dca",
+    "6e8447f7bec0eff07530938e31783297195fcb9ba17995bd5a45ecb294535ed4",
+    "1c1f7c684a441866cc2f80725e295931d32a2024af5c302b378329e26b557fdc",
+    "e88edb7d4a6a074534114acd6b0c3e0177fbd32d08bb6872eafa016599740a98"
   ],
   "title_hashes": [
-    "b794b1b908f3c81772abfc85d0f628ec9b60393df3c42b6cccc16563491affb3",
-    "0ce71adaacece933a790a7439d406018a1cc15092c3baf5dc1ec0f596462d438",
-    "41f1d092f0f971a841744e981445767c0e36427b18bd7b6343883e3c23ddc7be",
-    "ffbd8060e416e228a2b0896edf3438cb5ddc9022a57079e138107867cf0f8fa8",
-    "4d2fd723fb5028fb677ac9478c61f8713a6c80817a57706603f5ccef4574eb83",
-    "d7d0338b3b4d317e3c284d3fff90381feb6edf4b5402a2675b0330943d10a20f",
-    "569f15b57890a88b81c3af166e1809c1791c4c157a8cd84da0685cea707710e0",
-    "2b85631b6cd47766724cc6b9642b045d1effd4f7cb832b227f9d40b8d1260372",
-    "01048b2b4ad8d1d64d59e63c0c909ab09e9454de32d250aa311135f17717fe51",
-    "4e12289c865c368c7b092ce5501400cd0bdcd2eb7479c8283f5ace9cff823890",
-    "ae919d48e3bfd5ecca9865aa094e7ea8aca124d6e64cc370dd3a36078f74c1d9",
-    "ed6168d76f6c80a2bf5da26300edc75c0901204e602c91a9dd96c767829a2e00",
-    "049f282a3d8a58150fcef54d68d30f020d1452bc456195c77c63bf669bac119f",
-    "3f3deb51abfbc65301538dfbf846a05fe67a4fd2515ae1ee64160dca7b2272a1",
-    "458bddfa95778a794f8568561bd7458cda52c26320080b5f92486faeb824d6de",
-    "4c401a1151477e4cd189e17f57ac054bb0eab8eeb05666a9c3351e13441a5f11",
-    "4672e25367c73bb8d41d1dcd94596bce742b444369637984aaf7f207b60dacf5",
-    "cf5f3539f4d220659ef40b08132ae1c3dea55c0d111fd9bcb91fea6877140ebd",
-    "da250bd9d029435fc805a85e4c1f589ac26e7d0cfbab61f773007b8c2ff8a4f4",
-    "c8d6bfb587df9591fc58356f2a739dd718fc95f07bde2664d8f4900ba7f64f10",
-    "c8fbcd4de4cead56dd93ae9f2ee264a935de83a76f5dec78c3b2b2834c50760c",
-    "cb84ae8ffe36620e317f7ad787ff325fab07032626eb137700841c0b17df061d",
-    "402948e566cf8447982140ef0982be8d104f577ede32b06ce4343f5a3df2352b",
-    "74e0515fb79b228b860525d3f33fdb1acd3a4e0f15cb3f555be8ba98215b5b6d",
-    "2ad621e342bfbc9b7b29af11717774886cfd2a91c3a465b12ec1d64692b562aa",
     "5710ea3dd881de724fa073cef615a97156ba5464e46d6fee5be73070785e9217",
     "f9576f3a664947164e018f9f5f62dcdb38ea34f46fde82dea4ea9bf6cba7b217",
     "aba6399670f6afd4d652be9b7931a53f4271356b286b4c66152c8136092c3d05",
@@ -8002,86 +7977,34 @@
     "47c0804cc5338841c452a8b2d668eeff9034dd57609449f6faf39d9e933c0f33",
     "207ad2b0355ee42d39f953d59e5898b2b5ab2557b3c849f2c94e927d3b1846c5",
     "207056b49bd00ef1f1f5c7dc0df9ba7ca67b488e1f8a9d78a61350ac45aa2ad3",
-    "92a3037930a901d93c1ca226eb13c6b88f3c7dd80747ad96b20c37fda6e2b952"
+    "92a3037930a901d93c1ca226eb13c6b88f3c7dd80747ad96b20c37fda6e2b952",
+    "e2b4faba558b82d04ebbcace4c8193d42414d3cd4734fbd82bb0eadfa78fef2c",
+    "a6f001cc3ab777bc82bc41283dfc465cfac270ade23d510fc4d81106395efbb7",
+    "756d9d2a51dfc6f1165b619ce5698ae5f70ff20e980620e5cb87bd65ef874391",
+    "87002aa113ddd67e567e8209b57dda0b8fa2ca2ae114696da32a8d58b9200a7b",
+    "63157ace022ee9e02bc73d8771ab33910299fa9cfac842da47e8bca99af82f42",
+    "dcace8e7a067ebf785792c6eb430d3007777e6b8a35d1aa62006711ab9190699",
+    "627444d6be716f9b538ccb433c276c2c527d9f31e01cf4b7a49eeef79f7d22f8",
+    "1f902a2bb6750b855f4863d76bc0e5f1c88e6df872044cadf9aad91466c38e96",
+    "e5ac1488f7bfdae34507b6f1d8e3f4d948b5f5f16d5ff40507691d5094bc1c2c",
+    "d2e29221c4ec573a94fe5511a3938cf685a01410b35629931b00c0427222bc22",
+    "d3285fd2dec8010fdcf7c7c8d077144a78091154cbdb2db596d8a622b07e0e4c",
+    "fa105e63c223774e2bc8903ebd93f01d97d021c775fd6d2e6b855568c22ec350",
+    "da9c1149cf35b1422e2ed2ae34e04be398cd77612d4bb57dfa99ec6f007a2ef2",
+    "1b5e0333e82646fdc485b20c3dcfc783fc84639ca8b22e389cfbce2edee3f22d",
+    "07376431153041e8db6df917f9c71763d08e553761b07d36718baad29fddb91c",
+    "cb9bc2a550f51a2e43321650c2adfeb72f26796d015d1f5876cbba8ad08aee54",
+    "399a92a28353aa854842d1a0a5b473d46fdf3bc6fca6095c57702b1c51531bfb",
+    "28ef3fa81faadfc0acd8ea9b1df5ce03ebb212a3934d5053016bba5c71eccfdf",
+    "3da6cde34fb5acef583cef78177ed9a5116d0bea99750ebe96cef975d5ced5d8",
+    "c9bc78e6245909eddf9754c7f0717bae8434a20d6d50967a49375b4efd5a73f3",
+    "aa968990255b715dcdd74c5c86577acb2a733dafc103e524e515bc31cf825df9",
+    "a857c4f24e072510ba21e1f4e477ccf2b698ad6a966f2cb7e77baed46393ab36",
+    "8d960ea760467433d9159b5caa07e72abf58ff8632a050dee5a673609ad9c1b5",
+    "2b7fcb9d31bc1ce0b312ba2b394a5981e375c127cb19c05db51b3bf862003ff3",
+    "0f8a7f369a704cf63e729b4e95a3877d4755faa5545f6f2dcfb48f524753d0f7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Japan Corporate Price Growth Quickens, Backing Expected BOJ Hike",
-      "title_ko": "일본 기업물가 상승폭 확대, 일본은행 금리 인상 전망 뒷받침",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-corporate-price-growth-quickens-backing-expected-boj-hike",
-      "ts": 1796864622
-    },
-    {
-      "source": "전자신문",
-      "title_en": "한은, FOMC 결과 시장점검회의 개최…“미 긴축 지속에 각별히 경계",
-      "title_ko": "한은, FOMC 결과 시장점검회의 개최…“미 긴축 지속에 각별히 경계",
-      "url": "https://www.etnews.com/20261210000119",
-      "ts": 1796864625
-    },
-    {
-      "source": "전자신문",
-      "title_en": "연회비 환불 거부·수수료 제멋대로…공정위, 불공정 금융약관 시정 요청",
-      "title_ko": "연회비 환불 거부·수수료 제멋대로…공정위, 불공정 금융약관 시정 요청",
-      "url": "https://www.etnews.com/20261210000053",
-      "ts": 1796864628
-    },
-    {
-      "source": "전자신문",
-      "title_en": "셀트리온, 임직원 제안 스마트워크 아이디어 발굴",
-      "title_ko": "셀트리온, 임직원 제안 스마트워크 아이디어 발굴",
-      "url": "https://www.etnews.com/20261210000120",
-      "ts": 1796864631
-    },
-    {
-      "source": "FT",
-      "title_en": "BRISTOL MYERS SQUIBB IN ADVANCED TALKS FOR $2 BILLION HALIA THERAPEUTICS DEAL",
-      "title_ko": "BRISTOL MYERS SQUIBB IN ADVANCED TALKS FOR $2 BILLION HALIA THERAPEUTICS DEAL",
-      "url": "https://t.me/marketfeed/1094066",
-      "ts": 1796864634
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
-      "title_ko": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
-      "url": "https://www.digitimes.com/news/a20261209VL225/chips-samsung-tsmc.html?chid=10",
-      "ts": 1796864753
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Who makes MiniMax's SSDs? China's flash memory makers line up for AI inference",
-      "title_ko": "Who makes MiniMax's SSDs? China's flash memory makers line up for AI inference",
-      "url": "https://www.digitimes.com/news/a20261209VL216/minimax-flash-ai-inference-ymtc-revenue.html",
-      "ts": 1796864757
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "KLA expects to outgrow a US$200 billion equipment market in 2027 as its service business strains to staff new fabs",
-      "title_ko": "KLA expects to outgrow a US$200 billion equipment market in 2027 as its service business strains to staff new fabs",
-      "url": "https://www.digitimes.com/news/a20261209VL214/kla-equipment-2027-market-staff.html",
-      "ts": 1796864761
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Cadence CEO says AI chip design demand is unaffected by capex jitters, with growth running at about 21%",
-      "title_ko": "Cadence CEO says AI chip design demand is unaffected by capex jitters, with growth running at about 21%",
-      "url": "https://www.digitimes.com/news/a20261209VL213/design-cadence-growth-ceo-capex.html",
-      "ts": 1796864765
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Rapidus expands alliance to 37 companies for 2nm mass production",
-      "title_ko": "Rapidus expands alliance to 37 companies for 2nm mass production",
-      "url": "https://www.digitimes.com/news/a20261209PD242/rapidus-2nm-design-production-ip.html",
-      "ts": 1796864769
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Kazakhstan's Freedom Holding orders US$400 million in Nvidia chips for sovereign AI center",
-      "title_ko": "Kazakhstan's Freedom Holding orders US$400 million in Nvidia chips for sovereign AI center",
-      "url": "https://www.digitimes.com/news/a20261209PD228/chips-nvidia-ceo-development-russia.html",
-      "ts": 1796864773
-    },
     {
       "source": "The Information",
       "title_en": "What Broadcom’s Fast-Growing AI Chip Business Means for Nvidia",
@@ -15004,6 +14927,83 @@
       "title_ko": "[데이터센터 부채 위기가 다가오고 있는가? 머스크: 벌써 왔어요] “Nscale이 Anthropic을 위한 대규모 데이터센터 건설을 중단했다”는 Bloomberg의 보도에 대해 X의 기술 리뷰 계정 Smoke-away는 “멋져, 멋지다, 멋지다. 멋지다",
       "url": "https://wallstreetcn.com/livenews/3213494",
       "ts": 1796912529
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "기름값 떨어져도 美 물가 3.7%↑…금리 인상 압박",
+      "title_ko": "기름값 떨어져도 美 물가 3.7%↑…금리 인상 압박",
+      "url": "https://www.fnnews.com/news/202612102313090327",
+      "ts": 1796912555
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Issues with Facebook, Microsoft 365, Yahoo and more",
+      "title_ko": "Facebook, Microsoft 365, Yahoo 등의 문제",
+      "url": "https://9to5mac.com/2026/12/10/issues-with-facebook-microsoft-365-yahoo-and-more/",
+      "ts": 1796912561
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Lawsuit claims Anthropic CEO Dario Amodei admitted to authorizing torrented music for use training AI, being sued for $107 million — over 700 works identified as torrented, with a further 20,000 allegedly illegally used for AI training",
+      "title_ko": "소송에서는 Anthropic CEO Dario Amodei가 AI 교육용으로 토렌트 음악을 승인한 사실을 인정하고 1억 7백만 달러에 대한 소송을 제기했습니다. 700개 이상의 작품이 토렌트된 것으로 확인되었으며 추가로 20,000개가 AI 교육에 불법적으로 사용된 것으로 추정됩니다",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/lawsuit-claims-anthropic-ceo-dario-amodei-admitted-to-authorizing-torrented-music-for-use-training-ai-being-sued-for-usd107-million-over-700-works-identified-as-torrented-with-a-further-20-000-allegedly-illegally-used-for-ai-training",
+      "ts": 1796912565
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP: LOOKING AT EPSTEIN BILL",
+      "title_ko": "트럼프: 엡스타인 빌을 살펴보는 중",
+      "url": "https://t.me/marketfeed/1094443",
+      "ts": 1796912568
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: We're all working to have no shutdown.",
+      "title_ko": "트럼프: 우리 모두는 셧다운이 발생하지 않도록 노력하고 있어",
+      "url": "https://www.financialjuice.com/News/9888751/Trump-Were-all-working-to-have-no-shutdown.aspx?xy=rss",
+      "ts": 1796912572
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump on NVIDIA's Huang: There are always limits on support.",
+      "title_ko": "NVIDIA의 Huang에 대한 Trump: 지원에는 항상 한계가 있어",
+      "url": "https://www.financialjuice.com/News/9888753/Trump-on-NVIDIAs-Huang-There-are-always-limits-on-support.aspx?xy=rss",
+      "ts": 1796912621
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "정부, 'LG엔솔 공장 중단 사태' 민관합동조사단 조사 착수",
+      "title_ko": "정부, 'LG엔솔 공장 중단 사태' 민관합동조사단 조사 착수",
+      "url": "https://www.news1.kr/it-science/security-hacking/6383296",
+      "ts": 1796912685
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Sentiment: FOMC More Hawkish Than Expected, Warsh Dampens Hawkishness - FJElite",
+      "title_ko": "미국 정서: FOMC는 예상보다 더 매파적이며 Warsh는 매파적 성향을 약화시킵니다. - FJElite",
+      "url": "https://www.financialjuice.com/News/9888754/US-Sentiment-FOMC-More-Hawkish-Than-Expected-Warsh-Dampens-Hawkishness---FJElite.aspx?xy=rss",
+      "ts": 1796912692
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump on Kurds in Iraq: Not happy with them",
+      "title_ko": "트럼프, 이라크 쿠르드족에 \"그들 마음에 안 들어\"",
+      "url": "https://www.financialjuice.com/News/9888755/Trump-on-Kurds-in-Iraq-Not-happy-with-them.aspx?xy=rss",
+      "ts": 1796912696
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国总统特朗普谈黄仁勋，称：支持始终是有限度的。",
+      "title_ko": "트럼프 미국 대통령은 황런쉰에 대해 “지원은 항상 제한적이다”라고 말했다",
+      "url": "https://wallstreetcn.com/livenews/3213496",
+      "ts": 1796912698
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: I think the possible new Israeli PM will do a great job",
+      "title_ko": "트럼프 \"이스라엘 새 총리가 훌륭하게 일할 것\"",
+      "url": "https://www.financialjuice.com/News/9888756/Trump-I-think-the-possible-new-Israeli-PM-will-do-a-great-job.aspx?xy=rss",
+      "ts": 1796912700
     }
   ]
 }
