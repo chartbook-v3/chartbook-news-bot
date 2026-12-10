@@ -1,26 +1,6 @@
 {
-  "updated_at": 1796867385,
+  "updated_at": 1796867552,
   "id_hashes": [
-    "4687793e980a643698b25fb1b15b681211a0d432a1838f5d341b41a2df656c6c",
-    "d17bf8be83b9a83ffb196582c3ec7001b56e0f8b7ca449d117047bc77d6dc03f",
-    "e68628410ec84913e6d3317cdbeae78264d69fe88145a8c1d3d26e7aa72ecbaf",
-    "ac2324e8f39f83b54cbafc4dc25de12ef8d1c396b920ad74fee3cfee4de2a897",
-    "befaee970ea598ad5e6498719e040763d54ba104df774c01348d989d4385c263",
-    "dded3522ab3abe6009fe7000333c2bc0de8357fae3bdfc6b508abfe577d25396",
-    "1feed84852f186d51169ffee163262d45faffb4646a507fe389ce25354c09cd3",
-    "c3ac566134ca9203cf219db511a1f4db8e6bbb55726721e3c2f1b4e98789c29a",
-    "8cfaf62f5feae944c15d84624fe0766baf24bada7da4798c8c560f4e0ef9fa29",
-    "e247f8f54218dc660abace3736a454b46b3dbb75b303d703271b5504496a233e",
-    "5156dd107f9ae04985102666158111ba558c4c77f1384908b78697b74b893c3a",
-    "c029f7776feaaf45b86d38b50737803d143fc18ec8a97155b33d8a2fe711bb58",
-    "7854d04fd383081bc178b9037814f23f3acf2ec6289e9ab448fec52ad6f728d9",
-    "fbac05f35598a28aa5a57ff26325ae155e2928fa78fb19c35bf21721a3edb4fd",
-    "76e3a1c7d7cb638cff68c0f67bc613963aa5696c1327ad5945b62a7aade2dd81",
-    "236b88863876a08b9ad2fab11e7acd1c1d060d5b54d8004d99f7837e4385ec30",
-    "4b0d087a2e2d6afab30fd04692a60be93d025badc24fa920018fd41fad6d507d",
-    "8e667d37a5f09c05b9ed91bd381fdf4058a8eebf4255e8d62e5da86d8bb586bc",
-    "efc90fbf7ac076496be005632193ae7394a38af3ecb98b56d7f3cd79f10e40d3",
-    "d38c99aaddcd8dceef7c5b6b40bd71d3c0d2152b8c50a0fcb530ee064218ecd3",
     "924d2129dc0d79e9f90684fbf2ac94d7d4f102c6a3e0cafa4939ff2da2148e2c",
     "c79b5e41062a1c0254bd015a768e1b812cab9861d3cb7fe2548aecffb16d4283",
     "bf63b7f95cb4eff5995316ee483953a41397060e00a3359f368aad4f110a9597",
@@ -4000,27 +3980,29 @@
     "4e6c1ed838d9356e94ffa287093f7377aca47ce118707e5da5fbe4e350348877",
     "4a620bae698d1e65b4f1db51afccaff274453cfdfc152b3f7b7b5992467b9562",
     "aa5e32188e3af7667687b4377415f2f004d1d53790c24c38eaaa263fae45e23f",
-    "d8aeb9e2ece8ca25402cf0827c0a2a5877a3d73b0df16733ff4bcd4ebc040149"
+    "d8aeb9e2ece8ca25402cf0827c0a2a5877a3d73b0df16733ff4bcd4ebc040149",
+    "66cc357144db22df10883258e78303112cb2d728635835eeac9d27c0283b0268",
+    "4490483616b5285ca46624c57bea7c42b1a7159e941f709c33e53e2f10a82ef2",
+    "9836751c285ef77bbee511a11f86839f92167c488b0b79ace3092fa0c658520d",
+    "424731efa9238270f4a8957592b2656f3b889267c74fb966acbca5c8b3a29a02",
+    "dce0d731ac42ad3b3074d15b5bb8239e4de0c00f432e0aab4b2966626062babf",
+    "7b93dc8fec8bcfdc4cc67f5cd69e875388da57d634aa19c23bcc09331a8861b1",
+    "c36fec3e469885edf59a40034d35c3573f8a747d81f9a32deae494f5af199fe1",
+    "742f7f60d87b101c7b72a49ee7016b1793b1dd302160baa296a1f2727eeec058",
+    "ab892ff70e240b373b8a782f03ac45ab877e5502684186c25474ad03a9161aeb",
+    "c9dd375bbbbca420826a04683152c148f97f0b18bb513f7fd4aae5ff09b25e53",
+    "95af3bdbacae3398d2507c0113fbfb5e3f6f3cae16851a5204b248a8654ff5a6",
+    "80db5caf27840d8e5cbf5f273b86d5433f5f54f69d8ecb04aa8e156dfc2ee7c0",
+    "e9d97988e3bba2d78a7fb3bf4d5c4170dc08da79686c8f2278fa0af0926113f8",
+    "59316db579ef635a2f4357b29eb5b89db266d92f9fbf5a6f7cfe47fdc1bc8124",
+    "6a794fe53b75ad2329ef86e00b56d75998aa3558f1b80aca361f011af163e5fc",
+    "16c3cdd1f209f414ef1f820db42cf80ff7145c4a2be93bef691e33fa313da4a8",
+    "9c3c6f229a1ae24c59677cb30a2dad1d7bfb1c60b7d883773710aac65b20415d",
+    "123e21a4c40d4744e3fad5d9abb213e7891bbec74b069ea56007963919ac5214",
+    "375a91c05a831a643b6be25c9c1d2210fa9f7a8c75383855486340e8a3b7907f",
+    "f09bd86e27129a500ab6157aa9e79e554880d14fb00282de9cd6ef1c28e0b84b"
   ],
   "title_hashes": [
-    "c85551f9baa62c63d5dabf306b4073d46fea5b7314950810897f4bc64fed6e0c",
-    "ba1750e60f87c56ab23155d54681c96119840dbb96f7125adbf10bfc6908cbe2",
-    "cb546302c2933f48990fd1beb98803eb6eba0519f93c5c11187826e15c5399fa",
-    "ef47ff172ab431ad2aeeff48e5a38f89d9dd22055b8aafb9da53fd9dee7a5ca7",
-    "6c52af1303bca97c5190d0a7de329598da6044beb0b2315962e706eec74b0db7",
-    "86182328cb1fe988e9bde0c0c89405eedd32d33aea0390e5a05c667095fedfb9",
-    "5ea499af621434634040bcc3569570c668247f5206100a0da58e1eadb0a779b6",
-    "6bfa153d72f0f29ed0f9ef90da78d8677bdda9798783fffb9f41656128c34392",
-    "8e02d85a90069ea0597ad1009dfa63a113d3946bd53acfd5ceb1e88d3061f035",
-    "eb6655b819f8262ae7430d6e8b38c632e6bdc497a2edfeafe30d1411871e0f7a",
-    "d53ae152a02c03d732889da7e29bbf36cfc6eb23306e2dfbf6bbe9bd202440fa",
-    "e4fff15f4487d35d577648216e50f8f51a6abcfac786fb216703fb5c02dfce9c",
-    "47b5e5beb866bd5e6b7adc8ba1b61595c6540d50231f2e1c6f794f114f7bac4b",
-    "71cac1fdb129cadb1f9b1756079687353f08a41a5b14bae99acdadfa65213242",
-    "8d942c8576011a932b70a0c8f4dc3faf476b6a2de1a4b72284b73433a8ee9587",
-    "3594eb8261826acb5f20e7679de288b70344d45598b9911973e89ca4dd3f9746",
-    "4ac5388969263ccf78e89394efc0bc6d9a1a58c65b2fb0a7b0a2c239a42806b6",
-    "30cccd2cdbfa68bbd91b3231dc735d1b7a6dd30d20cdcddb86f8b34657fd38c8",
     "fdeb625fe27d1b153a6c19d1113ace2b47240020ecdf74e8e7900b5ab8ce7d7f",
     "22f22051e5a8b6c32b6d3ceedc32d39e13f0dbaf6710918088bb88dcc83e8ba9",
     "87eb5cd4c4410c8edb2fabd9e7dd1159dda4daa5639493ae28d35ae4dcadbbb6",
@@ -8002,51 +7984,27 @@
     "9da260e134d0757e7ab85a0ca2dc0548348a7636b9c5868091f040b9f7d6da6c",
     "a2c68713b03f5a9319a9a06a311a3a91bb11c19d3ee80508a54f1859bb39fd65",
     "145d0c48e6fee3af71d24f0f4deb007a13eae85d26bd6d96e126db6729593bac",
-    "aa017d677e0479666a3b5012a2b158509f58095d36f022b77e48310f36ed56a1"
+    "aa017d677e0479666a3b5012a2b158509f58095d36f022b77e48310f36ed56a1",
+    "0d4a5f889e0baa7f9320704e5934bbe1d32f6e442213ac0081ff1c2177932136",
+    "68fc8cb741c5b71f3e7f00f258289597999b1003facc9c8dbf7c75a7c3119647",
+    "0b6f9af89584f913343b77b0ac7431199b184222dcd038a51aea986611424c61",
+    "e78ed2a95a7e1af47c6a17a54095543b92e30c54dca381c762e7d571a6a1af2a",
+    "c24728a79e32e045627c0155db534ea83ec1e5109d375957ae008c95f24b0b10",
+    "e34cb9a83acc8bec7ede30519849d9c4d3efa3c3bf08609c27fdf5aefba0ca69",
+    "3a5271f870fc24b3297d10de5bcb56825f8882a4522f42761c35fc6cb2cbe2b0",
+    "b6314520366a413118d67d1386b802e78329e2a6afa8f880d27edcc8a64abf39",
+    "562baf46ca77e07655535b6822dbd2da748d4a8c565a31c52dacfc61c194a039",
+    "fc280e2fa2a222494139ece9ca999d28a918c9928c621b696e5b51078c51db1a",
+    "6af865a57ac5d55ea366d7caf3c1d35d7df4d8c1344e68daa737288da5912380",
+    "bd8bbd9a2a9ffcfc91442979bd04af935e5723f14e0a21ca70307f24bf9b10c9",
+    "7ba4314294b714d4b65b790dd634aa985561e3a5ff3481bbece43829a4cc6db6",
+    "68206c6f2cf1fb21098b5c0e1dc3705a5222b6706c0ae0b4658f3298ef0b1871",
+    "9d9ecfef8c07f9ae2031dc0f385e7c570db2bf03486e1f353fbea31eeed05b9a",
+    "49d6358a3d7a78cf1d3c9c568256fe11cd104dd9cb5c728f8ab5f488a40a1bca",
+    "6b5de506471a22138bd5d25924861ae134867363ebd666ae880a16a422265513",
+    "4656efdbdb2f8a991f521ba46954e2e46030b6954c62452467896c57eaf88c76"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LEBANON'S AOUN: THE WAY HEZBOLLAH IS PROTESTING HARMS LEBANESE",
-      "title_ko": "레바논 아운 전 대통령 \"헤즈볼라의 시위 방식, 레바논에 해로워\"",
-      "url": "https://t.me/marketfeed/1093512",
-      "ts": 1796825926
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Fed Hikes Are All About Credibility, Says Citi’s Clark",
-      "title_ko": "씨티그룹 클라크 \"연준 금리 인상은 신뢰성 확보 차원\"",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-hikes-are-all-about-credibility-says-citi-s-clark-video",
-      "ts": 1796825986
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Campbell's Beats Earnings Estimates, Bets On Price Hikes and Cost Cuts To Rebuild Margins as Inflation Persists",
-      "title_ko": "캠벨 수프, 시장 예상 상회하는 실적 발표…인플레이션 대응 위해 가격 인상 및 비용 절감 추진",
-      "url": "https://www.benzinga.com/markets/earnings/26/12/63990431/campbells-beats-earnings-estimates-bets-on-price-hikes-and-cost-cuts-to-rebuild-margins-as-inflation-persists",
-      "ts": 1796826156
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "German Transport Minister: We see a good chance of European agreement on Tesla self-driving approval. $TSLA",
-      "title_ko": "German Transport Minister: We see a good chance of European agreement on Tesla self-driving approval. $TSLA",
-      "url": "https://www.financialjuice.com/News/9886840/German-Transport-Minister-We-see-a-good-chance-of-European-agreement-on-Tesla-self-driving-approval-TSLA.aspx?xy=rss",
-      "ts": 1796826160
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Apollo: The Fed is fighting the wrong battle",
-      "title_ko": "아폴로: 연준은 잘못된 싸움을 벌이고 있다",
-      "url": "https://seekingalpha.com/news/4680756-apollo-fed-is-fighting-the-wrong-battle?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796826250
-    },
-    {
-      "source": "Quartz",
-      "title_en": "OpenAI's former COO is in talks to raise about $300 million for a data center energy startup",
-      "title_ko": "OpenAI의 전 COO는 데이터 센터 에너지 스타트업을 위해 약 3억 달러를 모금하기 위해 협상 중입니다",
-      "url": "https://qz.com/lightcap-exponential-technologies-data-center-energy-funding-120926",
-      "ts": 1796826316
-    },
     {
       "source": "StreetInsider",
       "title_en": "Marriott Vacations stock gains on raised 2026 guidance and strong 2027 forecast",
@@ -15004,6 +14962,48 @@
       "title_ko": "루비오 \"콜롬비아 대통령에 대한 공격 시도는 매우 우려되는 상황\"",
       "url": "https://t.me/marketfeed/1094099",
       "ts": 1796867384
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUBIO: TRUMP ADMINISTRATION REMAINS COMMITTED TO COMBATING VIOLENT CRIMINALS DESPITE ATTEMPTED ATTACK",
+      "title_ko": "루비오: 트럼프 행정부는 공격 시도에도 불구하고 폭력 범죄자와의 전쟁에 전념하고 있어",
+      "url": "https://t.me/marketfeed/1094100",
+      "ts": 1796867480
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US STOCK FUTURES EXTEND DECLINES, WITH NASDAQ DOWN 2.0% AND S&P 500 OFF 1.2%",
+      "title_ko": "미국 주식 선물은 나스닥이 2.0% 하락하고 S&P 500이 1.2% 하락하면서 하락세를 이어갔습니다",
+      "url": "https://t.me/marketfeed/1094101",
+      "ts": 1796867482
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HONDA INCOMING PRESIDENT SHIKAMA SAYS HIS PRIORITY IS TO KEEP MANAGEMENT AGILE AMID RAPID CHANGE",
+      "title_ko": "혼다 신임 사장 시카마는 급속한 변화 속에서도 민첩한 경영을 유지하는 것이 자신의 최우선 과제라고 전해",
+      "url": "https://t.me/marketfeed/1094102",
+      "ts": 1796867485
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "딥엑스, CES서 로봇 개발 플랫폼·5W급 AI반도체 로드맵 공개",
+      "title_ko": "딥엑스, CES서 로봇 개발 플랫폼·5W급 AI반도체 로드맵 공개",
+      "url": "https://www.yna.co.kr/view/AKR20261210077900017",
+      "ts": 1796867545
+    },
+    {
+      "source": "매일경제",
+      "title_en": "금리 어디까지 올라갈까...연준 기준금리 4~4.25%",
+      "title_ko": "금리 어디까지 올라갈까...연준 기준금리 4-4.25%",
+      "url": "https://www.mk.co.kr/news/world/12230776",
+      "ts": 1796867547
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Analysis-Humanoid robot soldier wows China air show, but combat use may be years away",
+      "title_ko": "분석 - 휴머노이드 로봇 병사가 중국 에어쇼를 열광시켰지만 전투에 활용하려면 몇 년이 걸릴 수도 있어",
+      "url": "https://www.streetinsider.com/Reuters/Analysis-Humanoid+robot+soldier+wows+China+air+show%2C+but+combat+use+may+be+years+away/27458369.html",
+      "ts": 1796867551
     }
   ]
 }
