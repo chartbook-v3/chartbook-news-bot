@@ -1,33 +1,6 @@
 {
-  "updated_at": 1796875331,
+  "updated_at": 1796875553,
   "id_hashes": [
-    "67e95a7760149451481c71ae67052c0a32e1b95721669bdbc6370f7a2fbd22d1",
-    "9452805ff877f0cf1bea722e0f8092a1aa65f7c8024116d9715ed1e2155e4a0a",
-    "022f0999a65a8a7e0b2efb1f2e7cc04bb540fc59d366d304601ae6b547857bf7",
-    "8b56a114e3478b6eb6594da5040db9672debc8a188ed1d391c7b7043a9329512",
-    "4ea8969def700d8ebd9b51cc9648c42a6f4e8ffdad92bb75f1c15d1b32bb5dba",
-    "5b53faa40e44921ef524278a6d7901b6c042e374e656e5a8072f3390d2182300",
-    "234aad07a1a4e7a6681b43d775f6eb5db12cffc7fde384102b48d6928bc70742",
-    "16dac6ec4585b5ff3b3ed69d3394e12ff8a716e04fb4b5241dbd0581192e3f31",
-    "5f72d0756573712a86a27f7d85145d7b98e7b3f3d1aadf054944befb12c969e1",
-    "3601e6b16765260ff8ded18ef2280d6ca5522c3b21cc96817df56a2c0fb8c5bb",
-    "55e081fa9d2dddfbd7c228b2145771df49627003ff32beeb87be478bc344f46b",
-    "455f78887a08596d16747afb59bede344ef54bfe5ddcde0835976851f196299c",
-    "c1a045996827a47d8966ef44d57c99d29cc6c85d43be3b1d3b76cd003be479a5",
-    "ff8db01a42c365f5c3df8f50dcf1c992c245bbca1fad5ff18946621ebaf4f9cf",
-    "3991ae02d2ee2d1f24d1700ed2c42ca253292cd1dc06508472fa42283e018d00",
-    "710cec814cfd2cd2a98c6f15d760d9a70e52b0ae35f32a75b836b7195832bc1c",
-    "ab5b578de4aca0e157e57eb27d9ba356715d1e81e9c1b27a33eb57913f6a371e",
-    "be896ffa833f9effc1cd9a771efad116fed4c5585d2160da30b901f743ee83c0",
-    "a7e2e24c1f04ac39f6fefb0e6c22821fcda74688d6a8c271192db95b491fc018",
-    "c828d025bf6d098ae8f241b8a299b2b95bcbac69635ec25b7015ac7c4066e987",
-    "d0eaa80114906047e87c1b326d025266c2eff42c30578dc32e98f063804f29db",
-    "0564212ae9c4451792197be2143ec276faafc295e21c9a4928e7336b6e335c6d",
-    "cb164e1184246f09791f6c880e4be94ca5193642f73139db119a57c2f83501bd",
-    "d7a19f74812a29510e63fc0bd585958ac67658a9461774b403a4fadd9aabd735",
-    "ace5e38645b459d4c4485d18319ce68fb51b76e70882396a2588982f45a9a72a",
-    "95480c4e3f510495eb4910ff2dbf1e90758f730119bb2d020e15802e52c0d085",
-    "dd06686c7bad02437311b1820c90969aa76ad9c4b8c21f916e279974f035dd42",
     "741ea43b45fa5a69c528d8907e025596232a886ea6b139e289cb6ad4d25eb4b1",
     "5d661d78487097102d24523eb7a14a26d2c313aafbc40f3296b0845b28f56172",
     "4e13f64d5d3ccbc0554288044eaf5b7a2eeadd684de7b038cc0c25133c4d042e",
@@ -4000,27 +3973,36 @@
     "c6d46f5031916c662b421568b64ec7b7c84844a23143040ab5010f3b5df5774d",
     "85c943170214263e16325d425af7668abbce3ecbd8e08ae20bb7a189a76fd1c9",
     "3997dbc8e609fca2d9a103f58dcaa09d559eb8be01904b27e3a89cb83f9bd5f9",
-    "6c4691fc63e353aa04847741e149a6a571531d7a3f24a6a1d80247e8bfc0f15c"
+    "6c4691fc63e353aa04847741e149a6a571531d7a3f24a6a1d80247e8bfc0f15c",
+    "4cb329a8e4d098df7d4564fc5801833b2530258a7016878013dab063a20aae04",
+    "2683dcc8105dbf56b4adae8f03a61d897b351f4d45010dd50e3cd1b8808cbd4c",
+    "e60eb28781ef2b57018f330fe5c507a2f77cf0abb8f93106b65481bf27a29960",
+    "2688d61f80de285d4a057d3f42a5ba0c0672ede7c8c718b19a4f338a9c1f710d",
+    "949a7684bc3e2b37c7694ce8e50466917afe2d1b91c0540f4f050019c37e144b",
+    "113b3f661123f46293e7b71fa50b2240dcc9d22664fa231908bd741645bef346",
+    "501499130b777c5c0adcfef0f533e8202a85bbaca6dbd5265132a4c599451e65",
+    "136eb08075367891a29486e3eb3f66af261d64bf0f758c26e3e64834a4e27eb5",
+    "e785c7ef2bc975dc2d88acd3a33137d9ad7847b9eacb6f5c6c577ab07ff03609",
+    "177125309209a73e85ef67cc33cff03f666697920a4f4ee3aa548d7e42366641",
+    "ea52195892db975eab178a4a21e8c2c9b8b6001ca78c6c3287e171916ac8cc79",
+    "1cca05c722e19da0e5911d62b862604935aad2f79a4931617ef69755ba0163b8",
+    "d190b281acb5587c883a5e59cd5db6048937a7c5740d23dbe24beba74817a5fe",
+    "418db3538ae73fbf3904d366b3bb966454b1cf11eecee922b3ba007f52bb74eb",
+    "a0467b1f354ee4a04c001b40a156fabb411da4007eaaed1c8515fbdf18d8e090",
+    "18d1948d29ca8925f1faad48d36e76a341824a2cc294e91f09a6aba1eba24fe0",
+    "f1c71bd7c0607d762b93f6e33cc96ee76b424374f69ef0982a35ed3ded9d93e2",
+    "1df00b9c4c888ed065c94527c3685cf0eb68669a08b7bac9f53327f3d6fd8352",
+    "3a5d8bc6c038a4c226c323bb4d9d719d85ee13b351cf6e028823fc045c8619d5",
+    "c056c41e35e171ce80e7cbabd46d6d38049377d01e110241d362030b580f761c",
+    "e33fc4c07ae58feed21340639d97a1e304b85b9bc4c09b21a4716d1d329a869d",
+    "3edbc5c0d7c76adec46df23b4f0148045cd56b9868f20d01164a5ef82f0958b9",
+    "59d1400b5ef95675861188f6beff932d735f15781ede308d1c106f78c9344cca",
+    "56665e4753d786c9b98fc77009c084241687fdf4f5800bd4cf52159880eba40f",
+    "cf458723a9bd66727d04c332c3115bcb1644ca47207f11dc8ca0962a0b1ae40b",
+    "c118fb3aaef09fcbab9ca8cd9ffe3c70bffe212f0f431158a28872b0d7658282",
+    "32318c004c7129ce0166750deb4857b9c9cada985fe8587bbd965b9c9f0acfde"
   ],
   "title_hashes": [
-    "eabf6618156f3925c87641ff48304ea4ce1d876e7a7197908b09795f2bf283e1",
-    "552b912ffe2a0babce3d364212f077807dbcc2ea029c65983f8f8b63bb074f98",
-    "ff2159901547961e204172d0e73fe2cf6e4f61dfed82fe84834fba7c875efb58",
-    "800122cd281dd04a34ffbf4c045a49809e3cfdf041bbe3c7cf25794187152b61",
-    "16deb82b20f7c6b7e19e741e8d246c9f4a38f9372022b3ee060cbea0fe97660a",
-    "ddca9b9ef6d4e0c8deeb2f984361c57f7f88fb1498677298792f8c67c2f1847a",
-    "1eb1f92c6645bfb2364b1cc82a84cabe72f8030a104bb222f8a74eea245761e2",
-    "6ce0a0201b5113894c9784d3752897f6b8164bbdaed74561edab410c06dab302",
-    "6760bd26780c47367f0f10a6843166cfd775e9651448e334ed9d2d358b551d3f",
-    "acefc8048027c73a496af0ded0b7abfe0165859a663f388916bd8b67c129bb1e",
-    "f16201357195325e4d8e187344bd4d99ce242b2de31e55c21a6b508ae619370f",
-    "39ca358f7dd7cd930e1ec6dead6ba156235cf19728a90ab031030d1d7bda2f3c",
-    "40d4d329a59f0f4a3186b3db7b236492991fb0197effdde70f12b7db084b6bb6",
-    "57795751e3be094d91ab055e66c5404aa6450fe3066c41c672c4ea06fb00963f",
-    "79d185ca3ab5e4deeb28667fb1410c998a09964040f59bc351a67f51b6418538",
-    "0eab066c26bcd2fabb65fe6c4b77deef99f6d6434f364ae948a0da46c1016c42",
-    "24c1f6c6ba06fc3bf06d3e31beb86eca0a5cc21da80fb889e985a835ee9af589",
-    "d2fea6e1f5ed353a2f765343e5c3636b462c4ebc9b78eea7d047f5691c610e36",
     "db900fa14dc103afcebaecf60a26988130a7c5a9a1042a7fdc9ca3ede098e61f",
     "634ab58384929a6bfc96ea3042ff62084eba9e17364f2f83a5c2a01a5a98e654",
     "fda51c46c7e534b46b400d6384719799a9c14114cb0655394844697922ae28fd",
@@ -8002,79 +7984,27 @@
     "2f271c91002a9be823dc3b52f72b309a9bcb65fe726c354268772a7a20df4b30",
     "acc061341a91e013fa539301cc30ea2f384fe866deea4421816c318b62118866",
     "a344974a00f4ef665eebe273a11255d5e9775c480ee73b184d70f4573b64e2c0",
-    "a2b584b9b715b4a4e489b070b9acd62e186a8eddae0a36f6be7e385eacc0dc34"
+    "a2b584b9b715b4a4e489b070b9acd62e186a8eddae0a36f6be7e385eacc0dc34",
+    "442be160a31bd5905ab6f7f857e27ca0f10e6edb3a8e9188f779a0ca1fe5513f",
+    "d4c0a1b34371d28ea48189742806eb9d573923bdc68e51029d86d9904ab99f6c",
+    "7eacc8552432cc99946227b73cf764c44595bf6a3f4e4de4010b254ed9215b38",
+    "4eb2b711209b13dd964df996aa8e782eef1c75eae2f71b2a95aeee64931bb744",
+    "e5f9f8dbdbf9f059c6a7690203f819ba89831b7f0fcfcd06dc0954c3a49d3771",
+    "ac9da1e2951d72c00e48a9f1a20d52cf420e0cd7dcd466999e942315d36a0ada",
+    "9a98e891024bbc6a8e57e0e88904175ee71f4ad5c516a6929316af5f3ad47048",
+    "bf78a2aca9ca90e450e96d8379e758c5f4ca55d8f8d9a5b0aca56a57051808e7",
+    "4c7714365748a6fadd1ec3e01b8720e6bc94391fdbe256f767bb023e7a059cc0",
+    "7abbb81365a876176272931a9a18ca4e691e09f22716f4970b0c87ea0236427c",
+    "7781f8f8179a6d4f26181dd6360f76d43eff407fb5b12c02562a28961da86fc0",
+    "1910e14f21eebffdeb2d3439d2f2caa0f9cd62f6e15fa3f93f8fd3753338b04e",
+    "94946b0099736a174fe3bb9d2ecb1991ed51f38117e65219ef89f495821feeed",
+    "78116d396a183550a44d2a34790b0e47de15744590b749369f48b8cf1c830be3",
+    "15c0511798655fd6246106af3bae95fa5c846ceea624943ced3b07ac4787df0a",
+    "c86cb4e13167a2eec9b58cdb4dbe28197928871e332f375614d5e9f71a99ee62",
+    "7dae8d4ad55e29d3be6b08c8f679b1d8a4ae272b2beb973f72c40ba103e9c87f",
+    "5fa300069427dcd7816e0d0ba9f5662ee2d3def27db05ac2dadeb676abb2f61c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "加拿大央行行长Macklem：央行无法化解针对性的338项关税的影响。",
-      "title_ko": "맥클럼 캐나다 은행 총재: 중앙은행은 338개 목표 관세의 영향을 해결할 수 없습니다",
-      "url": "https://wallstreetcn.com/livenews/3212897",
-      "ts": 1796833449
-    },
-    {
-      "source": "The Verge",
-      "title_en": "Microsoft’s Advanced Shader Delivery is expanding to Steam soon.",
-      "title_ko": "Microsoft의 Advanced Shader Delivery가 곧 Steam으로 확장됩니다",
-      "url": "https://www.theverge.com/news/1052907/microsoft-advanced-shader-delivery-steam-support",
-      "ts": 1796833513
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Heidmar CEO Sees Tanker Earnings Holding Up In 2027",
-      "title_ko": "하이드마 CEO \"2027년까지 탱커 운임 강세 지속 전망\"",
-      "url": "https://www.benzinga.com/opinion/26/12/64000485/heidmar-ceo-sees-tanker-earnings-holding-up-in-2027",
-      "ts": 1796833542
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple reveals 2026’s most downloaded iPhone and iPad apps",
-      "title_ko": "Apple, 2026년 가장 많이 다운로드된 iPhone 및 iPad 앱 공개",
-      "url": "https://9to5mac.com/2026/12/09/apple-reveals-this-years-most-downloaded-apps-for-iphone-and-ipad/",
-      "ts": 1796833670
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Ukraine, US and E8 partners hold talks - Umerov; Ukraine says positions agreed on negotiation process.",
-      "title_ko": "우크라이나, 미국 및 E8 파트너가 회담을 가졌습니다 - Umerov; 우크라이나는 양측이 협상 과정에 합의했다고 밝혀",
-      "url": "https://www.financialjuice.com/News/9887018/Ukraine-US-and-E8-partners-hold-talks---Umerov-Ukraine-says-positions-agreed-on-negotiation-process.aspx?xy=rss",
-      "ts": 1796833674
-    },
-    {
-      "source": "매일경제",
-      "title_en": "사노피, 인스메드 인수 부담에 2027년 EPS 소폭 감소",
-      "title_ko": "사노피, 인스메드 인수 부담에 2027년 EPS 소폭 감소",
-      "url": "https://stock.mk.co.kr/news/view/1214550",
-      "ts": 1796833704
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia Governance Risks Could Stall Rally: PSP's Qu",
-      "title_ko": "Nvidia 거버넌스 위험으로 인해 집회가 중단될 수 있음: PSP의 Qu",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-09/nvidia-governance-risks-could-stall-rally-psp-s-qu-video",
-      "ts": 1796833769
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump asfixia la economía de Irán, pero ¿logrará doblegarlo?",
-      "title_ko": "트럼프가 이란 경제를 질식시키고 있는데 과연 과연 무너뜨릴 수 있을까?",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-09/trump-asfixia-la-economia-de-iran-pero-lograra-doblegarlo-mxgccia6",
-      "ts": 1796833833
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ELON MUSK SAYS \"SUPERINTELLIGENCE ROBOTS\" ARE THE ONLY WAY TO SOLVE THE $40 TRILLION US NATIONAL DEBT CRISIS WITHOUT \"TOTAL SOCIETAL COLLAPSE AND BANKRUPTCY.\"",
-      "title_ko": "ELON MUSK는 \"초지능 로봇\"이 \"사회 전체의 붕괴와 파산\" 없이 40조 달러 규모의 미국 국가 부채 위기를 해결할 수 있는 유일한 방법이라고 말합니다",
-      "url": "https://t.me/marketfeed/1093622",
-      "ts": 1796833837
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国财政部拍卖四个月期国债，得标利率4.335%，投标倍数2.83。",
-      "title_ko": "미국 재무부는 4개월 만기 국채를 입찰 금리 4.335%, 입찰 대 입찰 비율 2.83으로 경매했다",
-      "url": "https://wallstreetcn.com/livenews/3212902",
-      "ts": 1796833935
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
@@ -15004,6 +14934,76 @@
       "title_ko": "파네시아, 美 OSS와 손잡고 AI 데이터센터 시장 공략…CXL 스위치 트레이 공동 개발",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pVmNDQ0ZJUUZGSDkwMmVLVDhjUGtYNGZINUlIbGZtWWg0MHNZdVRSdTA1ZXo1X2taT21YWFFXbFlqWkFsS1pkbGVySWF4Zw?oc=5",
       "ts": 1796875329
+    },
+    {
+      "source": "Stocktwits",
+      "title_en": "VKTX Stock Rallies On AbbVie Buzz — But 9 Biotech Takeover Bets In 2026 Show Why Investors Should Be Careful",
+      "title_ko": "AbbVie Buzz에서 VKTX 주식 반등 — 그러나 2026년 9개의 생명공학 인수 베팅은 투자자들이 조심해야 하는 이유를 보여줍니다",
+      "url": "https://stocktwits.com/news-articles/markets/equity/vktx-stock-abbvie-buzz-9-biotech-takeover-bets-investors-careful/cN5ZoqFR9D1",
+      "ts": 1796875354
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Memory chip prices slip as analysts pull forward the end of the AI supercycle",
+      "title_ko": "분석가들이 AI 슈퍼사이클의 종말을 앞당기면서 메모리 칩 가격 하락",
+      "url": "https://www.digitimes.com/news/a20261209VL231/chipmakers-nand-flash-demand-market-price.html",
+      "ts": 1796875486
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Well Shin begins shipments to new LEO satellite customer as Vietnam gains traction",
+      "title_ko": "Well Shin은 베트남이 견인력을 얻으면서 새로운 LEO 위성 고객에게 배송을 시작합니다",
+      "url": "https://www.digitimes.com/news/a20261209PD232/demand-revenue-leo-shipments-electronics.html",
+      "ts": 1796875495
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Siward targets 1.6T optical communications with NT$200 million capacity expansion",
+      "title_ko": "Siward는 NT$2억 용량 확장으로 1.6T 광통신을 목표로 하고 있어",
+      "url": "https://www.digitimes.com/news/a20261209PD238/communications-siward-2027-quartz-component.html",
+      "ts": 1796875502
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Samsung seeks Hyundai 2nm chip order as foundry losses persist",
+      "title_ko": "삼성전자, 파운드리 손실 지속으로 현대차 2nm 칩 주문 추진",
+      "url": "https://www.digitimes.com/news/a20261209VL229/samsung-2nm-hyundai-manufacturing-automotive.html?chid=10",
+      "ts": 1796875511
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "NXP taps in-house capacity as AI, auto, industry drive chip demand",
+      "title_ko": "NXP, AI, 자동차, 산업 드라이브 칩 수요에 맞춰 사내 역량 활용",
+      "url": "https://www.digitimes.com/news/a20261209PD239/demand-nxp-capacity-2026-automotive.html",
+      "ts": 1796875519
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "41% of Malaysia's data centers have ties to China",
+      "title_ko": "말레이시아 데이터 센터의 41%가 중국과 연결되어 있어",
+      "url": "https://www.digitimes.com/news/a20261210PD207.html?chid=10",
+      "ts": 1796875527
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Amtran lifts high-value products above 90%, starts SiPh shipments in 4Q26",
+      "title_ko": "Amtran, 고부가가치 제품 90% 이상 끌어올려 26년 4분기부터 SiPh 출하 시작",
+      "url": "https://www.digitimes.com/news/a20261210PD216/revenue-2026-siph-optimization-growth.html",
+      "ts": 1796875536
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Malaysia splits sovereign AI infrastructure as US, China compete for tech dominance",
+      "title_ko": "말레이시아, 미국과 중국이 기술 지배권 경쟁을 벌이면서 주권 AI 인프라 분할",
+      "url": "https://www.digitimes.com/news/a20261210VL219/infrastructure-government-huawei-data-technology.html",
+      "ts": 1796875544
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "ROHM starts mass production of silicon capacitors for AI optical transceivers",
+      "title_ko": "ROHM, AI 광트랜시버용 실리콘 커패시터 양산 시작",
+      "url": "https://www.digitimes.com/news/a20261210VL220/silicon-production-capacitor-communications-demand.html?chid=10",
+      "ts": 1796875552
     }
   ]
 }
