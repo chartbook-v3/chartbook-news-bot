@@ -1,28 +1,6 @@
 {
-  "updated_at": 1796910991,
+  "updated_at": 1796911164,
   "id_hashes": [
-    "a3b7ac64e7e1a90385f23cfd86fd71e40aa175f5742a841f280a28a1f1af0b19",
-    "7538556a32bb7c7f124be0a869ec1231efac9cf4452336e316cd0494b7fdd938",
-    "b4ac0ebec261d38951870945fda0b7bddefd9e723944804c9297039c6fbd32b8",
-    "fe539d673bf98281ee78bb62e658349eabf8e6de96b88b8ad307e56083a337be",
-    "2b596bb4caad2f00fe76650b39e071d14488d58803cfec42d6f0a2ae11dff6be",
-    "31c2847ca698de3f8f32d4d49c1ec22d8121ebb74a76fb6acac9eb200220cb07",
-    "755b6c47f9b80ec283f2c996f5abb65e1aec35ebe3a78a7a29040b58ec40354b",
-    "2d03f538f34e1e1729f45dd502d2c352533e0d600633272ba80d27ee0e0e0e16",
-    "c77c98b10074ac98164d1f7ab15d11588929a889ddf94062cd6b6bb5ee81a43d",
-    "f464a889f6e8f6761f2e21e22c26e57602237e41515b29bef483b67b94540b55",
-    "94a22bf3df70a3d2d5f9573c971f8d6db36f377189074360fddf779491001fb8",
-    "14a53b7065cd01fd796771eea2e692d2aa1af6abc9d9f45d97038857b399b53a",
-    "a05f8c518f57604855fea041edf245ff5c90b2110e42aa74cad8548fd6cc3d03",
-    "1adaede1ba4b796f7692f4fb886acb43e620486b4da14489e382bec613485cfa",
-    "ea68a72ef083d244f8975dbd4294c2efd0d11ca8602dde7b2303cecc6f262ade",
-    "e9ff5116308396663abd417968ad228336d17524519aac77227fc5c9bc88bdf8",
-    "69f312d3084818f6b83a080f44f144d385856b5b01611cb4b5c40b61af744edc",
-    "97825d3fe457052bcc0642a4d8385654f15c00fb2cd837af3fb71620e5ace437",
-    "69470b98a0cbda5cba9cc34322b779cf57baceacdc76fbc2549eabc43bba7e89",
-    "8541dafb7f579274ad0779e282c219e335552cd4096850850b1988d4c2e77207",
-    "b6f6e00360d094b25b3afe7344d21afad6a0571b7670763f31f489e0d907a86d",
-    "5bf35d456bc3f4662f3769174171c398753dff6faf0c881fae4c78619e584176",
     "450d68dfa471a0ad980ece0932fe8b403d583f5ec466446396c6b0d628c1b73a",
     "c73cee6b1aa0598263d8905e0f1ecaf2897fe4ca8a8484b76f46eea51e5cdba4",
     "b16a92c4c99e5bd6fc9fc8490524258d47ac5c7e951fc56737ddaebfe7aeed13",
@@ -4000,29 +3978,31 @@
     "d045d84fff6293a7dc91295819d61b0421d0905408b784845f5531dcf2208703",
     "18d62ea463a76b4d98be2dc2bc0805e97fa444757bd89890f323de9cbb8070e0",
     "4f1b4fbf047723984338203fd43e0d00d4d05402eed96719120ec52c5834641c",
-    "ec8f84f88994567bcc290ea4a13317034ee4f2c04e481bd080c1d0e4da5c6803"
+    "ec8f84f88994567bcc290ea4a13317034ee4f2c04e481bd080c1d0e4da5c6803",
+    "e40f27c88bf91bc5aad2a7ef2597e178bba0b87785cc9430edf2f817fcb01d2f",
+    "dd572f4b2b08e6bd841c506230eff1895dbe6945e7a59ca8e39bd7a8b3576f97",
+    "2d9734a39011204f40c47399dcb8dd4ad0eb23ece3d15e82c9964f65ddbb377c",
+    "638923c1e92f2bad8d00ba6c124de6def0631410079a6fe517fbdf88338f1b4f",
+    "d2c442f30764373ba357fcccaddb07686ec4d27d5f777992e4476c534f413136",
+    "465cfe3a1686d6c942c59a3d8cae755c875a1ded93fe1c8d638738d1d92d3b0a",
+    "65abc5cbe0911b2eaa02a75028b3e03176527068263c7897ba56fac3e2304e2d",
+    "a4b01f4944d5a5a083a87d25ef73168f4e6945e5791bec72d383b74bb6d9aaf3",
+    "352835aaa916248a1f1f7ebd1e4c96e7dcf906fc7a000340bd4a025fa0b2216c",
+    "750ed751002c271cfdbd45ffcbfc3f30059e7e4c203fbd36fc9c19332c2d4ed2",
+    "bda851bbddbda322b29669dc2f2bdf660ff4a57c859981718c26ff6269fc7888",
+    "999c1d1df1056ded22b70840e9f10c5bc1782b64a7b8a17dd51b7ed721d181e4",
+    "155d6c683ca605c2bebf92c552981370f6679ba078fa8c8946911b679da0787f",
+    "5c830c8a187e2d901f2028d4e83cb96d6589063f028118ce0463a71c6dbfdba1",
+    "744912c779d038016a741327743c923417052ad4ce3b320c1829f294d5fbb6cd",
+    "a0cb93c3d40a8b8ee4e5265d96b29c2a178831d833c783ddf3bfac569f4b1b33",
+    "f4fe82052c89444a2be68adb75740b2fa43bb0f3d6254c51055d29fde1bd0faa",
+    "e0d5e8de1268e26190ba9dd9e3cf8a32f3d311548facc0c2b4f31ce86f1bff44",
+    "1430c7ffc123285d783cf5965ecab3e06c8730aaf30e75dd8af475b99e99936c",
+    "95ed499f2dcf9f678ba93e4032c306cece4527def620ae0b666cb0b0ef626c38",
+    "cecf4e5f2e50d807494b540a1bde1342f6466e65cb15eeaae006215d782b68b8",
+    "a6e6ed25b483175bf636267576bae9029646584f54a46649067cbb133776447d"
   ],
   "title_hashes": [
-    "098dc51aeb9d23b7550a3f37b2e6e6f14bfc667579702f5413b813def8fb8bf4",
-    "2a2147fce5acd8878829c926ee48bde9e0881b1f01d14426d412cb8c79638082",
-    "3a12ee79d5003049a824412eaae155233c0847d852cedb44f6223133a79d6158",
-    "7c48cd0eec2b78ac93ece74226fbd3cdf7a432ba507533556ad1efc3d60c4f9f",
-    "e3fcc974af2e762f762488e4641ca484a23c630899fe9816125ce92e68876510",
-    "36e9b2e60bcca3844745fb11e7732b4872eb8658c068d578b2616030e34076b7",
-    "a2d07e0e776ec7f83b43ab07235e2ea3e72e7e8c40b5918364b03d00c1a802cc",
-    "0e8d593ac7e677c4b7fdd75ec253bbffff4ec143e943b0868aff8ff01c890647",
-    "c2a1c8666859e2a53fc55b3f305719842cb8001ef265dc530af1d579e7e9ff3c",
-    "d54e732c1320776a602cd41838d7bc3fc4d4cd6588089c11a5a3aa505932c732",
-    "d6b575e3cdd03a43f8d666d2c2033c5f5788ca3d70e63fd172d279fa1bb1c183",
-    "e0ee0048028b7723ac9c35b4607f3265c229360830b679bc5ffa895f41b15df5",
-    "b0e05849246d0d6269b4a808211dd8e5801f632906c788403e5016aaa7ac2bdc",
-    "baca4f2d90caef5962f45d8633198b56cda03a93e6c787965ac7b7dad76d44df",
-    "5b13df5235da0d2d1e798d4d5471728e54053b2cc8e2a77d97c09ee82ab9a9f0",
-    "568ad1a2d1a6040c89e06b53dfb9d1deac654e17b48c2bb174a4df451142b388",
-    "d9ccb159b16ce267759eb83f7d275ab8d84d6d379c2694f4107de0eaadda3c32",
-    "d29d7d67f717456a990180c6d18c32f93916afb606853aeecd5ed3092b3bbc0e",
-    "37f613bd567e9ab13bba876f94d776c18c51dff835c6b1dc9ecaacf984241ec3",
-    "362156f2ca07151e64c94f2d6a587b4e09d21246cd489f8a0859ebc1b1a0c834",
     "0c45b5fa649a3b3d4071aded3f1579c12fc83d7e631073c6ffdbab8ee361bcf9",
     "36bad2dd3a96783b34d6d75c92ebe8aeb90173ddce8a619eaceedea87cf62469",
     "4bc7bf5966b2098ada0a2e80df0e5ce78d811164ff5a8b4cacad14f58f08c04a",
@@ -8002,72 +7982,29 @@
     "1fa89b6d156227e4e4c1c691717db085cf2d34cfef7ccf7c8610c558bc1dc3a5",
     "7622bb13620780935ef865f57c2b83b3eba9c6d25b08d0b95f73d952606d5505",
     "9e883e4b849a18588c340db5fa9a932c611cd193d90f3e9cd1484a6da1bd2571",
-    "b90dfaa6ba80908c0a4dd6fb2ed86225700b68c5136ccad0fab772f6947dc6e9"
+    "b90dfaa6ba80908c0a4dd6fb2ed86225700b68c5136ccad0fab772f6947dc6e9",
+    "4e7acb5ef59e0df73dc09cc70cd556e69b4505941b5f6b1c95fd75030d103f80",
+    "96ce2e5fcf59f84e1b38da5723240bd7cc86b5cd83664052a8ff0b1f059e644e",
+    "c2de335f0d8007efb0dc5d8a2e8fa102ae97d3981461a0d6eb0510146e51f99b",
+    "aed506f97ba474bbd66722a2d074ac26695c654547956c0c6430ddab1ca2ce68",
+    "53406a54378f318f316f6b2ed63e73852cebd5635dfe582ad4f5cbd3406c0b5d",
+    "e5bd3b98e76c676152cb76cf9211caa4c6ef6248e2eb1c9e4cef7072664fdd6c",
+    "ef9511ab7674cd3bb0a3f41171788526fdd15cbeada753fd2a8a883f754d9924",
+    "241bed8a52c052ae64bb53ef1d63dd88fa915f14e02b3e11b2ab69a9c8ebdfa6",
+    "e1e8038b5b3abf1e6a7ce530a47a2e84b5488c98816a80ed23ad148d981b6cff",
+    "35d7186042a19477d22be23e2ebb16673ea75495b7928b375b243f32aa68a586",
+    "279009d317376acc40a7718106a11a8babbefde921f4225ee0c8644e863669dc",
+    "7a1161c9ba0c8ee4b0269de9ddc20a0a3f26fcc7a3c3cb284e7abd58d494d24c",
+    "905ac87dbbcd0527f890dcd556926af9fb346958b2278f5f83a89066b267675b",
+    "12b79cb607a7b8a98d12d321febe6fc1d54c1f51f0f84f35f16a2d486281bb2e",
+    "9b4a040eacbd16721cfd76824a0ce60ff5b0c5fd8d7a90468d5cec099570c4c6",
+    "24a1f28020ccab12cc28501040eace5edd7d38c2e99834401ac21fdae0bfcb8f",
+    "9dba1c502f7c6978270fc53d8ba14a10faccc7307729c6bb564ecfaedf98df84",
+    "524cb8ceab408ffc9a968e67bc7765ef763e7175943c6702e4b3cf9a309dc701",
+    "eb3437c95e14b3e526ed97f26b05e8f35833df444e30f90df88753120659db7e",
+    "f02c8414a24f6ff2c9c1454af0b110eec0ef96158a9a1536089ff4efd6efe490"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "KETI, 전고체전지용 고수명 고체전해질 신소재 '옥시설파이드' 개발",
-      "title_ko": "KETI, 전고체전지용 고수명 고체전해질 신소재 '옥시설파이드' 개발",
-      "url": "https://www.etnews.com/20261210000067",
-      "ts": 1796862805
-    },
-    {
-      "source": "데일리팝",
-      "title_en": "DN솔루션즈·한화시스템 등 'K-DEX 2026'서 해외 협력 잇따라…정밀 제조 장비·군용 특수차도 전시",
-      "title_ko": "DN솔루션즈·한화시스템 등 'K-DEX 2026'서 해외 협력 잇따라…정밀 제조 장비·군용 특수차도 전시",
-      "url": "http://www.dailypop.kr/news/articleView.html?idxno=105621",
-      "ts": 1796862809
-    },
-    {
-      "source": "디지털데일리",
-      "title_en": "퀵커머스 매출 40%가 신선식품…롯데슈퍼, 배민으로 판로 확대",
-      "title_ko": "퀵커머스 매출 40%가 신선식품…롯데슈퍼, 배민으로 판로 확대",
-      "url": "https://m.ddaily.co.kr/page/view/2026121009081950707",
-      "ts": 1796862812
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "[특징주] 삼성전자·SK하이닉스, 브로드컴 호실적.. '강세'",
-      "title_ko": "[특징주] 삼성전자·SK하이닉스, 브로드컴 호실적.. '강세'",
-      "url": "https://www.g-enews.com/article/Economy/2026/12/20261210092202822944093b5d4e_1",
-      "ts": 1796862818
-    },
-    {
-      "source": "한국경제",
-      "title_en": "점도표는 슈퍼 매파, 워시 이 말에 상승 전환…'자사주 매입' 마이크론 폭등 [김현석의 월스트리트나우]",
-      "title_ko": "점도표는 슈퍼 매파, 워시 이 말에 상승 전환…'자사주 매입' 마이크론 폭등 [김현석의 월스트리트나우]",
-      "url": "https://www.hankyung.com/article/202612100836i",
-      "ts": 1796862839
-    },
-    {
-      "source": "한국경제",
-      "title_en": "한숨 돌린 개미들…삼성전자 4%·SK하이닉스 6% 동반 급등",
-      "title_ko": "한숨 돌린 개미들…삼성전자 4%·SK하이닉스 6% 동반 급등",
-      "url": "https://www.hankyung.com/article/2026121009376",
-      "ts": 1796862841
-    },
-    {
-      "source": "한국경제",
-      "title_en": "금리 올린 Fed 의장의 시장 달래기…코스피 3%대 급등 출발",
-      "title_ko": "금리 올린 Fed 의장의 시장 달래기…코스피 3%대 급등 출발",
-      "url": "https://www.hankyung.com/article/2026121009426",
-      "ts": 1796862843
-    },
-    {
-      "source": "한국경제",
-      "title_en": "메타 주가 폭등시킨 '특급 비서'…드디어 한국 상륙",
-      "title_ko": "메타 주가 폭등시킨 '특급 비서'…드디어 한국 상륙",
-      "url": "https://www.hankyung.com/article/202612100961g",
-      "ts": 1796862845
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "한국앤컴퍼니그룹, 취약계층 가정에 기아 EV5 기증",
-      "title_ko": "한국앤컴퍼니그룹, 취약계층 가정에 기아 EV5 기증",
-      "url": "https://www.yna.co.kr/view/AKR20261210049200003",
-      "ts": 1796862848
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "한국투자증권 \"방산업계, 사이버보안 투자 확대 전망\"",
@@ -15004,6 +14941,69 @@
       "title_ko": "우크라이나 의회는 국방 관련 자금이 GDP의 43.5%를 차지하는 2027년 국가 예산을 통과시켰습니다",
       "url": "https://wallstreetcn.com/livenews/3213485",
       "ts": 1796910990
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[개장전특징주]엔비디아, 브로드컴, 타겟",
+      "title_ko": "[개장전특징주]엔비디아, 브로드컴, 타겟",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04726486645677208&mediaCodeNo=257",
+      "ts": 1796911021
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "배터리산업협회 비위 16건 자체 적발…산업부 \"부처 차원 고강도 감사 진행",
+      "title_ko": "배터리산업협회 비위 16건 자체 적발…산업부 \"부처 차원 고강도 감사 진행",
+      "url": "https://www.news1.kr/economy/idustry-trade/6383286",
+      "ts": 1796911024
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "한준호, AI 전환 속 '국민배당' 제안에 \"관심 많은 분야…살펴보겠다\"",
+      "title_ko": "한준호, AI 전환 속 '국민배당' 제안에 \"관심 많은 분야…살펴보겠다\"",
+      "url": "https://www.news1.kr/local/moi/6383283",
+      "ts": 1796911025
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Form 425 Rainier Acquisition Corp Filed by: Rainier Acquisition Corp",
+      "title_ko": "양식 425 Rainier Acquisition Corp 제출자: Rainier Acquisition Corp",
+      "url": "https://www.streetinsider.com/SEC+Filings/Form+425+Rainier+Acquisition+Corp+Filed+by%3A+Rainier+Acquisition+Corp/27460322.html",
+      "ts": 1796911029
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "3 stocks to watch on Thursday: ADBE, AVGO, and CIEN",
+      "title_ko": "목요일에 주목해야 할 주식 3개: ADBE, AVGO, CIEN",
+      "url": "https://seekingalpha.com/news/4681196-3-stocks-to-watch-on-thursday-adbe-avgo-and-cien?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796911087
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "The Presidio Group Exclusively Advised on the Sale of Freeway Ford of Denver to Maroone USA",
+      "title_ko": "Presidio Group은 Maroone USA에 대한 Denver의 Freeway Ford 매각에 대해 독점적으로 자문을 받았습니다",
+      "url": "https://www.streetinsider.com/Business+Wire/The+Presidio+Group+Exclusively+Advised+on+the+Sale+of+Freeway+Ford+of+Denver+to+Maroone+USA/27460330.html",
+      "ts": 1796911153
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU AND IMF AGREE ON NEED FOR FISCAL DISCIPLINE, DOMBROVSKIS SAYS",
+      "title_ko": "EU와 IMF는 재정 규율의 필요성에 동의했다고 DOMBROVSKIS는 말합니다",
+      "url": "https://t.me/marketfeed/1094414",
+      "ts": 1796911157
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA WILL REMAIN ACTIVE IN OPEC+, NOVAK SAYS, ACCORDING TO TASS",
+      "title_ko": "TASS에 따르면 러시아는 OPEC+에서 계속 활동할 것이라고 NOVAK이 밝혀",
+      "url": "https://t.me/marketfeed/1094415",
+      "ts": 1796911160
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "DOMBROVSKIS SAYS HE WILL REACH OUT TO THE IMF CHIEF ABOUT A PAYMENT TO UKRAINE",
+      "title_ko": "DOMBROVSKIS는 우크라이나에 대한 지불과 관련하여 IMF 총재에게 연락할 것이라고 전해",
+      "url": "https://t.me/marketfeed/1094416",
+      "ts": 1796911163
     }
   ]
 }
