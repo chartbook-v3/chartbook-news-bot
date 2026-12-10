@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796867044,
+  "updated_at": 1796867222,
   "id_hashes": [
-    "17da7ada0cfe99191ca3c49dabca1d0f5707e00e07c466b3c078c539c7e55842",
-    "1fdbdde1368d42f76e47831cfb095482711beca19160e95595c2aa2d03749bac",
-    "7c5a393b01e60394d5b00d3b718207908cfdc0c5e0b80efe4130ce40bc1ce7a5",
-    "93e310d0f5e12030878aede8631b46c538b849db11ffdd35d70676a98a0582b0",
-    "3399892664f62c0e1676bd7de19c3af8486b1bf96637995d07386bb1346d65c5",
-    "6908649926cded24822bc4f1a760df37c56f3653aeccc5a321c9203454734d19",
-    "1c76f6207b52d596a5d5d5db9941bfa8b665ed8ee12fda4587c4bc1e3f98e5f4",
-    "84de3f710c1ccdde8cf8129ce36e76f18e4f7dd82234e22a6fdff873cf965ac4",
-    "4370cffeaeea574ac90757e5bd9171040d673109b91a2be736dcd74bf290d8c7",
-    "2f3fa533201857f49596f2c619bc84d28b69fac81a7e7031f81a917e21ae2bae",
-    "2d4b231374e21f6475d2d00e276a689811bc4f51b33abc80df274376659b9e59",
-    "7302415ad5f648031b18297ee2f91202f31b59fc723608b8626a3b2d4ae1a7fb",
     "d9a19bcc0a39f30b9845af94525e99429715e3f03794baef84170497db6aa61d",
     "2752b8408e8fa85bf0588b37847fc08c9b108ea2458f922bc7195190795e58a5",
     "fd996ddb6dd5e476eefcee4bfc8cd9107abc48a26c20ec935a22fd054a130da7",
@@ -4000,21 +3988,21 @@
     "2661f67a645399b06a1e440d0917bee98bda6132a4c2a4bb9a249796fc3b7c2f",
     "4130d56baa4d9cc69d3ffe85ede92cc4f49b44b80f9b4947f27f0d5641f374ab",
     "68d3e9cf1463a465b3bd6aed5a27fdf89918aa16f23be7ece97bd8aa4be40bf1",
-    "5130b2d8cbe542fbba8477088d7482024085c1f4d4578959dc20d1a61d83f000"
+    "5130b2d8cbe542fbba8477088d7482024085c1f4d4578959dc20d1a61d83f000",
+    "afc95a2d49fc203a13e870552fe3a4f7b67b86ffbd4d7f0e8366346758eca52d",
+    "ebc22e169a9648a9ee002765b2735bcc99d13dfe22c80df8481e81eb7965bb7a",
+    "af069b6690b08bf9092a4641a4f104644aceba54dc15d4dc3c3f834ff7af2ffd",
+    "bf0c1be7529927d0bf4313f999381a40f0365b0af73e87ebe692ca99bf2c6ac2",
+    "c569435795fb24757e84af711dc687eb44107107567cd0fcd142e2acbb9f3cf9",
+    "d85e1669943fd44e2e67ade72e8f5b8d169830cd90ee18cf3997f130e2e3d654",
+    "614eb9de47fc6840d45aa0bd083201ece93c7eb60f32c4c91de03c24c488deb7",
+    "c95b321142dd7666eaf0773a2f9b94dbce5410f5a97c3666784b2b9f8115158d",
+    "51e53062a7e6cae422e130be79c906fcc69e378ea72d0f76cda25cb9706c10f3",
+    "4b0cb7115916dc777a96fa3d740bcaa4792f8228b88cf860e5635267f1cdd126",
+    "dd188dbdb6ed2646b5067160f89d716550c7ebe5f41c2083d0f5cd686512d982",
+    "688682315a0fc9fa0e821311a60ad7626a193d672dc628a76313069f2d336098"
   ],
   "title_hashes": [
-    "82799f4868fa216bc4579badefc8d93fe738a5da559d0fa82df71e25ddba477a",
-    "64fc60845c19afd63147ab1dd4ea7d9321f63e648c89153dfdc9a67bd95e262d",
-    "ec599fd6f3c967f693d61db89d645766e0b5295abe722d8af181990cd1e07004",
-    "70578d748bac4060194526e49d90c948cb3619a3a7803c725ad05df61582e785",
-    "15223ca2198374a880072dae314c2369fd592c1906a642a9492f3b5358a1edcc",
-    "ff0da90146ff50edee4a0254ae7e34b18c3e176a3552f469900b5a5d9097a7d6",
-    "6726b12fb94f55c9cf098f9f9c2312e821345e81880886284bacaaec20e0ce24",
-    "87af1cdc76be9037ede7af5017d40eb7f7e11786533ccc209e0382ebd9695aaa",
-    "86c5c98cda31726d23bb1d9a59dba43ac61ebe60255dc8c2377ab06a4e1ca5be",
-    "a918e52f5c7ad4e24ea71f546aff798778fc40dd43dc64ae7ba446dd18dcda9c",
-    "d972793ba6dd6bfb43fa931bee69d32634a9f70390f184b91667628d3ea4b595",
-    "39237cdd05de74760544a60312ee8fd6910b226c624f39fa0b9e6fe1db99a054",
     "9520629371a8c1a6c05226b1c3bd92f4cb9eca3f3662b14f5a297cb02b7a02d4",
     "1641aa7e6d351c642884875a56c12ae81c2a5ca5395d5c5f1892ffb567e66a6c",
     "3ab11c5aada4d82f8db2416642fd0385209571f01d230f3ecb39caf1a5179685",
@@ -8002,44 +7990,21 @@
     "56d827742ac4291f66296be8103e084e0a12049fd34eaa9aa49dd13915225c6b",
     "a1d338c58584a56226678d2a853c90e64baaab2b298ed5b804620b40200640b7",
     "d66b25beca1a811f26742ca9a1ce229acfc9f7e32be52c1e1d16e9a350b7b280",
-    "e7ec4d677fb7e492c26c15b6109ba9ee93a40f7421583429241d7a44660e27e9"
+    "e7ec4d677fb7e492c26c15b6109ba9ee93a40f7421583429241d7a44660e27e9",
+    "d7dc32eb7ba865b14230054ac383f6e70e95e2875ff2651eb18b1018c8b5b2a9",
+    "6ba5624deacc8ef1067a32644543ed816b7fe4b6c0bedb72648d4e008c8f611e",
+    "ef2bdee780379442d0bd76288d687aa53c6c19d4e08056ed50fdc335a3373db1",
+    "9996c05166bd9232e7eb43b1e31b4ba69d478053824940c3e5160e94f8bdd7d1",
+    "69473b2ba2ab3c0cf5c930a69da835fffd188bae493d2ffa8829773bf4d5c279",
+    "938613c2845254f34541dfacd50b4f3691a23579a6ff3139aa6c759ad71e63a1",
+    "29ababf476faa6245fda792c478010fa0f7edecdddc809e82fb11c1dcc0f2734",
+    "9c6d37d0b3f57d4ddec2ea613320fab3f46f3ec012584c44840eb5b5e4dffac1",
+    "a9a0ccfa93b1fe34f7fd7cb951fb792bb0e3f0bfbfac0ebf8a42c357795a123b",
+    "78233b69afd6300f3ac3c7999a1b94f0299dc650ace83e656e67a4b15d905dfa",
+    "1db8ab85a0a4b0cedbd68d0ee0d79868caada25429b073b4023c7bcbdc7793ed",
+    "7f24604db9ff67ed56da2c7dafffe5e12ddf509b38afb7673e97569c141855bc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国参议院Warren：呼吁美联储主席沃什公开与总统特朗普的通话内容。",
-      "title_ko": "워런 미국 상원 의원: 워시 연준 의장에게 트럼프 대통령과의 통화 내용을 공개하라고 요구",
-      "url": "https://wallstreetcn.com/livenews/3212831",
-      "ts": 1796825483
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Romania's Nuclearelectrica drops US NuScale from SMR nuclear power plant project",
-      "title_ko": "루마니아 Nuclearelectrica, SMR 원자력 발전소 프로젝트에서 미국 NuScale 제외",
-      "url": "https://www.reuters.com/business/energy/romanias-nuclearelectrica-drops-us-nuscale-smr-nuclear-power-plant-project-2026-12-09/",
-      "ts": 1796825508
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美联储：FOMC货币政策会议进入第二天。",
-      "title_ko": "연준: FOMC 통화정책 회의가 둘째 날로 접어들었습니다",
-      "url": "https://wallstreetcn.com/livenews/3212832",
-      "ts": 1796825517
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "据美国纽约联储数据，上个交易日（12月8日，美联储政策会议开幕当天）担保隔夜融资利率（SOFR）报3.91%，之前一天报3.91%。\n\n上个交易日有效的联邦基金利率报3.89%，之前一天报3.89%。",
-      "title_ko": "뉴욕 연준 자료에 따르면 담보부 익일물 금리(SOFR)는 지난 거래일(연준 회의 개막일인 12월 8일) 3.91%로 전날 3.91%에서 크게 떨어졌다. 지난 거래일에 유효한 연방기금 금리는 3.89%로 전날의 3.89%와 비교된다",
-      "url": "https://wallstreetcn.com/livenews/3212833",
-      "ts": 1796825577
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "사이언트 세미컨덕터스와 CG 세미, 인도산 반도체 글로벌화 추진",
-      "title_ko": "사이언트 세미컨덕터스와 CG 세미, 인도산 반도체 글로벌화 추진",
-      "url": "https://zdnet.co.kr/view/?no=20261209231002",
-      "ts": 1796825643
-    },
     {
       "source": "StreetInsider",
       "title_en": "BTCC Exchange Posts $325M+ in Nvidia and Anthropic Trading Volume in November 2026, Led by Nvidia at $182.4M",
@@ -15004,6 +14969,41 @@
       "title_ko": "유럽 ​​의회: 디지털 유로 및 현금 보호에 관한 의회 및 의회 보안 거래",
       "url": "https://t.me/marketfeed/1094089",
       "ts": 1796867043
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU MANDATES ACCEPTANCE OF EURO NOTES AND COINS BY SHOPS AND BUSINESSES UNDER NEW LEGISLATION",
+      "title_ko": "EU MANDATES ACCEPTANCE OF EURO NOTES AND COINS BY SHOPS AND BUSINESSES UNDER NEW LEGISLATION",
+      "url": "https://t.me/marketfeed/1094090",
+      "ts": 1796867091
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU COUNCIL: NEW RULES OBLIGE MEMBER STATES TO GUARANTEE ACCESS TO CASH NATIONWIDE",
+      "title_ko": "EU COUNCIL: NEW RULES OBLIGE MEMBER STATES TO GUARANTEE ACCESS TO CASH NATIONWIDE",
+      "url": "https://t.me/marketfeed/1094091",
+      "ts": 1796867156
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU DIGITAL EURO USERS WILL BE ABLE TO FUND AND TOP UP WALLETS FROM EXISTING BANK ACCOUNTS",
+      "title_ko": "EU DIGITAL EURO USERS WILL BE ABLE TO FUND AND TOP UP WALLETS FROM EXISTING BANK ACCOUNTS",
+      "url": "https://t.me/marketfeed/1094092",
+      "ts": 1796867158
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU COUNCIL SAYS AGREEMENT GUARANTEES FREE BASIC SERVICES FOR DIGITAL EURO USERS",
+      "title_ko": "EU COUNCIL SAYS AGREEMENT GUARANTEES FREE BASIC SERVICES FOR DIGITAL EURO USERS",
+      "url": "https://t.me/marketfeed/1094093",
+      "ts": 1796867165
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU COUNCIL: NEW RULES SET CAPS ON DIGITAL EURO HOLDINGS IN INDIVIDUAL WALLETS",
+      "title_ko": "EU COUNCIL: NEW RULES SET CAPS ON DIGITAL EURO HOLDINGS IN INDIVIDUAL WALLETS",
+      "url": "https://t.me/marketfeed/1094094",
+      "ts": 1796867221
     }
   ]
 }
