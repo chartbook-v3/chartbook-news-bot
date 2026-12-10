@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796883284,
+  "updated_at": 1796883457,
   "id_hashes": [
-    "2c264f3f9320900d66a09cd5e858369f02b065a6d18973ba7c57674984f18fef",
-    "e529ad7e849f30710c7c6f5cad9a1bb4b8039185655795c74c5c969fafa4c3e2",
-    "0fdc81d7ad2e78c118094f8a1ce374c5914ec1362fe1561564584fc5f2ec9594",
-    "0702ec55ac45a1f7bdd9bcef0620772de365a1e45b577c3ec0557a0baf221804",
-    "ab98d8eef44112385998656b79d8f17fafdee09f4992e2d5414538c2a9ca8153",
-    "c066ecf14550a754919a2663428073d551d93f5db775113441c55174fadf946a",
-    "45194ce6ad99f912817e4f8d5866450d6509ba097d29f9773c82665b1756c71d",
-    "a18e484908fbbcddf984989098d31a1d13a9f67f9cac8fb58b4fb26afc5ee447",
-    "3fdb6537a4e8e1ed5706aec31aaa4ca4198a812f679d89a74c071f4c72711078",
-    "6be3cf59cfb111e6bd91ba3df341ecda3d1f5cdaf7b9cff949db6aeb9245bcf7",
-    "83c9af5e3a22500e9464d7c25cea52092b4f052108ce695bce123e52aa4c347f",
-    "739e3f3cc8a94225f91ac2f3ea0bc1adf3267a49b1905bd3401c2e64dfffcde4",
-    "c97614fa25b2481e20472fe74a4979d93dfae9cb0b2227d19012c89f1d83f3a4",
     "8ea179f717f9e40c1eb1ce2b702d90e99051b2f0acb90a9d67256b7640e58ee8",
     "633a48e90407c3e301d25f8c532c1a8c60c0651a1c823fcf5925023415409957",
     "a40577912c3f0f2f1daa6d6d944a0d043ba18e197cd1689085ba322a619811b8",
@@ -4000,23 +3987,22 @@
     "a7fa42cc36427b84bdf2dc1e25d6918f1e7db0a2859bd0aa6b16764a2267b919",
     "fe09eb5acca4049269086fb73f75939b8847bc6ca406381f120c1f6d552ba41f",
     "bd4d8c78c683758723cabaed32c7ebc9b7f336422b2f1c86bdf7389ea1c2ea3b",
-    "254cd9cf0fbc28a5e2074e81e2ece1379dce283d92ac6b9f33b71fa910dfbf1e"
+    "254cd9cf0fbc28a5e2074e81e2ece1379dce283d92ac6b9f33b71fa910dfbf1e",
+    "c66e43b4d7adc404765f22d95936790b5a17066034618fc9cc74b856eb9b954a",
+    "02791854b61946b3715e297ed2917a4577bd733926f467801794e2639c17f222",
+    "c9ebbe5d15b51e20ba32d5f0aad8df8b760c97adf803b60f99e1663d3690e6a3",
+    "d9f42155cd253b8b244f85ac85157724b7f635c6fee311ffac53e8d17fc9dd2f",
+    "667fd357ce379ee71cbbab915677f2db6d894a7ed9cb25866f0de25ac1221a62",
+    "860cc2458093eeb4b9a6c32861f95019d56cff6cde6faea2a5ca74defb980c00",
+    "05ca1fc099734c95bfe17fe76461b0f3c12590b967a9f13e714c9b1125745a8a",
+    "cff60906ca699206115fb9f5a0f4583ca329a2554d29df27bd3772a33ece08dc",
+    "93e1757890d50df6feaac9d134fceefbc2618ed9ce1440c2da60bcfdae1e0b88",
+    "3711b2d892085b04bde258d3e03f7c69a3da40beeb3e190e9ecc36796de12bd1",
+    "65fbcc29b9f83ed6c0ec4f6eba4d04636a654891c4e8c43374682b94b8fdf1aa",
+    "acbebe7f822fdb3b020875495ca9103432cd8733e8627931ca7d71ce7950a1ee",
+    "4d8196c0f4488ea43f23a1a416441ea18680fae2836eac7df0d8a8f0dedad109"
   ],
   "title_hashes": [
-    "d4e17a867de1ce3029a98b708952b1f32958c41f41e0e3ef25a49e03e051ae4f",
-    "3ba02d553434998203c6f958aab18f61e27447353f28fa9afa86d7d4042e093f",
-    "1faad0449ae5a98fff88a3e50e2a6ea08c9bddd127035f759f755c971a20d6c4",
-    "f4b9f5f336dc8bf5fb3c781a032914bdcac2ba57c584bf8fa302e3ae7dc53610",
-    "145e1c8c06cb9974ccc129b73d8a8a5ca7316cf9d6df6de84099455df889ec4e",
-    "457711990cc5858a6f1e6603a373590fe526aa1e1a4daf9ac3fd8852c5a6a068",
-    "58719579a0fd0dfb66a3d13800bbb0da466860fc1c19a0bc8cd451cbfe1bb4e1",
-    "30919c35877a085ff22e1fa0b733c8e9fd4370e6de8be0720cdb687986cb95a1",
-    "dd50f9f347987cc60cb76924ce3cd4a40a5f82ec210e1f4a6df7a1a2bb0228aa",
-    "d70c2da1a78aa37637db316bd5a7d5d89b2beb92a3801571657c03fe8594d6dd",
-    "a1bfe695675d3d8041c68bbe1a6977de6f9413afa7b811d3be7f60200342d01b",
-    "91c56cdedd7278a6f9a6f38bcbdcc321a94067d11ad0da28c75797cf1aa41cd3",
-    "c20ed6ac16013e82a8440201dc48ac7f97201343708b050c5c2a064eeb2244f9",
-    "b50518b1368f23d2d510b835b28f58b76457481454a8b0e7cf5d2ef34c700936",
     "1551ddb8179729d4d14bb7b365d97e815e9833f018cbd8ddbc98b9408efc48b9",
     "58d2360351f2ec74378761cb1922430e82c3e37a2fb3a4c7ca59667c05fc951c",
     "2e4fc39314f64daf9fea524897cf73ffa575649abb883d55dc79c4472680944e",
@@ -8002,23 +7988,23 @@
     "6c5d2ae0c9a8470a7878d05159b4a17408c286b7af53b55965792573ba599713",
     "4eb3ae49fe10ff1197b598144f842ef3f9edb1ca9ae07f94b5adad0c36fce52b",
     "b87c0cdf86e8bf2814d8bb460dc7dad60c56c5f858f5c27ea4ddea4305b2e94a",
-    "0e94f0eaf7a053e20c4536552dc8c94ee66b8fdc4426505efa32dcd7dcfd24f4"
+    "0e94f0eaf7a053e20c4536552dc8c94ee66b8fdc4426505efa32dcd7dcfd24f4",
+    "39421a5339aade6a882deea3f30fed1f511ee7d61ab070c89bdd21f4861ba6a1",
+    "e67f47d1ad366e24df9f40f135e07dfe18e9d85b670e70451b07a267384900bb",
+    "92db8a187755012bf02b2a88c048abd9d95c658ced54283e43935777785b54b6",
+    "4a4848d982736eb40c2c3d9cb58d73bd458c99fb060789ac1bbc5de0695ff633",
+    "e4b1eb2f0a28700dcad6be8b2b4395f0a316069873746974e7f5929f446eb9d6",
+    "3b7ba474d37cb8e24021e9d977593d9714978bf52f32d327ca67ddd33cb7d7d6",
+    "20f2eabf4181f918b14db248cd3bbd5c21c1904af24f112c94b404a2a42563f8",
+    "cab64c1124485b89ca66ef4d4933bdddf946032bda6e0f507241830514e62e8c",
+    "3fa1760278893fb964e94718c954b74afb81fc7681e8212dd075b174fa938423",
+    "49c9be2e7610fa1470f271b14aaac2ca231485637e56683c84dda447a1f22870",
+    "6bfbf4bb9326651a7fb119cae9e6491c753b607caad9540888728714f87ab178",
+    "498b616b4064e5cf5bda4e2aa46f591ac8ac4b8c387b33bff84d2ced5c0c8fc4",
+    "acc6bfa94bf1a61dcae1163081e9c4819026833d544fac807bfb32437a90361c",
+    "3365f31cb00fcea3aa268e4d94ef9634d9df157acf74a06d857d2eb990d52132"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NVIDIA STILL HAS NOT FILED QUARTERLY REPORT AFTER DEADLINE –",
-      "title_ko": "NVIDIA는 마감일 이후에도 아직 분기별 보고서를 제출하지 않았습니다",
-      "url": "https://t.me/marketfeed/1093698",
-      "ts": 1796842403
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "JPMorgan's Michele: There are price pressures in the pipeline.",
-      "title_ko": "JPMorgan의 Michele: 파이프라인에 가격 압박이 있어",
-      "url": "https://www.financialjuice.com/News/9887205/JPMorgans-Michele-There-are-price-pressures-in-the-pipeline.aspx?xy=rss",
-      "ts": 1796842406
-    },
     {
       "source": "한국경제",
       "title_en": "내년 FOMC 일정은…금리 결정은 7회만 [Fed 워치]",
@@ -15004,6 +14990,20 @@
       "title_ko": "중국-인도네시아 합작회사, 서부 자바에 6억 7천만 달러 규모의 대규모 전기자동차 배터리 공장 설립 - SCMP",
       "url": "https://t.me/marketfeed/1094155",
       "ts": 1796883283
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "獨 장비사 트럼프, 韓 반도체 시장 투자 확대…\"향후 3~4년 성장세 지속\"",
+      "title_ko": "獨 장비사 트럼프, 韓 반도체 시장 투자 확대…\"향후 3-4년 성장세 지속\"",
+      "url": "https://www.news1.kr/industry/general-industry/6382601",
+      "ts": 1796883387
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HSBC RAISES THERMO FISHER SCIENTIFIC'S PRICE TARGET TO $780 FROM $740",
+      "title_ko": "HSBC, THERMO FISHER SCIENTIFIC의 목표 가격을 740달러에서 780달러로 인상",
+      "url": "https://t.me/marketfeed/1094156",
+      "ts": 1796883456
     }
   ]
 }
