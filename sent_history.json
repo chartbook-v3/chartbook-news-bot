@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796913510,
+  "updated_at": 1796913681,
   "id_hashes": [
-    "7ae28901191a3d3b3bfa7c35bb4d58eb63a676903be8f1128d25c74455eb209f",
-    "742146fbf12b82610dd648bfa557b8f8010eb250792db57cb7f8d883d4e741c8",
-    "c1c717b1b1854dcff15734e04556f53d62810e4b088194c655510d799d02a310",
-    "d44a59f882d86c75da0d3c3fe75f15cf90e10006ab7268efc4bfc1e28a534808",
-    "51897122dbf7164481417523581ba0b5494fabea9e4bed4eb12ea4910a1760c6",
-    "90b9207c4be7a2ceab45a3ced21260aa5fcf7f1409b7bf3adc8f214e3d67e8e5",
-    "1c8b3c913a644a94dcdd09c9037a4d0059ecb9654e0ebb189ba4b1a4ba78715f",
-    "deb09a89935612c7d935fa7686cde8f96ef03276b8a528380596efd6aa3e86d2",
-    "e2b6b07a37c13be33678e6d6dbeef091dce93eda7c7a14c756150b13eb846e2c",
-    "3e8907c21c2bb10418ac8b40d9d107baa2d2068aea3efb5f7930676e98762b2b",
-    "6fd731931c010f43e2c6112a76f99dd4fd8de943e1de26514222f131de469c23",
-    "a30909d3f5b9e3ec5298c91ffedf54b3938e9de01178f3364c8bab9870dc9d6a",
-    "d49e35dbed5200f128358c9283a8fff5721a9a83d48ac861f459cb76d2fb5aa8",
     "e26ad6ee42dfe59a3ab5a72897ac00262a5d4562fd9a308480530fe6326b2a4d",
     "26e50cb6f675b80c6c9475f22efd9010be962dd4e725e5653696bf72e56aa32c",
     "a7c6e8f631e0d51bd03906358c8ecb963d9928ee7920984e9e616bbede9ba15e",
@@ -4000,23 +3987,22 @@
     "b16396315a3273f5fc995e3c824822700dc2c40b1ab75536e7ad9fc45635f7b8",
     "7c3349e3a31498ea01a3b207778380e0713abf7305bacfd80e670513c461d524",
     "d19f0a43bcfae77efe769732293cf257fd1af4d8c87cbf54935365fd3f740204",
-    "10f8af4d57c46965ad0b3654bf0eb53bfdebd75626115445c7cd58e15e060461"
+    "10f8af4d57c46965ad0b3654bf0eb53bfdebd75626115445c7cd58e15e060461",
+    "cfd52b3c426fc8f55b01c6f38e8f7d4b444d1761815f593f044db98ea015e73e",
+    "f5873d404bc28e2ff2b1bc4af365eef63b41279bf376e6fceb8a93de171a96ea",
+    "c32edcadf307bb59426f1a4f88e43da5450bfa2a09343dad0f0bc49edfd0eff8",
+    "8b8c019c3e78018b6f3fd1a3ae840fefd5e2ee0d251ed4ad1fd96a9cdcff44e7",
+    "820d2188681a2fe3144fde0775767899bf1ca01b76fcc9db9ca7e857e9338a71",
+    "e2976385009edcdf63cbad84a36ffafd74fed23e1ca8a8062ed21ac73fa4e2a2",
+    "5124e1e8672d3e18897e002ea903a06bb00f6b53b2fc0220b98d1e089a50a01a",
+    "af658c412142734bbf990943a5a301be83f93e2078a1b3d5befb52056f81cf07",
+    "a2568c64ed08f115ee6277c4c9bbc20825bbeea55d0bc6377eed9484149d04c0",
+    "bf89f702c28e03a16654c05a925df87a48a4c5cf675c007290a2510d793d33fe",
+    "4a11dd6c0b3923b3edd7d55ad23826d78c6b8e9e88343f59294846d0a80d83d9",
+    "643dacdaa99e4e477b6be7526194603f3467f4ce70ed04e564524d5c15060b78",
+    "178fbfee4a72e6b8a857639a8c632c497d8015156ef041733f5fb5a4cd95a83f"
   ],
   "title_hashes": [
-    "a5a4ecce557ed2dde8b350f445b3d1d0034fade1992f5167c36f619e6226f4b4",
-    "a76739095c22560c9a5b8f496510948778cab11243c1fdb436d674a5ca533c06",
-    "da60a0ee7bba458c6a82eed1c68dd0b9deaf7f8d15e4e25f7353ccb1f599c73b",
-    "e40015713f944ed3a39729ec9bdc3b70f825cbb0eb3f288e0fd5a03c47c304e9",
-    "da7de24a03081f424d662850bc84aa321894b2cfecdbba77b9a34ec1f10a52a4",
-    "3d08e1fdb5acf553d30329c786c5aa7fa0c7ac2f16b16dc6344686fb84c59d9d",
-    "a0db6b0d97c1f984a0ab4e9066d0a07709956adb746e94ed3a7ae9be5e59993c",
-    "4ecbf248746829bd3981c1090b0dc031462f919d34bfb079ce5fea250c8dbe51",
-    "a045c3c369da952241a9287a320253a755107416e88617779bffac05b7b7a15c",
-    "4a1c8c75914a8039c92cf5afa11d2b145b32e7105faab510d21b8f9bffded0c3",
-    "5d035745fcf991b7fade327d415b7c5bfdb0ba5d7b22d97d793fcea46f0e46d3",
-    "19d261f8dd8bf958636d0469147da1becebb03d38e9fda480c5408b14e6895f7",
-    "3607a9b5bc907df268d0ae89fb3c46275840964fdd83b036bff99b27a74a3731",
-    "64d7622f05d1092aba76e442a6d0e95219d918d7d2c80e74acebb39424dc4242",
     "c25d167a9a804af697f4f5e4105c98d0abb220e6acb864fa526f2fd1600758ec",
     "bf6b1e40de7308bc4a880605f4c1e3ae154dd32a9e98dc4702ab4ea5144838b6",
     "8bb3e02f490e5ac0fe3297ac57abab5f1791058c0f137c6cd1a250f1e05a531f",
@@ -8002,44 +7988,23 @@
     "9b022952c510b3f14b908c1bdbe702818c821b51389dadce597f2fd3cfe18b0e",
     "745cc6f93f62a9d720a10b8df0f47e60f0aa3ceda444a2e377d7c5bdec757eb1",
     "504c5f6cc16df0c3160346831f00403fc3d6d2996bc61b01a009fa9b72a80f3b",
-    "248c055c68dab88b6b625e8927f6ad6678c06a3e7b79afaf69506a08a6333bb9"
+    "248c055c68dab88b6b625e8927f6ad6678c06a3e7b79afaf69506a08a6333bb9",
+    "e56933953ccceb73d4e8e9af58038c7549e7f7541e6277ac7bbb5d1dcb839ef0",
+    "073d25aad9d57700b7de347373e08ef06742fa5fc470833943856871b9aebe3b",
+    "50b4e9f5cadbeab461e9a9f3d4308709485fbcf0aa2b1f65f5855d844ee1023e",
+    "865a4655e9c5b25e1e798f4e4f6ae0a2a8fb0335cfc3401a3e03c8b77ca30658",
+    "44a41e6711bf0f2a1f6f9ecf22a22e72c67b986e5320cf8a309f0434cd21f4eb",
+    "12c2f307caf61c5fe9eb2805a18e26c0eafa9c25eb93873777c13361a20d787b",
+    "9107d3c546221613bbf8fbc282066d07425495e614ce7c3a380a898397b61c1b",
+    "2ceaa20909153b9c58a12be6ecc8e6d0f15b035444e560c77e03eb1c95eef8d5",
+    "1eaf89d7976a4c21edcc49ddd4e8fd531fbb64058511fd001d6ae87a271f59db",
+    "bc7b902e5da6c1a8d726ec84f696bf38b88ea7672d27ea0726ac1497b38a18e0",
+    "e0cbb1a19ccf8729aea5411475c251c4083b00ed1b6824594383173c69941679",
+    "c396fe442d1368a62ba9a5f466144816c8589b88e420351605ec7cc1a5832fa1",
+    "10e987df99f12c29f72fb02d20acd2913116557799234236f90208f75a7f3f9c",
+    "9fdaa93d06844e3b33efe4452e9b77f3dad29888f143ce11e0ba94a0427359d6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "“바보야 사랑해” 소리 듣고 애교부리는 AI 반려로봇 ‘에디9’ 만나보니",
-      "title_ko": "“바보야 사랑해” 소리 듣고 애교부리는 AI 반려로봇 ‘에디9’ 만나보니",
-      "url": "https://m.ddaily.co.kr/page/view/2026121010004636505",
-      "ts": 1796865759
-    },
-    {
-      "source": "Barron's",
-      "title_en": "OpenAI Reveals Extent Of ChatGPT's Water, Electricity Consumption",
-      "title_ko": "OpenAI, ChatGPT의 물, 전기 소비량 공개",
-      "url": "https://www.barrons.com/news/openai-reveals-extent-of-chatgpt-s-water-electricity-consumption-08fc46bf",
-      "ts": 1796865761
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "美 금리 인상에도 비트코인 반등…5만 달러 회복 눈앞",
-      "title_ko": "美 금리 인상에도 비트코인 반등…5만 달러 회복 눈앞",
-      "url": "https://zdnet.co.kr/view/?no=20261210101516",
-      "ts": 1796865765
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "EURO STOXX 50 FUTURES SLIP 0.3%, DAX FUTURES LOSE 0.3%, FTSE FUTURES UNCHANGED",
-      "title_ko": "EURO STOXX 50 선물 슬립 0.3%, DAX 선물 손실 0.3%, FTSE 선물 변동 없음",
-      "url": "https://t.me/marketfeed/1094074",
-      "ts": 1796865767
-    },
-    {
-      "source": "서울경제",
-      "title_en": "美 내년에도 금리 두 차례 인상 시사…한은 “각별한 경계감 갖고 점검”",
-      "title_ko": "美 내년에도 금리 두 차례 인상 시사…한은 “각별한 경계감 갖고 점검”",
-      "url": "https://www.sedaily.com/article/20124981",
-      "ts": 1796865794
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA’S PBOC INJECTS 244.5 BILLION YUAN INTO BANKING SYSTEM VIA OVERNIGHT REVERSE REPOS AT 1.25%",
@@ -15004,6 +14969,41 @@
       "title_ko": "메타 플랫폼이 Alphabet, Reddit 및 나머지 대화형 미디어 및 서비스와 비교하여 비교되는 방식",
       "url": "https://www.benzinga.com/news/26/12/64030531/how-meta-platforms-stacks-up-against-alphabet-and-reddit-and-the-rest-of-the-interactive-media-services-sector",
       "ts": 1796913509
+    },
+    {
+      "source": "The Information",
+      "title_en": "Nadella Backs Startup That Competes With Microsoft’s Own Agent Controls",
+      "title_ko": "Nadella는 Microsoft의 자체 에이전트 제어와 경쟁하는 스타트업을 지원합니다",
+      "url": "https://www.theinformation.com/newsletters/ai-agenda/nadella-backs-startup-competes-microsofts-agent-controls",
+      "ts": 1796913667
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Fed Should Not Raise Rates Twice Next Year, JPM's Kelly Says",
+      "title_ko": "JPM의 Kelly는 연준이 내년에 금리를 두 번 인상해서는 안 된다고 전해",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-10/inflation-is-coming-down-slowly-says-jpm-s-kelly-video",
+      "ts": 1796913671
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Wall St opens lower after inflation data fuels rate-hike bets",
+      "title_ko": "인플레이션 데이터가 금리 인상 베팅을 부채질한 후 월 스트리트는 하락세로 출발",
+      "url": "https://www.streetinsider.com/Reuters/Wall+St+opens+lower+after+inflation+data+fuels+rate-hike+bets/27460823.html",
+      "ts": 1796913674
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美联储将最终敲定大型银行的资本调整方案。",
+      "title_ko": "연준은 대형 은행에 대한 자본 조정 계획을 마무리할 예정이다",
+      "url": "https://wallstreetcn.com/livenews/3213511",
+      "ts": 1796913677
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed Board Adopts Rules Easing Basel Capital, GSIB Surcharge in Rare 4-3 Vote; Jefferson, Cook, Barr Oppose; Largest Banks' Capital to Fall 4.1%.",
+      "title_ko": "연준(Federal Reserve Board), 드물게 4-3 투표로 바젤 자본 완화, GSIB 추가 부과 규정 채택; Jefferson, Cook, Barr 반대; 대형은행 자본금 4.1% 감소",
+      "url": "https://www.financialjuice.com/News/9888771/Fed-Board-Adopts-Rules-Easing-Basel-Capital-GSIB-Surcharge-in-Rare-4-3-Vote-Jefferson-Cook-Barr-Oppose-Largest-Banks-Capital-to-Fall-41.aspx?xy=rss",
+      "ts": 1796913680
     }
   ]
 }
