@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796905644,
+  "updated_at": 1796905797,
   "id_hashes": [
-    "14099bae9fb9d0ff45fdf154558a8a1c4d4831dc33f6c8607cc12df988632cf2",
-    "3b181eec7efe9fe956076c630f3ab6fa835d5ccf2120f8ee153a7b19eb02eb92",
-    "fa7ca389d0db8284e2b23bc8731d2fa75108c6a49d5afc1856568cd59b574d40",
-    "3f75e26175cc0e18c136f70d1e259a4ccd15a2cb6ef8e9c2ba1dcd0f7219ed28",
-    "dab394fe506080b20e8f4de1ecd83168fb18c96a0f79a054063a854cdacf0eb8",
     "0d0c45a57ca3e1f13ea934a01f002a5e5e73c8c014f197667dbcf1627229a0ec",
     "08fc262bbeb440c33afaabb7d974b00184094ca4113e45897168d20333d6d503",
     "4f1da2633a0c5b221cce7b72aab576e9989a5ddb08957ad3c70d84f5bd2bfb31",
@@ -4000,13 +3995,14 @@
     "b21f4b9a1f689dd824f4da782c52044d6997d5c25598e2e242303828f0fb176c",
     "14f48b85b6d6d3e53a3ce282739bfd806b86c22c29dccd8e37ec1d27a344d9ee",
     "83558c134ddecf4667c7b2b407458135dee799ff80d98216e3ad520593a8605d",
-    "483bccc67296b045c0685d9d344e7fdae607a8695fad7df6463e178f835670b4"
+    "483bccc67296b045c0685d9d344e7fdae607a8695fad7df6463e178f835670b4",
+    "7e313956d6e842b70c1f168c8783332d62b77780d9c84be10cf6e7e402c31f53",
+    "7e005a92e18cbd8f91e5f34b187700427fbdc0a6e0e0cf00f730683a7c59b42f",
+    "e86dbd8fdb696e4c798fc46e886ea480523df98f777168883f22099ddcb3d9f2",
+    "d04c1bab17f9556c6a3a8dc17371fbccf17f2e12b364b93f4c89c21350b0e10f",
+    "b41c886631149b442d02358fc6a962d545605404868b82593b59a4122415d42a"
   ],
   "title_hashes": [
-    "a2ace35635a7115c344581a2a295f349fb2ecd8454aa44982077a2c07e81c8e7",
-    "73cb2df5de90cdd85f987cda5faaab81ddf34ac73bc22d9b602d7fc2b7d527a7",
-    "1264774835df74cdd24699d4c0be09827038adaba9ce5d4fd0168c1978f03917",
-    "fe5dd01440470c4ff543132e622ebae03c4f7ddeb2e1672723e1f0d02e8aea92",
     "d6095f5d6820245617eee837dcb7879925a2e336e391caefad7ca2d0569f3b39",
     "ac51f34cc199ba513ebd4012f9e50d0e9d63fcc7e919a79acde56818684dd4f2",
     "1e1a406ab5aa68b6ce96fbd4bbfc4c5f9534367371d43d75dc428959cc976283",
@@ -8002,16 +7998,13 @@
     "6217ef668ecd595286411443ff80f75eccdd8b75ca210998b027143d83ed48ca",
     "0a4d8a2eef733f667b8dab6073ce650e7442c83f68fc0122e2add40cfb25251c",
     "8509cf015c8c8ce3555f113dba0e5bf13b8a96649ccfea13145744cd8095b725",
-    "0c615419fbeddddf2aaa81ae5d632a17fce2f70509056ef52c722fe83c83f4ef"
+    "0c615419fbeddddf2aaa81ae5d632a17fce2f70509056ef52c722fe83c83f4ef",
+    "77fd271e3d9757b791cc3c550cde3c8c5826a9a32f293db63c557569efca40e6",
+    "7c41c6723586c9de7d566b2c44903cfca0ee56098d0101bd2fbcd9da6a2fce17",
+    "07641748de3e60db4cb96135b0aed04084f83aae6a23035dc9f6c684f0a1a22b",
+    "a68f73edeedcc2ce2bc4f5a5f597cd059b4a2b4705c92fdb329c7203110053cf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "실적 좇다 소상공인 피해…경북신용보증 '마이너스통장' 잘못 안내",
-      "title_ko": "실적 좇다 소상공인 피해…경북신용보증 '마이너스통장' 잘못 안내",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6381480",
-      "ts": 1796857863
-    },
     {
       "source": "Reuters",
       "title_en": "French broadcaster TF1 in talks to acquire rival M6 in €1.9 billion deal",
@@ -15004,6 +14997,13 @@
       "title_ko": "코스트코 수익이 임박했습니다. 가장 정확한 분석가들은 실적 발표에 앞서 예측을 수정합니다",
       "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64026064/costco-earnings-are-imminent-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call-3",
       "ts": 1796905643
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$ANT : ROSENBLATT SECURITIES INITIATES COVERAGE WITH BUY RATING; PRICE TARGET $145",
+      "title_ko": "$ANT: ROSENBLATT SECURITIES가 매수 등급 보장을 시작합니다. 목표 가격 $145",
+      "url": "https://t.me/marketfeed/1094351",
+      "ts": 1796905796
     }
   ]
 }
