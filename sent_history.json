@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796873651,
+  "updated_at": 1796873804,
   "id_hashes": [
-    "4c1160984fe77aa1173dc4ad0fa48ab7deb711bbb664d5d3e98356e423b53144",
-    "5970961b68672a1a711565c41c9e34d63756a093476003363b9ac0572bcb4f6b",
-    "9cc55c28a4d4638b9a50f8dcb65fa30b42f430d7fc1d2ca95424ad227e0d54d9",
-    "6c132a8c62cb9fc95c0400a910b1373e623f825b3294210343a1cc48c8f876fa",
     "1fe5d23bc73998edaf6706d9b43ee11f387c4a9d4f8d11085988af101734f33e",
     "4503375f459a32a697e831382277ee9ea5c219f28aa1cef22ec283e8387bcd8f",
     "3d8c15f7dc95a2b83c681c77fc87aac8295415bccac3f5df0a71f9105bc2d831",
@@ -4000,13 +3996,13 @@
     "e56306b91bb87a9ae6e14f49918807e5a49bbee6b53d37995012667d545a3e4a",
     "ef9804a50fcc9a6f3c3227521e83ef5945275643fecc778198ba070c654e890e",
     "c435998525c4d07b6b3415241ca5cce8461aba29c5ba08735d805c46bd7104ce",
-    "f664e26c3e6679ebbfc23461349e1b7eab07b46d7f41ac8019d731b18aaffb91"
+    "f664e26c3e6679ebbfc23461349e1b7eab07b46d7f41ac8019d731b18aaffb91",
+    "9db21f4cb297513d3e7b337cfb06c4c58793f98af6625d0c0ecdbd35dd581298",
+    "93ae3bd2860fc6bd0b54203311c5aa7788f1e57f6f31b9051e1dceeba9afb6b7",
+    "65cb9db2078102234038f625b30523d11db104c823dcc489b7c8a227755160db",
+    "dd4a5bf0ebaab120c0126f51cab1b0de91f4eff7354994a84ccd39d5da218757"
   ],
   "title_hashes": [
-    "96ef3b0b5d67acd1292e80c66b511dac1782e98f375cf2ac93c938a99aecd328",
-    "4dac184b3da6ac32db456e75f76b86a41eff059af49ca9310263ba46be47f12b",
-    "ebe31b81e81cb4716ea4ca6d436d05f654a60e464276a75f6a205800a9564a63",
-    "3e7e4b66f67071a66a8ac4c3212cdf439338eb660bfe4928aac6f837ff621185",
     "de6ccdbe498a37eb0af658ecdeb7dc5b0bffa2585024e9d33b83f5d3b4a601e1",
     "03708a8955f0d5a8abfe91c31edbf6e4cf186532dbc461c5ac34380e0c44d7cc",
     "2661f903a703865ec914f0e4adbee9f2b1dd03950a47f770d6f3b4fd524ee7fd",
@@ -8002,23 +7998,13 @@
     "d9d3b8abdd16c688726ad2d47edd522181bbdd0abc028dc061dd36a1e5dddaa8",
     "3e033fa10ff5ba5d013123c8443eb770b3398676100a90de6f5d41ef42a4c83c",
     "03ae55afad339643cb7221fb451c14348d238bb22e285361021eeba08e051484",
-    "2b2b9d6998baf77d04f774d01dc061b5bfcda3eef5d40f5f5dda19a9df1bc5a9"
+    "2b2b9d6998baf77d04f774d01dc061b5bfcda3eef5d40f5f5dda19a9df1bc5a9",
+    "c0d64d6b4e9c81ea5c027158d459295397fd0b2ec45bea4762fa2c6972afeed6",
+    "897eabe78d1d680b15588fb6cb38c5087f0f5a81ca156fa5492bf711099b7d03",
+    "32c152fee6c60912d4423daa3c8886ba773c7cb09ad3b2ea7e0e7d69991fcb45",
+    "9a1933efcdde1d41b1bd54ceae8aa659431a5ed84228e0a88f7e16845c22497d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Photronics stock sinks 18% on weak first-quarter guidance",
-      "title_ko": "포트로닉스, 1분기 부진한 가이던스 발표에 18% 급락",
-      "url": "https://www.streetinsider.com/Investing/Photronics+stock+sinks+18%25+on+weak+first-quarter+guidance/27455723.html",
-      "ts": 1796832103
-    },
-    {
-      "source": "The Verge",
-      "title_en": "Microsoft is on a mission to improve PC gaming with Windows",
-      "title_ko": "마이크로소프트, 윈도우 기반 PC 게이밍 환경 개선 본격화",
-      "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
-      "ts": 1796832383
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Micron advances 10% on expiration of buyback restriction",
@@ -15004,6 +14990,20 @@
       "title_ko": "USD/INR은 이전 세션에서 루피가 92.53에 마감된 후 92.5650에 더 높게 열립니다",
       "url": "https://t.me/marketfeed/1094130",
       "ts": 1796873586
+    },
+    {
+      "source": "딜사이트",
+      "title_en": "브로드컴 AI 매출 245% 급증…삼전·하이닉스 볕 드나",
+      "title_ko": "브로드컴 AI 매출 245% 급증…삼전·하이닉스 볕 드나",
+      "url": "https://dealsite.co.kr/articles/174432",
+      "ts": 1796873801
+    },
+    {
+      "source": "딜사이트",
+      "title_en": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게",
+      "title_ko": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게",
+      "url": "https://dealsite.co.kr/articles/174429",
+      "ts": 1796873803
     }
   ]
 }
