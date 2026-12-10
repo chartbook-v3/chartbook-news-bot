@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796918620,
+  "updated_at": 1796918781,
   "id_hashes": [
-    "e692eac6cc48a0b09ee6add59f96fcb98f8cfad05ed8699e0fb29d8ec43c147a",
-    "64baa3aaccfbc8de6af47d31d79b01b965e77dbc6b727cdb36504e1dab06a388",
-    "e4eab5222bb1498ad4b3be61f7e14aa142dd7fbaa72ba4a958e8c6871f8ae024",
-    "9d8b5b64b076f9a640906ab2999e87f222290db7741f5a7b85bf7d2b0352e830",
-    "3db1967af7c48fea21c5d0c3a0438d181201871d7ef9d749ad21ee01b42eaef7",
-    "79bbce7236d94eb124a446fbde9811653b7149e6cfc1a26eb6f673f66f38e4df",
-    "7aa54ca7575c1583ac98d007e8a3559fc219355be17506dd02a88084633f51af",
-    "5f92e50fbfe9758ea5b857b332206df7bcdac9d4cbebdd692a8a0a942d36e62f",
-    "c099cdfe51f34c1361f1e9905e5c890c41b6dec65dd26363064c02ad3c33643b",
-    "24ea395bcc7f57147d3eefe29c3652af67704edc25a22c01101ca889b40e3f94",
-    "59ba699ca06acfb9b366158018be251d1a253df97af64f272a4d132057ef06cc",
-    "9475ec10e12455a5daf878c81dc45237bd38ff4f9e8f8ab2b78888c38eaab23b",
-    "a2462acfee0dbe19c4f170bf1a1161c2a645ed189b9e06efa63ddc6b608bad20",
     "ed4e5fbe8501d62c49238060ead1f8f3d9e178a2dd97347acefb15262c1164d3",
     "48da3c8d35286b51ec165b271e990c8223f549d20dd6515d943f7011c4f1b615",
     "ec5e89e1162fbec9009ab7dcd973e43992133140702c627b2361aea1f0336757",
@@ -4000,21 +3987,22 @@
     "9bf6e18e67ba0f67d2aeae0f2aa4684361e526f06ce29eff7afb4aa6f1eb29d9",
     "b4b6afd8175bede6475302319acbd67b4d0a6b260c09bede5561f9d246c5e2e0",
     "0d46943240d3010f19c26803bbdc73279d1232501d701151d99a86680f2afcc5",
-    "3dcc9e7f27e66ef4ece71fce87a9b85be30e9613de13408ab8bb9e55ce5298dc"
+    "3dcc9e7f27e66ef4ece71fce87a9b85be30e9613de13408ab8bb9e55ce5298dc",
+    "a4aee0d4e06c551287355473ba33de40ddf1d878585b840d863b47186dbd5eda",
+    "ec199fea8e3342f1946d1ee7dfaec855346d13680494f3548780bf690a45ff6b",
+    "fe839268e47e6c7d6771e2876fc233b7ae75f2063d2f7f246ea4784e1a68727a",
+    "ee7120c72f18f685d3033c3834ec9a78100632bcadfbe063b3398c7f3ad8b668",
+    "72f1c0749f57467bc57fe0ee04f88b8e30e735c5039dd6667e408469f9aee2fe",
+    "8fc704d1fa145bf8722f2812b9a8683d182a50cedbb8502de5f3e8fc0d217915",
+    "696a1447422e26a3a604a7ee3ecaca9c8ab28e9a8527a8e224a6209b172f5c62",
+    "c5c6f59652696ef9ade277e560d6203e4b43bc2de4a8c38ea0bec2dd8fa93477",
+    "bd1bfe49ee0be6da641d88c0ccbdfd4cbe94ef5b3c72c8d33a8a4fd5aaeb85e7",
+    "393eda30831408b6703dae392321abc934f11f4f7c869c094028d69ad4a10b14",
+    "e8613563bd3447afc88fccb1a3e588af562c289c7f105847e09d26b359aa8714",
+    "b491143dffccf8a3cc9cae26646aeb27f06b45489a71ca904d6e3eb6ae5cd8c9",
+    "df963798470f26b2737389244e9013f0655f76e96d515404d3f1f53b4f6a52f3"
   ],
   "title_hashes": [
-    "da2d241a102669d2bd2cd03778786954a43ec16374026266a6d20708ce672838",
-    "fb954ddc35af5b321940778ddb993c16d38eec7a4a47f8e5bc67ea6743442f9d",
-    "07d25073efd57cb7bfed4ba0ee084df201bdb72349865b7ead7e41afe5ad0a02",
-    "c6ca0ccb01835a3ea278afd482c2e860c609d1e5d652aa0f84f30b6fe07b2a1c",
-    "7de159c3b6ef0a60b0901e4171fd7c324bc5e0dfd0cfcfe8c8fcf94f198d8317",
-    "cc54beacb8fcfee4cdb5a481188bb0bec17d18e7f103d2a4676dc9a1941c1cb1",
-    "feb2f742f73fe436e6be40f484f2201bf7bd895e4bdf63bb468a4fc1649446d0",
-    "b5c519d73ab7b333da462235e8dbf1bcb70edbc8c3261e43fc0ddc272626a73b",
-    "e88e6f05c6c3420c73948c5b1e193685268b236e28d69e21924fb2ff244dce68",
-    "00aa840dd90be9d30acbec30ad14582989bea6ede78c242b9ba2c7cde85ee941",
-    "a7453a49316561a55c557b857a152c964267581534444087fe4326829d7ca564",
-    "dd006fc2156aea244779fb4a1514b48587b2d6a8b60e7df4eee39d1abd8eeaeb",
     "f61535003b9e4d847d824001c8279679466644114beb95f4c53c702960426e89",
     "543ae84d5d2bd61474b58092ec91a70f929cb73246b37060b8a5643fc39a686b",
     "40381148fcdfe1a25fa115b4181dd1ba99ba0033b7882c96d5023857fc55d715",
@@ -8002,44 +7990,21 @@
     "878cfa178e2b9210578af2e32d9ad7edc0a49eca12ff68c592f44ea0610077f8",
     "e814d8e42dcd4c2c77938068ed30c706b76b48fad4d32fcfc2c0dbf9ce5d230e",
     "0fe4d71b5b2624c609aa36da55c099733c7c48b2aaf83998c295578e5b548265",
-    "fb8f03de8b4e7b9056746c2c45abf8c5e1bae6bbd635bd894f90ed57a86ca1a2"
+    "fb8f03de8b4e7b9056746c2c45abf8c5e1bae6bbd635bd894f90ed57a86ca1a2",
+    "c931374675dac30e006c3617484742693c672fd868717bb7f3886f90d6ced310",
+    "0169a15153b59d101ad500a70d71b3dbfdcacbbce6ed42b3cc11e698b91a13cb",
+    "3d5f33e51b3ca71fa6e7d8507f80984d876ff27b824508c358b303f67322988b",
+    "70ffab7df6066e5290cf6490fcba8cf08bc39f7edf07ab53138e9c59016e54e7",
+    "ace2e263d20e8217ff312e8f43602c74407dccc12186ff7ae818fb154397bcc2",
+    "e35a2a657c01aeeff4a5c4878cb056db34f993cdc178543d3a4f5d5ea530a1d3",
+    "bf1cbefa511bf223def15908fb3f748b57b911fb03585b41d83da0700cc2950d",
+    "5d2a4a90c5aae4f1fee72742ea70e8b99b23ada7dcf39545328ef67e0f431e32",
+    "40385f62acca71a665b5c076aa3e1704fc3e84276752ee3afd1d69eb759b7ee2",
+    "4f124c83f8f62076970996263f2b83ff17cf68d23109ce1d503c63375e5d716f",
+    "c080b136646a926926df9e0c61ca0ab96539d45f8678016a1fc17d9531eea7f7",
+    "fbf91aff0ae90247a458339beb88e85a17609868a1730bd33dd1896935c96899"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA SAYS OIL CONSUMPTION IS EXPECTED TO DECLINE 8% YOY TO 716 MILLION METRIC TONS IN 2026, ACCORDING TO SINOPEC RESEARCH UNIT",
-      "title_ko": "SINOPEC 연구 부서에 따르면 중국은 2026년 석유 소비량이 전년 동기 대비 8% 감소한 7억 1600만 톤에 이를 것으로 예상한다고 밝혀",
-      "url": "https://t.me/marketfeed/1094112",
-      "ts": 1796870884
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA SAYS OIL CONSUMPTION HAS ENTERED A POST-PEAK DECLINE PHASE, WITH AN AVERAGE ANNUAL DROP OF 3%-4% EXPECTED OVER 2025-2027",
-      "title_ko": "중국은 석유 소비가 정점 이후 감소 단계에 진입했으며 2025-2027년 동안 연평균 3-4% 감소가 예상된다고 밝혀",
-      "url": "https://t.me/marketfeed/1094114",
-      "ts": 1796870887
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA SAYS PETROCHEMICAL FEEDSTOCK CONSUMPTION IS PROJECTED TO INCREASE AROUND 9% YOY IN 2027",
-      "title_ko": "중국은 2027년 석유화학 공급원료 소비가 전년 대비 약 9% 증가할 것으로 예상한다고 밝혀",
-      "url": "https://t.me/marketfeed/1094117",
-      "ts": 1796870890
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Chief Future Officer: Nasdaq, Sarah Youngwood",
-      "title_ko": "최고 미래 책임자: 나스닥, 사라 영우드",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/chief-future-officer-nasdaq-sarah-youngwood-video",
-      "ts": 1796870951
-    },
-    {
-      "source": "Moneycontrol",
-      "title_en": "Invariant AI in talks to raise $2 million from Boundless Ventures, others to build physical AI compliance...",
-      "title_ko": "Invariant AI는 Boundless Ventures로부터 200만 달러를 모금하기 위해 논의 중이며 다른 업체에서는 물리적 AI 규정 준수를 구축하기 위해..",
-      "url": "https://www.moneycontrol.com/news/business/funding/invariant-ai-in-talks-to-raise-2-million-from-boundless-ventures-others-to-build-physical-ai-compliance-platform-14100276.html",
-      "ts": 1796870954
-    },
     {
       "source": "시장경제신문",
       "title_en": "현대로템 등 4사, 국방 소버린 AI 협력... KAI, 협력사 등 36개사와 부품 국산화 성과 공유 외[시경Today-방산]",
@@ -15004,6 +14969,41 @@
       "title_ko": "다가오는 미국 국채 경매",
       "url": "https://www.financialjuice.com/News/9888918/Upcoming-US-Treasury-Auctions.aspx?xy=rss",
       "ts": 1796918619
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IMF SAYS IT WILL MONITOR CAPITAL FLOWS AS US RATES RISE, BUT MANY DEVELOPING ECONOMIES CAN TAP CAPITAL MARKETS AS NEEDED THANKS TO STRONGER POLICY FRAMEWORKS",
+      "title_ko": "IMF는 미국 금리가 상승함에 따라 자본 흐름을 모니터링할 것이라고 밝혔지만, 많은 개발도상국은 더 강력한 정책 프레임워크 덕분에 필요에 따라 자본 시장을 활용할 수 있어",
+      "url": "https://t.me/marketfeed/1094574",
+      "ts": 1796918652
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IMF SAYS A US ECONOMY WHERE THE FED MEETS ITS DUAL MANDATE, WITH INFLATION AT TARGET, BENEFITS BOTH THE US AND GLOBAL ECONOMIES",
+      "title_ko": "IMF는 연준이 두 가지 의무를 다하고 인플레이션을 목표로 삼는 미국 경제가 미국과 세계 경제 모두에 이익이 된다고 말합니다",
+      "url": "https://t.me/marketfeed/1094575",
+      "ts": 1796918661
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国副总统万斯表示，人们常说“我们之所以失败是因为特朗普”。\n\n他试图提醒共和党同仁，唐纳德·特朗普是他有生以来唯一一位真正赢得普选票多数支持的共和党候选人。",
+      "title_ko": "밴스 미국 부통령은 사람들이 종종 “우리는 트럼프 때문에 실패했다”고 말한다고 말했다. 그는 동료 공화당원들에게 도널드 트럼프가 평생 동안 실제로 대중 투표에서 과반수를 얻은 유일한 공화당 후보임을 상기시키려고 노력",
+      "url": "https://wallstreetcn.com/livenews/3213551",
+      "ts": 1796918665
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Samsung Portable SSD P7 1TB review: A bursty, good first impression",
+      "title_ko": "삼성 포터블 SSD P7 1TB 리뷰: 폭발적이고 좋은 첫인상",
+      "url": "https://www.tomshardware.com/pc-components/external-ssds/samsung-portable-ssd-p7-1tb-review",
+      "ts": 1796918778
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "欧洲央行敦促银行转向后量子密码学标准，称无需强推跨境并购",
+      "title_ko": "유럽중앙은행(ECB)은 국경을 넘는 인수합병을 강요할 필요가 없다며 은행들이 포스트퀀텀 암호화 표준으로 전환할 것을 촉구했다",
+      "url": "https://wallstreetcn.com/livenews/3213552",
+      "ts": 1796918780
     }
   ]
 }
