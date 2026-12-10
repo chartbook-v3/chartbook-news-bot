@@ -1,18 +1,6 @@
 {
-  "updated_at": 1796869336,
+  "updated_at": 1796869504,
   "id_hashes": [
-    "467c67ca896c1172631365f4055f12d145da9a0eb2d71cd4b7a99923404eeae1",
-    "f034dd5c0ded0439819a4e84ca46ab652c6bebbe235bc03d3570a0978a36730d",
-    "7b623424ab0a8a14a1adf078075e9df9da5f2cf8c39a2ea4754b89a6270bf5b2",
-    "a170ce2b7b2d2ddeac9f4ab27aa127885cd98734e66f9747863e4d642b2371b0",
-    "b6d55c4422586e6d2a0a5ab47476c8476c65d252a66d4441c9e48799518a92ec",
-    "65ab0529e32344e9dfc3ae3e9cf19e6e0557b8fc3e23cbc67d96efd7affe1e94",
-    "d75b2aad9a3ed371054295586ac57ea3fc4966caee8fa6e71fc43d647d91c7b3",
-    "12bfcab71a90d55654529db181a36f2459c89cb9dc81b2980753ccff07ff6b6f",
-    "4066a48ee86a9357ecea12677b765c7317f7b6ecd3f2cbdf2f668bab482a8154",
-    "4775248e8ecd4379f9fda97e3eec5e55ec4bf5f2e986d4ae59b66d002e9a06d0",
-    "b666a666ae639c665ff3a21cf14bc5930de28cb206ddfb1d7d9adef1a65573e7",
-    "e5eda675671e04327c49e3a0507160d7375a15639e47af0f81ba0c0dc7d8fcb8",
     "bc1d552b475aa5309c48dd8dc0a2081c55c7f6be4b1e97d603250025d7910724",
     "180ddfa119b410d04c6e157f8b85303e7d5c714875b6f7ef83bcae30bec1c44a",
     "dcfa2175031154c0762ae7a32a10098a9dacec79e4db402ab9f1b34e7c598d38",
@@ -4000,22 +3988,21 @@
     "8e13cdd8d4f8f25c72e818bd453594d4b55207bd55d10e37f33161339976c9fc",
     "f7d09b4abc98ebc6105a2b53aba4862aa9142bf77e5e23df9ec5f9da9f720231",
     "037b71bcfc4f8da255ebc4bd2c3fb36fc6cb533eb0245c265565015afb8f1afe",
-    "f7ac6411ca08df6f3a20f2766b15db4a7c1f82f6a3e2fba49cf2615db4d8f3d7"
+    "f7ac6411ca08df6f3a20f2766b15db4a7c1f82f6a3e2fba49cf2615db4d8f3d7",
+    "66c152292c28267a866b9c63f0e9dffd4bef09f35b23188cf43812a38dd49831",
+    "7c4e9f0e94999eceef69be019cf11815265b11bc02433a9f2831ab349c71009f",
+    "2845702b08909a97d04dd3e7a9ac950c018d61f8f172d224c1a121047fbab3da",
+    "47a8030b1bb2a0b5765066398ddba3806197d5b2b2638c392d6ed149875078ae",
+    "8bf5f24086b4985093a8311bbeaf36a3d03deaf70de60262dc97d22460447e9b",
+    "848cf383f5206bf1dd3b506f438aabe6b8b86f7871c5588eeb52d8844294d7d7",
+    "cbe04c21836bfe4383e90371afc7066ad4c14bf44599a4c525c690b6ca67ed32",
+    "846b89bd8936d2365bca674cff6e848dc1903f9fd0dce849d608c990bd2894c7",
+    "70b5a1c237e55bbdda9b58231bc657b133c688e08040021a03a4c40ec9b906c3",
+    "88c5350a89929b392e8f3897e6c43210778ed886d25f393e1913fcef7f5a2b66",
+    "39e433750d1f354ffa65fe444c93d2a499d367e1f7055eaf6851d7d87288fc7d",
+    "fc77969a96a44bc51fe9a8523759d43e817cf08e50f0cbeed04727171a6fb704"
   ],
   "title_hashes": [
-    "da204a5409cd7124f57ca2812684e74f930a6c80877f4717929ca21a7e806c6f",
-    "70de9cc52e53a5069653229cc019fcea0856765a0d20ee326b2471deee34ddbe",
-    "9f73a092c817d2918c2f1fcd0bad9db7cefea3039d3d887e442ce78c61bb48cb",
-    "a9428ed784d2ea1351fba75b9cf7415ec857cb6e0046e1cad8017f30e57fe4ac",
-    "7af95002367a2c55fd807b0d7257d6a9f85c18c01f740a221214604eccb73693",
-    "612a8192a84973411d238a35d4a38c3e21a4835065069ea865103eaa0c868115",
-    "2899342b9451aaf51c350a5cea60e69bf574f85ceccef1a970d2b6e2c86e54d4",
-    "8d8b86286b1031c0089b1bfd6aab00a60e49b463c8a472551508868516d32ee0",
-    "85a455e67c97a0c5c05a215d2464ad68729c75679a2e00312e188a8c0c57a56e",
-    "91d99a8956036af66a71b081dbe5d79e3790fadf22e34d2b18bd12b0c0412173",
-    "1287dd961a522d19c948057f9e56623a68ac50ed461e2929c73f801950956970",
-    "9692dd945f7f1e8f186855f4c8f199a9ce3a573a1be2f6bb1ea8de670bb8495a",
-    "dba95ddc5179c508707b310d63daa0f890e432f782d76aa3f436f29537462314",
     "1e0f143a1164bdfd76386eaa0d27288d2d0171cc5c45e3122c312d11fc5cd970",
     "fdf2ba0bdb10a5ea5a0e2a33e852fd194258caddad70b89548850316bb803414",
     "0c220f9fbf2449dc4003503fbb760eb612533d282e6737a3e20c4017c4bb182c",
@@ -8002,23 +7989,22 @@
     "dad8fc5b4a0d033f2a6b9ef066452463f49b2382782db4b3492c40ee4d05c30a",
     "9f1f63c5e489f39f91d92b86928719168d9f7d71e6966201411f83feaf65639c",
     "e23981bef73a5f7be2aaadfbfe742e67f0ed7ba1dd47e526fe4d97416d7da8e9",
-    "84c1ad7835c751dc9a473e5aa974078959d07f522ca2a658b1a77855d9ec9847"
+    "84c1ad7835c751dc9a473e5aa974078959d07f522ca2a658b1a77855d9ec9847",
+    "b157f447c85303fccf8f708d703a5e4273de6a7310d07eb3d4cf96408b048ffb",
+    "7f1c5381cae60d5b4b54beed06161749a4b0c5e3c3f06edd24b13d5b4f1577e2",
+    "607e37ef15cf33f757e3dae4f399e9143c01d5304cdf7058b157e5e6d7261457",
+    "6987712f67b00094325e49c46c458765aa03cd0ce7dc7683d24aa125f2056791",
+    "286d072e73b114602e6c19a568bd3173b09c33c460a38c8413e0e31dd328b3e1",
+    "8a02ac6a7c509738e19c3ea12b04aea517dafa625202362044373437d3c49e28",
+    "fe1130381d6ddd8e40e11dc043a49c0a4fec6cba4f54c7ee04ac03f7c95d3b3e",
+    "c67c09cb3324bed72a3ffd88663d08f5a8c4c90df177b2e73477e40e7f4d6e43",
+    "df1ec13e8883d35c9be84b36516d44350de4dd35cd85c96b28548611b2ecdfac",
+    "f4562371d536b6d880d0da3dee7db724dd3fa32d4899b2fc31a89bfbbb77e43d",
+    "828fa166717816a6346e1ab7180bad4bf303028b2716410c4ca106f601bd8e1c",
+    "344d92e9298d131365c3deaa2df237da24d546b623f2de1c249479d908c0d4f0",
+    "6d8aa74b8730c85929b8fcf034784dda495ec8d4b53aa8daaef8cab89f0dc785"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "MONETARY POLICY IN CANADA IS NOW WELL-POSITIONED TO MANAGE THE RISKS AHEAD, SAYS BANK OF CANADA GOVERNOR TIFF MACKLEM; BOC WILL CONTINUE TO PAY CLOSE ATTENTION TO THE PASS-THROUGH OF HIGHER COSTS AND WHAT THAT MEANS FOR PERSISTENCE OF INFLATION - MACKLEM",
-      "title_ko": "캐나다 중앙은행 총재 \"현 통화정책, 향후 리스크 관리 충분…물가 지속성 면밀 주시\"",
-      "url": "https://t.me/marketfeed/1093544",
-      "ts": 1796827987
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "TIMING AND EXTENT OF THAT PASS-THROUGH IS UNCERTAIN; BUSINESSES COULD FIND OTHER WAYS TO OFFSET HIGHER INPUT COSTS; ON THE OTHER HAND, WITH STRONGER ECONOMIC ACTIVITY, BUSINESSES MAY FEEL THEY HAVE MORE SCOPE TO RAISE PRICES - MACKLEM",
-      "title_ko": "통과 시기와 범위는 불확실합니다. 기업은 더 높은 투입 비용을 상쇄할 수 있는 다른 방법을 찾을 수 있습니다. 반면, 경제 활동이 활발해지면서 기업들은 가격을 인상할 수 있는 여지가 더 많아졌다고 느낄 수 있습니다. - MACKLEM",
-      "url": "https://t.me/marketfeed/1093546",
-      "ts": 1796827991
-    },
     {
       "source": "CNBC",
       "title_en": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프, 이란 곡괭이산 핵시설 추가타격 시사…\"아직 한 곳 남아\"",
       "url": "https://www.news1.kr/world/usa-canada/6382413",
       "ts": 1796869335
+    },
+    {
+      "source": "The Information",
+      "title_en": "Nscale Begins to Pause Work on Large Data Center Project for Anthropic",
+      "title_ko": "Nscale, Anthropic을 위한 대규모 데이터 센터 프로젝트 작업 일시 중지 시작",
+      "url": "https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic",
+      "ts": 1796869501
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "\"7분내 배터리 교체\"…中, 대형 전기트럭 시대 연다",
+      "title_ko": "\"7분내 배터리 교체\"…中, 대형 전기트럭 시대 연다",
+      "url": "https://www.yna.co.kr/view/AKR20261210096300009",
+      "ts": 1796869503
     }
   ]
 }
