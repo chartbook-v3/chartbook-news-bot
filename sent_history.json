@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796876655,
+  "updated_at": 1796876830,
   "id_hashes": [
-    "7d6ce5997a8ffa02fa28997c57dea8cc2f4875d8c2d8cfe525fe63c9e26c96d0",
-    "3c58838381ce77dbd62ec0c5350143c2cff1c9329b2062ddbefe94fac6170d48",
-    "d0e5cfa1443fa298740bb4569bb8c2b95939d752384ab0964d7ad253fb0ecc14",
     "83b8822dd54e97d9fe00eb77110815fbc144e0df91604fa3e6329474cf24c164",
     "31f23eaa7fc40034dcec64a63b9b2336f2fce122774f61984e9d8bb2110c07dd",
     "521855425f8ca5213cc72cbb7cb2daa452807f56a342203fc6a182ebd0c7d6b8",
@@ -4000,12 +3997,12 @@
     "f8dfbb562f28c22cc46d7f689e5738233d88b0780039a5888182b9ac5d4f61e7",
     "c1e14ea8508aca34ff1ce1798c352a5a830af7fc4b026eb5bc90a8263571cabb",
     "b9ec5b3c03efaa6cf8171734e8400ca05a195aec99467cd28824d0f5cb326ed2",
-    "8ca2a128150bac80959b8f40352f29665e728cc53b925beb549995bf69a96440"
+    "8ca2a128150bac80959b8f40352f29665e728cc53b925beb549995bf69a96440",
+    "bb5d3315255c1c1ee0ae4adca932965a93672b1b68985685a1bc67a82bf7ad06",
+    "58a3e79b215a8e74733a33d6733e3edbd95dd6692b10689aaa0184cdc4df793c",
+    "e6a52cb4fb0d1859eb24589ba1afba7d7dc2bb2a38af44ae4ec786595fde9708"
   ],
   "title_hashes": [
-    "2488d5dc3ea3490387039bfac641b94935093bb97658dba62a50e8de253c0588",
-    "1b22baf126029f99fe95452be838401b6f4aea273d0df6fff7b620a3e6ad4765",
-    "53fa2265e870592fba369f65021622ea089a9f843ec29b08ad7dd21aa1e82f0b",
     "50bb389227fff591e11f7d3424e93aa19c242616f52b8e4c5d1fa4be11e7e80c",
     "8d67eeb5dd443abd318b1a784ae0d2f4907df0a01e1a3b3bfad15ef30b6efcaa",
     "aa070b7be880120fc34c2a1bf77ba809709e83cc263f84399dd8a3084c7fa76f",
@@ -8002,16 +7999,12 @@
     "cb9ccf111440ba1c6000d85aad0b3c7683b20f6b10958800386fd12a81eb89fc",
     "876002f059e20ce60db89da2e15e40f07cb59c22b4c106b336c24635a67f4d16",
     "1096a1cef4bab1842c53d11fd4971bddb3bc7d34827c300582a330523ae1e532",
-    "60cb737a9289b25da560b8616e08a8260c0e2c6d168667fceafaba118e24ff3b"
+    "60cb737a9289b25da560b8616e08a8260c0e2c6d168667fceafaba118e24ff3b",
+    "11500591b1d0c0874bbb22ad3fd9db21c08e5109a9b63e0ae393a429d82ad237",
+    "cc171570d7576f804bd9e427a08cd871241dfa4314fb95ba383fd0d822dcd15a",
+    "15719281ae0ad0b022b186b5655dbbc58d1b33b685ad3bf99c99d0179c9ec955"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "필레이 \"남아공 국민들, 노벨상을 트럼프에 대한 승리로 여겨\"",
-      "title_ko": "필레이 \"남아공 국민들, 노벨상을 트럼프에 대한 승리로 여겨\"",
-      "url": "https://www.news1.kr/world/usa-canada/6381825",
-      "ts": 1796834662
-    },
     {
       "source": "9to5Mac",
       "title_en": "iPhone Duo now available for pickup at nearly every US Apple Store",
@@ -15004,6 +14997,13 @@
       "title_ko": "장애 탐지부터 복구까지 AI로…HPE, '자율주행 네트워크' 구현",
       "url": "https://zdnet.co.kr/view/?no=20261210131348",
       "ts": 1796876495
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HONG KONG FACES RENEWED NEED FOR INDEPENDENT CIVIL SERVICE OVERSIGHT - SCMP",
+      "title_ko": "홍콩은 독립적인 민사 서비스 감독에 대한 새로운 필요성에 직면해 있습니다 - SCMP",
+      "url": "https://t.me/marketfeed/1094138",
+      "ts": 1796876829
     }
   ]
 }
