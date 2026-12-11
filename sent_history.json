@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797031049,
+  "updated_at": 1797031214,
   "id_hashes": [
-    "3253d5d8f107221dd7ce330c512a1e943728b77fe2ff9e36cba0afbc939fe5cf",
-    "fd36173271abc765d238ec99455b139c5e53a833d0574d80b5340a93397d5a5f",
-    "6b6e5b0cffb5e2ce5a861633a6ab0fa26bd760afadd117ebf3113aa46c7a0fa8",
-    "e0d5e8de1268e26190ba9dd9e3cf8a32f3d311548facc0c2b4f31ce86f1bff44",
-    "4d3df3cc974c17be1617ec2167e304d04ace65624a2a9f364628f33970ac361a",
-    "b878e6c8839d992783d5a304dc1e6dc9f9fb407fe49a00bdcf2c5dac6af744ae",
-    "328a1b16b5189a5c9b682d54686fa9d94b3abe594da640a2b1ea2934d45b21da",
     "cdfe35d90113e9aa8a4ebc70a23db2296efe71b55632af7af4ce0acf748367f7",
     "822b808e6e0a53fe24425cd6bf3bc95c31138e0e873078ed641c7dedbf1c5cfc",
     "2574ea20361e6a1080d85e23eca91c6adaf17fcb1799ebfd535fcaa1135d798f",
@@ -4000,16 +3993,16 @@
     "a70d59572624decb0c781fc5114513ce6921a53b254fd11baf8009bbc2a05da2",
     "a66eb42c4ce018ff3bde41169abbc28f511cb0b060fc4e84173bf4d8be0d1afc",
     "16fe5470d48e94535c62ea4484ca7f3fcc6133b581246dc781288e6c2c015747",
-    "7522d400cebf651493e97e9ced3e961c5439dcfa836e29089c993803e0e77158"
+    "7522d400cebf651493e97e9ced3e961c5439dcfa836e29089c993803e0e77158",
+    "3ceea33a8b8b54b45685002a76e58a4acdce88d07378ab9122a4a558f094887e",
+    "4901871d4cf01a038ce63bf71c2b9bd2950bde931be8db5ac06887d422ace5e3",
+    "b5e221d641f1f4525d01d4081881658fb1aba8f4893011cf44f5fe433add1342",
+    "a80bd45179a50ba9d12260924becc6b98d8acc7b31a278fb3c0d37811ac7c14d",
+    "1072895b1ebd007a6a3d2500d906355641bee15a27c44d7c322c31869d060ddf",
+    "899aaf6d0a11dd819eebe336be5097585e1e35f142b1e67595db2203db38d0d7",
+    "3e25f7d77a7e6140eb0d7fe27937b2d3fe7541186843a442080cb3442bc66744"
   ],
   "title_hashes": [
-    "ca88eec7441aa376198840068a0ec097bcaed8383c3d2d6607727789d0950c39",
-    "c3c6eb81f73a519367a7224a834bd392c8e3e6b1893672567b6e740815aa65ff",
-    "2ff13ee02a27b04424f1a027bff47beda5fc3d3c1168ad51b795aa1f46fefe84",
-    "1c6a07b2a137da81d9148885f0092cbd3f5c8a92ad0979498170219867faae8f",
-    "5c3da87457496120a7367fa20b57e53645105661dd11daf80d1cd6764cd4331e",
-    "51e0f9295ba081547294197b7615c96544396f08ac5ab2e4254fd17a2b0ee44e",
-    "b2c722c04df6cb317289ca1a6b5131ef64bc77e6365c915f957cbdadf602a750",
     "d37586c574677553608e94fd35351c52923994f15760ffebd801ad3d381cf769",
     "50385c9182dab10f3838a90baf3f2761622ee0504036ae9c05acabe54ba8f58f",
     "3b9fe6998d0de0452155b9d9114334244561de4a51dc707fe20fddf3d939e684",
@@ -8002,30 +7995,16 @@
     "4dd812072032ac37e4c72a79d9423fd1ee46b4c47ce77df42ecab5e8be3189c0",
     "0be45fadf34d18749dfc67dcba3f03c6ca50b2be890fc88da68fdb361d5ee30e",
     "c332d2434b7050edb81e1dc11a030599a8ca89b0442ec9230e84d28ee26dd258",
-    "afe7b3c6d8add7b58b01848cc4c67f8335f368a66edf07306a247703cc7797f7"
+    "afe7b3c6d8add7b58b01848cc4c67f8335f368a66edf07306a247703cc7797f7",
+    "d3a019b8ee05c8d95fc72cb3b1072a952f696e2c829debb934ec4f17612a6526",
+    "113c6a846db7aabae027e2a21a8708d356760af12f84896740ea62cea6de8faf",
+    "727329f82cad0b69d88476cfa476e13d649bccfceda2ba66c301b5d272215e8f",
+    "b5cc71b3441ea2ef2aa897c866fd8d657b99f6c48fb6a43fbdfb85089be68995",
+    "12c865d5d743492d76ea9faa3252408595c8c601d0a4735461f5790da7f6931e",
+    "fa46f029b688c9b82d935b828d9667a6f013d221f2a2b97bccbba4280384c3f6",
+    "79f08ca381480cc82e7b9bdc031ff55e0778fc1fcb3fc2f62f757a649ab81d64"
   ],
   "recent_sent_articles": [
-    {
-      "source": "데일리시큐",
-      "title_en": "케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표",
-      "title_ko": "케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표",
-      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210178",
-      "ts": 1796968287
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "뉴욕시, 아마존 '외주 배송 개입'에 메스…\"배송보호법 도입 합의\"",
-      "title_ko": "뉴욕시, 아마존 '외주 배송 개입'에 메스…\"배송보호법 도입 합의\"",
-      "url": "https://www.news1.kr/world/usa-canada/6384056",
-      "ts": 1796968289
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"",
-      "title_ko": "한국투자금융지주, 카디프생명 인수 계약…\"생명보험업 진출\"",
-      "url": "https://www.yna.co.kr/view/AKR20261211109600008",
-      "ts": 1796968315
-    },
     {
       "source": "Benzinga",
       "title_en": "Elon Musk’s SpaceX Launches New Platform to Stop Airline Flights From Being Disrupted by Hours-Long Rocke",
@@ -15004,6 +14983,27 @@
       "title_ko": "Google의 SynthID 감지기는 현재 C2PA 메타데이터를 확인 중입니다",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "ts": 1797031048
+    },
+    {
+      "source": "The Information",
+      "title_en": "Trump Administration Announces Export Restrictions on Quantum Technologies",
+      "title_ko": "트럼프 행정부, 양자 기술에 대한 수출 제한 발표",
+      "url": "https://www.theinformation.com/briefings/trump-administration-announces-export-restrictions-quantum-technologies",
+      "ts": 1797031205
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Hilton Grand Vacations and 4 More Stocks See Action From Activist Investors",
+      "title_ko": "Hilton Grand Vacations 및 기타 4개 주식 활동가 투자자의 조치 확인",
+      "url": "https://www.barrons.com/articles/hilton-grand-vacations-and-4-more-stocks-see-action-from-activist-investors-65ef09d4",
+      "ts": 1797031208
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "현대로템이 K2를 닮은 무인포탑 전차 모형을 꺼내 든 이유",
+      "title_ko": "현대로템이 K2를 닮은 무인포탑 전차 모형을 꺼내 든 이유",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612120801556905fbbec65dfb_1",
+      "ts": 1797031213
     }
   ]
 }
