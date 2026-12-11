@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797029536,
+  "updated_at": 1797029688,
   "id_hashes": [
-    "5bf8019654fa37b81cc96380482ed5545503a99b1640dc04fd2ccf103f3b41bd",
-    "0bec18dd2bd46e42c28b0f5a1351f92351f058d388bf26c185c3848f83f6c51e",
-    "a93df9a3612fac7f13667724b6915571e26255c5cf2acd7118756eea4242e75f",
-    "69f37e6f013c81957e9241aef14544f6f0cdd18359894c104ab518abacb3f1e2",
-    "ad71a4460d91540f708b9e8819df87337519d0eb5e24bdc68d30d66841b0ce87",
     "8126b0c3a1032754166894238587ccf3a56e617c98a25f5c7e63fe14739c8327",
     "56c87c64fab3869bd2606d42eb0fcce482f063a96ddc37f891bdf031391901b8",
     "b0c5c30a8da0c604ac7b3690323c2c3ca33936800d4c7d4d5716381e0bcdbd45",
@@ -4000,14 +3995,14 @@
     "c26a5b686d9c1b28f655a0c0bea4894329d6b7fe31dbc015e8d194ca564f50e5",
     "74d6c7e7eed7be9913f51e23b7f0a6771c96fa37a4acf12ae14025a5f0f88220",
     "0b9cdbf1dcdb69993198bc76b37b62493d617ad00710cfd32d354965d83b0a4f",
-    "bae767c248c83ea1ccdd38dd4f191e8ee683c5422f79e30d142f773448fa6743"
+    "bae767c248c83ea1ccdd38dd4f191e8ee683c5422f79e30d142f773448fa6743",
+    "b661e073d2b5d8a49ee58cee96b20f904d837f104b9910fc8f388470aae5c1b5",
+    "35f2b0dd47a232a1cd6e8171c61a446eb92e60655d460179af3e28d151e012cc",
+    "23a9b2dbca6ea351745efec4ae54d4438e9b79d7b9cfdc32d6d7672c79b26988",
+    "b79ac6c03fa00be57fe420202ae0858063da3d494457ced74a93cd426a2d19f3",
+    "cc909cc571ad26e4ec4dc2ae26b3b11ca085ae3d1b16a01eb5dbe1c58f168f08"
   ],
   "title_hashes": [
-    "af8c0a4490682185b700920edee9786cad752d002e267ff4e5fa21185caf3b40",
-    "b83a017f020268a985e330281f754b820c07aadee3bdb651b9c612c7b49f51ad",
-    "b6f4d2def170bbd884006d38c6fb784669a17c65cf4c41d30a0473ea7698835e",
-    "497f910fc04c24e0fe20faf76fdf5ef2f2297fcbd7e974f422e6997e980e1dbf",
-    "6fa3e4d602232fb447fcf41eab19eaa8bd4ecdb787ffc83a4a6e8ee739a79dbc",
     "c64961a144eac310ac9caef7517ba2139d779c844567b5efa85a0e6160b5aaf9",
     "bb4dd091a4038b19c1a93bc0c0966a9db3b9be93c914133914ed8a6c9fc65d21",
     "0285b1a640f1cf06a6c582566f5e4a6abb164b9d025d1afcc6241b0fe3929601",
@@ -8002,16 +7997,14 @@
     "48d134395255e1bafcb95e4c6424ba2bfaa134f9f6305760a6ebe0eb52f06cb7",
     "caa261325726ac58119e79c931e0d77bfc8eb9cf629839e4eced111ae4246732",
     "2204a71bfadb970cce991da207cc84a4bdf3b96e7d7a195c89d530cf3e7ec2eb",
-    "f981777a5b407ab900ed4f49784f779a200cba99ee949edc079899c8c1588207"
+    "f981777a5b407ab900ed4f49784f779a200cba99ee949edc079899c8c1588207",
+    "b6797d1296dff0639d8b8a98f9497da3e254d34158c7012f7538d7427f82cf84",
+    "caa57776d6a1a5a6d92a68b5d61d73c0f4a10d6ff2200eb7503d81673ac847e1",
+    "04df1b73cba9b4085447ca31d6056aeadd6090ebba5558206728ce38ae9be000",
+    "3efa8c2ac1a8e2cac01b2d34212aad81fe5c8b9edfd01f2c48a455bf87b0c251",
+    "0c2842306e59d36158425ca0c17218390cd9356f209db28a980e3af0d69998d5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LIVESQUAWK MID-MORNING RUNDOWN (11/12/2026)",
-      "title_ko": "LIVESQUAWK 오전 중반 런다운(2026년 11월 12일)",
-      "url": "https://t.me/marketfeed/1094894",
-      "ts": 1796967977
-    },
     {
       "source": "서울경제",
       "title_en": "영상공공기관 AI 가속기 191장 중 190장 엔비디아…국산 반도체 외면",
@@ -15004,6 +14997,13 @@
       "title_ko": "[오늘장특징주]델, 셰브론, 오라클",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01587526645677864&mediaCodeNo=257",
       "ts": 1797029535
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Venezuela clears IDB arrears with US Treasury bridge loan",
+      "title_ko": "베네수엘라, 미국 재무부 브릿지 대출로 IDB 연체금 청산",
+      "url": "https://www.reuters.com/business/finance/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan-2026-12-11/",
+      "ts": 1797029563
     }
   ]
 }
