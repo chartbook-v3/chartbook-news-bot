@@ -1,27 +1,6 @@
 {
-  "updated_at": 1796981632,
+  "updated_at": 1796981780,
   "id_hashes": [
-    "f4ef0b1ccbbf6751626e12e25496eb18ae53378686b50792348dc05775a36be4",
-    "4bf3ef85564412af975b2078e82e7e75deddda183a289843a96770f54bf2b832",
-    "094e27ba077055f5f3c0053b6b96aee3e2ebbd806ba8416ad4e0b117aa48d59f",
-    "d4846c3f4057fb8c999c016669fef7a77947262b95d9f1f11e81ded57a96c575",
-    "d2b4d302adf3193761c4152ac8d3340936371f4c1962f5c606bd85be10ef2de7",
-    "c79079d16102c73de4beb451ad9211de39c6d0c1ecf746b3b87b22ca37da1b8d",
-    "b5c98dad48554c53d7967e56d7774b1b3a1b1bb9f9bdd712b35e5b8de7791d51",
-    "9c55557150212815906208a440948149e26b8588df591eb7556db79d3f809d73",
-    "f777f24cbaa43774272b712bd28f9ed94d7699a1d0afad1e2578ddfd54c1fe02",
-    "d5d2aab491f2609fe714e35ed34b9e87d68f569a108611540740b6d7ad70dbc7",
-    "e1a1215e4ac9683d1cad7462df7a7081b4afb594fc73fba56d30a30576bf6c99",
-    "f8b24978e0db8464a5348c1bc804ef6d1f7fff96cbad79cf2d402190f90b2030",
-    "a04d165e89e266e93bb10fa79f4943c7288b467474ac478beaa29c5c7d73b8e4",
-    "e7ec3c206a91e5acfb5301d779782b3ed57df126e52c2cf3c6dd4fe8e1b09190",
-    "9c08a0e52485a4b8e4bc99a0f2657fec7a27059fdeabaf6d95c44e896dfd08c0",
-    "8eb9080a73c9da3ee4b93273228333c4860c5436dc4f56b9a1c7c6c6a10a3924",
-    "85b2b8d299bb5d0f8d13f14e05c8715d0eadf7b4290c006670dd792d3aac50f5",
-    "628d5f9d78241387ecd1dd89ee6ba358dc727862842f4b2ab71429f193a4712c",
-    "1f270fc885fc7e715c639441b0b696261556e0e8e27bc154c690f26ad8d220db",
-    "f8c0092cf2744a0205bc41f54749c9d78cb0ebdd8136cd4122894af3429b7e3e",
-    "92b28b6536739c035df9c6676a961ea47560752df0553d6951cdd4873e2cff07",
     "2e4ec7f3eca080ba124867bd530c4e1f1b654c2b757feeca651d4987ed3e1613",
     "e269ef05faa6e25297c5ff3ecf0d6e756161be7319faa24ede498d1fa20b89da",
     "964b6cc260767f32b8d4f9cff93a19da0e29551a3e926dbe659ee079673b7ec9",
@@ -4000,28 +3979,30 @@
     "59c52869ca98e842557b4bc04e4d27fdf3aeb1508fbdd973d81274a4cae9905b",
     "0e37e20aa03b7befba0465380dbe30e6aefdfcb2491bbcf8eabf93e3ff3b8ec7",
     "e2d1272090ba2007b6e9cada5a81e41c8372fd8f1a02dbdd006d12f81d449d9e",
-    "05d89657f61ebadd9031dbc5d5159109361792fdd99ceae07e1b9f49bf08f063"
+    "05d89657f61ebadd9031dbc5d5159109361792fdd99ceae07e1b9f49bf08f063",
+    "03af980af926906e7cb212f6f522acdc3f358e75619a329768ae5557123a903b",
+    "34cd056660c68b5871bd7a082bd023e723531540e7795593b8f1e13b3bbe551d",
+    "090ab2a41214dd3a03e3770e71b6d68c63b300eb02eb9a81df13829c99967de0",
+    "300a79c2c46cf21684ceabd6ebca39f97f427eed1329aa48680b2dc12f6939e4",
+    "2ab64de617e05ba0fa3d6d77d872ce4e217d8fa955ab2d0b26cfbab72bde5056",
+    "79e042a66e088a9476b847f322ab2802a1872fed287b73764465bd06eee292ca",
+    "863c5ab0febfaf6c238af8aee6d77392eb794274f9f8df69b2233165b60346b5",
+    "0cca5e292dea3545d4126ff4a05967aa19ca4519c5c26fac390a2deb898cc80e",
+    "17221e29329855007a0797c71b44b7001ef86f71edb096aec077fd22506ea864",
+    "306520349b30d926eaac9c2bd24393d235ffe60753874e119c364487d301afff",
+    "834352a1743e756a670f40557b396ace4d1bd91715fc5e4d270fdc14bdb57383",
+    "4660987aaa0a9d109f94608511e98139f95a072f1302db9397a27ac13b9df42a",
+    "106ed18c8e08c4caf6fe15b099ecda2ca9d78422215070f20b00e43881dc7857",
+    "e187e550c54168801eff27deef3b824b7aebca8be9585bba8a0ea3f7836664d3",
+    "fe494223635f3bd9bcbdd44832666128884d6f138cb295166542f6a878c84861",
+    "0cc4027e8a5f9dbc89f4892a584143af085b8f14bc5da16bce71972682a546cf",
+    "bfd7a4e24a5196a1325a94c90db706730c7cfc92047fefd1f54aea1e78dc17ea",
+    "40258d1a5b14852405f65a3e1757f1fd3562dcef8b603d3f1e35c5a2d0d28ca4",
+    "6ff6dbfc65df580b27aa1963fe7ffa6d0607192fb09395d20725dcfbc241170d",
+    "f3a517316109f55b3dd589a6d13c6d9b02a5c1b044cc05c14f6e34927906d394",
+    "5930c83fd24d6e1c0acc046574108008ea3d7cc5e68dcf9ee092711b13489b9e"
   ],
   "title_hashes": [
-    "7f55f833f52e240423859b5c7ccb182e2a76d8f33569a95097400ccd77df52f1",
-    "6ae88e5cfd5f732ece04bb77668a49d2c6b4885df35e35e08ac7fb49e6e18a33",
-    "ee7e405584d4ed4f3f4c9ab511dad94bf2a16df1e1e8385cf44b42b0079a11c3",
-    "7170a4332d4ce783a4872a71ce502bdc6a14711ef6e82ecfb264005d7dcd40b3",
-    "04630f1dc16e1a49b5116ea9126c1528b9aa604071bccadde41d02ffe6d719bb",
-    "31a5910b32828e39717deb35b0f83b80f74f2e598ac358e854ce579f3fc3a793",
-    "80ec5f1a3262229c647eed4d4c9c95a279065ab3dfc92d8fc0f0469cc77025ef",
-    "a5b8395166cdfa1b0f6be8194e201d41c63bb0ed272ad593dcd50896600ba8bc",
-    "ff8339f88ec2c9ae7be33cd35f5157cb1f3e4f1ea66ddda8f543023b453b4041",
-    "0600b68c2c290ad1779c34dd0b861a52db4eae981c6a79c035ef486581d232bd",
-    "57479d7a3e998bf2007a1ada16660c52f63d9ed3aeb542233085a58bfa3bc7c6",
-    "ef1a68f6e044ed802dc9ae038aa6ee84c707968f567f1a29ff899eb4624055c8",
-    "b45653c3a1bcfa460dd80dde0598ab918b244923a5020c134ffcb9dd5fb6d42e",
-    "faff6acdc91b51d652ae88a2ef19a130ee6a9bb3cd9c027947d80c5da9241e5d",
-    "fa2dc028ba1e342af1280dad137ef7a34b819e33e65d51b4bcd2c2923583aec2",
-    "2811b85299fd70d451681a7b276ad2e6731e0deb57b02e05823ac27fd6bedc8d",
-    "ddbcfb5f3cab0521cb00477d3bb09d935d5521452e27f9c132f5431b040d256c",
-    "7d74d5ef3c1cc228ca0ed46079834c32b74b185d8e0ac3879ac77730b6c2675d",
-    "69c76524d2c0a58b5bc2cd011147d350f4d3c60cf0d9215bc34c4d55b6360567",
     "89b18dbd629c608e89098c16f46c26973fd2b3eb84ac3487c1be0ad4dcbcf293",
     "d74c72f6c7ed0cc3604765964a0bb61dfd3387346f9cf88a9e854b32bda94f82",
     "afbf014d763792e2bdd14b60903962083895b0b457dfad61d244a99ebecbaab0",
@@ -8002,79 +7983,28 @@
     "43c4da3276a586a2ae45f11a1a5756c13aba4d51335f2e7eb1a6f8186218ed57",
     "9e6333c26bb964c6577b562c36e261d37362d446c8c5236de3c71c66c8c79b66",
     "14e923235baffd3c4832508e3e87dc70df1951974f0b681991993fcbb85a029d",
-    "bc50a7067a2af8a9fcf112ecceebfa69df711f2136f2939783a64312720c0d59"
+    "bc50a7067a2af8a9fcf112ecceebfa69df711f2136f2939783a64312720c0d59",
+    "cdbc06773d0620f384f2431cdb8b6bb97cdaa04bf4ef0e6d83bbde1b2d7c6002",
+    "b5d16e07b4d580a99354cf78df22efcbcf6490fbf8c47ec7ffa7cbe9b188b0fe",
+    "81479332e2bdbfe1ed986f762996f96754f3a3201fb14ed924043ef9582d15da",
+    "c19f34186ab709008dc4da86e36a53588dac47d5d3772415c7e12282c2614ba8",
+    "ad20bf522064789b6c23d57923d59c39a95196d3ba729c27f8826f5dc5a1e986",
+    "d9845f17460bddcf79923181aa6ecfa6c474b2fb959787352d9b2a4099547b0e",
+    "0a29d665b336f291d2c7e51e0fc460c8e82bb16de46fd2412a9f81af05b105f2",
+    "f23b1ab38499fb720b182b7a11cacbea3fd20080e446a2ce1501c70becc65dc7",
+    "abd2cf3c414e303879840e5cf5c9ec1e60ea7dcea9695a92b5125b861b09dcde",
+    "c7191061fe0479ec014ff4a5d16c570b1d5d9bd5b65616cca1741dd39b3d49f6",
+    "023c9e87b0542fc200bfad7cbe2563f22fd763e7fc84db4d2f96e7d405e3bbae",
+    "4db222f4345c61b200daf62cd20d8142ed169d0b6b36237b530f668c0962d6fc",
+    "6938ae75bec23976b1046b195224bb6c79c9b9ab9b3b667ce6db983f9326ec42",
+    "0dd0e88ad4e2c5ee13adf995932ec07c51d1542f02fc9ad672ec99c71d5ebb47",
+    "e4ef56545ada4e1a6a67871ede22e04487565d560fde7fab20ee5ef1fb00e688",
+    "ffecea0fcca308137a3efdc84080377e35941590134534e1a287d1d0bb1a8738",
+    "485138a5dd43ced3b2c692e006798361f668b27bc643d896aaf4611ccf0635df",
+    "0eb647c34e15c852e8a45e940f1bef0e87fb6970f05faa9506457324601e04c2",
+    "6cba1eae8a6725efd98ea65cee18c21aa70e8577f8c5570a4bc592b039f41ceb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "ALIMENTATION COUCHE-TARD COMPLETES ACQUISITION OF CONTROLLING STAKE IN ŻABKA GROUP",
-      "title_ko": "ALIMENTATION COUCHE-TARD, ŻABKA 그룹의 지배 지분 인수 완료",
-      "url": "https://www.streetinsider.com/PRNewswire/ALIMENTATION+COUCHE-TARD+COMPLETES+ACQUISITION+OF+CONTROLLING+STAKE+IN+%C5%BBABKA+GROUP/27461263.html",
-      "ts": 1796918280
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "EURO SLIDES 1% TO 1.0785 AGAINST DOLLAR, LOWEST LEVEL SINCE APRIL 2025",
-      "title_ko": "유로화는 달러 대비 1.0785% 하락해 2025년 4월 이후 최저 수준을 기록",
-      "url": "https://t.me/marketfeed/1094565",
-      "ts": 1796918283
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国总统特朗普：将要求国会议员们为公共安全工作组提供资金。",
-      "title_ko": "트럼프 미국 대통령: 의회 의원들에게 공공 안전 태스크포스에 자금을 지원해 줄 것을 요청할 것입니다",
-      "url": "https://wallstreetcn.com/livenews/3213548",
-      "ts": 1796918286
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "IRAQ DEEPENS JANUARY CRUDE DISCOUNTS FOR ASIAN BUYERS",
-      "title_ko": "이라크, 아시아 구매자를 위한 1월 원유 할인 확대",
-      "url": "https://t.me/marketfeed/1094567",
-      "ts": 1796918313
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Meta adds 7 connectors for Muse for small business. $META",
-      "title_ko": "Meta는 중소기업을 위한 Muse용 커넥터 7개를 추가합니다. $메타",
-      "url": "https://www.financialjuice.com/News/9888913/Meta-adds-7-connectors-for-Muse-for-small-business-META.aspx?xy=rss",
-      "ts": 1796918381
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "노벨평화상 수상자 필라이 “트럼프 무책임… 이스라엘, 국제법 존중해야”",
-      "title_ko": "노벨평화상 수상자 필라이 “트럼프 무책임… 이스라엘, 국제법 존중해야”",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/11/SYZ3GEW7OFFBDOL6IB55HSCIKU/",
-      "ts": 1796918443
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "COCOA PRICES EXTEND THREE-DAY DECLINE AS RISING INVENTORIES WEIGH ON MARKET",
-      "title_ko": "코코아 가격, 시장 재고량 증가로 3일 하락세 연장",
-      "url": "https://t.me/marketfeed/1094570",
-      "ts": 1796918445
-    },
-    {
-      "source": "한국경제",
-      "title_en": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환",
-      "title_ko": "美 물가 3.7%에도 기술주 반등…나스닥 상승 전환",
-      "url": "https://www.hankyung.com/article/202612113125i",
-      "ts": 1796918536
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "IMF: US Fed is appropriately in tightening cycle, fully supports Fed's focus on price stability and willingness to act to bring down inflation",
-      "title_ko": "IMF: 미국 연준는 적절한 긴축 사이클에 있으며, 물가 안정에 대한 연방준비은행의 초점과 인플레이션을 낮추기 위한 조치를 전적으로 지지합니다",
-      "url": "https://www.financialjuice.com/News/9888917/IMF-US-Fed-is-appropriately-in-tightening-cycle-fully-supports-Feds-focus-on-price-stability-and-willingness-to-act-to-bring-down-inflation.aspx?xy=rss",
-      "ts": 1796918541
-    },
-    {
-      "source": "Barron's",
-      "title_en": "CoreWeave, Nebius, and Other Neocloud Stocks Drop on Nscale’s Data-Center Pause",
-      "title_ko": "Nscale의 데이터 센터 일시 중지로 CoreWeave, Nebius 및 기타 Neocloud 주식 하락",
-      "url": "https://www.barrons.com/articles/nscale-coreweave-nebius-iren-neocloud-stocks-a86907e0?mod=goog_fin_scbar",
-      "ts": 1796918602
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "해운사 머스크, 유가 하락에도 내년 1분기까지 연료비 부담 전망",
@@ -15004,6 +14934,76 @@
       "title_ko": "영국 중앙은행(BoE): 11월 Savanta 설문조사 결과 1년 기대인플레이션 3.5% 기록, 8월(3.2%) 대비 상승",
       "url": "https://www.financialjuice.com/News/9890118/BoE-Savanta-survey-in-November-showed-year-ahead-inflation-expectations-of-35-up-from-32-in-August.aspx?xy=rss",
       "ts": 1796981565
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Top Wall Street Forecasters Revamp Electrovaya Expectations Ahead Of Q4 Earnings",
+      "title_ko": "최고의 월스트리트 예측자들은 4분기 실적을 앞두고 Electrovaya 기대치를 개편",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64065802/top-wall-street-forecasters-revamp-electrovaya-expectations-ahead-of-q4-earnings",
+      "ts": 1796981659
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Effectiveness of Registration Statement and Extraordinary General Meeting Date to Approve Proposed Business Combination",
+      "title_ko": "Blueport Acquisition Ltd 및 SINGAUTO Inc., 제안된 사업 결합 승인을 위한 등록 명세서 및 임시 총회 날짜의 유효성 발표",
+      "url": "https://www.streetinsider.com/PRNewswire/Blueport+Acquisition+Ltd+and+SINGAUTO+Inc.+Announce+Effectiveness+of+Registration+Statement+and+Extraordinary+General+Meeting+Date+to+Approve+Proposed+Business+Combination/27464341.html",
+      "ts": 1796981663
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CPC OIL TERMINAL WEIGHS OPTIONS TO BRING IN A NEW MOORING FROM THE UAE",
+      "title_ko": "UAE에서 새로운 계류장을 가져오기 위한 CPC 오일 터미널 중량 옵션",
+      "url": "https://t.me/marketfeed/1094986",
+      "ts": 1796981667
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue",
+      "title_ko": "나스닥 선물 하락, 주식시장 매도세가 계속될 것으로 보임",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-seems-set-to-continue-4929e23b?mod=rss_markets_main",
+      "ts": 1796981722
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "LUKOIL ASKED OFAC APPROVAL FOR ASSET SALE TO BOEHLY-LED GROUP",
+      "title_ko": "루크오일, 볼리 주도 그룹에 자산 매각 위해 미 재무부 해외자산통제국(OFAC) 승인 요청",
+      "url": "https://t.me/marketfeed/1094987",
+      "ts": 1796981725
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CPC EXPECTS TO START WORKS TO REPLACE A MOORING IN SPRING: CEO",
+      "title_ko": "CPC는 봄에 계류장 교체 작업을 시작할 것으로 예상합니다: CEO",
+      "url": "https://t.me/marketfeed/1094988",
+      "ts": 1796981727
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CPC AIMS TO RAISE OIL LOADINGS TO 71.5M TONS NEXT YEAR: CEO",
+      "title_ko": "CPC는 내년 석유 선적량을 7,150만 톤으로 늘리는 것을 목표로 하고 있습니다: CEO",
+      "url": "https://t.me/marketfeed/1094989",
+      "ts": 1796981731
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "LUKOIL’S FOUNDER VAGIT ALEKPEROV SPEAKS TO REPORTERS IN ASTANA",
+      "title_ko": "LUKOIL의 창립자 VAGIT ALEKPEROV가 아스타나에서 기자들에게 연설합니다",
+      "url": "https://t.me/marketfeed/1094990",
+      "ts": 1796981733
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CPC EXPECTS TO SHIP ABOUT 69M TONS THIS YEAR, CEO GORBAN SAYS",
+      "title_ko": "CPC는 올해 약 6,900만 톤을 선적할 것으로 예상한다고 CEO GORBAN이 밝혀",
+      "url": "https://t.me/marketfeed/1094991",
+      "ts": 1796981737
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "LUKOIL’S KAZAKH ASSETS ARE PART OF DEAL, BUT THAT CAN CHANGE",
+      "title_ko": "LUKOIL의 카자흐 자산은 거래의 일부이지만 변경될 수 있어",
+      "url": "https://t.me/marketfeed/1094992",
+      "ts": 1796981740
     }
   ]
 }
