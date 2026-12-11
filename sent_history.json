@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796995143,
+  "updated_at": 1796995299,
   "id_hashes": [
-    "ecb35a2fcd1b0c35edf2ef9a5ed2326895a5634a757935d58838faecda14e3ca",
-    "3a895ecbb3dd724867b04452583456affc5fddac4c800941a13822b447457ac0",
-    "c5395cd8f2fec66a36ebe9ef520e0b432b2b5cc0bc09f5dfca144119008b1130",
     "d38849c5c753b6ad239fffba2fd2205ffcb0b6ca170e5c7e95424b18a3b04e7d",
     "d5c33052b7ee1dc621390430c6eadba91104bc25510b52b635bdac743f76f32a",
     "65fcb785622704b4578f73613d5f22ec931098c998c4c23a0fac44b72019e79c",
@@ -4000,12 +3997,12 @@
     "8635993116b3af0f99dd17957f0fc036375508e0200b30d0918465f1f5c42f28",
     "549892c3564ae15c4543e19831295942ebe18b09ed4cef70ca7952e8e6e5146d",
     "868097530ce0d3245c6aefe502680588ab2abbedaee884605869b07cf18f2f3f",
-    "7aba039d31ebf4c9bbcf84474baac37a9458383fd0d25f6ace0d40e2da05cd23"
+    "7aba039d31ebf4c9bbcf84474baac37a9458383fd0d25f6ace0d40e2da05cd23",
+    "8fb31d13d51e821137c77b03b5507abacd89afc9479324673dd4173be9d90eba",
+    "108c718cfc51566ed04c0f8c24a0bfc474181f746667bbb78a8e332ef32035c6",
+    "b83dccb22c05177a6853053b22148fa3ae95360146e061a248d0d85f875d6829"
   ],
   "title_hashes": [
-    "b81b62f913b2a091017457af94e5aed38526981ea475b8b179904edeaf0636dd",
-    "0c10afec89c05eaa4231135826b7bc116c9384970fa490a38c70872f1fbc165e",
-    "323ccfbef4139835cb137cf8e79ece2f772c78ec031d2907dd96ee6c7b38961e",
     "1d2c571865548aa8fec08f302f948a9d13a1b2d8fbc0730f85e9922b0350f506",
     "9abdad75c51d8adcf18fa8cd214ae681d5ab117511e9b21848790890e749c6bb",
     "16d28fc122373b448e697e1d9b0443d6fada4d920125e919d8fae07ce4a141d9",
@@ -8002,23 +7999,12 @@
     "f8353fd3fcadef5d15dc16612ac306f00e5f56e25ffb630d54a35d95b2117d89",
     "80176695e8fce521ecaffec8d6d622f95681012d6a34b72aa5454bdd820e45f3",
     "4134e7490328f773608423979821bb17d5bc1acf939850315a66378bd3db1285",
-    "a09bafd0e5994d743bda48e9b14d8a955a8a4bbb0458d90802b3905956a324d1"
+    "a09bafd0e5994d743bda48e9b14d8a955a8a4bbb0458d90802b3905956a324d1",
+    "83c59551fdafe9378ab9c596b31ae47d3a09932c6922f5ff0bc41d37415248cd",
+    "03c58a94a41de470d2848e9f35fd0acc8d8c519f4707dcfd2ce622cae85036d5",
+    "31607e26e49fc979c4cc14d48dafd8b9dd8518502ff3effef55e2f91091f919f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "TRUMP ADMINISTRATION OVERHAULS H-1B VISA WAGE RULES TO PROTECT US WORKERS - FOX BUSINESS",
-      "title_ko": "트럼프 행정부, 미국 근로자 보호 위해 H-1B 비자 임금 규정 전면 개편 - 뉴스와이어",
-      "url": "https://t.me/marketfeed/1094751",
-      "ts": 1796937618
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Nebius fell 10% amid Nvidia filing risk disclosures",
-      "title_ko": "Nvidia가 위험을 공개하면서 Nebius는 10% 하락",
-      "url": "https://seekingalpha.com/news/4681378-nebius-fell-10-amid-nvidia-filing-risk-disclosures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796937648
-    },
     {
       "source": "Bloomberg",
       "title_en": "Ellison Defends Oracle’s $27 Billion VA Health Records Contract Before Congress",
@@ -15004,6 +14990,20 @@
       "title_ko": "큐트렉스(QTREX), 선도적 양자컴퓨팅 기업과 우선매수권 거부 후 공동 엔지니어링 지속 확인",
       "url": "https://www.streetinsider.com/Globe+Newswire/QTREX+Confirms+Joint+Engineering+Work+Continues+with+Leading+Quantum+Computing+Company+After+Declining+to+Grant+Preferential+Acquisition+Rights/27465161.html",
       "ts": 1796995142
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Belarus may allow transit of Ukrainian grain if that doesn't harm Russia, Lukashenko says",
+      "title_ko": "루카셴코 벨라루스 대통령 \"러시아에 피해 없다면 우크라이나 곡물 운송 허용 가능\"",
+      "url": "https://www.reuters.com/markets/commodities/belarus-may-allow-transit-ukrainian-grain-if-that-doesnt-harm-russia-lukashenko-2026-12-11/",
+      "ts": 1796995295
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Corcept says FDA extended review period for hormonal disorder therapy",
+      "title_ko": "코셉트, 호르몬 질환 치료제 FDA 심사 기간 연장",
+      "url": "https://seekingalpha.com/news/4681597-corcept-stock-rises-despite-fda-review-delay?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796995298
     }
   ]
 }
