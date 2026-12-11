@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796992517,
+  "updated_at": 1796992670,
   "id_hashes": [
-    "6b1e4cd396fe55495745b21f361079633962474df8fbb546d848c5b667ac614f",
-    "e3ee849e9c846ca54908ca9ca64a17412cd03f6b8141be6dfe28a66c216775bd",
-    "907fad89c234ca955f3277a140565b358b779b89b92dabac5b2cfa7f1c1f23b2",
-    "29aaf79b4b214dc1a36a0c373b535660a07e3b9d583649cddf69cb219caf9d03",
-    "76edb8d0fcb3e7a558653f87cc793e9389380e5148e146c1847e0b90f43a6b26",
     "45be45386765809a2f64df1b6b1d093ef1bbf9e5aeaaa3cd1409e174af73916e",
     "913f3568c9b7e80e48d45195ffe6afcf6850bf700eae88db0b9c340adaeea86c",
     "ff3087bcf7ab9896d75218cc41f9bf4d8521b31f3aa4b773e4691601277dd26a",
@@ -4000,12 +3995,14 @@
     "668ea1d352cb8911953f4d12e96984862e6ce4a8c4e8f7c81ea986628a8ffb4d",
     "ab920228ae38c6b6beddcbd8bfc4848b43e87a570bc836a7c4eae4af24faa8a1",
     "ef80dd79ad78552df241153f3ea66600822069884a5e9ecaa09aed887b7205a1",
-    "581a42c239d7193969af11aed255db6d540ea2c24909d11119ae4a41c2d03567"
+    "581a42c239d7193969af11aed255db6d540ea2c24909d11119ae4a41c2d03567",
+    "514d26aa861cb2927f5259eee09f581537b7eab43a825a3be4288fbf64c97c4d",
+    "1cd22d6e2863ec0beddaabd867e58eac3bc580c6ee101668c76ebe7ec1ffe7d7",
+    "e918ae007cdc96af38d6f3411902a69c562a36b0df65ea0cf92659a834171075",
+    "a846d77787533e85b5f303969ac560b760b3d155cf3769981899f5e844486d3f",
+    "2308b90aa16def79aa3933e1e3dcc16c78e19dadb030a0cdc8de294ae8d20755"
   ],
   "title_hashes": [
-    "a522bc11c5fc9d775784df24ea5ff5a1d1060bf2f936003c1c386c28f772a5b4",
-    "6dfe0e9875a768ea941479ebd7bfe0bb324bbe6802209b8d22e9a19ea2864d5b",
-    "0782a4be7ce0f6534d9f526da8e127b3a049221678454019e6669758ff6954ab",
     "10251987e92ae26a506e3c2c890f16dc2dcbe4c5135787c3bf6fe956310d8b67",
     "bb82a8c8513d17a0a9af0d57ad134de94113185b59065dfcb1c41171f0f45a9f",
     "73d8288f72edfee75aa32615afb9fa28ff92d1f6ad1e049e795b97ea686ca9bc",
@@ -8002,30 +7999,12 @@
     "3936654e0cf7ad127b204b747f294425818a78788152ab8eb579a7ec039c3588",
     "3d3bd12a76a1ea1b05a1695f10c3322809423b03eeb3ca1d050b43ad4a70a098",
     "7c2c92e13d22ed4a6f1aa0212adfeadb73c5e14f20bb31aab509536b9be06411",
-    "b1d41e57751e0b7e7a4ee40b75ff8bd991e8332173928ff484ebb164ca1a36df"
+    "b1d41e57751e0b7e7a4ee40b75ff8bd991e8332173928ff484ebb164ca1a36df",
+    "4c02b357a725a5f2e74aab369f7273818eee1a773e968cee99495104c85f4b47",
+    "e41808f42e0c38daa05189978d32a489aecc89b5647c290aa34c6d6142a46139",
+    "5b211d6a55a4f0a1fe27df749a0f5bd590ce0180aa52251acf6710b65621997e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "How AI Startups Are Borrowing Earlier and Bigger",
-      "title_ko": "AI 스타트업, 대출 시기 앞당기고 규모 확대 추세",
-      "url": "https://www.theinformation.com/articles/ai-startups-borrowing-earlier-bigger",
-      "ts": 1796935745
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "US Commerce Secretary Lutnick on chip diversions: We will see more indictments.",
-      "title_ko": "칩 전환에 대한 미국 상무장관 Lutnick: 우리는 더 많은 기소를 보게 될 것입니다",
-      "url": "https://www.financialjuice.com/News/9889299/US-Commerce-Secretary-Lutnick-on-chip-diversions-We-will-see-more-indictments.aspx?xy=rss",
-      "ts": 1796935874
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "🔴 MOC IMBALANCE: S&P 500: 1546.3 MLN",
-      "title_ko": "🔴 불균형의 힘: S&P 500: 15억 4,630만",
-      "url": "https://t.me/marketfeed/1094740",
-      "ts": 1796935968
-    },
     {
       "source": "MarketFeed",
       "title_en": "US COMMERCE SECRETARY HOWARD LUTNICK WARNS THAT MORE INDICTMENTS ARE EXPECTED OVER THE DIVERSION OF US-MADE AI CHIPS.",
@@ -15004,6 +14983,27 @@
       "title_ko": "에코프로, 제4회 '젊은 과학자상' 수상자 선정",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66745",
       "ts": 1796992516
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU'S DOMBROVSKIS SAYS COMMISSION WILL SET FINE FOR BULGARIA NEXT YEAR",
+      "title_ko": "EU 집행위, 내년 불가리아에 벌금 부과 예정 - 돔브로브스키스 부집행위원장",
+      "url": "https://t.me/marketfeed/1095085",
+      "ts": 1796992537
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Taiwan Semiconductor's November sales show AI spending continues, Wedbush says",
+      "title_ko": "웨드부시 \"대만 TSMC 11월 매출, AI 투자 지속 확인\"",
+      "url": "https://seekingalpha.com/news/4681578-taiwan-semiconductors-november-sales-show-ai-spending-continues-wedbush-says?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796992600
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "How to Earn $500 a Month From Nordson Stock Ahead of Q4 Earnings",
+      "title_ko": "노드슨(Nordson), 4분기 실적 발표 앞두고 월 500달러 배당 수익 전략 주목",
+      "url": "https://www.benzinga.com/trading-ideas/dividends/26/12/64068195/how-to-earn-500-a-month-from-nordson-stock-ahead-of-q4-earnings-2",
+      "ts": 1796992669
     }
   ]
 }
