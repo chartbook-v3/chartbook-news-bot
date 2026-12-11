@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797032302,
+  "updated_at": 1797032455,
   "id_hashes": [
-    "11528b2eb934f893e6cd1ea97423410e6796c65ec91e6d9746c2a0c31f674eb6",
-    "f606f22df96ec6b950d4e31740dcd7e876622515adbf3bf2fd8c385ebe1cf33d",
-    "c325b448177520aa7ec54c5e0a8d91d13e8b45615d5b3bfa581fae3c70645e96",
-    "1951cbd0305f7c46e82f36d5080196c24bb125d95d9053e04f228296221473da",
-    "aa99e85a20311600d93ca0bbe9f1cb6018b85d0842ad302c71f6b9786beaef10",
     "2368932699846b02e4c35d0f5545fb959570dc3a7a8b2cbcef2e0619af19705c",
     "0e4c2f20986d15d21bda3102e767f447908d019f5b0d31b39943925c891c2948",
     "394af3af82546c51beaa8ee2ef551bb6e17d88eda4f152fc6c028eeb9694677e",
@@ -4000,13 +3995,14 @@
     "eebbcd806ce692382de790c2df5db9885cdb1a3e341fbec6c564b5975c350fbe",
     "9741b6450ef6f8b2d553975aacc1744a926f4ac71892fd038d6d050dca823eef",
     "c3385484658cab170256a068ee9a61efafa861e6dd9f8550aecc9355f02c68b6",
-    "0f3a5c824226d0a4ce0bf6e116ab31f966d34bd1ab2dc2026bf0e8c8778b0251"
+    "0f3a5c824226d0a4ce0bf6e116ab31f966d34bd1ab2dc2026bf0e8c8778b0251",
+    "c7b246aaa30ec7ac1303dd69c9cd97205682e657496da1208c3ba29a669f5ed3",
+    "ef5259657788fcbf4b18ca13a35577c071354c66946670a1c5e47b814b646551",
+    "4a084e7aeb97cbdc875ac5c6bdb2b012b611e9f8f1fc8461a515179701addd4e",
+    "cc4938e4a18fad166cd4f16621284821961a31361b6e713903b8a7cc960d6eb4",
+    "543d3a512d6b8ce0ca8327512e7f5c3630e685feed352f606d13cd22e029a7b2"
   ],
   "title_hashes": [
-    "490c27be81634ab146a24d44330564abecd9834d2d3ec81981df23f3c274bbf9",
-    "8f89beac186c9dda459e4d5adbf3dfc0117af1cd6f64e829743d2dc38040c943",
-    "5aa214e92e2f0755996fdc9dadc0baa6970e0c4d3b07a09299e050212ae89fa7",
-    "0f3b4e64967044135e3314e2dd617d1eb47650f2371cf20ce6cbd58fa8215875",
     "a9abe3fb789e031ced6d72ee0d15fad718bf08b3200c89938383705254585de5",
     "5b88c73eb188fe67fdd7be03366f64b236df70be37a8792dc542ef755d1ac6d6",
     "371d72a6ed4a855e38a7034f1f2fcf64a3738bb58754d8eae2ffabd1aa52c99d",
@@ -8002,16 +7998,13 @@
     "dc62e0d9911780f2ecd7366b6d4f37defbedf9cc5ce2c90815cb17b1e3a4b0b6",
     "4f988c80bc78bbdc1b8cf5718b0d4de403d50d0ffea2f117346fe43bea545b82",
     "51b35ff8e63665c4b8edeb306ca7042f25a89cf0ec2e9e54235ce828d9dd527b",
-    "fe0a89b12c7078a5af45b798527a63b0a83006c9b05a11ada1508cdd609a4918"
+    "fe0a89b12c7078a5af45b798527a63b0a83006c9b05a11ada1508cdd609a4918",
+    "f916719862931899b6862cf83b42f2b2882e49b0d61d2eeebe9c8693c5c080ee",
+    "4e656f8086641ba3457efc6064334df52239d2dc7ee8394b708858ffdc686580",
+    "7b46d6a0b421344744a080feaa04480f4068e1c24933d56c3fdce93ba61d3079",
+    "6b7bbcf4fe4f5e1a1125e2a831da2d40f59107f6f173cc3cd8bb66391359d117"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "국내 AI 관련 상장사 시총 88% 반도체에 몰려… 응용 기업은 5년 새 4배로",
-      "title_ko": "국내 AI 관련 상장사 시총 88% 반도체에 몰려… 응용 기업은 5년 새 4배로",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/11/MQ4GEZRVMYYTSNZVMI3WGMBTMY/",
-      "ts": 1796969160
-    },
     {
       "source": "뉴스1",
       "title_en": "공정위, 소비자중심경영 지정서 수여…기업·개인 13점 포상",
@@ -15004,6 +14997,13 @@
       "title_ko": "스콧 갤로웨이는 나이키의 부상이 80% 급락 후에도 '인생 종료'는 아니라고 말했습니다. 그는 주식을 보고 있다",
       "url": "https://www.benzinga.com/markets/equities/26/12/64100530/scott-galloway-says-nikes-injury-isnt-career-ending-after-an-80-plunge-hes-eyeing-the-stock",
       "ts": 1797032301
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "US battery probe poses new tariff threat for China and Asian suppliers",
+      "title_ko": "미국의 배터리 조사로 중국과 아시아 공급업체에 새로운 관세 위협 제기",
+      "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers",
+      "ts": 1797032454
     }
   ]
 }
