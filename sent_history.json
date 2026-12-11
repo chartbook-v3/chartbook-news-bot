@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797029840,
+  "updated_at": 1797029994,
   "id_hashes": [
-    "b9825e240b8c29dc24aa26616e0ee419af28f692d8f898ef6382eb211f3f56bc",
-    "7bc656c5a5fa44e4d1a6ba2d8c6d8c3bffcff3cda51cc67a8e7e2b1dceb9e09d",
-    "7ff3c059001d04f1e2fab9341cb232b48d613cbfeaf7008e9e5937343301dec7",
     "9edb3e3f94d205fc22aa90de38481ffd495ed9b466f5c3aa46e3d15bbc09c6aa",
     "63d4c651db89e14cacc724c7069c05c783c9305a938fb087d70a0b0de6f69660",
     "234705fedb794ee31ca6fc702141866e062664c6badd743c6529f4af4f219b55",
@@ -4000,11 +3997,12 @@
     "673a5197e60437a24160ba1598fba8d0ff06479974ec583918ceeac0e6296b13",
     "523943b7d24f4eee1d69c112b70d928ab598eb4d7bcd106943184b95e3ca3d9f",
     "dfd1ac435998bb2630e28e4105b82684aaa1e6f6e3878f2955c7a13a163250a1",
-    "71408b9fe62f319065cfb19629dd41c24fc7dcc4dfbca6756079d53ff93fbde5"
+    "71408b9fe62f319065cfb19629dd41c24fc7dcc4dfbca6756079d53ff93fbde5",
+    "95c9eb135da555a18f9e2852d5ad907d4d82672bdbdd62f616b81fd5f9edb3db",
+    "700c255f2d9dafb15c12632976d9f7c1dfbe6604a59af944824f55073b584027",
+    "9610c8cb62191f57a77df92ab0752e9a03c9a23c6ea0eb21306001041a575ddc"
   ],
   "title_hashes": [
-    "e606b41f04203526ad48a8bb5f0b47c55ffc6e883fec9d02350cb66bbe6eb214",
-    "41904d53c102b4560f1e9fbd0c56424073394adbca44f5d635053d101bad9d1f",
     "ae97b5a6c30759acf3f240f9243359152e476b19b6a032a24a034f9973748d32",
     "eb96e4a4e623424c47bdbf8105fba10ca22dbe9b26dd4a15496fa8fa90cb6547",
     "44c5c522684160f5bbbcae72467465019079b79bba6b578facd952ec0fc99333",
@@ -8002,16 +8000,11 @@
     "b8f87924e52ae5165a9f94695383cfd6c95e3d7837b1d9602b04677ac004edc6",
     "efe9a7a00c244f57f279011e0b91ed467ee290af1f99c82a5f16f56f7825bdc7",
     "a6bc0e9a427aa9f64a4afa439541374bd2f5cf1d7ab936bcb6ae829f12f1a431",
-    "297dd455a37eb12dcfac1529a992ee3ba57ed0133d5db950665d9f7485c0f041"
+    "297dd455a37eb12dcfac1529a992ee3ba57ed0133d5db950665d9f7485c0f041",
+    "5ba35a2400c74c34dfda2840d28e98c49095cd179855d406417f5be826a1211c",
+    "9a822a0dad3a9033678b04ac38cb8d591050552b2ed854e1a8e28c7386e9bfe5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "[단독] 금융당국 경고에…은행 ETF 선취수수료 절반 ‘뚝’",
-      "title_ko": "[단독] 금융당국 경고에…은행 ETF 선취수수료 절반 ‘뚝’",
-      "url": "https://stock.mk.co.kr/news/view/1215797",
-      "ts": 1796968008
-    },
     {
       "source": "조선비즈",
       "title_en": "포스코홀딩스, 호주 리튬광산 지분 인수 완료… 광석·염수 원료 공급망 구축",
@@ -15004,6 +14997,13 @@
       "title_ko": "구글이 인공지능 데이터 주석 기업 머코(Mercor)와의 협력을 중단했다",
       "url": "https://wallstreetcn.com/livenews/3214346",
       "ts": 1797029776
+    },
+    {
+      "source": "수도권지역뉴스",
+      "title_en": "화성특례시, 우주항공산업 추진단 2차 회의 실시",
+      "title_ko": "화성특례시, 우주항공산업 추진단 2차 회의 실시",
+      "url": "https://www.mp-news.com/news/articleView.html?idxno=76355",
+      "ts": 1797029993
     }
   ]
 }
