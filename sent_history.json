@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797026179,
+  "updated_at": 1797026332,
   "id_hashes": [
-    "43797a01e7de1711f84d1a168ac97b34a17f9b7a448b143717105f187df6ee88",
-    "cc8eee91d50817b2a4d33e4951cb1eac9aa51adbb1d755fae4ad3842af210cd9",
-    "4a3b97989b2f0c5ed67e1b46b88bfc470757d77655f1a1ca077c64ed2da39226",
-    "5807fba765697305a068ae5e4cca1ee124c512dd896097d25e0220aa0afb1408",
-    "7c6c4049d6129e035f68ec17757c468d377c85030bd4a8a68b04982b138e6acd",
-    "8b4edbdbd164c37a62494094ac9062976ec5bb33a22c0e49a9af8d583541da87",
-    "13df8c1a1b42a85e65a5b65d7425e89b414abf6df588b3fa89cbd6fa5c805eb3",
     "94920642b5c8107aa6f77976f93eb23bf0c67c8294bb2d395f1ae8164a376fa3",
     "a600db6609880845a8b93432def83755c6bd1a3e1a26a8ef256338fe48079c16",
     "78a9e2d19be96b778be915b5d44d17a43d8fe10e09f0b2ad44e69432d732f837",
@@ -4000,15 +3993,16 @@
     "82f153ca3efde4a7d6bbc4a250f1602c7806e207b7ce27a42c27a6058fe846c0",
     "302782df522a1fae955865b44b72c901ad09055fb4be30d5e83ed4180a38e58d",
     "10e18381a1608efb629b0dce189f54938974d2e9f1369d6c548fbdbad25f9e20",
-    "035fbc9b794d1000e9bcef87b2f71b39d188a78a7cd767ea53cb5f05d2364196"
+    "035fbc9b794d1000e9bcef87b2f71b39d188a78a7cd767ea53cb5f05d2364196",
+    "57e8537c1e0be27a6954778ccf6a4513066b9cee5897eeaf215f0c5e3b40a57d",
+    "4f1d6902586dde4b0b80726e2dd60c427ddeb8a68af19d87587c8b1dc44c9a16",
+    "ca6908217a28e315fa12b9576a32712e8d7ef305bdf945cffad1da1d9f275e33",
+    "25d76c0a41436acde7fbc9d4b65daf1f4559ba101e6d63083599f8906b4f7349",
+    "9263396f84c188ce164195242c3a7b926085ab2320c338b3bab565105c9df71e",
+    "5163da635541c6d2cb246c287d50331b0c02357638660a81df9a484bdfaacccd",
+    "b82d0fc93557be006663ca1e7a4fa01f3b7f06ef283ef267995872720f3d9209"
   ],
   "title_hashes": [
-    "256fd0885dd7982262aec453d07746f1dc9f6dd9fed60fbd5c200e701fc3e9c5",
-    "70c6ef0e432b34db3eaeb7c0fd914b65b0243d7e4ef57c7b022d9b3750766d8a",
-    "a87011fe30d0e6ec7b87e2d0fb6bf6eeda8692543cad48f8470fbed1e2da7c5e",
-    "deb0414f45050bc01bc477cec3ffd39c2786c88622c5eb6fa98fedc928b063c1",
-    "bc0082d264f29ec422ad8a85895bf9a05060eb03dabcfddd2143b07688b82847",
-    "0cf409c217987cd92b6fce51a707eb34e833d3ea5312ad351ed24edabd879f7c",
     "6e71b2ee2a3684b9855df0b30c070084ed5b5dce059a45a35236a5c6740073d4",
     "66b90e67af07b18484691160a73134f8d6b6ae7b66069c85148ebdfd6f826f3d",
     "3f187f15e2a87da3fcc6a5980b71256356774ae41e7a66915aa9d64ef154cde9",
@@ -8002,16 +7996,15 @@
     "343427cea25296be511d59163c5b0fc9efd771f0a938cd4e2885ecca97aab7b8",
     "010f61614503ef3c7f514be635f0581bc296c9a15e8bdc7f92061252590bba5c",
     "add8e6223b9dad47aae0dfcffcd82118b8b71fc3f1fb68388b029ca96dfc48f4",
-    "8755d82cca94a0704b2ac2f5ff2c08d096b58b1f0d543a58f7ebd168ab942a19"
+    "8755d82cca94a0704b2ac2f5ff2c08d096b58b1f0d543a58f7ebd168ab942a19",
+    "81fe953df1e7032f7e08d6226e64f716984e2168db082a7bd82156488a8dc35d",
+    "4dd28c8b637d90e489623207e819d0563909700d910d74e00b2723febeb5ac02",
+    "72384252d585a5b9daa5c87d6bc92eaf12ec62d9bc54340ccef6f1f77b7c7801",
+    "0320e897c9abab3f4a9e49a1aac809107610879a57a298b8547c3999c64a2892",
+    "14b83d7dbb1d53fa9b410a3a0a07e112b4a05a4dc140974b8352bffc2a145bfa",
+    "a400fa31963d44543d1598f418a05f0c6a992315b048f3f668d58d5410a0239a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "문페이, 메타마스크에 은행이체망 연결…스테이블코인 수취 지원",
-      "title_ko": "문페이, 메타마스크에 은행이체망 연결…스테이블코인 수취 지원",
-      "url": "https://zdnet.co.kr/view/?no=20261211141327",
-      "ts": 1796966137
-    },
     {
       "source": "뉴스1",
       "title_en": "공장 하루 멈추면 1년 보안 투자비 날아간다…LG엔솔 사태 교훈",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 대통령 보좌관: 푸틴 대통령은 두 번의 공휴일에 러시아와 우크라이나 간의 휴전을 제안했고 트럼프는 지지를 표명",
       "url": "https://wallstreetcn.com/livenews/3214332",
       "ts": 1797026028
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Cuba military action plan awaits Rubio and Trump approval - The Atlantic.",
+      "title_ko": "쿠바 군사 행동 계획은 루비오와 트럼프의 승인을 기다리고 있습니다 - The Atlantic",
+      "url": "https://www.financialjuice.com/News/9891091/Cuba-military-action-plan-awaits-Rubio-and-Trump-approval---The-Atlantic.aspx?xy=rss",
+      "ts": 1797026331
     }
   ]
 }
