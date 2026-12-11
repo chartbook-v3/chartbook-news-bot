@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796982583,
+  "updated_at": 1796982736,
   "id_hashes": [
-    "8c03c9fd0f4416fecc0c2588a7061e904f347435969bbd1a543c78a4c412d393",
-    "a0466a6bb0e714434850928d78cd4616bcfb506822e633bfc9a1e942f5edd28b",
-    "9ac92b01bdf4263acd3a0be638fba3626ff42c493dca6f737dab72bf2f9741de",
-    "1f514aa909999664213e3b6f2a615862d9fe56e1776211e66be0fb83902afdcf",
-    "83654dee9e5e5882234d05d697222fb9ac0c9b0c328d673b5660be36e97fee84",
-    "2c9761dda9652a1bb72f53009e516b1585d26dd212ef924df3fbf35c3ca4b3f0",
     "ca97393a9dd5143afbfe013d8ddb3618a6fc3c78aa3009f73ac1bab20ff99c57",
     "c9ee5c909447bc13c4737ab5cca767b53c176a535ce791a5892f613620d2582f",
     "8fbcf5d9529157380630d11795c5a704c6c3027d6cf5d695dc49c4efe3182006",
@@ -4000,14 +3994,15 @@
     "c1a1183cf544a58b7f2274ab03020b41ebca63aabc8085b4318a11750cee5f84",
     "1aaf3a32480b465fb0f4e4ec277c20a026819e728fdfe7763c121bf6b4c826ea",
     "bf0e7d986ccae0258673401e1e8f5296f14f3a93dc4d97c1f7e7cbd1801251a6",
-    "b0b0f89e3322ce06e2ce9d7605f2d21124502cfe412200a43003a50a9f2562ca"
+    "b0b0f89e3322ce06e2ce9d7605f2d21124502cfe412200a43003a50a9f2562ca",
+    "2c28f70b2c461e002a462df7f5132381db582a381b068ed1a3b0f7cf83b0a084",
+    "10b721f4d3b8be140ea6b47dda87a518fd37e9f856c21480c67a802a06d3916b",
+    "5532dd55199b4a3f5f602d38094dddd41d6b752d68133c791f07a3309fd3cf1e",
+    "14a53661e39ec47169d809cb735d9fefbc6f905c1ba4a23d4954cb0f1891958c",
+    "5eed44944413b23b4ab793a5db2fdda25ba9f1969add212d605b489f5448ef78",
+    "5d26010ef937c952c9baf5d40182034b4f62ef107fffc2a510e73700341cbec6"
   ],
   "title_hashes": [
-    "a809ee6ab08c9c58a26a7a633332545f9d5b3df050cf463344796f7d60622492",
-    "71d6cda655bf98f058e54ec0d129bfbbb2ac5969b978e8f79e2618a578df6596",
-    "7a0337ce4f9b27724ffc419337da1a26729a1bf8ae895c052a0f77e3b1fc185a",
-    "547ee1a6d0b68b5d08f922b4692bea362a27b0b2a09363c673d62918018f6c73",
-    "9d878e47894bed5720a9cc61d46cb604c4c71a5ceb708aa07802ddb82069b2bf",
     "3ddefe68f97f3ce8be62e132f53d8ac9711793b21ae504e23e115fd2eaf9f5fd",
     "56ccdd9033ebd52873af367ed551103be859f7bf2cbabe38348676a353eb0f2d",
     "3ddc04de5f30d48643d3f275234652683ca26fca5c444ba9ed026c87529b1cb2",
@@ -8002,16 +7997,14 @@
     "d3a670f552ad87f5f7ba3e2c814ece6782edeadcb6b5db732698c9baf04bb45d",
     "1a7a5ec33ebc3792dabc4ab515e80ff0efc80b9a27ef539e6aa8b990b549ac86",
     "3733e9a36544ce4d7a3efa67b7e8e934e202c1a71f50b9d6b5ba3abb4e909c49",
-    "75b83bcf414d6c1742ebb57f0512ac2432ad31b562fbc2c85672573c5e7ac6ec"
+    "75b83bcf414d6c1742ebb57f0512ac2432ad31b562fbc2c85672573c5e7ac6ec",
+    "1e349f5f71d734321a5f4cede8aea3bfc542b7612d9ad078b0c8f545495387c6",
+    "fcd31828023c20835bff3e4d062567af51f610a77caeacc2bc38b5e831083412",
+    "9840ee8f5e3b0da316302f477a93de579587630badf67e003ff000a3d3f78c00",
+    "daf9748f27d9c3b34c413d5599133de752bc45c06b1745f011fcf797b51b182d",
+    "ab702d617848fc969354419052a15cf482de23d7dba5a81a29c5e4090f9e541e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "YouTube Enters Audiobook Market to Take on Spotify, Amazon",
-      "title_ko": "YouTube, Spotify, Amazon과 경쟁하기 위해 오디오북 시장 진출",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
-      "ts": 1796919094
-    },
     {
       "source": "MarketFeed",
       "title_en": "FED JANUARY RATE HIKE ODDS SURGE DESPITE COOLER CPI",
@@ -15004,6 +14997,13 @@
       "title_ko": "동미반도체, 2026년도 불특정 대상 전환사채(CB) 발행 중단 및 철회 신청…외부 환경 및 경영 상황 고려분석",
       "url": "https://wallstreetcn.com/livenews/3214005",
       "ts": 1796982574
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAN SAYS TWO TANKERS STRUCK MINES IN THE STRAIT OF HORMUZ IN RECENT HOURS, FARS REPORTS",
+      "title_ko": "이란은 최근 몇 시간 동안 호르무즈 해협에서 두 척의 유조선이 지뢰를 공격했다고 밝혀",
+      "url": "https://t.me/marketfeed/1095000",
+      "ts": 1796982690
     }
   ]
 }
