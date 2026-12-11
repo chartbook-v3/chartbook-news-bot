@@ -1,10 +1,6 @@
 {
-  "updated_at": 1796989584,
+  "updated_at": 1796989734,
   "id_hashes": [
-    "d996c8132471924710598b2f6753355a19bc3d255fb179f2505514e1152f6ef0",
-    "003a3551b0d46e6b5e6a5089c23f9855aeabb95d4abc8fda9b933b954134f26f",
-    "c38e95ec2d1bff8f657484f23cb0ad1d060d32f4d2b478ddfff1de11639d15c2",
-    "6bf32c282590cf8d9a76657de111f0d4848a91703d7073c56c58b2006076f666",
     "ffee8a78e31eebddcfdddd5f42746ebcc47b56b1f3b9d8b348f2ce91bc633f60",
     "63e14c2d659b8418e1ef2bc9d647ccb93016b17dc73dc9ab0f4f6203827d3891",
     "2cb3b9a343853116bc405ca37dd0ed54c96ec5c1e4a3754defa604dc8285f155",
@@ -4000,13 +3996,13 @@
     "9a65f642277c8e368f219fd96fb1cfd88a5f6d70768f8eaeb5c5638f6e001137",
     "660ca1a6f0d708b4ed6c4f6a76e7964bb30c9ae03b09ef03f6614e333a64af85",
     "63c17eb0e24628fe43484a200893e579e6b3c4b16699b81a5a0ddfd7326d4caf",
-    "09b70bbfba340eb0c34816831915b26c85221b00a9c50c246e47afc3358d12c8"
+    "09b70bbfba340eb0c34816831915b26c85221b00a9c50c246e47afc3358d12c8",
+    "50384ad9b0d3166c4ef51326457425d90b61935f69a4eb00738389c3b232073d",
+    "ca06dabc8610fc7cddc4a97b1143f535fd9fe0e7de41c95f01a19cda8f476067",
+    "e1b4ea76de6bc49935255d1b76d0e5a1b7df6473ea94d6486b9ffcc20e7080e5",
+    "881c469d53cb20bf58180162e1cfe8768947037e68ef41df68605ca660e459cf"
   ],
   "title_hashes": [
-    "ba4729c3f2d79723e328e79e6e503aba7ec3dcbf90f765d29a811e096562bad8",
-    "8643d5e4fa6a142faba549edbccfd802cf57799ded11677b0677dbdb9f6c5fdd",
-    "8c3d6b99aef2d2f271322e5dbc12d1d5ffde9f47c5fba20dcb128d0e2ffbdd59",
-    "8882fae17a9c0c53f21238f98cfefc199124f77746d8d8ea4f293b18356ef420",
     "18e176da0cdc67fcde026f8dd45b4560f8acbbc591b615f7af23afa6e0df05c6",
     "915652a3c110737d6785559ce3076f92d5bd4f0ae27a149ab98ae8cb1049bbfb",
     "ca734108029d577b254e23c3ba32435fb1c0a9254cb3ee1e7a8f24db6def395b",
@@ -8002,23 +7998,13 @@
     "6727a240de3c78b9c193fa7da5ad473d07c3a89ee436314d74cf82eb076be520",
     "ac27b0c67a82fe310cdace4226618bfea6bf47b8ac9dff359ea7b9df5ae6ebd4",
     "212c5fb2c13550a498ef0c638bb2810628ede4aee2401d7ca4c48e72905fc7e7",
-    "103aa5897f2c53ede92663e9c295687eae43f715a9ee211bb39879a4d415022b"
+    "103aa5897f2c53ede92663e9c295687eae43f715a9ee211bb39879a4d415022b",
+    "f83de1179f0a975aaf563828c26d444c21725a9fa2e75cdd8287c193718c3d6a",
+    "8856d7da55503762f4b7145730d5c186c6e66e1b5d67a73a031d470300f00121",
+    "ad4b615bdd6fbdf9d1f240c321dbcd31006e2b7262c50c18d5f7bc8f4af1ceb4",
+    "3f32634edbde609757e319595530bf565116caafbd29b0331e8819ab37666de0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FT",
-      "title_en": "US regulator moves to ease Wall Street’s rules for record-keeping",
-      "title_ko": "미국 규제당국, 월스트리트의 기록 보관 규정 완화 움직임",
-      "url": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-      "ts": 1796932605
-    },
-    {
-      "source": "MarketWatch",
-      "title_en": "Anthropic's Dario Amodei is Time’s ‘Person of the Year’ — and now the face of AI",
-      "title_ko": "Anthropic의 Dario Amodei는 Time의 '올해의 인물'이자 이제 AI의 얼굴입니다",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=942e6509-b7dc-4c11-979e-e745180ab55c&mod=mw_rss_bulletins",
-      "ts": 1796932608
-    },
     {
       "source": "Barron's",
       "title_en": "Kevin Warsh’s Favorite Jobs Gauge Is About to Break at a Really Bad Time for the Fed",
@@ -15004,6 +14990,20 @@
       "title_ko": "[모닝비드] \"연준에 맞서지 마라\"…금리 인하 기대감 속 시장 낙관론 확산",
       "url": "https://www.streetinsider.com/Reuters/Morning+Bid%3A+Dont+fight+the+Fed/27464779.html",
       "ts": 1796989583
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "India IPO Fundraising Hits Record for Third Straight Year",
+      "title_ko": "인도 IPO 자금조달, 3년 연속 기록 경신",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
+      "ts": 1796989668
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "NASDAQ 100 FUTURES EXTEND GAINS, HITTING A SESSION HIGH OF 0.5%",
+      "title_ko": "나스닥 100 선물은 상승세를 이어가며 세션 최고치인 0.5%를 기록",
+      "url": "https://t.me/marketfeed/1095056",
+      "ts": 1796989672
     }
   ]
 }
