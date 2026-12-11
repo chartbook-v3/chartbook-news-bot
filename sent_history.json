@@ -1,30 +1,6 @@
 {
-  "updated_at": 1797001523,
+  "updated_at": 1797001716,
   "id_hashes": [
-    "2d754945f0d47c136691d41504668ff8283bc5dd9e25e62ac708b578a8d531ee",
-    "7978e778e6b170d98119ddc0fb0d0156c151ea572a8575ab6273272d5c01930b",
-    "b3d747dee990141e2cd4e1c52aef0b17566b9cd98e4f8f20734080242f5a0ad4",
-    "b748f1a0d42fe2f1e795c1fc5f19040bd708d6e2349b1eb211be7e47fecec3a8",
-    "b9bb2cbe38835005d148f934313f3c127260b5439781a14830a476c334b7ff55",
-    "72f8bd5df04addbd1f8dbd3c14331ee29f58b9d8e991213d674b74f2049170fe",
-    "c531b2d4ea786e08e059c9a7c59a9810eee1168a100836c9f31545a377c7041a",
-    "fb78a3ef6ba7fb24f68a90f9c11ed06e2acb8fea78b015eb257d80edadcea2e7",
-    "3445e02cd07fb9c3a820a5ee0f760590f9f056289d4ebed3f57a30028e1838d6",
-    "00c234d61e26d15dcf3cdfc4001c2ae22926dbd2d639dc64fc6643ca5bff453b",
-    "7459c292ae94fd846f23b979cd5af716388fc14be35c72085c1e91fd2b7f381b",
-    "076bd10ff3ebd3aba10aa4e2ce1af87a816a8d5f8c2f4cf3355cc8bff1b89aae",
-    "b0590025a04ed250277faa1e27578d198f4c8a35fa8407c72e4480a34247c2a4",
-    "03773dca173f804505d84c936a517e20680a351acea3b0358ef62105c5c6f6b6",
-    "dfe2932e43d6bb4963a17c7b66c39d1009da142db6bdbc356987f771f464447c",
-    "013095cd7c361381898c8f68bb14a00c67f822dbef91545c5e672d30dc9f959b",
-    "01422b586ded603fc8069a88eec8de76e4ea7dbf8c4c8b4e7a002f91cc95e1a7",
-    "ff341764c929da7ca99cc6fc7b08fcff728d89a42be7b43623850267fd76c0bf",
-    "be4dd8c3eba5f0534e99afbd051f10dfc7cee4e9592b6f287a76759b18227aa1",
-    "f8da86dc713db93db3c4ba27cd35bd8f08a4ddf1c1d6bbcc60c316c4dcd15edd",
-    "98279c093c3670ae2ffb5440c1af775ddd4c6679e265876e194f8c41c24089af",
-    "6d39a4578452f18baeedb97549ca1d465ea08412b7507abea67746dc23a4eb5a",
-    "54939a4ada63e8159701149190a80e046016c6109840c8f9389e2bf9fe6f13ef",
-    "8986d3493da27ff447afd60055ba134f7c33d7ea909dbbacdd9dda363a3ad08a",
     "af8cd41663bbe2c1e6a800c314177abe1b159c4686ff94178d4d4f3bb3c2224f",
     "00fe81127ff8a992d7dbfc378288348f7a80259f3bacd1bb9d401c145191d054",
     "0819e07fa9bda1aa36f6881815225abc74c3fcc0b3131f68266db126665593ef",
@@ -4000,29 +3976,33 @@
     "cffcdd935f20e67a9a63a76d8ba43b752e4b5235f91ad07c0453b99ec9baf137",
     "2a4528e5ed57c1f047ffc815b4f7e07ac2fdcf3c81378ac86c8c0628fd22236b",
     "002363c69150a169ca04c4f23313165950cfb7bf0e5ee8919c0f964ad90e6d7b",
-    "9c01b8bd75773f2f4aa49d180811a09119a1a4bd08ef14d0fb4b66f7825ef6d9"
+    "9c01b8bd75773f2f4aa49d180811a09119a1a4bd08ef14d0fb4b66f7825ef6d9",
+    "26e1ebd0470c9b78b7003c4d8a9058802a0e0c4406b09db33875e962dcc3f57d",
+    "02fb85b3357b2c0b1d439da16ab86b4a0a8522e1a48b5c88c6ff0027803a5eee",
+    "3579b8b23715ae8096a634d8973b21ebbba869949d3b74cf70eb270fb1228ca7",
+    "d33b395d4c4b3ef92a3acb44bba9a3b3aa3e3952fd99087fc9ff6f54e8903c6e",
+    "5a0d1e3d2085b290fa71bf61ff04c738226770a9e9076677119d0826cee2de7a",
+    "ece878a52e59dac4907ceed0fab67f6003d6bf6042e05e23deb1b021a7cf2964",
+    "b66d358a2b18a7602e09837db1bca95cc9a8648aadc49b8da0c952ac80f7a5a4",
+    "fea97ea24ce07883209cc7afa7ce7457af1e23daed6260cb8739699d6c858bfa",
+    "02fcb9f8d38482543071c4c13b3c93c77385139287aee105efdb64a1b8a33286",
+    "d7bcf2757d107f27f78493c2f1abd0b63c463931cfa1fb3acbac1e6ad01c6903",
+    "37aaff6beb738a9aad68361aa69c4d6c90e0d20d85fa8f70bb8bde4390521eb4",
+    "127cf338db549cd4a3b9255948e440995ff89d9dda5908f80d46048e27600bb8",
+    "b9e845dc97639398e48d4e197288ac51405045a3e87b22d9d95d19de85495ce3",
+    "8784647013b7a4340d0c54b164eae31b25077bee0366ba61d528e4e832bfb9c8",
+    "dd33f5d73a59f18a24bd90ace4d14b9ae2c2fbf7f1f6fb83a5f723471a697f6e",
+    "ce9018d2a791f41997ac20b7acb9e957e4a9637bcdcb7c5f48ce0547a975241b",
+    "052ef5c5d1dbc1a97d4d0c38d917efebea7af2c84176422b7c3b7d45ba5bf5aa",
+    "ca3d7ff08a89ebe6336e761b82738fcb940b7556b5711df0a1f6e05400affe94",
+    "8fe62bb3a0247d57ce1962f310f4b23b7ff110825548157ae3c3d19efea16afa",
+    "e90e1b016af8c59369ed89a055f37b452d96b855a69c503cb8ae2c74126dbf5a",
+    "7e10283f196eb456e0af782c80a61958eafbaaeecf25657d334e0690b5318eec",
+    "f30cf660cd4b3da057cf26792b3b1e433c9436de74e06cdb756041733d13ceb6",
+    "ab10a01a43ca8b78d78c4e5b9a2a493078c083f78fdd339a025898aa713af90a",
+    "2918393b23d0c96393423f5ddedd4d6bafd99551af8ea22e64f82fa8105437e0"
   ],
   "title_hashes": [
-    "1db0911e1968173642ad47de24d5108bd6e54682198b689757837198857e491d",
-    "9a60c35839aba43c9f2c7ba3af6d8559c090b31dfd234361703ea81fe0db6fa2",
-    "0a4275266ca23bd6113f8b8e460b8076797912472ce3a36684fc4595f0e4c0b4",
-    "509fd96b4a8a4a0c81e6727e609a3b4443fd70ea98d19ff68ca345831008cac6",
-    "ba1a8650fff95ccf324736a00041183d87cf559f841082a794b41c5f883c7cab",
-    "3d589f5192e76dd152595a0b45a4a24199e98dbc0f0c2221f5dbbe8b708d5034",
-    "aad482aade0c1a6cb718a57c748b9ecbc81a78b74641245e47f7e2f575dd9cef",
-    "6ba9dcdf1fd56a5708728386703571ec3ab2b25d0e249f7a20679eab53e9d3ee",
-    "608f8d32a5d5f55770483e4d1d7ef7c082068c3a85587249fc7a53709143c8ed",
-    "8ea1dbb31478d893e0a0e6b227a215b5e0954d07c2b9c63c0ed06ff94b8ae4bc",
-    "812375f1234defa8c0e47a7ed2c2769ee813e7f7a15c13e8b54a421e0275a6d7",
-    "7f1cd35d3c62bfaf5915b809f0ab0eb987895a295d648aef915e58c7fd83ca94",
-    "0ee8db05f859e403d0c08beac3a2b513de98fac6ac5d692b2fbd35026cf25f33",
-    "69bf8d1f2c191c0abd4a31903bfa313a3760d1018d6a7d797281b792707b862c",
-    "797b21bfc6c9e4418ead2bab4e05819cd6714211535c28c2bae3dbb6574f6d52",
-    "d6900bd3c0618a44aa9fb4bacb85e983260a710c6c839b55eb7e40854a838713",
-    "b647a5e1e7f80d0bc6af6051db173308b06fac5dec3190ac1dd558ec1025e5a8",
-    "1047dbad584f53729370ad7dff16a451711a252c81cd80a7f099360519d0e771",
-    "dc85ecf0e5c517b854fb28f2b4df05ba7d1794d6881cd0595295d0beb017e5de",
-    "26a9d1dd5268d61e80c274a31d83405380ec3034d3fd3318c61b0df426fb841f",
     "8cefbb9d7298a0cf0e9e94939e50de897528745e2a30194544a56943bb18052b",
     "5b5a0cf36220e6b140096712fe7a7d7c51297a135ed77ae29fb2532504facc0a",
     "ae7e9914117add13e7f06f33bc1d4a4e8f82e53baffbd63d608e7bbbf39d3d52",
@@ -8002,51 +7982,29 @@
     "0b27a651f636bb92313cf52699b58de2f8bac1b1f666278faf7b464f4137ac89",
     "fae961276a52ba859435318e1673ddaaf10a54410b6285aff995f111b0ed5b59",
     "119416a6fabdfa1def23d5357aebf6a157d7bc365d4cf0a13eb6d5b0c5ba3429",
-    "582c56a7feffc15f5dee79bc3dbe0b0e79df14e703aed3385c7f63bf453a8ad4"
+    "582c56a7feffc15f5dee79bc3dbe0b0e79df14e703aed3385c7f63bf453a8ad4",
+    "866688ea75b034424205049f896acf1c2888c3d9d76926fef038dad7f3a27e51",
+    "49f55bec8def4a636a90bdd120a50f64c203ac76616c9b0f32149d7ed451a959",
+    "6100f3f81bd8b9e85d048578419c67ebd81fbae5fe5fe2c51e5630f8f7aeaf5b",
+    "d9bde74665ee8b945867b175b025434ac484771db5a014444d667f58176a9d9d",
+    "4297c755d83eeafe18d5136b5bf38bdbfa91ca000b6f865c1b1a189afbeb4bc2",
+    "5bba3ab203e5b9ac100153360eb23f81136f7914ced686501555422d578f6836",
+    "a12df248a90ab90e66ed2f290ebc5739f10c71401a6c04e57345d0932c6b439b",
+    "915930f535abd035bd4b56d52b1f84548e0666b384d47b1efd8398757671bb09",
+    "719f3e1f2fc3750ce7ef582205715a7d87a09fa66fe558d3c632c8ee33dbee85",
+    "86013e7f302867a9b10a7f74aaef66fb787b79ae52ffb4c45d0c9cadf9f29840",
+    "05f99f80074f0e5cc32e14c4586b608ac5cde682ac0ca6fcfa32a6f9ab62e186",
+    "bfc9f834f6bba089fa5721c19304e853563141c5d40dbf4a4d815720bd0c14ef",
+    "ce8b31faacc734479a3ad82381ba4f906c1428505ac08ecb75f37ef16b1a3150",
+    "d014f229aa3bf4ea72f108ae633d3446b627470671c6e1a9648ca292b42e252a",
+    "6aa18fa59c38b767f5107e50bd9e342875c988402db5ab2a1c3a4f9f412e770c",
+    "4c9e132cc0e1ad1eee722789c2c0488b784493005445a44e29702a34013aa5a2",
+    "fcc813f7341aa96267756585f80af3d1a74183e2385b6be00e3d92641b69d433",
+    "2a3a3af2fc563bb8c88c82451c2643902ea73b19b5c4f33de94abe91d79383ad",
+    "238d37719c18681822d857a8232b82be0f6b1e9aaff46a02ac344b2073f441c2",
+    "b55b0ba730bee0af2b9659fa839461f515ed9c8e2bedd1b8cf3d80c9c080b683"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "[밤 사이 해외뉴스] 스페이스X 합병 무산된 머스크, 1조 달러 보상 시험대",
-      "title_ko": "[밤 사이 해외뉴스] 스페이스X 합병 무산된 머스크, 1조 달러 보상 시험대",
-      "url": "https://www.hankyung.com/article/202612113328i",
-      "ts": 1796944544
-    },
-    {
-      "source": "한국경제",
-      "title_en": "시장은 2029년까지 고금리 베팅…경제학자들은 인하 전망",
-      "title_ko": "시장은 2029년까지 고금리 베팅…경제학자들은 인하 전망",
-      "url": "https://www.hankyung.com/article/202612113395i",
-      "ts": 1796944546
-    },
-    {
-      "source": "데일리바이트",
-      "title_en": "Circle Internet CPO, 보통주 2만 2천 주 매도",
-      "title_ko": "Circle Internet CPO, 보통주 2만 2천 주 매도",
-      "url": "https://www.mydailybyte.com/littlebit/news/1649c232-e402-4da4-969c-b364cdf746ef?iscd=CRCL",
-      "ts": 1796944603
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "How Tokenized STRC Topped NVDA as DeFi's Most Active Stock Token",
-      "title_ko": "토큰화된 STRC가 어떻게 DeFi의 가장 활발한 주식 토큰으로 NVDA를 제쳤습니까?",
-      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64063440/how-tokenized-strc-topped-nvda-as-defis-most-active-stock-token",
-      "ts": 1796944606
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Trulieve Applauds Trump Administration for Updating FinCEN Guidance",
-      "title_ko": "Trulieve는 FinCEN 지침을 업데이트한 트럼프 행정부에 박수를 보냅니다",
-      "url": "https://www.streetinsider.com/PRNewswire/Trulieve+Applauds+Trump+Administration+for+Updating+FinCEN+Guidance/27463815.html",
-      "ts": 1796944608
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "캡스톤파트너스, 당근 지분 내년 4월까지 전량 매각 어려워",
-      "title_ko": "캡스톤파트너스, 당근 지분 내년 4월까지 전량 매각 어려워",
-      "url": "https://www.fnnews.com/news/202612110811593951",
-      "ts": 1796944632
-    },
     {
       "source": "뉴스1",
       "title_en": "美 반도체 급락…프리마켓서 삼성전자 3%·SK하이닉스 5% 하락",
@@ -15004,6 +14962,48 @@
       "title_ko": "미국 지역은행 지수, 사이버 보안 리스크 및 금리 우려에 약세장 진입 임박",
       "url": "https://wallstreetcn.com/livenews/3214196",
       "ts": 1797001522
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Netflix Stock Falls After Downgrade Ahead of Tyson Fury vs. Anthony Joshua Fight",
+      "title_ko": "넷플릭스, 타이슨 퓨리 vs 앤서니 조슈아 경기 앞두고 투자의견 하향에 주가 하락",
+      "url": "https://www.barrons.com/articles/netflix-stock-downgrade-tyson-fury-anthony-joshua-fight-319ed53e?mod=barronsgooglenews",
+      "ts": 1797001558
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "SpaceX's New Competition: a Company Backed by Ex-Google CEO Schmidt - SpaceX (NASDAQ:SPCX)",
+      "title_ko": "스페이스X의 새로운 경쟁자 등장, 에릭 슈미트 전 구글 CEO가 투자한 기업 주목",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal",
+      "ts": 1797001692
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国芝加哥联储主席Goolsbee：存在美联储政策行动落后于形势（曲线）的危险。",
+      "title_ko": "굴스비 시카고 연준 총재: 연준의 정책 조치가 상황에 뒤처질 위험이 있습니다(곡선)",
+      "url": "https://wallstreetcn.com/livenews/3214198",
+      "ts": 1797001701
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "瑞士内政部长Elisabeth Baume-Schneider在新闻发布会上表示：我们希望做好准备，以防美国对瑞士药品价格施压，从而影响新药的获取。",
+      "title_ko": "스위스 내무부 장관 Elisabeth Baume-Schneider는 기자 회견에서 다음과 같이 말했습니다. 우리는 미국이 스위스 의약품 가격에 압력을 가하고 신약 접근에 영향을 미칠 경우에 대비하고 싶습니다",
+      "url": "https://wallstreetcn.com/livenews/3214199",
+      "ts": 1797001705
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "瑞士经济部长Guy Parmelin表示，美国反复无常的关税威胁以及总统特朗普的“最惠国待遇”（MFN）政策正在造成最大的不确定性。",
+      "title_ko": "기 파르믈랭 스위스 경제장관 \"트럼프의 관세 위협 및 최혜국 대우 정책, 글로벌 경제 불확실성 최대 요인\"",
+      "url": "https://wallstreetcn.com/livenews/3214200",
+      "ts": 1797001710
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "WTI原油日内跌幅达7.5%，报75.71美元/桶；布伦特原油日内跌幅达7.0%，报83.78美元/桶。",
+      "title_ko": "WTI 원유 7.5% 급락해 배럴당 75.71달러, 브렌트유 7.0% 하락해 83.78달러 기록",
+      "url": "https://wallstreetcn.com/livenews/3214201",
+      "ts": 1797001715
     }
   ]
 }
