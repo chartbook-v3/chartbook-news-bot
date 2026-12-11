@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797033363,
+  "updated_at": 1797033514,
   "id_hashes": [
-    "5cdd466c4d6dc8f825c5e403c14cfb743c74029d83581f525469d242bb226f4f",
-    "bb719b1dfe1226ab2e6a193b53f2af28ba367e6e837086eef766e61f73f35c08",
     "d23861f9f5b7a23a494b37a3d8e0019531fcfd6f2f105e9b2a76d93c28f7f0ee",
     "469e59bd1441455d203ede9ea56a474ec30e6dd306df99023032ab92314cfe10",
     "56eff7e38796ff51a3d4dca8fd04b11c3c32fec2e098d851981707ef6c6cef14",
@@ -4000,11 +3998,11 @@
     "21d4bb23a7d0080bdc7a54c72220b96b76634a079c8a1962ff42066794d87662",
     "19de37441860e2b7a2804f9b4d180277fa1b197714b4b4fcdd0c8fb6d0302dd7",
     "603acff4f37db707ea6720186f278deca982a053546a770c87341d2f643cc196",
-    "e588ec0bb1b103923ab7b6933e7f474237f4fa542685af22fcde4e3deceb4a72"
+    "e588ec0bb1b103923ab7b6933e7f474237f4fa542685af22fcde4e3deceb4a72",
+    "db44b1c41e5e2a9617417fc22fcd258a43487e9555e0dc3bb1fe1a3eb1bd356e",
+    "5a03c05a9a8b53abfdf20ef3d23779d4dd87a807e8b26bf3d45865b1ed73fe5d"
   ],
   "title_hashes": [
-    "22dd9aab853a43407177790a7ed9ddb1f4a042ce53b6e27bcdc3b54d08235105",
-    "97aaa333e4c947ef6125827e3c1ad7a4da82e6f882a22feb4003e9a6ecb0f947",
     "112a3cec5816fa29b72b1082dd406b516a4dc26c368428960ca856270a67d9c7",
     "72b224e9fe11e7d6108483f148946f5ae2d9b82e6f8d2a82516e2b1da4c47a33",
     "9892bb861ab09c0070ca30e1a7e6c0ec9b678bdb4b9b7f042b21964abe49ca8e",
@@ -8002,16 +8000,11 @@
     "ecf85d9ba06a08d67a5143742a175b0d1b37f091654c7fece3faede792a157ed",
     "b3fe67af2855a251e41c49dd242e02917f54f57a23310265fbc32da1e0488462",
     "cbd07b18cab4f2c52d1d4d8d981740e92175b2252fe519cdd9eedd9dc41403d4",
-    "d12bd6364ce5c0c6c8157fc39c71d89e872df131b55da783daa4fbb39f002188"
+    "d12bd6364ce5c0c6c8157fc39c71d89e872df131b55da783daa4fbb39f002188",
+    "d3f05dd9566aa9f23d83c21fd700371c03e8d71a42fc53e355d1b210b10e2a47",
+    "b599ae3481b305ccb02171c3569d7d24218fff2c22ea097b654f71bcfbdea256"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "PETRONAS EXTENDS LONG-TERM LNG SUPPLY AGREEMENT WITH JAPAN'S CITY OF SENDAI FOR 10 YEARS FROM 2028",
-      "title_ko": "페트로나스, 일본 센다이시와 2028년부터 10년간 장기 LNG 공급 계약 연장",
-      "url": "https://t.me/marketfeed/1094898",
-      "ts": 1796969246
-    },
     {
       "source": "뉴스1",
       "title_en": "[속보] 헌재, 조희대 탄핵심판 주심 배당…\"신속·공정 재판할 것\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "KAI, 전파 교란기 3개 단 KF-21 전자전기 콘셉트 공개",
       "url": "https://www.g-enews.com/article/World/2026/12/202612120835204308fbbec65dfb_1",
       "ts": 1797033066
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nvidia Scrutiny Raises National Security Questions",
+      "title_ko": "엔비디아 조사로 국가 안보 문제 제기",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/nvidia-scrutiny-raises-national-security-questions-video",
+      "ts": 1797033513
     }
   ]
 }
