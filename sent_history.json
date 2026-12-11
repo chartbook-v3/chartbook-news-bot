@@ -1,14 +1,6 @@
 {
-  "updated_at": 1796985456,
+  "updated_at": 1796985615,
   "id_hashes": [
-    "4d4c39ea9a328f5bed30285b96ce526d13508ca3a5059318bd76ccffe7b5e12a",
-    "c1451e988ec16faf30df925da82f24a63fad2fd444e4aa284cbba6c4158973ba",
-    "36eeadd218237d95c801707c49e991540f2827821b905306590ece09cb2b9073",
-    "59448974324b5f76729a090de598ca40b9132052b6b41f58a62142a849892d42",
-    "8577f5e67797d026d4861ba5e09f5330519c172a1a49e505197e966c330bba8b",
-    "da4da3074dc1a36448b0b02f1391b9183489932ed2c4253c1cd5c227aec2136d",
-    "cc0d01bca60fba6d5a8742576ddb3a9576fc206f497a2a19ea4edd6bca9b12e9",
-    "0b007785b5dbaf6b0750eb749252b7f83fe160078b4edbc97261ef6d71af946c",
     "fdc5646504b018f4325127cb634a2c2456d06268ac4c0fa1bf3b1e8cba2e94d6",
     "2dfbab6dfa35612276ee10a06186441fc00747d372c7db3ede1d0120b9ce4697",
     "f734a809c02d0560e2abc18823b01102df7b4f0b3870294c90bc9ab35c12a0ac",
@@ -4000,14 +3992,17 @@
     "18794950408ef959418e565cb2d35ea8c7ec95e1a66fb0faee9325ca0107e27b",
     "63db255e8bf7241744c09299f6bf93dbaf59e5bf17a1d34e02374d6b1d8f1712",
     "ab6e36c4a14743a6592faffeb9d397c859e9e11ddce086a5a979527a2e61964c",
-    "7945e5cba7df07c6017b900a47ac6595ed21d5779a4a1ca77cabb04d34bb0b5b"
+    "7945e5cba7df07c6017b900a47ac6595ed21d5779a4a1ca77cabb04d34bb0b5b",
+    "6e31579dda25952a59639770bee8b00422ca48bdc73f027c90b11128f82f0d32",
+    "f891e524044120bb341f9b483c66fe355a8f92bc82c7fbc0a4ff47470c5925e5",
+    "0ff6077066397d9b5c4ac1cc471d8a74fcf5ace9d5d4f22f695d171db6496cc3",
+    "6709093c9ac2ff3191a5ec94e1f33d1ca69b66908c182c1a2b8332e109bc837d",
+    "18ca70b0de83c39c5f9d08b5523677f142dbe28dd9c9df3d5cc2a0a902ad3a5b",
+    "12c51ab1d8d9304532a76cd4f94738423e695a90d48369690cf5fd7dce828967",
+    "a866b09430fc9917cc010a5744ec411a9ceb42c170e9ed8b2a96b9d710453cf5",
+    "c39a666ae1c29416963f3a048172e6b655c51afbfd9a637cb5be5e6ab47a6b0e"
   ],
   "title_hashes": [
-    "7144012ee20be5a60eae282ff1d7821ab09d2f500be03879d9b2f9f114291d94",
-    "4fbe0f4c84bcdc652881273f3d468162600773db6c773aa8548bec649229006f",
-    "5c2cb5b6de971aff7445db3f1a12e735dedccc10990036a0caf2e19cb843f40d",
-    "6cca8066c77953413c6402280611111f5c4e17d825f615a5bb583e7cfa8c4095",
-    "a71a41a3fdf7c94e5ad36012fa6848d9b25bff2c80cbe9307a39ebb20409ffc0",
     "886ae7af917ff088c24df10ec49ef4e9c93bbbce451acc0a56791dd2795084c8",
     "03ee840d1ccfe4c5e5ff6efed7e4652a4100f331f34b9fe1c5d9d3cb47278660",
     "361c0294311943d13b7acb27215b4e14f19c677289bdd6e7ba39079b4e9b5d5c",
@@ -8002,16 +7997,14 @@
     "20a310e761e8bd7f5dc1ade1b78bc7b6a64f39478b1d66746d81c9322dd18a75",
     "11ae99e1d0364b25bf9c9eca297323c2a9e9fc12a734f08d08a40f5dcf58fc64",
     "6560dd4339e0439a9735494a6438b9bdf092c032f658558c423f7a01ee5b96f6",
-    "a76b3bc087d94ad567c763e6539e6005d77baf2a595547d06a95c5cd1220269b"
+    "a76b3bc087d94ad567c763e6539e6005d77baf2a595547d06a95c5cd1220269b",
+    "f209555512dbea26f49e0e1c4f17464a0c7087a69d1bb670c34eb26fcd9deb9c",
+    "499fbd2459272fd964c554f53914601fd624f1d531c047e7419a2ac52cbe9d5f",
+    "aee7628e0bf5dec0edcae8e6fdb112d2c1e59dd398fc235651632a52f0db8d5f",
+    "d551ba88ab2e07f9fbc9f322b706c9382f1e2e892fbc6ac3a6384f6de1c50a2f",
+    "6810312254f9d923b55523b80432d587037becf2035d147ebf65eacf8df51c4e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "Apple’s new ‘managed financing’ will disable iPhone apps if you don’t pay on time",
-      "title_ko": "Apple의 새로운 '관리 금융'은 기한 내에 지불하지 않으면 iPhone 앱을 비활성화합니다",
-      "url": "https://www.theverge.com/tech/1053739/apple-iphone-managed-financing-disable-apps",
-      "ts": 1796921636
-    },
     {
       "source": "MarketFeed",
       "title_en": "GLOBAL MARKETS SELL OFF AS AI CONCERNS AND FED RATE-HIKE BETS RATTLE INVESTORS",
@@ -15004,6 +14997,13 @@
       "title_ko": "EU의 새로운 제재 책임자가 러시아 관광 비자 금지를 발표",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/russian-tourist-visa-ban-is-floated-by-eu-s-new-sanctions-chief",
       "ts": 1796985455
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Xi Is Bracing for a Bigger Fight With Trump Beyond Trade Truce",
+      "title_ko": "시진핑, 무역 휴전을 넘어 트럼프와의 더 큰 싸움에 대비",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/xi-is-bracing-for-a-bigger-fight-with-trump-beyond-trade-truce",
+      "ts": 1796985614
     }
   ]
 }
