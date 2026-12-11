@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797031850,
+  "updated_at": 1797032001,
   "id_hashes": [
-    "b9b69a2b1d475f0d010978f73aab9c03a1e7373617e77304b7776e22acc4e8cc",
-    "6250214bfbd8b5b838ff39b318f54957bc2fbbd615f1f5fd2efb466df927dd22",
-    "7776b0de7c75960602922e4b6184df0d18b755ae1b02466c950439dd6f5f6b24",
     "a691ba0693ba274bca5308acc06f66e65f37403f42ccc014af5ca136d37c552a",
     "bff145efd3aeecf8ed188ec6b48c30f3f20631a0412f0e52c08dec44515f0a9b",
     "f6b96ad13c81a1a754f519fdcdfc85919c815165a0ecbfeab7c539a3a6b335be",
@@ -4000,12 +3997,12 @@
     "f50631fb3542cf8339917ffff100a6ca4f933dc84c01d648e2abe413295f8c5e",
     "337ea25665698146f15be8092e054c8dcc863d59b1f585c9ade59cbf3e033746",
     "71e05af8608ea89f32655d0936862700792d1f0e3c8e7e228ce3bd3267308498",
-    "23c31fac2bf6c0102e51af554d7c7174e727d1d0533f3e8b55402fdc6c71126f"
+    "23c31fac2bf6c0102e51af554d7c7174e727d1d0533f3e8b55402fdc6c71126f",
+    "f79358efb68c19e3eff8659611f29e5c194415e0fdaf4dd066242732196f89ef",
+    "35251525092435951da70672b6d7df5d3c326a4e94bd7b3e2f0921c3ff72274c",
+    "bee380c94679ef693fe5b1169dd833182329451b5b1cfb3dde899ad5632f476e"
   ],
   "title_hashes": [
-    "e6970d6d07cdb867bb4f5020f08cfd2a9665143ac9d0b909365a4f716620960f",
-    "d4c8f6c52fb845c4540f264e869e09b88aa90ed338e6bf112938271302838700",
-    "3b6dfc981f59ffce63c94361e953d2dc0cba89f51d6547c53fb087e61d6363c2",
     "39fd668ee31095fa226c2e3e5c404ddc0be80f5c2ee115bc6dc2853f01422632",
     "8baddc78028de8ffa6142bfe5d77d02c2484124293bca57aa0ecf9104f4c5cbe",
     "48f4f0014132a03f8f21c627ca5109776218c996971b915521650018dcf5b28a",
@@ -8002,16 +7999,12 @@
     "e3e5c327a86ac4ce7fc6f39f221d8341fe74151e702c541faa8e101ec5ac3b71",
     "2b36cb3d5238be62f60c2c1713734a367f97d75039418c1fccb33274749c9f4a",
     "d90edeb0d87c6f8466fe4b251fbf95da455b6761037f85a9033de72fb0059669",
-    "6d973a49f7b413b51ab28ba2e8bb435269434bbae71fd8985f9179e633f2513f"
+    "6d973a49f7b413b51ab28ba2e8bb435269434bbae71fd8985f9179e633f2513f",
+    "1347e0ac9dccf65523fde1fa005b72f504f593841e19d66ed0f7cb553ba82f52",
+    "c737fcc342c307fd442ffdbe1026de304cf073adb28c43ae1dfa0b54dbc067cc",
+    "f592cadc1424f219b261238f9068991e2e93856590f093d4c8a04ce66227081a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BRENT OIL PRICES SLIDE 3% TO $87.41/BBL",
-      "title_ko": "BRENT OIL PRICES SLIDE 3% TO $87.41/BBL",
-      "url": "https://t.me/marketfeed/1094896",
-      "ts": 1796968913
-    },
     {
       "source": "MarketFeed",
       "title_en": "WASHINGTON JUDGE RULES COINBASE STAKING IS NOT A SECURITY, ENDS 3.5-YEAR LEGAL BATTLE",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프가 쏘아 올린 튀르키예 F-35 복귀론…천궁-II 품은 이라크가 변수 된 이유",
       "url": "https://www.g-enews.com/article/World/2026/12/20261212081706813fbbec65dfb_1",
       "ts": 1797031849
+    },
+    {
+      "source": "WSJ",
+      "title_en": "OpenAI Financials Show Just How Much It Has Riding on New Model Launches",
+      "title_ko": "OpenAI Financials는 새로운 모델 출시에 얼마나 많은 영향을 미쳤는지 보여줍니다",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?mod=rss_Technology",
+      "ts": 1797031943
     }
   ]
 }
