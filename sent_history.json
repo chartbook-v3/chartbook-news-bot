@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796989121,
+  "updated_at": 1796989272,
   "id_hashes": [
-    "fb40bdac14494cd30fc65297396c5ab43f3f0dd5c3389d3df5fe16d4217982e2",
-    "3c68fccc4916de9184075258845bb6df73342f418717f7b5f3a308b45c1c2162",
-    "0dcc3f5d4d5eae18ad8ba5af712923c2cb5c11c84e532b204be6f20093aa81fb",
-    "f57f12b98919726e011e8fa3e8841e38fe83462f1fe78846ad182ae7b714cbf0",
-    "2cb097f72d2b080de79f94fceb9a22a174878836a54801d01b61076829847c97",
     "86785de4da7cc3e31a499d3cecfb2595c030794ae0c2de91271657383021d3c1",
     "5bbd290017da983d8049a34a8468f753ff1597bce59dac4e9a23880e7b4db374",
     "fbfe25bc582afbabf91e0e3e18e67cc4f3f011ce84487965e3796be9ca7810db",
@@ -4000,12 +3995,14 @@
     "2d07b9568036dccb8c87a473195c954c2de804dda1603e82524975cf15dce513",
     "9414f8d0efd7db244cd0874e58e5cc39ba512bf1454f2457416ba3a3fc55cceb",
     "54d28fa706d32952084fb4a5e8e3564715436aadd25ed6ef729b8e61b0350d64",
-    "b2813c21c2c5d085ebb350e340b89c2307c47ebd49a2cd087685d5f3b5f8f4cd"
+    "b2813c21c2c5d085ebb350e340b89c2307c47ebd49a2cd087685d5f3b5f8f4cd",
+    "4334c295e9ba3464dbe2a2ec07a0d3f4e55c9fb450e65b8ce04b20f64c722584",
+    "c0c51a5467d608889a4fd3c8268899a95eedac0a54cf73d02b3e8c9653d81e64",
+    "78930f106ba5d83acfe0e367bdf195b6800634439fd4b8a18ee738b0b3f971d3",
+    "e7dcdac4eefb35f8d47d07406affe82c5277b9403a1c59632e9e6c0f1dad401a",
+    "cddfacedb86b545f43ca3b6d038f41497e04c99a68a1d8c5c010ec1952194791"
   ],
   "title_hashes": [
-    "d1bfd41653868246112c6a5d047ffa9cd9e5ad365a8c13932142850ceda300be",
-    "0aabaad6f7370409a61ef7c530812e382d81b0085fe8443ac663d82bdb971ccb",
-    "021bfeb89f863f169b77430d76b9b52d60ec79941ed178c87936b0f949b6b346",
     "b5edfaf83dce29ae72fb3a8804e5064de5abe44912087c6eb5ebfdc55bfafc57",
     "3a31a9f9aa1fd75b8eeac0f7268e56eef29170bfe9c939d2f4b5e0241ea32172",
     "742e1e6aa1fb22c5881d339183bdca52cae5f73f7375b253f283cb455af539ec",
@@ -8002,16 +7999,12 @@
     "23aa62fa11ae1abf5bf504b762a858bb1d85a121e5e7360f63d630524b910da0",
     "38de435aa500edb23da6c444d09c189352c1978577490bc0e5a95dfc375affae",
     "74557da8a0c4d6404b5c99c59b3e22bff79497f523b176f96bd245014b819a2e",
-    "6b52c3930e86ad6a15040de00499db87bed10a1f66dbd5ed8efe2114e8b6cbd7"
+    "6b52c3930e86ad6a15040de00499db87bed10a1f66dbd5ed8efe2114e8b6cbd7",
+    "4926918b790a4b92934184648edb39a628967ac693abd88ad9f86697d3c3070d",
+    "9be312e04a1918de4e6422b5ee299e41e67da57ae456c78a74829f229215fa5e",
+    "edc18e60275d26a2b6eefa39afbb99cfcf105cf378b9eff69acbe9a431d9c4b4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia Takes New Steps to Keep Chips Out of China",
-      "title_ko": "Nvidia는 칩을 중국에서 제외하기 위해 새로운 조치를 취합니다",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-takes-new-steps-to-keep-chips-out-of-china-video",
-      "ts": 1796932595
-    },
     {
       "source": "연합인포맥스",
       "title_en": "트럼프 \"연준 금리 정책 미쳤다…증시 1천500포인트 끌어내려\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "인도 IPO 자금 조달액은 1조 9700억 루피에 달해 2025년 기록을 넘어섰습니다",
       "url": "https://wallstreetcn.com/livenews/3214106",
       "ts": 1796989120
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "国家统计局：强化对经济运行的监测分析，加强对扩大内需、就业、经济转型等方面的统计监测计局：",
+      "title_ko": "국가통계국: 경제 운영에 대한 모니터링 및 분석을 강화하고 내수 확대, 고용, 경제 변화 등에 대한 통계 모니터링을 강화합니다",
+      "url": "https://wallstreetcn.com/livenews/3214107",
+      "ts": 1796989212
     }
   ]
 }
