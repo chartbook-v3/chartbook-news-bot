@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796991043,
+  "updated_at": 1796991195,
   "id_hashes": [
-    "7af43e43305c905696b32b269351407cfbd069fde44d039bab1fdfb363632784",
-    "3af032cb8c7d48ed58e8d18248d526f39d9bc5a250bdfaa268c9f4bb274a30a4",
-    "58c0752091209aee342bf7132ba159f90066b4e7715e201afb2e242755da4391",
     "1cd7a63a4a96b7f9ad2850b547e25c1aa1581a6e85dcbc5c645bd81b1942365b",
     "39ca3544453b1771f7a5eb3bd4ed10c9c23fdfeadd31797fb8ccf1130dea30a4",
     "f977bd9c01a0b9f0b97516295ce490380ed878be574fbb296c976fc94d3f8717",
@@ -4000,12 +3997,12 @@
     "f9b8335174eb155f4d3b973f0ac20e26b45e280cddb340d8e8b115cd2ce1386e",
     "86d9602254ead9c8184a179eb0d00f87b3bc6129dc78a81158180d65b004e0f5",
     "39c9ef5c4ad3863f87e0eea8ccd660b316528e9c6f9ba19acd338e88da364a4f",
-    "6acfbb519a01531e3710732bef57f73d6cb1d61d28ddee1d01276ff87799d328"
+    "6acfbb519a01531e3710732bef57f73d6cb1d61d28ddee1d01276ff87799d328",
+    "e1ae933b9b689cf6ec67e6cd7248b67e72a3cb8a97161fb35274db3f63151bad",
+    "d7adfcf7692e9f64154679c84c08dd587707f277f7c36347e88b0c5fb4b6337d",
+    "a756604a7fc150bd2b679a473ce738411eeb82178c42c06e350b325155cd3e7d"
   ],
   "title_hashes": [
-    "b613af8aa4de8529964e551a429f48aa5583abae6e50cede2e5dff51e772979c",
-    "7ea3ef1024129444fadb45cc1c71c53972814f591861584eeafcd1d0a56ae58d",
-    "1417ae09de79837e7571b9e041fcc07e4e02e561911129170da2013ed487b75d",
     "e0ac306cfe9da48b788e54e73b19460debeb878f52578db9936fd59a1a1c46fe",
     "8cba6b215350ff363e5215a16aa70041d826f6bffbf5c4fb4c83d554258e2dfd",
     "142fe72d3313cdec19f04baddbca8045cd959eaf485197f8ff3f24a09cc344cb",
@@ -8002,16 +7999,12 @@
     "716b2d59ccf8c370a171238536711d98d168d90a5beff4575f3364a7cb8a5b0e",
     "636474ef6ad712cbcb53df6240cd8e4955694213fe0492e40f511840f7a28377",
     "5b7dd0162350434a54e732c49e6d8176c28dd1a1ba67766ef8c98b94031cc685",
-    "0ead2de175273a8b57b6f981fa0e4d1c793328816016ede20bf30bbc28531b9c"
+    "0ead2de175273a8b57b6f981fa0e4d1c793328816016ede20bf30bbc28531b9c",
+    "69ea442549aefac4eea407e5b26744dc145b49575b306bb8c99aeace9ca82d7f",
+    "9f34b27c15eef6521c164c3381b9596a84c0f1040be98f8095f33de33ecf9b6b",
+    "477ea096c08646faa23b2c92850462d25d2be441eaa4c3cb02ca31619d2a2162"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Rahm Emanuel Slams Trump White House on Nvidia Scandal, Corruption",
-      "title_ko": "Rahm Emanuel, Nvidia 스캔들과 부패에 대해 트럼프 백악관을 비난",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-10/rahm-emanuel-slams-trump-admin-on-nvidia-corruption-video",
-      "ts": 1796933190
-    },
     {
       "source": "Bloomberg",
       "title_en": "Popular AI Agent Instinct Expands from iMessage to Android and Own App",
@@ -15004,6 +14997,13 @@
       "title_ko": "캐나다 TSX 지수 선물, 유가 하락 및 연준 긴축 우려 지속에 하락 추세",
       "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-oil-retreats-fed-tightening-concerns-linger-2026-12-11/",
       "ts": 1796990917
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EU'S CHMP GIVES MERCK A POSITIVE OPINION FOR LIPFENDRA",
+      "title_ko": "EU의 CHMP, 머크에게 LIPFENDRA에 대한 긍정적인 의견 제시",
+      "url": "https://t.me/marketfeed/1095063",
+      "ts": 1796991194
     }
   ]
 }
