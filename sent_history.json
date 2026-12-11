@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796963318,
+  "updated_at": 1796963482,
   "id_hashes": [
-    "d01415be5a26a4b092ca869ac37c2e854ee38a7b714c079ce3299efbeff85dc6",
-    "dcc202991efae76da452c636877b6ed9f5c363dd3824ff673ea6d3d52c6982e9",
-    "2021e796c28053028f826b5deff08d4100d1ea917f5a00f6b386a65ede7cb815",
-    "a8164faac38dc67a068680b4e23b76f15712ed329125ee3c8bb59a3782641c23",
-    "fb8de107ae5c3b9331f2d588b083c3f69972e646b7ab5300140019b46a78480d",
     "fd0532aa4822f1cac92f33d4a4188b7da1b65601aee14db0f5aaf8735817f1c3",
     "c0c24312d4b7b983f9ce50d8890d3a007f0e909eaa704c134b817e7573308be3",
     "4fb5365158015a74c9f56a55dc6ada5e50f67cd65275d07c20a54407ae49bd4e",
@@ -4000,13 +3995,14 @@
     "2202c33851827b0d7a9ceeb4a12bd42e4a905cf0a952bc8b42b02934a0fe6b97",
     "6f7e06d98c32706e35816f877e03101cb8da5f4d9af27292bb2ca3cf5e217acc",
     "914bd248a8c387fddc40c57557485ad5b549d052588bb7fe937bb4a74390f60e",
-    "e5221c5cdbfa3cd0aa0b27f8d6ea5efc3dfdaabeda4bea17d9ff1966332a6446"
+    "e5221c5cdbfa3cd0aa0b27f8d6ea5efc3dfdaabeda4bea17d9ff1966332a6446",
+    "292e40ba449758aa4d22876c7cfc4bcf0d095e1dffa12c025a9e7974c7f594fb",
+    "77cc8315c1564e7da67bbae77c488ea108efa6ff7eb276f8fcc36d8ed649a194",
+    "8432d9248e582465204afe9919aaaab6788ab1a2dab721f8d74454a92bc6be07",
+    "039dca779cbdb8a01417b5050ee3a37d43507343fb1d2e69bd4717300213f7b6",
+    "352e8c888643d3dc49b03300fadfe9e03c3dca8d0444f78c72cf275396c1e5ab"
   ],
   "title_hashes": [
-    "dfb89a9e61bcd08b5f403bb2648ddd89cd77472a30c2d00056d18403e6757fb0",
-    "80e93269c80149313e6358cd054a9a72446984e11c5887e5d82d1207dd3a06c8",
-    "b71d17d99172660e7c13e12df5d5a578377fa6a2af4f70a7aaf4bda77d2574e6",
-    "4e46f1b0bb2065cba03c999e1602eef25864480e5428c7d38bc2b5d6905313eb",
     "bc332b94aaa30b373190924971236691c7db295af0c7b3ac37d0c54c5fbe1e0b",
     "f04aeaa9a52fa762672e93aa7c05cd02b14f3b1a47075808f86b397099204122",
     "629433c5429999a87a3ec643254dfcd844df9c6ca675aaf28e9b33502be0f509",
@@ -8002,16 +7998,13 @@
     "b4943391e9b16378792dc5f7e11e11fb032e9922ec2ef3b3c60ddeed7caac613",
     "b6d72bb53fe79a17ddef92e34f34923832965ebb0015d3ffc5bcc3aa4b3c4570",
     "c3c33f2aa785b4b753e80e5112b496e73060e592a19787102069854e57cb3c8c",
-    "f3fb50761bdff25bb8fcbc479872f5eae68abda11b2efe7119211fe6173a956e"
+    "f3fb50761bdff25bb8fcbc479872f5eae68abda11b2efe7119211fe6173a956e",
+    "4226f653211e6b0a53b899f3bc00de605cb10d81abd62fa988b0d6678343c06d",
+    "9041eb9ad7e9c0210dadb4014731f6630bef16e33760df46f43fbe24a752384a",
+    "33faebe448b443f2d2df69db43b31f920c86d47a5034f12cfffa7ce2516cd331",
+    "0dfeb2ddca52e6fd97d89aadc5fcd99cfe1a7fb51f21bcd84892b037e55552e9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Stocks making the biggest moves premarket: Broadcom, Adobe, Target & more",
-      "title_ko": "시판 전 가장 큰 움직임을 보이는 주식: Broadcom, Adobe, Target 등",
-      "url": "https://www.cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html",
-      "ts": 1796905986
-    },
     {
       "source": "CNBC",
       "title_en": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
@@ -15004,6 +14997,13 @@
       "title_ko": "JWMT, 다음 주 코스닥 상장예비심사 청구",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=66711",
       "ts": 1796963317
+    },
+    {
+      "source": "제민일보",
+      "title_en": "스페이스X·AT&T, 위성통신 주파수 확보 경쟁…스타링크 이동통신 사업 주목",
+      "title_ko": "스페이스X·AT&T, 위성통신 주파수 확보 경쟁…스타링크 이동통신 사업 주목",
+      "url": "http://www.jemin.com/news/articleView.html?idxno=851285",
+      "ts": 1796963481
     }
   ]
 }
