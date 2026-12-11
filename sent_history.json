@@ -1,9 +1,6 @@
 {
-  "updated_at": 1796961477,
+  "updated_at": 1796961635,
   "id_hashes": [
-    "998a77c4cb24caf869216b83366c0ea5393f470e2a4fb74988cab003fdabb989",
-    "561554fa5a9750db5db735f4142ce8d561e233c69a7aa95fe8097eddde80ef2b",
-    "20ed9143e076b7cdfe18d41d7c32fcd15d06cfb61f9b31003e60f8080a71d584",
     "7fb16f90bd60be89213fa5f268545eeadb9fb7993880fbe21d5fa47eced14f70",
     "5f223576beacf77b3950e46ac9031810decbd373756a2b2433475b9aa6634964",
     "b00b92cae6760f8dd71940ac3c7b1632ac1277ada702a3aadeccfa61a23ba2fd",
@@ -4000,11 +3997,12 @@
     "5e7d2a42f649221bc29aa055edde87b42b6c405f5e0eba847f404eda97c2ecab",
     "782330d4c2af76d4f1a7cab9bcb75dd4e40d96f292470fabbf3454d4a4b51a33",
     "3728f9e84175137a82a57ecf634b1e5b49e6b2ea54d312424f3f202fb6ec5d2f",
-    "926f2f03d4234b6da6758768ac409dbfd8e1d0bc6b3a27e1b00668dbd80c2c42"
+    "926f2f03d4234b6da6758768ac409dbfd8e1d0bc6b3a27e1b00668dbd80c2c42",
+    "5b466cdcbb36a9111bb4c4362afd483cb15c0d20d21ef466b49eef0567534c3f",
+    "1dd4c415073b8c3ae6570159c94efa22dfde1ff0b4ce93817b3f49bf442957ef",
+    "235c87e90e7ff7721ab8fd5c5f497ce3cb47012a4c5d76c0949f53cb2025bc00"
   ],
   "title_hashes": [
-    "e9c4878d1978b9b7f98d21cb8029d60311d3db0c1a0479c010fa6f9dbbaa9f72",
-    "f362d5d2480df9b607720f3f5c3e64d680809e0df3ed5a60a0018784f2408304",
     "36cb20f9ad9a860beec9aea908c4a47c690e0d6eb4aceec3c22338ac6f6ac019",
     "0a81e9885609984a2945f29714976a6245148d99da5695ef929dbecb6b44c4db",
     "d23e0082d5b384c19d039785b51028f0a154ebcce0f5e78ffdc235fb26191ae3",
@@ -8002,16 +8000,11 @@
     "1162f1883872ad9e924e440e87f9436f2734889a4c3e5c3117090de067c44887",
     "84cadcf814caefeafb996f4226960c7ebb78e6685d84e91211adfeb0a21d5bf1",
     "3880c354269f329401f81582844257ec655e9a40464918ba5908d5a3ee2c4ef0",
-    "6a4a3b2c279fa5d0a5cb7e71c93e96674cb7114252dec502db2c9f8d0298e432"
+    "6a4a3b2c279fa5d0a5cb7e71c93e96674cb7114252dec502db2c9f8d0298e432",
+    "47895de48c35660635c11a5d1421ca65bbca12464344b4a7d2e363613802ed8f",
+    "fade3390c19a26efaf7504fe562627924324006a54f60d196581ddd4cc50e049"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "🇺🇸US MARKET MOVERS🇺🇸: ES -0.7% NQ -1% RTY -0.6%",
-      "title_ko": "🇺🇸미국 시장 주도자🇺🇸: ES -0.7% NQ -1% RTY -0.6%",
-      "url": "https://t.me/marketfeed/1094347",
-      "ts": 1796904962
-    },
     {
       "source": "Benzinga",
       "title_en": "Tom Lee Says Inflation Could Cool 'Pretty Dramatically' in First Half of 2027, Potentially Changing Fed's",
@@ -15004,6 +14997,13 @@
       "title_ko": "네비우스, 개장 초 4.77% 하락…브로드컴은 5.16% 상승",
       "url": "https://www.tokenpost.kr/amp/news/market/453308",
       "ts": 1796961346
+    },
+    {
+      "source": "WSJ",
+      "title_en": "US CPI DATA BOOSTS RATE-HIKE EXPECTATIONS, PUTTING ASIAN CURRENCIES UNDER PRESSURE",
+      "title_ko": "미국 CPI 데이터로 인해 금리 인상 기대감이 높아져 아시아 통화에 압박이 가중",
+      "url": "https://t.me/marketfeed/1094866",
+      "ts": 1796961634
     }
   ]
 }
