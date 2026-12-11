@@ -1,14 +1,6 @@
 {
-  "updated_at": 1797018271,
+  "updated_at": 1797018428,
   "id_hashes": [
-    "86988fd0a4dfd561114bcc3e7e331fa97e23db6c2cbec1a24acdbe8a4dfabc2b",
-    "b632fe5b7f45cea833b88a604714336da2f9476ac4eb26cfc8b3dfb1def4f29e",
-    "6d10de997b685d07cbd6884cde9a9fb8d1d9465741a05ce830312fd78c6dd029",
-    "740dde6bdccad6785525cacfd514a071a6c9901ad59c97e272067b5f1fab4228",
-    "e46fc289649224c715211ba9e568eec98e9446522a892b0d997e7b1b63c9c4e3",
-    "c6d74000cdb7506bd0be48cb5bfaeb1b0857d8bd881adabeeed11b6d75396ee8",
-    "351fb9ee07239e35ded4548afe8ac4ec72b02090150d2bdbcd0288afbfdf06f3",
-    "8a1170bb88b6a30031f487d0702d0eecdb69777f27261a659bd8a5ccf7c933e2",
     "98544ca81864435d965b8fda94a138fc5d68bb0dc8795f05ec6548cea971cfad",
     "8da6481df0b41b9287dc712fe6000b4fd567ae8969bcbe86b78b09df8ab6c85b",
     "3f49e543ffc12c71b77258945ac3e6bbb9f931f5169ea1bdaf87acc4f7fc4731",
@@ -4000,14 +3992,17 @@
     "d1a5b4b293006effde059b3e971259f6fda385a43092a327246ca11273d661d2",
     "e5e3ae93085849d3e19a4f5db609ee290e47324b2a34d50bc7c27c31acd5a149",
     "53e85cae90d17eac4090ffb4d2ed78da23beb952da91f8ac930a064591404cab",
-    "b8157407e06b488d5924bd0b045d8910b5089aa3071a4bece83abf83b009a40d"
+    "b8157407e06b488d5924bd0b045d8910b5089aa3071a4bece83abf83b009a40d",
+    "27ac91ae16cf5fe84f8f525d2362c1d4c83a5dae49bcf7fd8225a7fdcdcf6937",
+    "b3e6223fcc07403a228f4851f3448b4f359499a0013236e6a2691520f9d38ae7",
+    "ab8407dda646b07c2c1c3b0a33c981016eb7a79e6ab91d00d37a575cc901707c",
+    "36c9d91ce6c466e581eebe6ec0d50e71441bd8f5993fa899c2f462a901aa0b27",
+    "81e361512a935a6fa44350b99ea03100f8772d7302bd13d92033c6fd21630230",
+    "9152fe9f4b09dbe4f17a5fb35a684051136257e4add91d651fe034e8c60a7f61",
+    "c424cc33468375933102f7f4dc1a25f8d3f699d9a16927c73037c5fa8d88e792",
+    "ddb2e2a28376bbdee37850c86a78e24b8265aa2eb0f720bcd8bfe32e6ce91ed5"
   ],
   "title_hashes": [
-    "4f21611e045c0306d6ec00dbe7f5f5539c52c9a84a7a00586c9d5e57911d55f4",
-    "0bd8486c13cc8f560e2aa3684c39166da5c0f32cfe9e3d24133d1a43849d6f88",
-    "f27551cc697cd8ecdf51a7e079749145282918ae04ccd858a9ae755fc2aa9cba",
-    "3c54c411bd019778421186b2de8fc3dbf3f7cdf8fcd26ec57c50609aa4daab16",
-    "2ae4d3e01b16fb833f24ca82beff84830366fb19179747ee02eeddc78c0efe76",
     "fc1eaeab098448a4b507e45f8e1bc7c15bbadd9e6ae26e7e58c99b165e8d0525",
     "ef9ac8102c439a85beb0846af106a45ac21139bbf4a6ccc9ada73fa8cb38cdeb",
     "4f8658ca51f8488aa3d6ab3f5e31eb12a150b010dba0e414dfa67668aa9c860f",
@@ -8002,23 +7997,14 @@
     "248f753b15b0bd09d202f1cc173fdd5b602dd0211657d480af8e4f7cb190ec6d",
     "eedbdf6fd55087d6dbea5cf2ef9f7efafbd055d6f8e758fa2832e1acb7b2307f",
     "9c5b5d001037f67ddcdb093c56d34c54da9ba062698a429b7aeab286e01ed0ce",
-    "72186cae16862e35618475f2b86cf221615a4bbe17c66a7523453ce4017c1a47"
+    "72186cae16862e35618475f2b86cf221615a4bbe17c66a7523453ce4017c1a47",
+    "a1ea18aca938a4fb93eb462a308b60de16eb31855dda808641a1a2a6d89b02b4",
+    "d09a709b2b3e14def51dde135fc2bec56ab94a17593fa7671fa37197f416d6aa",
+    "16b31d47bcefbb4c869c515a7e9e0dae9209518fa401ed94215fe5c6c13a590b",
+    "556fb542e4e602341a0606764ec8fb56179567e84951ecb7bf91d307871a2c2e",
+    "2ceee1c655a91a8997443e2a7a1dd5dbda694a6f87f36b8c185f9927c900c999"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Aspeed, Nuvoton face NXP challenge in Taiwan's BMC stronghold",
-      "title_ko": "Aspeed, Nuvoton, 대만 BMC 거점에서 NXP 도전에 직면",
-      "url": "https://www.digitimes.com/news/a20261211PD220/bmc-nuvoton-nxp-aspeed-taiwan.html",
-      "ts": 1796958343
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "ASE claims its failure analysis tech can locate package faults within 1 sec",
-      "title_ko": "ASE는 자사의 오류 분석 기술이 1초 이내에 패키지 오류를 찾을 수 있다고 주장합니다",
-      "url": "https://www.digitimes.com/news/a20261211PD205/ase-packaging-technology-production-online.html",
-      "ts": 1796958347
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프·시진핑 내주 회담…무역휴전 넘어 북미대화 중재에 쏠린 눈",
@@ -15004,6 +14990,20 @@
       "title_ko": "연방준비은행의 Cook: 급여 신호는 주로 현재 실업률을 관찰하면서 읽기가 어렵습니다",
       "url": "https://www.financialjuice.com/News/9890940/Feds-Cook-Payroll-signal-has-been-hard-to-read-mainly-watching-the-jobless-rate-right-now.aspx?xy=rss",
       "ts": 1797018269
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "EU, 대러 추가제재 합의…\"스포츠 대회 출전 금지·전투원 비자 발급 중단\"",
+      "title_ko": "EU, 대러 추가제재 합의…\"스포츠 대회 출전 금지·전투원 비자 발급 중단\"",
+      "url": "https://www.news1.kr/world/europe/6384607",
+      "ts": 1797018422
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Independent Proxy Advisor ISS Supports the Issuance of Shares for the Merger of Saba Capital Income &",
+      "title_ko": "독립 의결권 고문 ISS는 Saba Capital Income & 합병을 위한 주식 발행을 지원합니다",
+      "url": "https://www.streetinsider.com/Business+Wire/Independent+Proxy+Advisor+ISS+Supports+the+Issuance+of+Shares+for+the+Merger+of+Saba+Capital+Income+%26amp%3B+Opportunities+Fund+%28BRW%29+and+Saba+Capital+Income+%26amp%3B+Opportunities+Fund+II+%28SABA%29/27466852.html",
+      "ts": 1797018427
     }
   ]
 }
