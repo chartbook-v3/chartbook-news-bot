@@ -1,19 +1,6 @@
 {
-  "updated_at": 1796966138,
+  "updated_at": 1796966292,
   "id_hashes": [
-    "515cc505ad930cd3ababca246f68743056469c90ae1b5c280ef0668a08e1f13e",
-    "e4ab1c2e935e43a8d8689ff2101864876e2ddd2a69f30baae60afd41b4fe2e9f",
-    "d8c57a6599cbb56943919a2f69a4f16e829825cc5ba778890b1a4bb6f411f389",
-    "151e37853c28ae0a23dcef5f9ae8065ccc5e44904322086402beada676d0c137",
-    "8e4837278ae74d58c28867285a5ca97658ba6dd593bb47e8c5e8144b49135419",
-    "489fc92764ed721e376c1fed3c11d4aa5a4f9927c7ae45ced1a24361b59c756a",
-    "9543a18f82c6f4bbf077725b6dc502bb5ed4ca1512a302d963695de21b64ac83",
-    "b7eea1c3567f3735c1d9dd1c07b90693bea4937c26b2c77e95a068d2fa01efa6",
-    "bc9b5af70e3dac75f86f89ed9c2b91dc5b789baf908fca293f1acaf3333ae365",
-    "c07b1741067dffa537b75faf5cabd7d925442f3912f1acadfa1ec612f4a6f068",
-    "d199d9194df685bd198e701df6cc7fd0cbce4e447b852f6ac18e555eaf1208cc",
-    "70704e065b287611cb42838de5177c9a35ad08c9255fa550d4085f4aadacfa7b",
-    "2b39b01b2a85280eec46a427f8b8c9469c654c80f25dd8ab91d39600be85e383",
     "54391053bb9a06cf3bc40633bfabef19bb69ebfd54df225dff01a08263b2b84d",
     "fa095eb90bfe860469c633f6340fc2a3b0f887ca9b64d61424171176b2de086b",
     "fceb9e7a6b7060ebe7ae9f091af956d280066c1c518231b324b86db86ab55d5b",
@@ -4000,23 +3987,22 @@
     "c227b2bb033dcf4e2f07e16ed87753d9a141c040eda5524fbc497a06ce51233f",
     "da7af5015e5caef6eb0d7dc84317c44518bc8aafd582216f1162c9ee9a916af1",
     "addff429854d7712c93d008aa87442cd8cb461f71805baf460613c80ff732ee4",
-    "8d4537d1021b8b12c41c0701ea223ad931bc1e234403f4db571dd2322cda6f9b"
+    "8d4537d1021b8b12c41c0701ea223ad931bc1e234403f4db571dd2322cda6f9b",
+    "188ecf83fdb703a741c382c7e2290efe0c1fa430054e6203d583eb2eea609b43",
+    "72e3b39601beea201e3634af86a7342feb734d70233a544c4db1f6fcafc6ae68",
+    "ebb296c757334e0e6dc878a2bb161ba1f17c441fb4122d483d5088dbbd0cf88d",
+    "883e8187d1d56d1a20de01518c76ec2d07d426d9352be89f41ac6e266e8ebfaa",
+    "755aa4cb436281734adcafb063fa58e9f3294bef59e202e78208f5071bc76ea4",
+    "b02115e282b62a110bea9d85ec3d3de737a767fe8f493e8a4afa2f5a21b2e926",
+    "c40d7541a4deab0b876f7c65eb58f52594dddde5171bd73c3ebeb2431d013267",
+    "58dd5449bc2347ebdb32fc8855c83a159d43f94bd27153b53346658f834ab39c",
+    "352bc6772e9dc044719d10ac2aac8cd1f5ad87c5e6614a2ed75db45e536c8f8d",
+    "d4d4c25bb772b0cbe6362d5b544edd2c38c4ee9ede5101bd023e3a4d61770897",
+    "887af88a83acb555e12b31ac948b20e8217ff49419918ee2487de18b0c06d57b",
+    "6e5b15c49520f751a1c8cbb82680dd069c7de2bd30aae4700c278aae2fdab783",
+    "05e01144f71600c7b67b8c71d352184f2758d568ea0730140334e7e0ed139739"
   ],
   "title_hashes": [
-    "835011bcec0a7040d2c3913f7906154d7d153ee221d85b788f3aebbbdc75797b",
-    "c8f61c74b23bb8dc50b0b8b24e3d652c632d28549bb574bd006ea7f15f3143b1",
-    "6ff20c7bf985e9cb2ad4892a163f8c6e8cba727547a5d2e803bccac4bbdab66e",
-    "b6c352970d84120c1ab975e311014a93094ae3e68129b8f135a85c9b88968d16",
-    "99f5e4493eeda5580467c32a43737cc0388bb61f76e4dd5816b09c8d09146c38",
-    "fb296c9ca41868f3054b6a0a53417796a31ec8237935f1ffdfd923098e2d143c",
-    "815443c7f967a6495b1b6ad907281f1021893634a83ab3442932a306f9f126b4",
-    "16f51db00f4dc6d1d9d356e8befb795403f0569246a703cb2cce44e1e519de44",
-    "261d2a8d0b324da8a8e5169386b8903eb628892e39f154a50a619d41201a8ca1",
-    "5a7e1922a2bccab5ff6b63d56917f04760631faebbffcce934a4d01a88dc81bd",
-    "0e7f7a6dc9e3a6da937c06c4be4c5bf512642cbc9ec445bb18d51447ac622f41",
-    "0a400c84d90cdb3dcb9b97dd79a1b702950ab29a226f10b2d2ad9639d36b282a",
-    "fb6c9aedccebcb174faab9ec3becc381dc03b3d9070c3b16f18a888e0898c181",
-    "20cd5fb17ce5963d784ed08fccc863f02034c4e4666983d62c5f08bd69cb1c9d",
     "22bf3a5e9fabcf3edbbaa4ef26a13e5eab46965d7ca8882c3b15dc9e1097d49e",
     "1b7dc9338df609c07058372426b27e0f6544fb23b4426a1b2122cec0fd17941d",
     "a701717b6c0549aa7737ed744ebef44277754451023f5ef38bf70c910b898a81",
@@ -8002,23 +7988,23 @@
     "8ee8944755b58d5f3c44aa77ec0c97077ef308af4695ee69e3f4315f5cda2027",
     "bf0d86eb6fe812fed806512e29b8d00f9b997b1232ba177e9f24e20bb8123489",
     "1b86de4fc36818dceaf57a9cea39b6e71186d00459a3edf8f07b3430a4283322",
-    "3fd326794f58ec02debd8752fd9587c6fd9e08a94f7cbf43eb73ec624c035207"
+    "3fd326794f58ec02debd8752fd9587c6fd9e08a94f7cbf43eb73ec624c035207",
+    "494721b558cb0134b9a74e59b87fa6ec37786d7488d6b2080d23c50dab71516b",
+    "86eb868120b93c9cc267c8a8e887c22573fba651c1b1a571c13d018da82faf3d",
+    "6830bf86657c1c65e6fb3b831faf3667415a6da232ad12dc8979ec74c04f39e1",
+    "c7b689c6c14acc87e9381eaa3188bad284648820352e6566575b39570d7fa3b2",
+    "12c51389af71615ccaf4970d386d6e3f9e25482099c731119635e6bdec0758db",
+    "18da74815305df7daa9ab07f82f6b57f39e4c9cad6c4301993505956410c75b8",
+    "7fb94c9790c221d487f6292bd0c8653c5ef97d3a50ba5b1dbcd404413464fd6a",
+    "f87024357e084fc572bac68e9c28452847fbdd7457129303e522aa76cd064018",
+    "7845e959ef96711000edd38b92e1bbb0eb95c7102aeff9b8dcaac113ca341c67",
+    "7906c272ac622083382d72a49ad0ecc4b1231fb60c8902b3b5f6f86466206be9",
+    "9d6338d7ce3a87d8706c9d30b5968e69d5fe89e7fab947e55845709c5bb1df9d",
+    "ae9622a41027b03c397e56d11e26a703105ee05642b847579d6068a66c2e760a",
+    "46ca0955a378b48c17065dd1a1f00f86fcf1328d8bba255aa40a193ccef5e5ab",
+    "bd9479c43ed795701ff5e96d9dff84c3b339b706e3798efd9f1065e6e7bd4186"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "FTAI sets 2030 targets, reaffirms guidance at investor meeting",
-      "title_ko": "FTAI, 2030년 목표 설정, 투자자 회의에서 지침 재확인",
-      "url": "https://www.streetinsider.com/Corporate+News/FTAI+sets+2030+targets%2C+reaffirms+guidance+at+investor+meeting/27459913.html",
-      "ts": 1796908189
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Alpha and Omega Semiconductor launches 4-channel power monitoring IC",
-      "title_ko": "Alpha and Omega Semiconductor, 4채널 전력 모니터링 IC 출시",
-      "url": "https://www.streetinsider.com/Corporate+News/Alpha+and+Omega+Semiconductor+launches+4-channel+power+monitoring+IC/27459924.html",
-      "ts": 1796908194
-    },
     {
       "source": "Barron's",
       "title_en": "Tesla Stock Could End Its Losing Streak With an Assist From Battery Storage",
@@ -15004,6 +14990,20 @@
       "title_ko": "문페이, 메타마스크에 은행이체망 연결…스테이블코인 수취 지원",
       "url": "https://zdnet.co.kr/view/?no=20261211141327",
       "ts": 1796966137
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "공장 하루 멈추면 1년 보안 투자비 날아간다…LG엔솔 사태 교훈",
+      "title_ko": "공장 하루 멈추면 1년 보안 투자비 날아간다…LG엔솔 사태 교훈",
+      "url": "https://www.news1.kr/industry/general-industry/6383839",
+      "ts": 1796966162
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump’s Top Economist Hails ‘Fantastic’ Inflation Report, Says November CPI Report Shows Prices Are Cooli",
+      "title_ko": "트럼프의 최고 경제학자는 '환상적인' 인플레이션 보고서를 환영하며 11월 CPI 보고서는 가격이 쿨리라고 보여줍니다",
+      "url": "https://www.benzinga.com/markets/macro-economic-events/26/12/64064657/trumps-top-economist-hails-fantastic-inflation-report-says-november-cpi-report-shows-prices-are-cooling-heres-what-experts-think",
+      "ts": 1796966291
     }
   ]
 }
