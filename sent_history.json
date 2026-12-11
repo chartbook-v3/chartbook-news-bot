@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797006070,
+  "updated_at": 1797006234,
   "id_hashes": [
-    "d89e9452906446518d132bb8bc64e5bb0f31bdcff88b688e1a4bcef366baa9d6",
-    "5fda808a239674ae0fb3b0b0583166fc1ef0cce6af0a9c147e9aff618306e57a",
-    "e1c65a25b711f9fe5549dab5a6f4c9890d4f51cfc1e5372456e0c459de9fef7a",
-    "6cd050d180a4e027f2e10b4ce8fc6f54e6a5563a2fac3f7fec26aa0c7b1794da",
-    "9d166026d67dfb226f1edc3917bec70b9bba3def92729d250ee3047ce27de165",
-    "fa3454afa8d5e941958783cba12f55a2f165aa268dbb3008864fb38277dcbc2e",
     "6a2f528af69bfb460e2b0a16335200b1fd438012fb248823944fc1e69da0c65e",
     "8992f0ceb68184bcf3a7d9ef645879d75afd5833e2704481f90c0233bbe83395",
     "a31bbb6227e4e5efc7ee417c1038fe60206ba13cdc8ea88715c94f94c58ed13e",
@@ -4000,16 +3994,15 @@
     "fbbc129ca8984a984e197d364a4799a03139f0f0d9125a36107f6f0a63550b65",
     "a0ba849f39cc0552e57ad12750f731b1c6c4f2674b7e1edbf7399672b6de1c13",
     "a42a8a68cfb7c1d4485a044d5e7525cd3692344f96ea692778810570464f971b",
-    "c6370dbe6679d4fbdb95854456837ef55b0f09721d0b3c02a27ff8cc0f48ab6d"
+    "c6370dbe6679d4fbdb95854456837ef55b0f09721d0b3c02a27ff8cc0f48ab6d",
+    "d4a1442b24bc258bd268c78c636a7d6c5795279b451dc7709a0a8332e2e2cb72",
+    "c8c9e7bcf26d2be265d7bb8b277773491ec7ded60a22739b5104e9613432a029",
+    "a96b30619306077b5bb3fdc53360da7b151e43dfc22cecc08d9aa4b699c5e2cf",
+    "292617eaf5e6c02006e82fb0db03cfbea429a4ed5f46678f4d313f18c9e3de79",
+    "d979c787f414239ebdf3a3f1c5c710b591c5aba9da97e77be77452f0cbe2826b",
+    "6c02f8160c82a0c0f39b701aaeeff4126dd3acba5b9d9c5d111ac026be72ec12"
   ],
   "title_hashes": [
-    "25ef1c88cdda076e0a47e7561258f116579a78fec6677be274175449c8ef83ca",
-    "d613d039bf687ba01bf2f4bf8d8a4dcca469e427e649c2922dea83e3aa94dc67",
-    "1dc9ddc5cd66addbefa7563cb48f74c8734ac7c327ef69a77c37bff59af00cf1",
-    "9714b6dd10e1586d565ee60ad143b05a6a360ead47756cb2a69e0ba02a26cfee",
-    "8d1af1608814cf5ec0d3be1a7b41c1282e8c58fe06fff7114ba434ea1ddd7cd8",
-    "943a63a07e11e82de6991e897c83540d7ee0c33ffacc1d2b3ba17118e05390e3",
-    "20f92962c17f2b8210b5f7226a41caee001bbe2837748e10581d84f3798bb2a8",
     "41391f6f0cc105d5a89157edd7ca6f8b04672dac3ce55a15f78a51dba17c027a",
     "c6ed53e90bf7ac76d53ccd9df5633e8245f4e2367b653be238bfc2f4fd71d95d",
     "fab22048f4faace59bd8eaa963420959d5ab43a984994ad249adf5475d67391c",
@@ -8002,23 +7995,16 @@
     "db146181f2a846e987f9e8a6633c874fc164a444dbfa8d22595f53448f5b06e1",
     "22c732247b77234efd9f07eb754261af32b04aeddb69760fa518cd9968ed9632",
     "188f18509b0d68b0954eb78822d7a23f4dfa4fdb09c9423621222a2ee001911f",
-    "fd9a8539ef5e4aebdc42943e3d2ff7fc13cb47036341f97719c617960c8cdb29"
+    "fd9a8539ef5e4aebdc42943e3d2ff7fc13cb47036341f97719c617960c8cdb29",
+    "30bb4c917975c5aec57df48379361a97b60b24558cc1fe99a4cfc7005ce34adb",
+    "de8424b0ac5ae517b55d26b7afad4a4aa9e176c5b00f914e2bfc2f97b81ee6ee",
+    "7f0afc4f9ad5008eff90072e0f92f161cfe554ca0a480dfc2174e4d274a92ec7",
+    "5fc3fa4bf9230a0ceb96b5340ea516cbee46082df741c1b0deec2032c3dd4c04",
+    "f8d9ad2da04f2f388e4b58ae2d42e74b0bbe70848fa3946d03d22d645baeb616",
+    "04fc6ea824558a74da840f0d7fa1a49af711280b3578c7ee571489cd821a7f93",
+    "e79bac84384f3c5526bfb6d1b22470c48912ec2f2119781c014a471cff0dba16"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Nvidia Shift to Renting Out Chips Could Ease Neoclouds’ Credit Crisis",
-      "title_ko": "Nvidia가 칩 임대로 전환하면 Neoclouds의 신용 위기를 완화할 수 있음",
-      "url": "https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis",
-      "ts": 1796949023
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협업",
-      "title_ko": "시높시스, 반도체 개발 시간 단축하는 시뮬레이터 공개…삼성전자와 협업",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/11/K3JU3A4MSND7TNCGZMNGAC37SQ/",
-      "ts": 1796949025
-    },
     {
       "source": "인포스탁데일리",
       "title_en": "SK, 실적 턴어라운드·주요 자회사 지분가치 상승…목표가↑-흥국",
@@ -15004,6 +14990,20 @@
       "title_ko": "이란 전쟁은 끝날 것인가? 두 가지 발전으로 희망이 커진다",
       "url": "https://www.benzinga.com/opinion/26/12/64080306/iran-war-to-end-two-developments-raise-hopes",
       "ts": 1797006013
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Airbnb Analysis: Will ABNB Break Out? - Airbnb (NASDAQ:ABNB)",
+      "title_ko": "에어비앤비(NASDAQ:ABNB) 주가 분석: 기술적 돌파 가능할까",
+      "url": "https://www.benzinga.com/trading-ideas/technicals/26/12/64080612/stock-of-the-day-is-airbnb-about-to-break-out",
+      "ts": 1797006225
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "NASDAQ 100 EXTENDS GAINS TO 1.5%",
+      "title_ko": "나스닥 100은 1.5%까지 상승폭을 확대",
+      "url": "https://t.me/marketfeed/1095257",
+      "ts": 1797006233
     }
   ]
 }
