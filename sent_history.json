@@ -1,12 +1,6 @@
 {
-  "updated_at": 1796989734,
+  "updated_at": 1796989891,
   "id_hashes": [
-    "ffee8a78e31eebddcfdddd5f42746ebcc47b56b1f3b9d8b348f2ce91bc633f60",
-    "63e14c2d659b8418e1ef2bc9d647ccb93016b17dc73dc9ab0f4f6203827d3891",
-    "2cb3b9a343853116bc405ca37dd0ed54c96ec5c1e4a3754defa604dc8285f155",
-    "7c0735788fe58c49cc9ca936a2b24e5c5b676512c06c1c01543cf2840bdd0bf6",
-    "e179f13f90b5d96c38b2490c94bdace4ae06ec49f071a54e43cd9edaa90ce586",
-    "f3de383e1132a0c318e2057075414c573219b50dd1b2406b198ab0060ed68e0e",
     "ed6fc70af501f8d56572dd8bbdeac3235ff0a4792d856ccb708a19b0252f2609",
     "6abe25dfee23085db03e14f75dfa364cd8035bd206c1b35b21ee116311cb5d5c",
     "f12cf69d457fa9de46188d4f2605f242f64f1f13aec0908a126f75fe9e7aa13f",
@@ -4000,14 +3994,15 @@
     "50384ad9b0d3166c4ef51326457425d90b61935f69a4eb00738389c3b232073d",
     "ca06dabc8610fc7cddc4a97b1143f535fd9fe0e7de41c95f01a19cda8f476067",
     "e1b4ea76de6bc49935255d1b76d0e5a1b7df6473ea94d6486b9ffcc20e7080e5",
-    "881c469d53cb20bf58180162e1cfe8768947037e68ef41df68605ca660e459cf"
+    "881c469d53cb20bf58180162e1cfe8768947037e68ef41df68605ca660e459cf",
+    "3d5aedb992dc10026ec10d9afd4afd00dd65fe81e3fa4d4ad9fdaace24867a93",
+    "7ff62016e9809e9e0ab4c77144a5c406ded5291235ca7a0185f56386e8cd4594",
+    "9843fc45de88bbd72932aaae79d1dccd2f262e7ce1582b42c2ab3ebe963a19ac",
+    "03f9c6b88ddb936bce975bca178079b2c226b9a01cdcf13444c1a9e4b6853bbe",
+    "cd52f069b77fca805a7dfdefd443d1041987f8a8e27ad6866633940393a46c5a",
+    "db5325aadd7f7f4bc9953afde53e44135d5994fccf74be44c8110c52ab5fd249"
   ],
   "title_hashes": [
-    "18e176da0cdc67fcde026f8dd45b4560f8acbbc591b615f7af23afa6e0df05c6",
-    "915652a3c110737d6785559ce3076f92d5bd4f0ae27a149ab98ae8cb1049bbfb",
-    "ca734108029d577b254e23c3ba32435fb1c0a9254cb3ee1e7a8f24db6def395b",
-    "6883ba9108c7f13cab6d6cc2bd76832b3b6ddc58a26801f158ac8e89e4bac24d",
-    "663df4c16e943a977bfe9396a67af8a805badb3bc62540574146ac638fe40360",
     "504587d365c767a7ef1fc7694c4b71be5410ea357b30a585a333cd1ee8beb32e",
     "397b2a3182a8f10ae5a92d512b57660b3934714ce130cad143fc9049506d372f",
     "ef7f23b50b5d6f83e0848cae0c87af9e7afbb64b98844078fcde50d7a5f23f24",
@@ -8002,16 +7997,14 @@
     "f83de1179f0a975aaf563828c26d444c21725a9fa2e75cdd8287c193718c3d6a",
     "8856d7da55503762f4b7145730d5c186c6e66e1b5d67a73a031d470300f00121",
     "ad4b615bdd6fbdf9d1f240c321dbcd31006e2b7262c50c18d5f7bc8f4af1ceb4",
-    "3f32634edbde609757e319595530bf565116caafbd29b0331e8819ab37666de0"
+    "3f32634edbde609757e319595530bf565116caafbd29b0331e8819ab37666de0",
+    "ec49a84e864b2860145ec47b04d83dd85b66bd94d660ca4df436255e4a0d3e80",
+    "05c1552c7cda218a8f299c8d456e1c8b43ab4fc280b7c4ee1f33ec80257eaa99",
+    "df52cc6c5e5a2d391d5d38a670c79fbd1868ee894ded9882bc296cfe8f2cbccd",
+    "b91aa9d5ddff0f8b73fd7359e894ab1c5ece6f0a17ac8e005eb18f1231c686e4",
+    "9cbaa65ab876c97bf4819ebc89ed2c24078878caedeb7a1f48b77200dfc98ca2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Kevin Warsh’s Favorite Jobs Gauge Is About to Break at a Really Bad Time for the Fed",
-      "title_ko": "케빈 워시가 주목하는 고용 지표, 연준에 최악의 시점에 붕괴 조짐",
-      "url": "https://www.barrons.com/articles/jobless-claims-kevin-warsh-fed-jobs-data-9363ac55",
-      "ts": 1796932638
-    },
     {
       "source": "CNBC",
       "title_en": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
@@ -15004,6 +14997,13 @@
       "title_ko": "나스닥 100 선물은 상승세를 이어가며 세션 최고치인 0.5%를 기록",
       "url": "https://t.me/marketfeed/1095056",
       "ts": 1796989672
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SPOT SILVER RISES NEARLY 3% TO $44.37 AN OUNCE",
+      "title_ko": "SPOT SILVER RISES NEARLY 3% TO $44.37 AN OUNCE",
+      "url": "https://t.me/marketfeed/1095057",
+      "ts": 1796989834
     }
   ]
 }
