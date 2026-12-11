@@ -1,30 +1,6 @@
 {
-  "updated_at": 1796994194,
+  "updated_at": 1796994360,
   "id_hashes": [
-    "4df50de10eaaba327928b5dff7d3607661de839c2302a35d36931e322281c365",
-    "f9f0fc21bf0b9dfcc44937806942eeb50da8e1345b472e15a91bde38531538fb",
-    "3fb288fe010c3b0330458e5a3d8667f8f307593a5f97a94230427643a4690dd3",
-    "8ec8195e0e096151416bea3d1fd8df4496f29d41d4adf7b0074912c443056361",
-    "92e8752865b77ea5d0dc96af64d9c9a6490ab5b13b0891fc3cd1e775f470c78e",
-    "ad6132f034120a0d87afc542aab265dfa96aecc7bf1c63062d75f6fba705493f",
-    "dc91e756f839489a7fbd974c4dd8772006c668bce8b2783dbbc615adffd2e05f",
-    "a6cc9c27fce4ba7841f7abd6373888fa8235319699b3d8f2d233d77f414cfe04",
-    "9abc5dddaed3664229f7b4eab7cd8426f3c33a28253513ff2b9fc4c3ee0a6131",
-    "6e759aece364537b4b59d8d3a06923c22287670c3f65b2c434bbb85ddb5d63ce",
-    "d42030a8af9c5bacf3fa1a580ba6a91cb1ccc14cdd409f1a3ba02e9923483dc6",
-    "c0f05ba370d78963ec383080452a43f821496855cf292fa5c3e20017c87c2ea4",
-    "60d7031a30af0dfec3f19a775371849079089d7a342407043de24602aed0bc11",
-    "101d2969dc76f050b390c89a192aee90fdf1e42b09a1700fcfae070f0fb6184f",
-    "f28f34b248efc631262248b08c4523070d234b73497c2aec30eb545b4890c8e9",
-    "69e30d7184571402d5ea90920126beaafb7a289070dfbd1c88db7f8490bd0515",
-    "71f06ebfc551002d88a95af87ce9fa9d482fce6d9c3783bf25fdb3b1c6304610",
-    "8a2583b06033e5498cb483e2ba9dbf9ae5df53c0696d7b56e1cff2f6b2bb3286",
-    "29d823b1b18800722cb70a81f0f871a5e02e9d7712cfa15eda179a4c09074d04",
-    "f57276d52878008cfd09039c72cfb9d61a5504b90f77c1ee724220a60928ef56",
-    "1a888dd07ca10c0f4bcde68feb15641aa3945e903ab19644163d8bbd2753ba63",
-    "060307150b0c427bf904bd2360fff977779b70a85aa6bc9d7486bb9121895627",
-    "e0ef7ed5d858a5f0995221015f4b409fc70dd5bfd7d2a35ec272f3b1de061b29",
-    "8336a528919a9d0f79cfb9985bc0768015d5383e6f951a1d4656dc1d0c7c103e",
     "7d68c9b3a0c855f0677e5300a9df5ca9d0a07c587547f91d83c027bc889a6cef",
     "fe3464e0a00bbb919f04801f232b18594029bfd2d6caec765d579f880344137e",
     "b3b639c448986fcaac7680e5c71a8701ac4dcc4929670dec3195a53b6801a3ef",
@@ -4000,32 +3976,33 @@
     "a03fa9a876fd1b50e4c6e3df2fbd7b86619e4b69d85daed37190ac9a91265ed6",
     "32c235437573b6968c478c79f4cb14a4d0f575385523a397200dfafc9ee59856",
     "be43438521b87dae6dc1e8486e32275b4e629a6660bbf005a18f7c12561bb316",
-    "11ca017188be55ab72104a135b0dc0e63b3ef8cbd1eba01e6b422d096bc512d7"
+    "11ca017188be55ab72104a135b0dc0e63b3ef8cbd1eba01e6b422d096bc512d7",
+    "5138b6e69ab453d84dde9a1c71131f576836c82475f720fb599c87382ebc5bb1",
+    "b81eb6603255e10563420d927271d27299b2e7af9b30f9d0fb1c155100e11d68",
+    "86bccc18a522f2df1e6d313c241bacf1d7d3cd8f280a4425b5657f6deba5b645",
+    "e8f7dee04e8c5c6a618fdc6bae43827a154c6cb638f2b2eed46bcfd628325f2d",
+    "076a1cb6d80ccff0c3201c7a9de796a43f96e855c2a59b0d99bb58b6d0809f17",
+    "d36ea65c1ca23f8114624389c2565f12966455fe6b72a61ffba743734cd40851",
+    "0c1ac3d1b6c2fbb9e271193937828704c071c1a0b704148269bcbbde6208b96f",
+    "19165ea96f440f5ae4e9e67574087b15c9f4ecab026ec572cef4cc6adb8c2ae1",
+    "2b4324747de9f0b03490461312b1733f1dd5c567c309aa2eb7b467c096f123ef",
+    "24404b8ec60da8c9d4cdbe239b22c73393ef02144dd08d5fd0f79ae4cbc0f832",
+    "1957c39a8f5e113db06af836864c8524d7e375d7455e5184e860bef879a0339d",
+    "2f8152eef31c57fb237b7b88f0c3b0c990bdcf4f9e3e7a5704321e5ddb34b7f2",
+    "cd0e85692d953499b7353d4ad86d0a2c5bc18a8e342fef6d6dc57c276300b103",
+    "62fa80b0822772f4388c90a33693f2745cec31efc8b2c48f208f4a60207a2ecc",
+    "1722285228e4c5195cbb4b0c5ab952e7e4780e7a7a0b9686960eea9a546d4c45",
+    "7ba5b4545605853dbaac0404ba37a01f391516aa3ab4f804daf961c69a3858f2",
+    "f20b2cc4b12fa76157f436f95cd0f4bc0a3b450ef63be0cda75c35c9a09318ab",
+    "0bc138a40311d00034f8a91773f06bfa2f2b2768578e071215384490a1d8313a",
+    "0b946123e49016766dabffb24b9c7e8be9f5fb768111f55d31e72f564b0c8392",
+    "b3dca603c6bec7bae2108f284d0096c6506c03d4df9b57651a3be136227f6621",
+    "833ba39735ec35329d2e740c0ba79dbd81f332954b47b304b06495871c47307e",
+    "87bbe39033a11134f77d54588ead699120968948283700217e0bccfe9c3a6415",
+    "69be15eb7abb48066a23b4178d4f33d6fafde019d6548e5cbdcca58877811c7d",
+    "edcb7cf235e1d31ac91452674f721e491f025fe6dabb69f389848abfa7f2e9a5"
   ],
   "title_hashes": [
-    "614aa90e24acda16ae2378fd70da6327b32e57d57dddf6618fd192eb18005ebc",
-    "3d21cc1f8e24ccbf66a706246e28990a45c8271187f1a966a30a533ea68c1c4f",
-    "92d03c23135a02e305457e55e7f4d54079429268f03f51f5b388c76b45c50601",
-    "15d85f3ad0b789d4c459cc83652ac6dd599bb43221ebe85bcab8b4cd5d9f3a6a",
-    "e9daefb8806f1589089d632d6054563c5a91526372856bd7d0d3300d7e3269f6",
-    "eb7b72ea05e952b655b2fc50db1f0b0d63cd2a2f1846f6b273a8582a99fbf1fc",
-    "5a5922db06d1ab1137906f14269bf9a022fde221ce33d4f201f4b8ee55d92587",
-    "fc485f104b0c4cf037419bbce096cbb8831df65c55f836d5b739221651e32d34",
-    "62e492761f611b48e663b33f6b4d7095081b628820f5bc6012f45345d996d630",
-    "2543cbfdbf4871c93c74cb41dc4a0d6549b3b02008565a3cd23b2532d9b97102",
-    "05125c497ca4e08b6a73c3d7f070bd9d0f0d9a323d354333b1279b0dfb5d2da3",
-    "14c151b7e6802fef83c19cb255e0dde9f593f1b647241e1908415e04b9833180",
-    "c92277bb5e5c4675291cf02b52b4bec57ac53583838eef3e25a6aea33eda0ade",
-    "4de19aa4dade5aa927efd4fdd2e0d2d18d6448243b4a1019c944c5b800eba56e",
-    "6f35703b8a90f6c23a57af16d15fadc5c7118b39c2504c832e77ecd1d2af6c53",
-    "237ea4dc614fb8e9c7678962094ffe90b172e265c52aa6390fde0ab0490012b3",
-    "de6e8adfbcb7629898f7d1c2283cfe4b4323e64c6c8e65c528b286d537b901ae",
-    "d52244b7586e59a75aee36015aec9cf76c76505b6ced306ce424d9231034a341",
-    "1227d89e6f442d9b59006016df7b3a3bb46109c3b32660fc29d46cbc7f20c2ea",
-    "94af9b7c026028da03389905e17a75f8c6e0b1bbee6d11594f6c41fc946c6e41",
-    "26668eed4e5c1bb97b1aad9cbc2cf262239c6c51f6dcd8fae8725babcabb0124",
-    "dba128c5f18932388b0da071111bf122d879f2a4269f460545963b2caac04a7b",
-    "cc7572ee93f76ce61292f29fb38bcfd56811a962acc6b73890e106eebac26304",
     "23be163c250ced78919822acd61219348e29d86dc32158da692d8cea14b7304b",
     "79d2d11c49ed44e946e0f3653b600fab9e402b886c6a4a3621355716d047e947",
     "7036f5d7de75b6f3ffcf551d43d70394ca2fd3816a4c8d2fcbf167940e59a435",
@@ -8002,72 +7979,32 @@
     "d649ace020086915529b16c58567e70dd6b132ef5a13a12084c0afd7d912b559",
     "63a8a7f97563f9df8daa7238b0320574e84a763d8e192829b988bd25fdad0907",
     "7bac64edce20565ad7bfcdf3ddf06f9b7a8f765fca79a46e96380a1d971d1c62",
-    "7055ea58e153e02619be89e5761c2d76fadd3c6b7d2b569d72989c083d69a74b"
+    "7055ea58e153e02619be89e5761c2d76fadd3c6b7d2b569d72989c083d69a74b",
+    "d9d1192a9b062c2d57409fe7bbefcdea945ec1fe0e16d10493d6309fd16ecbb3",
+    "b41c533ead6575968a0b13731deb30fd7cc933c154a0773f8c331588e628b2fc",
+    "fe0e2744f8332c884bdf73056b999977e6369d5aa5fda37ef895c14a059b7703",
+    "d793c74e8caff9b46e62cb8a84b62621146b512757d6009fec1cf45f7b344c78",
+    "1a642e47ccd48829710206c04375dab11bdacc13c2f00f867894c9a5c28cf8df",
+    "9060d9a2f9e9b280dc891fccb0504ff1a1bf7b968d911f5774fbac2fc4287f6b",
+    "666589aa8840605bb1f9adf0f7a5a2cd486f017c8a80ecda16a0c2366de64cd8",
+    "87413963614a3b11044ececde94f244122bbff258d29ba985ad4995738f67845",
+    "11bfd86d243adf7e699abc8b481a8c1cb51f6a4594cd1caa387a90294437c21d",
+    "f9e5470dba371f584dd7538634fe5fd2d1b9b4305405da7990c64b2360dde67b",
+    "53c95ccf209a44e2e18b5dd61c62b6d084285d8b6a0a78781f750a0c1d6fda3a",
+    "2ab0dad62d8cb2c8b970d8ad52fb102a349498a000f6f43ea05a1d86fe38152b",
+    "74c3f755fcf19e4c361ecb6d8fb3017cae11bdd7ba5c340db87af07c2ee737a1",
+    "914a37fc0da4817584bd6cc9d5c74e6de2bfdced6f651e583b32d88997a1e22b",
+    "e06b592f2b92c36cd7c30c342ea6238ba042fb84ef25486fad0beb6181cf7a9f",
+    "9ff3ef22bded0de7fa8887a9c69b795d931460ca9c8b136684009141afb18e39",
+    "d59290f283627c518cfa25e59bc132684564f024577dcd2312aadabc2180fba1",
+    "b5b72b89a56304f8d8861d6f0942ac85b57f952c651ff69a3df5c6c379166f7d",
+    "cf0db6f44a0963e8bfc7c4b7b5ac23bf817121c05cc9e081dbcd6bbe8342389c",
+    "110027fdf19377f9ad7ba29f1b49146ffb1be99d4bcf18c887f67c3657b9ff46",
+    "b2b940cc9f720593653df1d038773b4a04518e412d0d837d10451dcc4bd4b22a",
+    "1105538821e16486c69ac4732f058a7525c06f417d1e00f2fe7e73d02b6d611f",
+    "8de6bfbcf1f5dc2f9d01a57d83a332cc56aeef141b58ff4039c12ef34ec78934"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Planet Labs (PL) Tops Q3 EPS by 4c, Offers Guidance",
-      "title_ko": "Planet Labs (PL)가 3분기 EPS를 4c로 앞지르고 지침을 제공합니다",
-      "url": "https://www.streetinsider.com/Earnings/Planet+Labs+%28PL%29+Tops+Q3+EPS+by+4c%2C+Offers+Guidance/27462772.html",
-      "ts": 1796936923
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Mitek Systems (MITK) Reports In-Line Q4 EPS; Offers Guidance",
-      "title_ko": "Mitek Systems(MITK)는 인라인 Q4 EPS를 보고합니다. 지침 제공",
-      "url": "https://www.streetinsider.com/Earnings/Mitek+Systems+%28MITK%29+Reports+In-Line+Q4+EPS%3B+Offers+Guidance/27462770.html",
-      "ts": 1796937010
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Surf Air Mobility outlines strategic plan, reports record Q3 revenue",
-      "title_ko": "Surf Air Mobility, 전략 계획 개요 및 기록적인 3분기 매출 보고",
-      "url": "https://www.streetinsider.com/Corporate+News/Surf+Air+Mobility+outlines+strategic+plan%2C+reports+record+Q3+revenue/27462749.html",
-      "ts": 1796937012
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Commerce: Merchants now can make sales in Google Search and Gemini. $GOOGL",
-      "title_ko": "상거래: 이제 판매자는 Google 검색 및 Gemini에서 판매를 할 수 있습니다. $GOGL",
-      "url": "https://www.financialjuice.com/News/9889319/Commerce-Merchants-now-can-make-sales-in-Google-Search-and-Gemini-GOOGL.aspx?xy=rss",
-      "ts": 1796937070
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "같은 반도체 호황에도…해외기관, 韓 내년 성장률 전망 2.9~4.2% '제각각'",
-      "title_ko": "같은 반도체 호황에도…해외기관, 韓 내년 성장률 전망 2.9-4.2% '제각각'",
-      "url": "https://www.news1.kr/economy/trend/6383004",
-      "ts": 1796937137
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Administration Stalls Release of Toxic Pollution Analysis",
-      "title_ko": "트럼프 행정부, 독성 오염 분석 발표 중단",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-administration-stalls-release-of-toxic-pollution-analysis",
-      "ts": 1796937139
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Marvell declares $0.06 dividend",
-      "title_ko": "Marvell은 0.06달러의 배당금을 선언합니다",
-      "url": "https://seekingalpha.com/news/4681366-marvell-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796937141
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "SPOT PALLADIUM FALLS 5% TO $902.25/OZ, EXTENDING LOSSES.",
-      "title_ko": "현물 팔라듐은 5% 하락하여 $902.25/OZ로 하락하며 손실이 확대되었습니다",
-      "url": "https://t.me/marketfeed/1094749",
-      "ts": 1796937143
-    },
-    {
-      "source": "Barron's",
-      "title_en": "US House Blocks $1.15 Trillion Defense Bill Amid Iran War Dispute",
-      "title_ko": "미국 하원, 이란 전쟁 분쟁 속에서 1조 1500억 달러 규모 국방 법안 통과",
-      "url": "https://www.barrons.com/news/us-house-blocks-1-15-trillion-defense-bill-amid-iran-war-dispute-32a59257",
-      "ts": 1796937172
-    },
     {
       "source": "디지털데일리",
       "title_en": "中 딥시크 IPO 목표가 335조원…매출 250배 기업가치는 논란",
@@ -15004,6 +14941,69 @@
       "title_ko": "메타 '뮤즈 참(Muse Charm)', 지나치게 귀여운 성능 논란",
       "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
       "ts": 1796994193
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🇺🇸US MARKET MOVERS🇺🇸: ES FLAT NQ +0.2% RTY -0.1%",
+      "title_ko": "🇺🇸미 증시: S&P500 선물 보합, 나스닥 +0.2%, 러셀2000 -0.1%",
+      "url": "https://t.me/marketfeed/1095100",
+      "ts": 1796994225
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Dell falls as Nvidia changes AI server sales model",
+      "title_ko": "델, 엔비디아의 AI 서버 판매 모델 변경 소식에 주가 하락",
+      "url": "https://www.streetinsider.com/General+News/Dell+falls+as+Nvidia+changes+AI+server+sales+model/27465124.html",
+      "ts": 1796994227
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPAN GOVT SAYS TO RAISE 5-YEAR DEFENCE SPENDING BUDGET TO 66.3 TRILLION YEN FROM FY2027/28",
+      "title_ko": "일본 정부, 2027/28 회계연도부터 5년간 방위비 예산 66.3조 엔으로 증액 방침",
+      "url": "https://t.me/marketfeed/1095102",
+      "ts": 1796994230
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPAN GOVT SAYS ADDITIONAL FUNDING TO BE SECURED THROUGH 900 BILLION YEN IN TAX MEASURES SOME TIME DURING THE FIVE YEARS",
+      "title_ko": "일본 정부, 향후 5년간 9,000억 엔 규모 세수 확보 통해 추가 재원 마련 방침",
+      "url": "https://t.me/marketfeed/1095103",
+      "ts": 1796994289
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TAKAICHI SAYS SCALE OF 5-YEAR DEFENSE PLAN IS ABOUT 66.3T YEN",
+      "title_ko": "다카이치 \"5년 방위비 계획 규모 약 66.3조 엔\"",
+      "url": "https://t.me/marketfeed/1095105",
+      "ts": 1796994292
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TAKAICHI SAYS WILL MULL TAX STEP TO FUND DEFENSE BY NEXT YEAR-END",
+      "title_ko": "다카이치 \"내년 말까지 방위비 재원 마련 위한 세제 개편 검토\"",
+      "url": "https://t.me/marketfeed/1095107",
+      "ts": 1796994296
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "YEMEN'S HOUTHIS: RIYADH FINANCIAL DISTRICT WILL BE TARGETED IN FUTURE OPERATIONS",
+      "title_ko": "예멘 후티 반군 \"향후 작전서 리야드 금융지구 타격할 것\"",
+      "url": "https://t.me/marketfeed/1095110",
+      "ts": 1796994304
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Could Jensen Huang Refuse Trump a Stake in Nvidia? - NVIDIA (NASDAQ:NVDA)",
+      "title_ko": "젠슨 황 엔비디아 CEO, 트럼프의 엔비디아 지분 요구 거절 가능성 제기",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64068729/trump-nvidia-stake-jensen-huang?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+      "ts": 1796994355
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "NASDAQ 7HANDL Index ETF declares $0.1255 dividend",
+      "title_ko": "NASDAQ 7HANDL Index ETF, 주당 0.1255달러 배당 결정",
+      "url": "https://seekingalpha.com/news/4681590-nasdaq-7handl-index-etf-declares-0_1255-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1796994359
     }
   ]
 }
