@@ -1,13 +1,6 @@
 {
-  "updated_at": 1796956924,
+  "updated_at": 1796957074,
   "id_hashes": [
-    "e9efc1079651d9af9eadfaf5030f09b61b4a942b94cc2cd3ccb36344f95e06a4",
-    "fafba208cd92834ca32c0e8f6574c87682086b4271c34c40c1d332e3fce35a6a",
-    "83e685d052b6ab6edc0506e45378acb5755c4317e4111c64cc52fac5604ea86b",
-    "31b0692d0a331813708a53acd7b4d1b0e14c0a90076dd7704a53cadec8e6586b",
-    "dc936bcda85e20c95dad6c6651230d4c5e956c4c359cc21ad3691299a407029f",
-    "b5ea09fc7d5387bcddbb6b5fb8f9197508ecb0b6322365189100fe29f5343eb1",
-    "a0ac101a47d4c8668e4c70c94eb303ade1ea7bc677d2df14000c331c620d8f25",
     "ce055ea9a9050bd27552ad52535b889e7716f58397c8d57778eb9953c7e12951",
     "042de2324a0b4f552043c9806f2ed9187fc3d63d8bde80c35f76c8d368140305",
     "9c3202d9bb17b49fa4256be0fa60134c3b5809ab77c474678c55af1d87e6ace5",
@@ -4000,15 +3993,16 @@
     "b35bfed5da52934c3c99b60127cd132b38caa5416e4b68870cccc0bbb69d0ef9",
     "d70ebc7b930d2a011e98a5c0a9bc5e8ad780d4650aba473871b2c890638cf547",
     "ec1778693025dd21deda859abd64d8fefee36305770091fb089e2b31e5773323",
-    "eec4c48094d3ac439972f5b0eba70b3f299e996e8e612f671434cbe8e500146f"
+    "eec4c48094d3ac439972f5b0eba70b3f299e996e8e612f671434cbe8e500146f",
+    "2707c4728981c61863bbd4ecf8dfb0a0da6396b9825481aa6cbb47f932e2b592",
+    "91751201219c7896a9fa1a137c629b7039d27ce92527c0208d39d09badd8be74",
+    "7a1fb30532caa7d575864cf67bb6d93a2a35f3abe6a03f137d77a676f2c3c2b9",
+    "5eda7536b488f131f53ea5c90eaf91ee840dd6b91d76053f5a99af146577d9c0",
+    "7684954df7feb04d3a85e7b22c4bd90cd4d68b71fbf8759e9c585085a6d949b8",
+    "567cf3f99f25a5d1a46d10aac1020ac2eda84f3a59b1ad8438c8c3f89331630c",
+    "949f76b6ea4440bb90555abdb43c084966691a8a1738425d813ca4bf21eb0abb"
   ],
   "title_hashes": [
-    "7a2315c861b665e6c2bc5362161020306bd0ffbbeaec49bb427c4d77557139fb",
-    "1a29734482670d997ff838cf30ceec3378ac6f6300201a698b8561661b33893d",
-    "668c2e4871ae8fda718834e5696f089bd3a771e8aa28be7cf081d8d671a4a982",
-    "cfc62da4d491c5be9583abcbb480460c605d543d0ace5f729a059b9c48fb66e5",
-    "8bb830d9a50e069442549968c9c9f278c9bca5374a90ebb3b133cc1d3b817924",
-    "5f5a0d7ee10be945ce7c20cfb594f558b07412e0de38cfb08606aab8da495fe0",
     "d8e3d42e6444ec77a468a2e6665a43d5a058e588510c7f2c9637d9a1d60dc826",
     "cb732877196062e36ee3a38b02c839fc05dc8c0570286fb6894117696213197c",
     "5ed5c34b5bbcbf54b2ff35f90f8373b2c7d75696c5c87853268b9f8e58edf3bb",
@@ -8002,16 +7996,15 @@
     "56d52e2e762f224abdba128f128f4cb28b9bc8231560ae67544c06057bba9175",
     "0c7505bc1d2f36c315be527188cd09363fd2b3362469bab93739836f853a4ef2",
     "470d4bc7cb738dbaf4da0a11141c58dbba6bd58858b8e28be6e773f183c6da22",
-    "6a9a6defbf8faa9914bb7deb9159073ee2eec8c9f45060322fd68fe694b93a60"
+    "6a9a6defbf8faa9914bb7deb9159073ee2eec8c9f45060322fd68fe694b93a60",
+    "c72c2fa4cb45bdeee78f3040ba76b9a8e7a618a39a124af8a474b11a018215f0",
+    "a95c60a88740a7b52c7370b778f8a3fe4645d9fd9251379a5c33d7f8c0ef6ec2",
+    "be0b1ab028dea159d3a35709295358ff5da8c1bcaa05b23345c486a8905875af",
+    "9e8ebb6b5b8efba125a571efc2d3cefbc4d2068585839972d003dd5b5528aef3",
+    "63128abe57ec714e3c3752439bff4d4dbd940d93b669ff69694e2f01240cf123",
+    "0031a30fe06b7137f25ee4c17e040b126e226cbd00c378d166d2ec0b50fbb781"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption, Forcing Certificate Authorities To Move To A Stronger Standard Or Face Trust Errors",
-      "title_ko": "Apple은 방금 P-256 웹 암호화에 대해 95일 최후통첩을 발표하여 인증 기관이 더 강력한 표준으로 이동하거나 신뢰 오류에 직면하도록 강요",
-      "url": "https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/",
-      "ts": 1796902519
-    },
     {
       "source": "MarketFeed",
       "title_en": "OPTIMISM DEVELOPER OP LABS LAYS OFF ROUGHLY HALF ITS WORKFORCE, ENGINEER SAYS",
@@ -15004,6 +14997,13 @@
       "title_ko": "현대건설, 잠실 장미 재건축 수주전 출사표…공사비 3조 원 규모",
       "url": "https://www.news1.kr/realestate/general/6383825",
       "ts": 1796956923
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBNZ CLARIFIES TEMPORARY WEBSITE SHUTDOWN DOES NOT AFFECT PAYMENT, SETTLEMENT OR OTHER SYSTEMS",
+      "title_ko": "RBNZ는 임시 웹사이트 폐쇄가 지불, 정산 또는 기타 시스템에 영향을 미치지 않음을 분명히 밝혀",
+      "url": "https://t.me/marketfeed/1094853",
+      "ts": 1796957011
     }
   ]
 }
