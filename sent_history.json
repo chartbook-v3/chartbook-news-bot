@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797010942,
+  "updated_at": 1797011092,
   "id_hashes": [
-    "db295b5b057f5dc132674c60fd46c6581187df55ebb0a019e941889afcb18c5d",
-    "6bd7c9895f9e82549efc03aefc7ba9da3d6065d465d4768d0fb4e41a6c1e244c",
-    "a4c281e453bd87873d428279bd10ef5892d9caf8c4cff75d24696ab57d83f145",
-    "3aa9dffba756f8d6e8932e1a9c03bca917305b555d00420b553a951fd3b1df93",
-    "140457fe7bd0c1abddf647b8d13dc10fddf7fa19378cb632156997bf8735aa3a",
     "84f7f8c830ee80c9d08b64f3f5edd1916e8b18064d80fd5d5f3022df35d0b7d6",
     "21a857c748c94e6be3171e02020ccb4dca13efed35c40c99220c6b0bde13494b",
     "1672c0f2da0922bb048fd62a6072b93af49308caadb03cc1b52702865d84e24f",
@@ -4000,14 +3995,14 @@
     "1f4d0f56b4daf475cc4217895b1ad89201c82a124864cabdda13bedb307fe555",
     "57ee28e5688f2ae80c2062f473f720ebd8bdb1dcf8277d8ad0bdf903cfc6924e",
     "1bed8d2ba0d95fa5b33238e41537c9e5eff4fda79f5a268e8d4726ffcaeeebf5",
-    "28e4d83b90f8a2323988b8f7baf7be3bb25166fc58857c96e888baed9baa6c34"
+    "28e4d83b90f8a2323988b8f7baf7be3bb25166fc58857c96e888baed9baa6c34",
+    "329470eaf6e5471d0c2dc9bdc909dd1520eb2fceb2817d5128bc380eaba9bf55",
+    "80c2ba170a69f858d4b3930f9be2df3ca0e7ee224aebb9a54df12840dffa28c5",
+    "3b77f364518a575af56e182bf482d73016ee9f09d3e1c1a6d671383fc509cdf9",
+    "d081409e7b69afb2c0715667ac854e5fc9d1471606d1d609b659451e01917189",
+    "c1848abdd23aa6285724585d8336015294b64459751bac88d8e01a579cffae63"
   ],
   "title_hashes": [
-    "3e7c1450f19094f4bdc5deb3917553f9105801804b4b57573441387cbdce5a0e",
-    "bbaa4b948811233ac99a4c9a049afbf7b6d785240dd1c62898e02de0151f15dd",
-    "78806d79ab0ce0236dfa4f40c9677f6d524d97e795daa06049c95cf1b8aee5d3",
-    "5f126733c14440e0267d39cdb08381e6efd90fd9551d98a1efecd33551821086",
-    "00ab65e8b684d994b42c14052a72ebeb951bffc14191d41a25ef05df66aa625b",
     "0f242985f99ee69db44211510e8056599d83b1796e57637e2827c80d1cbd2dd8",
     "3b3dae21061e7a89df00c27781f3a092ecf048e7992c7d9946f555239de26a59",
     "27e7882d9664f65f21b19bd2f81f45180b1a4c235a107fa50ac6b2c00ca42de3",
@@ -8002,16 +7997,14 @@
     "5299423fc34b3beba6ac7c1fac7f66ebc902040ca13694ccff30512ba45f343f",
     "8c02fdded83b5f3eded0e1095914e98db3c5c94029cfd214cab915a2ec1eb059",
     "38fc6f5da7031f9961d8ea473caeef12ea5703983312ea63a1cdb5e111258687",
-    "dfc006a08f2328664a4dbc50e0ae8f85d33f163bc9a6702faec8b79e0f0cd722"
+    "dfc006a08f2328664a4dbc50e0ae8f85d33f163bc9a6702faec8b79e0f0cd722",
+    "b4091269c37bde4740b0ed547656fe733cecc7bf5e532f62958678be33e8b249",
+    "14da41830ca57666a982101a0ba6cd6db0bf5768385482ee5d508d148c462636",
+    "4d0489c17f9a6fbc93b9b96382478856b7f0c8c05c9fab22390ef06a146465d8",
+    "adb15be69cd9246080ec4e977eb9c486cb5397e5e67e5479d12b1b24cc8e1ed8",
+    "499d8a4a784a5bc3e837122fad0f514971db55d3d462dd94cab4ce8df3c8c8dc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "엔비디아 '800V 직류' 전환…AI 데이터센터 전력 경쟁, 서버 랙 안으로",
-      "title_ko": "엔비디아 '800V 직류' 전환…AI 데이터센터 전력 경쟁, 서버 랙 안으로",
-      "url": "https://www.fnnews.com/news/202612110949310265",
-      "ts": 1796951208
-    },
     {
       "source": "위클리오늘",
       "title_en": "[위클리오늘] 산업일반 소식_SK어스온, 한화시스템(12.11)",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국 2년물 국채 금리, 금요일 약 11bp 하락…주간 16bp 이상 하락",
       "url": "https://wallstreetcn.com/livenews/3214252",
       "ts": 1797010941
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "西班牙反对欧盟解除对委内瑞拉代总统制裁的提议",
+      "title_ko": "스페인, 베네수엘라 임시 대통령 제재 해제 EU 제안 반대",
+      "url": "https://wallstreetcn.com/livenews/3214253",
+      "ts": 1797010972
     }
   ]
 }
