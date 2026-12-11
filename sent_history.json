@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797030898,
+  "updated_at": 1797031049,
   "id_hashes": [
-    "2c8b380822aca3dbcd8a6e4f100a7540b4a1076f358ea14b4f63d3120aed361d",
-    "54c173c16eaa736367d0a6fcc90523d56eedf77e214fa7388db7848eabce7695",
-    "6d907d5547bfa185975458d55259d95768c955be02190eb68d8bb9cb329927b6",
-    "9178bd7e56d818370b9508c986b3df83d035567ccaece5b6cd599f92aae12c53",
     "3253d5d8f107221dd7ce330c512a1e943728b77fe2ff9e36cba0afbc939fe5cf",
     "fd36173271abc765d238ec99455b139c5e53a833d0574d80b5340a93397d5a5f",
     "6b6e5b0cffb5e2ce5a861633a6ab0fa26bd760afadd117ebf3113aa46c7a0fa8",
@@ -4000,13 +3996,13 @@
     "9db05c3cb5b236de8a1a5a05ad135472d8dd79c77d0b7cc658275384e599e7e9",
     "99440785cc85bcef082c4938a3eca6fd4320424d06f15a4e61e03b1213b1e700",
     "a85519cf34f4d056291ba8a98cdcd8cbb8c8a195980147feb98c77ac17d15f5c",
-    "318133ad6eb6b0e4bdb236327a526d4aec637787f4e91e63d5554d50018cb478"
+    "318133ad6eb6b0e4bdb236327a526d4aec637787f4e91e63d5554d50018cb478",
+    "a70d59572624decb0c781fc5114513ce6921a53b254fd11baf8009bbc2a05da2",
+    "a66eb42c4ce018ff3bde41169abbc28f511cb0b060fc4e84173bf4d8be0d1afc",
+    "16fe5470d48e94535c62ea4484ca7f3fcc6133b581246dc781288e6c2c015747",
+    "7522d400cebf651493e97e9ced3e961c5439dcfa836e29089c993803e0e77158"
   ],
   "title_hashes": [
-    "941b66bb0c76c48b569232c2a5b7ace9abffe37515aa52f8912b4a210800b73d",
-    "6b70f7241ea94766f0c572892cbd0afec5d55d6323d86a9697cffbb31b6aa91f",
-    "b1cc9bb882c254e2435883a939108093ca0a98c256b3e171d1bf09dd6b847c06",
-    "0c45ccaa07d6cc7743fab614a273b7995bc8d6d71934e2c8598013205c60a596",
     "ca88eec7441aa376198840068a0ec097bcaed8383c3d2d6607727789d0950c39",
     "c3c6eb81f73a519367a7224a834bd392c8e3e6b1893672567b6e740815aa65ff",
     "2ff13ee02a27b04424f1a027bff47beda5fc3d3c1168ad51b795aa1f46fefe84",
@@ -8002,23 +7998,13 @@
     "d221a4c531460b692a8c7d5b3b955f6db22d791aad9bbfb8ed993ea12ecad8bc",
     "56f74181941db0b52567b6b4b52f6bf9cdc92d7b815e173e18c4ba2bac99d8b9",
     "fbef2f4093715edbf7ca231c4a69e099a35648f4d6f03539cc9ff5f99d057dcd",
-    "c26e59d34c69f9125052b10bbbf63040cf30ac10c5abba44351c1a8a93b529fa"
+    "c26e59d34c69f9125052b10bbbf63040cf30ac10c5abba44351c1a8a93b529fa",
+    "4dd812072032ac37e4c72a79d9423fd1ee46b4c47ce77df42ecab5e8be3189c0",
+    "0be45fadf34d18749dfc67dcba3f03c6ca50b2be890fc88da68fdb361d5ee30e",
+    "c332d2434b7050edb81e1dc11a030599a8ca89b0442ec9230e84d28ee26dd258",
+    "afe7b3c6d8add7b58b01848cc4c67f8335f368a66edf07306a247703cc7797f7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "서울경제",
-      "title_en": "美 연준, 만장일치로 금리 0.25%P 인상…한미 금리차 1%P",
-      "title_ko": "美 연준, 만장일치로 금리 0.25%P 인상…한미 금리차 1%P",
-      "url": "https://www.sedaily.com/article/20125613",
-      "ts": 1796968129
-    },
-    {
-      "source": "지디넷코리아",
-      "title_en": "코스닥도 가고, 사업도 넓히고…\"ETRI가 기술난제 해결사\"",
-      "title_ko": "코스닥도 가고, 사업도 넓히고…\"ETRI가 기술난제 해결사\"",
-      "url": "https://zdnet.co.kr/view/?no=20261211144714",
-      "ts": 1796968159
-    },
     {
       "source": "데일리시큐",
       "title_en": "케이사인, 인공위성 통신 인프라 대상 양자내성암호 실증 성과 발표",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프 행정부, 국가안보 이유로 배터리 및 그 파생품 수입 조사",
       "url": "https://wallstreetcn.com/livenews/3214339",
       "ts": 1797030390
+    },
+    {
+      "source": "한국아이닷컴",
+      "title_en": "K-방산, 국내외 기업과 '기술 동맹'…미래 방산 정조준",
+      "title_ko": "K-방산, 국내외 기업과 '기술 동맹'…미래 방산 정조준",
+      "url": "https://www.hankooki.com/news/articleView.html?idxno=350685",
+      "ts": 1797031046
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "title_ko": "Google의 SynthID 감지기는 현재 C2PA 메타데이터를 확인 중입니다",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "ts": 1797031048
     }
   ]
 }
