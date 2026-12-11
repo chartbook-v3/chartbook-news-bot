@@ -1,11 +1,6 @@
 {
-  "updated_at": 1796992670,
+  "updated_at": 1796992823,
   "id_hashes": [
-    "45be45386765809a2f64df1b6b1d093ef1bbf9e5aeaaa3cd1409e174af73916e",
-    "913f3568c9b7e80e48d45195ffe6afcf6850bf700eae88db0b9c340adaeea86c",
-    "ff3087bcf7ab9896d75218cc41f9bf4d8521b31f3aa4b773e4691601277dd26a",
-    "caa868b7d77300cd528fa5a8f003b2cf3453d67326445f42943a5edeed63eaa6",
-    "80e74cea2b09f572f51fc0ddb41c8aba1835eaa2e597241f894a26dba5b9f47d",
     "e962f3645e95ed4ea57ae6c0cd8801eb3ca48e55fed8ee533abfcdbaf4ca641b",
     "db4a0817e7980ea814ffaf0c9415ba09e1a18ca40d91f59b93bebca26c1c3e87",
     "ca86c271385ac397346ee77b08ceaca0d0f7ac66bb476c21b43f028441cccf0d",
@@ -4000,13 +3995,14 @@
     "1cd22d6e2863ec0beddaabd867e58eac3bc580c6ee101668c76ebe7ec1ffe7d7",
     "e918ae007cdc96af38d6f3411902a69c562a36b0df65ea0cf92659a834171075",
     "a846d77787533e85b5f303969ac560b760b3d155cf3769981899f5e844486d3f",
-    "2308b90aa16def79aa3933e1e3dcc16c78e19dadb030a0cdc8de294ae8d20755"
+    "2308b90aa16def79aa3933e1e3dcc16c78e19dadb030a0cdc8de294ae8d20755",
+    "6665fc50ece459671d73f7844d91377bd039a98b2225686c62f196c2baaf8cde",
+    "6e81d0a8cdd7cd128109ff87d64bf63aa1a05d57871634f4849b90daf36f9575",
+    "cfd0d2d9c99c0d00070bf95307999c994d59ec4d2715979ee9ea091ae6af3568",
+    "0c2c70ebe8b6f11ae47668a5e8193c164a50550e0bd1df8dfebdd80fb142bd65",
+    "4d05461794fb6171df66d1b638b4e7374986f141ebced27a16ff0842a60997c6"
   ],
   "title_hashes": [
-    "10251987e92ae26a506e3c2c890f16dc2dcbe4c5135787c3bf6fe956310d8b67",
-    "bb82a8c8513d17a0a9af0d57ad134de94113185b59065dfcb1c41171f0f45a9f",
-    "73d8288f72edfee75aa32615afb9fa28ff92d1f6ad1e049e795b97ea686ca9bc",
-    "dd30c9e1c5b41119cb9ea7f81843b4fd8f65470e43577f0c08a6297f7298480d",
     "6fe7610e974625c41eecc8c0e1aa37836e9afea400e4b0001cc0d3e462ec1f3a",
     "77c59d51b0e9e8f1d6693471aa878694414d5a1af60ec417fc983c1db8493e91",
     "8afd4b07046fdc019db107eb3b713f2e3ee0c0cbb3d29b2b314fa98d951e32ca",
@@ -8002,16 +7998,13 @@
     "b1d41e57751e0b7e7a4ee40b75ff8bd991e8332173928ff484ebb164ca1a36df",
     "4c02b357a725a5f2e74aab369f7273818eee1a773e968cee99495104c85f4b47",
     "e41808f42e0c38daa05189978d32a489aecc89b5647c290aa34c6d6142a46139",
-    "5b211d6a55a4f0a1fe27df749a0f5bd590ce0180aa52251acf6710b65621997e"
+    "5b211d6a55a4f0a1fe27df749a0f5bd590ce0180aa52251acf6710b65621997e",
+    "94da48b349a39778390a7534ea3f148f4ea07c07b94ef2d112d6ff908c197067",
+    "a4f232d0374e1c96c04756b5aee8d52c471d6fbdf2d8e2f578636bedbbfdee00",
+    "3fc96d3328007e7b8f24ea5333d04701062195c1d05d53bb1918a322cdfb7ea5",
+    "27300a8134d68704e9dd72715af2a9ecddd68559c5701642eb01271fe9d1706e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US COMMERCE SECRETARY HOWARD LUTNICK WARNS THAT MORE INDICTMENTS ARE EXPECTED OVER THE DIVERSION OF US-MADE AI CHIPS.",
-      "title_ko": "하워드 루트닉(Howard LUTNICK) 미국 상무부 장관은 미국산 AI 칩 유용에 대해 더 많은 기소가 예상된다고 경고",
-      "url": "https://t.me/marketfeed/1094741",
-      "ts": 1796935970
-    },
     {
       "source": "9to5Mac",
       "title_en": "New ‘iPhone 20’ leak raises a very big question about Apple’s lineup",
@@ -15004,6 +14997,13 @@
       "title_ko": "노드슨(Nordson), 4분기 실적 발표 앞두고 월 500달러 배당 수익 전략 주목",
       "url": "https://www.benzinga.com/trading-ideas/dividends/26/12/64068195/how-to-earn-500-a-month-from-nordson-stock-ahead-of-q4-earnings-2",
       "ts": 1796992669
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BINANCE LAUNCHES POST-QUANTUM SECURITY HUB OUTLINING ITS PREPARATIONS FOR QUANTUM COMPUTING",
+      "title_ko": "바이낸스, 양자 컴퓨팅 대비 위한 '포스트 양자 보안 허브' 구축 착수",
+      "url": "https://t.me/marketfeed/1095086",
+      "ts": 1796992822
     }
   ]
 }
