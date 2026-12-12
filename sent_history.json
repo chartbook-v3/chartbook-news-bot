@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797086588,
+  "updated_at": 1797086736,
   "id_hashes": [
-    "6b7762dae693f35bfb5dc32717be9d6177b6b560571ec473f98d93f987af1c65",
-    "a922d6720bc74fa69a881641e1b1331ee41ae7664e5830059e60823381259477",
-    "e8a6be6710986bc72e880c90367956557fc1bbf4cf15db6a5040c52e62a11c69",
-    "af2b54dc86a696bfff976ceaa156f1d53cc7732df4689fb1b5a52559a57c82d4",
-    "8c0baa1cd66e771512fd3587fd223d7a0a8562548e5df8fc7c1d50dcd3b3f257",
-    "fc82a101d6e3a9318629349a5c031b777c41489151b60906158fb90d9814c139",
     "ea0ff3c48badb1004f43ec25f263a0e2b41f7d2b04722897c2b9dbc2a9ecbd4e",
     "3bc407150f5e70f492eb58b7060c5e5e73fb0cfc9dbcb666647971a21724ec41",
     "63a15de6df60e678471cd10c5e24041393ec408869f6ad1ca31ccdb1c660fd27",
@@ -4000,14 +3994,15 @@
     "d333a6120d611bccc0607fb7f691fd7b252ea898caec81382512530d9f43b91a",
     "65e8b5462bc70fad2eebeee3bbe851b637520420b5be0b190607a90445ca5fe4",
     "6fee970b2508da648eed7b8e74eda8f78e855605a5c28e9e03b418f5829ef089",
-    "c1421e070556002eb01d783b7f040715a64dc691b82a5356cda93a8177cec063"
+    "c1421e070556002eb01d783b7f040715a64dc691b82a5356cda93a8177cec063",
+    "f56689a7abf48db09d9c2e3207927e7b777d09ad167152edc8492a43f6b6e33b",
+    "b0767684ca8393d4942a56737a5db8720eaaec2eca22c005ddca0b1ae2b10fa5",
+    "d89af9842c1c2ee83215e27a9686c434ce7061438c028469b1509d21fa8f42c1",
+    "9a60029dc425fa190ef7babdcc38eec7c9fc603aa46c93855ffe22ff930bf2cb",
+    "52c972a477e73603b2a1b2fec9ae670c6d34e969380d89c5341c7a1643ddff45",
+    "6781e7bd8a1e8fdc0b9be68386e7aaa1170d18f3ea48c8e78ea752f10832f325"
   ],
   "title_hashes": [
-    "2d3820cefc6d964767e50e3b552da6f55abfb49c230b1cdd02fc2848ab49702a",
-    "9e23cbd7cc9c4f3bec6cda63350a039a0c5ed21ed6ecdd65860f2ad871044c01",
-    "bff6595f8070de97df3a400a61f509f0d4cdc8b77d9effd0885fd741dcc95e99",
-    "e38accc9f959610426037c2e9367759a054cd3991476f3ae516818ac08e7303a",
-    "c4366a22853f445a240351233dd32df5c97b81bdf97a70ebddab436faa71af4f",
     "9061c7baae6704457b810cd86fa35b1dfa5cf22e7c12ef9ddf6d12920e95d51c",
     "5f1ec291b6294a21d467d0483befc9572db9471e537ac63a77fa5c52a022664a",
     "109da10b2677253144469d8727f996b94d027cd1c37d34dcfa04b35c590ed2d1",
@@ -8002,16 +7997,14 @@
     "329aff9415d087f053be573e84546f788a59fa72edd805bf4b9c46919c080898",
     "69350d4ed50b3fcf5ac3b5c764cc0b88c70c8eed226a17e50ee0f185733d498c",
     "45c95e0be1131e8ae6527aa05d74933275943950b926ed38547353378ffdaf9a",
-    "7a64193a3f25a92061ea2ababba5a81c64611f6496695e9aa7c0b99f3374119a"
+    "7a64193a3f25a92061ea2ababba5a81c64611f6496695e9aa7c0b99f3374119a",
+    "1e6dd26a01a1971e723087d494e7c4af8d1fe1a9bc3018d88316083576404864",
+    "d1e1e60f92ce0c93a9f6978aa9b760784516a5e5d6af5c815bcdc5e0be8ed89b",
+    "535855b225b7f2d9ec47be27770b4d865be051c1d2e3e9a5d435b0eb0480f784",
+    "90c20e309397df1585ebdcf1a4375dfcc0bb26568ea929ee779be3224e80c50a",
+    "6248d51a62137021a1f8fcb15dd441cfa7c685b136b78a796824c4d0fdfe5bbc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "TrendForce",
-      "title_en": "NVIDIA Eyes Shift to AI Hardware Rentals for Regional Clouds: What’s at Stake for Neoclouds and Team Green?",
-      "title_ko": "엔비디아, 지역 클라우드 대상 AI 하드웨어 대",
-      "url": "https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/",
-      "ts": 1796977973
-    },
     {
       "source": "한국경제",
       "title_en": "한화갤러리아, '파이브가이즈' 운영사 매각에 장중 12% 급등",
@@ -15004,6 +14997,13 @@
       "title_ko": "이탈리아, EU 탄소배출권 시장 개편안 제동",
       "url": "https://t.me/marketfeed/1095606",
       "ts": 1797086520
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: TETHER CEO PAOLO ARDOINO SAYS BITCOIN WILL SOON SUPPORT POST-QUANTUM CRYPTOGRAPHY.",
+      "title_ko": "테더 CEO \"비트코인, 조만간 양자 내성 암호화 지원 예정\"",
+      "url": "https://t.me/marketfeed/1095607",
+      "ts": 1797086677
     }
   ]
 }
