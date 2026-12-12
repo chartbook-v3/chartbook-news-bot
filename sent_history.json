@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797089676,
+  "updated_at": 1797089832,
   "id_hashes": [
-    "24404b8ec60da8c9d4cdbe239b22c73393ef02144dd08d5fd0f79ae4cbc0f832",
-    "1957c39a8f5e113db06af836864c8524d7e375d7455e5184e860bef879a0339d",
-    "2f8152eef31c57fb237b7b88f0c3b0c990bdcf4f9e3e7a5704321e5ddb34b7f2",
     "cd0e85692d953499b7353d4ad86d0a2c5bc18a8e342fef6d6dc57c276300b103",
     "62fa80b0822772f4388c90a33693f2745cec31efc8b2c48f208f4a60207a2ecc",
     "1722285228e4c5195cbb4b0c5ab952e7e4780e7a7a0b9686960eea9a546d4c45",
@@ -4000,11 +3997,12 @@
     "1dda0d338cb7a114d2164148a2b5f7ebdd52cab36f18d543ba7a6c5927e604b0",
     "771779b8635be0d4e4c79129c13ac5931b49d3ee15ad2bf81a28847b5c5d390c",
     "8a15b3296f1d1aede09deb396e2d2bf61b06b9fd2b9e7d7109c57c1195d13a12",
-    "64189f6e31216408fe7ea20745f20f3bf707f87d92178bc2271e1db0811560ae"
+    "64189f6e31216408fe7ea20745f20f3bf707f87d92178bc2271e1db0811560ae",
+    "48da703082c00c2fd7fb083aafaad65b2f600a9e23f7f181a770adfab40c5345",
+    "4c48adfb89038d2c8a715dfdaa5989719921de063e038a905eac1403daec3baa",
+    "5fab079706dc447526e2d3c10e7251aa611abba8dd45087e830df85e38c34f4a"
   ],
   "title_hashes": [
-    "70dbffdd836ab318d6c8dbe58067ef352156abde884cd70c748ce4d81da8dcaa",
-    "bb6602d409d20f489d0230bd42ff535ab00718f29b8dfc6cd9378e278e537d99",
     "3abf86f0c80fc06c3a3f279cf1c9354a7ee63c4aa27cc71858eab2dd7b5a9b25",
     "bfa78a41e713cfbd2064cb6a2320673897ad0c529d234b6697dabf33d63e7c0e",
     "bf11917f3e203902237cc1d192398055f8f13ac57d2e54a5cdb60fa3a84f81ef",
@@ -8002,16 +8000,11 @@
     "9b6bede876c83628b085b193bad7996468ea74cd63c4542c964987ba03f18a04",
     "2ebc1b26f825c674209339072cbff1972fcaebd3e7508048d8d3ace3bbd82ff7",
     "5fe999eb996b77b632ea6aff3c1b7f986a3f747c2ae143bb91975400a75b2d9e",
-    "75851c09e05155c5e5a23a7051d9690ee3d2de3a9b9a8c4a3e5a726339e78ffd"
+    "75851c09e05155c5e5a23a7051d9690ee3d2de3a9b9a8c4a3e5a726339e78ffd",
+    "234a6883158ae6a60d7bbe93e59106930bbec0869126b01565d05a93a88253e4",
+    "3468a054a01f80bed7fa4b23f51d4613aaa6813426fb8bc4c8d98e56078e8306"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "푸틴 \"북극 탄광에 데이터센터 지을 것\"…美 빅테크에 러브콜",
-      "title_ko": "푸틴 \"북극 탄광에 데이터센터 지을 것\"…美 빅테크에 러브콜",
-      "url": "https://www.hankyung.com/article/2026121150711",
-      "ts": 1796979332
-    },
     {
       "source": "한국경제",
       "title_en": "中, 수출보다 내수·고용 '무게추'…경제 불균형 바로잡는다",
@@ -15004,6 +14997,13 @@
       "title_ko": "에버코어 ISI, 애플을 '기술주 필수 소비재'로 평가",
       "url": "https://www.streetinsider.com/Hot+List/Why+Evercore+ISI+calls+Apple+a+%22Tech+Super+Staple%22+stock/27468643.html",
       "ts": 1797089516
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출",
+      "title_ko": "영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출",
+      "url": "https://www.news1.kr/world/europe/6384866",
+      "ts": 1797089831
     }
   ]
 }
