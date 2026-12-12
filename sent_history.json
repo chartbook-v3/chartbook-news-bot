@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797106672,
+  "updated_at": 1797106830,
   "id_hashes": [
-    "554e2e1202f95642764f645f8609a676ea1776e08308d629d32a3cf54a1cebf1",
-    "21566c4afc7ea12d1bb5f7695531ff7af0d10f06ae6481c2c17bd80d09b4ff3d",
-    "88708e50b840e6e399975380200a589b2381e436929d100d0dd7af4f3639826b",
     "e6e326684eb8a2bbff30b3fd79fe4929a3c6fd27a873ba9a60dc000d8dad8b0f",
     "7b79ed9cabcff820d572411eade1c6ee9dd79af4f997eba3c3f2d356db3f8c9a",
     "a5d31672e428fd0efb2aaa4d407d144d766c0c62df83698e6195d6a84d643383",
@@ -4000,12 +3997,12 @@
     "187c3812f8249839d5d5e2ee353541cedf199817337dba97c57eaeb5ac31fa2b",
     "49a0518006d1257e07270a3ec70d94c6784f1a4635bc3aed31d21acf9a53b946",
     "00d8304bb89e374362814490bd0c994421fb247ac3079585c97774289d1dfa53",
-    "07c241884751b6d620fc60f7eb807f726165d0f52b5dd2f4f00cd423583a0598"
+    "07c241884751b6d620fc60f7eb807f726165d0f52b5dd2f4f00cd423583a0598",
+    "a86304b3fc2c369a7e91be8985d355342a56c6be148a84985c58e5e83b154c40",
+    "d5ab79f038924d872c1ad4f091a0adc73f0004fa8717bce8b38f05b85050e33c",
+    "a4dbb841ebdc150cdb3befe096ac6bde2e23cd271764368d359561c07dd3d175"
   ],
   "title_hashes": [
-    "84436e1be594f4ada082eadc0258adbea428ec01de94523585641f297f08356c",
-    "cf37019109da21bf166c530fd5c0790abefaddaea2788cab90d62f41c1f4e797",
-    "05b90a6bf99cf903faa2d2eb72968a292a8824c2b9ea0ec2b9c5382d7acc239a",
     "6f80d49e2d54890c1f80a71a4985830720ee541a99518f7efdceaff92ff9c547",
     "a0095de9022029c0f1c51c058d548fdcc3d8ebbfb1c278d9067153102d89744f",
     "4334ed872f79e70eba8609ba78a73a4629f9578b831c624f85f458b9f69b05cd",
@@ -8002,16 +7999,12 @@
     "c8a665b85c47a2c19fb8f57d90ce5c2405c46cca0371b10648ee2a5ba7630452",
     "880aa5309206e0a98581cead67a60fec29b40276e7bdfa0bcd23f6c01cf57ce4",
     "5eacbfb086ab02c39dc64bb14c8bac6db769d399af9d88e262b74599e66414f9",
-    "5e516eafa6eb90d0ce89684e0ac55cbbc7b8abccc4b209e62a542ba35f982f70"
+    "5e516eafa6eb90d0ce89684e0ac55cbbc7b8abccc4b209e62a542ba35f982f70",
+    "c86b450bab205d1fa7e87504ac2a1289c2d383aef7c3610b1f05cb50e217ccfe",
+    "2a56b56bbea3886667c2c768e7c69869f6824cbdd63311611b8ec11af1cae892",
+    "b44f4a6d49fbb87a992686dd07e7a1c59786f2828dcddb48516e20dbe008879a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디일렉",
-      "title_en": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화",
-      "title_ko": "삼성SDI, 3조원대 ESS 배터리 프로젝트 본격화",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=66742",
-      "ts": 1796984023
-    },
     {
       "source": "디일렉",
       "title_en": "한화오션·록히드마틴·오넥스, 그리스 잠수함 사업 공동 추진",
@@ -15004,6 +14997,13 @@
       "title_ko": "李대통령, 오늘 4박7일 순방길…'한미 안보협상·K방산 세일즈' 주목",
       "url": "https://www.news1.kr/politics/president/6384341",
       "ts": 1797106242
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Eric Trump Launches Perigon Capital Partners Even as His Net Worth Takes a $1 Billion Hit",
+      "title_ko": "에릭 트럼프, 순자산 10억 달러 감소에도 '페리곤 캐피털 파트너스' 설립 착수",
+      "url": "https://www.benzinga.com/news/26/12/64103290/eric-trump-launches-perigon-capital-even-as-his-net-worth-takes-a-1-billion-hit",
+      "ts": 1797106829
     }
   ]
 }
