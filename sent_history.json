@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797079636,
+  "updated_at": 1797079785,
   "id_hashes": [
-    "29f07d6fb7e7aecd0815e31647911ea4e1cd64076b6537bc025fc351f3e2a280",
-    "743d6d4bb9ec0986d54847cbf181e8e1f5a7f9ff9c439d80678dbf0b88a9436c",
-    "1f19fa1d767f19635905fe8817bb4aaea8c76ab7200132e8e84a2538a5f96eb4",
     "dc87f02facdbf40eaf450e35f07180951f87efb450282e2c685af240c5c4b419",
     "db2774f2281b48140526697cb0873fbcebe39f6886012e56168306d544c5f4b2",
     "4fd0b24263533dbb230d0a9790d985ce343a651071e7f9fbe9a55137bb1332d6",
@@ -4000,12 +3997,12 @@
     "d7484d9d2304eacfa0b3caebf1e1e91cb3c50d775c660aa921baba3979a48bd2",
     "f99ee3b59f408ef3a008377315e52e3cc672f13918c0bfa9ca6efb84486e8859",
     "5c3496a044ea1b6e537242c41600c6d1c06b460e7c60ee584739bcb5e2bc2b5e",
-    "0146ebdcbf848dc30dca49b9777eb78f3c7b1076e20b1fb8ec0ed078e0b67f8b"
+    "0146ebdcbf848dc30dca49b9777eb78f3c7b1076e20b1fb8ec0ed078e0b67f8b",
+    "a5ffb6b94ae30e77a3c13b6e616fc0b2b1829cbfa23c6aa8afae5597f43a1a20",
+    "a9cb80ac51ed3524e657416edf2a2974297dc7d7ce0f84eafb877b9a153852e7",
+    "a3e204df116d2a56d83724293f3549210f60390a07fe6f39e33fa49e6698fa28"
   ],
   "title_hashes": [
-    "d3d6c5903e71b8fe8aa9b3179c535dbd64fb5d2b35e67ae1d5021df17488756b",
-    "5e6a51f1de29d8ed25cf1621d851d597240d4e964dab78cdb2240d7be0ceede4",
-    "b43b564b60283ef1ec6faf222c3775e4495a3e5653c2241a0caa6cbddb63e67f",
     "0b7c06013b61d2810a4ee5ae60cdcb680084cab9842c71e22d54e07a382c7d23",
     "0c8ee19779298f90c053326c80fd481c2871ece4300015aa43356337ecd0b46c",
     "860a797ce1ccd134c6132631ea9e51e59ac5d62a15aa3d6f5de23ad454a626c1",
@@ -8002,16 +7999,12 @@
     "e6aa1d07ecf2f8d57603a42094a82fec7bda895be1928fe093bc9fb1e0d39d5d",
     "87c1794d73af288c717abdb890bbcc4d4dba86a940361ba2bd5768e49ea097f9",
     "9ff02917d20b8f9c3d79960e5a215058c1cf6ef50abed2080ffd890fc88475c5",
-    "798605e3fcae7a2508127bdc6c77a71fcb302274a6d93501183f23e1fdc1f87a"
+    "798605e3fcae7a2508127bdc6c77a71fcb302274a6d93501183f23e1fdc1f87a",
+    "b4dc9d4950e602c6fd68443c689db3d88a759a516750c7b01d6afab5cfe47df6",
+    "3f013120e0456518adee681a4a3fd5fb09597333c67fb5a56d63c7e5c1e6d951",
+    "28a98865a327285b0688f17d23560d0e58972f19b0d933a0130ea109308216d0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NOKIA SHARES FALL 4%, AMONG THE WORST PERFORMERS ON THE STOXX INDEX",
-      "title_ko": "노키아 주가 4% 하락, STOXX 지수 내 최저 수준 기록",
-      "url": "https://t.me/marketfeed/1094948",
-      "ts": 1796976469
-    },
     {
       "source": "지디넷코리아",
       "title_en": "DB하이텍, 정부·지자체의 '공공 파운드리팹' 투자제안 거절",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국 원자력청, 사이버 공격 여파로 주요 운영 중단",
       "url": "https://t.me/marketfeed/1095574",
       "ts": 1797079486
+    },
+    {
+      "source": "CBC뉴스",
+      "title_en": "광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감",
+      "title_ko": "광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감",
+      "url": "http://www.cbci.co.kr/news/articleView.html?idxno=635794",
+      "ts": 1797079724
     }
   ]
 }
