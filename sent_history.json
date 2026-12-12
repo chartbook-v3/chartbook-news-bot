@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797085816,
+  "updated_at": 1797085965,
   "id_hashes": [
-    "6c49c33e61ff08360992e51cdb57a23d5b2680a7ae4305a1d62df67c51eb2d7c",
-    "1d07839876918740b9d331316023ecdefad50f11d1e878137b3b89b759fe023d",
     "47623784ccdc82affcfcc74b8af6275b85bdf6ce6e92fb22bdab70d10569309b",
     "28ebd07a67f86be1158556b6584a5bcb84100eb1adab8e7f55db183dddb9af40",
     "45c5ef79798c6d2691938d3d5f45902d046e403feca701c58d03b7c615f8b4cf",
@@ -4000,11 +3998,11 @@
     "3e1cc1a208ee70c2df78ac31ff5a4927bb1ce4e7398e6b98bfc7872a124bf0c6",
     "b724a08505f5acb78a11c522459f55dd4866bdaa1d0db649b62ca69f2af280b6",
     "1c146e6365e7885b55a784e3144e07af7edef7a6e63d88fb12e4b18c93955345",
-    "7fd745c611ee121fb6853d3ff3bff1929a48d1e6f10d8146b21ab36af4409aaf"
+    "7fd745c611ee121fb6853d3ff3bff1929a48d1e6f10d8146b21ab36af4409aaf",
+    "e7cdb983145e7a09fa11eebd12e2b8b0e53f8d3ced028093fcd583e8a1b31798",
+    "defd3e0ccfd226d5a70eac7ac48fa6f926b43b498b902da249c8c9df468d1aeb"
   ],
   "title_hashes": [
-    "077193e96e3d94a5fb095c5c3165160f58a90d55315fa4a042ebf7e68cebb345",
-    "a1f7e548f45acc999c2b7026fc11b6e66c77b66ef27b5cbd5b852aec1ee83b0c",
     "92dd88590896aaaf745df7d6e8b4f5680671eeefd471fcfc39598ed94f7b4860",
     "b27e53009eecaae212ec93b2819eb5f32c048ef8b80f524ab51af6356cd912d1",
     "c80fc1273548df38f704aaea6143682d4e20548a710e1b03c2da02f726f1c167",
@@ -8002,23 +8000,11 @@
     "fafd25cb496b2c8e316aa43f42d2907eec51d152bd408cef975644895b3e2704",
     "b53176f60081a2aea85ed4894f670f2c33df5c743fa494228997038c54247626",
     "743b00995c12f80c411200f3b90ad5867052c3a4240fae783e64adcacf862ea1",
-    "7391c5b5938fc18473e26ea10c492d553eae8899a6c55ab3149f60ada75247f6"
+    "7391c5b5938fc18473e26ea10c492d553eae8899a6c55ab3149f60ada75247f6",
+    "9ec23ceb744d56815ca19b9019e5eb30f9838267552aabe01c9077b2e8778333",
+    "b05a46f8e47287ee42d3771578aefdbdb95fc1d788460104cb04e1dff5c033e4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "DOLLAR INDEX FALLS 0.51% TO SESSION LOW OF 105.15",
-      "title_ko": "달러인덱스 0.51% 하락, 세션 최저치인 105.15 기록",
-      "url": "https://t.me/marketfeed/1094954",
-      "ts": 1796977539
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "瑞银全球财富管理预计美联储2027年再加息两次。",
-      "title_ko": "UBS 글로벌 웰스 매니지먼트, 연준 2027년 금리 두 차례 추가 인상 전망",
-      "url": "https://wallstreetcn.com/livenews/3213930",
-      "ts": 1796977596
-    },
     {
       "source": "딜사이트",
       "title_en": "KDB 접은 김남구의 계산…적자 카디프생명 면허값 인수",
@@ -15004,6 +14990,20 @@
       "title_ko": "존슨앤드존슨, '텍베일리+탈베이' 병용요법 1년 생존율 91%·무진행 생존율 89% 기록…표준 치료 대비 압도적 성과",
       "url": "https://t.me/marketfeed/1095595",
       "ts": 1797085542
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "INDIA: MESSAGING APPS LIKE WHATSAPP SHOULD ONLY ADD NEW ACCOUNTS FROM JANUARY 1 IF APP IS LINKED TO PHONE SIM CARD",
+      "title_ko": "인도 정부, 1월 1일부터 왓츠앱 등 메신저 앱 신규 가입 시 휴대폰 유심 연동 의무화 방침",
+      "url": "https://t.me/marketfeed/1095596",
+      "ts": 1797085840
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Nasdaq CEO Pushes for Global Effort to Fight Fraud",
+      "title_ko": "나스닥 CEO, 금융 사기 척결 위한 글로벌 공조 촉구",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nasdaq-ceo-pushes-for-global-effort-to-fight-fraud-video",
+      "ts": 1797085903
     }
   ]
 }
