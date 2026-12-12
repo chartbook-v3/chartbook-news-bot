@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797071889,
+  "updated_at": 1797072051,
   "id_hashes": [
-    "b64c0c1ab7ac11a24da92aeb63fa9d5094088edeafd4d683ae3b2cca8b70e65f",
-    "e624b59da48e645612b6d5ab7a62c4262c464d3c000f33fec7a3802910bbedba",
-    "df36fe0a19ee5a2b3457e6d94f89d715d1952f8bf47927cff0505fea5daf27cd",
-    "b54b23a06e2c9cbbd9034e373d917cb3eb5440f52a8a7941f429d7225c28b0d7",
-    "5abbf3d6ecce6ecc95a66d8070ab2700d7b2b3ef5828dffec85a92b9f6444c44",
-    "945684a835e3bf40833f904ff9beed8b0071a7f4418865df84368ccd2bf8b387",
-    "e6ea2524b711dfac82c417d30d0a057a6eb020de31a9a9f9d4d037ab33b4d84d",
     "9815450c584b2896a2ea81550ed94f8d92704dbe419edf15f2e1ce5837b72488",
     "149502f662a4146691868dde3a98fececd786d3bd1a949f4d171ba2a08af2da5",
     "bcefb6f86877f4f22b80ea8696efbab2a9f2c5bf3bdad1df498d7096e3697755",
@@ -4000,16 +3993,16 @@
     "8e21d336308b7c4aaa659543cabeeeb6ffbe91797d5c1c2ca3a33e2e4f153ec0",
     "f79c534b7b78300603230d131ebfe16664cc6836ba0fb86ae8173f84fa259d7e",
     "fb62531b1e92a2fdcc103960df1da90ead7c3a4bcd0e26a06b4c1f10890c3ab3",
-    "9d2cd6aceec339ae147152c56bf434f2738d63f12ba46fdcce5c09ee691f2c01"
+    "9d2cd6aceec339ae147152c56bf434f2738d63f12ba46fdcce5c09ee691f2c01",
+    "7622fb28eb28c7dbf62e520062e8f0850bc26e7b0409d168ea3d164a68b6e7df",
+    "4a8ade53ec26ec03ee274b2c58daddd41d0b77767f0d95522f9a7185be29e380",
+    "c8753be4785f521aaca30f15410249f5910c6f3f8b5cdce22d58e023635e1f00",
+    "53f6e142755f2c768d11f04ac873e4f1b9236c7a6dbec70d4ca82ca66ec36d06",
+    "7600c5d441b5cad512fec61850e9e0ee70cd963fd3ce2de90d0cad624204b7be",
+    "f6a42b92ff19a0894750245ef43c06090d43755417a2cc6aa8721360f319795a",
+    "86af7ebf7ed06ee551096c5b301c3f09bedf126cf343c7c4ab499759f6dcd896"
   ],
   "title_hashes": [
-    "623010b307d004b4e145b6eb505a00a996417a076182e78eaa7c9b139962a796",
-    "fe93a48f0abe3c03f7760038c9c8437fd28605dfadeb23ccd19d7280506df5dd",
-    "49a5f2b368fbbc73648fd8aebff0145f33d1f81bd7382f607ff5f8fa52ca9318",
-    "044c2e1b35c4592e51796d03268598743da11ed80820e273e37e2a4182355103",
-    "10185305809fea361d7167cc7f2c61bebef4592d671747792131a0b9b4b68857",
-    "d9c61a0785f05a411343a67fae60a5d9cf8b48677da464bae4b50d76eb1200b4",
-    "5951e4206e9dbe25370ba43d16a84cf44fd81c7cd7192d5e4a9c955ba26c5c1d",
     "969d13d2ca68b89afdeb11a5883259bf3adbe5bff24f9dd77ea38b1e0ff80a1d",
     "80dfa004920a365b83ae35935f21ef14eb2e4a90fd5ce3717dad221e4dd3c2da",
     "4859abdd253ec3c31b59ae2584585425af92a37caff49b9329eeb024a6c14a91",
@@ -8002,44 +7995,16 @@
     "421d943b22baa873f411d77a6c8e10619089c2195ea4bdad0c48cb5721e0510f",
     "08d9b8ee1cf2ca8dc41478531d2e7b2ef8b359c8584a3aa4e133664dd64303b0",
     "c3831f95590282bcfb8a4ec9e5e1a3f6b5d3fb8dd8a941bded3a126272a1a015",
-    "0db11ed70ebe13ce9a14515f983208299bcb16938f380ed4483cfde6d2be62ca"
+    "0db11ed70ebe13ce9a14515f983208299bcb16938f380ed4483cfde6d2be62ca",
+    "74769953e092284f9e75a89a09f06e374cef6520a3d3d275a73ccec1b95571da",
+    "b3be488a9b9efb6db8369169e696c16f4f16159d4890ce033ce59a46358fadd8",
+    "2d6cd1fd55cd70d55239e1dfa2d0206114b6e4ad8324815cf4b7fa0938906bcf",
+    "681ace0e51ac84f5260190cb003bfd2a53a063875c5b6d15d0c03a2f4259298e",
+    "89f430a36cc85cd90704c28b2ecbde79f064c4ff9d7dfb3aabba3126ff1d5d3d",
+    "e09c169836d198c114928aa3408ce847926bd3b3d3a2a4083106353ddf02cd89",
+    "95d5cdebfe0948f54aae91f240af653d101191222af6e2cfdeca7578387f5216"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Ukraine Loan Revives Calls to Unlock EU Sovereign Bond Status",
-      "title_ko": "우크라이나 대출, EU 국채 상태 잠금 해제 요청 부활",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
-      "ts": 1796975638
-    },
-    {
-      "source": "인포스탁데일리",
-      "title_en": "코카콜라(KO), 견조한 실적에도 단기 밸류에이션 부담-키움",
-      "title_ko": "코카콜라(KO), 견조한 실적에도 단기 밸류에이션 부담-키움",
-      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219413",
-      "ts": 1796975698
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NAFTOGAZ SAYS RUSSIAN STRIKE SET FIRE TO ITS THERMAL POWER PLANT IN KHERSON REGION",
-      "title_ko": "NAFTOGAZ는 러시아의 공습으로 헤르손 지역의 화력발전소에 불이 붙었다고 전해",
-      "url": "https://t.me/marketfeed/1094941",
-      "ts": 1796975700
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "[MM] [단독] 산은인베, DL그룹서 ‘알짜’ 필름업체 DL에프엔씨 인수",
-      "title_ko": "[MM] [단독] 산은인베, DL그룹서 ‘알짜’ 필름업체 DL에프엔씨 인수",
-      "url": "https://biz.chosun.com/moneymove/mmna/2026/12/11/RTYKVUUJH5HNVOHT3L2XJZN6N4/",
-      "ts": 1796975727
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Buy Broadcom and 4 Other Chip Stocks for 2027, According to Citi",
-      "title_ko": "Citi에 따르면 2027년에 Broadcom 및 기타 4개 칩 주식을 매수하세요",
-      "url": "https://www.barrons.com/articles/chip-stocks-buy-broadcom-texas-instruments-5d5e8511",
-      "ts": 1796975998
-    },
     {
       "source": "Bloomberg",
       "title_en": "Sify Infinit Said to Be in Talks With Advent for Pre-IPO Deal",
@@ -15004,6 +14969,41 @@
       "title_ko": "스페이스X-테슬라 합병 논의 결렬에 머스크 팬들 배신감 표출",
       "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=rss_Technology",
       "ts": 1797071735
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA'S COMMERCE MINISTRY SAYS IT RECENTLY SUMMONED GENERAL MOTORS AND OTHER US AUTOMAKERS",
+      "title_ko": "중국 상무부, 최근 제너럴모터스(GM) 등 미국 자동차 업체 소환",
+      "url": "https://t.me/marketfeed/1095543",
+      "ts": 1797072036
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA'S COMMERCE MINISTRY CALLS ON US AUTOMAKERS TO AVOID ACTIONS THAT COULD UNDERMINE STABILITY IN CHINA-US ECONOMIC AND TRADE TIES",
+      "title_ko": "중국 상무부, 미 자동차 업계에 중미 경제·무역 관계 안정 저해 행위 자제 촉구",
+      "url": "https://t.me/marketfeed/1095544",
+      "ts": 1797072038
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA'S COMMERCE MINISTRY STRONGLY OPPOSES A PROPOSED US CONNECTED VEHICLE SECURITY LAW",
+      "title_ko": "중국 상무부, 미국의 커넥티드 차량 보안법 제안에 강력 반대",
+      "url": "https://t.me/marketfeed/1095545",
+      "ts": 1797072041
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA'S COMMERCE MINISTRY SAYS IT WILL CLOSELY MONITOR DEVELOPMENTS AND TAKE MEASURES IF NECESSARY TO PROTECT THE LEGITIMATE RIGHTS OF CHINESE FIRMS",
+      "title_ko": "중국 상무부 \"중국 기업 권익 보호 위해 상황 면밀히 주시 및 필요시 조치 착수\"",
+      "url": "https://t.me/marketfeed/1095546",
+      "ts": 1797072043
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA'S COMMERCE MINISTRY CALLS ON US TO STOP STRETCHING NATIONAL SECURITY CONCEPT AND TURNING TRADE ISSUES POLITICAL",
+      "title_ko": "중국 상무부 \"미국, 국가안보 개념 확대 및 무역 문제 정치화 중단해야\"",
+      "url": "https://t.me/marketfeed/1095547",
+      "ts": 1797072050
     }
   ]
 }
