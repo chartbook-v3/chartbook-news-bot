@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797094111,
+  "updated_at": 1797094267,
   "id_hashes": [
-    "460e014493b7886cb3d593b1a1371a8df112dcad0b314693a7367ee234c61f55",
-    "88b66c6ebe20ef0f1af69ce318d7adeeee87c369c759a6f744348eb6e4a5b5d5",
     "25d327b9ee71ea5045846a2804b0f0dccd554604cff7e26182711a9db12d988c",
     "6fa4e417899b3e21a6ed1e05b77f358c2f18551e5bee4fbd0cd1be9ec49e63c4",
     "0b1c42ffcc6baa83d4c0f62828f2f20e73297bcb507be64839e09cb11578215e",
@@ -4000,11 +3998,11 @@
     "d13776f7677afd1486b650bd07b0bfa25c235cee1c04549172fb3bd0d09071f0",
     "31106336e855ad55ddcb79cb9bc4506ce215976ec2f73917ed5bbbc667a9520d",
     "38d78e1d8143b3690717a710dde1ba84c2db419a5b3745d01839217c9038bb90",
-    "074860c7f4dba894525f932d05ad24a860f84f566ceacf4830a8f73e1d111845"
+    "074860c7f4dba894525f932d05ad24a860f84f566ceacf4830a8f73e1d111845",
+    "c3247cea64825dee8cc77640c70286e30ef3b4bee265af5758014d066f797f76",
+    "1b0c24844484ffb11673566c7ea527247e4150d47c4c8a06da6f22593afeb9ec"
   ],
   "title_hashes": [
-    "452a92ae96cba3713f6d3d12a42cfb59e22ebb1c3f2c8c3fa6950a9073688028",
-    "404f41d47ecfd8835fbac00e030a1b59d2f3c3d2a9f8bc4355de69ca7fb1972f",
     "79681da6554055512dde8eb8f3aa245f3ea27248ff02f9c7e794810542146bcb",
     "9384368b80f2c1f400fad7dcb3a0659afd0c8fc0143efa8115cd8ee7cc84f986",
     "a9764c8a3cc457282aef6bb6bc175ddea0a8818e7d53f669ef91a84ac6461b6d",
@@ -8002,16 +8000,11 @@
     "1f3fb2ab318a69d13da41a375f034b070027edc7ef4bab58d96b42ba9715cdfd",
     "043e0446dc80178b447b83e9c04160babce31df30264f9fa64e0b4ca3ebd1215",
     "a476c02ea026cbf410844deefb33d484784c10f7289f8e1a8502834733f82254",
-    "bf5f9802d2b9db1f0b114a9a5312c320f7895b671bfff44ed12b8b3b68a8efad"
+    "bf5f9802d2b9db1f0b114a9a5312c320f7895b671bfff44ed12b8b3b68a8efad",
+    "9a74c02c9177b513887c923da64e3dd27fe7d8a64bf59c5790ce6ccc2993088a",
+    "f8635efca5990c2e373def1301767087922e567a5c66581e96fe5180922d1bab"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "WITNESS REPORTS LOUD BLAST IN CENTRAL KYIV, WITH A BODY SEEN BESIDE A BURNING VEHICLE",
-      "title_ko": "목격자, 키예프 중심부에서 큰 폭발이 발생했으며 불타는 차량 옆에 시신이 보였다고 보고",
-      "url": "https://t.me/marketfeed/1094979",
-      "ts": 1796981407
-    },
     {
       "source": "MarketFeed",
       "title_en": "KYIV MAYOR SAYS AT LEAST ONE PERSON KILLED IN CAR EXPLOSION IN CITY",
@@ -15004,6 +14997,13 @@
       "title_ko": "안드로이드 5 부트루프 걸린 12년 된 HTC One M8, Qwen2.5-32B-A3B로 복구 성공…로컬 LLM이 펌웨어 가드레일 우회해 와이파이 연결 복원",
       "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
       "ts": 1797093797
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: HACKERS STEAL PERSONAL DATA OF MORE THAN 575,000 PASSENGERS ACROSS THREE MAJOR EUROPEAN AIRLINES IN LATEST CYBERATTACKS.",
+      "title_ko": "유럽 주요 항공사 3곳, 사이버 공격으로 승객 57만 5,000명 이상 개인정보 유출",
+      "url": "https://t.me/marketfeed/1095660",
+      "ts": 1797094266
     }
   ]
 }
