@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797111684,
+  "updated_at": 1797111840,
   "id_hashes": [
-    "d6c887406d0629182e9c7602a7009cafff85a2b2d6c67bb6990f32a64d051491",
-    "b55ecb6e33e4bbe18f43faf87c08bbcef72b2062e7a7aba37d06a7fe697bba2e",
-    "861a2837f21ed65f08129c9fee48d4799d4f1b95ae51bfcbbfe49119179e4ef6",
-    "27f6a4e0a81ba49b6def3ace2eed2b02dbe7eadbee3483a6851c8d045528ad8d",
     "77403bdf03d9b42c9cc210aa28e3f2b1cb114ec27b6ac26ba01aba5a63d75879",
     "0a8be792b0a63459a2a42e8dba9f184608adcc5664579edead6da21ebc5448a2",
     "d9b82e57c3b2d8469a2872595a54bed11431e2e8caaa61479bbf63ce5ca7a656",
@@ -4000,13 +3996,13 @@
     "6ae64624fe3810c73e934d486708fcd9108520787889b81260c026e86c3b0695",
     "03e86b5381d203002f09be9caf5eb36fe58f18f8e098b56e3267b7cf221197c6",
     "59287fff7870b704ef689117447beb57f255b652cc828a9f63c44e26d70b6275",
-    "b4d2c3704a1f54f4106e5c7344265d4f1615ec7a7055c109b794501e867ec4e0"
+    "b4d2c3704a1f54f4106e5c7344265d4f1615ec7a7055c109b794501e867ec4e0",
+    "a056e4ce882e0d19ce9d51c3600c25c8ea4affd9f593819b179113066c055b44",
+    "98dfa55867c0733570cff0780ec8b965ef51335cd9fdd887c78a14338399bcd6",
+    "9882b58136f5dc68e683a8fa454823acc33fde15a904d7797002c617467ed547",
+    "373957f8ee7385f9a5eaab31db924cc28c9f8303b41451e1a7651dbd4f6335ff"
   ],
   "title_hashes": [
-    "94da48b349a39778390a7534ea3f148f4ea07c07b94ef2d112d6ff908c197067",
-    "a4f232d0374e1c96c04756b5aee8d52c471d6fbdf2d8e2f578636bedbbfdee00",
-    "3fc96d3328007e7b8f24ea5333d04701062195c1d05d53bb1918a322cdfb7ea5",
-    "27300a8134d68704e9dd72715af2a9ecddd68559c5701642eb01271fe9d1706e",
     "e124b85d0eae5cabd6155f6db0ee3ab7922bd1c8ced24d0f2266359efa27be7f",
     "8f26f93029fc48eb7fc8e0159a94d6f5cea19401d148f6f3deb17a06852d2e94",
     "3b8fc12c41987758664a412806c4c057960f2a44bc50d3a1eae9ee47dd60bc8f",
@@ -8002,30 +7998,13 @@
     "d67488c7fae6b0a21d377999b9f7d9fe4a7cf073dd7382d5348bd77fa438a525",
     "11146f4238b98cc5992b5b3951e2d2aa3890f611e677d769348dac4755f9a6f4",
     "0a5ff654d775aa36782980481fadd28ba8b003ecdc03906c722606b5c64fb509",
-    "957bde1069a0362521757fbebfe7da0b7f4cbc9604e78a2608929ea7a34942e8"
+    "957bde1069a0362521757fbebfe7da0b7f4cbc9604e78a2608929ea7a34942e8",
+    "0d077211e76303e475717eacef1ee788b72e01a9f07c8f57143db6da665f19d8",
+    "b02aadb951c836fb4eec8ef2a6bace86fe0e7a427406711d8fde3298a6b8c419",
+    "87469abb3075b57b2a9e41af387887e5bb14645625d428d2ccd1fc27055a6f30",
+    "bc645b2a8da7ddf9cc7e41922c991f64e77976ed1fbae883e6e9932c452f509a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Tesla Stock a Buy Again at This Price",
-      "title_ko": "Tesla는 이 가격으로 다시 구매합니다",
-      "url": "https://www.barrons.com/articles/tesla-stock-price-buy-3882644c",
-      "ts": 1796985180
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LEDGER URGES BITCOIN TAPROOT USERS TO MOVE FUNDS AFTER APP VULNERABILITY",
-      "title_ko": "LedGER, BITCOIN TAPROOT 사용자에게 앱 취약점 이후 자금 이동 촉구",
-      "url": "https://t.me/marketfeed/1095030",
-      "ts": 1796985184
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise",
-      "title_ko": "Elon Musk는 소음을 막기 위해 데이터 센터 주변에 64피트 벽을 건설하고 있어",
-      "url": "https://www.wsj.com/tech/elon-musk-is-building-a-64-foot-wall-around-his-data-center-to-stop-the-noise-d5bd04d3?mod=rss_Technology",
-      "ts": 1796985302
-    },
     {
       "source": "Bloomberg",
       "title_en": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief",
@@ -15004,6 +14983,27 @@
       "title_ko": "美 '두 번 더 인상' 예고에도 엇갈린 월가…'호미' 든 한은도 내년 금리 안갯속",
       "url": "https://www.news1.kr/economy/trend/6384566",
       "ts": 1797111535
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "이토추 등 日 4개 컨소시엄, 싱가포르 가스선사 ‘BW 에픽 코산’ 공동 인수",
+      "title_ko": "이토추 등 日 4개 컨소시엄, 싱가포르 가스선사 ‘BW 에픽 코산’ 공동 인수",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121222192335420c8c1c064d_1",
+      "ts": 1797111711
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "조니 아이브와 만든 오픈AI 디바이스 공개 미뤄져",
+      "title_ko": "조니 아이브와 만든 오픈AI 디바이스 공개 미뤄져",
+      "url": "https://zdnet.co.kr/view/?no=20261213064011",
+      "ts": 1797111716
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+      "title_ko": "농협금융 회장 최종 후보군에 금감원 임원 포함…이해충돌 우려",
+      "url": "https://www.yna.co.kr/view/AKR20261212047800002",
+      "ts": 1797111837
     }
   ]
 }
