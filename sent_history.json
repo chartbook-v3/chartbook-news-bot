@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797077466,
+  "updated_at": 1797077619,
   "id_hashes": [
-    "1d90316834dfb10861da907793b2578a07fc638d1257ee715dd18fad1966fc34",
-    "6c07fb8240632adb966a653e128af13da26f39525ff4f78928c2d015381e51e8",
-    "88711b840004971bc64ab413ff21e60d35589535d46df0c809890d16cd35ace9",
-    "02d24f1a85f18b83cb01bb88088cb0750c475cfa237d544b381e2c16d74cd197",
-    "534094fe423548cde47a8c84ef73076d28867200b55915f1be0afd5f72da3feb",
-    "c1e7442d571f8b64f3fb45e24d5a112040145e1496e104969a34f08581222d3d",
     "4df936d943c0f306c5bbecedc1ae28915da7c53b7c5d7d635931089afbe49688",
     "d7e4008ff8a830bd1b1863523b3b22297e2af2863845d572a359a0c5a745f43b",
     "f1bed2167f4d31d8dc9cfa1302d28d1d2776b4e0dc8d600bb4b36e253005b4b8",
@@ -4000,13 +3994,15 @@
     "195ed0fec2fac7682c7ae756b5713ad6b6440b0e41a1a191e4909603defa9911",
     "6d2fae4b3b3524faf60a084c82ed3d260ed31310ce364cf50d8938e53f1278a2",
     "c5915b64080fac74df9179d372b7159f9deca08a04ff2309d3cb8331e2633371",
-    "d9b7abfc5363b3274952080a3a7db605c6e0bdd97a006a4337eae0339a9201dc"
+    "d9b7abfc5363b3274952080a3a7db605c6e0bdd97a006a4337eae0339a9201dc",
+    "1bd7f26dac69174587875c3b890557fe606ee69110323ae7e83707611df3380a",
+    "f3a65a36324338a4ad07c52cbda2816d48450b8a0e601aa5a34f01cb5a2ed16e",
+    "239dbb99d61c735cc3a321af283656982c267bf5c89964e3e8530a2f94045a68",
+    "7d890958f7b64fd9cf6dda6d6f9ebcd843461147ca0934cb68d155cad162aa0c",
+    "2f9b6af38277e8e16bfd096dc599de7d234f503cb0c42d7746047c4722ee026e",
+    "383820f285bb415c9f7d1f73cd9ff3d12dd04fc344c4aff07bc36bca099df0ff"
   ],
   "title_hashes": [
-    "485138a5dd43ced3b2c692e006798361f668b27bc643d896aaf4611ccf0635df",
-    "0eb647c34e15c852e8a45e940f1bef0e87fb6970f05faa9506457324601e04c2",
-    "6cba1eae8a6725efd98ea65cee18c21aa70e8577f8c5570a4bc592b039f41ceb",
-    "218751f72d96794ab2cadbba3282e93c850119f656bcf454573c6248e26046bd",
     "dbb5866fe8b2861e55a5c2102065e3533233071cf6aa84793ca0c4314b606166",
     "54dfe80a5d78477a832bbba82a1c8320ec86bfc7271c3ee77d718006a7f37e80",
     "afc00fc6593e01f793170b65e223b611653e862c815471d2c3fe97946d0ae90b",
@@ -8002,16 +7998,13 @@
     "3232d975549624def350d23b1eeae8e8944f5c0cf06b9476d7fd61a36262c3d8",
     "7c90b65ad485deb4c2d18b9467855382770bcb4f93ba4d7c95cbe892c1e4f7fb",
     "4c934076f749a975f5ee6db23533816f091d61d8805aaf38066cd99c596cf6f7",
-    "68ae634f86840961295cc6f1e81b52c1e543b0fc9d48c0cbbab49d0740e31f7a"
+    "68ae634f86840961295cc6f1e81b52c1e543b0fc9d48c0cbbab49d0740e31f7a",
+    "82b8c781205adeeef1517ab1e65e44cc819c22a335657a5d39621bf79b2cb856",
+    "772709723cd5cc7ebaf0ac3b24951de146b2a4ee82b00bb120aa7429a189999f",
+    "175cbd4a05a200cbb561e98dfde544faf8b56ef5fe348bb93dc9d6dba2ad87bb",
+    "21c97380b75baabb101b90cfa319ed7277feb5c890826aae9e3bf9fd56de4828"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "China warns US against bills restricting chip and remote compute access",
-      "title_ko": "중국, 칩 및 원격 컴퓨팅 접근 제한하는 美 법안에 경고 메시지",
-      "url": "https://www.digitimes.com/news/a20261211VL215/chips-data-technology-capacity.html",
-      "ts": 1796976353
-    },
     {
       "source": "DigiTimes",
       "title_en": "Seagate says HDD orders locked in for next four quarters, price tests yet to find ceiling",
@@ -15004,6 +14997,13 @@
       "title_ko": "유리를 자르고 용접하고 연마한다… CPO 양산에 쓰이는 다섯 가지 레이저 공정 -⑦",
       "url": "https://www.mfgkr.com/news/articleView.html?idxno=28595",
       "ts": 1797077465
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Abu Dhabi Wants Wall Street to Bring More Than Just Money",
+      "title_ko": "아부다비, 월가에 단순 자본 투자를 넘어선 협력 요구",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/abu-dhabi-wants-wall-street-to-bring-more-than-just-money",
+      "ts": 1797077552
     }
   ]
 }
