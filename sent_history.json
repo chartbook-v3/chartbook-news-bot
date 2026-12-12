@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797059635,
+  "updated_at": 1797059793,
   "id_hashes": [
-    "6b5a1f29018f57dead4e96856630efcd847896f29d5079ba3910c872af3555e7",
-    "9d45368147eb8008d5c256b662344f66be36e59cd832069cc525d156e8969723",
-    "ab50ffaa6a2b957fb17973552048346f79398e2b728ebc9202b3a909948471d8",
     "6015b9cccb4d8a140ac8084d193d6362e61c392f6a532bcab3e1e1b6b007d252",
     "ac7d0c562595bf9b16a21769f4e50e94b0b92f7b81e3f0023cb825b321316c8e",
     "2b0572acb411166a4a41d35895cdd66108438da48a7e01596475d006510ec4fe",
@@ -4000,12 +3997,12 @@
     "4503f7a4043a7f057125ea782e061a44f980734ce98fe68cb7289281bbc2bdfe",
     "b4b18589bc9d48d2d88b8a69c5bf07be28e21b09706a594601516625f5fd5918",
     "8c3d71ed50e63f69a61b9577b11477ba1b14ce6a1ae6c3763f46ac28b2019c70",
-    "f2691a38e2ffda874c69c9e79d1195c108e768192b4c8fa1e06673b3722cd25e"
+    "f2691a38e2ffda874c69c9e79d1195c108e768192b4c8fa1e06673b3722cd25e",
+    "f1ef761a1f92f1e7c8ecb2d4f682cfb27de14bf33a60d2c8429341330059d15e",
+    "cc0ff935fd27f4a936df9e92ef9c9faed63b5d0c62805f707e5bb7565b56736c",
+    "33d883c958316393982a137af0996daf6fd0b6f5a3c6b09957e639097e3bb615"
   ],
   "title_hashes": [
-    "d14d4a47c31ab3fd0b26aedfe1e3b587c6986c6a2b9deea2d9584a105a5bf2d6",
-    "e8469a98dfa9c4bf1f26fe51fd70122c70c40202cedadda0c9430047425e9708",
-    "e853b8917c0ff36a7f2dfc69fdc0fa58aeec1ca1cf86b3ef1c9803c4a8e2e4b5",
     "08ca57213affdc750419f46855570ce70df554df8d3ebc163692b6f5ffa3ddc1",
     "892a39b93651190e4082a852e33a5635f294c9c80ef43bc3c38acb39d077fd58",
     "6c47028f9d5bf9b1f8f237e180887bc37202e9051e79f66314b95b0e4e4f5846",
@@ -8002,16 +7999,12 @@
     "18cf82da3935c8e6a31071c2f2272a1ccef46b7bd8cb71aa2cd80ad74a731061",
     "d6ace31b3c0627215dac695f3c522a9015ef1fd2ad8577372a8aab2fc6d3f17d",
     "84055f988d23782c729b1c3d567b34c7f5f53ed9300077b4cd813b2e3a9afe77",
-    "c6a7604fcee530c6b117704f9aced2e340f57e523dad88e31384f695a8338c4a"
+    "c6a7604fcee530c6b117704f9aced2e340f57e523dad88e31384f695a8338c4a",
+    "54bae156f2c707093162073800f760c8eba0cf736a243c1fc25a178a4cc0d485",
+    "e98512e7f0aece81c5b35552bd0bcfe330f0c5b6136572c26f70105bcd2db58f",
+    "ad9a5b1ab5ebe804a64537c5883fcf6bc128cccbc53de9667d54d9dd5969494f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "中 \"시진핑 13~16일 G20 참석차 방미\"…트럼프와 한 달만에 대좌",
-      "title_ko": "中 \"시진핑 13-16일 G20 참석차 방미\"…트럼프와 한 달만에 대좌",
-      "url": "https://www.news1.kr/world/northeast-asia/6384314",
-      "ts": 1796974898
-    },
     {
       "source": "Benzinga",
       "title_en": "Bill Ackman Sounds Recession Alarm, Says Fed’s Latest Rate Hike Could Push US Economy Over the Edge",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 사이버보안 강화 서명...\"연방정부 민간 부처 전반 점검\" 지시",
       "url": "https://zdnet.co.kr/view/?no=20261212155554",
       "ts": 1797058729
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 \"이스라엘과 수교해야\"…사우디 원전 협정 발효 직전 제동",
+      "title_ko": "트럼프 \"이스라엘과 수교해야\"…사우디 원전 협정 발효 직전 제동",
+      "url": "https://www.news1.kr/world/usa-canada/6384749",
+      "ts": 1797059792
     }
   ]
 }
