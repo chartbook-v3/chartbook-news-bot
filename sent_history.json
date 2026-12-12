@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797046882,
+  "updated_at": 1797047036,
   "id_hashes": [
-    "12d4e1c0f196f0edf3dde17b0bb0193f183a42aa7189730e6a976f131f892cc1",
-    "5593aa0e2c55da975ed99fd477d873a8e15e8bb846fda20d40b04284f0529551",
-    "2b67aa6ec22504c3f56c52c087d221f8634437a31e4b69ce44009fdf143fe05b",
     "fb11683b6e2962b0ec12c82d4da178f881cd5bde4840667361e4f5ca10501d4e",
     "d2eb6b723f5e6ed0c5ad51e4557f070bcfa5af982a3b8b82f84cd9c373bc03a3",
     "a996d040f1849952bf8acb1004f57e46494e07d78918e9fc6254f0112fa95e08",
@@ -4000,12 +3997,12 @@
     "f41851998fd9ccdf6cc9354b771d4272d24363e1a557f8149019906a1a83ee78",
     "d2ca60f16a2a513fc6e9ac15a8400fc3193b554ccce00a3345316ec495c5f823",
     "05bc350a1d3d7f23fc82f9ac39761ac805a6dbebd0d4dc2da980637bc4a91228",
-    "c2e3487c18441ade7e2d4a97bda7402b80ad8bf6d642ee9486f0998b700a3bca"
+    "c2e3487c18441ade7e2d4a97bda7402b80ad8bf6d642ee9486f0998b700a3bca",
+    "f0b7d9e57eed6e128e0dcc00f34ca5cca48d589c09591e74b392e00adc2605ba",
+    "4f4e2d82b2eef6d30bac0c6dc8dfdb1b73da4265de4e4f3eda511dccf9c2f7b7",
+    "71e71147e9667b93727ca5f58c91dfde6f1ae3e6d2ada5d92edb7c5e730da205"
   ],
   "title_hashes": [
-    "b40a2b44dee97902d2bcc0122d507a22c83f61dad26626f91131ee285833d72c",
-    "4760cee97e697df1588b11e304d1ed9fbfa4b13eceb8515760bcc7819e5940c7",
-    "8c946dc62b26883d4b0b50cfeb8d9e9dd0cd5904fce398e51031f04cafe94dfa",
     "bdd092eec2ea5caef5adc11e0e134a1b7f9f7c1198065d123b0a498acc68ab91",
     "8eb88b36293e8ee277a6e5a592a55e5109f94bbb23601b8d52b58227186bf2db",
     "33cf63bf43f192fefc7d7a6347cc224b2dfcf430bd8bea29dd517de7be771f6b",
@@ -8002,16 +7999,12 @@
     "b1c1edcc3b378cf56910f9d09df19f5f98aec6bc047c4dfe34bd7e41ebdc6f89",
     "4c0a682a0766101702d942d422cd34c3813204eddd0df457886501f975ec14b2",
     "ebdcfdb4f5f9831393e9b28f9a2df221220257b44428859a1047218aefb598be",
-    "7313db6e5eec2062bb763ff6c14877cfab77f5c21e755e4e4db4ddfe950b23a9"
+    "7313db6e5eec2062bb763ff6c14877cfab77f5c21e755e4e4db4ddfe950b23a9",
+    "9ce6f64df6bfbcafa73bd300f7b76fa7af8546e9b05b88d9567bb637872bc75b",
+    "682d02bff615069002480f9dc0897a7baf6710d416e2c3409eb62d701b62054b",
+    "279413e02e4c4a50e6d13c47b4e01447f22a4d7935ad54bcf188494c9ef9df81"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ON SHARE VALUE ALONE, STRATEGY HAS BEEN WORTH LESS THAN ITS BITCOIN EVERY DAY SINCE 9 NOVEMBER 2025, A STREAK OF 394 STRAIGHT DAYS THAT IS MORE THAN TWICE THE PREVIOUS LONGEST RUN OF 180 DAYS IN 2022.",
-      "title_ko": "공유 가치로만 보면 전략은 2025년 11월 9일 이후 매일 비트코인보다 가치가 낮아졌습니다. 이는 2022년 180일의 이전 최장 기간보다 2배 이상 많은 394일 연속 연속 기록입니다",
-      "url": "https://t.me/marketfeed/1094911",
-      "ts": 1796972430
-    },
     {
       "source": "FinancialJuice",
       "title_en": "UK GDP Estimate 3M/3M Actual 0.6% (Forecast 0.6%, Previous 0.7%)",
@@ -15004,6 +14997,13 @@
       "title_ko": "삼성중공업, 지역사회와 함께하는 '행복나눔 김치데이' 행사",
       "url": "https://www.news1.kr/local/busan-gyeongnam/6384697",
       "ts": 1797046289
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "‘Please Forgive Us’: Sam Altman Seeks to Make Up for Last Model as OpenAI Unveils GPT-6.3 Astra, While Re",
+      "title_ko": "'용서해주세요': Sam Altman은 OpenAI가 GPT-6.3 Astra를 공개함에 따라 마지막 모델을 보완하려고 노력하고 있어",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64101348/sam-altman-gpt-astra-revenue",
+      "ts": 1797047035
     }
   ]
 }
