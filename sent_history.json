@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797093339,
+  "updated_at": 1797093492,
   "id_hashes": [
-    "c9b47a232f2b14e6d01032a0375846ad1bad576a838e49f8e89ce404dbd3dbe9",
-    "bd913aa346de015b9159a7825549c53b7268652676315f2be79bd6befd3a9b76",
-    "0c9c8d56f75e79981d292a702b501d9a873eb4e9363789c27c7272b4b884491f",
     "e2156ccf405dd06b6c5ce7b81192b2e4feff1af33d2d8d90d03542299c4d18e7",
     "1b375b7768c34953c9c07d7322dfe7a8ee84a6f1a82772d1932efa67031793f8",
     "b9fabed916213a95529f8786eaabb73302d662535e5d81fe6e8ec4c9af337df0",
@@ -4000,12 +3997,12 @@
     "b6f8b4f983570ef2a8df75ed1030dbad798b2b0715924515df3135aa8e8ae3e8",
     "4c9ed41f2b43a3d9752ba03a83ec3f2c9cedee3de955d0c2ba4264c332ebb822",
     "c36a9c232682e7764b0a3b9575dc55d65b7c66e694a5f72cc8552f6af7bad7e3",
-    "543b5bdfd85c06fcc4aaf837cdc9cd1bd4beeb56726bb5a6e4bbec7be2710c77"
+    "543b5bdfd85c06fcc4aaf837cdc9cd1bd4beeb56726bb5a6e4bbec7be2710c77",
+    "c681450941376170e0584982851e8e32fe6db8c7add58962e91b40e1551b3180",
+    "aeb666afaa47b7e6c081019b5753393fc07b82350ab703ba1dce43412275b6ea",
+    "04cab35e98c404e477fb2b2e5733f98a364c87336529721fecf53c9a5c3dc856"
   ],
   "title_hashes": [
-    "4aac8be896ac478fa94c8db34c9a9bc6b7e3710109798ffd731b2a73fd784609",
-    "47335d1969451bf925060a17c0452a9767f0b4d8d37a6bef429170e585ef88ea",
-    "6259563cc5082b479b8adc6decb373480ac6b9ef3f783c32ba1e1f2b942825ff",
     "dd98481efc45561e4f3129b34184eeb61b7134d3f5227d9326b111a75625af3a",
     "8bd7e5b365a97bba5a33101826fdd14928055a750913edb178fded36f6911431",
     "39cf9830f9d4d34799c6cba98b8a513fb5c8dff32e0f0546121f2e1d82960010",
@@ -8002,16 +7999,12 @@
     "2e3ec23798786ce44dd825462a01b08da59f410450a30082ffd64e5136ac9ae9",
     "87dccae6f55c7ed9590b6f7c9cdd30b89a40bdc3021c3af775c1a9d212bd2d4c",
     "b5ece1e7d17ce470cf56c6d3ee47f3dea2c746c992a49714a8e95cf2c874e341",
-    "67f3d55063d06f630f521f7ab00e8a3875ba0121ef3b74f44b3f3294f0c87ba3"
+    "67f3d55063d06f630f521f7ab00e8a3875ba0121ef3b74f44b3f3294f0c87ba3",
+    "8e35507fde3d1d32263343310e731cad5bb891ee906b3073c48b565ec13e01ac",
+    "862285dbc8dea7ba5315f0bedab5a55bbae4b292294fd8f8354e46e0258fb7f3",
+    "86b89c9678ffb11d8b7d87960d063e7c5b5c3b14d88104b507b9f8153e8d7751"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ALUMINUM STOCKS ON THE LME SHRINK BY 575 TONS TO 209,425 TONS",
-      "title_ko": "LME의 알루미늄 재고량은 575톤 감소하여 209,425톤으로 감소",
-      "url": "https://t.me/marketfeed/1094977",
-      "ts": 1796981401
-    },
     {
       "source": "MarketFeed",
       "title_en": "US STOCK INDEX FUTURES SLIDE: S&P 500 E-MINIS FALL 0.8%, NASDAQ 100 FUTURES DROP 1.2%, DOW FUTURES LOSE 0.6%",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크로소프트, 11월 윈도우 업데이트 후 작업 관리자 CPU 클럭 오류 가능성 인정",
       "url": "https://www.tomshardware.com/software/windows/microsoft-admits-task-manager-might-misreport-cpu-clocks-after-the-november-windows-update-bug-affecting-those-who-install-kb5132057-is-merely-a-reporting-error-and-doesnt-mean-your-processor-is-being-throttled",
       "ts": 1797092595
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "OpenAI’s GPT-6.3 Astra Helps Build Stunning Cyberpunk 2077-Like Game Demo In Just 12 Hours Using Unreal Engine 5",
+      "title_ko": "오픈AI GPT-6.3 아스트라, 언리얼 엔진 5 활용해 12시간 만에 사이버펑크풍 게임 데모 구현",
+      "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
+      "ts": 1797093491
     }
   ]
 }
