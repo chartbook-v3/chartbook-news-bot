@@ -1,14 +1,6 @@
 {
-  "updated_at": 1797089981,
+  "updated_at": 1797090134,
   "id_hashes": [
-    "8bd62d76a0d47be5a84a3388c927af8a1e28edbcfbd70e8b3cbc77ed4944c79e",
-    "2e64f82d34355ae20ac1bdf90b86659360a46e34e6afa41427ee2d6a96a1d6b7",
-    "d6d5e9917e183b123815bef1adf6d1af956a66d9ce79f9acfedfcd4c5697bbd7",
-    "496797c2fec95c43287a552c15bcadf5e6f0eccae86b4cf7fe8dbde168e9b294",
-    "753996708a6ace67b3879432f0089916112afb1c79377dba5cf4ce4e44179dc2",
-    "fd5ab48afe5f94b530721a06eeeeda826051d3986bb9021732d8237f48c51857",
-    "33d73e0658f95087984fcec28f806bc14813acbd45bdd81e050ce548e93a9a1e",
-    "7144ea1e4f217931d3debc10450935656d87e15a00dab66d423b5ac5c3fbf8a0",
     "f4b4d8f1b2f95a87856d0225320c0e1d8c6dd9610c1d295d59d60138688f3098",
     "1cba33b67bcac004b2c5239f23bc607689f476d30d73057a2854b727c5062f2d",
     "3452dcd51c50e309ecb881b0e502b56239d3ced8267442cb4a7f973e2ecd84d7",
@@ -4000,14 +3992,17 @@
     "f4d885ea29ae9ed40197173fd8e2983e060b1d3c39b0929ac70794788ee26e39",
     "c7458505a0daa5772404d7c8dc0800cc7febf4a8a98240cd3409d43e4360f413",
     "7438824703219687dc4a3ed4379d416fe72099031b43ade1eea137cb780fcc74",
-    "3bdcb5608f64be68f98a657a0b9440e659058aa0eeffcdbca88482154433b325"
+    "3bdcb5608f64be68f98a657a0b9440e659058aa0eeffcdbca88482154433b325",
+    "167d1e8a29a40b751de11d36ed590c830f2801be63ced4c86784e4a5536d2fc2",
+    "bc9ff6775415608f43c3c3876513e2518f099d8dbe293a8a470516f095b110ae",
+    "125a6aa196f6dd3a05a2624fd7548e8d14b8e4326f861148430212ed2c0e94fe",
+    "8056a0828d7277ca10b65c1d6de1de71bd6c0ccb692f33d2bbf8db585e6a9767",
+    "9bfbbb0f9598e6877fcc7bb2b982088d4e5cd43cc0c76b921400be3046dee5b0",
+    "91c7b5fc230d59a1e5bf2f9754f443bfc08d6fdfd3efc1fa9df7109fdde5d17d",
+    "3fdcbe16689a8c78e59613dca3764f2c1063ccec6b4304ce4f49587ee1e3cc87",
+    "69ae929b1af83bd13f3d24f4d21199f657b579b906cb36f6ec31f8a670b97917"
   ],
   "title_hashes": [
-    "57585fb84b6683ee29fb80591c3ce2a4f0c23369933b32d38f65e466023bf069",
-    "b83f519c0c495524ca2d3bd6fe3a633a5c326fb47f6b8a7e8b20a844ca6422ca",
-    "1fde7c71faa4ffa307c0f82b8e76bffff917825463508284a5e08d01784547d4",
-    "9ccd97a161c90e631a03da0e3d0c148bc4ba42c41742e6332349cd542234e811",
-    "4e7b03f972e210ca2f321056d25ad78a7bb966bdab9f9b6d0c449189f92a1e78",
     "8d35a9f3204969c78e4aab9f632cfd9865bc905fc6ef1f20e2e9dbd49c129dd3",
     "89ec673681e2d4badf83d3501a0cdfa7b5031899e73ee649c407edfb546f4ed1",
     "c7214c8d3e7f072af768993bbf7ff86903dd3f0ed122c4218e4fc22f7f1b2591",
@@ -8002,23 +7997,14 @@
     "ab85250680c0d1d8fe0803c7b2e8663463ecaf6ccdedd62e4be8d21f75c91107",
     "7f5859cd4dcb3c5bc0693ddef90406e4afe305369855e0406e8a0775c8551bc5",
     "6a4bed5f2ece875fa1a340096739da92f5ff25bd7477dbc7a2b1d557ff5d98fb",
-    "9a1ad896d876575b414a8ac344536c1db182808872ce18d7137f23ef6516bfad"
+    "9a1ad896d876575b414a8ac344536c1db182808872ce18d7137f23ef6516bfad",
+    "b526d66b3f56eeb712598f5aa728886e156fe95d59f5109851f9db5119d0363b",
+    "ff0790147f98ec0161428f493cfabcb834c49f0a4b02077944461f2909b6db86",
+    "e9406b68761e5fc1cd2c1985ef85b8965dbbf30a40b2f80e3a883b13feb090ac",
+    "aeec100fa189fa135f860c5d9f799298702473487143a397300dbc00c80c2e26",
+    "788229fc9e58a9b54ccbde5819a8e178bf0c1bf80c66a07024c67f95cef134d7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "베슬AI, GPU 클러스터 장애 대응 AI 벤치마크 'GC-벤치' 공개",
-      "title_ko": "베슬AI, GPU 클러스터 장애 대응 AI 벤치마크 'GC-벤치' 공개",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE16MnBneUU0OVVZYXVubXBPNzhXa1RPWWZVUkJNcHRMTXoxQzh3SlFtWUVTWHdWd1AzdldtMnN5Z3NMd0NCMVRaNTBxSnpFZw?oc=5",
-      "ts": 1796979709
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "IEA月报：受俄罗斯和中东因素影响，第四季度原油加工量同比下降160万桶/日。",
-      "title_ko": "IEA 월간 보고서: 러시아·중동 여파에 4분기 원유 가공량 전년 대비 160만 배럴/일 감소 전망",
-      "url": "https://wallstreetcn.com/livenews/3213947",
-      "ts": 1796979735
-    },
     {
       "source": "DigiTimes",
       "title_en": "Memory costs hit displays: notebook panel orders could fall 25% in 4Q26",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프, 이란 봉쇄로 굴복 압박…동맹국들은 회의적 반응",
       "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-bets-blockade-will-make-iran-buckle-but-allies-skeptical",
       "ts": 1797089980
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump-Xi Meeting Set to Dominate Miami G-20 Summit",
+      "title_ko": "트럼프-시진핑 회담, 마이애미 G20 정상회의 핵심 의제 부상",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/trump-xi-meeting-set-to-dominate-miami-g-20-summit-video",
+      "ts": 1797090131
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Good chance of announcement on trade deal with India at G20, senior administration official says",
+      "title_ko": "미 정부 고위 관계자 \"G20서 인도와 무역 합의 발표 가능성 높아\"",
+      "url": "https://www.financialjuice.com/News/9891686/Good-chance-of-announcement-on-trade-deal-with-India-at-G20-senior-administration-official-says.aspx?xy=rss",
+      "ts": 1797090133
     }
   ]
 }
