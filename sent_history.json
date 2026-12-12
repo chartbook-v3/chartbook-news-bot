@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797034888,
+  "updated_at": 1797035039,
   "id_hashes": [
-    "4222c2ca09ea30ac63901ee95ed55f5d0517da0daccb874c12c35dfd3f0fc05e",
-    "5428100e7e677f5e0d0b3ad78896adf69da349a9d9d0da63b7b377a3322bdbe5",
-    "e487b495d9233c5bda21a664a0ca78c49bac3eb5c50a630baeb68c0070aa4893",
     "0c586b579a420d356d3f506c97ad020699baf68e69a897564c2cb3c990a9c12b",
     "3391614ac2b453c520932f5a6586f4f58cc6fbf16e3ae40ca04a206e03046664",
     "faf701461553678cacc5fda1b34795a390275fd8d393f486c2adf518c9d4ac20",
@@ -4000,12 +3997,12 @@
     "6dea3a5c97894da5bbdae18ee7f31957263b8cfe36b2b38f884f064340236b4f",
     "e063f67c32fe389bf4d3cd7e1ec8bdf6e3069fd95357ca8afe5c9cc8b90d6067",
     "4cdaec351630cc44f46c6b7e757b6b66facc5f11361fa9e4cb2181492ce23011",
-    "66debc8ebc7e04505e6d67818cd839f6a83df49df09c38c578c4998634dee8f2"
+    "66debc8ebc7e04505e6d67818cd839f6a83df49df09c38c578c4998634dee8f2",
+    "24bc1921c6e5356afc45c0d96ec5c509d55b7e4afc129469827c7738466383ce",
+    "00d56b240d2d8f6e0aca86089caa5bad7df25de907ee42ac27253561c5da73d0",
+    "a8399709ba450f24ae537afaaa8aa43a36ed9c1467475e0ade9afcdeb35b1008"
   ],
   "title_hashes": [
-    "5f10d87caf1df52ae8a21c51485e5fe9e77f59c3eb634fc791664675e3ed9549",
-    "e19b93c0df724252dc239a4a29948bb656568855dd96c47eb26bd6223a522d94",
-    "2f92e3a5f2ad6ccac123309d44a021523289a36b9ed2d6dea9d1ca8b188fc42b",
     "a47ea85f40f9e4aedb540433faf33be12d80f64113d48c940e29712232abe0d9",
     "8b9ffcef7127d88663a7457b4e61735d5f83d25cf08964806a467e3f3ae717ef",
     "cd4f4966d33a036e86413d3efd8fc5712fb440d7d5ac171d17ea946418dbd35c",
@@ -8002,16 +7999,12 @@
     "ae811bed07e07710adabcd77f933524a8270bdd01b780813b2eb74ecd72c6dd1",
     "d625f074d14211154c59c8b1a39411b849f974b02697778ec63147d25648900b",
     "54e2b9b94ca8aecc9c459c6a07407515e071a7b2ab6e56e0ca8efcb22a3bea29",
-    "551571c86dc6e2a74f8647990773878cca09c840d71530d39a3501f09ed43b6b"
+    "551571c86dc6e2a74f8647990773878cca09c840d71530d39a3501f09ed43b6b",
+    "473a8b87d1f1f0b3a0093c409ff4a37ad9d5d95312680076cb60dcc78d7367d3",
+    "41a59552f1260a47878f1e6b540cf98df4d50222f2c9346a864ae9c7cd2636c0",
+    "8e8ea7f797b1bbfe20f2726942197d4269f937a8489275ff41c2847d8ca1503e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "ECB, 내주 올해 세 번째 금리인상 유력…내년 추가 긴축 '촉각'",
-      "title_ko": "ECB, 내주 올해 세 번째 금리인상 유력…내년 추가 긴축 '촉각'",
-      "url": "https://www.news1.kr/world/europe/6384108",
-      "ts": 1796969697
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "OpenAI首次在中国开了一家子公司",
@@ -15004,6 +14997,13 @@
       "title_ko": "[김대호 진단] 머스크의 경고 \"데이터센터 빨간불\"",
       "url": "https://www.g-enews.com/article/Opinion/2026/12/202612120908038108906806b77b_1",
       "ts": 1797034591
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[Exclusive] Samsung Electronics Chairman Lee Jae-yong's Eldest Daughter Joins Google in Silicon Valley",
+      "title_ko": "[단독] 이재용 삼성전자 회장 장녀, 실리콘밸리에서 구글 합류",
+      "url": "https://www.mk.co.kr/en/business/12232521",
+      "ts": 1797034912
     }
   ]
 }
