@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797088578,
+  "updated_at": 1797088731,
   "id_hashes": [
-    "d3f00d1310111d19dc430fd5a60ad6457b1630f2559a19ced9af7b37158c20a9",
-    "758b21094f78c949ffa9488cdc75408365a93f1b1df7f1f16ce85a143f8a6f17",
-    "e471c5949f69d187795829e5448bcd372f1bb8333d638a60d0b3d8c639807da5",
-    "bec3ee8132400fcb3a6a2b752412fc087cd588a7709cadd56115a1a19e383fb7",
     "829d12fff8fdc2257beb13ca7c42bd06dae7be8ee4bd316d5a6f1530e1faee8b",
     "46d1a66ac9aea726010b0fc221ea643feeec15025ee86f93259b1722cc4a784d",
     "5a3025b1a3dad760832b6eb6db63964018f772d81c9d33a14e3211d446c77b20",
@@ -4000,12 +3996,13 @@
     "bf37657c0c53317f7201a4a8f2a37f4d0c4dbcf539217b4da48bc8d33bbfcd13",
     "2ba9c0768c7cebe30908cccebedd0e774d4a6342ed4041973cbda5ecb88023e1",
     "7a8aa7a0cd1f923306fa728a11979edb4bf41b9e07a796a7fbf230c0baf5bfb4",
-    "c58021e459d3aef3c23c6775f3208dda9d2bce7fdd9acc79dec1ed4dbb11ca3e"
+    "c58021e459d3aef3c23c6775f3208dda9d2bce7fdd9acc79dec1ed4dbb11ca3e",
+    "623ab88ea84648db065e39e9788e63b50966ab5744c79f76b1c190c8244bb322",
+    "142066c9c8425b796a3d26381d8c35e3e75e313d743bd84d8749b7e6f1cdc039",
+    "6995874eaef695a8fbfe0b7a896aa630de09536ed8eefa8f175372c3a4ce983c",
+    "366330bf7f3f3cdb0762ee41fa03855c6b0948d65ff13767baeda5c5ae1fe9c7"
   ],
   "title_hashes": [
-    "ef9d5f46e57c27ca214e9f38709c716fb9b5bb24f9ea6f3d7856ba045499df8c",
-    "af41143538b487c54dbc0a6680b38d05dcceef12fd58161e191421e23b0fb44a",
-    "f67e07ffd8e588606849a45f4390ce739a4d4a876c94f42c6f0362a77ee3e11b",
     "554d3b403739bc45cf89d51bfd717ff2163a5ac4ea28056e2264c9408021c07f",
     "041ea2baf7c94919188af3e42adeb9becae3cd184111e02220e9ca723f915cc6",
     "d3119cdd7f795f009cd81f313fee5d9cab746cec7e6f74669070a14b266b9b5c",
@@ -8002,16 +7999,12 @@
     "c469e820cc38e700c37921e59e049af408b33700bb20345a47cfa909651864ae",
     "80ec3b7d7b4ca5ae5176474339f8f4dc5d1a15b62497a1d8f0351c22d2198386",
     "6dd157fa54763a96ce29fc84d6582c49380e81e788b43cce7419d89fdf1ecfcf",
-    "82118fc291f483e453e870a6b92e7dbde413cdb690f4cd34133892a4e0313f7c"
+    "82118fc291f483e453e870a6b92e7dbde413cdb690f4cd34133892a4e0313f7c",
+    "3423af823faa9488c5c6bb401ac7aea34b1782de81f1356a8325088f7b763d77",
+    "4afb19beff396a49144c3ec645fca8ab440cbf65e0651bb74e60496ad68e04eb",
+    "919afe0658a2e4a270291e1264b8f9f59c743a55ddba9142682a8ca1d6c93191"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "[단독] 압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
-      "title_ko": "[단독] 압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
-      "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/Y6TZ6KCTKNFRTPA2R7WE5NZ2VU/",
-      "ts": 1796978772
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Microsoft rushes security update for second critical flaw this week",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크로소프트, Microsoft 365 데스크톱 클라이언트 로그인 오류 조사 착수",
       "url": "https://www.financialjuice.com/News/9891665/Microsoft-investigating-sign-in-errors-with-Microsoft-365-desktop-clients.aspx?xy=rss",
       "ts": 1797088577
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Iran Supreme Leader Ayatollah Mojtaba Khamenei rejects calls to serve as top Shi'ite Muslim authority: state media",
+      "title_ko": "이란 최고지도자 하메네이, 최고 시아파 종교 권위자 추대 거부 (국영 매체)",
+      "url": "https://www.financialjuice.com/News/9891673/Iran-Supreme-Leader-Ayatollah-Mojtaba-Khamenei-rejects-calls-to-serve-as-top-Shiite-Muslim-authority-state-media.aspx?xy=rss",
+      "ts": 1797088730
     }
   ]
 }
