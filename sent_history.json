@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797104401,
+  "updated_at": 1797104551,
   "id_hashes": [
-    "d8b61714f8e517bb099a004c3464778cdcea89e9f48f451fe147d336c84366a6",
-    "4d24ab25d1a2161bfc9d11511466fa7ad1d0371d6d1888978fa2bacc5f17ce86",
-    "f31c42e3288dd07e020d7ad9456a01029151607e5073480ac49bc6de7fb04338",
     "25329b8bb22dc2c5abc8db5a06f86ed2f5b1f8caa7d6a0dc43415566ccc4ce72",
     "bec65bfdfd652582d705e5c3a7f20f467b7ae2e7a9ec7bbede05bb3c696a6b64",
     "1fdc6c6e05ffb7f17f277151652b81219d10efbfe357d3b286d66d21c8355df7",
@@ -4000,12 +3997,12 @@
     "90960e185704153bb0f6d587b0b5e0503dc16caaae1e03016c3ee7430a2f6ac4",
     "7bde7ac47d2e79013c4d893e01f008eac2cf79afec7c9effb8269d4162c15b34",
     "2950cc9cd773b67a9976b484d8fa28e1454eeb71698164b2c79629b84db03836",
-    "206922f7b16dbec489a1113a8235b9770f13ee94f9460ecddd7e3f3bf348fe10"
+    "206922f7b16dbec489a1113a8235b9770f13ee94f9460ecddd7e3f3bf348fe10",
+    "068349ceb5cd3bb0e1f9f7263fd181bfae946b09493eeee469c22df67638a765",
+    "91528d36b576548b6324fb8764337e8eff571b02cbdbe89f42396eba25471cb1",
+    "3d0659ff6c22927871c9d27f9ef1b68d9fc35284446c994ab32ecaa8d28e3902"
   ],
   "title_hashes": [
-    "53a1b46600eec55bf36d8110acd1d9a3d23a03ae6ca530b72b5051d2af50a2bf",
-    "34263d24d9c7c47bd9b1f319562940aa3aea571a56c64468f95532950843fd22",
-    "d955718c582d90dea80263dedc2a0fea0e2caf6f8446a22ece00c159ad070e81",
     "5fa64a50a10505808f2342dbed32f60f6e96a36bacfc17748a4b988d048ac343",
     "f253aa5666a08e24e6c90ac447bcded0d4177c09b63b7a0ae293b20285d4c8b5",
     "670ef4986c6028692dbabeaa37d02c7fd8e5ee4c9692bbf2d4532793094aa23d",
@@ -8002,16 +7999,12 @@
     "9b94f0fc29c8eb678494c7cca3fd6486c24769ba00487bd0bc300558e8e9a8e0",
     "cdb30f446e345f3bcb0b741bafd56da8de55781c8b5172427cec78dcc6459562",
     "14915a6ef181fbae3dea7d681afbb837a1a5b7fe98cc685965dafa8c885052bf",
-    "b7f0543ee8bd7c9520c49c992bb66ae01e082f509c05565397696d411f38780c"
+    "b7f0543ee8bd7c9520c49c992bb66ae01e082f509c05565397696d411f38780c",
+    "b63954ba328f92866fdb679ed7cab7c0c648c7413c35c8af2b66ba16b65e5339",
+    "e185457ed996ab186087de5cf24bdd1d47643c383d3bacfaa0ff90f60fab75c5",
+    "da6a564c20e7606d57b3fbc4d7de24ed3c41a3e29dec6ca3c9515af3fcfd2c70"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Nikkei Asia",
-      "title_en": "Japan Tobacco to make takeover bid for Imperial Brands with Marlboro owner",
-      "title_ko": "Japan Tobacco, 말보로 소유주와 함께 임페리얼 브랜드 인수 입찰",
-      "url": "https://asia.nikkei.com/business/business-deals/japan-tobacco-to-make-takeover-bid-for-imperial-brands-with-marlboro-owner",
-      "ts": 1796983595
-    },
     {
       "source": "Benzinga",
       "title_en": "Sen. Rand Paul Blasts Trump’s Iran War and Tariffs as Americans Face Higher Gas and Consumer Prices: ‘We",
@@ -15004,6 +14997,13 @@
       "title_ko": "\"네타냐후, 아이젠코트에 이란 즉시 공격 촉구…인수인계차 만나\"",
       "url": "https://www.news1.kr/world/middleeast-africa/6384875",
       "ts": 1797103227
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Modder Combines NVIDIA Reflex 2 Frame Warp With 6X Frame Generation In Cyberpunk 2077, Pushing The Game To 360 FPS",
+      "title_ko": "사이버펑크 2077, 엔비디아 리플렉스 2 프레임 워프 및 6배 프레임 생성 적용으로 360 FPS 달성",
+      "url": "https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077/",
+      "ts": 1797104550
     }
   ]
 }
