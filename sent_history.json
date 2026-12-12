@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797071576,
+  "updated_at": 1797071736,
   "id_hashes": [
-    "6bbe21755bd89625250e142851388d7550fb0999cdc12ae3075c5440580a46d6",
-    "69f5d6e25d793c05e5225b5304cd916d4e8b309d7cfbced888c84c7f8284967c",
-    "7360a12a281bb08937458dbbf81c2e049a1c3ee27acdb686f541490c398a504a",
     "b64c0c1ab7ac11a24da92aeb63fa9d5094088edeafd4d683ae3b2cca8b70e65f",
     "e624b59da48e645612b6d5ab7a62c4262c464d3c000f33fec7a3802910bbedba",
     "df36fe0a19ee5a2b3457e6d94f89d715d1952f8bf47927cff0505fea5daf27cd",
@@ -4000,11 +3997,12 @@
     "403100d723d8360199e76283cf770ff253ee131231c0c3602cde2493dd9ff1ae",
     "8975fd41cc413713deba85e1044d6a15b14cc3daffd5843c011529263ffe96fd",
     "08c2c55efda458add2fd02dc85648579ec2715e2914b7141dc657d49ba354e09",
-    "8e21d336308b7c4aaa659543cabeeeb6ffbe91797d5c1c2ca3a33e2e4f153ec0"
+    "8e21d336308b7c4aaa659543cabeeeb6ffbe91797d5c1c2ca3a33e2e4f153ec0",
+    "f79c534b7b78300603230d131ebfe16664cc6836ba0fb86ae8173f84fa259d7e",
+    "fb62531b1e92a2fdcc103960df1da90ead7c3a4bcd0e26a06b4c1f10890c3ab3",
+    "9d2cd6aceec339ae147152c56bf434f2738d63f12ba46fdcce5c09ee691f2c01"
   ],
   "title_hashes": [
-    "65698055fbbba88770cc033a80384802fbf82cb36f9a5a6572559adf65198d63",
-    "f2d5cbfcc840d473d580b997d4f49b7548b82cf5e8c6716248bd9e3852876ecb",
     "623010b307d004b4e145b6eb505a00a996417a076182e78eaa7c9b139962a796",
     "fe93a48f0abe3c03f7760038c9c8437fd28605dfadeb23ccd19d7280506df5dd",
     "49a5f2b368fbbc73648fd8aebff0145f33d1f81bd7382f607ff5f8fa52ca9318",
@@ -8002,16 +8000,11 @@
     "7416758ec6704a2e27e6533a379da5fc36679599ed89b298b496f34201c284b8",
     "5c449474bd47cc23ef791811cd5a81bdbe275bfc71dfc889f70331c8e0799090",
     "421d943b22baa873f411d77a6c8e10619089c2195ea4bdad0c48cb5721e0510f",
-    "08d9b8ee1cf2ca8dc41478531d2e7b2ef8b359c8584a3aa4e133664dd64303b0"
+    "08d9b8ee1cf2ca8dc41478531d2e7b2ef8b359c8584a3aa4e133664dd64303b0",
+    "c3831f95590282bcfb8a4ec9e5e1a3f6b5d3fb8dd8a941bded3a126272a1a015",
+    "0db11ed70ebe13ce9a14515f983208299bcb16938f380ed4483cfde6d2be62ca"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BRENT CRUDE FUTURES SLIDE 4% TO $86.56 A BARREL",
-      "title_ko": "브렌트 원유 선물은 배럴당 4% 하락하여 $86.56을 기록",
-      "url": "https://t.me/marketfeed/1094940",
-      "ts": 1796975541
-    },
     {
       "source": "Bloomberg",
       "title_en": "Ukraine Loan Revives Calls to Unlock EU Sovereign Bond Status",
@@ -15004,6 +14997,13 @@
       "title_ko": "[속보]BTS, 투어 매출 1조원 돌파...세계 1위",
       "url": "https://magazine.hankyung.com/business/article/202612125912b",
       "ts": 1797071132
+    },
+    {
+      "source": "WSJ",
+      "title_en": "After SpaceX-Tesla Merger Talks Fail, Musk’s Biggest Fans Are Feeling Betrayed",
+      "title_ko": "스페이스X-테슬라 합병 논의 결렬에 머스크 팬들 배신감 표출",
+      "url": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=rss_Technology",
+      "ts": 1797071735
     }
   ]
 }
