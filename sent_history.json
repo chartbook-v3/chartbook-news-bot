@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797107580,
+  "updated_at": 1797107729,
   "id_hashes": [
-    "873bf933fc243c8b0cdd1796198564ec5aa309b268d8a7d03baaaa6de0615fb7",
-    "9df425df29c15a25f97a17c3cb7fb3f1f003ab041c04e1cd0ea52eb617eb3682",
-    "34e82446b4a4f0cd004a7b064885cce9eddb8c4d6f7b9f2aaf4235b1c0b16bea",
-    "7a31e07f4d6000f72ef399dafc6dfa96991368a21a2c2adfa2b5ecd905e5afd4",
-    "6cae45e7c4b45ad20995a454d0b3e07e67816c31a11024e1cd0dcabba4382d84",
     "337f2b1dc42785ce56084b2384156064d40400fd7e05353c99a16c42f9cd5f3e",
     "f495de3f779c8f8d3c299ba75282d35c2fca71b9e18646e2650b0ac7a355f5f5",
     "554b98981c6269ab78172018d50064f6307c5b39f7a9aec5447029807caf55c7",
@@ -4000,11 +3995,14 @@
     "7f512f7463b414cb0c308830fe36b32e5562c84d8d36aeedd81384b8822cfbd9",
     "c28dcf7b543897344b56769930ef7621439b7257bd162e42ce7267cfdd9e6769",
     "7f59ff1bb8ac6b7760919e91b056aefafffd3f699c95f6aa72368b3a6e54a7ca",
-    "df19c262c94e0c4055c8de7787bb8976b5227ac22663ccfa521320b853d03765"
+    "df19c262c94e0c4055c8de7787bb8976b5227ac22663ccfa521320b853d03765",
+    "83d6b4bc54b291067db1828c7955dfba6a64d15bb83f1c33943caab546d88679",
+    "2e26fccdef445917a0ed282457355a6ef792fa96c2ff745c1d9bd1d29a58601a",
+    "508050a17443571273abe1c2e93b04bd485baee069142eaa7bdd9127c5157162",
+    "9e1ddd860fbb61ff40092699f6aba969e6133f394f045030f3787f486e050144",
+    "8227e7a4aacd799fa4f0d2257eb220d652af0728f67c09b341a288fc68ecd8dd"
   ],
   "title_hashes": [
-    "933814e37dcbcd8f93fba49823c17654cf47d73aa2746940cd42c55e9faea8c4",
-    "7dd81dbeefd62d9021a18a28788218e44914a2da227dc0ef0df7469803aa8fc8",
     "3d7e675f6271189e59af06deb25ec9566176bb967859ef9eec2bdd8dd52fbb2b",
     "b9d8133eff4cdd36d209f7bbc42edc4dc5c7a29cbf77e4be2f517a29ff9b92ca",
     "e9d3779c71552cf73224490eb8f89318ce737e83adaa2605d11aac821f5e0d89",
@@ -8002,16 +8000,11 @@
     "5d20714f3c1ed9f1fb7a0c0d11391ae760eac814b5f8539c0cbe4d21cbcff01b",
     "650f0827023eafd02ccdc2d1457ab7f058ab4692418e53be455a2454af88004d",
     "19dcc1433f3d8c8813fc17418ed18fb0dbe6ae5fbec277152b7f5865e2375a25",
-    "d320bb1c364bd636d500e32f8621f5712870df0b0988c21634bbae53cce36edd"
+    "d320bb1c364bd636d500e32f8621f5712870df0b0988c21634bbae53cce36edd",
+    "1d146e7e69f5125ac1d56c4d3a2be617fde18cb36f055f3d04d2d2755520e276",
+    "14f1967f3ab3886c33a8cebe7d5ce87ffebced95b43092b0c4050fb7dad7e090"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BOE'S PRA FINALIZES RULES ON FUNDED REINSURANCE",
-      "title_ko": "BOE의 PRA, 자금 재보험에 대한 규정 확정",
-      "url": "https://t.me/marketfeed/1095014",
-      "ts": 1796984033
-    },
     {
       "source": "MarketFeed",
       "title_en": "LUTNICK SAYS HE CARRIED OUT BESSENT'S CHINA POLICY, PUNCHBOWL REPORTS",
@@ -15004,6 +14997,13 @@
       "title_ko": "中 턱밑 겨눈 KAI 전투기…필리핀 '2027년 2대 인도' 못박았다",
       "url": "https://www.creditnews.kr/news/articleView.html?idxno=33703",
       "ts": 1797107579
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Yemen's Houthis: pumping station targeted on Saudi Arabia's east-west pipeline",
+      "title_ko": "예멘 후티 반군, 사우디 동서 송유관 펌프장 타격",
+      "url": "https://www.financialjuice.com/News/9891785/Yemens-Houthis-pumping-station-targeted-on-Saudi-Arabias-east-west-pipeline.aspx?xy=rss",
+      "ts": 1797107666
     }
   ]
 }
