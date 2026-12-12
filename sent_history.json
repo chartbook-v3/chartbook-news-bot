@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797113510,
+  "updated_at": 1797113658,
   "id_hashes": [
-    "5ac6944dc60f2269de2fae685502be33cded1386dc5a0fe9602f5b9da4cb93a4",
-    "f4fe574954ee55ced9f0dff81e61c2ec93789734e8e478c809de9f592610a13e",
     "43132087643b6dac694b9aa9ba70a0fd46668b8809b35bff4230adabbee5aa59",
     "977929370c96191c486ddeb12515cf16eaab4debadb19cd1440026333a2422a5",
     "4a2c1a6518d52f6dcdd1d6f41a9685e2253bcf3efb343a85ce18be20fbef1c7b",
@@ -4000,10 +3998,11 @@
     "ab25e59e1b3dde0c3874acf72dc6848a5af6472b10cabaeaac416d0274957255",
     "c68cb8792e569052b736b5219566e862122f43d424901db53083dd91836fa3c4",
     "8e5cb28ac3b44122b34db77eb032c2b99965d3d93e21a8d7974c5d6d1c8730e5",
-    "a6467821d7fc13d3deee5f7a7e1c0d497f05a41ca56c59b7967c29c26a397a0e"
+    "a6467821d7fc13d3deee5f7a7e1c0d497f05a41ca56c59b7967c29c26a397a0e",
+    "f01eec74593ce85d2ab42385fd3d18b6dea9d49222d348f31623c9ace6082865",
+    "bde6e49a040d1b12b7aeca9d069482ea3d9720377406f81f99e07cfe412ef1de"
   ],
   "title_hashes": [
-    "05643e236b8c2842bc643f4d96d82157ae45bc99ea44069b63320d02ee88eb46",
     "f01b1afe26edd26b4c0d6af62823b3bfa536a45f78a7c4ecabbc554dd64a67ef",
     "e22aadba00c8e8ec8f829fde97e2bdfc15a73c37828cc714b55414c138839703",
     "b32acf7a28fa225de0067577a9d63e4915eedb85069748819902d93f38e45111",
@@ -8002,16 +8001,10 @@
     "eaf90656fd1d435588ff07f412ec0a64e665148f049defdd223b811c025d490d",
     "b9de7d88795cc29e14224717d027592f46a786647759affa73c69ca6ebb7ed03",
     "c46028d3ff889145147c3a350966b616362a079f6662379eed2ff0a684f9bb2d",
-    "6411489e8866e89bcb1c2f995ae9c350f886da8e91aeedbddab270e3a21e5b26"
+    "6411489e8866e89bcb1c2f995ae9c350f886da8e91aeedbddab270e3a21e5b26",
+    "b3ae8528b4332cc5143174e8059789308af0476e07f075d12c7ae36ef0ed07f3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "乌称俄军袭击致5死11伤 多州发生断电",
-      "title_ko": "우크라이나는 러시아의 군사 공격으로 5명이 사망하고 11명이 부상했으며 많은 주에서 정전이 발생했다고 밝혀",
-      "url": "https://wallstreetcn.com/livenews/3214057",
-      "ts": 1796986182
-    },
     {
       "source": "StreetInsider",
       "title_en": "Blueport, SingAuto set shareholder vote for Dec. 30 SPAC merger",
@@ -15004,6 +14997,13 @@
       "title_ko": "中 변압기 수출 폭증 속 日 전력업계 ‘조달 다변화’ 비상… 핵심 소재 통제 여파",
       "url": "https://www.g-enews.com/article/World/2026/12/20261212225037790c8c1c064d_1",
       "ts": 1797113509
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
+      "title_ko": "브루클린 파이오니어 웍스, 팔란티어 파티 개최에 '깊은 유감' 표명",
+      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
+      "ts": 1797113595
     }
   ]
 }
