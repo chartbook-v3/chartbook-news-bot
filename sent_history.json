@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797080079,
+  "updated_at": 1797080242,
   "id_hashes": [
-    "0d96b0c7427123a7f791a56b5bd5b242657f478c966feadcbd6f1d7542eb8918",
-    "181808c584532a98832495bbbdcb22b397a848810969c758608026a5dffc27ad",
-    "67b10b29dd953b869682f9563210f9cfb8e15207ca05012485eb550ddc69a612",
     "ebe344be5fe71e3cb1ea0327736f57e021e6b669e076d56cd237578f3c627110",
     "99409be9097519ccee316b4ec56b38942ab73a7b00a753becb08813ef5e3c2b4",
     "6733e1acff79fdecee62ec37570a26f663712d4cc8198193ad7d86f0276e58de",
@@ -4000,12 +3997,12 @@
     "2a97a590cf09be39007f29455e40f76092211dee29a6c62b41731375059c0403",
     "1e71977e3d3223c39f93e7c2150f1fef122981afb9134505e90c3f4c166214db",
     "050b0979fa999d5518b039f32b157b1bec847c68e7df14ede9ba56ec5f748efc",
-    "8f18261f48d9a6dce0c3a21d81fb07d11e0b6601be12e55dbed9906905fc04ea"
+    "8f18261f48d9a6dce0c3a21d81fb07d11e0b6601be12e55dbed9906905fc04ea",
+    "69163ab878eaae263cdd29866bd39d10fde5137598d618c33a87119200cb99ad",
+    "b62d989822e74835fb5ef9a5c74c1c98a24d9a12f6c4af38dcf5d843e948f5a2",
+    "1df314e8218ebea96be081276ea94053f0030dbc741304ff28ea7e4bd36146eb"
   ],
   "title_hashes": [
-    "65404fdae61744d58912d1b5a477edb905b81634a95ed5814fc6b99da8f9af0c",
-    "dd0f5c3934b180e7057462fa10c6225ae3af03faabaa937c19ddbad7b88d3e67",
-    "ad3fd940757400d7d885e3f790e1ea0f880724e4f23470098197ece8b985e72b",
     "8a813f5e14c2d57ee5d8781bf4e43c99bc4b30bbaf6e5a1c4b2a6839829a2f2c",
     "149de04fbdaac6d7957217a82a66c83137d2a96a5f8501bbaf9613a866a45352",
     "06ba95569d97fb198b69cee64dcb0d257842d1243fe628856b417c02b8764aef",
@@ -8002,16 +7999,12 @@
     "28a98865a327285b0688f17d23560d0e58972f19b0d933a0130ea109308216d0",
     "920174f18fcbd7d306216264ed6b849ba07286d08728358411cad0d4e69d2be4",
     "22a7dd2d0eeb93b897c4b6e5b3555d13da537cf9b276660ca7781a7b2f9ecd24",
-    "87fd1e3e759e6c7d55c0c0eeddbc0fac0bdf23c395767d8fa9573f427baa5497"
+    "87fd1e3e759e6c7d55c0c0eeddbc0fac0bdf23c395767d8fa9573f427baa5497",
+    "fc20b341e218e77e688f0a42bf8d1d10716ba9d9605f164a860596073d2dbda7",
+    "c529695462429ba8ee9998089a1e970e3ed011dc1448712674a32801c10f6cad",
+    "5c4ad42bba7ab7ed04725bee49e265e204834ff873a878678bc8f5b065658601"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "DB하이텍, 정부·지자체의 '공공 파운드리팹' 투자제안 거절",
-      "title_ko": "DB하이텍, 정부·지자체의 '공공 파운드리팹' 투자제안 거절",
-      "url": "https://zdnet.co.kr/view/?no=20261211161850",
-      "ts": 1796976527
-    },
     {
       "source": "머니투데이",
       "title_en": "[단독]국민의힘, 연말 해외 출장 금지령…'조희대 탄핵' 여론전 총력",
@@ -15004,6 +14997,13 @@
       "title_ko": "광통신주 대한광통신 하락·RFHIC 4%대 상승…통신 인프라주 엇갈린 마감",
       "url": "http://www.cbci.co.kr/news/articleView.html?idxno=635794",
       "ts": 1797079724
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "“机构间缺乏信任”，外媒：乌克兰央行行长安德烈·皮什尼宣布决定辞职",
+      "title_ko": "우크라이나 중앙은행 총재 안드레 피슈니 사임 발표, \"기관 간 신뢰 부족\" 원인",
+      "url": "https://wallstreetcn.com/livenews/3214408",
+      "ts": 1797080241
     }
   ]
 }
