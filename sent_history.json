@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797084897,
+  "updated_at": 1797085051,
   "id_hashes": [
-    "16e330f93235bc228deee08d67e669b13bbbcb764080de2be6409e6787a34e00",
-    "3271372f253c6f47d7194017240b74d5af810191c3815a59fae1c642bf7d9d2a",
-    "6f13a093ca036006993a8e23fac28967bb92d8df1adcfea6736d13b71fb095aa",
-    "d2f8d48aebda5c5fee6c75a6ca45a89e2786d2f11cfdcc376032649e251ca1fb",
-    "a49b2702038606ce76c0609326a970eec0d5207f4da5bc1dc163b407fa13bed0",
     "ab463f233e3fcf4dd80500843059c0801e8b335563dbea871da6e276f3bc885d",
     "2aec0393d1fdbfd3291ea809db5e2340d91ae3a20ee22ef70cf432f5287def7e",
     "ff6abaa64f07441019540dad2194a6849f5097a7c2ca65624260060b3e383510",
@@ -4000,12 +3995,14 @@
     "26dad146380f4867c052afc7d2f7c726cc521bf4d9b77c780d9f91745df5630e",
     "152f2a17542e605fcdc6c98bc31eb2564a33b2bc1e8806929df8214c55ef81a9",
     "b7f389906c6684f77ed4caed212bb445398aff0ef6c83ea25ef346964bc62a69",
-    "3f69e6dff9453d55cf87b9ca1f89c24262d20e1fc41ede1bc29f48bb47c81ce2"
+    "3f69e6dff9453d55cf87b9ca1f89c24262d20e1fc41ede1bc29f48bb47c81ce2",
+    "fe56782a477acc31fda3b9c6b12ff5ee015fc99cbce2bad0c3dc9fd5c8f697b2",
+    "3f3263e4b862da353a444e11e96570425e2c1c07de6d9127b9977bf81046f508",
+    "6cfcb1045cf209b2a6664fd607c3d43a139184c0544b78d82a9f213f2c40c588",
+    "60af70de312f42753ba907151e70fccfb68f679f53c8cdade54ec5475389fee6",
+    "52232316ef0eb940ed1df4521981f1a06152404bc1759f7789c0665b11e932fc"
   ],
   "title_hashes": [
-    "b5ab97d245c620972ae8679b74d0957654ca9d9ad2104268d48d99e40b9109cc",
-    "34570e0f2e8c2585c6e928d01f9357c12f82ee1c32f4f62dd303e895bc8c451c",
-    "232640957d1b92ca3efdd27cebcb4732c0515fe40c22431da8a45f92c58601e0",
     "e14fa5ecaf61e51bf3f092e30de640f5f9532fc0cc9fa7b82215114483c9194e",
     "d6eaa6c5403626c2e5c6b421d452692c745a242f2f054557a144203619c48325",
     "ecc630421327098c335ae5fd6562d416ef273115a8449c8579bdb337469f6e11",
@@ -8002,23 +7999,12 @@
     "19c88221b9b5221490fead34d7a016c4010dc9968cd3efafc929672edea39264",
     "319af34b2f52246f6de0b919d8429a34843b062f9c64e533231d750089bea2d0",
     "61e86e87f63a57f6851463295dc34c11403c08f154b3380fec24c01c9b6de865",
-    "aa43dc6e52aad35c4e71318ffec2588d9a0ac722350e7b0b43842f07d794ef8a"
+    "aa43dc6e52aad35c4e71318ffec2588d9a0ac722350e7b0b43842f07d794ef8a",
+    "a83ea85ceae75052cab7d09decfe94b136eb120c17d30a9f1bbc3b3dd77ffce6",
+    "1dbd82667f4ea17b4be0e1fa65a024af06413bfc4682f5a9afa4aa6e0cf2c2d8",
+    "15280063aeb8a42b73742d47847e1f80c1fe96014839c3da4ade610f857c289d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
-      "title_ko": "우리은행, 연말까지 중도상환수수료 면제…주담대 금리도 인하(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261211129951002",
-      "ts": 1796977335
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CENTRAL BANKERS SOUNDED LESS HAWKISH THAN MARKETS FEARED THIS WEEK, AND A SOFTER US CPI TOOK SOME HEAT OUT OF THE HIKE TALK.",
-      "title_ko": "이번 주 중앙은행들, 시장 우려보다 비둘기적 기조 확인…미국 CPI 둔화에 금리 인상론 진정",
-      "url": "https://t.me/marketfeed/1094952",
-      "ts": 1796977338
-    },
     {
       "source": "Bloomberg",
       "title_en": "‘Walls, Not Windows’ for Ukraine Peace",
@@ -15004,6 +14990,20 @@
       "title_ko": "미 의회, 연말 국방 예산 및 엔비디아 규제 관련 격돌 전망",
       "url": "https://www.bloomberg.com/news/videos/2026-12-12/congress-faces-year-end-fight-over-defense-and-nvidia-video",
       "ts": 1797084751
+    },
+    {
+      "source": "FT",
+      "title_en": "Iran expands attacks to throttle Gulf oil exports",
+      "title_ko": "이란, 걸프 해역 원유 수출 봉쇄 위한 공격 확대",
+      "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+      "ts": 1797084923
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Ukraine Says It Struck Russian Plant Used in Missile Production",
+      "title_ko": "우크라이나, 러시아 미사일 생산 공장 타격 성공 밝혀",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/ukraine-says-it-struck-russian-plant-used-in-missile-production",
+      "ts": 1797085050
     }
   ]
 }
