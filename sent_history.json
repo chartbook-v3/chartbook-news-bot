@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797053949,
+  "updated_at": 1797054098,
   "id_hashes": [
-    "6ff6dbfc65df580b27aa1963fe7ffa6d0607192fb09395d20725dcfbc241170d",
-    "f3a517316109f55b3dd589a6d13c6d9b02a5c1b044cc05c14f6e34927906d394",
     "5930c83fd24d6e1c0acc046574108008ea3d7cc5e68dcf9ee092711b13489b9e",
     "613f9b0c1311fe0a938411d747f6f4c6c5336027c6cb34d51dcc75e6b03f7888",
     "f81fafdccaddce9b9a58e2746efd930fc5069c1e64251e74b43a3f0846959413",
@@ -4000,11 +3998,11 @@
     "0844b7fb10a6bf89219670163f68b54727230efc506d63b11255743b2a9bcd72",
     "23330a00efd8a2f80ee20a8eae6a6e5dfd7c06c393144c804868f174ad69191c",
     "3bce986398fcd579f5b1ada818a052fc92c74736aae161937edf77fe02a4b6c9",
-    "5c7d44072d89ac46cea6498e478eec536d5ae75c5fad18b7a6bbe61c1514cd25"
+    "5c7d44072d89ac46cea6498e478eec536d5ae75c5fad18b7a6bbe61c1514cd25",
+    "cbfe986e4ea1cf6f1d7621b916baee0a9d0eb3d9595ab39b8d9eba4faf1e202b",
+    "b8101f6207102b44fe4552129c9b992368119d762b3f10de1a0bb42055decefb"
   ],
   "title_hashes": [
-    "8b2f9d25feb9fc17b21a1e25ffb97118ad60064dc8a0f96347c3fc9ce858c39a",
-    "95735e5beb7c29c1d74b5346790a4d7d879a9fdc65524e0dc7e10f82cc11cf38",
     "8854509fcbf0681cd01fbde898aed1bae34280d0341eb27cea0f7a7570c69a0c",
     "759ab5c6c0ebb5f5e978f04f93bda5bf0cd38eacc1e8e4343873b88f87bf850f",
     "3ebcdb294e45d95a0d5b271694b649af9a972f6659d68d076498123a0c8b15c8",
@@ -8002,16 +8000,11 @@
     "3514ca8a210b375c377fc49d8a23ea7902297423beefb61b00c64381bf847084",
     "ecce1a30d41b0aeea2548ecde2d70a23873ac215a1e5cc63fde58395dcbf2a1d",
     "7c884c920b29303a6cc5dc15e9f8ee374cd9cc65a7acb38afe4fed9122e4db65",
-    "ef4d45e0f356e01063969a7ee404d4240286f4676e83cb03b0ec83b7980bb567"
+    "ef4d45e0f356e01063969a7ee404d4240286f4676e83cb03b0ec83b7980bb567",
+    "c728f25769d2651263b7cd38dd18c4dc40adfd8d4ede39d2506a7f2ec88eea78",
+    "4dd4cd866f8fa4c18cec574badf0c159005034321a570f96cbe872022b52f9bf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "블로터",
-      "title_en": "[K방산 무인체계]① KAI, 유무인 '복합'에 승부…군 소요는 미지수",
-      "title_ko": "[K방산 무인체계]① KAI, 유무인 '복합'에 승부…군 소요는 미지수",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681107",
-      "ts": 1796974114
-    },
     {
       "source": "한국금융신문",
       "title_en": "\"적 10발 요격에 아군 100발 쏘는 낭비 막는다\" 한화시스템, 한국형 AI 방공망 구축",
@@ -15004,6 +14997,13 @@
       "title_ko": "인도 총리, 유대 관계가 따뜻해지면서 캐나다 무역 거래를 주목하는 Carney를 만나다",
       "url": "https://www.barrons.com/news/india-pm-to-meet-carney-eyeing-canada-trade-deal-as-ties-warm-9d9016a5",
       "ts": 1797053803
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CATHAY HELPS INVESTIGATE SECURITY LAPSES THAT ALLOWED TEENAGER TO BOARD SOUTH AFRICA-HONG KONG FLIGHT UNCHECKED - SCMP",
+      "title_ko": "캐세이패시픽은 10대 청소년이 확인되지 않은 채 남아프리카-홍콩 항공편에 탑승할 수 있도록 허용한 보안 과실 조사를 돕습니다. - SCMP",
+      "url": "https://t.me/marketfeed/1095527",
+      "ts": 1797054097
     }
   ]
 }
