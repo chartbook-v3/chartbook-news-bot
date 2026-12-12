@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797089033,
+  "updated_at": 1797089198,
   "id_hashes": [
-    "0569206b5ab096ea7a19c7db41e8f0b9274e7317c4aaf1196c9bbe295a3bf7f7",
-    "a03fa9a876fd1b50e4c6e3df2fbd7b86619e4b69d85daed37190ac9a91265ed6",
-    "32c235437573b6968c478c79f4cb14a4d0f575385523a397200dfafc9ee59856",
-    "be43438521b87dae6dc1e8486e32275b4e629a6660bbf005a18f7c12561bb316",
-    "11ca017188be55ab72104a135b0dc0e63b3ef8cbd1eba01e6b422d096bc512d7",
-    "5138b6e69ab453d84dde9a1c71131f576836c82475f720fb599c87382ebc5bb1",
-    "b81eb6603255e10563420d927271d27299b2e7af9b30f9d0fb1c155100e11d68",
     "86bccc18a522f2df1e6d313c241bacf1d7d3cd8f280a4425b5657f6deba5b645",
     "e8f7dee04e8c5c6a618fdc6bae43827a154c6cb638f2b2eed46bcfd628325f2d",
     "076a1cb6d80ccff0c3201c7a9de796a43f96e855c2a59b0d99bb58b6d0809f17",
@@ -4000,16 +3993,16 @@
     "becc0664e627963dc0b84fb0c2b01eef816c646271a491fe07b7def8243dbe4e",
     "50f1c58fef7d4c3269e7cae6c86ee28f847299bec64c69340e54f3610fe64243",
     "8762cb5463e9c4eb2c3f3a91f2dd62017f1c5b138c1dc9e7757affcfcda8ef5c",
-    "d20b28a942b522e034ace39bef831035e9df941a776f7454c9a2031b9a32cbfd"
+    "d20b28a942b522e034ace39bef831035e9df941a776f7454c9a2031b9a32cbfd",
+    "cde0147aee4f92c82c08f36a7548ffcd4106d022e16ea8493396148625c46466",
+    "252190199bd767f2e344ab3749379e013ce4a00db3df0a14bb8eaf93e9755afd",
+    "9e874db5b6a76dace4df02138a36790531395f865d08a9bd9ddb458933efdbc6",
+    "3a73d89152da641d406a54fd04e188427d3181c32070706bcb45b70c44d92aee",
+    "94b3edb8e0c69494f052c52768acf4b2498b5db8dbd94f60a6a02e4299b5c1c1",
+    "92c7bda47a915c30121d5cdf2f5a4fd6d1a81cd8954610f7c1b24b661fabe392",
+    "42a6d24845c448d6263b8496eabbfe273325016f0a856af4aa2677a8a2a66244"
   ],
   "title_hashes": [
-    "2a65817787ac66e673cb906dd0e6b86a81c18fc1f7bc0a9e73b55333f4e5f766",
-    "48826b3efb0a350503519fc1d72d2bee6dfb8100240262b1b8db577fc6c88357",
-    "3baf2c2ab087fbcf355b528e6f69bf37380c47da04a519e3ccd074c836bd839e",
-    "edfe5cac5447011d5f9656d8d2be42bac5df55dd87ec9d8e461008666d787d06",
-    "f58a7dd12eb88c6d100b808279bb1e0a24828bc6198b716db405ea01ba9f9264",
-    "bf37ef0cba20528711a0d03fbe183b6dec38ccd7656aa8b0912f43d82143c731",
-    "eec3244723255a2930adad91d998806a2dfe899b3298848515c3e234fca1bf45",
     "c2f5007975d2111adb7209f4df19e7e7f02cbcecf8ac6786b5421ca5b26490b6",
     "9fd42541fc7c76abde362d667ccb776b5e365992cf25128e1d9fd941cd1ea364",
     "4867685f4c2a4ea55ffa6a52604b7a3b1e6c5f72ccc75c0ac274ac4d059ebd52",
@@ -8002,51 +7995,16 @@
     "5a02bca5f727ca086822ba956aa565860e43f4eb2255fa9fb3c21adce3ffa9d1",
     "e388da90311c1a765712107ff79b465db276943131a4aa3a49b29d33fe33ddca",
     "fb444210ec334f22d33aea17d68a3a44cfb8142c45c080df7783edf74936d8bd",
-    "eb21b7394e1e445b11717e3ea8f4637ed27dcecf86b607cad2112db6ca150254"
+    "eb21b7394e1e445b11717e3ea8f4637ed27dcecf86b607cad2112db6ca150254",
+    "ec06048f4572295f44b6dbbab6dff9f91ace9eb86a3ca3079aa985e9bf0f8c2f",
+    "5a61629bb42fea916f2d7acf9010247527f1cf9be429c26dadf8c3b2ac4ece30",
+    "7e0515ca7dd1d659bc645e723d385471727c03de215716edf6564cd6c557b27e",
+    "b9f06498354a6d68af648626a00d1b3c743e7a8d9ecf0c399413f1e56e652916",
+    "f99ab1679bc4b1a80d472f25c6d8c36ee181ed59e47f5b197a8e7929789654e2",
+    "8ee2fc834fe8732c667d1ff3c1f2598851b601727477aa12c3ef6be9e9c72581",
+    "6774543b6832186966b46b2ffba4b4a6185447c7c2be58132775bc39d05a3050"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Microsoft rushes security update for second critical flaw this week",
-      "title_ko": "마이크로소프트, 이번 주 두 번째 치명적 결함 발견에 긴급 보안 업데이트 배포",
-      "url": "https://seekingalpha.com/news/4681486-microsoft-rushes-security-update-for-second-critical-flaw-this-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796978800
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "미래에셋, 현대차그룹 퇴직연금 꿰찼다…임직원 선택도 '1위'",
-      "title_ko": "미래에셋, 현대차그룹 퇴직연금 꿰찼다…임직원 선택도 '1위'",
-      "url": "https://www.news1.kr/finance/general-stock/6384443",
-      "ts": 1796978921
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Ant-Backed TNG Digital Is Said to Pick Banks for Malaysia IPO",
-      "title_ko": "앤트그룹 투자 TNG 디지털, 말레이시아 IPO 주관사 선정 착수",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ant-backed-tng-digital-is-said-to-pick-banks-for-malaysia-ipo",
-      "ts": 1796978949
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "현대차 울산공장서 50대 작업자 생산설비에 끼임 사고…의식불명",
-      "title_ko": "현대차 울산공장서 50대 작업자 생산설비에 끼임 사고…의식불명",
-      "url": "https://www.news1.kr/local/ulsan/6384449",
-      "ts": 1796979084
-    },
-    {
-      "source": "투데이e코노믹",
-      "title_en": "한화시스템, 지배구조 공시우수법인 선정…핵심지표 준수율 86.7%",
-      "title_ko": "한화시스템, 지배구조 공시우수법인 선정…핵심지표 준수율 86.7%",
-      "url": "https://www.todayeconomic.com/news/article.html?no=33237",
-      "ts": 1796979087
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "태광산업, 케이조선 인수 철회…\"조선업 시장 환경 변화\"",
-      "title_ko": "태광산업, 케이조선 인수 철회…\"조선업 시장 환경 변화\"",
-      "url": "https://www.news1.kr/industry/general-industry/6384447",
-      "ts": 1796979240
-    },
     {
       "source": "뉴스1",
       "title_en": "'먼작귀'가 뭐길래…日 쿠라스시 '굿즈 횡령' 여파에 실적 충격",
@@ -15004,6 +14962,48 @@
       "title_ko": "이란 최고지도자 하메네이, 최고 시아파 종교 권위자 추대 거부 (국영 매체)",
       "url": "https://www.financialjuice.com/News/9891673/Iran-Supreme-Leader-Ayatollah-Mojtaba-Khamenei-rejects-calls-to-serve-as-top-Shiite-Muslim-authority-state-media.aspx?xy=rss",
       "ts": 1797088730
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HEZBOLLAH SUPPORTERS BLOCK THE SALIM SALAM ROAD LEADING TO DOWNTOWN BEIRUT WITH BURNING TIRES",
+      "title_ko": "헤즈볼라 지지자들, 타이어 방화로 베이루트 도심 연결 살림 살람 도로 봉쇄",
+      "url": "https://t.me/marketfeed/1095618",
+      "ts": 1797089118
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "THE KING OF BELGIUM ACCEPTS THE RESIGNATION OF PRIME MINISTER BART DE WEAVER",
+      "title_ko": "벨기에 국왕, 바르트 더 베버 총리 사임 수리",
+      "url": "https://t.me/marketfeed/1095619",
+      "ts": 1797089121
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQI PRIME MINISTER ALI AL-ZAIDI RECEIVING TOM BARAK: WE ARE MOVING FORWARD WITH REFORM AND PRESERVING PUBLIC FUNDS",
+      "title_ko": "이라크 총리, 톰 바락 접견… \"개혁 추진 및 공적 자금 보호 주력\"",
+      "url": "https://t.me/marketfeed/1095621",
+      "ts": 1797089189
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "AL-ZAIDI TO TOM BROCK: WE ARE WORKING TO ENHANCE REVENUES AND PARTNERSHIPS WITH AMERICAN COMPANIES IN ALL FIELDS",
+      "title_ko": "알-자이디 \"미국 기업들과 전 분야 걸쳐 수익 및 파트너십 강화 추진\"",
+      "url": "https://t.me/marketfeed/1095622",
+      "ts": 1797089192
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "AL-ZAIDI: DEVELOPING THE INVESTMENT ENVIRONMENT REQUIRES TIGHTENING ANTI-CORRUPTION MEASURES, STRENGTHENING SOVEREIGNTY, AND CONTROLLING BORDERS",
+      "title_ko": "알자이디 \"투자 환경 개선 위해 반부패 강화·주권 수호·국경 통제 필수\"",
+      "url": "https://t.me/marketfeed/1095623",
+      "ts": 1797089194
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "AL-ZAIDI: WE SEEK TO COMPLETE INFRASTRUCTURE PROJECTS AND ACHIEVE AN ECONOMIC LEAP THAT MEETS THE ASPIRATIONS OF IRAQIS",
+      "title_ko": "알자이디 \"인프라 프로젝트 완수 및 이라크 경제 도약 추진\"",
+      "url": "https://t.me/marketfeed/1095624",
+      "ts": 1797089197
     }
   ]
 }
