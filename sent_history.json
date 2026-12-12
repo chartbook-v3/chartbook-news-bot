@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797037608,
+  "updated_at": 1797037770,
   "id_hashes": [
-    "229af4360aaa5519fd70a840a49d0b7f80ee2b507469b927d72d1f7ce6703ff2",
-    "937e6eaae007ef03436af73a361581a47eb42dfc2109bade6b8bef11dd5bbd2a",
-    "ec353748633d7fbd9c2c9ed713459e35188a1ea0ab1fe611c7c38a478d29b566",
     "6037c7dac2a4ee74ad2c312270e803faf8b521fa7c9a857eee50447dacfc54de",
     "81fd125c5aa5fee12d31b8800f6c084be6f2bd0818080221c423d26fe32ee208",
     "77dc7d3c97ea8b02b98922e4c30daafec0900f885876f35c2889568bf1f8d4af",
@@ -4000,11 +3997,12 @@
     "4d2b9e2ed2c9569f3665b85e2de6c25b97f56c2b0fc5f4251d62d9e4e900c266",
     "796fb860b82139fa86b98ddeb17fac21451dd48f8abb4a93b082b47a55efa1b7",
     "ace2b598c79382d9bd0dfa7b658495dba2eca1d5f8e84ee355b20a8a75242709",
-    "8d2c42d313d804dbedea8cfa0029576940911add2b4ff2c28f809352bc12cdf8"
+    "8d2c42d313d804dbedea8cfa0029576940911add2b4ff2c28f809352bc12cdf8",
+    "7c2ed5649f471506bd1d6315014f569d2f82119d69f7a66a47600832c9a37c36",
+    "af063f3cf027e319a3cbebd2a0d79c09fc71a4db3c3c97a3b0646b547593c4be",
+    "1b11f7eaf1f95167bc43b84ab45ce57ac7482e0f7a2077d45169201eecd78dd3"
   ],
   "title_hashes": [
-    "daad9e6c1456f7651629fa059a4c710a3995b5d41a2f94a7c302c0a0f53baec3",
-    "86232528e6ed961beb3aa7af3dfc4dc35159fe9a2f882db325c0e802860de082",
     "d1e3487f2b7d1569b58309aa65cbba0b63122c66007afc9f532d2425651456a1",
     "640e9aec9a91dc4d1467b7b93986912e2d088fab553ef903731cbda5e06ca566",
     "af8eef156d8a63fd4eb4a2025ffdcb4e75916e8623397b65d2ca220e38e60397",
@@ -8002,23 +8000,11 @@
     "2f824a007c9b705959f2a858af73aca45936888bd88492394c4351d012d0a16d",
     "3447b011713035fa1641a4831c7660939fcca23030c8607fcd54b98dea415e27",
     "1a95c9656755bf8c1f3f86d5074c7265e0335ca3a015fe5d38ea8ed657c242ac",
-    "8c217b6cb019b4620af8d3aef96e8cb70728fb1661de3911cc13d7610d071227"
+    "8c217b6cb019b4620af8d3aef96e8cb70728fb1661de3911cc13d7610d071227",
+    "a6810030e6ab098cf9811a2ecce111480b52141c1d90ff65929d5b7a4c88e14c",
+    "2ac22a88e8d550687ebd0f123847581355167caa59bae3a8b9ed5a668d9be2bb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "\"유조선 피격 위험 적응 끝\" 중동 원유수출 늘었다…전쟁 전 98%",
-      "title_ko": "\"유조선 피격 위험 적응 끝\" 중동 원유수출 늘었다…전쟁 전 98%",
-      "url": "https://www.news1.kr/world/middleeast-africa/6384112",
-      "ts": 1796970750
-    },
-    {
-      "source": "매일경제",
-      "title_en": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
-      "title_ko": "LNG선 수주 ‘잭팟’…K조선 3사 올해 63조 일감 따냈다",
-      "url": "https://www.mk.co.kr/news/business/12231985",
-      "ts": 1796970775
-    },
     {
       "source": "MarketFeed",
       "title_en": "HAPPY FRIDAY ALL!: - US STOCKS FELL AROUND 3% IN THE WAKE OF THE HAWKISH FED, WITH AI CONCERNS DEEPENING AFTER REPORTS THAT NSCALE IS WEIGHING A SALE OF ITS FLAGSHIP WEST VIRGINIA SITE.",
@@ -15004,6 +14990,20 @@
       "title_ko": "이재용 회장 장녀 이원주 씨, 구글 본사 입사",
       "url": "https://www.news1.kr/industry/general-industry/6384651",
       "ts": 1797037484
+    },
+    {
+      "source": "더퍼블릭",
+      "title_en": "'국비 1兆' 제2우주센터 건설지로 고흥 낙점… 2033년 발사체 회수 시험",
+      "title_ko": "'국비 1兆' 제2우주센터 건설지로 고흥 낙점… 2033년 발사체 회수 시험",
+      "url": "https://www.thepublic.kr/news/articleView.html?idxno=331099",
+      "ts": 1797037640
+    },
+    {
+      "source": "CBC뉴스",
+      "title_en": "광통신주 희비 엇갈려…대한광통신 8%대 내림, RFHIC는 5%대 올라",
+      "title_ko": "광통신주 희비 엇갈려…대한광통신 8%대 내림, RFHIC는 5%대 올라",
+      "url": "http://www.cbci.co.kr/news/articleView.html?idxno=635687",
+      "ts": 1797037769
     }
   ]
 }
