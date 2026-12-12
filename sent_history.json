@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797095347,
+  "updated_at": 1797095495,
   "id_hashes": [
-    "8886932d8767989a3dc3c0bbb1fee86885596d20a1fb03fa32751e22e5c849b3",
-    "d5005fd80353af4a3a3f5a13e14908a144672beae1961c5cd580d9ebf8626bda",
-    "a1d10bb993963f27df34aeb74402ff32940fa013c295eac4e6e4ef782793091f",
-    "fc98c5cf8efb015e984283cb19c1713108e3ab17d9f7413b24d85ba519ec1815",
     "16aafde9ed4559029a0c5d53dfca165f3eafd1456daa8e078cf209f2da31c51b",
     "1c41a6a0ec245e0738c4aa70e9a1b99a6fb1fd5e6a95d1ad9e5982c95e3566da",
     "285271f9a38e0cb65e0bf1d026ef04009e2a23832dd9d986018a416662d2d9a8",
@@ -4000,12 +3996,13 @@
     "36a6f40af157f170f0e12b84835908a5089dbc0a94c25393a372aba70579eab4",
     "35d4725a3f48a989a27892ae273c29bbb4f6e804a3b9b055b4910d4107689c80",
     "a6e780740c65b5cf56942e81856049a7f5ef62ee0be6963188946d3bd1fe5fe2",
-    "b68eee29817a0b5f8a16970a1f7ac73ce85892ff0f88b0a219b56a2799c5c6d7"
+    "b68eee29817a0b5f8a16970a1f7ac73ce85892ff0f88b0a219b56a2799c5c6d7",
+    "3ef93533ca99bc7b249ddbd863f0b2ce53ae28ff6164b57a5082f4d52e53a459",
+    "686b17beb80b512d41a969ae20d9b33517255b58bd075724e7ce238742a26b27",
+    "059eccd9b796d8d05b57ddfef9819642dd4f018796c0b05c3f74264791b2c8c2",
+    "9ca7e2f3b57820871f003fb67cd48b733f245fc08c8b58fd795693d381e80568"
   ],
   "title_hashes": [
-    "bfd56893f3194935277969d8bd69f77dcba88b63235338d03c225f05ef755ae4",
-    "b6c9648c1e6eb81902e944736beac51a644759202b54313516a4247ef83c62c4",
-    "9e32a93602dc3662f92094eee7a746cd66dcba412a01ec25ab085bd5bb67424d",
     "402011caf481ea5d5e52576d71d848913ee0318c148581a80ce15722acac730e",
     "eda9183e5a5b3590f1a30580abaa87660e11050fb43c8f1f9971a92f5dbd2261",
     "c098b5299aa571ac11dd1e89a998fa357ad8e033554db9f28d1fd36a067bff3c",
@@ -8002,16 +7999,12 @@
     "a7f45a5f1d32adca7179f319fd91359750f72468d21d44419109249e9dd2b340",
     "81720bc9f65d07821c7c9bee2a3e806e580486bad23c17bec9b45a6fdb8385ca",
     "a06f95b34ff49e073a9c1297a3ebf784a303ec14f4b6a91c092c5fc94c7915c8",
-    "7f118b27b0e32890745f72fc5e9c0c05dda6d1da6c584e87e91fa57eaf9fc71b"
+    "7f118b27b0e32890745f72fc5e9c0c05dda6d1da6c584e87e91fa57eaf9fc71b",
+    "74a41929cb6993f3b4fd03aa9c34424dca7ce89ba17b26a72168b0314476f662",
+    "4332706f06d718dba63182dcbde09855cbdd722cd5fd0751e87047e45721c1b5",
+    "31c466e9594e117220300b410dd89ccc46ea4864a2cf488c50c479f04609fa69"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "점점 낮아지는 상장사 실적 눈높이…싸늘해진 증권가 전망",
-      "title_ko": "점점 낮아지는 상장사 실적 눈높이…싸늘해진 증권가 전망",
-      "url": "https://www.hankyung.com/article/202612115188i",
-      "ts": 1796981558
-    },
     {
       "source": "한국경제",
       "title_en": "대규모 자사주 소각 기대에…SK, 한달새 20% 쑥",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국, G20 트럼프-시진핑 만찬 기대감 낮춰",
       "url": "https://www.barrons.com/news/us-plays-down-expectations-for-trump-and-xi-s-g20-dinner-bb7191aa",
       "ts": 1797095221
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇺🇸🇮🇳 UNITED STATES AND INDIA TO ANNOUNCE MAJOR BREAKTHROUGH IN TRADE DEAL NEGOTIATIONS AT G20 SUMMIT.",
+      "title_ko": "미국·인도, G20 정상회의서 무역 협상 주요 돌파구 발표 예정",
+      "url": "https://t.me/marketfeed/1095661",
+      "ts": 1797095369
     }
   ]
 }
