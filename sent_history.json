@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797089356,
+  "updated_at": 1797089517,
   "id_hashes": [
-    "0c1ac3d1b6c2fbb9e271193937828704c071c1a0b704148269bcbbde6208b96f",
-    "19165ea96f440f5ae4e9e67574087b15c9f4ecab026ec572cef4cc6adb8c2ae1",
-    "2b4324747de9f0b03490461312b1733f1dd5c567c309aa2eb7b467c096f123ef",
     "24404b8ec60da8c9d4cdbe239b22c73393ef02144dd08d5fd0f79ae4cbc0f832",
     "1957c39a8f5e113db06af836864c8524d7e375d7455e5184e860bef879a0339d",
     "2f8152eef31c57fb237b7b88f0c3b0c990bdcf4f9e3e7a5704321e5ddb34b7f2",
@@ -4000,11 +3997,12 @@
     "c6e8abaad54dee4bf64195d0e6297867588fafd3b53c84c53c1eb39e08c1debd",
     "20c39b378bef4e377df17fbc45f7b2d41b83ffc8c06a8816da0aba98e9980d7e",
     "cbbbe129d9de2fa6901393310671aa7e8c5e1ee07f9f7e292e03e3021d70c743",
-    "1dda0d338cb7a114d2164148a2b5f7ebdd52cab36f18d543ba7a6c5927e604b0"
+    "1dda0d338cb7a114d2164148a2b5f7ebdd52cab36f18d543ba7a6c5927e604b0",
+    "771779b8635be0d4e4c79129c13ac5931b49d3ee15ad2bf81a28847b5c5d390c",
+    "8a15b3296f1d1aede09deb396e2d2bf61b06b9fd2b9e7d7109c57c1195d13a12",
+    "64189f6e31216408fe7ea20745f20f3bf707f87d92178bc2271e1db0811560ae"
   ],
   "title_hashes": [
-    "f6ca366b6311691c5f166d3d4bc9034aa03da2ebb77172d1ad9d9e7bca875580",
-    "9e5adc62b404b7220e7d1799549fd5344c240acdb69ec69495a1833fcf2f1e09",
     "70dbffdd836ab318d6c8dbe58067ef352156abde884cd70c748ce4d81da8dcaa",
     "bb6602d409d20f489d0230bd42ff535ab00718f29b8dfc6cd9378e278e537d99",
     "3abf86f0c80fc06c3a3f279cf1c9354a7ee63c4aa27cc71858eab2dd7b5a9b25",
@@ -8002,23 +8000,11 @@
     "5f05bf254a58be807c8d336d4eb038e0e7a0b1de35c386f8f851b09c60acd54d",
     "1ecf8d5d6389b3fddb2e391064a8ff3e39ad243d56def98ca96f475ab1da9492",
     "9b6bede876c83628b085b193bad7996468ea74cd63c4542c964987ba03f18a04",
-    "2ebc1b26f825c674209339072cbff1972fcaebd3e7508048d8d3ace3bbd82ff7"
+    "2ebc1b26f825c674209339072cbff1972fcaebd3e7508048d8d3ace3bbd82ff7",
+    "5fe999eb996b77b632ea6aff3c1b7f986a3f747c2ae143bb91975400a75b2d9e",
+    "75851c09e05155c5e5a23a7051d9690ee3d2de3a9b9a8c4a3e5a726339e78ffd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "'먼작귀'가 뭐길래…日 쿠라스시 '굿즈 횡령' 여파에 실적 충격",
-      "title_ko": "'먼작귀'가 뭐길래…日 쿠라스시 '굿즈 횡령' 여파에 실적 충격",
-      "url": "https://www.news1.kr/world/northeast-asia/6384455",
-      "ts": 1796979242
-    },
-    {
-      "source": "한국경제",
-      "title_en": "\"반도체, 영업익 90% 쓸어담았다\"…AI 기업 '하드웨어 쏠림'",
-      "title_ko": "\"반도체, 영업익 90% 쓸어담았다\"…AI 기업 '하드웨어 쏠림'",
-      "url": "https://www.hankyung.com/article/2026121149627",
-      "ts": 1796979329
-    },
     {
       "source": "한국경제",
       "title_en": "푸틴 \"북극 탄광에 데이터센터 지을 것\"…美 빅테크에 러브콜",
@@ -15004,6 +14990,20 @@
       "title_ko": "알자이디 \"인프라 프로젝트 완수 및 이라크 경제 도약 추진\"",
       "url": "https://t.me/marketfeed/1095624",
       "ts": 1797089197
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "CarPlay now has two different Claude apps",
+      "title_ko": "애플 카플레이, 클로드(Claude) 앱 2종 지원 시작",
+      "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/?extended-comments=1",
+      "ts": 1797089511
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Why Evercore ISI calls Apple a \"Tech Super Staple\" stock",
+      "title_ko": "에버코어 ISI, 애플을 '기술주 필수 소비재'로 평가",
+      "url": "https://www.streetinsider.com/Hot+List/Why+Evercore+ISI+calls+Apple+a+%22Tech+Super+Staple%22+stock/27468643.html",
+      "ts": 1797089516
     }
   ]
 }
