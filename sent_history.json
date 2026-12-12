@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797096266,
+  "updated_at": 1797096417,
   "id_hashes": [
-    "f243cc8aff99bbc3a6e8042b5edab25cc03a419af7e788a47367cef1fae1415f",
-    "c61637b913566926ee687029f58f85aec9c1d3fbb6a4878c3f2fcfeb86df48be",
     "6bd196037428b61982603a680298a51b3cb69bbd37c08250614b9a6b5ad5d239",
     "136f784ddf47ebeeef2b02dfdf9059034493ebf3d8fc5a9e5b6d5b0d66f4a2ed",
     "b6dfa3572ec5c2f6c0418cedccad54cb91a7dd23cf4c02793feec4e04d0e6d09",
@@ -4000,11 +3998,11 @@
     "5669ab51774d79e544d2898f189a56c05355cf7416affcf0492ca074e99dd6f8",
     "b51305a887f1f09ddbd9e8750b91287c91b649dbcfa4245309b02b70c5fd850c",
     "f65236e98816db402e3efc5a8480fd6f9ecb4a09303ca08f4b30004c16c35ebd",
-    "f123768fd5844f0930fdd07ebd9873d86557b899afd352be1cc05c61cfd58cb8"
+    "f123768fd5844f0930fdd07ebd9873d86557b899afd352be1cc05c61cfd58cb8",
+    "29cd00beba3aedb6348ac3410d4aae593e295e678b16e7feb619c3cdfbab492d",
+    "9fda16e2dad01b377aeb1d864be4662b49826bd81899541ff5e399fcf475f5b9"
   ],
   "title_hashes": [
-    "842cb7c48101d1f2133010017307704851f1a81bd456b2eeedc3d9b81330465f",
-    "95100e1188d56aa9e18d2288366369c5b51ca0678e8a5d61efcdb94ca30e1b29",
     "e35ae55504d088a9a7a15a1faf3127e1c1ffa84f876b8a85c0a28691cd2fafd6",
     "c7ab5d67469adc0fc81bbef9323a7cac6c700753a72cdd51de691eec0575c211",
     "2a747d90d0abfa813c1edf1ce0bdd3e9bd4d188c8eea18547fe3b031931325b3",
@@ -8002,16 +8000,11 @@
     "7ad370d6a19b8e83f165aad22bbfefcc560b7d432e5821fc7214113fb69d07e6",
     "c4ba6ccb348dec2809956b67874b85fe38f526b9db210a5e1bf6b324de7bdb17",
     "ff7e7d22b5b4fbf2c03d8a8e801db011831b9289b1f25581d3bc5ddc4ad55a60",
-    "b87faa975eeb3e46ae6a0ae11f3da987e600b2f7c0260b579c13e8cfdad54515"
+    "b87faa975eeb3e46ae6a0ae11f3da987e600b2f7c0260b579c13e8cfdad54515",
+    "7d74b1c3fc5cb2342386e5702583c13caf85360bdf2b58a851c34b64a96bd155",
+    "c9e97da5a07fbe4f340af128248da175c7a4904f36fb450e3b2721e64eb59a52"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Effectiveness of Registration Statement and Extraordinary General Meeting Date to Approve Proposed Business Combination",
-      "title_ko": "Blueport Acquisition Ltd 및 SINGAUTO Inc., 제안된 사업 결합 승인을 위한 등록 명세서 및 임시 총회 날짜의 유효성 발표",
-      "url": "https://www.streetinsider.com/PRNewswire/Blueport+Acquisition+Ltd+and+SINGAUTO+Inc.+Announce+Effectiveness+of+Registration+Statement+and+Extraordinary+General+Meeting+Date+to+Approve+Proposed+Business+Combination/27464341.html",
-      "ts": 1796981663
-    },
     {
       "source": "MarketFeed",
       "title_en": "CPC OIL TERMINAL WEIGHS OPTIONS TO BRING IN A NEW MOORING FROM THE UAE",
@@ -15004,6 +14997,13 @@
       "title_ko": "유조선 피격에도 공급 과잉 및 GDP 성장 둔화 우려에 국제유가 하락",
       "url": "https://www.benzinga.com/markets/commodities/26/12/64103020/oil-prices-slide-on-ample-supply-gdp-growth-fears-despite-tanker-attacks",
       "ts": 1797096117
+    },
+    {
+      "source": "The Verge",
+      "title_en": "OpenAI’s new water and power numbers are missing the big picture",
+      "title_ko": "오픈AI의 새로운 물·전력 사용량 데이터, 핵심 맥락 누락 지적",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "ts": 1797096416
     }
   ]
 }
