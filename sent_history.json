@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797079177,
+  "updated_at": 1797079328,
   "id_hashes": [
-    "0e68013753f00d61f8bbb63841a9453802744050620a186a1f162bf2efbc8b3b",
-    "00646b15bcd9a8ca7be931520e0e54e390845545e225dfb5ac43fef0d0cf3b84",
-    "ca44643f126acdf9abbce9ba52d14da854b7783352cf8b84975e543fda146f16",
     "745ab315a25f23194ef397fd559b51c3b44949edc3638687294db9c705617213",
     "97bfe03f6d68fb7482e0fb2602c88549f15d32f105220edecd7d99cad3886e9f",
     "ff53fae8062a20cc2274acd94c2e7e6589b3e207a806690bb5324614b67c271f",
@@ -4000,12 +3997,12 @@
     "7997a01e3bd711fa86b2ed9a6625fb690bddf885c008cd724672793f809e621b",
     "dae3624ce96c0af5a4adc0979aff9ff8a391c10d7b1338a303b732992e1af812",
     "4ae243920eb877ada6019258da2b07ba9ae6236513a0bb9c189b1d6012ab0fc6",
-    "6326ac863d4ba1c45f1a5e611a74bd1c040288d550ea10096568fec74cbba7fb"
+    "6326ac863d4ba1c45f1a5e611a74bd1c040288d550ea10096568fec74cbba7fb",
+    "fa065413d7e47f8c7310637552f1a1e7b68f1b7d3f5d941d0ee57e1033ccb73e",
+    "349b12f51e02537d361a23972445f2e27e6e5206e8070c1dd8c8eb6c30b8ee40",
+    "5b41461b7879cbccb5474bc00772d7a5ced7208178889dca9441bb6527387645"
   ],
   "title_hashes": [
-    "1a7a5ec33ebc3792dabc4ab515e80ff0efc80b9a27ef539e6aa8b990b549ac86",
-    "3733e9a36544ce4d7a3efa67b7e8e934e202c1a71f50b9d6b5ba3abb4e909c49",
-    "75b83bcf414d6c1742ebb57f0512ac2432ad31b562fbc2c85672573c5e7ac6ec",
     "1e349f5f71d734321a5f4cede8aea3bfc542b7612d9ad078b0c8f545495387c6",
     "fcd31828023c20835bff3e4d062567af51f610a77caeacc2bc38b5e831083412",
     "9840ee8f5e3b0da316302f477a93de579587630badf67e003ff000a3d3f78c00",
@@ -8002,16 +7999,12 @@
     "6fe29dda8c63edb40ea81b43e5a524c1d6172d97a781737a5b09ffd547a7a194",
     "b7787073ae83e42ff11b24c7a2a5c82a0e599d39b95aa95d529090f390fa0c46",
     "749e81b1b3b68fe060f349cba2399b73fa4fec386699e9d2f5d96f1d5d8508e4",
-    "70917669c4fe123d6410a7c37529aa51582058eea030f2c349860ca198ada774"
+    "70917669c4fe123d6410a7c37529aa51582058eea030f2c349860ca198ada774",
+    "bc0f4d545ec43a9638bf2b9324a7714cb826bc68ad9bca98f66d89bdc1a6c965",
+    "4c6ac55771496f7a6197b9c18a0d3c0ab325fe87cff2689473780e1c4cd40ead",
+    "89153e7e620c5702dd5446114370595fbfa43afd0352850100dfe9e900510f66"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "GERMAN SEMICONDUCTOR STOCKS FALL ABOUT 3%",
-      "title_ko": "독일 반도체주 3%대 급락",
-      "url": "https://t.me/marketfeed/1094946",
-      "ts": 1796976464
-    },
     {
       "source": "MarketFeed",
       "title_en": "GERMANY'S DAX DOWN 1.92%",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 대통령 \"지역 긴장 완화 및 대화와 평화를 통한 갈등 해결 촉구\"",
       "url": "https://t.me/marketfeed/1095572",
       "ts": 1797078970
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "UK Atomic Energy Authority staff unable to access services including Microsoft email and Teams: FT",
+      "title_ko": "영국 원자력청, MS 이메일 및 팀즈 등 서비스 접속 장애 발생 (FT)",
+      "url": "https://www.financialjuice.com/News/9891594/UK-Atomic-Energy-Authority-staff-unable-to-access-services-including-Microsoft-email-and-Teams-FT.aspx?xy=rss",
+      "ts": 1797079327
     }
   ]
 }
