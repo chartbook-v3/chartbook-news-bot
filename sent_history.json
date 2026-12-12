@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797067527,
+  "updated_at": 1797067697,
   "id_hashes": [
-    "4bf4327c9f5566f364d55a083d5b4f70c0fb5bc48850bafa337ad597ca4de66b",
-    "624a69f60e8255ce6e3fbb76b8b1953b2afa5f4bbd614a0eff0a4d0fab01a5d1",
-    "216125962da09dec436ac7961287a002d73e31029eff88092bde11ceca52f0b4",
     "e4c17400115b960f8dc137424ede6a83d93d2f40f43e75169b68647b8b90853e",
     "ed5b5504cf314902c3706f42bba7a3f324951a284f4eaf51e00eb9a0bc4590f6",
     "a9495d1336b08ab5afba2c2d205456c9059f48c17b5de16c70b2c6daf714a86c",
@@ -4000,12 +3997,12 @@
     "d1186b7effc294252ec5701ee0d31b1ab576d7fd3889c01c5b37890098a0c104",
     "4a0e508e1d03cd1335956fce372aab1b13f66b798dd40e7e228b14767ec2b78f",
     "f2ad4d1dc3824256d3733dcd2e338ca7136d658d1415b515eff862e45e4c70d1",
-    "dc16ae90ab20dca77ab54d8f90e22b6039d1733717ca668e13e9658b4353e758"
+    "dc16ae90ab20dca77ab54d8f90e22b6039d1733717ca668e13e9658b4353e758",
+    "6eaaed68c576edb734c02a04e52769c99902e9a5a6d27f8f7e2d0eff1f9d1ba2",
+    "8912f36c9080339c829072ee1155224605846e71f610dc3a68819b9b063a1d0e",
+    "9387cd919c66fdb908a42ef63b29acb917dffe93440f9dc481a5f94e61dfcf74"
   ],
   "title_hashes": [
-    "3a281e680e0ec80739b896d141da3d542ac255db80f3d2f3f294461b501ac57a",
-    "e1879108a5037932c604be08514d0963c2a7914590414f9bc400ad8eb3fdfce8",
-    "017bf9ac4d380ee82c96aa9de33c7153ae54f54f1c7934bf3cc7fbeecfedc0c3",
     "684dae3fd005158aa9773d937b9001a668690e23128ddc8052381cb6cd204696",
     "ba6bcd395be8ed076fbbd37242ef8d4d9d3827864ed497420d3080f2c8daa698",
     "38f616db2327d9a5f6aaa59c98a4d0e0b610ba7ccb28c5da0439f4f47e62a4fa",
@@ -8002,16 +7999,12 @@
     "8654b7c1eb54b3945b8fea1687b4758d64f67408ff3317a4550cbfaedfcdd1d3",
     "e8045476345eec776c1613d0caa1ee51cb7615444faab310588974ace28ddfec",
     "1383113a358071ef30aec3e907827ad7e3b675904f62c930dfacaafa45c95d5a",
-    "a2fc634d4881d0205e3025d8feead54925fed14bc7ddddd57a09a5d33f5d6074"
+    "a2fc634d4881d0205e3025d8feead54925fed14bc7ddddd57a09a5d33f5d6074",
+    "18ea5dd0b29aed0972a0c69938bb23f45bc28b2a8a0f5dda80cec94feb3d7658",
+    "5345b24116d5a643a8e21f5c7c684dac97f84b5276715aa3f0060bec7d508184",
+    "8dc0961697479d1905ba05336c93ae70420e0ec3759e6eb3699868cb3137b9f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "엔비디아 AI 생태계 ‘균열’… 네오클라우드 ‘돈맥경화’가 증시 덮쳤다",
-      "title_ko": "엔비디아 AI 생태계 ‘균열’… 네오클라우드 ‘돈맥경화’가 증시 덮쳤다",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/11/4ZIBFPE7C5DKJHGCZ3VWSCWZ2U/",
-      "ts": 1796975305
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA AND US HOLD TALKS ON NEXT STEPS IN MILITARY EXCHANGES, CCTV REPORTS",
@@ -15004,6 +14997,13 @@
       "title_ko": "카탈루냐 분리주의 지도자 푸지데몬, 9년 만의 망명 끝내고 스페인 귀환",
       "url": "https://t.me/marketfeed/1095536",
       "ts": 1797066713
+    },
+    {
+      "source": "토큰포스트",
+      "title_en": "토머 웰러, 연말 스텔라 CPO 사임·고문 전환",
+      "title_ko": "토머 웰러, 연말 스텔라 CPO 사임·고문 전환",
+      "url": "https://www.tokenpost.kr/news/cryptocurrency/453922",
+      "ts": 1797067696
     }
   ]
 }
