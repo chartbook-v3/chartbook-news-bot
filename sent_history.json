@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797052739,
+  "updated_at": 1797052895,
   "id_hashes": [
-    "3e0328b31901f1c8fbe4d24708a14e179f20f67dbaff4d8a32cbf314090ef5de",
-    "afda1d2986e2343457b58a7507c5f8583ef720e8442c091ecfe589618bce9411",
-    "b73611992ae7ff3f29b0d981e34350d9c8f15174a15caeb4b28750be2ee00af6",
     "19cbea7fa32093a6f877242e0a68a9ea89ef210bb3bc8c972e41d43317436875",
     "3a60361a33ccd842c4d9e191eefe37a1bee1e81765d80fab3c3caa5e797d994f",
     "da449ae50501f0c9bb4b7e8f5a7b193e47baa88bb83e537b90bd53c661bff74f",
@@ -4000,11 +3997,12 @@
     "77c45aa2a9cdbd3e6313d6b6a265e34b7c0a317f6f11a143e4ba004d9239bee9",
     "62816f2a8cd53f0c5506e39134a0ad0bee95cf448e321cd23e8ccae6f5024462",
     "7b6ad3b68d8b10107e2c3c14ffd113058670ef560910ecd975004a63610f66ab",
-    "8533562fb938102de35f3db316cc842b39422013b30115c9ac6a74820195e699"
+    "8533562fb938102de35f3db316cc842b39422013b30115c9ac6a74820195e699",
+    "966062f3cba2fc5422601445149f280f5ef3d2d9c2f1bcefc95857a47faa16fa",
+    "d94c740753ff344d6391842442d8be92005fbd8ce2e16c3928653baa76204923",
+    "a88b0b4d4cee30510c3b508de1237b7a97ff0bd97eea39bd7208fc8287bd861b"
   ],
   "title_hashes": [
-    "c185c871cf60e76bac97a31b2da7fc2ab747da73ad3544774f992eb3cf7e986a",
-    "12ba49e79a397636f1f9156519a0f7af5e95dbf2b6f8ecd550eecbddbce6dcdf",
     "40c8c430f2e010747a42445c9959fd8a4954d7060c26259b1ca9d44cdb0da7f2",
     "8d3b356c01887338ae339dcf08f8e12e9c5654b39a57eb27e391321a2320527e",
     "5747e2f54fd3f5eae2a5dab4564f30cb0ab7050603c9430134e66778368c6d83",
@@ -8002,16 +8000,11 @@
     "76afcad43d31ea478e1e5fd01930f74676a1e058ca59f0849a358cead87045c7",
     "6a5ddc75d777c983bb98897967104325d7d8c27d963c4e25ee3b3b8877f65be9",
     "df34bf5c89eeb1f27b8196c361b76d5e409b8a01c67278c6791f6da69b9323cc",
-    "fcf1482e98a8aa7264f656f19192f238ff14981a18e12bfed87578fad4cc5007"
+    "fcf1482e98a8aa7264f656f19192f238ff14981a18e12bfed87578fad4cc5007",
+    "63cfeb2705795fecd11257c26497513a1f58e396551e5e151029fa2aa87d8144",
+    "522afd965a0d288c10972ed9ede64af6bbaf616edd6ec3a2b92f27ae578e6fe7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "재경일보",
-      "title_en": "거래소, 광통신 등 ETF 4종 신규 상장…주가 수급 영향 주목",
-      "title_ko": "거래소, 광통신 등 ETF 4종 신규 상장…주가 수급 영향 주목",
-      "url": "https://news.jkn.co.kr/post/1159085",
-      "ts": 1796973786
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "普京称发展对华关系是俄外交政策重点方向之一，外交部回应",
@@ -15004,6 +14997,13 @@
       "title_ko": "Albemarle은 중국에서 4개의 리튬 정제소 매각을 고려하고 있다는 소문이 돌았습니다. Albemarle 중국 회장은 다음과 같이 답변했습니다. 소문에 대해서는 언급하지 않았습니다",
       "url": "https://wallstreetcn.com/livenews/3214371",
       "ts": 1797052738
+    },
+    {
+      "source": "FT",
+      "title_en": "UK MPS' PENSION FUND SHIFTS MORE THAN 18% OF ITS ASSETS FROM BLACKROCK TO LEGAL & GENERAL",
+      "title_ko": "영국 MPS 연기금, 블랙록에서 리걸앤제너럴로 자산 18% 이상 이전",
+      "url": "https://t.me/marketfeed/1095523",
+      "ts": 1797052894
     }
   ]
 }
