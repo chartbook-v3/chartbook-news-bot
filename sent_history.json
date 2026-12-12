@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797102140,
+  "updated_at": 1797102310,
   "id_hashes": [
-    "5f92bbf1492a68455004c9a4d433d509544d962999f90bbfba669571361a92ea",
-    "9c585a4ca1d511dbdfa2f21b9aeaccf5c1b819a83536c74889c3d6d173d52eaa",
-    "d40587713767401aa3adc2396448f211e8ed5ec5a691f66029afb9640443d511",
-    "b14674d13e7d9b0d3cc402c1032cf47d7e5eca771a8f729ba2c6f619b5d385dd",
-    "8171a0401dcd88a0950d6c258b8a62cefacef5f72d4d91f57048867e10da0889",
     "19d0fc7c678091ac3d2934f2e11aafe35c9bc88b01113b9dbf5b29e0829d4362",
     "c1fd08f81ab4d0f7c64980d1157ffba70722788737c50f6e487ef7ec90adfa98",
     "cefe1f36cd1fa0b75a09f11b160cd40d92a32c65dc08165cafdb41b85a308e05",
@@ -4000,14 +3995,14 @@
     "97891432eeaa1d3a73b1148617e7963a35b830f0ceec769a87718bdc25b30a2b",
     "e9c713ae22e0ce32848e14d510db942cab5577f6a7e19f3fc7bdcb2d01d17da0",
     "7d345f5241cf7e1c8cfdd3170b2eb73e9c09ef9fb72a8fd66cdf0f135c4b7fb8",
-    "9f6564593ee4fc7a015f0dc9a7f836cd18acacc85904553ab1dc4bb7ade6d205"
+    "9f6564593ee4fc7a015f0dc9a7f836cd18acacc85904553ab1dc4bb7ade6d205",
+    "75df196e1759e20304e65cdda448dbd86d94750b00bbe0c95bb59a99deae820f",
+    "238bc6ae024f1e79f8e70f724d6dbe8d335f160b6f7a273887e2e1edefc96a1d",
+    "9b4f524a17955a8f26c3199369ef58c2f47b8440f6e13fe80a9df316e208fda3",
+    "a4ec4cb8895bbc689cf9a3a7057267ea722a867e2e4876ac0cf11fee0cd78b74",
+    "187ed39bfd9b714f9eeda1ca4edcb80653d0bb3a7bc66f34a748251ca3e5905c"
   ],
   "title_hashes": [
-    "5664e9443f4b0d82642941f500316bcb92524f71ee6375739e901b1ecc3226fc",
-    "f06d78c8deb08a86df19eac23be338f2b3250ada52e410f78bd3fb998ff05121",
-    "036dd53b650883e55772307f523ad09ea0a647cc6e52616474a8be55c1752dcf",
-    "3ed13c3231f242113ede96759e7dce452eb9aa8256933bac4d1bbf2a78890bf8",
-    "2e2896a120984ce05015bb8fcd8866008fc7c4132b8bb5bb438cb4601bc36750",
     "0de9e54ed2bacd2e9a4da5b22adbe24ebe372abd3939b07dc9b259ae2f84fd28",
     "cb2d485a8671326e7fde700c6d17a14a38ede076b0856f251657af82059e6823",
     "6727a240de3c78b9c193fa7da5ad473d07c3a89ee436314d74cf82eb076be520",
@@ -8002,37 +7997,14 @@
     "c99e1aa96db7deddad5be2fba151abd91aa519d8e79b9551fef1f50fab886b66",
     "b895d0f5113ced7422164a20f473bfec7e245a09386d6c02ad0013c7b28dd750",
     "06fb22ed9aa11171070e79adf8e2ec8d1846c81921caf418ea5e385094d44066",
-    "a26931746bf7f9acde41a3498f471b5dcf7c3d2da022fc97c666ecd20955dd39"
+    "a26931746bf7f9acde41a3498f471b5dcf7c3d2da022fc97c666ecd20955dd39",
+    "7519f6a157ece5e8183c2975c4613de69e0bfa2f9af5290e855c6ddbad20345c",
+    "d3287b30b5ac8742a067b85b6b2d1896f906eafa038a72684681012e081ab45f",
+    "863bbacaa3edf18057b72b0dce6317d29138e72641b680f8c8954037c11db38f",
+    "ee8c02e892e8c8e430e65534f536b0d8e6463f9577605d0b6c9149db455eed02",
+    "fb24fb5f2c9104afdcdcba77eaa5935c3c4545034992eab8399aa77fb7807c2f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "Elon Musk Spurs European Effort to Narrow Gaps in Global Space Race",
-      "title_ko": "일론 머스크, 글로벌 우주 경쟁 격차 해소 위한 유럽의 노력 촉발",
-      "url": "https://www.nytimes.com/2026/12/11/business/europe-space-airbus-leonardo-thales.html",
-      "ts": 1796983457
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "GPU demand surges across Asia-Pacific as Taiwan's AI supply chain faces mounting compliance risks",
-      "title_ko": "대만 AI 공급망 규제 리스크 고조 속 아시아·태평양 지역 GPU 수요 급증",
-      "url": "https://www.digitimes.com/news/a20261211PD208/gpu-supply-chain-demand-taiwan-nvidia.html",
-      "ts": 1796983528
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Analysis: Nvidia breakup call echoes past Trump remarks as antitrust scrutiny returns to haunt Jensen Huang",
-      "title_ko": "분석: Jensen Huang을 괴롭히는 반독점 조사가 다시 시작됨에 따라 Nvidia의 해체 요청은 과거 트럼프 발언을 반영합니다",
-      "url": "https://www.digitimes.com/news/a20261209PD237/nvidia-jensen-huang-antitrust-security.html",
-      "ts": 1796983538
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Manufacturing, not design, remains China's hurdle to chip self-sufficiency",
-      "title_ko": "디자인이 아닌 제조가 중국의 칩 자급자족을 가로막는 장애물로 남아 있어",
-      "url": "https://www.digitimes.com/news/a20261211VL220/self-sufficiency-design-ai-chip-manufacturing-production.html",
-      "ts": 1796983544
-    },
     {
       "source": "DigiTimes",
       "title_en": "SK chairman sees AI agents, humanoid robots driving memory demand",
@@ -15004,6 +14976,34 @@
       "title_ko": "'젤다의 전설: 시간의 오카리나' 비공식 PC 포트, 4K 레이 트레이싱 및 엔비디아 DLSS 5 적용 영상 공개",
       "url": "https://wccftech.com/zelda-ocarina-of-time-remake-pc-port-longshot-ray-tracing-dlss-5/",
       "ts": 1797101854
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "테슬라 유럽 자율주행 도입 찬성 52%…먼저 도입한 국가서 낮아",
+      "title_ko": "테슬라 유럽 자율주행 도입 찬성 52%…먼저 도입한 국가서 낮아",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121221543126379a1f309431_1",
+      "ts": 1797102294
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "핀란드, 스타링크 대체망 내년 시험…위성 생산 두 배로",
+      "title_ko": "핀란드, 스타링크 대체망 내년 시험…위성 생산 두 배로",
+      "url": "https://www.g-enews.com/article/World/2026/12/202612122157103289a1f309431_1",
+      "ts": 1797102298
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "기아 셀토스 세계 36만 대 판매 질주 속 인도네시아 전체 실적 871대 그친 배경",
+      "title_ko": "기아 셀토스 세계 36만 대 판매 질주 속 인도네시아 전체 실적 871대 그친 배경",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121222465930902bd56fbc3c_1",
+      "ts": 1797102303
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도",
+      "title_ko": "\"증시, 강세장 끝물 조짐\"…연준, 내년 실적 악화 속 금리 인상 내몰릴 수도",
+      "url": "https://www.fnnews.com/news/202612130335187184",
+      "ts": 1797102309
     }
   ]
 }
