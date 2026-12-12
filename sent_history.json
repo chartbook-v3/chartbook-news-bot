@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797075341,
+  "updated_at": 1797075495,
   "id_hashes": [
-    "bd752099bf1771c4e2f6ceeacac32f2fccf2b5ad7deef219b731a2a5b7a4e989",
-    "fe994fc4d0263af8ce6bdb61aec36773b86ca2d50620dd6ad2853cf872ab6a07",
-    "da2eb4540f1435ead808386be4d9cc23aa96c69a880ac06dc1ff234976297aea",
     "0e7ff09b091905e568950f49a8ac5600e6a96cdb38b6fa26f20f18ebf23735d2",
     "4ce59ec07948e813bbd27727b85d46cd39496f47f24c217bbff1e0bd4e2c4f58",
     "2d07b9568036dccb8c87a473195c954c2de804dda1603e82524975cf15dce513",
@@ -4000,11 +3997,12 @@
     "a1d7b960b5593df5eb56ec18b0cfece4b1e6db470574c183022c51cab4956a78",
     "488e23975c3b9639d6ae30f93f8d018d9d3c89906e1f0b0b6ce794c188a2674b",
     "485fe7d8fe959cbfecb28e50fb4b19c03d0c03edd3d2ee2e99c4e85f8632526c",
-    "760c960ca87146df7f540e6c5ceb6619dd059ec2ab984404030563419075d660"
+    "760c960ca87146df7f540e6c5ceb6619dd059ec2ab984404030563419075d660",
+    "dae16a8def58fa460244791c409079ffcdbe0b5615223e5768631be716310848",
+    "d8a2c92de34f4b40a6994170a590b61d07645d293879fc037b7fe24c1b1f1e0a",
+    "afcdd40072c09f77b79f1cdc9d4b49be9c0c0c67f74c391f9a1e5b91c8dd2c13"
   ],
   "title_hashes": [
-    "036b0113ea0ec2305721fe480f017fa8801657b55d2403d9bb6c633ce07f0b20",
-    "a5e4d52b3a5f4b24732bb0290076cdcdb6e2adc51b708f8970472bd451b3659b",
     "c45af3d3be9e836340d42072cb756b6bbc8a1768b23e677296368aed600b94a8",
     "84003aabc5a422c6c5da3c00650aa7bc69eabaeba1e876fe76100f6b1cd035ba",
     "b295264a4946bac152ffc53b042fa74d1c246f61bc4eb69d79d05e4dc3dae7bb",
@@ -8002,16 +8000,11 @@
     "0432f1d3c19a1ffb8199141ae60233dbcdf574c8839f37f7f3cff1a134b88447",
     "0a26ae2af5c914b535c24de60023623417311dfce24ca3b9844e3196561cad60",
     "9bf1140c6a4d4afccb878cfa97fd6c45d6c77f7ef67b90127b657b0bcfb17314",
-    "354df255f7d3cf3a22e905c59f2736f199f85ed2fbe8e356c719a609eed3c045"
+    "354df255f7d3cf3a22e905c59f2736f199f85ed2fbe8e356c719a609eed3c045",
+    "c0c49d7ea35c682acae1da329ebf3c8de662bfb89e795abe09aaf0e23b89eca3",
+    "d0ea5c297c0801e9c40744c0c1567732e2c77f327a392d9e076db921e96e69a1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "AI Fears Hit Global Stock Markets, Nvidia Tightens Chip Controls",
-      "title_ko": "AI 거품 우려에 글로벌 증시 하락, 엔비디아 칩 공급 통제 강화",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/daybreak-europe-12-11-2026-video",
-      "ts": 1796976109
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
@@ -15004,6 +14997,13 @@
       "title_ko": "불황에 더 잘 팔렸다…코스트코 '깜짝 실적'에도 웃지 못하는 이유",
       "url": "https://www.hankyung.com/article/2026121259397",
       "ts": 1797075279
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GERMANY'S SPD NOMINATES EASTERN STATE PREMIER MANUELA SCHWESIG AS CO-LEADER, PARTY SPOKESPERSON TELLS REUTERS",
+      "title_ko": "독일 사민당, 마누엘라 슈베지히 주총리 공동대표로 지명",
+      "url": "https://t.me/marketfeed/1095553",
+      "ts": 1797075494
     }
   ]
 }
