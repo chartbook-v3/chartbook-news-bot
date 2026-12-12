@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797053047,
+  "updated_at": 1797053197,
   "id_hashes": [
-    "ed627dcad1f766e37977eb5b6762bdf5261504284c1ca7be19fcff166e0f2ec5",
-    "0c8d1181df39051a9d5bbee0fcd1d073bea055d8ada7fcb7467d27268eaf3af3",
     "e54e29c5622b7061140e90c70bb8d04fc8df044281cabaf379c885ad94ad730b",
     "036537b2b76200cba905b0d0fe15cde64e286891e206587fbc825761b2f5684b",
     "d8cf71c72a10b20a66767999455b8491c03a0f899defb1f407ead7d58f4bd471",
@@ -4000,11 +3998,11 @@
     "7c7a898e4148bbad590357ec9daa22fc4510c99de7a149e966289526c5593f8c",
     "435853d10dac18aab9fe605052ce6f3fe0d7913986781d272e7d2e9cf21ee6fc",
     "11580efcaf65e74ab402cfa6b1f18aa0d4155305fc4acea7096a07176b49d7ab",
-    "ad59a33d5ff8f8fd7a4011fec1b299d8b418360512f3c0034d4edbf68e168439"
+    "ad59a33d5ff8f8fd7a4011fec1b299d8b418360512f3c0034d4edbf68e168439",
+    "84fb5ce2edd980d3384df87a704194d8a65511d1b1bcd81fdcb7481656e46bc3",
+    "face1bc78253146b9181081c4d0a6fbab747c1b1f5dcf7cecd5c73df579ede3e"
   ],
   "title_hashes": [
-    "653735653c0662dea5d810fa7fd2ba0d886aef35545ec486267891e06036393e",
-    "918fc336255a6e759da26ca8c2f8c26b2c82dfce6909af4b7ff85f1ccdbfd4ac",
     "0ab10bf97c24f9aad94b257a0fb6f667289f9fe98d4999e6b798b763ba1ad188",
     "281fc84df5b9e621c67f0f8794543e5092a46c0c728c303d369ce329556c3a4e",
     "495b65f1f1f4d1bc41fcc775f0d2367a6fe47d1a1ded1e45f6137bacaa3a7185",
@@ -8002,16 +8000,11 @@
     "0c52d3bc30ce3764789982c1b40b059fdfdb11a3581c7a2dc726087f2e25288e",
     "fff7653891611f9eb27cf7ed54fb97f4df04677d293c401100b0fa40c3df7e51",
     "51abedbdd12b5d3050020afc1da5af90fd9d74a2d60abc31206f1312862fbefe",
-    "45056dade801686e4d4b6cb636eb602e0dd6d82436775b2e0b0cf31e4f1f1323"
+    "45056dade801686e4d4b6cb636eb602e0dd6d82436775b2e0b0cf31e4f1f1323",
+    "3ccec6d1df3ade2d2491b44fc44dda6ee309c9fc2e0d54e77deeaaabbd21d3ab",
+    "4659e869200c47df319e0c62311c0d1068eae4b6ea7312a52ecd0422afe4711d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "WTI原油日内跌幅达4.0%，报78.63美元/桶；布伦特原油跌近4%，报86.77美元/桶。",
-      "title_ko": "WTI 원유는 하루 동안 4.0% 하락한 배럴당 78.63달러를 기록했습니다. 브렌트유는 배럴당 86.77달러로 거의 4% 하락",
-      "url": "https://wallstreetcn.com/livenews/3213886",
-      "ts": 1796973791
-    },
     {
       "source": "Benzinga",
       "title_en": "Gene Munster Warns Against Restricting Open Weight AI Models as Congress Moves to Tighten Rules: ‘AI Is W",
@@ -15004,6 +14997,13 @@
       "title_ko": "Huang's clout with Trump slowed Nvidia smuggling probes, sources say",
       "url": "https://mlq.ai/news/huangs-clout-with-trump-slowed-nvidia-smuggling-probes-sources-say/",
       "ts": 1797052921
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US TO TIGHTEN EXPORT CONTROLS ON QUANTUM TECHNOLOGY AMID GROWING ENCRYPTION SECURITY CONCERNS",
+      "title_ko": "암호화 보안에 대한 우려가 커지는 가운데 미국이 양자 기술에 대한 수출 통제를 강화합니다",
+      "url": "https://t.me/marketfeed/1095524",
+      "ts": 1797053196
     }
   ]
 }
