@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797063780,
+  "updated_at": 1797063929,
   "id_hashes": [
-    "6c79c20fefb5ec2e4c04859348240f85c5e1a67bfc3884ddab45fd147c8d0fc0",
-    "d404db488dce358a1941d0197c5a195b572e666aa5e9b5008de58c0617a43d01",
-    "d3383bf7198a2818645dda17053003714c22111bac474fde414d9c00201eb7fd",
     "f27b5a0fce5067d6921021c5ef282df4a89fd9d05c605300a85390c49c567232",
     "18794950408ef959418e565cb2d35ea8c7ec95e1a66fb0faee9325ca0107e27b",
     "63db255e8bf7241744c09299f6bf93dbaf59e5bf17a1d34e02374d6b1d8f1712",
@@ -4000,12 +3997,12 @@
     "20f623979ffe99184bf687c070a1f7e92284262dc486297147617efbbadbb9cb",
     "261cbbe37eda328c55612f1adc223c74d400801331ef7dc9f5c1bb7421e2f542",
     "19790b9b22776393ac52c1c6a27934e221bae4d293706e345569602f48e28cf1",
-    "69b158f0b6966ca08997af5eb97b293fc605b14b427e95db9fc646074e424942"
+    "69b158f0b6966ca08997af5eb97b293fc605b14b427e95db9fc646074e424942",
+    "8ee9a3c60ffaf020a7e21f7b496fb53837d84a225e7bcd0326f2d804860b8587",
+    "f9771f51da76abc58b5f1fac276e9be179b46b94ebc20e7a0cbd50aa80d79543",
+    "709c5569d50995db6018ffb7189e338636e0238f2793981332bd0a9710c01730"
   ],
   "title_hashes": [
-    "fd93d064b7c74a78ccddd29554db9ac8c922d65cc4063c4ae93d679d1b55c391",
-    "829743593e11f4610e3df7f46757e23360fa9f39dac1bb9080c868ed1eff5f15",
-    "c07f00059bbc60cd74cf82f5d8d78b632bae49dcdbfbca482413bb93f3bc33e4",
     "72be06d9850a0d7d299b88367ee51f3853adffd85bad9586f2ab6d58b9a509c2",
     "c30f147a659f8c5bd0bff4489117a2119f75aed7b8336f1583110ad8d55e0db6",
     "413775492577e0ac7912eae62dd135c1bd10af627e509960b69594e898247565",
@@ -8002,16 +7999,12 @@
     "5f96da474bb1f0fc0dcf2643f57996d790709f6ccf36b4f9df7fd078fc513763",
     "013e2d460b12f364398ef2d19b720b5cb4d6fac7e2c7ab59659830c02208e1ec",
     "48db8718b38253170406137162bd2d0d92966437801c35905a7ebe25eb162469",
-    "fde21a597cc842c5104cba5ec079b94420c1e108e553644ae976829bcb0d7fcc"
+    "fde21a597cc842c5104cba5ec079b94420c1e108e553644ae976829bcb0d7fcc",
+    "dbc657403e796855f4b43122b2a2305ef2f5edee391c500b6c3371672242b1ee",
+    "701478b5ac25ebe18bf53ef1950270191ad132c71e10f4ad18d9c1a44da18871",
+    "2f0a23d3261e7a77e7c386902bf2e264de1cdc6df01735c89ae7a5b539cf0915"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "오마하의 현인은 전략을 바꿀 줄 알았다(The Oracle Knew How to Pivot)  [이번주 WSJ]",
-      "title_ko": "오마하의 현인은 전략을 바꿀 줄 알았다(The Oracle Knew How to Pivot)  [이번주 WSJ]",
-      "url": "https://www.hankyung.com/article/202612114834i",
-      "ts": 1796975060
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA AND US HOLD DEFENCE WORKING-LEVEL MEETING, CHINA'S DEFENCE MINISTRY SAYS",
@@ -15004,6 +14997,13 @@
       "title_ko": "홍콩 행동주의 투자자, 니덱 전 경영진 대상 27억 달러 규모 소송 제기",
       "url": "https://asia.nikkei.com/business/companies/hong-kong-activist-investor-files-2.7bn-suit-against-ex-nidec-executives",
       "ts": 1797063779
+    },
+    {
+      "source": "SemiAnalysis",
+      "title_en": "Is the US Running Out of People to Build Datacenters?",
+      "title_ko": "미국 데이터센터 건설 인력 부족 심화 우려",
+      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+      "ts": 1797063928
     }
   ]
 }
