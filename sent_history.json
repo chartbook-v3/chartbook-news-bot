@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797088281,
+  "updated_at": 1797088428,
   "id_hashes": [
-    "5fcb869ef28b27287b1b7605d7fc27e69022ce7e2465f9ef93e2c0ab27763dc9",
-    "11dc31fb48f2164949a7a4bf53a35976b44c4119ca069dcd445a262997e4036b",
     "cde1492b313aeb06ea56da93d64b47c77887641d1e13f2326a41a14f9f63ac63",
     "4243190f9e6543d5879ace69b959d617fb5ab9f952de4ca5357bf0d88d573751",
     "7ee10cf6189bb39d044e984f8ed8f88262cf6fc641d27eac86c03fabf45a9ed7",
@@ -4000,11 +3998,11 @@
     "bd81e33efb078c0aa76efefacf7d17801e2347ca53f8a4c2face04d5b6eeeccf",
     "45b15954b4039b2e4a3ab96cace0092e8b1839a407591667a576694d9c16d849",
     "6906238b13a02b983b209b19faf843d5c4e4ac9b3c23294f65870b24b2c512d9",
-    "85cbd2d3d98781290744d20a7c63b3257a5dbbc78617a17f3a4cc89f8a7a791c"
+    "85cbd2d3d98781290744d20a7c63b3257a5dbbc78617a17f3a4cc89f8a7a791c",
+    "7018da84fd679164054021633ea9f8c1f155996c69d07b43def16cd66f5b7962",
+    "bf37657c0c53317f7201a4a8f2a37f4d0c4dbcf539217b4da48bc8d33bbfcd13"
   ],
   "title_hashes": [
-    "c017d9d21981a97269c72e12f112f3578d8318acd17c27b670b07610f0e76322",
-    "5e74df52c274234a4bbef076dbdbb9198c620ead93c4c66d4e64de7b73285199",
     "67b8c5152b70dba131d2d0376aaea031d68c0436740563fb55914f1dbb6fb698",
     "d9a038d81db2782ad4d1d6457288a077fe87ca891171d267d049bd73ae1fe434",
     "ef9d5f46e57c27ca214e9f38709c716fb9b5bb24f9ea6f3d7856ba045499df8c",
@@ -8002,16 +8000,11 @@
     "e607cc60ee692379e6d9e60905b343301ea53f8c0ebf24dfed32c8a4770d6d5c",
     "6b8f545fa25774cac19f72801b4e4330b1371d73897e2e1e5e4d210d643a00bf",
     "26ee71ad082100e0af3fd842321326f3f971c1fbfe126bc5293d7a5f7a949ecf",
-    "ea14fe5ec713526f1fdaec4f0ae3ebef598c9ce619665f2c2436dd4c07caa32e"
+    "ea14fe5ec713526f1fdaec4f0ae3ebef598c9ce619665f2c2436dd4c07caa32e",
+    "c469e820cc38e700c37921e59e049af408b33700bb20345a47cfa909651864ae",
+    "80ec3b7d7b4ca5ae5176474339f8f4dc5d1a15b62497a1d8f0351c22d2198386"
   ],
   "recent_sent_articles": [
-    {
-      "source": "EE Times",
-      "title_en": "Semiconductor Demand Sensing: Can You Trust Your Order Book?",
-      "title_ko": "반도체 수요 감지: 당신의 주문서를 신뢰할 수 있는가?",
-      "url": "https://www.eetimes.com/toward-a-2-6t-semiconductor-market-can-you-trust-your-order-book/",
-      "ts": 1796978619
-    },
     {
       "source": "한국경제",
       "title_en": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
@@ -15004,6 +14997,13 @@
       "title_ko": "사천시, 한국항공우주산업 1,000박스 김치로 700세대·15개소에 따뜻한 겨울 나눔",
       "url": "http://www.ksw-news.com/news/articleView.html?idxno=3075683",
       "ts": 1797088280
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Notable tech headlines for the week: Nvidia, Broadcom and Adobe in focus",
+      "title_ko": "이번 주 주요 기술주 헤드라인: 엔비디아·브로드컴·어도비 주목",
+      "url": "https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797088427
     }
   ]
 }
