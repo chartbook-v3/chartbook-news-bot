@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797092142,
+  "updated_at": 1797092291,
   "id_hashes": [
-    "537a12143cccee0e0fb4044c40b5e02e85589676ae871ce4aff2586ebf0d25f4",
-    "52974340637dca90804331e4c71f7a622dc6a0c73b2c6a52f80e39aecd63154a",
-    "312bf0e86c8ce60c0102d9100cd0e5b34337db3c6e73b6ccf3b8eab629ef28d8",
     "7676ff9bb6f469b24b9a7ea0e2d66cc1e8f70a422d59cffbd3a0bea6d793667f",
     "240ddb660fe3095be5279b993d1d0ce6d75454c5b25dcc9445d4739a53c5d351",
     "0afbade6c29b78c8c5250d5715f5457c7af9c488ec3115f0dd011dcb459972fd",
@@ -4000,12 +3997,12 @@
     "7359e92053e847e9bfd19244eba795d8f00a8b1b90787c5197750e59963f60a9",
     "2d93c9f24c94ae2b4cc4fc3b1160d516f71601f792c62db8d86d017ee2ed0910",
     "87727154b62aa48a7d52cd2027dbbfd990c1a69a51fbb13990ed81e279089a92",
-    "1328e62bfb266226d24180c98492b1101bec29c3ac8dc5b29a5bc64ca10eaaa4"
+    "1328e62bfb266226d24180c98492b1101bec29c3ac8dc5b29a5bc64ca10eaaa4",
+    "eaa03abff3fc47771c3d8cadbd79644327b5e3ab2bb80397742b5ede8015b7a9",
+    "bc523a947d6e651d8fc215cb8c8c0d414ff7fba012cf2b60f54ad53204322be1",
+    "354d1717b10e9942bc3291ef7bd9f9b9969b893f0231f68a085fa897e33c8f96"
   ],
   "title_hashes": [
-    "c147c0c7de10be202f188bc2d3ff80f2026fd747b69092e797c67003f1f58edf",
-    "985fcf12289df7e9484ff36c880c627c323d301b0acd6de7e1e68e96ddbbde8c",
-    "f38901503cc34b8bb4e6808b48cb2f838c4c8aa0b6693819f9d4e85482003572",
     "f9166cd217824cb3cb1e49dc0b2001b0a2d362bab19f505d2f7c8898abaa08e6",
     "fd20bf57f01170af6fb6d0366b2db6626a89d56bc48628aa14edde9d2cf1f714",
     "d3612fcb4d0760c737110e5db01f318c19a3b0419d2e897a9cfa7d689b20703a",
@@ -8002,16 +7999,12 @@
     "8f97a301c6bec20f6cc6a4365a5ffeeea50a811f49cae8349aaa83e678db2459",
     "6d1488e46a13a09783a1942c38de75dd1269bf780acf707188388ba1142e39c4",
     "355f006f31266404407dfed8a7c7597c0d848154b8967b4e58a7aa94a4d3c468",
-    "61dd7ca3f88b011f5840e36e7c02f4ca6eea6bf15097fc2b963b0743f0ab0dbc"
+    "61dd7ca3f88b011f5840e36e7c02f4ca6eea6bf15097fc2b963b0743f0ab0dbc",
+    "a7074cef08ac538662d0294f1ae109261bf762bd6ab957048e7020514dc30421",
+    "eba00ffe4bd11a666c0dbde429ce38a3b8f443c57305d64a428873f81ba5a39a",
+    "c215b05cf51ce215a7e884b5fdfadf8eaeaecac1f1ba3f030099769d8192b169"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "俄称对乌军工设施等实施大规模打击",
-      "title_ko": "러시아, 우크라이나 군사 산업 시설 등에 대규모 공습 실시",
-      "url": "https://wallstreetcn.com/livenews/3213976",
-      "ts": 1796980868
-    },
     {
       "source": "MarketFeed",
       "title_en": "BOJ YEN INDEX DEC-11: 73.05 (PREV 72.95)",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플워치: 주요 기능, 사양, 출시일 등 상세 정보 공개",
       "url": "https://9to5mac.com/guides/apple-watch/",
       "ts": 1797092141
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HACKER NETS $5.2 MILLION FROM SOLANA PROTOCOL HYLO IN 12 SECONDS",
+      "title_ko": "솔라나 프로토콜 '하이로(Hylo)', 해킹으로 12초 만에 520만 달러 탈취 피해",
+      "url": "https://t.me/marketfeed/1095644",
+      "ts": 1797092290
     }
   ]
 }
