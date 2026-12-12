@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797095189,
+  "updated_at": 1797095347,
   "id_hashes": [
-    "37e12219bd634fa0521d22115c0c95dd9e245695772e0d4c933bf6f4a882848a",
     "8886932d8767989a3dc3c0bbb1fee86885596d20a1fb03fa32751e22e5c849b3",
     "d5005fd80353af4a3a3f5a13e14908a144672beae1961c5cd580d9ebf8626bda",
     "a1d10bb993963f27df34aeb74402ff32940fa013c295eac4e6e4ef782793091f",
@@ -4000,10 +3999,10 @@
     "6bdf77c698a9954d05214b26b6ecb5507c678f8b6c73ce1e201e0861a11bc8c8",
     "36a6f40af157f170f0e12b84835908a5089dbc0a94c25393a372aba70579eab4",
     "35d4725a3f48a989a27892ae273c29bbb4f6e804a3b9b055b4910d4107689c80",
-    "a6e780740c65b5cf56942e81856049a7f5ef62ee0be6963188946d3bd1fe5fe2"
+    "a6e780740c65b5cf56942e81856049a7f5ef62ee0be6963188946d3bd1fe5fe2",
+    "b68eee29817a0b5f8a16970a1f7ac73ce85892ff0f88b0a219b56a2799c5c6d7"
   ],
   "title_hashes": [
-    "4d6d49c64dd337d36cff1b18501c60fd2311e40451767e314acb9f21e135249c",
     "bfd56893f3194935277969d8bd69f77dcba88b63235338d03c225f05ef755ae4",
     "b6c9648c1e6eb81902e944736beac51a644759202b54313516a4247ef83c62c4",
     "9e32a93602dc3662f92094eee7a746cd66dcba412a01ec25ab085bd5bb67424d",
@@ -8002,16 +8001,10 @@
     "b7f78a2a0c63a135eb5d32b7d1d70c7613d6807b498827f331ec9f7942ebf049",
     "a7f45a5f1d32adca7179f319fd91359750f72468d21d44419109249e9dd2b340",
     "81720bc9f65d07821c7c9bee2a3e806e580486bad23c17bec9b45a6fdb8385ca",
-    "a06f95b34ff49e073a9c1297a3ebf784a303ec14f4b6a91c092c5fc94c7915c8"
+    "a06f95b34ff49e073a9c1297a3ebf784a303ec14f4b6a91c092c5fc94c7915c8",
+    "7f118b27b0e32890745f72fc5e9c0c05dda6d1da6c584e87e91fa57eaf9fc71b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CITIGROUP POURS $2.4 BILLION INTO EXPANDING ITS INDIA OPERATIONS",
-      "title_ko": "CITIGROUP, 인도 사업 확장에 24억 달러 투자",
-      "url": "https://t.me/marketfeed/1094982",
-      "ts": 1796981466
-    },
     {
       "source": "한국경제",
       "title_en": "점점 낮아지는 상장사 실적 눈높이…싸늘해진 증권가 전망",
@@ -15004,6 +14997,13 @@
       "title_ko": "페이팔, 미국 애플페이 이용자 대상 '페이 레이터(Pay Later)' 서비스 출시",
       "url": "https://9to5mac.com/2026/12/12/paypal-pay-later-apple-pay/?extended-comments=1",
       "ts": 1797095188
+    },
+    {
+      "source": "Barron's",
+      "title_en": "US Plays Down Expectations For Trump And Xi's G20 Dinner",
+      "title_ko": "미국, G20 트럼프-시진핑 만찬 기대감 낮춰",
+      "url": "https://www.barrons.com/news/us-plays-down-expectations-for-trump-and-xi-s-g20-dinner-bb7191aa",
+      "ts": 1797095221
     }
   ]
 }
