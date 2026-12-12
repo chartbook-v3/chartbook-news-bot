@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797050562,
+  "updated_at": 1797050720,
   "id_hashes": [
-    "f549de3d54bb5994d173612773f25834c06490dde492d712969d6a7f35f56921",
     "a13b1d8a58382798efd3cc13533097440c29b0817e0df79cb75d81b19b791ca0",
     "ceecfc05c47cdb12c7c5458239852122e79eab3a245f5f9a98ab0a3b0b49817a",
     "8438fed060aaae7cd447ac083d7f591761c92a9d1952252960339d967cc9a9ca",
@@ -4000,10 +3999,10 @@
     "75aeada9a2a503a94f6b4c17ffe6f25c71a566b6c4df223135145d7c151feb4e",
     "30ab1ee8f3517068b615fe66df2a272679ee783bda54440df1cc96e98a0d3113",
     "c33267c86530d7935d763e9ad3c7dc7816ae1997634fa7d917106bc138e62cbb",
-    "3f8b2ad059fcba8a2c84837b4ced82f242cc4b21924325daa3ce54124b0d507b"
+    "3f8b2ad059fcba8a2c84837b4ced82f242cc4b21924325daa3ce54124b0d507b",
+    "77d3514e256d21708fe553df3347f975b9176b2aa1e7797cf661d09ae0cc509a"
   ],
   "title_hashes": [
-    "e9a0c483e6925900d12a8d66a362702ad3a1a04474e7cc822bf467225ba5915b",
     "0a6a4ff14993ce97f5709c978463cc550e3895b5b9b7e066a49dbc5e4b50161d",
     "8f42ca113d484cee830361d4328433b2cdb483e4b8218cc3784bf9db6924cc91",
     "df69aa75e4ce7f9cfb03086f6bf205d2b0e5c5ca2a26fc14d150e84b1782f778",
@@ -8002,16 +8001,10 @@
     "b000278b58a58749751e14310824efae50191787dc7f1e93a764cbd3b450bebc",
     "d8e209a44f254252b8b85e51389343e9db6400e89b6de0cb5590d6d32448bfe2",
     "a7ad2b88e0f5523e508d019523d97c0462b49ef383242b2243082caa3297b814",
-    "ae0712d965a0ebcc174f3d3cf00613c6d713d052a6bad19c31ee559fd6be812a"
+    "ae0712d965a0ebcc174f3d3cf00613c6d713d052a6bad19c31ee559fd6be812a",
+    "38061e4a15f2d107747aa6dd9b61463a7ad4c177902188938e934529369a6ef2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "코스피, 또 '검은 금요일'…미국발 불안에 업종 불문 하락(종합)",
-      "title_ko": "코스피, 또 '검은 금요일'…미국발 불안에 업종 불문 하락(종합)",
-      "url": "https://www.yna.co.kr/view/AKR20261211077151008",
-      "ts": 1796973156
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "印度10年期国债收益率下跌5个基点至7.21%。",
@@ -15004,6 +14997,13 @@
       "title_ko": "USDA: 델 리오, 텍사스 시티 코인 입국항으로 2027년 1월 25일부터 소 수입 재개",
       "url": "https://t.me/marketfeed/1095505",
       "ts": 1797050561
+    },
+    {
+      "source": "WSJ",
+      "title_en": "SOFTBANK EXITS DATA-CENTER STARTUP OVER POSSIBLE ASSOCIATION WITH ALICE HUANG",
+      "title_ko": "소프트뱅크, 앨리스 황과의 제휴 가능성 때문에 데이터센터 스타트업 종료",
+      "url": "https://t.me/marketfeed/1095507",
+      "ts": 1797050655
     }
   ]
 }
