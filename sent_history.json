@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797088428,
+  "updated_at": 1797088578,
   "id_hashes": [
-    "cde1492b313aeb06ea56da93d64b47c77887641d1e13f2326a41a14f9f63ac63",
-    "4243190f9e6543d5879ace69b959d617fb5ab9f952de4ca5357bf0d88d573751",
-    "7ee10cf6189bb39d044e984f8ed8f88262cf6fc641d27eac86c03fabf45a9ed7",
     "d3f00d1310111d19dc430fd5a60ad6457b1630f2559a19ced9af7b37158c20a9",
     "758b21094f78c949ffa9488cdc75408365a93f1b1df7f1f16ce85a143f8a6f17",
     "e471c5949f69d187795829e5448bcd372f1bb8333d638a60d0b3d8c639807da5",
@@ -4000,11 +3997,12 @@
     "6906238b13a02b983b209b19faf843d5c4e4ac9b3c23294f65870b24b2c512d9",
     "85cbd2d3d98781290744d20a7c63b3257a5dbbc78617a17f3a4cc89f8a7a791c",
     "7018da84fd679164054021633ea9f8c1f155996c69d07b43def16cd66f5b7962",
-    "bf37657c0c53317f7201a4a8f2a37f4d0c4dbcf539217b4da48bc8d33bbfcd13"
+    "bf37657c0c53317f7201a4a8f2a37f4d0c4dbcf539217b4da48bc8d33bbfcd13",
+    "2ba9c0768c7cebe30908cccebedd0e774d4a6342ed4041973cbda5ecb88023e1",
+    "7a8aa7a0cd1f923306fa728a11979edb4bf41b9e07a796a7fbf230c0baf5bfb4",
+    "c58021e459d3aef3c23c6775f3208dda9d2bce7fdd9acc79dec1ed4dbb11ca3e"
   ],
   "title_hashes": [
-    "67b8c5152b70dba131d2d0376aaea031d68c0436740563fb55914f1dbb6fb698",
-    "d9a038d81db2782ad4d1d6457288a077fe87ca891171d267d049bd73ae1fe434",
     "ef9d5f46e57c27ca214e9f38709c716fb9b5bb24f9ea6f3d7856ba045499df8c",
     "af41143538b487c54dbc0a6680b38d05dcceef12fd58161e191421e23b0fb44a",
     "f67e07ffd8e588606849a45f4390ce739a4d4a876c94f42c6f0362a77ee3e11b",
@@ -8002,16 +8000,11 @@
     "26ee71ad082100e0af3fd842321326f3f971c1fbfe126bc5293d7a5f7a949ecf",
     "ea14fe5ec713526f1fdaec4f0ae3ebef598c9ce619665f2c2436dd4c07caa32e",
     "c469e820cc38e700c37921e59e049af408b33700bb20345a47cfa909651864ae",
-    "80ec3b7d7b4ca5ae5176474339f8f4dc5d1a15b62497a1d8f0351c22d2198386"
+    "80ec3b7d7b4ca5ae5176474339f8f4dc5d1a15b62497a1d8f0351c22d2198386",
+    "6dd157fa54763a96ce29fc84d6582c49380e81e788b43cce7419d89fdf1ecfcf",
+    "82118fc291f483e453e870a6b92e7dbde413cdb690f4cd34133892a4e0313f7c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
-      "title_ko": "\"판매에서 임대로\" 엔비디아, 사업모델 바꾼다",
-      "url": "https://www.hankyung.com/article/2026121151081",
-      "ts": 1796978641
-    },
     {
       "source": "조선비즈",
       "title_en": "[단독] 압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
@@ -15004,6 +14997,13 @@
       "title_ko": "이번 주 주요 기술주 헤드라인: 엔비디아·브로드컴·어도비 주목",
       "url": "https://seekingalpha.com/news/4681878-notable-tech-headlines-for-the-week-nvidia-broadcom-and-adobe-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797088427
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Microsoft: investigating sign-in errors with Microsoft 365 desktop clients",
+      "title_ko": "마이크로소프트, Microsoft 365 데스크톱 클라이언트 로그인 오류 조사 착수",
+      "url": "https://www.financialjuice.com/News/9891665/Microsoft-investigating-sign-in-errors-with-Microsoft-365-desktop-clients.aspx?xy=rss",
+      "ts": 1797088577
     }
   ]
 }
