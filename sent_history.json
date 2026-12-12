@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797079328,
+  "updated_at": 1797079487,
   "id_hashes": [
-    "745ab315a25f23194ef397fd559b51c3b44949edc3638687294db9c705617213",
-    "97bfe03f6d68fb7482e0fb2602c88549f15d32f105220edecd7d99cad3886e9f",
     "ff53fae8062a20cc2274acd94c2e7e6589b3e207a806690bb5324614b67c271f",
     "c27264bcfb23348663ccbfaa768295861f7fa008f0f8ab57de554d368c0de4a8",
     "561cbdc23ae81ce26c88c0087233960de26bc7ad814a44b9004da4c8c952286c",
@@ -4000,10 +3998,11 @@
     "6326ac863d4ba1c45f1a5e611a74bd1c040288d550ea10096568fec74cbba7fb",
     "fa065413d7e47f8c7310637552f1a1e7b68f1b7d3f5d941d0ee57e1033ccb73e",
     "349b12f51e02537d361a23972445f2e27e6e5206e8070c1dd8c8eb6c30b8ee40",
-    "5b41461b7879cbccb5474bc00772d7a5ced7208178889dca9441bb6527387645"
+    "5b41461b7879cbccb5474bc00772d7a5ced7208178889dca9441bb6527387645",
+    "f2cf08c1c557233b24913ce8e1810bd795e10813232ff2285a174c61ce266f62",
+    "419f967a918d0f99943cb103d376da67bb845ffc02a81f8ab674f94d87ffa3f9"
   ],
   "title_hashes": [
-    "1e349f5f71d734321a5f4cede8aea3bfc542b7612d9ad078b0c8f545495387c6",
     "fcd31828023c20835bff3e4d062567af51f610a77caeacc2bc38b5e831083412",
     "9840ee8f5e3b0da316302f477a93de579587630badf67e003ff000a3d3f78c00",
     "daf9748f27d9c3b34c413d5599133de752bc45c06b1745f011fcf797b51b182d",
@@ -8002,16 +8001,10 @@
     "70917669c4fe123d6410a7c37529aa51582058eea030f2c349860ca198ada774",
     "bc0f4d545ec43a9638bf2b9324a7714cb826bc68ad9bca98f66d89bdc1a6c965",
     "4c6ac55771496f7a6197b9c18a0d3c0ab325fe87cff2689473780e1c4cd40ead",
-    "89153e7e620c5702dd5446114370595fbfa43afd0352850100dfe9e900510f66"
+    "89153e7e620c5702dd5446114370595fbfa43afd0352850100dfe9e900510f66",
+    "ba4b6b7518de28d8c744c9623c59566044d4130250b14a2d3662414872d18a7f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "GERMANY'S DAX DOWN 1.92%",
-      "title_ko": "독일 DAX 지수 1.92% 하락",
-      "url": "https://t.me/marketfeed/1094947",
-      "ts": 1796976466
-    },
     {
       "source": "MarketFeed",
       "title_en": "NOKIA SHARES FALL 4%, AMONG THE WORST PERFORMERS ON THE STOXX INDEX",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국 원자력청, MS 이메일 및 팀즈 등 서비스 접속 장애 발생 (FT)",
       "url": "https://www.financialjuice.com/News/9891594/UK-Atomic-Energy-Authority-staff-unable-to-access-services-including-Microsoft-email-and-Teams-FT.aspx?xy=rss",
       "ts": 1797079327
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇬🇧 BRITAIN'S NUCLEAR AGENCY SUSPENDS MULTIPLE OPERATIONS FOLLOWING CYBERATTACK.",
+      "title_ko": "영국 원자력청, 사이버 공격 여파로 주요 운영 중단",
+      "url": "https://t.me/marketfeed/1095574",
+      "ts": 1797079486
     }
   ]
 }
