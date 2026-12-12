@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797039469,
+  "updated_at": 1797039628,
   "id_hashes": [
-    "f776406e9af1af8c30b6036bbdeae0e6d430071498defae7dc03c3d1ff73c728",
-    "5099e4299bb2301ad70ad51b264f411fdf63d89c2e12655d752fec1705752749",
-    "8985d8f1eeb3d12289a1fb76ed39b1acdf140309d5b05eb8813483737061e2dd",
     "9b2095a7514e9c5d589b4a619d6d64e1a10b89f2e78530f1659cda00d37c67ec",
     "0acd7bda48a8b635efb63ff5539fd44830abaed67940f593238bbf3fd437b1f5",
     "a8994ab59fd7460fee00f68cb8c7d61f0993509f70798f9055f47c9ed28e021b",
@@ -4000,12 +3997,12 @@
     "327ca947384ea9d3752cd1a26efd9b18b0bf77c95a6f54d5b8209f01eecb56c7",
     "f7477a9c2b601abe9f925e30d28c1ebfe6300c549fd18217cae446c5a48ce926",
     "6423aea96aa362e44d13c8104dd32226eed3d7c2f88054159f29b4a5d9db4d29",
-    "9aa3fe9fed201da9b7060e12eca308c19dedf5a11962eefb567bead45173da75"
+    "9aa3fe9fed201da9b7060e12eca308c19dedf5a11962eefb567bead45173da75",
+    "b4140047d98e345c5f8b2920bfab10883a9c3c92bfccbc217484bd9e487a7cd5",
+    "bfdc1d5729a96cdad385be003f915967ee02040d1af4591d4c3a60a368a913be",
+    "35390946a8ce9030ccfaa47aae9ece9a9083ff696a0f9cbd8a0da8a742c48974"
   ],
   "title_hashes": [
-    "4ae7c790193864345400fe513a030d5924a1291e3b11d90e12665e0fff1561c9",
-    "2abe00ba9b18d7a6ea1555de0367066fae6bd894b18623a58f5a1529fe3a8f24",
-    "75f814407cd0b0a7e7c8718b4094d584a7cdb090c9fec417abf7965827be5559",
     "19ef092ad3c69332160b02a6f9f5cb7c99719bd0aec99a1a60a998b3d134403d",
     "1df6e0b375571f39260a6cec281d4cf2fa9daecfc348af5a0b5c0a9a38d5cc4d",
     "d00753cae87303e93bd973f1614104907226382f19758cb90dca7f4a0883e3fe",
@@ -8002,16 +7999,12 @@
     "84e59636695df90619e4d7f2669986b426f872241c0f2e33c79efef1c0efbbb8",
     "f687063baf7e7b512655bd284fc932b9adf4e5488a4931318eed573b60d532ba",
     "fa73b27e2a2c4611ac6d22b78ea4eefab9917dbf6aeac5595d88c93f4b97a7f6",
-    "430da0d73632c9256dc5ae32e3cb81b0fc7d5aab88d1ed040ff2a735a3d1618c"
+    "430da0d73632c9256dc5ae32e3cb81b0fc7d5aab88d1ed040ff2a735a3d1618c",
+    "f0092c1c7e9ee918bdc2174e96b9dcd5d7ac861140060a7603667ea3c143c8a1",
+    "cc05741359a65c3d9ebc2727405edee09a784b2916e71c2cfd0c4068abb2a44c",
+    "3067e07868ba18d3af3cfcb89bc48663a6e375d0cf162141af0601f673b10fc3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "'반도체 의장' 송형곤, 각종 행사서 '800조 투자' 홍보대사 자임",
-      "title_ko": "'반도체 의장' 송형곤, 각종 행사서 '800조 투자' 홍보대사 자임",
-      "url": "https://www.news1.kr/local/gwangju-jeonnam/6384149",
-      "ts": 1796970906
-    },
     {
       "source": "Benzinga",
       "title_en": "Nestlé Hit by Data Breach as Hackers Reportedly Demand $80 Million in Bitcoin, Monero",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 증시 야간거래 첫 주 53조…엔비디아 제치고 거래 1위 오른 ETF는",
       "url": "https://www.sedaily.com/article/20125878",
       "ts": 1797038576
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "Anthropic、米ラッセル指数に採用　上場から22日",
+      "title_ko": "Anthropic, 미국 러셀 지수에 채용 상장으로부터 22일",
+      "url": "https://biz.chosun.com/jp/jp-it/2026/12/12/QXX3GBPXBJGKVPWTWKNKQUQAPE/",
+      "ts": 1797039494
     }
   ]
 }
