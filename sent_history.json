@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797111088,
+  "updated_at": 1797111237,
   "id_hashes": [
-    "1144e5389c405dbafbec81f35fbd988bca1692117b5b59ae6c809a709be7424e",
-    "abb984cf32578ea53b6cef4b0b6e1066a7efb40e195126378c9a28e55eb90569",
-    "e6bd342daaa4837a1468de1b4bf33d8671573ce57c9e451783d1827b45551e05",
-    "f258e4ea9d7da4608a8f9c88f49dcdfe5f7cbf2377452e757a438ab6568f43cc",
     "4ffa3a88692e5540d26d9de1323171694cc858dc3e28549d82f06abddbf3baf5",
     "aff2127930af98d3c73fa3a770aa7725730a8c6d3746febfb61d5e6d8b13d96b",
     "6a3f37f28fe0978c5f52864630ad4a529e7ec459defaacc1ceb8c7f01cee5113",
@@ -4000,12 +3996,13 @@
     "0517fe054fc92e00dd26254eda6ce473c8a2bd7c9b8d8d3efb7bbbc2c6ad6bd1",
     "bef829e9f545796a1f32598ce225f4bbe97006077c8ee140ab7a0dc85f88ccdd",
     "5815c2aab66eb63f124f3b785fb58c0e5d97ca1d554fc1732732392e81f84fde",
-    "42cfd3f8711ca193beee1d09927e4a36f605a79b5d2ea6cc7c664922403159fd"
+    "42cfd3f8711ca193beee1d09927e4a36f605a79b5d2ea6cc7c664922403159fd",
+    "f28c118076f0f005d8dbf199a92f51d8f84bbafc825d860adff2c178dd80b043",
+    "4b14548cae9bf54010a8b7863c9b1fadf66469535f349126f81591c14804cfa7",
+    "53d4715feedbde971117a6ff6ca79559afadfc59dd42d680dc4a92416dd914a4",
+    "25c3a2572cb4bacc7ce6ca3664dc3090b6508e0c0fa879d4fd56227b870d6ac8"
   ],
   "title_hashes": [
-    "db2f22962e7304f0c686e7655800a27bad370aa3df4efedd9b706e00c1d94bd0",
-    "03fc011e916ec549315cee65f0408481e53c5b95c389eb601087b59ab411a848",
-    "27d1ece7b79dcfc3900f7d221e673fdc893e9ee124d23c98a6bb6d7574db46ac",
     "60a02ae927c2a180492c892d031174230196ecad589fd20fe899e11b52d6d667",
     "861140e9c6efbfb5ad2e2ff4c07a1c3370206d2e0ebf55694766ee1dd80acdf6",
     "38389a0a0afa78003e412d08fb00d7b5ef9e2a208c2940d4dedfedd1f1ec2a9c",
@@ -8002,16 +7999,12 @@
     "b06b6033b52f328dc6e6231e2db74ffe8165fe9f9d572b259444c7e73086f336",
     "24fdd48668bfee7c7ca0f2c4b787704602f0322d4bb6f575afd2a5d27c9ae28e",
     "796175f110b4269a431bc1d6c974041720487473f2e6a8a28da92de2b2745ca2",
-    "5791d222de21509051bb98fa07230e3221fd69abec6694ef022d67b620c7e310"
+    "5791d222de21509051bb98fa07230e3221fd69abec6694ef022d67b620c7e310",
+    "b00d67bfa193a944650bc40c872d4757ee16f50309e1c0b2bb0a01f11c7732fe",
+    "8b8581c2cf74985f1f3508787f1cd5958e06b01fec0984e10bf0c99dbb20cf8c",
+    "6e3cc5a69c974b19b535b2ee868dd33023079b1515d5bdc7ba7f9209a395602d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Continental Seeks Botswana Bourse Waiver After Below-Target IPO",
-      "title_ko": "콘티넨탈, 목표 이하 IPO 후 보츠와나 증권 거래소 면제 요청",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/continental-seeks-botswana-bourse-waiver-after-below-target-ipo",
-      "ts": 1796985141
-    },
     {
       "source": "Benzinga",
       "title_en": "Nvidia CEO Jensen Huang Apologizes for Failing to Protect His Personal Devices — Admits ‘Poor Judgment Ab",
@@ -15004,6 +14997,13 @@
       "title_ko": "🌆 마켓 뉴스 다이제스트: 2026년 12월 12일(현지시간)",
       "url": "https://t.me/marketfeed/1095682",
       "ts": 1797111087
+    },
+    {
+      "source": "IT조선",
+      "title_en": "[이주의 상장ETF] 코스피·커버드콜·회사채·AI광통신",
+      "title_ko": "[이주의 상장ETF] 코스피·커버드콜·회사채·AI광통신",
+      "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003203",
+      "ts": 1797111111
     }
   ]
 }
