@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797085512,
+  "updated_at": 1797085663,
   "id_hashes": [
-    "78d3516a61633b271f42993d194fe9d3485b8a2cf2334b2ef7f148d073a84c92",
-    "b31586fcba8ba71baa61fb0206a4aeaf306d37d3c22dbfa9c4eaf640a8595a98",
     "6c49c33e61ff08360992e51cdb57a23d5b2680a7ae4305a1d62df67c51eb2d7c",
     "1d07839876918740b9d331316023ecdefad50f11d1e878137b3b89b759fe023d",
     "47623784ccdc82affcfcc74b8af6275b85bdf6ce6e92fb22bdab70d10569309b",
@@ -4000,11 +3998,11 @@
     "cc75f700c245012e890bfaf43d23b74d98fba8bfa4a460d19bd860e95e45746f",
     "4e8bfc767eb5d9e57f9ce19c153755fd916a016bd2f4518c64351fc103fb6a02",
     "3e1cc1a208ee70c2df78ac31ff5a4927bb1ce4e7398e6b98bfc7872a124bf0c6",
-    "b724a08505f5acb78a11c522459f55dd4866bdaa1d0db649b62ca69f2af280b6"
+    "b724a08505f5acb78a11c522459f55dd4866bdaa1d0db649b62ca69f2af280b6",
+    "1c146e6365e7885b55a784e3144e07af7edef7a6e63d88fb12e4b18c93955345",
+    "7fd745c611ee121fb6853d3ff3bff1929a48d1e6f10d8146b21ab36af4409aaf"
   ],
   "title_hashes": [
-    "64a1dd4195ad178a32f3f1edc371ff9f226ede8d9d552a24afec4047e254504c",
-    "1964bea8fa799c1e7dfd30c7256c891599be0759279794aa9b6e3fddaf0057bc",
     "51f35c26e96dd5722b52049a411a555153185407344d3dfe4621739f27e77276",
     "424fc6d81d5ba74c1289a893a4d19dbb93400ab5b95d40f0a9474754c966a6ed",
     "077193e96e3d94a5fb095c5c3165160f58a90d55315fa4a042ebf7e68cebb345",
@@ -8002,16 +8000,11 @@
     "2776575747b662890cd6179584344bd7b83f293b580e292e5f634becf02cf95f",
     "20f64b577ad889156bf0eb95f66febacb4a5d672d84d92cb2ec8101613d19899",
     "569fe281e43e985ff3ef922180bb4604a7b981560c8ff6f7b9cc5ca7216b8d03",
-    "eacccc897970f3eb0d54aa493167e970542267dc026fe8dd5db6eaa1d9fc1328"
+    "eacccc897970f3eb0d54aa493167e970542267dc026fe8dd5db6eaa1d9fc1328",
+    "fafd25cb496b2c8e316aa43f42d2907eec51d152bd408cef975644895b3e2704",
+    "b53176f60081a2aea85ed4894f670f2c33df5c743fa494228997038c54247626"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "최태원 \"메모리 반도체 수요 앞으로도 견조\"…AI 거품론 일축",
-      "title_ko": "최태원 \"메모리 반도체 수요 앞으로도 견조\"…AI 거품론 일축",
-      "url": "https://www.news1.kr/industry/general-industry/6384390",
-      "ts": 1796977500
-    },
     {
       "source": "MarketFeed",
       "title_en": "DOLLAR INDEX FALLS 0.51% TO SESSION LOW OF 105.15",
@@ -15004,6 +14997,13 @@
       "title_ko": "화이자 '엘렉스피오', 다발성 골수종 초기 치료서 다라투무맙 3제 요법 대비 질병 진행 위험 감소",
       "url": "https://t.me/marketfeed/1095594",
       "ts": 1797085511
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JOHNSON & JOHNSON REPORTS UNPRECEDENTED 89% PROGRESSION FREE SURVIVAL AND 91% OVERALL SURVIVAL BENEFIT AT ONE YEAR WITH TECVAYLI (TECLISTAMAB-CQYV) PLUS TALVEY (TALQUETAMAB-TGVS) VERSUS STANDARD OF CARE",
+      "title_ko": "존슨앤드존슨, '텍베일리+탈베이' 병용요법 1년 생존율 91%·무진행 생존율 89% 기록…표준 치료 대비 압도적 성과",
+      "url": "https://t.me/marketfeed/1095595",
+      "ts": 1797085542
     }
   ]
 }
