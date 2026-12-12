@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797051978,
+  "updated_at": 1797052133,
   "id_hashes": [
-    "4b2fd10a747c7caca12864a4ee9df914e5b4727c60537a8543c8fde31f818296",
-    "89852bc95bbf4f8c4e9053987eb86037190360be7aba005906e972bff0c66d7e",
-    "2bfc019df377c8cb25b9b9a9d72344511a5b66d78c671bd6cfb8226536298ef5",
     "abeee1379bbb89681057add4b3ae84bb41ecaf962e6ae37c6c020ee41808e7dd",
     "331124542d1e262e8c3376f6fd9cccde3ba31c85786638d83ac00dc52756f67b",
     "2d6001243d944c6e91ccfc470d724d0fbcf972e1e36a857b4ac2fd35b9fe8f19",
@@ -4000,11 +3997,12 @@
     "7fc080928e78e09590613a9e42b6acb3666026d017fe5b259a2a1a1463022e2a",
     "f3fbc01ffe1a69fb99b0dd0f0da0e8698f95048f4a263a31cb9e113917f938e7",
     "ea45c8ebfa553707608031d254dbd4d25d8c080e4da6a54cf3e564694447499e",
-    "542dbc1cd74fd48c2c5bd1acc2a08ed59f3ac75e8a59ad8b80e7c6e1d9440c95"
+    "542dbc1cd74fd48c2c5bd1acc2a08ed59f3ac75e8a59ad8b80e7c6e1d9440c95",
+    "33f991ac492d86d8936cbf0dd9aa0348c60ff160482c7b2877abf697385d062c",
+    "68b1bbe9487ce036e0fec282537b3982a839af820bcd9feb46b15a921de893fd",
+    "40fc5a1ff427f133d4aeb7e82e0d4d639e45de261a3657b83515d883c94dc399"
   ],
   "title_hashes": [
-    "60e024558a019f90d4651a2e38177b0ffff65e3de6e300166f8a945baac74170",
-    "5206d875ec38a11ae2adfa01d0dfc9d930d068195e786245f7fddf2cc77d4c41",
     "d85f671a6429b0ec37d1feee87205ed12fff3f19ab6a0e60005adfa77f64aaf5",
     "f0a01068de32fe82e91eee156c5e91933fc21c8982f5a83d2b07d2f02e2c45b3",
     "3257ee24185604fdd29eb42056b3460e91e2c7a58fedb35181cca9d12110bb6b",
@@ -8002,23 +8000,11 @@
     "7c719411d198d8a27b9422f7028bd7e2a47a78091a1f8fa60efb661f6eeb3009",
     "e012973a0a7c2bc88bc7b9829457746ced4921f30054db0d5640eaeec96ea457",
     "bea347105c8f690f180dbe70ee5e67d8158661e2b3718f62e3ff9e3e32101351",
-    "0b830a5bc9db26568a41c42b0de1b7c7f33aada58b3f520533e0e38b4a0fac39"
+    "0b830a5bc9db26568a41c42b0de1b7c7f33aada58b3f520533e0e38b4a0fac39",
+    "da282dec0126b8f67bb442a2c2a03b33bcf81612e7be5414d3fc92da71daf79f",
+    "bdc99c213ab8b2dfffa32012a9b5e9782e9d5a719cee787bc46d01c3d305284e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "비즈니스포스트",
-      "title_en": "[오늘의 주목주] '금리 인상 우려' 하나금융지주 9%대 하락, 코스피 외인·기관 매도에 5060선 하락 마감",
-      "title_ko": "[오늘의 주목주] '금리 인상 우려' 하나금융지주 9%대 하락, 코스피 외인·기관 매도에 5060선 하락 마감",
-      "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454315",
-      "ts": 1796973490
-    },
-    {
-      "source": "TrendForce",
-      "title_en": "Accelerated U.S. Transition to Post-Quantum Cryptography to Drive Global Networking and Memory Upgrades, Says TrendForce",
-      "title_ko": "TrendForce는 글로벌 네트워킹 및 메모리 업그레이드를 촉진하기 위해 포스트 양자 암호화로의 미국 전환 가속화를 발표",
-      "url": "https://www.trendforce.com/presscenter/news/20261211-13353.html",
-      "ts": 1796973494
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "UK GDP misses forecasts as services output declines",
@@ -15004,6 +14990,20 @@
       "title_ko": "미 무역대표부(USTR), 멕시코 조사 관련 추후 대응 조치 제안 예정",
       "url": "https://www.financialjuice.com/News/9891438/USTR-on-Mexico-to-propose-responsive-measures-in-investigation-at-later-date.aspx?xy=rss",
       "ts": 1797051529
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GLOBAL STEEL SECTOR RETAINS NEUTRAL 2027 OUTLOOK AS TRADE PROTECTION PROVIDES SUPPORT, FITCH SAYS",
+      "title_ko": "FITCH는 무역 보호가 지원을 제공함에 따라 글로벌 철강 부문은 중립적인 2027년 전망을 유지한다고 밝혀",
+      "url": "https://t.me/marketfeed/1095517",
+      "ts": 1797052129
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "USTR: Mexico's manufacturing practices are unreasonable restrictions on U.S. trade, subject to action under Section 301 of Trade Act",
+      "title_ko": "USTR: 멕시코의 제조 관행은 미국 무역에 대한 불합리한 제한이며, 무역법 301조에 따라 조치를 받을 수 있어",
+      "url": "https://www.financialjuice.com/News/9891458/USTR-Mexicos-manufacturing-practices-are-unreasonable-restrictions-on-US-trade-subject-to-action-under-Section-301-of-Trade-Act.aspx?xy=rss",
+      "ts": 1797052132
     }
   ]
 }
