@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797096895,
+  "updated_at": 1797097041,
   "id_hashes": [
-    "3412dffbe7816bb150d81bc06ef1d8b04cf7cf6abca018fea618284a0912c4fc",
     "6e8b703c35c1d9f61188aa27a29444f526cb9f05feb0149be5b9379e6386a1af",
     "af5d8808b90d0db7e00990721196d2e7a024dd0706e4b772df087efb144976b3",
     "1c4276e64f64ff9c5d7f9c95f395239a558c9cd457a834056778b14cfe51a75f",
@@ -4000,10 +3999,10 @@
     "5304f20f4c1a0170dd6304c5fbe5383973ff17a3e6ae60e5526feb7d87e33d2b",
     "8533431d532b3f9e5acac39011cf47bc6bd24c705420a1168267bd5922caa4dd",
     "27801fb387a03bf4a62d445a7e17c98045c3c03d2e771ca66cfc2a8c96842ed7",
-    "de09bfd49e925ef2c977a8df070f4a7ee362084bfa5bc1cdcc894c0c63bd2434"
+    "de09bfd49e925ef2c977a8df070f4a7ee362084bfa5bc1cdcc894c0c63bd2434",
+    "21c139debb2a214674686ea58dfc41332d3d0b3124e42d175a2914d9441d877b"
   ],
   "title_hashes": [
-    "caeee2b6618d0feb110303fdebef27e5497e4d210e533283398073353ec18f9c",
     "91d54a846762882eb83726899fd2c67c72ff55a6b8881445194695bb1a859597",
     "b2ae3c4491303002765d3e302be1e71d6c5bd1268fd456dbb6b7109ea2ea19d5",
     "30dc511eefb45938f3d88ee3a83df3e78a69db2378e8eaafa45f91a8f796150e",
@@ -8002,16 +8001,10 @@
     "dfa87e5b530d07e2f017cf9619c849dedcdcd8551779b8226140e4846576e52d",
     "e86582d71e5e488e02a658e9d3ecbdc72a0c365e95d048b539369c12a1455956",
     "3ea1140c4c98eac5d2ee8532350496fee11e74e73c768b1fdfa82b34bd71c3ad",
-    "ca9c94592af6a5dd398396c80cb8901346c1d673f82324a0bd8ddd2a1c880c31"
+    "ca9c94592af6a5dd398396c80cb8901346c1d673f82324a0bd8ddd2a1c880c31",
+    "11727d5b2f9079002671fd03e5619519345f0fb99329f23b9a1bbfc8eb856c1c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Nasdaq Futures Down as Stock Market Selloff Seems Set to Continue",
-      "title_ko": "나스닥 선물 하락, 주식시장 매도세가 계속될 것으로 보임",
-      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-down-as-stock-market-selloff-seems-set-to-continue-4929e23b?mod=rss_markets_main",
-      "ts": 1796981722
-    },
     {
       "source": "MarketFeed",
       "title_en": "LUKOIL ASKED OFAC APPROVAL FOR ASSET SALE TO BOEHLY-LED GROUP",
@@ -15004,6 +14997,13 @@
       "title_ko": "오픈AI, 매출 성장세 급격히 둔화 전망",
       "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
       "ts": 1797096830
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "GUNNIR Shrinks Intel’s Arc Pro B70 Into A Compact MXM Module, But Keeps All 32 Xe2 Cores And 256 XMX Engines",
+      "title_ko": "거너(GUNNIR), 인텔 Arc Pro B70을 32개 Xe2 코어 및 256개 XMX 엔진 유지한 소형 MXM 모듈로 출시",
+      "url": "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/",
+      "ts": 1797096916
     }
   ]
 }
