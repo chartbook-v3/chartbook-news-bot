@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797097348,
+  "updated_at": 1797097496,
   "id_hashes": [
-    "0862ab0157c15848952112c5b1bd49c4978f53e9abb3fd641d0371585a206a01",
-    "98575f3c8076d5f30e117e3d539680c6cf374aec9165d31df05747f2a77032ac",
     "b1b52f9667cc20ea4b16e413a490ae3b87273cdb6909c250dd6908aff79309e9",
     "8e7f932bd4124d14181e4a49201e3c2e1d63b28fc69e61a42f181187e6ba51cf",
     "0e7c9e0c29727b07ca935ffbf177195878b8398b1e0cde7db9dfa3db31de9eaf",
@@ -4000,11 +3998,11 @@
     "67f18deeb970cd35f99c07b78fcba2d6f8f9aa5657416436dd1b5289cf1ba85d",
     "10eeb38e9fbf4c4162014d7765952030dbe6d6ce6255a970937359bf41d9ebe5",
     "24c0808c92a194589dda36bb2412cd1cb90e5574e8808c5a59118f04550a0b3e",
-    "2e9c5ef02bedd067afcb6fca3037eece2244f4f22ece3913863de4b0da727705"
+    "2e9c5ef02bedd067afcb6fca3037eece2244f4f22ece3913863de4b0da727705",
+    "b2d697c4f24b24b8a959ffdb4dc992f812658bf2546adf1da3e67c0ccac535b3",
+    "5181de61c371307abf861ba620ee4d9b90a3b8461133ee510e1c1e28e1333e8e"
   ],
   "title_hashes": [
-    "d20a337c99ac9ad5b81a13c80e59987c5fb29612328f91ca7520430c8e92c7d8",
-    "3b6ecff82580d26d8347b31b85e873612b10b005650dd0ae4aad912c4c6f951b",
     "83b31dcd3f16a2894cbcc1c86af7adb654124b15f8d48cf4bbf3bb843b633c36",
     "e3d051a77372fc3fce642b774d6ea258588d97bb77697a5c797ada396120ab73",
     "7f0e8e2d71930af9c2067ed2d52e510bdaf40e2d31d869f492bf969b0044ca94",
@@ -8002,16 +8000,11 @@
     "ab90daf8914b3323388ba896b4906897ee0e5d9105d9ef2fb95e2332cb161fcf",
     "9373a92185eda957ffd18194da4b1919305455112f0ff0f79b51c7c2781a786c",
     "5b3acf3d355c980b7af4ede6740ec5198338ba9bd2d3541f911a9be8107e9edc",
-    "a98ba7f621b90cbf6c75269abcff9c198d67088849e0612d43be5b3c2e59cdc4"
+    "a98ba7f621b90cbf6c75269abcff9c198d67088849e0612d43be5b3c2e59cdc4",
+    "b87cffd8184d7c922dd5150d0516ccb8db6e6e29a8c7e227f8eb49e2fe0f63ea",
+    "d137c0397c8c81d9517597e101d96c28cf246a645860f1479b98042b6960be78"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LUKOIL ASKED OFAC APPROVAL FOR ASSET SALE TO BOEHLY-LED GROUP",
-      "title_ko": "루크오일, 볼리 주도 그룹에 자산 매각 위해 미 재무부 해외자산통제국(OFAC) 승인 요청",
-      "url": "https://t.me/marketfeed/1094987",
-      "ts": 1796981725
-    },
     {
       "source": "MarketFeed",
       "title_en": "CPC EXPECTS TO START WORKS TO REPLACE A MOORING IN SPRING: CEO",
@@ -15004,6 +14997,13 @@
       "title_ko": "거너(GUNNIR), 인텔 Arc Pro B70을 32개 Xe2 코어 및 256개 XMX 엔진 유지한 소형 MXM 모듈로 출시",
       "url": "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/",
       "ts": 1797096916
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "G-20 Summit in Miami, Govt shutdown averted, Lutnick to Testify",
+      "title_ko": "마이애미 G20 정상회의 개최, 미 연방정부 셧다운 모면, 러트닉 의회 증언 예정",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/bloomberg-this-weekend-12-12-2026-video",
+      "ts": 1797097441
     }
   ]
 }
