@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797108799,
+  "updated_at": 1797108951,
   "id_hashes": [
-    "1948b8085567dfc7d06daefc8f7cce32559feb4721e0beff83d09676082e99f1",
-    "0fd2166af5862e631d33782fedcb0ae8eb8c05f7b935e156be5eba755435e21d",
-    "2c45200c8e3ff6ad9b500ad3f126307449448209767a0560c3cb41bda8dfcae5",
-    "8c09cccddaa9130488881b7f11325c8e1445ee30ab1a28201707d91b75d77b32",
     "85edc454ad7c6c985958d16a1f2c1c115186bdda36d68bcdeedc8878b3bbbc8a",
     "c71245d014fa6c44d315b9cefc2c9520937de2c3f1841fe20cb1fc492633b4d1",
     "2e856e2f65a2edbf3aaf84eaef4201968b77889a34fbe636fb60ad5b08ce17f5",
@@ -4000,13 +3996,13 @@
     "561c952e03e013b5999d125f823627685146e4a0b2f28eb992df220a60e0b286",
     "1aa05da5b473b21e588e71779e69be27a5848634e3df9d9094e6e5c8a8a729b4",
     "dcd258fc7ff0db249507a37749940b05a30ef4e78bb6dd24650e860950733074",
-    "da14ba370d105afa2d9b2bbea0155de8a194e7a02831fb56e5f1756a405db08e"
+    "da14ba370d105afa2d9b2bbea0155de8a194e7a02831fb56e5f1756a405db08e",
+    "ae05a20b7ca36d52bb05fcf66d000dbdcbc8add0d2cbf5f07bc24255262e6f76",
+    "61074dd472f7b0503173fb91dfb987a34a7030bb980bab29e5507aa38797c6d7",
+    "bf529df873074df6e509cc135a42f889f791c44e1bd1b56912984c6289e01a7f",
+    "eaaf04395c5dcd64c9fb98b30248a04f3ad12ca7baf86fe34e0945dc79c1b2d5"
   ],
   "title_hashes": [
-    "0ead2de175273a8b57b6f981fa0e4d1c793328816016ede20bf30bbc28531b9c",
-    "69ea442549aefac4eea407e5b26744dc145b49575b306bb8c99aeace9ca82d7f",
-    "9f34b27c15eef6521c164c3381b9596a84c0f1040be98f8095f33de33ecf9b6b",
-    "477ea096c08646faa23b2c92850462d25d2be441eaa4c3cb02ca31619d2a2162",
     "df9884eb9a6d2c68e5c5e8f8d525ed1f6b09b615c2fbf8b6f9b5504467e15c25",
     "32e91712bc3229e995ed5a7aa4f03963f1f5af1d9f3a724d4bbfef4cbfcc946c",
     "b5a049d9fe6840b504eb417d3d9bf5b7416a22d0e7d7ad257698170621fcff44",
@@ -8002,16 +7998,13 @@
     "cbae2cb42af3a9c320384bda091dc8e9afd96d10c46692f23258fe05af32e910",
     "71f1f1deaf8c617f27e3cefad5b23acb69b9d185e8c8a22a5d3439515e028bcf",
     "28449c8e8719bc389c13848b80d407be90e5a5e4102e19f7ce8274d23e092168",
-    "e68d061d3bde49de4b2257451e737bdbb19af3ac81327e73d344302a39a43525"
+    "e68d061d3bde49de4b2257451e737bdbb19af3ac81327e73d344302a39a43525",
+    "b0f602798cfd266f537767a5673f5d242dfb21a3ff77cbca1aaa8af383c402b2",
+    "90629a826305cac97fa9b17c0ffd2deef5d74794ca9ba1a6a8aa766f5e69cdf7",
+    "f325cecf07be5d748d2c75506c36e6ee9aa3bc9eb85169e3efb5d02a41aa2965",
+    "7b65d7ef2ddc2c47b8e87d0f1d6d9678332694e290aa852bd009e7718843476a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NASDAQ 100 FUTURES PARE LOSSES, NOW TRADING 0.1% LOWER",
-      "title_ko": "나스닥 100 선물 단가 손실, 현재 0.1% 하락 거래 중",
-      "url": "https://t.me/marketfeed/1095020",
-      "ts": 1796984347
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA AND NORTH KOREA HOLD FIRST BORDER WORKING GROUP MEETING",
@@ -15004,6 +14997,13 @@
       "title_ko": "증설 재검토 움직임 삼성·SK vs 웨이퍼 66만장 겨냥한 중국",
       "url": "https://www.g-enews.com/article/World/2026/12/202612130526423023fbbec65dfb_1",
       "ts": 1797108340
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Google may have paused its work with data labeling startup Mercor",
+      "title_ko": "구글, 데이터 라벨링 스타트업 '머코(Mercor)'와 협업 중단 가능성 제기",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "ts": 1797108950
     }
   ]
 }
