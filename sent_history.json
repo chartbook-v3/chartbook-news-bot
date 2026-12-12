@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797042497,
+  "updated_at": 1797042653,
   "id_hashes": [
-    "5c0576117af4b4543b1fa0809f01d466ca998306c9214ce7ebb59f162a2cb6a5",
-    "c60d183c56814fccd0d3fffde37e8f2ef9e910d4585125440c1b622689a446f9",
     "fe4746b9b14c7e07ebc82eeeae963fdf0faf78ef910e4662ab202536752ddac6",
     "8a32fdf78371e8ef1708c42ebea332dee559e0aa2f1a2ef7a23d6714e6a6bb41",
     "09d7c3ff7f6b0815af4595c82e8aeb91060ce9971f770cf44bff3a2d9a47fb0a",
@@ -4000,11 +3998,11 @@
     "17534a393a92ff000cad49dc7123099c5defb6c1c3710b182a4eba354de9d118",
     "e54388b099a8460dd02d50ab247a0edec5d4a472feb6cfc60fb3548e8af53701",
     "f18952d713f31a47759ca0f229e1cecff2c72c0a32081be2347217df246366cc",
-    "775d83bb3707c0162aabc82b7b2370d5c6dc03c4c1ae9e1c1e0f806b3f2a5d95"
+    "775d83bb3707c0162aabc82b7b2370d5c6dc03c4c1ae9e1c1e0f806b3f2a5d95",
+    "0a6e83a8bb1a10d709dce5d52729410fecf19179ec1d95d2729777a9432287ac",
+    "3ad3a56854953b2e4d4d02e0ae636a8788b78cb835c9a683cc7ba21074bc1f7d"
   ],
   "title_hashes": [
-    "5cc6071502bfec53da8fd0f4c602ae78d8d8a8483e994ed94c78f8f7de016ed4",
-    "bfb8d8e515feb49dde840099695dc648473bedd9cb1c75a75d6eed8f83af1b02",
     "646eac18b2ebbfac7ec218cfc33514d7016fd382d1b8c845365ed070a77ea784",
     "bfa82127d3b3bf11da0e948cd338e48828b7711c57c605ee202cb224c1569615",
     "416f3268ac91a8efa6d0f1c8882578c6b4842c1d158821b6f58e31a8c19a5b62",
@@ -8002,16 +8000,11 @@
     "87332cd5f46e8fcbf88e8d11cd69350add6cbbed715df382e891e43014d033e1",
     "4a3d90057644709ea24aef8bf713412a9782eea7298fcf39a42f250dcd61062c",
     "d2312ba9a0e6015d467a8a3c3179b8c28d4493faf6bd8334f2448eb2022ac88d",
-    "de2e944e3f4812a39be302b19c97b08972da15ba976fe21b8ffcab73d35547d6"
+    "de2e944e3f4812a39be302b19c97b08972da15ba976fe21b8ffcab73d35547d6",
+    "da479f2328a7ad01c1fe7c5047b202163e9404e23dbaf872bc1934e7dcf33205",
+    "159533618c118332c5480e294e51d86f37bf3e44c86710b5fadc62e832b19689"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[단독]네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
-      "title_ko": "[단독]네이버 AI에이전트 이름은 '버드'…\"피클·뮤즈 한번 붙자\"",
-      "url": "https://www.news1.kr/it-science/internet-platform/6384193",
-      "ts": 1796971743
-    },
     {
       "source": "Benzinga",
       "title_en": "‘Big Short’ Investor Steve Eisman Warns Jensen Huang Will ‘Double Down’ On Nvidia’s Circular Financing",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 리야드가 이스라엘과 관계 정상화할 때까지 사우디 핵 협상 유지",
       "url": "https://www.benzinga.com/news/politics/26/12/64101042/trump-pauses-saudi-nuclear-deal-israel-normalization",
       "ts": 1797041823
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "【华为今年营收有望首次突破万亿元，昇腾发货量已超百万】据华为官方“心声社区”，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上表示，华为经受住了最严峻的考验，今年（2026年）公司经营稳健，规模有望突破历史最高值...",
+      "title_ko": "[화웨이의 올해 매출은 처음으로 1조 위안을 돌파할 것으로 예상되며, 성텡의 출하량은 100만 달러를 넘어섰다.] 화웨이 공식 '보이스 커뮤니티'에 따르면 쉬즈쥔(Xu Zhijun) 화웨이 순환 회장은 '2026년 글로벌 핵심 공급 파트너 컨퍼런스'에서 화웨이가 가장 가혹한 테스트를 견뎌냈다고 말했다. 올해(2026년) 회사 운영은 안정적이고 규모도 역대 최고 수준을 넘어설 것으로 예상된다",
+      "url": "https://wallstreetcn.com/livenews/3214350",
+      "ts": 1797042652
     }
   ]
 }
