@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797101668,
+  "updated_at": 1797101825,
   "id_hashes": [
-    "633ffc0dde7b97d2c2f961393695b69d51b494bf8f22a46e41edf1f09a928bbf",
-    "75569f510dacb1dec97bd2777431c8593d9e1b23641dfe8b30490e8d6ad71664",
     "58ef567ecd18141d2640b85e0967954e85d48d21bdb0dde96e7ebae7b0ab21fe",
     "5b2bf93b8c6be436ff5393cf2850f60d2df40bad4cc803716a8297cac2f0d6a2",
     "5f92bbf1492a68455004c9a4d433d509544d962999f90bbfba669571361a92ea",
@@ -4000,10 +3998,11 @@
     "eda58f7efa02b6d6f7374a48026b8506ee85478197078e3a45658eda82af2040",
     "72b32ebd5937e9cac05646d03fdf8894d820efe74426f048bd524efed7a2f717",
     "16f8bb2e8e156014834a45727d6a23ecd5fc127eebb83710e50038829a07b53a",
-    "f69044cffc07b1a5af736e4969178ff7c94024cae4ba4b4a09f63e2508e9faea"
+    "f69044cffc07b1a5af736e4969178ff7c94024cae4ba4b4a09f63e2508e9faea",
+    "97891432eeaa1d3a73b1148617e7963a35b830f0ceec769a87718bdc25b30a2b",
+    "e9c713ae22e0ce32848e14d510db942cab5577f6a7e19f3fc7bdcb2d01d17da0"
   ],
   "title_hashes": [
-    "a014e9e40f3817d27bca79d5db5a7bfe3250d89de115be3d4df7cee9a35b0d8b",
     "90b389c46925940895939c6cded34f45728c71fd01860a50ab6ee17189ade430",
     "c2ed0cd0ac7960f63258d5bc410f2b02f2becd78c06f2f54a5aa3cb58c16773b",
     "5664e9443f4b0d82642941f500316bcb92524f71ee6375739e901b1ecc3226fc",
@@ -8002,16 +8001,10 @@
     "94d48df72da9a470437398464093e9420610b910af5601311f628c95cbef29d4",
     "f2c4d6cfc6e5c4e2d83e0a36fab139f0ab3c7af18a61b01c71c80dc5f021a733",
     "c7ae08ec34e0a14253c96ab14e20783ff8ca099e803134da42318f4d388ceb4f",
-    "c99e1aa96db7deddad5be2fba151abd91aa519d8e79b9551fef1f50fab886b66"
+    "c99e1aa96db7deddad5be2fba151abd91aa519d8e79b9551fef1f50fab886b66",
+    "b895d0f5113ced7422164a20f473bfec7e245a09386d6c02ad0013c7b28dd750"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FT",
-      "title_en": "Bessent’s market interventions fade as investors bet against ‘the house’",
-      "title_ko": "베센트의 시장 개입 영향력 약화, 투자자들 '하우스'에 반대 베팅 확산",
-      "url": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-      "ts": 1796983309
-    },
     {
       "source": "MarketFeed",
       "title_en": "ITALY QUARTERLY UNEMPLOYMENT RATE Q3: 6.3% (PREV 5.6%)",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 행정부, 37조 원 수입 배터리 조사 착수… 한·중·일 관세 위기",
       "url": "https://www.g-enews.com/article/World/2026/12/202612121848117732bd56fbc3c_1",
       "ts": 1797101667
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Here’s how I’m solving the iPhone Duo kickstand problem, without any bulk",
+      "title_ko": "아이폰 듀오 킥스탠드 문제, 부피 증가 없이 해결하는 방법 공개",
+      "url": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
+      "ts": 1797101697
     }
   ]
 }
