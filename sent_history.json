@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797041283,
+  "updated_at": 1797041436,
   "id_hashes": [
-    "6aa1022373cc3c56599a6ae1ce514a0723250cc0186d49a4630949efb4baf3d3",
-    "de8bc1a1e2b902d5a87c5083454f06d104689c46a3e42aad057bb1fdf4da7892",
-    "9f83d5909e186e8f68116a5f424429a48b87996fcfb802d0974c6e7f1631b17f",
-    "7dc8aa9b1412e626217accefa1efbabbb81b9fb774125901fa9654464d43f784",
-    "e493ddca72ae7509db44fffa15d4fd5912479ce1aa62c719bdeb268f86755bc5",
-    "9e4bb70e25ed6c588b806cfebedfd7362a84ab2417b78fc0f589e7ed5cc7445d",
-    "f7e03ece3a1efd5ae9489b4caa3027adf85c54ea2f6f2a7a6b360e905c3bf4af",
     "b1ad1d007ea6315b9a3e922e212de822b523873ea80d443861b7594fded12e7e",
     "f4da77de4e12f05ac8aaf512803fed6bac19c443d646e0c6c01101d4501fc9d2",
     "d3a0c7dfe306eb3aab8745e9b753b65a45ec7e116b0c1aba1307495bbc8ac8b0",
@@ -4000,15 +3993,16 @@
     "89411f102f8b2a817a487109aae5cd54c530be0e75d4aac8d280779dc358ebef",
     "06055a220933e1bf081de90e421c8ce11ab4fee6f8f32c753658e58f9f82ced6",
     "62575dcee751a663bf5b5520070194145b2afb2aed1aaf84519544b54dc1cc6f",
-    "111b8823804fe86f38c5b6f3283d997aedc94e657e2054126cf3adeef41648f3"
+    "111b8823804fe86f38c5b6f3283d997aedc94e657e2054126cf3adeef41648f3",
+    "f25412aa8de1c43c0a9b1fc19b1bcae38f825733498aef9347422c549156583f",
+    "1c5b989afa0f1e3dde46bb6afad04a78cda09f8d61177ff7b2ef7c3610b8b7a1",
+    "530de477162b991a8e1c5619d132f1d4d10c6622694a50ef1b4e0de3cea442ac",
+    "b48cbd02fad35529b59b9c63962e506dc618490008e67e89c3aab23e67abdd6c",
+    "ad2cc4d895c6a7e050f2b6b1433cbf1aa88f12d8ce5fdb04b641da0f60fc18c1",
+    "5dbea85a3f5c0308e4fc9d75eb600346dd0357c6a41f176386ed39d69fb9235c",
+    "a1dc0b342d67fcb73cbb504bb7ded10be6db8a4294ed6731a3ec926f15c50b07"
   ],
   "title_hashes": [
-    "b94fbf27c5d97df2842d875abdf08f557207f4471f748e4e66fc4373a05c5627",
-    "a34983e83265eecd369f0508630817cfcb02ed838ca6297a8cdfc283a4d8f04d",
-    "02ce8dabc2395d76a96f3b4583eb1685293b54e69a52979b1ce84cedfcf0ce9c",
-    "6cb2ec148343056bfc7262a1f2e50ac617937129eaf7472729767bc22cde5098",
-    "4c48475489fd6e153e380d399ed1fe579c32826581472b9d1060a31e68d310a8",
-    "fc75ad7a124abe0daacb73ba3f30c9ef73eb6fc30c998ae2993a4367a65becc3",
     "6ce970a403c835d55a330453a777dd498636c1520189eee7382f1869bcbf54da",
     "a71ada2d3c0c5ea6c522e458d00d032afeba942e233935dff4a9731b2d81b643",
     "59ca674e7dc02ca1c3cac469d4e468787327cb73f345559ccfeec10ad6b688fc",
@@ -8002,16 +7996,15 @@
     "d12337a4c0949d34f7216d308c86fde0ecb52c92a02cb6c3d17a690789f98f57",
     "7526b8f296425ce4a7ea6aa117545f0ddcfb13cb7fec67e54d263015a92cb3fe",
     "e801dc1a2b2f3ac959a5cb017914553d434e09e91dd2eae23d87a9726e4c7687",
-    "7ecd758472d79d66795ec5c9314e5903f075c33d2113d0bd92e808f9ed23b99e"
+    "7ecd758472d79d66795ec5c9314e5903f075c33d2113d0bd92e808f9ed23b99e",
+    "8bb5b579a3aab2b47c4d3c370a41e108daff5a8b09f2a924b400b700d2d4c13c",
+    "d0cb2b1b7ffc57b5c570a67f7e290ecb50ed580b9f7476641bc046e35991f936",
+    "bc7dacb0e89930584a4728b9334fb20e807c04e8812e12d87a2df659c98a6c51",
+    "5c0ca4170c59a17960cef957beafd09c28206f6e5a4789f2a198c2e651ba90e4",
+    "4c740474e9172e81dae90c76fb14223dc3b2510d747b32436d2decd6754ff357",
+    "a06af8fd1315a0255a2bd2b3b5516b0fc89cd8668def41734fa7e709aa9e3032"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "코스피, 5.36% 하락한 5064.32 마감…코스닥 3.53%↓(2보)",
-      "title_ko": "코스피, 5.36% 하락한 5064.32 마감…코스닥 3.53%↓(2보)",
-      "url": "https://www.news1.kr/finance/general-stock/6384191",
-      "ts": 1796971216
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "消息人士称，印度市场监管机构SEBI正在调查香料航空（SpiceJet）可能存在的信息披露违规行为。（路透）",
@@ -15004,6 +14997,13 @@
       "title_ko": "상원이 마감일 몇 시간 전인 금요일 늦은 시간에 자금 법안을 통과시키면서 미 국회의원들이 정부 폐쇄를 막았습니다 - CBS",
       "url": "https://t.me/marketfeed/1095466",
       "ts": 1797041282
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "XI JINPING IS SET TO TRAVEL TO MIAMI, FLORIDA, FROM SUNDAY THROUGH WEDNESDAY FOR THE 21ST G20 SUMMIT, AS GLOBAL LEADERS LOOK TO ADVANCE ECONOMIC GROWTH AND IMPROVE INTERNATIONAL ECONOMIC GOVERNANCE.",
+      "title_ko": "시진핑 주석은 제21차 G20 정상회담을 위해 일요일부터 수요일까지 플로리다주 마이애미로 여행할 예정입니다. 이는 글로벌 지도자들이 경제 성장을 촉진하고 국제 경제 거버넌스를 개선하기를 바라기 때문입니다",
+      "url": "https://t.me/marketfeed/1095467",
+      "ts": 1797041371
     }
   ]
 }
