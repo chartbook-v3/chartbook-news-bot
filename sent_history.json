@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797087493,
+  "updated_at": 1797087661,
   "id_hashes": [
-    "06815a7e5f90859beb0723fab5fad2c2dc193ccfb481b949bb6e958a2311f488",
-    "eabc2f383ba41d4884ef56fbb09e2f29e5504a6dfade4e7aa6639636184b2362",
-    "fa7ba5734e9949e243fe79a92d816bec7b04ff133cc88ccabce73867cfd74a2d",
     "87761fd2a0f9b8632625f7bcf5445810cd091363fe8449381fdbbd89e71cd08c",
     "212200b26a7ac6f42c687f9ee17346cd214c46b0036327439a46b987ef7083c0",
     "a298f3b9cf4851bd8d074a09570b527884930c46171e96aa4d008c3285aeedc4",
@@ -4000,12 +3997,12 @@
     "14500dd9b5f9a50c4a4054e2d1f41d9995a4f420f5ef26ce285ec6802b78dbd1",
     "42c30eb2acfd62e2d08763ac730382a2cc76369a6fa1d99705dc89659cf5b053",
     "fed0db659e742662771e64c0b8fcb27eab84922f62df982735e63b6ff17c0f9a",
-    "149c0cf203af56b877f9533d1f6d15d0ea4d7a5eb0471c8041df1b5e06716e01"
+    "149c0cf203af56b877f9533d1f6d15d0ea4d7a5eb0471c8041df1b5e06716e01",
+    "5fcdb0458a2a55cbb9ccd15c934dd040fe1b350ba2af061d014309055c897915",
+    "904859bcb627f4d841335eb4a824203c6a992cfff3567d6c6a245c47cd89f5b1",
+    "d3660bb12cc1823c8e1f5c9540d7c4b39fef9e98406cb382070cfae858582fd6"
   ],
   "title_hashes": [
-    "62ca28ab26f9334c18da44283284d66d0212e6d387b5bc886c3bff174e597935",
-    "3864ecd10ad672971962f60642c3248a254cadcf03e319c45654626f2200c6b9",
-    "215c3212e2247efeae08e92ba154f28617ae695768035a2c9bace042c2ee3523",
     "8f3f7513cd0c84e2788323fa6ada7c1db25e4d7a1c2fbf397bfb742c953236ed",
     "3b91dbc683afd656417d1c4b107ee009b73fdf92a7c27c7f0396934b4bb2e86e",
     "c4591d941c47355ac84b71ef6eb3317df89123c58eecfba5f38a97341e789f9b",
@@ -8002,30 +7999,12 @@
     "fdd25948ae0d7068fccd116008b65ff960d9f9eefd196e1683d31e113140fee3",
     "3b694da679a350e6564f5b717e8e74da400f5a4bbaae6ca0c673c3ca6fd5cfbd",
     "31f1dfb03520a752ce03db9fec72640e27ca086f0d98768c4e0ee8284ae3498c",
-    "73a1cc5a68eafa7b84140742fc362805cc4b86b52af235ac6b3368f945f43fbb"
+    "73a1cc5a68eafa7b84140742fc362805cc4b86b52af235ac6b3368f945f43fbb",
+    "0602926b1152bff04334bccc6fa9fe479b1fdad2ac8e2a2f333ee1a0cbe11dac",
+    "45b4cd4debc45d65c4b62037fe23e1328acec27525ebd5a75c54a890a04a8abb",
+    "c4880f298eedaf9f7ad26f66c10c26c99af8a61a1dcbaa7760f42a3626fb3fa4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "무기판매 그이상, 맘껏 뽐낸 K방산",
-      "title_ko": "무기판매 그이상, 맘껏 뽐낸 K방산",
-      "url": "https://www.mk.co.kr/news/business/12232209",
-      "ts": 1796977980
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One",
-      "title_ko": "AI주 매도세에 반도체 ETF 'SMH' 10월 이후 32% 급락…일부 펀드 매니저 \"매수 기회\"",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64065581/ai-stock-selloff-sends-semiconductor-etf-smh-crashing-32-since-october-but-this-fund-manager-sees-one-of-the-best-buying-opportunities",
-      "ts": 1796978014
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "European shares head for weekly loss as hawkish Fed outlook, AI concerns weigh",
-      "title_ko": "유럽 증시, 매파적 연준 전망 및 AI 우려에 주간 단위 하락세 기록 전망",
-      "url": "https://www.streetinsider.com/Reuters/European+shares+head+for+weekly+loss+as+hawkish+Fed+outlook%2C+AI+concerns+weigh/27464232.html",
-      "ts": 1796978031
-    },
     {
       "source": "연합인포맥스",
       "title_en": "신현송, 전세계 금리 올리면 같은 속도 올리는지 질문에 \"반드시 그렇지는 않아\"",
@@ -15004,6 +14983,27 @@
       "title_ko": "러시아군, 우크라이나 주요 교통 및 에너지 시설 타격 발표",
       "url": "https://wallstreetcn.com/livenews/3214422",
       "ts": 1797086981
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Government shutdown averted, but new budget battles loom in new year",
+      "title_ko": "미 연방정부 셧다운 위기 모면, 내년 예산안 갈등 재점화 전망",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&mod=mw_rss_bulletins",
+      "ts": 1797087655
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump-Xi meeting to establish tone for 'fair and reciprocal economic relationship' including rare earths White House official",
+      "title_ko": "백악관 \"트럼프-시진핑 회담, 희토류 포함 '공정하고 상호적인 경제 관계' 기틀 마련\"",
+      "url": "https://www.financialjuice.com/News/9891660/Trump-Xi-meeting-to-establish-tone-for-fair-and-reciprocal-economic-relationship-including-rare-earths-White-House-official.aspx?xy=rss",
+      "ts": 1797087657
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump to close G20 summit by hosting China's Xi for dinner at Florida resort: White House official",
+      "title_ko": "트럼프, G20 정상회의 계기 플로리다 리조트서 시진핑 주석과 만찬 회동 예정 (백악관)",
+      "url": "https://www.financialjuice.com/News/9891661/Trump-to-close-G20-summit-by-hosting-Chinas-Xi-for-dinner-at-Florida-resort-White-House-official.aspx?xy=rss",
+      "ts": 1797087660
     }
   ]
 }
