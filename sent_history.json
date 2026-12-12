@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797064079,
+  "updated_at": 1797064230,
   "id_hashes": [
-    "7945e5cba7df07c6017b900a47ac6595ed21d5779a4a1ca77cabb04d34bb0b5b",
-    "6e31579dda25952a59639770bee8b00422ca48bdc73f027c90b11128f82f0d32",
     "f891e524044120bb341f9b483c66fe355a8f92bc82c7fbc0a4ff47470c5925e5",
     "0ff6077066397d9b5c4ac1cc471d8a74fcf5ace9d5d4f22f695d171db6496cc3",
     "6709093c9ac2ff3191a5ec94e1f33d1ca69b66908c182c1a2b8332e109bc837d",
@@ -4000,12 +3998,11 @@
     "4b5c5203152be6ea9142ccfb2f4cf30378114deb81a2e617e0d0ac432542085a",
     "0d07766e1cc45b59c696809e79a06770425d1a07bd0271198853eb6f60c39bef",
     "7c4fe77d663d0a25ce99959f1342effba49363b16b2dddde6d33c10993b3bf24",
-    "1ee3cb7a384884d3428c83da09882e11b5b7b07dff7498f8c974cc034dc873f4"
+    "1ee3cb7a384884d3428c83da09882e11b5b7b07dff7498f8c974cc034dc873f4",
+    "58edea65eb561f402af40b602fdf0aae6b2e302c360530ab4255a574efd6bb63",
+    "26df581849db255e0a27784ea43e72a8805aa15499e20644fbb635ac71271fc8"
   ],
   "title_hashes": [
-    "f22fc6737332a4d032c5a9a40044d3b3e68465320bb6868b8b38417ccb75af59",
-    "27275262576387a30c552f35fefc8ffb58b2a79b4944bfef01117d5219466f54",
-    "e1fd1668d691ecd93e19babc9d2a31fb2a5984c293de058f170778f562e0d2e7",
     "295ae4756fa697eb30e035f9b4d769ef3ca4a15e28c96a3a82684e3a205c09d4",
     "c6d03d6a3e1a2365c43bd91989c79e760a16ccad88839e53a85a83cae9081689",
     "0e222e9b45f06dc94ce1f09c72c8a60426c51c4da8fe917ca85cb32534a608c0",
@@ -8002,16 +7999,12 @@
     "2f0a23d3261e7a77e7c386902bf2e264de1cdc6df01735c89ae7a5b539cf0915",
     "1eb8cf54b7e9861c64be08e825d6aba6dec60804a9e79c3f10ce6ea9f4b0db7a",
     "c2a0aee73ee736f92996aee54fcb7a023b2cc9fc0be6fdf8c2e1fad39b53059c",
-    "c1a732f09988a8730ffbc1e66fe52155fda0cbb5f1a8fcfdcc750ba88b97d230"
+    "c1a732f09988a8730ffbc1e66fe52155fda0cbb5f1a8fcfdcc750ba88b97d230",
+    "526fdccda05fb05f7b14308565440ceb2a112a9c8b9565c3aabda34f5483e341",
+    "17f16f45d07e20d6096b98c8eac7dbdc6e500caabff7d2635dbfc3b21cb2e920",
+    "6361323520a062fd6205f72222190aff6a831d1d31f2e3bd4f89f70a4433200b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA AND US HOLD DEFENCE WORKING-LEVEL MEETING, CHINA'S DEFENCE MINISTRY SAYS",
-      "title_ko": "중국과 미국이 국방 실무급 회의를 개최했다고 중국 국방부가 밝혀",
-      "url": "https://t.me/marketfeed/1094928",
-      "ts": 1796975063
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "法国11月调和CPI环比终值 -0.8%，预期 -0.7%，初值 -0.7%。",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국 데이터센터 건설 인력 부족 심화 우려",
       "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
       "ts": 1797063928
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Scaramucci Says Bitcoin and Ethereum Could Beat Traditional Finance on Security - Apple (NASDAQ:AAPL)",
+      "title_ko": "스카라무치 \"비트코인·이더리움, 보안성 측면에서 전통 금융 압도할 것\" - 애플(AAPL)",
+      "url": "https://www.benzinga.com/crypto/26/12/64101939/scaramucci-bitcoin-ethereum-quantum-resistant-cybersecurity",
+      "ts": 1797064229
     }
   ]
 }
