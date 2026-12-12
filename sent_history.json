@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797074300,
+  "updated_at": 1797074448,
   "id_hashes": [
-    "4d9f3a64d06a8400930dce89799418157943b709019dbc0cda06bc43820567f3",
-    "9e6aecd481f7b5e37ca18fa05a98ce1b2b2937c211c4d5205b0ab35c2e75e9e0",
     "43063888a01f4907412994a763989b540e1750ba10a0f3ac954e7dcf171dd75b",
     "e7599da85a8e753de1bb2fc31e1efd235f24d1c03969f4f96fd796a3f2cda7d3",
     "062966b5de556105f23b1174774fd7537ee5064a063a81836bebd6d15f6353a9",
@@ -4000,10 +3998,11 @@
     "733308cbafdd347ce3fcf015b8d991eba592556247b24d5a06ad10ff78ffb2f4",
     "5e3b65f14ef4dbfc55bce24a2ccca686e20a70ab71ec84407220cfa842d5c98b",
     "0de81c070221d29df5a4024783b28a07913ad67b18681385df0741aff7c2028d",
-    "33234afb4092594b215d8b2506a0d7d994ac677b9a9a5ecd816732880a344028"
+    "33234afb4092594b215d8b2506a0d7d994ac677b9a9a5ecd816732880a344028",
+    "d1a43f94a8ba802a449090b8da75dd57e85d1c07f315060fac524e5bd14cd221",
+    "52123c8eae8d8339bcdc165bbaf19a16a5163bdaa8600bb0ec8044f47f0ca70d"
   ],
   "title_hashes": [
-    "936247121aeb07679fece767cfcea2422023fde38890275b08e6a04a5a0f44ce",
     "ffeb5564dc55e4ab3509455a87e731666bff32b6ac493579f8ec145f7c636823",
     "c16b79178d1e85de74f012b0f652ac99bec9f8dc393b6c102efcc19db80ffe31",
     "7d3f4ece5a43015a04999fccd8ebeba164cd6046c7b07f8c04e1709354ce25c2",
@@ -8002,16 +8001,10 @@
     "fac717f6457b3490c55aa1be1dbb30dde7dff824484c1a69ea45df8006b9101a",
     "e28f7a1a6a5248c7a53250e433cfe232a468560f8882d9d34ac193276d3bba03",
     "662c77b8313e51cdbb5b8c2a654067394123ba101dd19269fbefe13f2d6065dc",
-    "932c9dd02c668f31d60e208b9055ed185cf4d249b6bc326fe34f09646c44ab81"
+    "932c9dd02c668f31d60e208b9055ed185cf4d249b6bc326fe34f09646c44ab81",
+    "107b19aedf0d65aaee4d257b946d17d37d0bd01262ef7622c177b2cdbcbd1fb8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "사이오닉에이아이, 오픈AI 셀렉트 파트너 선정",
-      "title_ko": "사이오닉에이아이, 오픈AI 셀렉트 파트너 선정",
-      "url": "https://zdnet.co.kr/view/?no=20261211165541",
-      "ts": 1796976044
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "France inflation eases to 2.8% in November, lowest since August",
@@ -15004,6 +14997,13 @@
       "title_ko": "UAE ADNOC, 1월 원유 공식 판매가격(OSP) 인하",
       "url": "https://t.me/marketfeed/1095550",
       "ts": 1797072894
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Snapdragon 8 Elite Extreme Gen 7 Reportedly Drops On-Package Memory For A Bare-Die Laptop Layout, A Decision That Could Shed 250mAh Of Battery Capacity",
+      "title_ko": "스냅드래곤 8 엘리트 익스트림 Gen 7, 온패키지 메모리 제외하고 베어다이 노트북 레이아웃 채택…배터리 용량 250mAh 감소 전망",
+      "url": "https://wccftech.com/snapdragon-8-elite-extreme-gen-7-bare-die-250mah-battery/",
+      "ts": 1797074322
     }
   ]
 }
