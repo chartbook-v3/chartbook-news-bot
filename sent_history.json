@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797058425,
+  "updated_at": 1797058577,
   "id_hashes": [
-    "61499d574013d3c5cac852cb2568edf50513a32fa02ec4c5e4f5b2c59e9882e0",
-    "8a3f021fc7ace2818b45a70ecfbcdd67309c96358d4977bdf803cb137b12c620",
-    "43956017012dc6d5670d033bac3ef27d6e45647a23d37d5cffee5a67e7a85dbc",
     "e83d2f4fec4d35783072b41ae516e0b578bf8abda9e1174357a15128a0a7c45a",
     "5f2d361bb1283910440ac287aecd84ba3bc2289ee49a6833afb02daac841594a",
     "9dfc4f6d12b7feebbf8a2e4d4e1d5d34d0633ef57fc8e367d29cbee6974a83bc",
@@ -4000,11 +3997,12 @@
     "874c43427bb283d565d22d921672f7f32dbd0521f179cb007c3c092e03982814",
     "3c4d6c18324d90593b0cbdbdacf472bbbd0cb9d42c001076df38a3b99daaa8f9",
     "72dd8e2b9b637464ef227df9b34672a735a0e2aa4806344a4fee0e34264b6517",
-    "ea9daa3ed0a553a80ed9ad4df8f7ca2639ce608707c465e4453fa64d10eba9de"
+    "ea9daa3ed0a553a80ed9ad4df8f7ca2639ce608707c465e4453fa64d10eba9de",
+    "1eb572b41d90b9aca1bc0a307ecb98ffa195c12ba4213b46f61fda3ded34dd55",
+    "c87294746211d911a4c6537b4d28cbe6e33600407359d52435bae27540e38fdb",
+    "69ee9426468d787dd6095be5b0c682b7e1e71d5236caadfb2ce15de70a6ffa49"
   ],
   "title_hashes": [
-    "54a17141a2aa31a708e50b6c8cb1a792f3e431f8a56b1af80e2cb5ea5ff79b13",
-    "852e0a86af5419614b3ec2844c2131c00b9f4ec805916a7499f5bfed95580bfd",
     "d6d31dc8eebf84e02308b5a4b8bcf3963a9f6b51b8dde13973930d75ad79687b",
     "f285555218a00f3db6dbe84193ccfe39255af4bc2378741b7487da0b2fc377d2",
     "ddb6ede6c9b2d08deecf105c63db4484f5cc996bc2d786c1f1c35f7f49140e7d",
@@ -8002,16 +8000,11 @@
     "ac1ccce1f67aef1741075387538e591416c5b7b09da972912a8596209489b62a",
     "cad697c042181714c2a1164addc9531a4cea9ceae817e6d07324536acad0c328",
     "9ddfa8f4d78c74c1f2465f7feca36e47396913e20e16451a0a7109cabb5b7619",
-    "c6216ea001232eafccfcf06265c55d97c6a9c8106f9108cf548ee24246fb4e11"
+    "c6216ea001232eafccfcf06265c55d97c6a9c8106f9108cf548ee24246fb4e11",
+    "ab2dba063bfad7680aad7eb74689c63a254270ebc9ee532c092b25c12ac466f3",
+    "9e73e50a5438b1b7b74032459c4e9e22d0cbfa4971d245797f428a97508fbcb5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Analysis-The days of BOJ's 'magic' guidance for markets may be numbered",
-      "title_ko": "분석 - BOJ의 시장에 대한 '마법의' 지침이 나올 날은 얼마든지 있을 수 있어",
-      "url": "https://www.streetinsider.com/Reuters/Analysis-The+days+of+BOJs+magic+guidance+for+markets+may+be+numbered/27464204.html",
-      "ts": 1796974745
-    },
     {
       "source": "뉴스1",
       "title_en": "우크라, 푸틴의 젤렌스키 모스크바 초청 일축…\"회담 회피 술책\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "[단독] RoboStrategy는 2027년에 휴머노이드 로봇이 확장 단계에 진입하고, 2028년에는 배치가 10배 증가할 것으로 보고 있어",
       "url": "https://www.digitimes.com/news/a20261211PD213/expansion-2027-2028-robot-commercial.html",
       "ts": 1797056865
+    },
+    {
+      "source": "Notebookcheck",
+      "title_en": "Exclusive: Qualcomm builds its next flagship phone chip like a laptop processor, and that is concerning",
+      "title_ko": "[단독] 퀄컴, 노트북 프로세서 같은 차기 주력 휴대폰 칩 만든다는데 우려된다",
+      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
+      "ts": 1797058576
     }
   ]
 }
