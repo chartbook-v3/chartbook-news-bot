@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797093643,
+  "updated_at": 1797093798,
   "id_hashes": [
-    "9a7a5301ccaf9b0cdec30be199fb71afe31651fe7badffae4dcb18f864e64f7d",
     "4548cc3a194bb09dff1dd4a60dd449f5fcfd74bab426b336fe9af8575a843d66",
     "ecdd7d2134100848ffcaa291635fbd97ac252f5f289d9da89299a2d4e1cf6750",
     "460e014493b7886cb3d593b1a1371a8df112dcad0b314693a7367ee234c61f55",
@@ -4000,10 +3999,10 @@
     "de1dd6feae2991f3e89c335b5a221bc9009471d4f1d6a1684aaa9e02210fd287",
     "45d8182befacf490ea9823c8cd6bd7285268fdcbd02b2d3121fbd30dd2f52628",
     "12939a94e80a9858a4703f80071fac527748171cd6961586aaaa57a635d00799",
-    "d13776f7677afd1486b650bd07b0bfa25c235cee1c04549172fb3bd0d09071f0"
+    "d13776f7677afd1486b650bd07b0bfa25c235cee1c04549172fb3bd0d09071f0",
+    "31106336e855ad55ddcb79cb9bc4506ce215976ec2f73917ed5bbbc667a9520d"
   ],
   "title_hashes": [
-    "39cf9830f9d4d34799c6cba98b8a513fb5c8dff32e0f0546121f2e1d82960010",
     "6950896b9edefae04b01583053f29c67c08a6bda2554e75f8f020be6471d526c",
     "d16317372cf77a044d2487fb824b3a4c403025dde9e39b29667d260714d4be67",
     "452a92ae96cba3713f6d3d12a42cfb59e22ebb1c3f2c8c3fa6950a9073688028",
@@ -8002,16 +8001,10 @@
     "862285dbc8dea7ba5315f0bedab5a55bbae4b292294fd8f8354e46e0258fb7f3",
     "86b89c9678ffb11d8b7d87960d063e7c5b5c3b14d88104b507b9f8153e8d7751",
     "b3beef4145850fdb0c513d6b53ee1212e59f8bb6065bfa5a7535fca007151292",
-    "1f3fb2ab318a69d13da41a375f034b070027edc7ef4bab58d96b42ba9715cdfd"
+    "1f3fb2ab318a69d13da41a375f034b070027edc7ef4bab58d96b42ba9715cdfd",
+    "043e0446dc80178b447b83e9c04160babce31df30264f9fa64e0b4ca3ebd1215"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US STOCK INDEX FUTURES SLIDE: S&P 500 E-MINIS FALL 0.8%, NASDAQ 100 FUTURES DROP 1.2%, DOW FUTURES LOSE 0.6%",
-      "title_ko": "미국 주식 지수 선물 슬라이드: S&P 500 E-MINIS 하락 0.8%, NASDAQ 100 선물 하락 1.2%, 다우 선물 하락 0.6%",
-      "url": "https://t.me/marketfeed/1094978",
-      "ts": 1796981405
-    },
     {
       "source": "MarketFeed",
       "title_en": "WITNESS REPORTS LOUD BLAST IN CENTRAL KYIV, WITH A BODY SEEN BESIDE A BURNING VEHICLE",
@@ -15004,6 +14997,13 @@
       "title_ko": "오픈AI GPT-6.3 아스트라, 언리얼 엔진 5 활용해 12시간 만에 사이버펑크풍 게임 데모 구현",
       "url": "https://wccftech.com/openais-gpt-6-3-astra-helps-build-stunning-cyberpunk-2077-like-game-demo-in-just-12-hours-using-unreal-engine-5/",
       "ts": 1797093491
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "A 12-Year-Old HTC One M8 Stuck In An Android 5 Bootloop Was Revived By Qwen4-35B-A3B; Local LLM Bypassed Firmware Guardrails To Restore Wi-Fi Connectivity",
+      "title_ko": "안드로이드 5 부트루프 걸린 12년 된 HTC One M8, Qwen2.5-32B-A3B로 복구 성공…로컬 LLM이 펌웨어 가드레일 우회해 와이파이 연결 복원",
+      "url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
+      "ts": 1797093797
     }
   ]
 }
