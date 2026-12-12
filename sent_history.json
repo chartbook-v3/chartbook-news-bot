@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797075495,
+  "updated_at": 1797075653,
   "id_hashes": [
-    "0e7ff09b091905e568950f49a8ac5600e6a96cdb38b6fa26f20f18ebf23735d2",
-    "4ce59ec07948e813bbd27727b85d46cd39496f47f24c217bbff1e0bd4e2c4f58",
-    "2d07b9568036dccb8c87a473195c954c2de804dda1603e82524975cf15dce513",
     "9414f8d0efd7db244cd0874e58e5cc39ba512bf1454f2457416ba3a3fc55cceb",
     "54d28fa706d32952084fb4a5e8e3564715436aadd25ed6ef729b8e61b0350d64",
     "b2813c21c2c5d085ebb350e340b89c2307c47ebd49a2cd087685d5f3b5f8f4cd",
@@ -4000,12 +3997,12 @@
     "760c960ca87146df7f540e6c5ceb6619dd059ec2ab984404030563419075d660",
     "dae16a8def58fa460244791c409079ffcdbe0b5615223e5768631be716310848",
     "d8a2c92de34f4b40a6994170a590b61d07645d293879fc037b7fe24c1b1f1e0a",
-    "afcdd40072c09f77b79f1cdc9d4b49be9c0c0c67f74c391f9a1e5b91c8dd2c13"
+    "afcdd40072c09f77b79f1cdc9d4b49be9c0c0c67f74c391f9a1e5b91c8dd2c13",
+    "f08d937d8e78fd9fec5a09e95d194ce46b5068cc9c46f72dce155ffc03086188",
+    "6591fd8d6beed65a9f374b4657350fa6b45b7982f9a829037b5f20256d4c1d33",
+    "ae415a0883b73732f30d7dbb991e72ef1834deeb96e13bb6321e5efeb41402f8"
   ],
   "title_hashes": [
-    "c45af3d3be9e836340d42072cb756b6bbc8a1768b23e677296368aed600b94a8",
-    "84003aabc5a422c6c5da3c00650aa7bc69eabaeba1e876fe76100f6b1cd035ba",
-    "b295264a4946bac152ffc53b042fa74d1c246f61bc4eb69d79d05e4dc3dae7bb",
     "ea152771ff258dde5a4edf8bdb70218819905784e3ede29875e09c02109b5ffb",
     "c967812e9432de05a8f07f0a6f905b7421bcfa3bfe5024fd1df37a2e53b97d6e",
     "64c08543af27edad6ad77273537e17bae2292f0fa1630e95ffd365436c4c367c",
@@ -8002,16 +7999,12 @@
     "9bf1140c6a4d4afccb878cfa97fd6c45d6c77f7ef67b90127b657b0bcfb17314",
     "354df255f7d3cf3a22e905c59f2736f199f85ed2fbe8e356c719a609eed3c045",
     "c0c49d7ea35c682acae1da329ebf3c8de662bfb89e795abe09aaf0e23b89eca3",
-    "d0ea5c297c0801e9c40744c0c1567732e2c77f327a392d9e076db921e96e69a1"
+    "d0ea5c297c0801e9c40744c0c1567732e2c77f327a392d9e076db921e96e69a1",
+    "5ec0a28e32bf1296942348e8e7c72919521639d730edd288d87abba423cb6479",
+    "f457001fcf4f6639c6f05a7b6b30b69de944580e992c87d4ec73c5f115e45335",
+    "8e5c3c0f23b6ff3f511ed297b0dbbf93179b66efcdb7dfbabf243868b4ab2460"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Tariffs Eroding US Standing in Global South, Survey Shows",
-      "title_ko": "트럼프 관세 정책, 글로벌 사우스 내 미국 입지 약화시켜 - 설문조사",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-tariffs-eroding-us-standing-in-global-south-survey-shows",
-      "ts": 1796976114
-    },
     {
       "source": "MarketFeed",
       "title_en": "INDONESIA NAMES AGRICULTURE MINISTER AMRAN AS ITS NEW VICE PRESIDENT",
@@ -15004,6 +14997,13 @@
       "title_ko": "독일 사민당, 마누엘라 슈베지히 주총리 공동대표로 지명",
       "url": "https://t.me/marketfeed/1095553",
       "ts": 1797075494
+    },
+    {
+      "source": "뉴스탭",
+      "title_en": "한화시스템, 기업지배구조 핵심지표 준수율 86.7%… 공시우수법인 선정",
+      "title_ko": "한화시스템, 기업지배구조 핵심지표 준수율 86.7%… 공시우수법인 선정",
+      "url": "https://www.newstap.co.kr/news/articleView.html?idxno=339839",
+      "ts": 1797075652
     }
   ]
 }
