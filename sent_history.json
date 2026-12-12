@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797040527,
+  "updated_at": 1797040675,
   "id_hashes": [
-    "576af0f0d2444a6e7c81e0b63bd31c4f20e747b7c79c5c44c460393f50c05f59",
-    "14afcbc6350463850c0aef6a5c04ac765175c451eca87089fbf352642a56990f",
-    "c09c57020f061af7d85ea8fe3da604dcbb52564c6cc17c97898296c33ea23060",
-    "f99c07da08f37c1f164c62a0227053eb954d18efc9d07d2c768a4465afbe1da9",
     "c0b36097acf884e626d45410c69ad941fbd4dd62562e5dee9e97145f8715eb2b",
     "d98a2e677ba76eb04d543c62ea905de387a314004ce91b51f5bf43157a21d507",
     "0af2f3e6d6f061cde2e9b839208c33b8f830d862fa772232c2d920555dec00bb",
@@ -4000,12 +3996,13 @@
     "a85ec610a7f119c00546456c4ddd0dd441e7f7b02fe4d84b8f638ccc3de6770f",
     "3334c70a562d0aa21af772945d168a1f6c23934525d02d20ab47e22500dc2f4a",
     "283dd6ec7fbd5b0d95d86879d3c6bf8e54faed001ed3adb46ca9f41daa771e8c",
-    "e0e0dab0cdae45cc12149f311622a4ec1ee76755ebe752c0377a7509d878c201"
+    "e0e0dab0cdae45cc12149f311622a4ec1ee76755ebe752c0377a7509d878c201",
+    "7017e51cf1d10b7724c314628f607e732abb608bed6f69526c5027f9f751a6dc",
+    "c24726d66e09e89caa5fb8c942717394798736607af436af6b2cbf4be08a57f9",
+    "23c038b0e2f7bb5d98898e450901ad41d6d091b0bc951a3819618f77089c166b",
+    "890de1840b0147263de9c540e1b305146d6e1aec35c90928989ecdb9a250f1f9"
   ],
   "title_hashes": [
-    "1becd14341ac4c8fd04ad66d7e1a9caf3734b214fa9ce3ad0d8dc4693c01f376",
-    "3d8ea25da056b747ba7f47c4e6faf11359704a6fd3c056011b20cfd4929bff5a",
-    "117c3990883aaa0854f8918423f04ad1d2177703cf8a38e15931f9ceed3d3aeb",
     "0277c74e855f774ce5492c363b174566904ddac2bc343a786cc89c0c37690b73",
     "74b6716fa60e6143fc79d75d8de5e48c839d0ecefb084759e5f575fb90667568",
     "8b6c0776ba74d18500c18ead09dcfb04f221f34fb097618d6899dc50fd1fc8a9",
@@ -8002,16 +7999,12 @@
     "33a3771acfe347b49e061a296540e88b71c95bdea291128a7e76301149a465bb",
     "b68fc52364f2bf213cd503568f1a9664c0e3fc6579dfbfba6f2df69abeb58619",
     "0ffeed8f697e823673560efc166f3de0832a07cde10452610a8ce230d564bce5",
-    "db14213c199bf78e9d46491b9ae6cae58efe33d682a125fb5a07cb82f04adede"
+    "db14213c199bf78e9d46491b9ae6cae58efe33d682a125fb5a07cb82f04adede",
+    "7767f97a53f034b3561738fe906c1b4af83f446e16738acb4d3b363ae3504e36",
+    "241d66f0f70b633b735b363d4f2a72cd06e1e7d87f18c50917de09f0196854a5",
+    "4e7a38814fb4d0aba7825a52c02541cc33e6f7776007a7a4e2d3a62f9842481c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BOK CHIEF SIGNALS CONFIDENCE IN SOUTH KOREA'S ECONOMIC OUTLOOK, EXPECTS STRONG GROWTH NEXT YEAR",
-      "title_ko": "한국은행 총재, 한국 경제 전망에 대한 신뢰를 표명하며 내년에 강한 성장을 기대",
-      "url": "https://t.me/marketfeed/1094906",
-      "ts": 1796970998
-    },
     {
       "source": "조선비즈",
       "title_en": "[속보] 원·달러 환율, 6.5원 오른 1327.7원",
@@ -15004,6 +14997,13 @@
       "title_ko": "토요일 정부 폐쇄를 피하기 위한 미국 법안은 상원 통과를 위한 충분한 표를 확보했습니다. 투표는 계속된다",
       "url": "https://www.financialjuice.com/News/9891260/US-legislation-to-avoid-government-shutdown-Saturday-secures-enough-Senate-votes-for-passage-voting-continues.aspx?xy=rss",
       "ts": 1797040231
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law",
+      "title_ko": "미국 상원, 폐쇄를 피하기 위해 3월 19일까지 정부 자금 조달 법안을 승인하고 트럼프에게 법 서명을 요청",
+      "url": "https://www.financialjuice.com/News/9891261/US-Senate-approves-bill-to-finance-government-through-March-19-avoiding-shutdown-sends-to-Trump-to-sign-into-law.aspx?xy=rss",
+      "ts": 1797040614
     }
   ]
 }
