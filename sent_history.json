@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797116071,
+  "updated_at": 1797116222,
   "id_hashes": [
-    "0643b342b830afbec63ca66f1a36dd861e7929cd0c17f9e5d7d752f2ecb07b6b",
-    "0915f739df263af3d19dafa6186e8ecf1b331a27a90e9b3f559a7633f5874e2b",
-    "c5a52eed972f8ab7a3f755e317bce885435a0aabf9eed9870fd9c23d1624a6be",
     "d644b18d3821661eb81b67162509544dd19b1187c3da8fb35042a1096bb0e7d5",
     "c85afd4197f763a29af58d7e08b6d3bda264341bf8a26b34e39d9d0307317051",
     "d2a548eed205da8743363aba5b9c79ffd439d9ccd8c3a1d4cef752d23c679850",
@@ -4000,11 +3997,12 @@
     "de486eab471a3bd3cd660492bc83474c2b4c6d7ad9c49d9d371db80e5f24d5b0",
     "bedc71c38e07a1b8f401bfea3a843f0b73b4677910ebe6824a25b078b3ac4809",
     "b8ce7ef4830eacde5be4abe8b981169aa5db26ddb24ad535c375b3008df380a2",
-    "7a0602306a8816bd09181c0f14c32ba989ef9886fb0e2b883e576096157ecfab"
+    "7a0602306a8816bd09181c0f14c32ba989ef9886fb0e2b883e576096157ecfab",
+    "55bceadd0372e7d2a8a432dbff55dc4d47da0045bbad3a07a000439087cb8ff9",
+    "da88901592724c2b91bc20d0d272e3f9f9db9067d2c53d5969efe35027a22a19",
+    "f541feeb934fef2072febf25d7643af5e2633215cc799b7c61eda2df464c1f45"
   ],
   "title_hashes": [
-    "380bd56d9a7630c693197985b871bde3617eee5664cd0d56023cc5a52cec7e9b",
-    "d88a09040a2c0ac1a5a91e95ae0bb82f8be995ed291546cc92ccc3c1ed9a406b",
     "5a9c2dd8ad0605187d69a7e05602c27b308da5b76cac65be2f966cc9531f546a",
     "6424bd8e68d09127cfe21df270c145afee54b74a1747cdfd78078530b7a1aac2",
     "4790346f2e330a31e584034bb26d805aad25cfc6d78ade21cca91fbcd60a64d3",
@@ -8002,16 +8000,11 @@
     "d446aa29c7c91439deb9f23f9bfd53a3128564c8a5cfcd7669e2cff1d71645c3",
     "08c7b4d879696a9af4a43f9d86de117e43c8f35e4dea6ef04b8ff762f33a88d0",
     "d8fe81c3a3f2d5f32b2097d7e1befb01fba60f96e820f8d67128614e88dde0be",
-    "4001579b4e6d366783630f3c288b803d3e3ab7783f72d866f657422cc5edb0f6"
+    "4001579b4e6d366783630f3c288b803d3e3ab7783f72d866f657422cc5edb0f6",
+    "6c46a3806d3a092c1c7c0c2b7f02e1e32626fc4ebc28f6bc42b7de2441bfbc17",
+    "646fd67b700e96cc266160aa7b602f3d6a43eae945fa62793825ec50cd584382"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump's Doral G20 Summit Has Mayor Preparing for Turnpike Shutdown, Traffic",
-      "title_ko": "트럼프의 Doral G20 정상 회담에서 시장이 유료 도로 폐쇄, 교통을 준비하고 있어",
-      "url": "https://www.bloomberg.com/news/features/2026-12-11/trump-s-doral-g20-summit-has-mayor-preparing-for-turnpike-shutdown-traffic",
-      "ts": 1796986896
-    },
     {
       "source": "StreetInsider",
       "title_en": "Nvidia shares test post-Huang departure lows as AI fears mount",
@@ -15004,6 +14997,13 @@
       "title_ko": "항공우주 산업현장이 대학 강의실로…한남대·KAI 교육과정 공동개발",
       "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456221",
       "ts": 1797116070
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Neocloud Stocks Face a Double Threat From Nvidia's New Model and a Texas Report on Key Risks",
+      "title_ko": "네오클라우드 주가, 엔비디아 신규 모델 및 텍사스주 핵심 리스크 보고서에 이중고 직면",
+      "url": "https://www.benzinga.com/news/26/12/64104203/neocloud-stocks-face-a-double-threat-from-nvidias-new-model-and-a-texas-report-on-key-risks",
+      "ts": 1797116221
     }
   ]
 }
