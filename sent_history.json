@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797115922,
+  "updated_at": 1797116071,
   "id_hashes": [
-    "e5a07f3362efeba7a5affa5920a56ce182444c9c1a580c2bd4ef6f158dfd9621",
-    "b96872d48d1ebdf78ce58d8d085724f0d417de861d6ae063c6a74760ffe8c859",
-    "3dcfc30b47c4cbff1f8612579d4404710fb5193c28bf3ac08ee2ec18c162b184",
     "0643b342b830afbec63ca66f1a36dd861e7929cd0c17f9e5d7d752f2ecb07b6b",
     "0915f739df263af3d19dafa6186e8ecf1b331a27a90e9b3f559a7633f5874e2b",
     "c5a52eed972f8ab7a3f755e317bce885435a0aabf9eed9870fd9c23d1624a6be",
@@ -4000,11 +3997,12 @@
     "0d9c22b305f8728d210507d38f56107c40492c58af5267bcde328db662ce6290",
     "33462cb4c68165c02460daca69927581a84394a97fd0f5983622c2ffe2a49500",
     "b7091dad52fb60a08d6b439d6e9021a1d6f48f2404c77881f7b29c0aa0a16fdc",
-    "de486eab471a3bd3cd660492bc83474c2b4c6d7ad9c49d9d371db80e5f24d5b0"
+    "de486eab471a3bd3cd660492bc83474c2b4c6d7ad9c49d9d371db80e5f24d5b0",
+    "bedc71c38e07a1b8f401bfea3a843f0b73b4677910ebe6824a25b078b3ac4809",
+    "b8ce7ef4830eacde5be4abe8b981169aa5db26ddb24ad535c375b3008df380a2",
+    "7a0602306a8816bd09181c0f14c32ba989ef9886fb0e2b883e576096157ecfab"
   ],
   "title_hashes": [
-    "bc98e57af9c566ec5680672427298f7879fc1c74e5a35ff6cb38ad7aa465b221",
-    "e0b734b672e496ee1c68e8221a69ed9cb48d7ac39faee6dd3fb02e20a19da075",
     "380bd56d9a7630c693197985b871bde3617eee5664cd0d56023cc5a52cec7e9b",
     "d88a09040a2c0ac1a5a91e95ae0bb82f8be995ed291546cc92ccc3c1ed9a406b",
     "5a9c2dd8ad0605187d69a7e05602c27b308da5b76cac65be2f966cc9531f546a",
@@ -8002,16 +8000,11 @@
     "9d5b2c94a082757a4f23714a2974a89e47a666985244ea7ffcb19c015806d97f",
     "ce62eeb7bec302e49b761561296764199d13453547fdefb9499f9c98084ac282",
     "d446aa29c7c91439deb9f23f9bfd53a3128564c8a5cfcd7669e2cff1d71645c3",
-    "08c7b4d879696a9af4a43f9d86de117e43c8f35e4dea6ef04b8ff762f33a88d0"
+    "08c7b4d879696a9af4a43f9d86de117e43c8f35e4dea6ef04b8ff762f33a88d0",
+    "d8fe81c3a3f2d5f32b2097d7e1befb01fba60f96e820f8d67128614e88dde0be",
+    "4001579b4e6d366783630f3c288b803d3e3ab7783f72d866f657422cc5edb0f6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "The UN May Be Defanged by Trump and Putin",
-      "title_ko": "유엔은 트럼프와 푸틴에 의해 훼손될 수 있다",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/the-un-may-be-defanged-by-trump-and-putin",
-      "ts": 1796986893
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump's Doral G20 Summit Has Mayor Preparing for Turnpike Shutdown, Traffic",
@@ -15004,6 +14997,13 @@
       "title_ko": "전쟁과 제재에 얼어붙은 이란, 에너지 20% 아끼려 학교·관공서 문 닫았다",
       "url": "https://www.g-enews.com/article/World/2026/12/202612130720591880fda4f5ab74_1",
       "ts": 1797115502
+    },
+    {
+      "source": "충청일보",
+      "title_en": "항공우주 산업현장이 대학 강의실로…한남대·KAI 교육과정 공동개발",
+      "title_ko": "항공우주 산업현장이 대학 강의실로…한남대·KAI 교육과정 공동개발",
+      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456221",
+      "ts": 1797116070
     }
   ]
 }
