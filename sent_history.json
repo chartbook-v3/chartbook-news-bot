@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797165438,
+  "updated_at": 1797165592,
   "id_hashes": [
-    "d0d2e62fe195f64f12d1f05f56e70ee8f00c31c5a5532df72c06c89099bbd16a",
-    "a39a04c79af152174791f7d31fd2871d9ae1dc0784730d0bde19a7ac47797d45",
     "2a9b4b0de915776a538c22674ba56017bd00b9fe4665f48253b6f9797aeb2be9",
     "a9bac8e2c0e97f6879f9cfcc54527a1c2955ed31cb8b47a46bda9131bc0feef0",
     "19e5e30f91efe15baaf8efe005a4fad5f882abe62803266e040d8bf7025408e6",
@@ -4000,12 +3998,11 @@
     "c073e95a2e32c01a4e6b5a86081a23fc4523061561b210f09629bb755e93e61f",
     "e66e6aced81a8cb8367397f06239d662ad59b0c0fcd52bd889bf95ecee7dfa09",
     "08d1b08df78ff5ad25f299cf9c812d82cd71bc745727d0e491ca250db06fd857",
-    "4f8a04f1382157f90db00197e90b1026bc3f5fea696e74ea5e2d330e5e03cec4"
+    "4f8a04f1382157f90db00197e90b1026bc3f5fea696e74ea5e2d330e5e03cec4",
+    "de26d2cc2264948d25bb301340a3482d5d297fd3a2762e7f846ff204202f9aa6",
+    "8516719336d102425b8ac734528e7ae74e65b333293747130a4108459df03418"
   ],
   "title_hashes": [
-    "2a3f392773f8a7fca826a9fc3a7ecae80bbad36bbb5d2582eec11bdde101ad1f",
-    "146c72799618758fddb86d4b13451439ca8c8aa41e028f343f811ef765e96768",
-    "0f2577787222ce787e43ca97d056ec53c86038eb40d98289eae0f096177af78d",
     "a1ddb529ddf0f76ee70ae32afce29427352572171944c7da68b32398dc2baf73",
     "ef13d89fa428baff75c17966737fb158c9013f7efd9b550fae8840224ed02d38",
     "28523e22572075b8ed69e99ff452bd39bb139e336b4565d2226480d5c1857791",
@@ -8002,16 +7999,12 @@
     "0fd8615ff3884d3a7d6dc47825291a3de09405ecf4b9f1a5b982a340907befa4",
     "0776a64c53027836953173d447ec116a0a05245fc1099fb896942222bd453917",
     "3904896643b5554e290db2873bd05e82e6f3817ba7ca2a36d7d7a054ae5208e7",
-    "3ba6e1f383de32294f85b4bb42feaa9edf59339ee5b19a52f34a8ed9bf2aa097"
+    "3ba6e1f383de32294f85b4bb42feaa9edf59339ee5b19a52f34a8ed9bf2aa097",
+    "887e5a788163b7cf56b2afd8b2fb562de8e1e048abf5fa0879cbf4d536c6472e",
+    "ee7e1488fc1683150e0fce2762ce1cf74bc863d40320d4d22229d5e858ccfae7",
+    "b89e56e7256410fbd74c4308bb838dc8255c0cc73fd2d90833a63b219e2fabfc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US HOUSE HAS ENOUGH VOTES TO PASS FIVE-YEAR FARM BILL AS VOTING CONTINUES",
-      "title_ko": "미 하원, 5년 농업법안 통과 위한 충분한 찬성표 확보…투표 진행 중",
-      "url": "https://t.me/marketfeed/1095232",
-      "ts": 1797003667
-    },
     {
       "source": "Bloomberg",
       "title_en": "Italy’s Anti-Meloni Alliance Risks Fracturing Over Ukraine Split",
@@ -15004,6 +14997,13 @@
       "title_ko": "이스라엘 신임 재무장관 \"오늘부로 경제적 고립 탈피\"",
       "url": "https://t.me/marketfeed/1095813",
       "ts": 1797165140
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "TSMC's employee-only shop lists five chip fab and HQ Lego sets until Christmas Eve — resellers already ask a steep premium despite no-profiteering warnings, desirable brick building kits join recent additions like rice cookers, sneakers, handbags and more",
+      "title_ko": "TSMC, 직원 전용 레고 5종 출시…리셀가 급등 조짐에 재판매 주의보",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
+      "ts": 1797165591
     }
   ]
 }
