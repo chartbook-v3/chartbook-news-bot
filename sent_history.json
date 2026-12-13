@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797193515,
+  "updated_at": 1797193667,
   "id_hashes": [
-    "906277144e40b53bc8ecae348d9531402c84e4c9a3e9ee68916791c5119d37c2",
-    "87128f3aafa23ea3902ea756eb4d902ea80c5a1254b57aecb59670476aa57b80",
-    "a47eb54f0e8de904fc374b4c4bfdf60e114f7073325f765de587773c6c06c8d5",
     "e6653cabab854aa6f9f89da5c56fa700e934e739ee20266b27d7387c9aa41abb",
     "dab668c4fb7c71eecf3f25392c414e9b073663b00d244b94ebab4c6bf83f5af5",
     "07b217c122091879232e420ae5e1ec2ba306f76c0a900597e9accc538890b108",
@@ -4000,12 +3997,12 @@
     "1d4fabfac2c24b2bc0c79e19bb3ced3bb2992070f4ad787f8f8858364cf3669e",
     "26e943c3bbd510a9fe183819aa7e82cf4604f74ffc0cdde7d4ebb326f1be7d21",
     "a3d37b205572631047e4c2a6921aea049d92c80a173631f866abbd7431be00a9",
-    "7f710b292e6059feac79f8a6b1cec20a748580c98ca245d6adb2ec5a1749f0d6"
+    "7f710b292e6059feac79f8a6b1cec20a748580c98ca245d6adb2ec5a1749f0d6",
+    "c85887d8fb8b61553cedf7a0fc1d5125d8bf8cb15ca4d159465a5f068944fc7f",
+    "7fdd25bb76e4e19c07b3ac0de2f3c1a09aece47c7b42ccd01d3125e2e9bb3ea5",
+    "dc700348ddaf61623d3d67b2b2dc48b573e37b66febf462b63aa3bcfd35c97b3"
   ],
   "title_hashes": [
-    "5b50e46c48626617bee7db56958aa0c43a90ffe863e024c31cfe5f2b9fcdde90",
-    "875106b363ffe2be3294d49d787114b6d12cf41e32a9740d4722e13b042a0a96",
-    "a8706d50d779e008af05d2f6dd5896876253fdcc04811782c254d50f25620dbb",
     "7445356d6c1d23e49c27143fd9a730d1b62a851226c4dee6a0b39934628585f5",
     "303172da8f1d3380e055018bfab3b6e8a6898cf16aa79ab9df890fe2c97cc584",
     "6850a21dc5d2d27a81c20dc394bea8489eb89be6a82fdbdac233ff2ca70eaefe",
@@ -8002,23 +7999,12 @@
     "3a4a335fbd87bc50185f88ea89999aaeaf0ecdabadaa4838eeefb08865faf354",
     "f1d0428d4c30454712221934f34803bafcf67b53c7043bc00810e680102ea10a",
     "45af314a73a6abf848a433ff8996710377ed8255838cbab3880098ef52e4a255",
-    "dd679f5618d8e4b47252774dad61c4e9f376678c08ca9a520804d134c21ca85f"
+    "dd679f5618d8e4b47252774dad61c4e9f376678c08ca9a520804d134c21ca85f",
+    "07c91d65b15018ebe65118c9cabb83e52755cbcef43ced65d7968bd2804d9346",
+    "0ad1246dbfa44eeeeff3c93f32f7dec5dda01407ba2f4d8e97c14130927ab17e",
+    "4643e1b7c2815b872f9e1151e40af3e1a071c074ecf24673413fdd8a00248667"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What's Going On?",
-      "title_ko": "AI 붐으로 인해 구매자가 계속 찾아오면서 Broadcom 주가는 11월 이후 최고 수준을 기록했습니다. 무슨 일이 일어나고 있나요?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64087721/broadcom-stock-hits-highest-level-since-november-as-ai-boom-keeps-buyers-coming-whats-going-on",
-      "ts": 1797012674
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "10年期德债收益率本周累跌超10个基点",
-      "title_ko": "10년 만기 독일 국채 수익률은 이번 주 10bp 이상 하락",
-      "url": "https://wallstreetcn.com/livenews/3214265",
-      "ts": 1797012677
-    },
     {
       "source": "MarketWatch",
       "title_en": "Why the Fed changed its tune on inflation and started talking tough on rates",
@@ -15004,6 +14990,20 @@
       "title_ko": "미 국채 시장과 주식 시장 상관관계 부활, AI 섹터 주목도 급증",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
       "ts": 1797193218
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Congress advances AI chip-tracking legislation to combat smuggling into China",
+      "title_ko": "미 의회, 대중국 밀수 방지 위한 AI 칩 추적 법안 추진",
+      "url": "https://seekingalpha.com/news/4681945-congress-advances-ai-chip-tracking-legislation-to-combat-smuggling-into-china?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797193537
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "[단독]'8.32% 최대주주' 우리금융 우리사주조합, 독립이사 추천권 요구",
+      "title_ko": "[단독]'8.32% 최대주주' 우리금융 우리사주조합, 독립이사 추천권 요구",
+      "url": "https://www.news1.kr/finance/general-finance/6384083",
+      "ts": 1797193666
     }
   ]
 }
