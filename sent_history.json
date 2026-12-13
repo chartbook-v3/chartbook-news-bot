@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797174670,
+  "updated_at": 1797174820,
   "id_hashes": [
-    "e0e0dab0cdae45cc12149f311622a4ec1ee76755ebe752c0377a7509d878c201",
-    "7017e51cf1d10b7724c314628f607e732abb608bed6f69526c5027f9f751a6dc",
-    "c24726d66e09e89caa5fb8c942717394798736607af436af6b2cbf4be08a57f9",
-    "23c038b0e2f7bb5d98898e450901ad41d6d091b0bc951a3819618f77089c166b",
     "890de1840b0147263de9c540e1b305146d6e1aec35c90928989ecdb9a250f1f9",
     "26e2500ebbc2a2a9ca83a7d862570812516302d594f4e4ac40dc5a41ff9912d4",
     "27212509bf6ecb855985e8d2a9153fb44bef66692c257acc4cf30df2fa279570",
@@ -4000,13 +3996,13 @@
     "268fe9b7a8e42456760084b107169d123cc4880491c8523e53b5693416b24e85",
     "232076107333ccdcc775ac3e6c5dd478882d35d6b0868821b901e05ff5b92097",
     "cf75d12dc15f90d99740e12a3f7ca1bc2aaee1291382e9eb0682bcf404b9c630",
-    "0224ee11921fe4d823e585bd364acdb3879caf3cd7eb8f2bd41bad831b378e3c"
+    "0224ee11921fe4d823e585bd364acdb3879caf3cd7eb8f2bd41bad831b378e3c",
+    "575fe24dad932c40b44488313d3edd3d4eef66103e12013a51a0aaab950994e0",
+    "600cd004206328f6dc01e07941113b9dac9b6e1cb11f623757681223881f0c6f",
+    "3e6b68caf46272973982a99f00b50f46e1a488785349b2727bab3c44de6085bb",
+    "1dcdd8f329d69873d11028272e488da704d2c6b5bf336c4e309730aebdd16356"
   ],
   "title_hashes": [
-    "0712e7304d0bb87128156f5b1dd68545fe4ab0811c6113fc9bb61e20a5247de2",
-    "c0e0e00b90180450bde3a51102b792621c6be17c8c08c667238b63f0340d0e73",
-    "389be9a7168b2ab6024c913667e6e02d7c7864f3795beba73bed20b5ae093fb5",
-    "49638fada3f341e08acd4b9ce920ca118b268e992130fa83130e90899e2054fa",
     "c69df4080fb450c996ff514ef59b1be0a7e16e9803bdfb68e149b86ffa113526",
     "07562b3553009e43d306815e415dafb6c70a3cbdbb651d3644b7a2368dedf562",
     "c673b577235e3126d1dca96c80316a7796c022e7f95272570afef437e2e7d000",
@@ -8002,23 +7998,13 @@
     "3cdb926bc1ab906b973d39969f56d6a05fbc600543e54af9adf17cf49fd226f9",
     "0e846f6859b7fe81fd3ec2ec09554a61d08f512134570b444a4595f6347cf944",
     "93a847915d72b6bcd5155f98fe0623d5c177f3d3df5a421bb63e5ff6ee127a42",
-    "d065f41fa9b3fc18fed0674fcf55b546fdcfd53e0dea68b34b540d03c7504c63"
+    "d065f41fa9b3fc18fed0674fcf55b546fdcfd53e0dea68b34b540d03c7504c63",
+    "160f5cacff288b455858057a697b126d4a8d771121967ab4d854b171476ad75e",
+    "4856e2d4c67548753768e581622936d46493a45f806c7bf519144edb1f43e727",
+    "201b165301c046b28a9b24131f2db051e551530203ecd662da40c2e59feea79d",
+    "5af80766124c0d3496346b5624769654fad3c56ab996d7019f8fef2edadf7aaf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美联储理事库克的代理律师针对美国白宫听证会提出诸多新的担忧。",
-      "title_ko": "쿡 연방준비은행 총재의 변호사는 백악관 청문회에 대해 많은 새로운 우려를 제기",
-      "url": "https://wallstreetcn.com/livenews/3214225",
-      "ts": 1797005602
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "富国银行首次覆盖特斯拉：人形机器人增长潜力已较充分反映在股价中",
-      "title_ko": "Wells Fargo가 Tesla를 처음으로 다루었습니다. 휴머노이드 로봇의 성장 잠재력이 주가에 완전히 반영되었습니다",
-      "url": "https://wallstreetcn.com/livenews/3214226",
-      "ts": 1797005609
-    },
     {
       "source": "NYT",
       "title_en": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
@@ -15004,6 +14990,20 @@
       "title_ko": "애플 2027년 제품 로드맵 공개: 아이폰 20·스마트 글래스·로봇·M7 칩 및 iOS 28 멀티태스킹 도입",
       "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
       "ts": 1797174160
+    },
+    {
+      "source": "CNBC",
+      "title_en": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "title_ko": "'뉴럴리즈(Neuralese)'란 무엇인가… 마이크로소프트, AI 에이전트 간 통신 방식에 우려 표명",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "ts": 1797174753
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Micron may be set to supplant Nvidia as top profit grower among S&P 500",
+      "title_ko": "마이크론, S&P 500 내 이익 성장률 1위로 엔비디아 추월 전망",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=c3ea929b-429b-4cd1-9034-83a4dd176ac4&mod=mw_rss_bulletins",
+      "ts": 1797174819
     }
   ]
 }
