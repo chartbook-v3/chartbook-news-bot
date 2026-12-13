@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797124810,
+  "updated_at": 1797124958,
   "id_hashes": [
-    "266a1270ef6453b04969dbb8483a0d1202f8d65993f699505b53f6f34fa6c62e",
-    "a90edcb00e84398025631c5ac7107b90000a3d35b00e39ccec22f84a6ac63081",
-    "739f70f479d3c6c9b889d7a7dd5bddc32dcbb1dc38c00c9186a94ee822d906c1",
-    "beb9b2e6aa129f28f038a0197cea05cd8eb2fa3dc697f89eefbe818b830a7708",
     "2e6215c98eb7e9e99aa424b01b64693ede95173b0a1b477b0a677e4b8455156c",
     "645c33be92ade5dc92c46c13c4f60195b8058114fc2f1a5569108938342af885",
     "caa87fc3a9c2ed3e2810c71ee1b8a57565d4c0f03769652774e74b8ba91925ab",
@@ -4000,13 +3996,13 @@
     "8c62318109c2ad5797037f31f968644cb84c1a33e7faf4854243ac4f208e76f1",
     "a6961d50e3aa35a11806255c85850d378bbfa22ceea1ecac6b12480d1a4bbb05",
     "6d7d72a805b4930d8129b642357580a610075f8cabdc135298b4e1de12544fb1",
-    "00cc206719c0882266f1bce9a4fbd619a8bf2edaa3394655c17a9ab9915edd3f"
+    "00cc206719c0882266f1bce9a4fbd619a8bf2edaa3394655c17a9ab9915edd3f",
+    "0ed6b2941811559205b6a50a9cee4720913a33447f8c495792eaaed1898ffc63",
+    "08ccee358e28a639035fe3bcbc72fbd79f1a27880c952773cf6ec1462aad4e44",
+    "946e3f90966d34580055d1333997154c46a9ba17f1db6590d9638deba3be43d6",
+    "add551112b7344d991eee40330b9da8cd3a890a0406c1cafcac95324d905b105"
   ],
   "title_hashes": [
-    "89853075551319890a38e9e90254fafef0175fb86bf523cb9c63e31e47274712",
-    "a5fbfe9eeabde1ce23c7b1e5cb8aae4d5de49b49f866c1b815cd54fdc9991405",
-    "1c7d6dccf69d4525ae3a70f86e2fb65391ff732668239612da88425db13c2432",
-    "3299af7ebb5112392512dc26edf8b7749a13c76c88723a4c12d635b2ee855105",
     "1a80196c241f6bce8b2179ffaf89f1e3dad9d9a173239ba22100f689e1c7172a",
     "0446f497cdd871d2a572eb815307b7daab50f2f52a16ea33cc2f06ca7c88ed71",
     "26e70864f360b1637440537a613d24c9e523667dbb1cd0ddcf85e0356f2959b8",
@@ -8002,16 +7998,13 @@
     "aad2b5c4cfcb6a1e2ef74a2c2df2407b976446ac2190650c968ecd7d656ce03e",
     "0b74da18976177a5c8a22b649067c783c961c8106a09144bb9f43581bed27ba2",
     "fba9126c6982d9673f42342d6bf3846a39825acd18a2b2598d72dc83f64cc394",
-    "30e334a0467010b3e36e15a29b95c933500ef3e06c8bdbf1e32ef7c688b32bd7"
+    "30e334a0467010b3e36e15a29b95c933500ef3e06c8bdbf1e32ef7c688b32bd7",
+    "930663e489afcdec83d969143e017c3502ef800f3fa4fed9fdb87f5d5fb39e5d",
+    "7d2f86844d7dfc68a7586177faa9fdab71a815f9da48b685d22fdd78e49cdc47",
+    "950e72e18361e313e5fad137c3b162e1d3bac51b5e7fdcaec42342a5966e51dc",
+    "a4c864abd599065b7fd2a4670acd5bcce32d3617f6f1b2ddd661089251db8309"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "DXL board urges stockholders to reject FullBeauty merger terms",
-      "title_ko": "DXL 이사회는 주주들에게 FullBeauty 합병 조건을 거부할 것을 촉구합니다",
-      "url": "https://www.streetinsider.com/Corporate+News/DXL+board+urges+stockholders+to+reject+FullBeauty+merger+terms/27464869.html",
-      "ts": 1796990703
-    },
     {
       "source": "Bloomberg",
       "title_en": "Jensen Huang Apology Faces Bipartisan Backlash From Lawmakers",
@@ -15004,6 +14997,13 @@
       "title_ko": "농산물값 5개월째 하락…소비자물가 상승률 석 달 연속 둔화",
       "url": "https://www.news1.kr/economy/trend/6384940",
       "ts": 1797124657
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "BOJ and Japan banks race to catch up on tokenized deposits",
+      "title_ko": "일본은행 및 시중은행, 토큰화 예금 도입 경쟁 가속화",
+      "url": "https://asia.nikkei.com/business/finance/boj-and-japan-banks-race-to-catch-up-on-tokenized-deposits",
+      "ts": 1797124836
     }
   ]
 }
