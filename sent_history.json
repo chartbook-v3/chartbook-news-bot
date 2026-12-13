@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797147675,
+  "updated_at": 1797147823,
   "id_hashes": [
-    "8a5ae5332936522537eeb2b83793dd76102175d46a2477b530034d2e22891900",
-    "3499170186c0f9aac87a332ebc9bd6138602b2d34baad530fb79c98895e1ca5a",
-    "f47b895c940e618bf1e1c7c3b577c53400e30088798c95746ba430d8647c00e5",
-    "4dd0413daf20fa205c8cc28ea8767e7bc7a88c0e77a22df62f59b7a422c2728e",
-    "0056aee2abd7e72e2b54ccec70dc96877e652833018ecfba1cd5f00b3ec7a370",
-    "b71ab55142574b2f71b5c9777a3670a60b06cb103a4c2c12fba94f991b987318",
     "e4e7165bd68bc318c4d7818cc030f1c6fe2e2211b87827c3038db774c0ea7f3b",
     "832b61004a4b6d525bc8c3ac2a43dc4c602368de87c922a33ab023d008ada372",
     "2128c1489a71bce61500961fdb6a9a7f00ece39990b8d9dd19e9c3fe19efe63c",
@@ -4000,14 +3994,15 @@
     "23a092525db00aee21c409556ad8a5dc79e0fb2b99ee4073d5bac717bf7cc0fe",
     "a389b614c54104ef82c137743f8c43e962c272d2ae63c5a84c2321264c10a9c0",
     "058ae5aab408f77d78ca6f90b0ea8a694b43421989aa4aed56dd2c3defdc17cc",
-    "ce9fb8d6e4f5d6d358f99b34b18b4045e0eec7dcc9bcc47ef4e191c17f8bcd78"
+    "ce9fb8d6e4f5d6d358f99b34b18b4045e0eec7dcc9bcc47ef4e191c17f8bcd78",
+    "19f7e84ec7bacff8d34f81c1a24d7ce000c1e1c4497384190f5e6d0060d46b33",
+    "036ca6ef5d74f3bd133100c44732b707d4a18433dd9273038acebaa97e0ea121",
+    "e6bcb12f027c4259ba4679f1255fc5af9a6a1a2d2d9f6b2a81877a5b76cfe333",
+    "03fe9817a5e753d2d06f8fe597bff127fbee8d64a84b4611afe20508240f9b35",
+    "31e9d2010b767eb29b86b7eb56df13b55c2299ec9869456382a6798e0135c608",
+    "a6800b5f67b34c6bedf4037c1cdb538e4b1fd445bb425bbd2b05e3cfdf235042"
   ],
   "title_hashes": [
-    "da573d40ce5255b5838b523deb685331c27d616912a15610b72061a9f8851119",
-    "3b33091eeafafb2ee16145094105ab2ef458092571f4eceb6e5b481f3a019e9b",
-    "a24bf9fdebaca814d62f15e5586c6b88cbe69c05feddd887712773440fae70ed",
-    "a7d261b1010eeec45fb503b6c542142460f6c3801e03fea68bcf3cdd42b43c03",
-    "ecf2d1ccc60cd011ec3cdac2db39a56ae85684753ddbffb2bf2f5cb083771f51",
     "9bfe1792cf1cafe9a456172caea3cff4a85a28effce32d86738ae19aa40b3c93",
     "49bfeb7472b560e5a8fde2b0ffc95f7636ff9c2b9cf7ef24ff4134b5581301e9",
     "1c7c7b5328cb620a437cd90e443298f052e928e12dad2e963f7084ce1d33b128",
@@ -8002,16 +7997,14 @@
     "3de833fef1f0429fd6c9afeac5555e1387874501a2a885392f416d6861301c8d",
     "46abc5c130face6768a0a6261a72380191c381bd60772732e223c78f348c9602",
     "2be1059ae8b1f4aaf85ca34c3ce48bb905840d43130e5fed57298a0ecc095785",
-    "d95cdc512f352def8058961ac3efac40646e107d16dd5c80028771eaed68e5b5"
+    "d95cdc512f352def8058961ac3efac40646e107d16dd5c80028771eaed68e5b5",
+    "5c8d1924891815408cdd1f2dd79408aba167ff508094d3ac17917a586885866b",
+    "bcd472d6c22b442ae4497150e5293f1f90abbaff2bf138c56e932cb3b02c265c",
+    "8fed816e2435bb7119644f441296b994ac6e957684028c62765e25da76d471aa",
+    "d2eebe4286fa62fb1b17c1bd7eecf2dc3ea646df8b75ee0dd52c9f11370bc8de",
+    "97a7456c8d55ea929d24587e792a9333d1d7005d310e7e3e710cdbd1dc9d4822"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "First Trust Dow Jones International Internet ETF declares $0.0562 dividend",
-      "title_ko": "First Trust Dow Jones International Internet ETF, 주당 0.0562달러 배당 결정",
-      "url": "https://seekingalpha.com/news/4681654-first-trust-dow-jones-international-internet-etf-declares-0_0562-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796999229
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Vanguard sees room for fewer 2027 rate hikes than the Fed projects",
@@ -15004,6 +14997,13 @@
       "title_ko": "전기로 움직이는 미래 전장…KERI, K-방산 전기화 기술 협력 확대",
       "url": "https://www.electimes.com/news/articleView.html?idxno=375999",
       "ts": 1797147550
+    },
+    {
+      "source": "서울경제",
+      "title_en": "삼성전자, HBM 점유율 35%로 ‘껑충’…2등과 격차 9%P",
+      "title_ko": "삼성전자, HBM 점유율 35%로 ‘껑충’…2등과 격차 9%P",
+      "url": "https://www.sedaily.com/article/20126027",
+      "ts": 1797147697
     }
   ]
 }
