@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797158513,
+  "updated_at": 1797158668,
   "id_hashes": [
-    "c92b7c0e6146f4a021f46afa3e6d27354a8ae7f47b3033600ec2fd0291b17561",
     "b9086384e4f789ce21222da04abff63a70844fbc772e07cdc7d60cc99a0ff07c",
     "fef4f5f57e63efc2b584dd73e42acd4975a6b0b4fea83dcf37be04b05922e17c",
     "cf3fd8c9a305495c500574d5c71a41c9ba11a6019e8edfc9cf3d546fbd17fda4",
@@ -4000,10 +3999,10 @@
     "eeacc5aa6c57dc4faf6ac8e601cd1f29aeb9721abb6f2d24ec5b9f94b0ebe593",
     "70f4bd301d6f4ae4978b367d71fd467b08fd6cb1d7a1bc6bf38d874921056a79",
     "29776b7f0a84fb7080a2fd7bf771e8a7a76a8e4853bb675c92c8a86de7bb9633",
-    "1cb849fbad32997a8b18f8599e0a83d9de2e36819296c99c7c07d13a23ada10d"
+    "1cb849fbad32997a8b18f8599e0a83d9de2e36819296c99c7c07d13a23ada10d",
+    "eba1f8ae97e9016821c0c4d0487d4055cf210b387a719b718ad7818be690475b"
   ],
   "title_hashes": [
-    "ce0d89bebdaefa81c64a34360677c2ea371b27cf3b21f61ff059e6adbb8f8a7e",
     "69273245391591e52e21e832d41e7e732360f5c9eee1ed87024e98b1f816884f",
     "97c992c9ad42a944b45d0a996c99d16aa35cc93916ac48f8c4e72ef7fd282e7d",
     "f9fe9656432af5dc4f72ce729cf1614dbfccf3455dc08b74dde93e574de2c4f6",
@@ -8002,16 +8001,10 @@
     "cc76053795c09d32b2bdbcc5ede154601616882e87ef4662ca255f7419efabe0",
     "899d393cb7903fa476af43f0ef63d8cccda184a11f6eb9cc451b3d969bdeeed0",
     "85b3b15c4f94dd6da2ec6e0d00c3556be21736cb7816101c54e20bb78056ec36",
-    "13c8d9a2ff1ebaef5dcd5ee5091695ed9500352a30a16bab889a49dedc1fd1d4"
+    "13c8d9a2ff1ebaef5dcd5ee5091695ed9500352a30a16bab889a49dedc1fd1d4",
+    "27c6e1e0ac41ffac813ade17713f5ed323d9b7ead52466e76f152c1a48025bb8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "瑞士内政部长Elisabeth Baume-Schneider在新闻发布会上表示：我们希望做好准备，以防美国对瑞士药品价格施压，从而影响新药的获取。",
-      "title_ko": "스위스 내무부 장관 Elisabeth Baume-Schneider는 기자 회견에서 다음과 같이 말했습니다. 우리는 미국이 스위스 의약품 가격에 압력을 가하고 신약 접근에 영향을 미칠 경우에 대비하고 싶습니다",
-      "url": "https://wallstreetcn.com/livenews/3214199",
-      "ts": 1797001705
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "瑞士经济部长Guy Parmelin表示，美国反复无常的关税威胁以及总统特朗普的“最惠国待遇”（MFN）政策正在造成最大的不确定性。",
@@ -15004,6 +14997,13 @@
       "title_ko": "앤스로픽 CEO 다리오 아모데이, CBS '60분'서 엔비디아 젠슨 황·메타 저커버그 겨냥 발언",
       "url": "https://www.barrons.com/articles/anthropic-ceo-amodei-60-minutes-5325e29a",
       "ts": 1797157024
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "An Amazon Pricing Glitch Drops ASUS’ RTX 5070-Powered ROG NUC Mini PCs With 32GB RAM To Just $155 From $2,000+; Buyer Grabs Three Units Totaling $470 Only",
+      "title_ko": "아마존 가격 오류로 ASUS ROG NUC 미니 PC(RTX 5070·32GB RAM) 2,000달러대에서 155달러로 급락, 구매자 3대 총 470달러에 확보",
+      "url": "https://wccftech.com/amazon-ships-three-asus-rog-nuc-2025-rtx-5070-gaming-mini-pcs-155-dollars/",
+      "ts": 1797158667
     }
   ]
 }
