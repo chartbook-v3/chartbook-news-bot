@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797143113,
+  "updated_at": 1797143258,
   "id_hashes": [
-    "6aa219da2bc4261f4390870e92c955a84a94e8e7159fd45fecbc9e5e5fbbfaec",
-    "3cb1645d437349d534d88e1f547fee6ee4507b22e07821f78652691f3464de7f",
-    "a4cfda896cdd22da215801689bf9d479e1b7fca4ea50274314342edb8a3429fe",
     "afbd80c29d7aa73f1cf79b0b3e1507955cf73496b8fd1a86b9b8acc9a3df536f",
     "bf7e126d4c61879d6492b7922f02cba991cd61b4458137d2d002471b2c94e540",
     "1dd0071bbe4c13ad619b9a538af97c44676d4c2c7a273b8fd7c1a0f2833ccc9d",
@@ -4000,12 +3997,12 @@
     "006d622201a3ea14b18da72e956392b8d0d2b3786c777ef14a43aebb653cd716",
     "3cdf183cc1feaa61ec023a00dd2779ea3d9806236104fe27ce84880d5089c6a7",
     "ad61b50e880a669c71a0de5e2ed274bb3ef926c46260bfe3c7fab2d73515f59a",
-    "2c5f790f95730158132cc5a9d18acc08789d8f5719579ce8b83f3a2bd9c220d0"
+    "2c5f790f95730158132cc5a9d18acc08789d8f5719579ce8b83f3a2bd9c220d0",
+    "874c6d29dcf3d0da5b2b6b3ccc95ce9cf3366a57dd62729565a390a904ab104e",
+    "1bd551dc9a4338904d3dc9ce9f3263d00d20a57cabd72f78694b6a789faf1e1f",
+    "a790599f227df31f52f1701f7c3676736d16f1d09f9dba740cde4e728d8c092c"
   ],
   "title_hashes": [
-    "8163351fde3d170477b6660c484458ec37b7ea7d9a958feffd1f2d5c88f0f1b4",
-    "e3f287e9aea807979a0b7cb22c23e2fcdbfee3eb4016db485ad26ee21b1c80cb",
-    "b04efef4930a2ccfe7b7bcf258af21a447d5fe2aa09dfa9de03441b36ce45272",
     "f60a838ca405d4ee845d2fa29942e5e7692bf04a3ef4bec2da6d3cb2527cacb0",
     "e35fb840fada578fd1ad3c3340fc205e7f1a18f2fa4c8d6d315bab87d303ca99",
     "cd63665f47a83378fc9317e2710fd5c351fd94f48bd6f9460ff8c4260e33437d",
@@ -8002,16 +7999,12 @@
     "717dc5322564c4c1f95cc4a45d53a2fe54a54968e7b3a2ca591fce2aaac5f39f",
     "25310612c6d05e89ba4cefeb94809067d68a68bdee601b5c45308dd168d79fc1",
     "e72750f1118a6529569a1c38e0ec84ec12826d5e1be67015e4319ca1289d8726",
-    "50c41baba14efc1c85df1f7b2bef98e4cf74a2adb7423f294893ce4901429aff"
+    "50c41baba14efc1c85df1f7b2bef98e4cf74a2adb7423f294893ce4901429aff",
+    "55bf391498885a1dbf3dc449aef236886163903a44ebd4474d3b5334db2c9e69",
+    "034287b6650611ce7becb35a6308edde04a58b86059426fd1c083dd225ac3724",
+    "eb2cfcd7a982edddfc71358867b30e569c90895e50ff617581bf47b9f1c69eeb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "US Sentiment: More Hawkish Fed, Inline CPI Gives Rise to 'Risk Off' - Sentiment",
-      "title_ko": "미국 투자심리: 연준 매파적 기조 강화 및 CPI 예상치 부합에 '리스크 오프' 확산",
-      "url": "https://www.financialjuice.com/News/9890424/US-Sentiment-More-Hawkish-Fed-Inline-CPI-Gives-Rise-to-Risk-Off---Sentiment.aspx?xy=rss",
-      "ts": 1796997743
-    },
     {
       "source": "MarketFeed",
       "title_en": "AMERICAN EXPRESS® LAUNCHES AMEX OFFERS® PLUGIN IN CHATGPT",
@@ -15004,6 +14997,13 @@
       "title_ko": "신용점수 100점에 금리 2%…대출 상환율은 95%",
       "url": "https://www.sedaily.com/article/20126016",
       "ts": 1797142820
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "‘We Should All Be Worried:’ Over 200 Experts Slam Anthropic, OpenAI Over Cryptography Restrictions",
+      "title_ko": "전문가 200여 명, 암호화 기술 제한 관련 앤스로픽·OpenAI 강력 비판",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64104423/we-should-all-be-worried-over-200-experts-slam-anthropic-openai-over-cryptography-restrictions",
+      "ts": 1797143198
     }
   ]
 }
