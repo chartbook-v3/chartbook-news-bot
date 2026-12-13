@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797201941,
+  "updated_at": 1797202095,
   "id_hashes": [
-    "651b9c15f245b9853f4b017796caa4dabf17ef905971d6574b830a0bfb5469c4",
-    "339fd8c65ad43ab9aafddd067ad5a84dbb660dcf8102692fb7336ca8c955aeff",
-    "aab4c67d216e88b2cd4367cc9cb4e35c2a0543b7925f3247caacc25be01723ce",
-    "b997f353d1150dd68de464cbf93554a772dfa73797772a757f61630763412553",
     "d74ca00f401e45e1a3cf3e5e925b651d190c4a09a45f18e28c19a1eabe42845e",
     "96e0486847d135ac719fb656fd2ee9a118c2c5daf04da5dfe498c39339ac10ee",
     "be28c82d54aa305ba4aebcc063bf46f4e242d33bb8c5f0c2802893e1af929dd6",
@@ -4000,13 +3996,13 @@
     "438e567eff12e986800391faec16a18b156fdbcf134437ecf70e1a223a0b4e8c",
     "77ea6f75cd98933a3c18cf717a2836c7ea31ec1c5466bcaa7fa9fa584e2ac3c9",
     "02a06ec79b813d87d92255f35d66910d119f4a5fb322242f439eab0a3f4d96ea",
-    "0b2e6ae5bf033dfadbbb389d914b87057766ee7905a49045ae65a5fd4a971e91"
+    "0b2e6ae5bf033dfadbbb389d914b87057766ee7905a49045ae65a5fd4a971e91",
+    "b7404ee37fe3fd23ad0d6dc9335a2ffb65c946c3c3fadb7c032fd6a73948d3b5",
+    "a62a548312be8ac00469c647b1d07f704bf614f2118728e7c1bd6dd38adb0543",
+    "aa714302f397eac7a4c3487bcac9b4f1ad1655c412f0564dad0f577a5abd6bc2",
+    "4e7cfcfd154505e7509e793af406f79ace05ac1fa1355b196d796b653398f387"
   ],
   "title_hashes": [
-    "442fdae507533e8e454d51825838d502ed24f4fa83fcce054e9356334bcafea7",
-    "a5c67bf6a41c3c52dab8bd2f2e4f31f01f711b18cb714ba42cfd6a402825d458",
-    "b2f487d2df07d495d2ba2c1b98c6237bd03c9b01c156e077bd0d07ac31f7e904",
-    "14a95c9c33f37387a3cb2603f5e2b925158241377e9017744530d6f84767e0a6",
     "b9baac7d404fd52e5adffc32b288ea5679934cc32cf9ac45b28b0cd589a4ab82",
     "84ab9c8032246d035c02bc2daa6460ead179bc2e61b3ec50703109b050ec45b4",
     "007cacfebd3cd1c12183fc36d256fd6d49e6adae3b1697683fe8e2860ad4ed13",
@@ -8002,23 +7998,13 @@
     "d4af8dcacfe6c9396aa54e4bca3a410d4d71d5ffaf7a7d62951f7397d6c5e498",
     "616d49475e0670780a6d2fbc38bf92d86bc471ff2757e8fd4ea8cec5e9fa0a73",
     "54a50683eed28ea64e7bb9e976d6e22adb760c3d9ddbd680c97fe0c99303af8d",
-    "e21af7f13c767cea15784bb3e617708ec67c3d0393f50de8ad7d1c4d8a12d3cb"
+    "e21af7f13c767cea15784bb3e617708ec67c3d0393f50de8ad7d1c4d8a12d3cb",
+    "1a56e76d236d8d51af7245f263f8e2628e64920bf57c40777166e53b1f1f3d76",
+    "150d029c329d60ccea3a4c5985bebe7fda5ac038d2396ae89488e0a1b24d2170",
+    "0162ca5d0c34dbe19bad40c799d7d0a7459c68874428247168ef1a47ed2e88e5",
+    "b25012e011033068914270d4d5bfc165480fc1edb7edc5ca5e115ba793590cc8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美联储理事沃勒：已经阅读、并删除了总统特朗普发送给美联储理事会的邮件。",
-      "title_ko": "월러 연준 총재: 그는 트럼프 대통령이 연준 이사회에 보낸 이메일을 읽고 삭제",
-      "url": "https://wallstreetcn.com/livenews/3214287",
-      "ts": 1797016722
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
-      "title_ko": "HomeKit Weekly: SwitchBot Hub 4는 Apple Home에 손잡이, 버튼 및 화면을 제공합니다",
-      "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/?extended-comments=1",
-      "ts": 1797016745
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Fed's Waller: Core inflation has not changed much and is still not getting where the Fed needs it to be.",
@@ -15004,6 +14990,20 @@
       "title_ko": "'K-AI 칩' 날개 달아준 삼성전자…설계·생산·메모리 '삼각동맹' 뜬다",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449354",
       "ts": 1797201940
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Australia Mulls Tighter Regulations for Private Credit Funds",
+      "title_ko": "호주 당국, 사모 신용펀드 규제 강화 검토",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
+      "ts": 1797202090
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "BMW, 6세대 원통형 배터리 공개… ‘765Wh/L 초고에너지 밀도’ 구현",
+      "title_ko": "BMW, 6세대 원통형 배터리 공개… ‘765Wh/L 초고에너지 밀도’ 구현",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121407425748810c8c1c064d_1",
+      "ts": 1797202094
     }
   ]
 }
