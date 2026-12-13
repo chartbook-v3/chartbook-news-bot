@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797173023,
+  "updated_at": 1797173174,
   "id_hashes": [
-    "f11ae2d768ac69c36b66b6b8b26043f0c741ab70dade635b80812ef9df19d0dd",
-    "06265335491853597e06961c6d8c80b9ee678b9e81487996ea09cf91b29ce0ef",
-    "9b60710fe17c8025be07000229fd9a8e601662aac0da781141af2907314d611b",
     "f00ea3fe9866609f0fb54a3d07d30b3bdf3469fa102516dd0085e6821f792b77",
     "add8944990d39f533bf50ac2d2ea2685ccbb39fff80099aaa7b780eb0d8ed279",
     "327ca947384ea9d3752cd1a26efd9b18b0bf77c95a6f54d5b8209f01eecb56c7",
@@ -4000,12 +3997,12 @@
     "fd151990303f96de8c93a5c791a4510181f1736f5f15f55c752f2ecfcb62dc3d",
     "57ecf67196c0716e9d6e23b2143f5f05f7c305aef00a668f6295a0aa386fc536",
     "abe55efae9ad5c2fcadd2f46b6a4da5526243e0ad2f9efc09e7a044787d8b04e",
-    "94beff094f98d776e828bb843c50e729b1f20826537653c0a497ab13dcde1f58"
+    "94beff094f98d776e828bb843c50e729b1f20826537653c0a497ab13dcde1f58",
+    "67aae1bc480e64801d3f75de435e4399055bb4b3c8949b502a3d6c98fe497b57",
+    "11d0b133fa2f54604f95d78dff5bafb197ae27a81a858596ef0309807536f3e1",
+    "92e94c4993ae0db89a26ca66d70096c59d4eb4afe090b51bdb8625741603e444"
   ],
   "title_hashes": [
-    "f23e963006f5a9137446a680c507d6e2590f0488e28e14bf491a35b91acd4ab9",
-    "bf92a4823b62e61917f70ef1fc65640fadf63898f2a28d3c752098ddeab0d05f",
-    "4281e24fca578ceccfa67c4fdd7eaf24d9f8ddc5adadb91fc10191a7b69ffc54",
     "07fb3cffb0e3a581ffae0f0517266839366420bd4767d3fec78e7b534f2e0e6a",
     "5f1040b6d6445a6e3193f08078725358f3303ea34e440d9544e7feac97cdca41",
     "9c180745724c1d06652f7576a5c28c6c7062c77ccbe988e8f83cc5e395c8bfc9",
@@ -8002,16 +7999,12 @@
     "01acf8af192ba93bf1f9a36627fa6dd7d37945c433f85dff35dd2757a85ef8c2",
     "5a35ae3b70e06a5c9e0832cb52c62682b90b720ec4d806cc75f79c1d376d4f00",
     "977a7a23447455749e40f50f40e3664a9c3da7537930bbff5d62e9256ee91cd4",
-    "cae9c6d51281d95bedd1d5922e056ee45289f423a1af56ca4aec76a74b90618b"
+    "cae9c6d51281d95bedd1d5922e056ee45289f423a1af56ca4aec76a74b90618b",
+    "c7dd5e3ac6284521c0c85e23051cc80b0db17a18f2c12f3144a5596abe7cc581",
+    "7150737dfc7cd8da547debfb3c52fbdd4372965c4627cf5eb3401f1b78dce42e",
+    "815271456afca090e99fc5680c50a9f15215535da14329bfaf62812e76925a88"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Duolingo Stock Has Its Wall Street Doubters. J.P. Morgan Isn’t One of Them.",
-      "title_ko": "듀오링고 주식에는 월스트리트 의심자가 있습니다. J.P. Morgan은 그들 중 하나가 아닙니다",
-      "url": "https://www.barrons.com/articles/duolingo-stock-has-its-wall-street-doubters-j-p-morgan-isnt-one-of-them-60ebea37",
-      "ts": 1797005431
-    },
     {
       "source": "Benzinga",
       "title_en": "Nvidia Can’t Carry Wall Street Forever: What ETF Flows Reveal About 2027 - Invesco S&P 500 Equal Weight E",
@@ -15004,6 +14997,13 @@
       "title_ko": "아일랜드 외무장관, 이스라엘의 스페인·아일랜드 외교관 복귀 의사 환영",
       "url": "https://t.me/marketfeed/1095826",
       "ts": 1797172972
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 리플렉션 로보틱스, 정밀 제조용 로봇 파운데이션 모델 ‘RM-1’ 공개",
+      "title_ko": "美 리플렉션 로보틱스, 정밀 제조용 로봇 파운데이션 모델 ‘RM-1’ 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50081",
+      "ts": 1797173173
     }
   ]
 }
