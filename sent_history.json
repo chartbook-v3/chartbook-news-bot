@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797156723,
+  "updated_at": 1797156875,
   "id_hashes": [
-    "6e8ea67b4f1d3a56650fa9b3511606c21e2c3d06cc91c3a984562803075d9dfa",
-    "8f1b263aaea1ade1ad9d0bcbfac7cb739c882a03a1c741ba47c0dbe0ee1cfcac",
-    "060603c9c8e642a2ba086dbd97a6a68e5b06d1b9d540d949b15b8b8f2262166c",
-    "ef584e73ff46d664ce8e09883ae3872e34719b90a4ac185d009f0d537be5fd02",
     "7353986b29d3e27566319a61d866c4aec16ffcd92794741ed56914878e83f1c9",
     "d8e5734e9896257dbfca83bced0437df0c41227c884dd3dd5ebde91cd9714afb",
     "ef5f331cc51f2444a4a7040bbef7b68496f0919ed419529c8d083089ee07cd92",
@@ -4000,13 +3996,13 @@
     "a31be828c5a4cec2774cb4837b8468ad236a64bdd44fa17a84b855ce4210de9c",
     "76f71946bdbeca4e0668682c9c32cee44a17c23ee354253542313f9bfc0f960c",
     "ec51031bec2d1492a00a25a6dde671470bbac14571909077d76bf64bd541d3a4",
-    "9749d971defe2e088ddb0cabaf6ff97e768322c711cb26b90280b3f5b8a0e0eb"
+    "9749d971defe2e088ddb0cabaf6ff97e768322c711cb26b90280b3f5b8a0e0eb",
+    "5ae7b2ff517056eba757fce1e31d7d800614665027afbda7cd717688faa50def",
+    "9d60d3eb3a399be87bc96a9a08e8ef92b781bdeff782df0e36a8ff10f2a75c05",
+    "7934c1b21ade69a36f36bf0949c31d87462ca5375c1d1b2bc29df24147fa820b",
+    "5e2581c2bc14458f2e56cdfa7d8cabfb9f58a2921e01096094b2cafc561fa36a"
   ],
   "title_hashes": [
-    "85b3b15c4f94dd6da2ec6e0d00c3556be21736cb7816101c54e20bb78056ec36",
-    "f5777956a83749d6810d03e8f234b9115385170030f178dde4d2b6c9cd5093e7",
-    "69cee97a57e3d21007af2e5778ee7686c945180ef6181579634c6dd95728e040",
-    "3645236c89bef4c3f2423ebdf201edf1a62363d442ffaa969e938229e7100636",
     "872429bd74b7f8c6d0b0f90ebee19c322ee6cf64901bcd38f499a992727d1b2f",
     "5e0dd0580250623e2b0bab6349946a6a4bf018d009d8f7c7b4ed82a587bc9812",
     "cfe8d952311c7e972d627bada35f3c972501b376a01950de6b658fac281abe47",
@@ -8002,23 +7998,13 @@
     "e8ce216d0657a330c365d7c1273b96e4afa6ecc19dc20d27863fcea809060c3f",
     "9180f02a4a1f186435c18eb3ee6087ce580d5338b79b0397240f6c37c15908f7",
     "ad3b74828a2f6453396852e6d6b1425389798da373d679c776b8d8e0ab1dd8e7",
-    "4bcfa35c69a051f53f967188e5e26f7129d21f9d4f5ccfc9dee8197d6d3025c5"
+    "4bcfa35c69a051f53f967188e5e26f7129d21f9d4f5ccfc9dee8197d6d3025c5",
+    "10750aa47948d96018f926d132241c8a925fb625554c3a6659c2794246d31fb3",
+    "11f9048d5b042d6a90a873c4459bb0b8a3a5f7f570423a9a2be5329f4fe7da1e",
+    "9b629910587da5348c5d2438d78375b1ca5a88940eafb8e851a9b400dddfd6fb",
+    "d0087a967bfe36cd9b99b35060782d577744f28c0ef5f49c08a2ec1b203a936a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Netflix Stock Falls After Downgrade Ahead of Tyson Fury vs. Anthony Joshua Fight",
-      "title_ko": "넷플릭스, 타이슨 퓨리 vs 앤서니 조슈아 경기 앞두고 투자의견 하향에 주가 하락",
-      "url": "https://www.barrons.com/articles/netflix-stock-downgrade-tyson-fury-anthony-joshua-fight-319ed53e?mod=barronsgooglenews",
-      "ts": 1797001558
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "SpaceX's New Competition: a Company Backed by Ex-Google CEO Schmidt - SpaceX (NASDAQ:SPCX)",
-      "title_ko": "스페이스X의 새로운 경쟁자 등장, 에릭 슈미트 전 구글 CEO가 투자한 기업 주목",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal",
-      "ts": 1797001692
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国芝加哥联储主席Goolsbee：存在美联储政策行动落后于形势（曲线）的危险。",
@@ -15004,6 +14990,20 @@
       "title_ko": "금리·엔저 악재에도… 日 증권가 \"내년 닛케이 반등\" 베팅",
       "url": "https://www.fnnews.com/news/202612131907111087",
       "ts": 1797156567
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "中의 오만에… 韓·佛로 수주 급물살",
+      "title_ko": "中의 오만에… 韓·佛로 수주 급물살",
+      "url": "https://www.fnnews.com/news/202612131911198910",
+      "ts": 1797156872
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "100조 베트남 고속철 설계 따낸 韓… 알짜사업 수주 이어질까[김관웅의 픽(pick)]",
+      "title_ko": "100조 베트남 고속철 설계 따낸 韓… 알짜사업 수주 이어질까[김관웅의 픽(pick)]",
+      "url": "https://www.fnnews.com/news/202612131911245366",
+      "ts": 1797156874
     }
   ]
 }
