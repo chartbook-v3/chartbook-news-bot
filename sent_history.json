@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797123237,
+  "updated_at": 1797123383,
   "id_hashes": [
-    "e53438d493bd09b01ecf001d2b41f4639e793ac555a4f33eef30ce5d61963b92",
-    "25b6c8b1f73c5e6d45ca7241a7ac18f19c2057ba7c0030ae7839a209d6ce6a57",
-    "2ea397360bc282a381d9b859db1a19e5f6244fd51ca3762b4880e141d1bc9cbc",
-    "c78e42f788b9a88ba675530ec938ea5b2cc34ed94a3091e3e3873b339289c28d",
-    "8d0ff6f72afe3709a75a00745a7844e227bd9a241b35b8797d23a6b11f366752",
     "4a755dd413be247722b029d34b4d2471422b8327ca02dda652508ee2431da421",
     "dd8d658b86675d0de82baba1ae41ccff8e7f959f7ff831bb9ba1e77f424438f0",
     "8d09dadc9a3f297d638bc87844cc5e8f72ba737aefc58651535486238d1b5e8a",
@@ -4000,14 +3995,14 @@
     "a8ef850fe58ba720f8ddd46a93b4c42948d29dcb72435e971b367143ea164aa8",
     "9a10c945d7908d96b1492beec3f2079d3135e5f40cbe8b26752aab39a31d60a0",
     "2a9ab2c41e9373837e0c50b753e443a83ad3d724f03143d668ca2593082464c8",
-    "90d27d2be2e9d43f47ac139ffdd103a34006e624a525583aca316d6bf0dc9066"
+    "90d27d2be2e9d43f47ac139ffdd103a34006e624a525583aca316d6bf0dc9066",
+    "aa7d5c337e978850ae82a91eb23e9343a104d14f4482d8ddf7bef948ced9fe9f",
+    "a5fda451189d3ce91ef33eb729a1a666cd3a04e44a865ee3951d1c31023cf182",
+    "385f3d6ec1fc5d4dc969348477f2b550182b73fa44f6080e97b490d55d90b854",
+    "dfe89b6353b901fa6f1ce65499a42f49a8f2acf225858698f8c9ff825ed83f9c",
+    "f5d6aa277066c7bea6d30a5ad34ee2d6f88273b4442bb11ef5bb8b056193c7a7"
   ],
   "title_hashes": [
-    "1c14191482e10ed805bd9d039a6dfc72f938853d2f39b81495ce0531c6405a7c",
-    "ec79f707c60f36829f87ddc4393a8cfc26ab79c9cc168c3df0c43c0422faa6cd",
-    "0b86e9d7a2bccf615b106520ab4d383e920e5a2b05d67588055e8e9cecddb85e",
-    "035652432c207579160b3ad7d655c8d7a3001d30bfbce81a911b834e16f183f8",
-    "a943f3f995cf79b9fbe3e713653fba22043a7bd01400694c5f78df412fa3afe2",
     "584c7bc734de38a0c796774a3fabf0dfc09021a90894a61cd84a55b91d939ee1",
     "b2db69db150cd416121e4043a481964c8a1af1b81077cd18226264fe20790594",
     "4589c888b76c68163751d46aa513c14001f0254c40cd311e28df4099d9611abc",
@@ -8002,16 +7997,14 @@
     "d2f996137a94a8a12388ed6cc3dd0d6481a786380ebdf619ee539dea6d213a0d",
     "97f4167e40e999557d011cb7bf9b0d636ca95dedf6f04fd5c94bda4f3d5d5314",
     "42605c84eb98c54b30521d630629afa98e8593a6afaf5d40a4ffe60d148732ad",
-    "3014a2faba521d2e19187aaed6445a07b80ab3eb0b07cb289d5d33553bc4689e"
+    "3014a2faba521d2e19187aaed6445a07b80ab3eb0b07cb289d5d33553bc4689e",
+    "563093646a1fd26acec68c320bba8dcfe7f9394d15e8b7bfe29a1e5b0e50983a",
+    "674ad205575c746f555c58e1a9510767b4013a3d700ff48d3076b777ef7ee481",
+    "bc7bcbe9d065a4322b05830344b159ae2ba04f0ba8fc7465799203b417f686c1",
+    "6df1671b2ec423998bb4b85c9c0ae3aab17352edcd773ae3ab263ae6db8ab834",
+    "d5bdba5c698ee6314840150765694081a0be8cb1d9fb72f1208894311318ebb9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NASDAQ 100 FUTURES EXTEND GAINS, HITTING A SESSION HIGH OF 0.5%",
-      "title_ko": "나스닥 100 선물은 상승세를 이어가며 세션 최고치인 0.5%를 기록",
-      "url": "https://t.me/marketfeed/1095056",
-      "ts": 1796989672
-    },
     {
       "source": "MarketFeed",
       "title_en": "SPOT SILVER RISES NEARLY 3% TO $44.37 AN OUNCE",
@@ -15004,6 +14997,13 @@
       "title_ko": "북한 \"일본 내 미사일 기지, 전략무기 타격 대상 될 것\"",
       "url": "https://t.me/marketfeed/1095702",
       "ts": 1797123236
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MULTIPLE EXPLOSIONS REPORTED IN THREE AREAS OF HODEIDAH PROVINCE, COINCIDING WITH DRONE FLIGHTS, ACCORDING TO LOCAL SOURCES - AL ARABIYA",
+      "title_ko": "예멘 호데이다주 3곳서 연쇄 폭발 발생, 드론 비행 포착 (알 아라비야)",
+      "url": "https://t.me/marketfeed/1095703",
+      "ts": 1797123258
     }
   ]
 }
