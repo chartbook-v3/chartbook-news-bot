@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797141415,
+  "updated_at": 1797141575,
   "id_hashes": [
-    "d1a5b4b293006effde059b3e971259f6fda385a43092a327246ca11273d661d2",
-    "e5e3ae93085849d3e19a4f5db609ee290e47324b2a34d50bc7c27c31acd5a149",
-    "53e85cae90d17eac4090ffb4d2ed78da23beb952da91f8ac930a064591404cab",
     "b8157407e06b488d5924bd0b045d8910b5089aa3071a4bece83abf83b009a40d",
     "27ac91ae16cf5fe84f8f525d2362c1d4c83a5dae49bcf7fd8225a7fdcdcf6937",
     "b3e6223fcc07403a228f4851f3448b4f359499a0013236e6a2691520f9d38ae7",
@@ -4000,12 +3997,12 @@
     "7721f2b87af6b7e1a9928b1943273ba72293b5b8c21d17b8f6f3b249f4a59ed8",
     "77302ce5a48f805047668aa70cb1195ddac3b1dfd6b7c3bd61dcbc734dde5631",
     "1aecc3569569788c79654ede1ed127a3ff2d5f998d7d715d98530ff4d49947e2",
-    "9e30c1b7c72e0f94209f90274f925acf4c85af9cf50154f7e922631b287bf1e4"
+    "9e30c1b7c72e0f94209f90274f925acf4c85af9cf50154f7e922631b287bf1e4",
+    "1265b1a879a0bcf9b2efb36278ec094d5d2bfb2c760549016b24f5213cf5af6c",
+    "99740e5a12ffb36bafcc8d1bc3f611298d13cc6a18d36b6b2e387552045e43dc",
+    "e7ac67c8d5da99283e0ff8cc1dfedcded2362abb7252e9fdad7efd01b8a63bfe"
   ],
   "title_hashes": [
-    "cad9fb1870675d4b5b871d24841435e5cd11d86ebe4a0f2507eb2ddec6c1207b",
-    "ab02f78e72570b416732d16afd77b43364e9da569f5d1229f2b5d7cca89a0e0e",
-    "83acd59f05ba43d31a79015aa973a65a80e4518c7b30451448705523b87e6c1b",
     "12be58d1e16f803e37794c20af380f4b26e79a34caf219a1a4e74e568627fc7e",
     "99587c378a3446287dc557c9a6b3400514edb41cf4f9d26acdbb8697cf944ce1",
     "d212c90e61951ac55fa63bb2335d057806557075064dc48a594787469a2b91d5",
@@ -8002,16 +7999,12 @@
     "6ee7f6296598156b3a054acfacb1ba5c4a1d3714126a5b87305af267f6e7e943",
     "03b6707f5056dc290fa20a9c46150ae14140ef21894cdd76854e5a065a87143f",
     "627bc39fe30972f2d25ca5c540c0146fd088bae118f715dae913e16748b49a96",
-    "eb5c7cb7622c9c230271b43e1040054fcdd39e3b11e87314a934337dc12849f6"
+    "eb5c7cb7622c9c230271b43e1040054fcdd39e3b11e87314a934337dc12849f6",
+    "986ea134523bbb88367d633c4c950be0ce10bdfeae53970f545a05771604946b",
+    "0fbca77580afe1088b77f9b2674775eecee189207b577a81cdd0632fd0be42c7",
+    "a44a4417e73bcf2702ae14fff77e7179145055de50c138ba5c830f2f22dde34d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "$NVDA - *NVIDIA PRICE TARGET CUT TO $200 FROM $270 AT STONEX; BUY RATING MAINTAINED",
-      "title_ko": "엔비디아, 스톤엑스 목표주가 270달러→200달러 하향…매수 의견 유지",
-      "url": "https://t.me/marketfeed/1095130",
-      "ts": 1796997328
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Dover, Illinois Tool Works downgraded by BofA; W.W. Grainger receives upgrade",
@@ -15004,6 +14997,13 @@
       "title_ko": "HD현대중, 국내 최초 방산 사이버보안 인증 'CMMC 레벨2' 획득",
       "url": "https://www.news1.kr/local/ulsan/6385084",
       "ts": 1797141287
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[단독] 피클, 자체 이메일 서비스 준비…AI 에이전트 사업 영역 확대",
+      "title_ko": "[단독] 피클, 자체 이메일 서비스 준비…AI 에이전트 사업 영역 확대",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01640006645678192&mediaCodeNo=257",
+      "ts": 1797141449
     }
   ]
 }
