@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797122907,
+  "updated_at": 1797123070,
   "id_hashes": [
-    "6a5d731e09c61767db3c286aba947636f3a1af6174d02e96fc3d5b0501597491",
-    "6531f3f55dcf9ca56f1d99782272a897b12e0d074ae44ad4efe18961ec248ac2",
-    "2600b5bd10f7c75c78354e69e093d81553421e4f9c53a97a2fdd6e1905308530",
-    "88aee16d2c138f15c073663960e69550fa1db5461c48c0849697b99ad48e75cf",
-    "48f1a6b2247ee853f6d08d2bb281f957fcfa4488a5ea7ae63a63fd169c95183b",
-    "a5aed2d7237ab8fb1826ae8d85d169decf7063319c38351986e89d2db05d75c3",
-    "0c0429c37fa8d59535c797a5b8aa1af2d39afeb10e13499400d36ba2a0c13c23",
-    "1ee66fa0bfade6cddb00f7001e7eaeeacae9d16f8ed4806d862d753743abefd3",
-    "117c056a2a868d50b9f43af36dbee6fc891bb64b1243548282411a833e6c7f3d",
-    "e2c9b209d2594f45586b24347b496e96bc4c36fb23f3f9b55704f26239fd068e",
-    "7afe6a2fac110c73bb5ae518996a6571ce9754c198cba51670b793de8c2f9da4",
-    "a57a2893df0049cc79e7c9f2b87fe65c23dfbaf723bd12fbfbee9f9f6a908c9b",
-    "48b549c8de0a26291b98aca1de366905beb329ebeb0f452db34dd6cff051d1fd",
     "f48f6406e3a6f083a2917ab88eb5395759169707878dc66f4a139854ea841437",
     "8b1a57430a38d8daac606e40100ec1415ff8c1ea07dacb52b75d2e3e2f5ca542",
     "760fb864d6c1ff65d02a95213b7be413954c55ae703494b698299c8cf522a0a5",
@@ -4000,21 +3987,22 @@
     "ea5daea183b6e37c6a326d354e044425c11332cfca130780973410b5744e0966",
     "b86091af79fc10fd4cc6a5cce57a41f6df85b75c8ae6c75b07cf8ec74c36908a",
     "aac162c72a9b11858a47d0c20cee033c5ec732ac65616467ea42846c622c4d17",
-    "0ff4f8a5fd2ab45a26ba1a28b81308d01df151c2d509fb13e4c047d9331e50a7"
+    "0ff4f8a5fd2ab45a26ba1a28b81308d01df151c2d509fb13e4c047d9331e50a7",
+    "d8f8529b9fc2f6c976c455966c1155fdd5b2f09d9b29d8f8201f99f0e71e45d3",
+    "936dc82a72f07fccbe3e87a4ee63833f62de8affec67c4ad4dc2701cc89e996b",
+    "afe3510e26daf2c58f8bdcfe21729d7c4e6f2667e53538ea7b3c1a27ca96479b",
+    "02bb1014a397cbc34c5160d66b6146539efa34fc87ccc78edfc1dd710495b994",
+    "468b2ee0fbec8d48932d2bbc23ada799b3c0d580ae73148cf8160144ce6c5f58",
+    "26c7020850c4f3d6c004220bcef820d71783ea5e160cafbc4d60e2415a765b0c",
+    "eefef9be55b6c6fbfc8cb4badf7bc1b0840aeaa9a56714af953b0f88bef7a67f",
+    "6d0c38753a9fe51e747839e87658e23f1c5b2395857766dbf137931d9a0a732c",
+    "702395508c52e5b1e9bbfed5702b85b68ebd46ff7d35c38dd1e770ccb67a8be1",
+    "0a450609eecad2a6b45d8f35785ec3235e2fd50b583293ec7b310b5456f3febc",
+    "d54741ef1b4929c3fcd553d44ea1222a0af3a13fe95996f17bdc3d99ea56d8ca",
+    "ff335694c545da44d1a3a82d72f5159286c18f6e4cd1aa153bc2a6c1cb153ac7",
+    "e231dfac3b20c2ceda090465fcd4b1fb865a2786b2fd415dce9fe5d20c8e8bb0"
   ],
   "title_hashes": [
-    "a00f0983a7c3833d2b464e56a01029f0e67f8509edf57787f45771aee5a380e0",
-    "60786aa3a725988a02e71a9e513bfc2830265e6aff08b84b47c5e026f5aad16c",
-    "3e93a187379319d9555b01ef78d94c55635a2537567ed2d80b2f79dfca1c77d9",
-    "c01a511392d12764295495b4a5e26ec9e06af116e88cdef98e557ab14a5efb04",
-    "c74be44aba8841a0861bd2add2051894da7484b796853207772319c40c15f8d4",
-    "b7e81a86597e17edd2dfaaecdb0f9279cf0c36d04df736fef34a176ea5c14eab",
-    "c59b7ea1ec6558ed5a6a8ec5198709231b6946a2535218b16f87a47c111fe3d3",
-    "ead018a6edeaa8134081d6a15f578ddd0e9cead91f42c6af6a266fbcaa07d515",
-    "4bf2cffd229d23327072f8ef9ab7e6c71707ac63ea63833b62ce8a6e166f3975",
-    "b320ad74bb1c8951a89cd38bda82f46fe10509669bba36bbbd040ef84dd8bc03",
-    "2cf954877a6d48396a8363ba37eaa186af9bbf11a6f1d6a964de8063bea8dc4d",
-    "764294f6b18283c8847791a170cc20ed82c2a9e197fcec8861020ac758631aaf",
     "d335137ca614c6066721cea93ebcaf4b742bb00ca6bceb8823b855f405e664dd",
     "a93c26773c2b9cd969eabd5476baefd46b943866e6b195a2f7fba022ed43f6af",
     "5909fb5f82f5a1d0d7f2af0706fac2983f019cfe1045cef8d0d9706c549a890d",
@@ -8002,23 +7990,21 @@
     "612102991d4f7dd7b41bb78d7d7a54a38c38bf79700632c3bea1842c5dae1ca7",
     "18b148caae7508366c65de28db41e7776828ca090471ece2dafadf2ee5b641be",
     "48ed03b792015d64b785e5407c883d7ff7beb4ebdaeb5b34bc21c94928817907",
-    "f48028e549066395aa852fc1cf12974b2aa7b49c14875410562e6254bbf463e8"
+    "f48028e549066395aa852fc1cf12974b2aa7b49c14875410562e6254bbf463e8",
+    "37871c0cd1996a8de55b6be1f817b664e5f91c9cdbaf283319dd06092a3bd8e9",
+    "03bb423548ea57d88e5ae6d39df4fb55cc778d34fb9bc0b585a94b65fb4557f1",
+    "bf6e01413011ed3a22412e933f49f32aef876916523637b5ac702398aab65bcb",
+    "9a0564706faf0ce2d33b5af83e700687035aaecf86c16dc85fb732aa190afd3d",
+    "270a32444a14bad39226f0694f665cb243ed7ead0d16cb4b199ef17039dfac59",
+    "026e04b288c854adc60209edd97c5c536c452cddaaa1d09b87826e80d7b72b2b",
+    "2fc8273f835eb079d164860825c29ea0e5fcb0e9495817acb072702360e6e738",
+    "fbd5b9c73afb6a7dc3ac21c0235a65ab897e64f6a41adcae56fe089d65d91ba2",
+    "15dd3d7e78cfd6396c0128e3437516296ddfb5281d30d0f100785ccd75471e2b",
+    "7b8b48946b645434bf5106e8c1009afc01c76dbcc511fc19b8a69e9ab5e9c990",
+    "3b3ceffab6136152121b0377ca63ed0d4682f1654d8e7a2f7bbdb5485f2c3a1f",
+    "8208e2264915b78a1820934899c8024a59e733137cf97dc0f01a3a5f29723f31"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "OPENAI AND ANTHROPIC HAVE SUBMITTED REPLIES TO THE EU AI OFFICE'S QUESTIONS, AN EU COMMISSION SPOKESPERSON SAYS",
-      "title_ko": "OPENAI와 ANHROPIC은 EU AI 사무국의 질문에 대한 답변을 제출했다고 EU 위원회 대변인이 밝혀",
-      "url": "https://t.me/marketfeed/1095054",
-      "ts": 1796989062
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "印度IPO募资额达1.97万亿卢比，超过2025年纪录。",
-      "title_ko": "인도 IPO 자금 조달액은 1조 9700억 루피에 달해 2025년 기록을 넘어섰습니다",
-      "url": "https://wallstreetcn.com/livenews/3214106",
-      "ts": 1796989120
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "国家统计局：强化对经济运行的监测分析，加强对扩大内需、就业、经济转型等方面的统计监测计局：",
@@ -15004,6 +14990,20 @@
       "title_ko": "오아시스 매니지먼트, 전 니덱 경영진 대상 27억 달러 규모 손해배상 소송 제기",
       "url": "https://t.me/marketfeed/1095697",
       "ts": 1797122906
+    },
+    {
+      "source": "WSJ",
+      "title_en": "OVERLOOKED MARKET PLAYERS ARE PROFITING AS ARTIFICIAL INTELLIGENCE STOCKS FACE HEAVY SELLING PRESSURE",
+      "title_ko": "AI 주식 매도세 심화 속 소외됐던 시장 참여자들 수익 확대",
+      "url": "https://t.me/marketfeed/1095698",
+      "ts": 1797122937
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MODI SAYS CLOSER COOPERATION BETWEEN INDIA AND CANADA CAN HELP BUILD A STRONGER, MORE RESILIENT WORLD; THANKS CARNEY FOR HIS HOSPITALITY AND EXTENDS AN INVITATION TO VISIT INDIA.",
+      "title_ko": "모디 총리 \"인도-캐나다 협력 강화로 더 강력하고 회복력 있는 세계 구축 가능\"…카니 전 총재에 인도 방문 초청",
+      "url": "https://t.me/marketfeed/1095700",
+      "ts": 1797123069
     }
   ]
 }
