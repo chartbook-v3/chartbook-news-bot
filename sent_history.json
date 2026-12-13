@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797187535,
+  "updated_at": 1797187689,
   "id_hashes": [
-    "f1aead0d1663a855b9f87c4a8d4f4310394ed34594da578a28de543b5c862757",
-    "c49788da1fa8ad5279f09b56ba700f49649c256da8dc8470afeabadbcbcbfc34",
-    "0ae2279a30ed9a1971432b1601c765fca955a48b2c24aaa80eb46f96a8b3eb58",
     "5bbcfc759250ff3e1d00f759261faf3baf177c1bed489bdb3df17e32db662e9b",
     "9e710e1e9499af30233f176504798ddf23e4f7e31b539d014f7ef1c92272c014",
     "cdc1788f288116b47c1c103eacc7ab1b1f3410d83aa3ec199c4962277ff338e0",
@@ -4000,11 +3997,12 @@
     "feb05a36aef814876b3d6531d65c7b761f54cbca21a8fcf6d81437076130f760",
     "9ddb73a7c449bd37969eeabf6a530529d4e8abc0b359d1cde727fad43f47e347",
     "f32824d47fbe53e4b10776f3ce500fcc441770f6df57c49ed1779e292e14186e",
-    "4fc6e1be1a3efd514281e28c9bdff4afe61320ad1a6fe3075c93c90e7482be62"
+    "4fc6e1be1a3efd514281e28c9bdff4afe61320ad1a6fe3075c93c90e7482be62",
+    "232bf451052619a01bf83f3a9a4450911311c9ffadd128aaf09cfaf0bb070bca",
+    "ff02721c37479b0020ae9f8ada8588a61051bf05e038635c6a666adcb10d62f1",
+    "1a4e6bdfef641b732de227ce20528811b1a392df1788539346d17c3540ff4459"
   ],
   "title_hashes": [
-    "7ba2c564add232d1de32294ed61ce1c0cc8949c9b09aa8115c515ea4ca5881b6",
-    "edf71955c4b31a5badbcb996833599f0da54d909ee49edcc9ee48bb869628609",
     "144039341872c5894c97485eb36a5f1ee1b31a536fa769a105cbe8b1197f8604",
     "658178e51c759e9c685226b40b384b2ff6c5a136eb3dacc05d390253846f7624",
     "53346590d6dece0ab75c0ca2d39c4c3c9e1458b7773c4bc9e90712f22764c715",
@@ -8002,16 +8000,11 @@
     "750943aa0aa1c8fc06fae193c8adadf6c2d75ae3cc70699183bdfc2fabcd1ab8",
     "d840713a1ba8be0ff0857849a0ebe889e8e9289f3c00afee35c7593092b0033b",
     "ddf0e19ebe68c67437268e33e73aaabd18a3192e21d65fdf8e0979b313c243cd",
-    "e93da015b3953a4bb23cb3adaa8723edac8b8705fcf3f085b72d18b6afa76566"
+    "e93da015b3953a4bb23cb3adaa8723edac8b8705fcf3f085b72d18b6afa76566",
+    "9fd1f8d77bab1cb99aad6840a189c06a8336cd0a7f8f93d95dd000884891199d",
+    "7ea37c38fb512474d9bfe4ccdb626bb06a32734e515cb697c700a818dda30aa4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple Fitness+ Gym Strength is coming with iOS 27.3",
-      "title_ko": "Apple Fitness+ Gym Strength가 iOS 27.3과 함께 출시됩니다",
-      "url": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/",
-      "ts": 1797010141
-    },
     {
       "source": "StreetInsider",
       "title_en": "Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says",
@@ -15004,6 +14997,13 @@
       "title_ko": "미-이란 전쟁 위기 및 사우디 리스크 속 월가, 아부다비 금융위크 주목",
       "url": "https://www.benzinga.com/markets/market-summary/26/12/64105255/wall-street-bets-on-abu-dhabi-finance-week-amid-u-s-iran-war-and-saudi-troubles",
       "ts": 1797187534
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Microsoft President Calls on Congress to Move Faster on AI Rules",
+      "title_ko": "마이크로소프트 사장, 미 의회에 AI 규제 입법 속도 촉구",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules",
+      "ts": 1797187556
     }
   ]
 }
