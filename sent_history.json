@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797142177,
+  "updated_at": 1797142330,
   "id_hashes": [
-    "01d4e806d8df156c7ff231e602258744d3da717160228cac564e73b189af2727",
-    "0763634ce1f0e509f2eb89a33bb44cad85471e6072608ac3897f031195269b36",
-    "fa50bd016dac6cdad9d03fddf0f889b2de499be447b7159ab7cf504147da56e5",
     "d2f4cb0dfb3a77b169ff4af0b8fd6ef0496277212a4812a6799522e67654ca8d",
     "03cfc1fec2b36bd30a4809af1f28a390727486c532a77cb9456496f64c32e772",
     "03466a54860b0c1097fe64c66d9603befef85465def12e4d547a45fe2c0c0ed2",
@@ -4000,11 +3997,12 @@
     "f1cd21feb69a60a4d3b16c210607a5d886e52f102438915fc74511a457756369",
     "3076cb911e229ca2d886878c5f9932f517b62744a92c8a262abaf152949c54cd",
     "39706f26a54990f9734c186fe77c90757fb1b65ecfd7e0eb5f2ec9433ea8e2bf",
-    "6815c1efd28189b46d774bcca98fcf34e72406b9a7822bde276b8c245cfb41f8"
+    "6815c1efd28189b46d774bcca98fcf34e72406b9a7822bde276b8c245cfb41f8",
+    "822ba732d9980d1ac6a8ef1de0c5f7037eba6e840bb9433725f87463e78f3bf8",
+    "fec4b2de48761db6d182e63b51ed48ca3160cde6f2f743aadbd198cdafc14dc3",
+    "3bfecc7895ab2acc1af61ec1ae234af015602b94c7c2495103dff65e0b066bd4"
   ],
   "title_hashes": [
-    "ee821b39f6990b4059b7277377793f740c930203c27ce0d5cc50cfbd34db34c9",
-    "d9be5254a60af30e1c507f817f5a5117ae3ba4b9f19e0f1ccc6b6c21b11c6317",
     "40f3b98ac48cb011d4a5f142bf525a85efe41f29741729a5cde7b96636d6e4b9",
     "2c68fe4e0d0751e668fde3703ea3be47267f3106f1fab49bdbd9300f151c9449",
     "087fbab4b4caf3c10cdb7cb833af2ca341a963e71c6c7658fb0d906ae1128070",
@@ -8002,23 +8000,11 @@
     "102e6c5f76947c91e1c09a44f9197c797244458fef811017920a1ee88aba8c1e",
     "f718d1bcbf4766f540f83386c9090fc69c6bdae3847f938fe7e8452cb3cd3b25",
     "5087f23ac99c4cfa258baa1ec812a5f5df69a71631cc1403f85d732eff4989cd",
-    "7010a3499197174af558d781e2bd64dd39218140f4c4b2110c9e4305935ad7b6"
+    "7010a3499197174af558d781e2bd64dd39218140f4c4b2110c9e4305935ad7b6",
+    "6b7b2ebb4155d823a7264deca873f680d1a4e783626fe5876253ef52d8c1e122",
+    "46e19647e4f342539a04e095e1f4395c6f10c70f6a1ab7648a460defc1a7bf01"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "$MSTR BITCOIN:NATIVE - *SAYLOR SAYS BITCOIN IS SECURE, \"WORRY ABOUT EVERYTHING ELSE\": X",
-      "title_ko": "마이크로스트래티지 세일러 \"비트코인은 안전, 다른 모든 것을 걱정하라\"",
-      "url": "https://t.me/marketfeed/1095131",
-      "ts": 1796997512
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
-      "title_ko": "선파마, 오가논 인수 완료…글로벌 톱 25 제약사 도약",
-      "url": "https://www.streetinsider.com/PRNewswire/Sun+Pharma+Completes+Acquisition+of+Organon%2C+Creating+a+Top+25+Global+Pharmaceutical+Company/27465327.html",
-      "ts": 1796997647
-    },
     {
       "source": "MarketFeed",
       "title_en": "TEXAS BUYS NEARLY $500 MILLION IN PHYSICAL GOLD TO HEDGE AGAINST DOLLAR WEAKNESS",
@@ -15004,6 +14990,20 @@
       "title_ko": "캐나다, 인도와 농산물 관세 인하 및 투자 약속 포함 무역 협정 체결",
       "url": "https://www.streetinsider.com/Reuters/Canada+clinches+India+trade+deal+with+farm+tariff+concessions%2C+investment+pledges/27468715.html",
       "ts": 1797141907
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+      "title_ko": "호르무즈 해협 피격 유조선, 인도인 선원 19명 탑승 확인",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
+      "ts": 1797142326
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "삼성 '3900억' 반도체 기술 빼돌려 中 진출 노린 일당 기소…기술 유출 엄벌 필요",
+      "title_ko": "삼성 '3900억' 반도체 기술 빼돌려 中 진출 노린 일당 기소…기술 유출 엄벌 필요",
+      "url": "https://www.fnnews.com/news/202612131447513049",
+      "ts": 1797142329
     }
   ]
 }
