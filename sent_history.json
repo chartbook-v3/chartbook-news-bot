@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797175419,
+  "updated_at": 1797175568,
   "id_hashes": [
-    "96f212959f7c199a1da30c8e7b82fc00a2479b4923b65947795d06da110fe547",
-    "a689b6ad336dbc0c90eb9966d784aa587c5b6e47a066e832ba18d567740b90d0",
-    "b6c1ae7cf21980870b55cb77223dd50f8158e2235bc91cf415f4bd182c0aa808",
-    "0d4177e67391276bbbde4edcf1ddbfaa2691d929ca34c1550cacf1753a767429",
-    "7c652225fe05294febded6e17de2ccdbc0bd0a8005e643e2acd987a317309983",
     "bd254a949fa8e9a84335c491a902113ae2390a4a1f8e126cfc0667e0b5dc3b78",
     "22d20fdc10dbb042aa5ac244358a858b03cdcc565ebf79be3f070174239a4084",
     "559f559fe3a0c8eca38d0819da209d703ac9b312b1a927a1e68bafa37ec1162f",
@@ -4000,13 +3995,14 @@
     "b6a985fe13926c38cc698b6462854d5499fbf11feb5ad22f9107d97f3bad40d9",
     "5b5a69f0daa21cbf8acdf64841cc1dd095a206660b6c033485e20e31afc2017d",
     "776a1a9b7d92e31667a855b9b54145ac7dca5bf02fbece4e031aabacdfc2c3f6",
-    "ad32a478eb7de319177681466fe9a50b38d1058d23a1cfe030eb7d769f67e201"
+    "ad32a478eb7de319177681466fe9a50b38d1058d23a1cfe030eb7d769f67e201",
+    "9c5bf3d61724e9fb66dc4c98431a50d04d7d17d7e5a2d7da1dec03018f0550f0",
+    "a0ab0e5b054faa5f618ac5eaeeaed031b4767b3ea4b9ac377e5277fd42f98721",
+    "be1f209652a0240be804e51c3e554ac21bc89429fd95e9d4e454b7746b03ffae",
+    "7b104b27a40b88ecf48b0d84364a2bcbed5bd7a6929f880cc214d8263ce637bc",
+    "f803e6351644f9796b7e5c1174f0e584cf1a83e17d1e888430cf6330b2a6df09"
   ],
   "title_hashes": [
-    "5303a9e58dbf3a9b77a4aa676c764f2756459eb04ec9a00200e042ada620f6f9",
-    "f2a59ff7cfe2de241489d562df627d6bbddac58d865d240aeffdbb31eabcc8b6",
-    "8128548a3e1b6a6839d8965a768af1b5d53b0b545cac637f66ab2e907ef5d472",
-    "08afbee35d25e437e1d365068cd637fe738ba0bc50a793c8f399f386577c5a45",
     "d27b8cb9136231081fc7b3eb3afd75d51c3de95f148aa78e4da579af6a0e2780",
     "8128d9c22f01fc19760aeb49c9ec1069c2dc7fdcfacf99bc59b2e770025dda71",
     "2301999d3772cc477fd72ccfe48fcefd725092df22c9860743f58df46849fd51",
@@ -8002,16 +7998,13 @@
     "17137e58541b472434406dd04bd72c19502098ef93d23766898700056a5a027c",
     "fff3e303b79394f8db3bdc8dba438554ca1664935b66f918054848bb394aedcf",
     "de193b10b71febdc534a9c8770955a39dfc8c062d11db0331fd90011baf95c17",
-    "fe06bccd4a0c328e0d6bf2941e2aa3a277e2c16227ebb406fa442cfa5da61243"
+    "fe06bccd4a0c328e0d6bf2941e2aa3a277e2c16227ebb406fa442cfa5da61243",
+    "dbfe808c408462f12f256087f3aa28c2c528820de4309e7f6f36147b32a0b73e",
+    "d63da106dba0362b5fab579a02a580fb9a86665357055d24c9243e344bfe3a1e",
+    "0980f5f099c7a76e597c0f78080a568e297de509217bba629f0a8e9fc9281786",
+    "1634a0662facbdd529c9006af9e6f201ef3ac13132571dadbe2e08d53aebabcf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
-      "title_ko": "Blumenthal, 잠재적인 학교 기술 '독점'에 대해 Google에 문의할 것을 촉구",
-      "url": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
-      "ts": 1797005695
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Traders mostly erase wagers on more than two Fed hikes in 2027.",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크론, S&P 500 내 이익 성장률 1위로 엔비디아 추월 전망",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=c3ea929b-429b-4cd1-9034-83a4dd176ac4&mod=mw_rss_bulletins",
       "ts": 1797174819
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Indications that Fed interest-rate policy is already choking off economic growth",
+      "title_ko": "연준 금리 정책, 경제 성장 둔화 조짐 뚜렷",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=81cd7fc8-e714-4d91-a2d6-95f00de92919&mod=mw_rss_bulletins",
+      "ts": 1797175567
     }
   ]
 }
