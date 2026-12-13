@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797130478,
+  "updated_at": 1797130629,
   "id_hashes": [
-    "d141966b83ddbc8df1a5c5c2589fce0d9431ca2bc6f0540d6741d9746d46fbb8",
-    "f501e42107f15e3cb1f72c4ead2f1f0eb3fcb49d5f1912d4c923fcb370ba4071",
-    "64d5d7bf22f15e5d8b48ddf98d03ace8af825186aede3755bd38599abf5191b6",
     "04e620509e58b739131b65407518918d5c5a739bb4cc1c25ddf6e9b368427e9c",
     "8f703baafb058703463d24919da49f5205ec9abe7ea4c221d85551ea3d9d1cf7",
     "70d71211c4e480761bda5b4e8422056ccec91fdd77201a5fbb14153fc7f27e35",
@@ -4000,12 +3997,12 @@
     "123d743bb0e89fc3dd19e59d35cb599b6a9d0980be005044af0f3678ab6318b6",
     "adac2c4f482c3f57a763c17043b57e04cc1518380a61cab53f421f1692d73c12",
     "c720274701bf1555018917ef0061c2239a2dc01e137aa85118dac0eaad110437",
-    "24a6e63fc83bbfc3399a47ea11ad788917e51775c574310f779d737226c0379c"
+    "24a6e63fc83bbfc3399a47ea11ad788917e51775c574310f779d737226c0379c",
+    "1347ec142164135ff1f6333f69198269a5cc6b78ddc6fbc1a153c9581059f3ac",
+    "67c036f80d4e8e1ebff44cd85e6eaed141261b1a1f947f5752f2fe046590a2ee",
+    "6fb473ca480390c648c8d0464c818d73433959ee92dd05568a280472a7033c9a"
   ],
   "title_hashes": [
-    "188e3be8c12fa7c5df68901e40ad922aef51fecb4f0f03aacd0e3dca59f8efaf",
-    "13db5ea03ba4920850681390172b3b99519f7db71131f0044621d0e387ba094f",
-    "05d81678f61600677abc0b803b3a3d5f284d99f6394ce0b4bbc50a18429d4b29",
     "5eeaa6fc9b49fb3397800733da0bb44a2d3c98725824073b964546695632115c",
     "421ec871021699356cb13adf51c41575505566ddc33bd4cb66022e8e54c44c64",
     "5ad50c530add0d4d9abd2e43fe7e553c39084635ed3ee11d0bc56ef131d373a2",
@@ -8002,16 +7999,12 @@
     "4c42e3386b88a3e3b2382a2e0d291c188c4343f5b1a742b35b6749e702016eff",
     "28fa2b190f56314e28e971f387092e246e7a551d0763e9a92d1ed1c3055f2e43",
     "aec1a8329070e54c80f0228e00ea8e083b7f0bf8ae39c4671036be43166816a7",
-    "94ebeb48d2ad0924d69f6b87f4b866eba1adef39854a13bcbf9b9510e95c970a"
+    "94ebeb48d2ad0924d69f6b87f4b866eba1adef39854a13bcbf9b9510e95c970a",
+    "851b06c0b09a5ef21d55123d7b1c9b411bd07b35502e366b4c3b81352b9d82aa",
+    "694b9b3b15e7c2e79fa317ecfd3e55c2d9e1ae7a4af5f96554d74b27fae04482",
+    "87fd8681f15848ee927b747df055e3eba1778ec1d09df7452c66f57824ff2bc7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "RH SHARES FALL ABOUT 10% PREMARKET AFTER JPMORGAN CUTS RATING TO 'NEUTRAL' FROM 'OVERWEIGHT'",
-      "title_ko": "RH, JP모건 투자의견 하향(비중확대→중립)에 프리마켓서 10% 급락",
-      "url": "https://t.me/marketfeed/1095082",
-      "ts": 1796992349
-    },
     {
       "source": "디일렉",
       "title_en": "ABB-STX엔진, AI 데이터센터 비상전원 솔루션 협력",
@@ -15004,6 +14997,13 @@
       "title_ko": "시진핑, G20 참석차 미국행…북중회담 2주 만에 트럼프와 대좌",
       "url": "https://www.news1.kr/world/northeast-asia/6385031",
       "ts": 1797130477
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "LG엔솔·NHN클라우드 해킹 비상…메타 '뮤즈' 한국 상륙[뉴스잇(IT)쥬]",
+      "title_ko": "LG엔솔·NHN클라우드 해킹 비상…메타 '뮤즈' 한국 상륙[뉴스잇(IT)쥬]",
+      "url": "https://www.news1.kr/it-science/general-it/6385013",
+      "ts": 1797130628
     }
   ]
 }
