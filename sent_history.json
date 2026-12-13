@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797179522,
+  "updated_at": 1797179680,
   "id_hashes": [
-    "f8d12cb94192e6b2d0b9a6c292e6b095b50bdf3a532a027e63927169c57431ba",
-    "76abdbb226ff443c57e6f9388644505f98d7932a7e3f441abbdd2a1ea5703b21",
-    "e9cb164d74e6e8bf12a5a95dc9edd1967f5bc49be154029bf4a306929ad4075e",
     "1fcd244352856185b136b2dbc0c62ec31fe8cc2816211f8fbb1e17fc47d5f2ed",
     "51d266bab51ef442c52245dd2f6e8d3df3858bb3729a4258b97fbf52d6a7d8d3",
     "4c4e5c3270d135ee2d9c1e16e1be1b288f1a311b625ab633a72a6894e359c6ca",
@@ -4000,12 +3997,12 @@
     "894c9f006de13eb9c37589d35d5dd2e0903aa058b24c81142f738b37b5bca23c",
     "e2c95531fadb9fed97332515e6ecdcd73b2ceba55d439ffb81503f2814d47b4e",
     "80a259dcbb423067b60f3346fe643b8f2624b015986e06389c6e2629dcbeb4af",
-    "842df0393748980b4a3312064b3f88d3de56f05e0aa77162b6923827d0df0d88"
+    "842df0393748980b4a3312064b3f88d3de56f05e0aa77162b6923827d0df0d88",
+    "8c82567b5d626dbf8559e925667d4489f8ab814cfa489fb7057202802f217737",
+    "70a07326d6701e3b39af1d6ccd6eafa113f8465f331e295b13f8505f39c60ee0",
+    "f32c9f375ec24bf368c8f7778b257b9a03199b827551545fddbb685e4d74b037"
   ],
   "title_hashes": [
-    "113c6a846db7aabae027e2a21a8708d356760af12f84896740ea62cea6de8faf",
-    "727329f82cad0b69d88476cfa476e13d649bccfceda2ba66c301b5d272215e8f",
-    "b5cc71b3441ea2ef2aa897c866fd8d657b99f6c48fb6a43fbdfb85089be68995",
     "12c865d5d743492d76ea9faa3252408595c8c601d0a4735461f5790da7f6931e",
     "fa46f029b688c9b82d935b828d9667a6f013d221f2a2b97bccbba4280384c3f6",
     "79f08ca381480cc82e7b9bdc031ff55e0778fc1fcb3fc2f62f757a649ab81d64",
@@ -8002,23 +7999,12 @@
     "035d3bf69e38b59ed70630ea8b9c942671a5fcacf94d2456e34492c31248dca1",
     "db3f65f95e071d4121c497bf0996f190233783a663fe59f3bc789b4bcc3b2fc4",
     "a0ac9ab00bf6e515d17f15588ab2f8988d38c79b9d2ecec56b058d45cc0e00eb",
-    "10c17aee7f01175c39beffb7f0e62d79524aec3518040394305e9ea9a53a9080"
+    "10c17aee7f01175c39beffb7f0e62d79524aec3518040394305e9ea9a53a9080",
+    "f69873ba05701ce1e713d649e932c85528e6ebee816179dfe862224b9c65668e",
+    "3f9a400fd841ff36449ab2608d149ce20d7960265d0dc9531ea71c18e933c3b7",
+    "a142884070aae570752c7d121789a8641e59ff55b8c0768578d6bfeb6871ae2a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketWatch",
-      "title_en": "A tweak in Nvidia’s supply model could mean a decrease in revenue",
-      "title_ko": "엔비디아, 공급 모델 변경에 따른 매출 감소 가능성 제기",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=dd253ef0-ea14-4698-9789-5f35c5ba0c4f&mod=mw_rss_bulletins",
-      "ts": 1797007492
-    },
-    {
-      "source": "Nikkei Asia",
-      "title_en": "South Korea's SK Hynix to build chip-packaging plant in Malaysia",
-      "title_ko": "SK하이닉스, 말레이시아에 칩 패키징 공장 건립",
-      "url": "https://asia.nikkei.com/business/tech/semiconductors/south-korea-s-sk-hynix-to-build-chip-packaging-plant-in-malaysia",
-      "ts": 1797007632
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump-Xi Meeting to Headline G20 in Florida",
@@ -15004,6 +14990,20 @@
       "title_ko": "11일간 젠슨 황 자리 맡은 엔비디아 CFO… 특별보상 269억원 받는다",
       "url": "https://biz.chosun.com/it-science/general_policy/2026/12/14/R7HVKUJZVFGODPI5F3UEDLGH5A/",
       "ts": 1797179064
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "금주의 로봇 캘린더(2026. 12. 14~ 12. 20)",
+      "title_ko": "금주의 로봇 캘린더(2026. 12. 14- 12. 20)",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50086",
+      "ts": 1797179675
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs",
+      "title_ko": "골드만삭스 \"방어주 랠리, 기업 실적 전망과 AI 투자 심리에 달려\"",
+      "url": "https://seekingalpha.com/news/4681931-defensive-stock-rally-hinges-on-earnings-outlook-and-ai-sentiment-goldman-sachs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797179679
     }
   ]
 }
