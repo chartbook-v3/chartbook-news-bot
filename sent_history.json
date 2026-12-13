@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797139592,
+  "updated_at": 1797139747,
   "id_hashes": [
-    "aebf7ee5782d0db6b0b3e44621db2531efd53a30b0a33e7e1945564c1f266d9e",
-    "a5e2752f4c1b518a4a332afe4217efc8fa8f1e167cca1ba59cb6a6589d410d56",
-    "5c0499d0547e0636082e41dab70a7e78ba8e0de68da9107a31246557fe906749",
-    "f5b6395fe0a431222c227ee9eef2f16e1d3a68f7bb937beef599ea80df52b362",
-    "41d72ff56fbaf77e26fe8632781a5d5f88759092034fda601361408a673c2e6e",
     "2cb1970275f14ec2799a1b5fc76fa2d7fd24ff9502c5d624c963f1439e78427b",
     "e0fcde8ef558bf412fecaaf5b8f76e354559c134b61c8f1ee542bceb13050d50",
     "fdd147f6d23bcd2c3efe52231553589dcd5b9144a7636658e8c966574f26ec66",
@@ -4000,13 +3995,14 @@
     "b07022caaf233e49bffe8b88436cc81f14c80c989d39690504ca14263ef06916",
     "c4f9b9e6f832607f16b45dd657edca82e518a5538e49143e0c89803859ae4be6",
     "aa3ebf1b56834bd9404e06344f43ce2fc3ca68ade406e8bacdb83a8b3bc86e20",
-    "ac660974cff53403592897397536a8330d8b4aa462d6e7d887e9e7236b28daf2"
+    "ac660974cff53403592897397536a8330d8b4aa462d6e7d887e9e7236b28daf2",
+    "5b7a7f4fbd17203fd154f03d5ddfb6bf89da466c3674b476ebfc5d05290f18cf",
+    "247263433078a7e690bc3be674aa6e8a42d380f8cc5b09e0e990c062d2a313a0",
+    "02b50a35704f9471c47d186cf8a6e310271443fa00b88c5df426aa535b298f50",
+    "9f10caf67a62439a1cbfa459a3b2e1323e65f749e69cb26b2b7160c72a5e0973",
+    "86c2ff5dfd34c93dfb41aa36bd21e60d3dada73040e7e28b8f1d8f77effe18f4"
   ],
   "title_hashes": [
-    "4199a06425ca5396e38b759dfe70feaebc9e34eb7bd923e5a54d1c5c71018429",
-    "cef8f7a3bd070a5ca84fcff3ea66a789d5062a325004a0b5d54f59ab5ad5a613",
-    "23550b6e54495214f4baf7fac794cc87b9cfe138e9797537935c9207e3e98396",
-    "f8e1d578cab8ddb65519c66bcff879a4128a2e9f261c6d4830784e02a0c6a2c4",
     "bef09037edf13d53b3211238a83829e987500aba21321e43e170e0f035eb419f",
     "063ce2422eeb60668eabc50f051fdeb89e4d0faf220d41623368a63cdbd24a6a",
     "f1214a7e100a357d638aed616ca8911fab1422d35987d9ec2203c4cf773668ec",
@@ -8002,16 +7998,13 @@
     "b2e15f93a7169283de16053cdf5d7efaa22750b93fb1e659d6db12869dbf3319",
     "e34f68eb52bb9fa980e4fa80b4f818489d06e8d13f7570e713373d898bac8126",
     "1ea55b97d9902fea779498715091eb49f908d659424196d4c49ce080d0c5f203",
-    "c80db23de5d9d654b32e92c1a3c67aa4e0b39638d6e24f4965a22ae5e38de431"
+    "c80db23de5d9d654b32e92c1a3c67aa4e0b39638d6e24f4965a22ae5e38de431",
+    "b875ff4c657c681bebab1b502de358d3caf072a671f3bfe7f7be64df4bedadeb",
+    "c2b65c495940f7d89849c6f203f6fd0fa63c48b2965ebfd92428d0266bdca6cf",
+    "5d0bdf7496b646e30b066e10cfe7484e9e1c12073e3ef453acdbaaa1d0413399",
+    "feb2f0ee9f1bb180781d64a12b3be9707bf407c0015f17701fd3022027185fc1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "VOLVO CAR FALLS ON REPORTS CEO CALLING STAFF FOR CRISIS MEETING",
-      "title_ko": "볼보자동차, CEO의 긴급 회의 소집 보도에 주가 하락",
-      "url": "https://t.me/marketfeed/1095122",
-      "ts": 1796996172
-    },
     {
       "source": "이데일리",
       "title_en": "[개장전특징주]델, 코스트코, 게임스탑",
@@ -15004,6 +14997,13 @@
       "title_ko": "中전문가 \"G20서 미중 무역휴전 연장해도 내년 기술전쟁 우려\"",
       "url": "https://www.news1.kr/world/northeast-asia/6385091",
       "ts": 1797139445
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"주가 폭락해서 힘들지?\"…엔비디아, 신입 직원들 추가 주식보상",
+      "title_ko": "\"주가 폭락해서 힘들지?\"…엔비디아, 신입 직원들 추가 주식보상",
+      "url": "https://www.news1.kr/world/usa-canada/6385093",
+      "ts": 1797139746
     }
   ]
 }
