@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797190794,
+  "updated_at": 1797190947,
   "id_hashes": [
-    "841b478cae47f0937ac9f0d8e23ea32d7f05bcc18bef223fef3e78984531e178",
-    "5da63f5108ac0fd2cde74f700edcdc3ccabc0d23cee04a21364687b4bfc63f53",
-    "818afe15da9e78e4d3908274a8047eb7e5fb316e51dfb9b679634160a88ae02a",
     "29f2bc75efac23cf2324048d147620641fe8d819c6545fe214ad416025395089",
     "77c7dcc831a8e11ede5e789dcc0bfa1ab54a1ed7f92238dfffea318221c56e74",
     "388c486a18f728d68a6de7c2510ad3346104c6b89cdc9c7ab759b1ae3187dd37",
@@ -4000,11 +3997,12 @@
     "06d5835a319d92609e3e4e48b565ad13f6f3db66ee551886f55ef3a253b9bfcd",
     "5a1db1d176f501c3cc975e922486cca15d30dfde3a9607dcf8812e5507b7b1d6",
     "d7c4beb9916173e73b0992e5a1a098f75c6b09d8c34bff6d4dc4bd7a38cd72a2",
-    "a1cdafda153da72b5362071082cd1f8a0cf3b5618587e57d35654850ebe7bf05"
+    "a1cdafda153da72b5362071082cd1f8a0cf3b5618587e57d35654850ebe7bf05",
+    "d473f67dfda74b31be9e2d7cb51545cb2eb44d616f750082d0423b7b40a42175",
+    "cce96590478bb1448d783ab8410a04e11e0560d443e5415b2d66fc760413e961",
+    "63cd404aea115d46b0837c4b385be6c349f7b057e5becbef13351e5d26b9e7a3"
   ],
   "title_hashes": [
-    "912a024210ef3f1c27a204a71f76e0021744011de75d1795c552df7db3e59ef6",
-    "eca8d15d7a3be9b81d0b683037c0abdf103659d184c20385d9eba3e7fab49ed3",
     "724e9f08de6507d0e7a1169b966f434fc2d9d2a1685184c719361d97f89e3ec7",
     "4a9bea4b2ad402930879a945883812704cbc1bd302dbdbb0b214d1f0547b5b21",
     "4d02d11385389d5f944b64276c09ea4b9f3b952ac557ddbf48a347c11d409d73",
@@ -8002,16 +8000,11 @@
     "345707875bb20c9eb417ab116a5da07b6a724b7ff33f08167089e124c436f603",
     "b0a5b5837b9e395b8dc0e52d44a82d2879eb5761724e0c2156586a2aefa41ad7",
     "e9b67ca158ba543ce2dca27ba0c8f96060955a70a1b4e71f10bc215c4c8f8cfa",
-    "0b0568ce39bc816ae8646d7963d1a953752c5bf29ebb6bc62cd611b3ee2ca302"
+    "0b0568ce39bc816ae8646d7963d1a953752c5bf29ebb6bc62cd611b3ee2ca302",
+    "ce95f77a55943a369784e92be313515ad977d5f98b524dca4064379eaeb6b70c",
+    "24f8eeadc42cbb1c075fed47fd5209c9281a35300957c6b9edc809d0b332be16"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET",
-      "title_ko": "Cloudflare CEO Matthew Prince: Microsoft의 IIS 결함으로부터 고객을 보호하기 위해 Cloudflare WAF 규칙을 추가했습니다. $MSFT $NET",
-      "url": "https://www.financialjuice.com/News/9890796/Cloudflare-CEO-Matthew-Prince-Added-a-Cloudflare-WAF-rule-to-protect-customers-against-Microsofts-IIS-flaw-MSFT-NET.aspx?xy=rss",
-      "ts": 1797011639
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프 \"푸틴과 연말연시 휴전 합의…러·우크라 포로 3404명 교환\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "클로드 사용자들의 최대 요구 사항은 AI 안전성",
       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
       "ts": 1797190649
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
+      "title_ko": "미군 \"호르무즈 해협 통과 선박, 기뢰 접촉 사례 없어\"",
+      "url": "https://www.financialjuice.com/News/9892207/US-military-no-vessels-struck-sea-mines-while-passing-internationally-through-Strait-of-Hormuz.aspx?xy=rss",
+      "ts": 1797190946
     }
   ]
 }
