@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797156418,
+  "updated_at": 1797156568,
   "id_hashes": [
-    "f591a16f9883b5643e77c3bf790b8de0802c630c5ad7cc4f33f3a4554a8d0bd0",
-    "4fe069f8d362379b609045971009895c4872e25451264111e6c2b89eef61ca95",
     "e2c565bbe563546ca754f3ecd7b2a152129cad5e5ea6ae728248808e5c8657b1",
     "eb946d94ebdb167afa21939419115eb86bc9755349021547ca242813615ee711",
     "b1a829701744354b42edda26b2a845cfec00c74709dce7905c7e569ccb83d603",
@@ -4000,11 +3998,11 @@
     "254258d4d9ab24009852587932cafcd6384641e746c12565eef45de1dc2ad01e",
     "3564b9eceea40f970c4d793a78cdc31d3e2c7a3e6432beb872b85c4f778bf8d4",
     "1bbd3256dc063c09d4cc936fd2858fbae791102a74b45e1a1500f38b01cc89b7",
-    "a584e110a01bf6e3f9c48d954db74651830f08e6e8fa33aff098a91d6841c59d"
+    "a584e110a01bf6e3f9c48d954db74651830f08e6e8fa33aff098a91d6841c59d",
+    "d06a111aac72b7c8c7a9ff691e5a18dc65028d71ffa115e9a2a951df8adc4b4f",
+    "6afd80e7c6794615110bde336cbd4a5a418854349c6ffa5dfb8e35866b9e9f84"
   ],
   "title_hashes": [
-    "858d9fb1b3a979a117ef488a193bd9a9b07c5044ceb2abbf05259cb58713c1d3",
-    "eff4de7ff82cffea0b4b5945af2eb85ab3de4b3324edf493963690e047f9afdd",
     "387cb15ebbaee27a94fdbd3ea60d499ea196fab4e51d1289bcbce4fe3e81142b",
     "b4d3b7fdfd4285d59d6a374ec85966e898c80847b0851e5cc3633438b4c029fb",
     "535e57a2842e439208156969ca213b480a6de896010e0de111da28db2f36f3d8",
@@ -8002,16 +8000,11 @@
     "14880d827f488acf1c808bd7fbb7038578db58bf24bf8c44a76f4c0b70dcc1a1",
     "0080c1e0fdb60ee9b55ed61855c0a0351796232ee66b98eb5274a752482c5bc7",
     "017cb46bc1edf92d9c393488876932a734859e40fa6e0b9fa607d2dedeb2378c",
-    "31bec950e07df8c7f6ceb97bf51e6dc6930d302f03ae3b2ffc93b7c1ab698e48"
+    "31bec950e07df8c7f6ceb97bf51e6dc6930d302f03ae3b2ffc93b7c1ab698e48",
+    "d6f84ba0cfd1eae7797f5ca1b6acb0730503aefc5070f4782f4b11a350111e37",
+    "b89d29a5181adb19f752191d0cc85a0c1fefafd6d72c134f496fcca6af679cc0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国地区银行股指数势将迈入熊市，受网络安全风险和利率忧虑影响",
-      "title_ko": "미국 지역은행 지수, 사이버 보안 리스크 및 금리 우려에 약세장 진입 임박",
-      "url": "https://wallstreetcn.com/livenews/3214196",
-      "ts": 1797001522
-    },
     {
       "source": "Barron's",
       "title_en": "Netflix Stock Falls After Downgrade Ahead of Tyson Fury vs. Anthony Joshua Fight",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 주말 주요 이슈: 셧다운 합의·우크라이나 회담·캐시 파텔 지명·상원 표결 등 주목",
       "url": "https://www.benzinga.com/news/politics/26/12/64104611/trump-weekend-recap-government-funding-ukraine-kash-patel-senate-vote",
       "ts": 1797156261
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "금리·엔저 악재에도… 日 증권가 \"내년 닛케이 반등\" 베팅",
+      "title_ko": "금리·엔저 악재에도… 日 증권가 \"내년 닛케이 반등\" 베팅",
+      "url": "https://www.fnnews.com/news/202612131907111087",
+      "ts": 1797156567
     }
   ]
 }
