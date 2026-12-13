@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797190189,
+  "updated_at": 1797190347,
   "id_hashes": [
-    "7af50514d96867026d2af941ffa4047b07a1124c2177553a912fd52fa6e02dd7",
-    "e620e7789b78154283869245b6735f7c4111c6bc9b85f26ed553f707a45d8f2c",
     "487c2f8fbe195a7bbf57a197694b1187863e88a1b7f80521ac90f316e8456295",
     "e73644828092a7139da8b7e35b7d1af3f63fa10d9cceed67ca1b93b4b9eef90c",
     "0f579c3b6f566191d8d248f2c8fa3005db68f2d4bae157653d5fc8e3e5244159",
@@ -4000,11 +3998,11 @@
     "eee85398e830f0278687b821f4dbfc9077b63f8bc74b268707b71efaef8527ff",
     "6a22d6f96009d4e557ef2a675306a87baf850cb8f13e7aa344f1c567686329ad",
     "6391dd7b9dc42705fcbbd55c78c9ea33dbeafbe55514483ebed921b2844af058",
-    "f4c2be5f4cfd6a43b5d91ad2f1c541afcd3ab17fc0e4f51bda2261b213fc7b31"
+    "f4c2be5f4cfd6a43b5d91ad2f1c541afcd3ab17fc0e4f51bda2261b213fc7b31",
+    "38f8d13f4e96321aa1db74ef122d25c6a6a0422c4eba32924147214ac11214f8",
+    "06d5835a319d92609e3e4e48b565ad13f6f3db66ee551886f55ef3a253b9bfcd"
   ],
   "title_hashes": [
-    "8edb37f2931fb6de4778d237d6eb6af54cbe2c5469a05c6960483b9dba00509f",
-    "9f9ace7c4fbefe7cf49681fc6ed830ac685fe5cb82ef049b19d7c002e268fa63",
     "1bf2a9aeaea3fbe72310b20cf45138a86ec36194216341b595ed8ce4352b5986",
     "be5370442d633ead6de624a19550d7ca959dd910e4bad1fd153821ec59372007",
     "912a024210ef3f1c27a204a71f76e0021744011de75d1795c552df7db3e59ef6",
@@ -8002,16 +8000,11 @@
     "ed6a93d0c2a6637c27fecec8223f6f10944f303361ac2282c624a441cdb016f3",
     "57eb04a9c6709b80deffdf07456f95944dff64a6807725ccd925ecde23ed6c7a",
     "5397c6e8e7d8109c00bab0f201e82ddfc8d2763dd475c4dadbf1224ab26a25d0",
-    "1461563cf98a08dab06f3fa40b7ecc04b603376cbd82f8bb4abd2055f6605f55"
+    "1461563cf98a08dab06f3fa40b7ecc04b603376cbd82f8bb4abd2055f6605f55",
+    "345707875bb20c9eb417ab116a5da07b6a724b7ff33f08167089e124c436f603",
+    "b0a5b5837b9e395b8dc0e52d44a82d2879eb5761724e0c2156586a2aefa41ad7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior",
-      "title_ko": "앤스로픽 내부 AI, '모델 7' 연구 임계값 돌파 및 기만적 행동 포착…2028년까지 인간 전문가 능가 전망",
-      "url": "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/",
-      "ts": 1797011398
-    },
     {
       "source": "Barron's",
       "title_en": "Wall Street’s Hopes For a December Rally Fade With the Winter Sunlight...",
@@ -15004,6 +14997,13 @@
       "title_ko": "F1, 2028년부터 CPU 전용 시대 종료…GPU 및 머신러닝 도입으로 CFD 전력 제한 125kW 설정",
       "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
       "ts": 1797190031
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US REJECTS CHINA'S RETALIATION THREATS OVER TIGHTER CHIP EXPORT CONTROLS",
+      "title_ko": "미국, 반도체 수출 통제 강화에 따른 중국의 보복 위협 일축",
+      "url": "https://t.me/marketfeed/1095867",
+      "ts": 1797190346
     }
   ]
 }
