@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797167096,
+  "updated_at": 1797167251,
   "id_hashes": [
-    "ef78d2e43245197319ea97d4f60d89451e5f4dd0357b94e02c1df566356215ad",
-    "fcb8afac4baae885a147d903c24957a555e363faba94d1a634d16d3f17a60011",
-    "1689a804bafbea124df243ac56bb73f768cc3c7817d7a9136689833f787f22d0",
     "15d89794ffab546fcd209ce31e502a702c98dd22922aaf9102a0dbd5cb5f0c44",
     "9a774803378695e0060f4c23f5d27ed6bda03fbf85ecf1f2cd6d9e2c18f5392f",
     "17f4d4ea1458bae90969a964ee456e6b1ce907247ba66d1dc1da22b25f2b12a0",
@@ -4000,12 +3997,12 @@
     "c12a629a6c6ae5e815f6e2e9022a26cefe1aed7157c4ecce9bca6c59c7d60e29",
     "e18278f4617861293b4e48b2e7172865fd9e9b96177fc4c69328683410ec7c53",
     "9d232a593849fcba290ccc6bd76fc71f8a6eda8db0524b55e9f47a80f9ae55f9",
-    "1fb222c53c15e3ddacabf8bfc7f48428d3fa649b22931a831e1dc01a376497c0"
+    "1fb222c53c15e3ddacabf8bfc7f48428d3fa649b22931a831e1dc01a376497c0",
+    "144fb81d402cc3117427f3e925e7957ff7deab7b13cf5286f5ba2277f7a9c9a3",
+    "8c6af807b3c2dd4f4ba78a9752b2137402e1f31568e9b973f195d87f1c9437d6",
+    "c30af92964cd04a5bc864ff62cf16929065883aff79f1563610102e66c29a444"
   ],
   "title_hashes": [
-    "f15768ef76cd3f252a40881c082efe55a3412650f787f5e582de28d55dbc2043",
-    "d2097af7b7ba4b623847a865fdb8cb2a674da1ed6475ce595e654019f2465044",
-    "46a325ecfd9aac96ca24f2d8859b6bb4dc002a7bcfae8e4d7744040a874577e3",
     "d868cc00075a74565f49f61b6cc4dc2f1bfeb230b1343b545deb1841b23fef00",
     "a2c7c95701e1d44df3c1f3d38ba6917e43ed536c2672b25dd979cd17eef80601",
     "79f34bd7a0cce4e22fa0377aeebd8430401358d72452d8a80715c64e074ae0f2",
@@ -8002,23 +7999,12 @@
     "9811a72df5abdf42b7f016b3c1e443855e6c1687179b60364a72d4e514628c0e",
     "ee77d26c95a4d948d6f1253256f1bab0b0e0cf28a335c27b3d1da3bf93689f7e",
     "fced80a8ce8e9c13b6c7d9ac5aa60b5482b43cc26ecf7f0586673b902ebf02fb",
-    "62a6369aa42374047cea74fe8d1b1595a45f879e1a8227a58036e181de0df788"
+    "62a6369aa42374047cea74fe8d1b1595a45f879e1a8227a58036e181de0df788",
+    "6165c224f65380aba5742b419c821e3405614d91d149d71bffb983e5edb2e7cd",
+    "214bb19a441a8e93f4c3b2019b3f11ccc7c423690e90c19ff850b5b56b107b54",
+    "9a06ccfb1917828a44d6041474660b83a8cd5b42e511aecce1f217ca8c3ee702"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Italy’s Anti-Meloni Alliance Risks Fracturing Over Ukraine Split",
-      "title_ko": "이탈리아의 반멜로니 동맹, 우크라이나 분열로 인해 분열 위험",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/italy-s-anti-meloni-alliance-risks-fracturing-over-ukraine-split",
-      "ts": 1797003698
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "iOS 27.2’s clever new Messages feature can be tailored to your needs",
-      "title_ko": "애플, iOS 17.2 업데이트 통해 메시지 기능 맞춤 설정 지원",
-      "url": "https://9to5mac.com/2026/12/11/ios-27-2s-clever-new-messages-feature-can-be-tailored-to-your-needs/",
-      "ts": 1797003701
-    },
     {
       "source": "MarketFeed",
       "title_en": "ISRAEL'S AMBASSADOR TO THE US WILL STEP DOWN IN THE COMING WEEKS",
@@ -15004,6 +14990,20 @@
       "title_ko": "TSMC, 직원 전용 레고 5종 출시…리셀가 급등 조짐에 재판매 주의보",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-employee-only-shop-lists-five-chip-fab-and-hq-lego-sets-until-christmas-eve-resellers-already-ask-a-steep-premium-despite-no-profiteering-warnings-desirable-brick-building-kits-join-recent-additions-like-rice-cookers-sneakers-handbags-and-more",
       "ts": 1797165591
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "G20 얼굴 비추는 푸틴…젤렌스키 \"침략자 누군지 잊었나\"",
+      "title_ko": "G20 얼굴 비추는 푸틴…젤렌스키 \"침략자 누군지 잊었나\"",
+      "url": "https://www.news1.kr/world/europe/6385255",
+      "ts": 1797167247
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Huawei to detail new 64-channel, 4,096-bit custom HBM at trade show — 5-layer hybrid-bonded design doubles HBM4 width to bypass China's process limits",
+      "title_ko": "화웨이, 64채널 4,096비트 커스텀 HBM 공개 예고…5층 하이브리드 본딩으로 HBM4 대역폭 2배 확대 및 대중국 제재 우회",
+      "url": "https://www.tomshardware.com/pc-components/dram/huawei-to-detail-new-64-channel-4-096-bit-custom-hbm-at-trade-show-5-layer-hybrid-bonded-design-doubles-hbm4-width-to-bypass-chinas-process-limits",
+      "ts": 1797167250
     }
   ]
 }
