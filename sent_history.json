@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797189417,
+  "updated_at": 1797189571,
   "id_hashes": [
-    "ad21ce21499e7f3f3ed57a2e00363d47b9d7198eb19aec03164c9f4a36af65a9",
-    "6a55630b79ce721b6afd1f14e5fabb19192a8c411ffecf97f7b8f1e1d3494f4d",
     "e9db1c12f9401aae9b07dff10ed40e583cfacdcafa66173f777bf9769e8b9fbe",
     "b58dcf2c0df1aeb770520285634f9cf15fe0f9f5a0b97db7258e06d759699386",
     "3ce62159cfad946de343c384bbce292b789381c92b2ab9ed17bff8aca2254644",
@@ -4000,11 +3998,11 @@
     "b4ab0eee41b943b4caae3b7c35b97d2ed2b06631c93c498e315b756ea90a65e4",
     "dc093b109346eecf2f33b1080dcd6509a912f02c08b476fa1ceb6f37cf8350ab",
     "20f8971c11974fc311412e75f9a2d25a9eab101cf785056173e081ab3b0664ef",
-    "b89f43cc6bff4cbbaea67eeff7129380a1d1ecad65fcdcdb9905db81406291c8"
+    "b89f43cc6bff4cbbaea67eeff7129380a1d1ecad65fcdcdb9905db81406291c8",
+    "4d6c242d43f7668e983024904a35ea0a3dd998bf9bd793b4424a571cd6010b1a",
+    "eee85398e830f0278687b821f4dbfc9077b63f8bc74b268707b71efaef8527ff"
   ],
   "title_hashes": [
-    "4424748fd5fb262ad136420bb4e866bce6f37953b0732eefbe68ae8309317703",
-    "6622c26cecadd4303e76de719c89382d95e1aed23fb0a62c9bab8450d21834bc",
     "61310f72fb1ee3cd0948138814e0971ac77b53b6cf61bbeb39b98d9422362ac9",
     "7273830c49ef7047471c15815e0a082b8747a03a0b47639531103d4706b7f3db",
     "aced3e9645c1f95e150fc166a4f431ccfb055a6bae1384b15ad8a3254ffba8c0",
@@ -8002,16 +8000,11 @@
     "5cd9fbbc6ebcddb2f1942b2c58ab24ca1aa96a0063e2b1ca91edc7461b171be3",
     "24a4631126b1163e69f44d78dec34d4dda0c0b988536ae3f17062c5a0546f110",
     "83dffe5815eb1f80a90523e8caa34f55820eecb44c8977cf4365ea9de69fd78f",
-    "ce96cef3c763a3d18a62e2c03e7da4a919a4fb67794739b93ebffb02fca6f5ff"
+    "ce96cef3c763a3d18a62e2c03e7da4a919a4fb67794739b93ebffb02fca6f5ff",
+    "b1e12c9ed89f361abdde6abaf287891b3c2dc43f0398799226a0c65574a3778d",
+    "ed6a93d0c2a6637c27fecec8223f6f10944f303361ac2282c624a441cdb016f3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Did Nvidia Just Change Its Business Model?",
-      "title_ko": "Nvidia가 비즈니스 모델을 바꾸었나요?",
-      "url": "https://www.barrons.com/articles/nvidia-leasing-hardware-megaspeed-exports-219f1d1b?mod=barronsgooglenews",
-      "ts": 1797011243
-    },
     {
       "source": "MarketFeed",
       "title_en": "US NY FED GDP NOWCAST Q4: 3.00% (PREV 2.97%)",
@@ -15004,6 +14997,13 @@
       "title_ko": "말레이시아 육군참모총장, 한국 K-DEX서 천무·K2 관심…방산 협력 확대 기대",
       "url": "https://www.g-enews.com/article/World/2026/12/20261214041025289620990b2dc5_1",
       "ts": 1797189416
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "헝가리 마비르, 데브레첸 400kV 변전소 준공…에코프로비엠·CATL 전력 확충",
+      "title_ko": "헝가리 마비르, 데브레첸 400kV 변전소 준공…에코프로비엠·CATL 전력 확충",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121320373890472bd56fbc3c_1",
+      "ts": 1797189570
     }
   ]
 }
