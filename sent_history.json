@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797178021,
+  "updated_at": 1797178172,
   "id_hashes": [
-    "c056493974e168327777e385933ed1f0034d924c16baac247a44460994d239fd",
-    "f2a700f1a47f842321980092a6987af29ceb24c1f9799ea8738a9f4efb9f2e6c",
-    "000c57f3d9be120d70fa5832b0250a2e8d812e422e607a73eb4d2d501be20ee6",
     "eddea99abdcfb647b8c7638957e08cae82d72ebd7d771bd9e0f214182bf2d30e",
     "142015bcbc5a62dc23189a1042c4e11432815ef623667a3525dd75d38dae1897",
     "16a4270074659b81ca78d5d938263ec55039ab6d1b50f68fb23a6e042e098c70",
@@ -4000,11 +3997,12 @@
     "f878589e8c896801f135e920f3e8bdcb843e88d637cd4ef978f789ed64956cd7",
     "793e581bd9ddb6f00474c0a6683a45d8ea9681bb78c0effd1fbee60adecc67d5",
     "ee43c9278690a1b017c82ecd079c34ceb9f0eab162d4a344f0b2219727833ff9",
-    "b625d2144a20b6b31719be65d7350f286a9696c9307db7466b969700abfa74f1"
+    "b625d2144a20b6b31719be65d7350f286a9696c9307db7466b969700abfa74f1",
+    "7dc0a0d9ddbcdcf3ae7500d4cf8363cb215308bfb25ea36eedd251a5c348de45",
+    "d014b76653e4520be7e83994c8cbef53e74622cb056fb920a44e5f10b3314b48",
+    "468c2e5df7ea3754c4ba63ff5f770856ca8a5d72e94f803a748972f58da78d25"
   ],
   "title_hashes": [
-    "efd3877035d3ac2bbd68372f561d8d9180ca807e1100bafa2d2c4cd341986832",
-    "4c70ade2c0f090b4c8544b9c293bafbf8146aff9df9d164b6aa9451b6263b206",
     "5e540d7406d5e360b080a748a13d83e59afe61542855ce7b15f83438a028c1ba",
     "8aec5e79a33d439692c8e58f621ce1a68bf6f35c24bd214245a1355258f544e4",
     "a91de94ee17844f2a2e504dbe677ebc8696a61cbfdc4099b1f1d1fc9fa052a99",
@@ -8002,16 +8000,11 @@
     "abe552593378c4a97b3dcf1d939928be6c97041e70164bc37b9df1facb8bbd31",
     "a71de842ad57cc564a3ec4f8dfad5b80ec2c40b5e9569e4eaa4a871db2847015",
     "fb380438da90007a6c254b055442732605b000d0fbc404e8269658d28161ab10",
-    "2b9720c32579faddd399301b8c4a11c51cb860cec890faa3760595fc834f8e8c"
+    "2b9720c32579faddd399301b8c4a11c51cb860cec890faa3760595fc834f8e8c",
+    "1be898c85e29961c03b3717f41509f2b38b57b50012d44f4d7565c24a8f059f1",
+    "f9040290a2404a4453bdf244e8827db68a5a3b9048274bd6b15c741c16dbe9d7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "明晟公司MSCI北欧国家指数跌0.9%，报402.24点，创11月27日以来收盘新低。\n\n在十个板块中，北欧金融板块领跌。\n\nVar Energi ASA跌6.5%，在一众北欧个股里表现最差。",
-      "title_ko": "MSCI 북유럽국가지수는 0.9% 하락한 402.24포인트로 11월 27일 이후 최저치를 기록했다. 10개 부문 중에서 북유럽 금융 부문이 하락세를 주도했습니다. Var Energi ASA는 6.5% 하락해 북유럽 주식 중 최악의 실적을 기록",
-      "url": "https://wallstreetcn.com/livenews/3214237",
-      "ts": 1797007093
-    },
     {
       "source": "한국경제",
       "title_en": "유가가 진정시킨 AI 매도세…엔비디아·마이크론, 반등 위해 전력[박신영의 개장전 요것만]",
@@ -15004,6 +14997,13 @@
       "title_ko": "월가, 증시 반등 위해 더 깊은 '물량 소화' 필요성 경고",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound",
       "ts": 1797177957
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Homeowner Uses Anthropic’s Claude AI To Slash His Property Taxes By $1,400, Avoiding Hefty Fees In The Process",
+      "title_ko": "美 주택 소유주, 앤스로픽 '클로드' AI 활용해 재산세 1,400달러 절감 성공",
+      "url": "https://wccftech.com/homeowner-uses-anthropics-claude-ai-to-slash-his-property-taxes-by-1400-avoiding-hefty-fees-in-the-process/",
+      "ts": 1797178171
     }
   ]
 }
