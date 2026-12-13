@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797194123,
+  "updated_at": 1797194277,
   "id_hashes": [
-    "059a8df418c08a792252f86ddf869efa9df85bc3d567f12e4283fb397563998f",
-    "a885a211d684f42798fbe3a1200e0b30e21350499d709ee253ef1065fb9cb0b8",
-    "a076ca3758b73adf30eb254239e446b9a7cda9af9aea54f3f511c363222f7763",
-    "1dfdc6b348386c0df0c61b414d618cff7661877133a0863a45f431236f164fb1",
     "dec2445d935ce34139b21ed410ded7c00eb5d6e6174639681d4b2e8002b63f63",
     "eebba1e66d943cf9bcf12bdb457c1596109c9b34d1b0fbf8308d2acbfa4162eb",
     "341a51cee1c83196bb7fbec6cf2f18a5cc4e3152a9f8a51a20a54e32d343fc02",
@@ -4000,13 +3996,13 @@
     "d34094d231dd9e49476629d1c982ce7036d8e69adf745d7baa91f1a4d17a0cd0",
     "cc61b64c49213598f6d711669aad1d3bf9fdc9b6c98cb821225ca6411f4c9d63",
     "99a50820f349c058bd2a2451242aea7151ccb328e5db916a9ce68331a729830e",
-    "84e3187454764c7ee6e5923753611265583ff7160b4a7f699363f34a799e2960"
+    "84e3187454764c7ee6e5923753611265583ff7160b4a7f699363f34a799e2960",
+    "64db8b588e14773ac9c28b85ad45ee71643c61f7eacaf60772f17effe9af15d0",
+    "fbc0095968f8b5238427094078b6b4414ce1ed4c1bbe085647babbd54eb78733",
+    "7422ef7e5abaf15a51d3a902d39df315332e5ebce3f1032247b72796128bdff5",
+    "13c60313e89f08e680447c32685570f6e69c77f79fb0c998983be24ff9c8b974"
   ],
   "title_hashes": [
-    "a9f71008cfb742b808f8bf250b22d664c3215cd3856eb64cc19c98588e2a869d",
-    "bba531b1ad075cdf7adb6689be6de6d4fca60467c263ba301cb7a84844f3a2e4",
-    "b46ef5ddbc233e449f2e468e8d146e1920923ae797830f51e9e9831c58fadc68",
-    "84e59636695df90619e4d7f2669986b426f872241c0f2e33c79efef1c0efbbb8",
     "f687063baf7e7b512655bd284fc932b9adf4e5488a4931318eed573b60d532ba",
     "fa73b27e2a2c4611ac6d22b78ea4eefab9917dbf6aeac5595d88c93f4b97a7f6",
     "430da0d73632c9256dc5ae32e3cb81b0fc7d5aab88d1ed040ff2a735a3d1618c",
@@ -8002,23 +7998,13 @@
     "02d7dd1582023181823c43f3aeecfe6b602ac5569d562e0715b9bf5afb927bfe",
     "cca8a5a75161d789a3d9a4074ff9246f02776e7aef22a153213ecb1a378f5c94",
     "7ba7f3d19ba1b28c81f6494ad27c1cd4bcd9c12e53a3b73fa1826ef0f6984de2",
-    "830a3ad5ca4abeb043aa4fd8eea6ea3933eaadf4aa0e15faeb564e5b22419944"
+    "830a3ad5ca4abeb043aa4fd8eea6ea3933eaadf4aa0e15faeb564e5b22419944",
+    "5ade8e83315eb9e218e7d1fddfae2fe76fdd7f2620f7864deb0a62891fc66266",
+    "1c572abdb59ab32b578e858f26478c3a6ee65d4a29426db98856cf41cc847edb",
+    "d3d1d3d6ee03f9d77be3e03a7b0915105e5481b99036db265fc210fa59be7a4e",
+    "4dd4fd9c55ac6c98a8780a1815602c3c974e738cb03b2684f265560528b6a406"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "This is Microsoft’s new Windows 11 wallpaper",
-      "title_ko": "이것은 Microsoft의 새로운 Windows 11 배경화면입니다",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-      "ts": 1797012799
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "以色列新防长：无意吞并加沙土地，恢复打击定居者暴力",
-      "title_ko": "이스라엘 신임 국방장관: 가자지구 합병 의사 없음, 정착민 폭력에 맞서 싸우기 시작",
-      "url": "https://wallstreetcn.com/livenews/3214266",
-      "ts": 1797012802
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "马斯克否认SpaceX与特斯拉合并估值谈判内幕",
@@ -15004,6 +14990,20 @@
       "title_ko": "'7조원 수주전 열린다'…내년 송파 정비사업에 건설사 집결",
       "url": "https://www.news1.kr/realestate/general/6385157",
       "ts": 1797194122
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "오픈AI·메타는 한국시장 파고드는데…카카오의 시계는 멈췄다",
+      "title_ko": "오픈AI·메타는 한국시장 파고드는데…카카오의 시계는 멈췄다",
+      "url": "https://www.news1.kr/it-science/internet-platform/6384343",
+      "ts": 1797194273
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Oracle, Kestra Medical Technologies On Deck Monday As Cloud, Growth Face Test",
+      "title_ko": "오라클·케스트라 메디컬 테크놀로지스 월요일 실적 발표, 클라우드 및 성장성 시험대 진입",
+      "url": "https://www.benzinga.com/news/26/12/64105421/oracle-kestra-medical-technologies-on-deck-monday-as-cloud-growth-face-test",
+      "ts": 1797194276
     }
   ]
 }
