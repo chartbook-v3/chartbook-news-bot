@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797176187,
+  "updated_at": 1797176344,
   "id_hashes": [
-    "530de477162b991a8e1c5619d132f1d4d10c6622694a50ef1b4e0de3cea442ac",
-    "b48cbd02fad35529b59b9c63962e506dc618490008e67e89c3aab23e67abdd6c",
     "ad2cc4d895c6a7e050f2b6b1433cbf1aa88f12d8ce5fdb04b641da0f60fc18c1",
     "5dbea85a3f5c0308e4fc9d75eb600346dd0357c6a41f176386ed39d69fb9235c",
     "a1dc0b342d67fcb73cbb504bb7ded10be6db8a4294ed6731a3ec926f15c50b07",
@@ -4000,11 +3998,11 @@
     "621009904fa63a1617a5adc45e5d94ccbff0e2fa48cebdce31e9f359438d573e",
     "24273a26fdb34655a08829cd3daffb512758650d7d141be1a57ce07590903e85",
     "19b1215a70a218b0052635b04a8a08aa4c757aae5d2908223fe979d3b824f575",
-    "152f1274c060be8648ca5a99ea21496e10841ad2251948584c8f0f1b9f577686"
+    "152f1274c060be8648ca5a99ea21496e10841ad2251948584c8f0f1b9f577686",
+    "574a3148a98b18bcac9b70a8932fc366fceb7787c0188bb09cefdb300add0a23",
+    "4cbf4b68ba0a03d454e1328adcde8423ceaa90a05736ba72ba4c69718cfbb4c3"
   ],
   "title_hashes": [
-    "ee86d0e3ac791d09c3005c784f1e21d411093599791d46e9c4444ee4f7bc97d1",
-    "815c84de5e50da923663ec440d5c4720f88369638a0c68bfb404aec7c6f64f8d",
     "ac73dfcb2d56aceb498b5c700ac187ed24c75ddc1b559bea1b451f70e1f623b9",
     "6ada7318a1c90d58abe3193ba4954d78d19f45982d01bf1dd2f11bbd7919ba46",
     "9833d5649ee3ca1be6d230013966e46e3598fd2c5861c300d34dc86e6f8e53fd",
@@ -8002,16 +8000,11 @@
     "3090dac82112a155898a665d75f9409f0abbdccb4fff8b5f928539564abd4b01",
     "f76f3e30a3a8059322278c324caf311ab999d3afae1cbd36cc1825f219f50d2b",
     "6a979f0812c43774377f8226825354b13881c9c8e6178f11a4e86fc1deb0cd1f",
-    "d932763e9ec0935de1525dc81e050e36a9a0021109ab1591f4e971367a3cec7c"
+    "d932763e9ec0935de1525dc81e050e36a9a0021109ab1591f4e971367a3cec7c",
+    "a10e7c9012b0982914b320a7e8cf326e39d8c94aedecc98be8348f71e3ae7df6",
+    "28abeeff9b2b100fbd7a596d74af1b522dd492706257201cfa4d66f71cccd582"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Apple Has Crushed It's Mag7 Peers This Year. What to Watch For in 2027.",
-      "title_ko": "Apple은 올해 Mag7 동료를 압도했습니다. 2027년에 주목해야 할 것",
-      "url": "https://www.barrons.com/investor-circle/community/apple-has-crushed-its-mag7-peers-this-year-what-to-watch-for-in-2027-165",
-      "ts": 1797005921
-    },
     {
       "source": "Benzinga",
       "title_en": "ExxonMobil Stock Slides As Crude Oil Selloff Weighs On Energy Sector",
@@ -15004,6 +14997,13 @@
       "title_ko": "구글의 '안티그래비티' AI 코딩 툴, SSD 수명 단축 논란…사용자 1명당 210TB 쓰기 기록 확인",
       "url": "https://wccftech.com/googles-antigravity-ai-coding-tool-is-reportedly-wearing-down-ssds-with-one-user-recording-a-staggering-210tb-of-writes/",
       "ts": 1797175717
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "The Iran war has cost the typical American family $2,337, says top economist",
+      "title_ko": "유명 경제학자 \"이란 전쟁으로 미국 가구당 2,337달러 비용 발생\"",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9cc08a64-54de-4f22-8887-482c2f057515&mod=mw_rss_bulletins",
+      "ts": 1797176282
     }
   ]
 }
