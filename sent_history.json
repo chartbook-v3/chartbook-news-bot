@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797163934,
+  "updated_at": 1797164082,
   "id_hashes": [
-    "4cdaec351630cc44f46c6b7e757b6b66facc5f11361fa9e4cb2181492ce23011",
     "66debc8ebc7e04505e6d67818cd839f6a83df49df09c38c578c4998634dee8f2",
     "24bc1921c6e5356afc45c0d96ec5c509d55b7e4afc129469827c7738466383ce",
     "00d56b240d2d8f6e0aca86089caa5bad7df25de907ee42ac27253561c5da73d0",
@@ -4000,10 +3999,10 @@
     "05637ab556dbdddb3a1aa19e5b59bc076aabf6d61c723254f62b5e98f47a9de2",
     "110bbc2bea85d3eb1d9f87f0a97b03500871f6935eb312870fab5dee2d2a36c7",
     "5449a1f846c335cd2767798ea69968e50f642c7c607bc816418c954ba7593e98",
-    "473958edd32d8332c3aa65e204ba78de8d496e88e9905ebcc28c4bdceb79bd1d"
+    "473958edd32d8332c3aa65e204ba78de8d496e88e9905ebcc28c4bdceb79bd1d",
+    "edb467fd2fcdf065d27ec70cc3c0aa1198d133e27713425f060e1099d197f329"
   ],
   "title_hashes": [
-    "5c190c1b9e2e28c8ffcfe2c0cfec8d36e599957380519b464ab385da5af66ebf",
     "662bdaaad0c428841538767a28bbb818c4ad384da2ab6f13f3d617772e973f83",
     "1840c18e2c505d485726eabd974e6ce07d6292ce309ef1bc8d6f5470348284d8",
     "3388bd45868ba56b5e6b0f77e05f482f8038fd0c877bb443cbef50cba1f20481",
@@ -8002,16 +8001,10 @@
     "a897da826c39a31abfe86121fdd52e1408bfeed9cebd175ffa562c012595895c",
     "0991ce8dafb6eee5ae6bf5efae9572a746c8898ce0f2ffbad30be1123e7b8011",
     "8cde0e3b7072d8eef3551b693411268f2d1f2dfc82a07af10ab7ccb5dff04512",
-    "f4471836ab5dc51777a96d064097673f893d192bfec0ab685c61a44e766fb535"
+    "f4471836ab5dc51777a96d064097673f893d192bfec0ab685c61a44e766fb535",
+    "39a1f0f39fa694311975b032a52606e32c7cb9250d743f38a767533b6e5c1959"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Russia's Novak: Russia to expand gas export capacity to Central Asia",
-      "title_ko": "러시아 Novak: 러시아, 중앙아시아로 가스 수출 역량 확대",
-      "url": "https://www.financialjuice.com/News/9890577/Russias-Novak-Russia-to-expand-gas-export-capacity-to-Central-Asia.aspx?xy=rss",
-      "ts": 1797003137
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇺🇸 NASDAQ TO LAUNCH 24/7 TOKENIZED STOCK TRADING IN Q2 2027.",
@@ -15004,6 +14997,13 @@
       "title_ko": "기술 리포팅을 시스템 내 실시간 신호로 전환하는 솔루션 출시",
       "url": "https://www.digitimes.com/services/newsfeed-api/",
       "ts": 1797163656
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
+      "title_ko": "바이두, 엔비디아 제재 품목 B300 GPU 6,144개로 AI 학습 정황 포착…딥시크 V3 대비 3배 규모",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3",
+      "ts": 1797163956
     }
   ]
 }
