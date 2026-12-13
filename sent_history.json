@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797156108,
+  "updated_at": 1797156262,
   "id_hashes": [
-    "30a5b7bddcc74c39df60cb4f6493e17fa3d5f4ce348a0838d2becbb90e1471c6",
-    "eba50957658541655fd7d4e0640f614fff5fec24989ee7aa36ccd90fcb0d2f04",
-    "a3fa46e83312db8dc377029d599ffa12990d78ad0c569857ec67b19a4568061e",
-    "369e0489683c967b4518218d14d36789c56f80baf0cfee5ba766bf26e4b55b85",
-    "097fa1c19cbff9142065e06d1b1ebe5536ca2ada7bad03759f80535c3c63ac9b",
-    "eb88821854d102034dca838eec0a0f37dfd2cb4dec3829c2d50964d8d420a628",
     "e9e11a5d5a0143942eecc753b63ddb457ae7a61ff792a4f6ad8acac7016de5a1",
     "cec205260a8d21054ad55ec7383d56c72c97a147f19e75ef8603e187948be3cf",
     "8df8bd53502368bd0e52016ce29521924307f6b35e008b19dd41b46e4c511d07",
@@ -4000,15 +3994,15 @@
     "ea6edb7cf5063f40531d3a3921a4d4da2dc4b7f4090fec21bcc869187556884a",
     "32ab7b576d876129aa226401f8b6f5cba41779d13d50a8e4759c4f9180040c9d",
     "2f42d695a2628b28874516e626aee126a058f6858a4e716c615d22a864baca17",
-    "00ebe749e216b5c4c2ab84b3a29ab29fea8b3e9a9d1324c927a5aa207fdcabd5"
+    "00ebe749e216b5c4c2ab84b3a29ab29fea8b3e9a9d1324c927a5aa207fdcabd5",
+    "4f6fb49328af9e36c3af163e3d112d90e1b6ab8fb788b8616b3cf2cca8f2d3e0",
+    "e85c2c587d9cadae322a1d5f5b7c0b5239be66b643403bcf6111f9d816688163",
+    "3a50d29b53b223a713dd31f0e72d034d9adaaee00fe75b1600c23c48d3578c13",
+    "061ad0d9a49c14f5ae2dc9b065455cc4ed09efb8953b64840d59023fc801fe4b",
+    "6c1459cc7914e2cbbb06a79b94457301c318b690f3426a7d7dfdaa377f8c9c6f",
+    "6f74dfba53450f8b6372593b41778226883a574a5c5be13f21fe2e678df8ca19"
   ],
   "title_hashes": [
-    "a0c6fbb1f6a40e06dc2da15406c2d15c0d70e9a335d8317eb98ad066cda2ad47",
-    "7ff03ecbfcc9788281b97e12241b57ad7f10eeb9a4d86721b6aa1e63d8132866",
-    "e59a0edf3760ef58a3f63772a0660a3d4daee9daf143be08e94308d2e8a57cf1",
-    "3dd9d799dcb8d1fe728f9e7e0bf1ba66eeec0d1f459241360224f72df17258d7",
-    "88a69904a05d51f292ce730833eea318c4cfb4d49ecf6da042587502e5c722b7",
-    "1f17de759de754be680614f44ed1e8a5045b5bcae1f7353890ca0680d5a9bc48",
     "f8087515278bcf65eb98ab70a95e67bdafa03154337041f97d857745e85d61e3",
     "b7a48fa8754dd3d325ce94a8c6e3cfa2dcf7ede2c51c451ec4fb81a4bb42ef4e",
     "aac3299fec0a8ab28b3cc3bd9ec1b8331afc915bfbf69b72af600d93ac3b5476",
@@ -8002,23 +7996,15 @@
     "44c03ad5665f28523022fca17702287426c7c6376e9a916fe0ab30d00971bf96",
     "0339c90ee5298f74df886c21716f041b5f4d46add3eff9d8e634fa2d30a1e1cb",
     "af31551e7ad070b8883277ff3d0af19a7e96b984d318992f48fc3e83ee9fae02",
-    "6dad43830ad7c75ef425547de97af8cbfa5a46b6c2e3d4756f1ea4698b5a5e07"
+    "6dad43830ad7c75ef425547de97af8cbfa5a46b6c2e3d4756f1ea4698b5a5e07",
+    "5680bfe0f863a9f1b3ee8823ed2036f5cf801badab7dd3a979807ab7308588dd",
+    "2650fab6944700f48888d1dd05ee1831f1d587c7acff159ba625ff8925a47c57",
+    "b8ecdba578c86732ddab537c639abafc537e1fe87b61d549d94f11c5ea3c302e",
+    "43bfb760d12e79825a8db84f9761ace2a03c43885ceda9e61c2ad54198c0311d",
+    "5789e65d4ff132d365a048e28854ff0667395a1d47cc183920b7f9d23c144702",
+    "69b40dc8175df133af52167d91898836bf57ee11dd8620a53c9fe4a9cf00cf1d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "2026 tech gift guide for Apple users",
-      "title_ko": "Apple 사용자를 위한 2026년 기술 선물 가이드",
-      "url": "https://9to5mac.com/2026/12/11/2026-tech-gift-guide-for-apple-users-personally-tested-and-recommended/",
-      "ts": 1797001508
-    },
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Linux-based media player brings native Dolby Vision and HDR10+ to PCs for 4K viewing — supports Nvidia, AMD, and Intel graphics, also supports 3D playback and lossless audio pass-through",
-      "title_ko": "리눅스 기반 미디어 플레이어, PC용 돌비 비전·HDR10+ 4K 재생 지원…엔비디아·AMD·인텔 그래픽 및 3D·무손실 오디오 호환",
-      "url": "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through",
-      "ts": 1797001515
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国地区银行股指数势将迈入熊市，受网络安全风险和利率忧虑影响",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프, G20 정상회의 앞두고 젤렌스키에 평화 협상 촉구",
       "url": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
       "ts": 1797155637
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Russia Now Has Sarmat Missile System on Combat Duty, Putin Says",
+      "title_ko": "푸틴 \"러시아, 사르마트 미사일 시스템 실전 배치 완료\"",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
+      "ts": 1797156133
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump Weekend Recap: Shutdown Deal, Ukraine Talks, Kash Patel Disclosure And Senate Vote - Direxion Daily",
+      "title_ko": "트럼프 주말 주요 이슈: 셧다운 합의·우크라이나 회담·캐시 파텔 지명·상원 표결 등 주목",
+      "url": "https://www.benzinga.com/news/politics/26/12/64104611/trump-weekend-recap-government-funding-ukraine-kash-patel-senate-vote",
+      "ts": 1797156261
     }
   ]
 }
