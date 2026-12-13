@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797172566,
+  "updated_at": 1797172716,
   "id_hashes": [
-    "3499432db30c6834425c0e52ad7b8d160652111b3ab61f41e4cf4499b2b57c70",
-    "4f5a1ff8dfc075ee71a0cb357d4400e9714fd9bb158113aafbbfba82c5d3eab3",
     "26961b1e52e91068a4015665b3b84ee0f5a01c3b119b1242aa26dda87a1875cc",
     "6ea3bb21e0b750d858c54ef9cf51252b1f77e74fab00760a1b10fec371cc614a",
     "e9488a427b3ef7c838436ab8338cbc61a888e4d8f07b50a5cc7bbc7ffcef0d03",
@@ -4000,11 +3998,11 @@
     "45e4670f5c5e7dbd11b303949e1859139aa38adb81b63fa4849530b2fc24e49c",
     "1cce0ad87d87dd5de0eae48a865f067b84125a771ddff2a7ef6e93a7fc0f2a75",
     "0b5de8d2bd9f960de55eb038541ef3c1e07e30d97a15bc4f82c586fbbe1d658a",
-    "d62c506596372cf5ffbbcada6104eb96330c4b1fbd808dfad78ded1d02ec82ae"
+    "d62c506596372cf5ffbbcada6104eb96330c4b1fbd808dfad78ded1d02ec82ae",
+    "cfe36822bddc8981b68825f72201d73ed4a9a8bdf52ee24682d95eb176e638da",
+    "4da3f52a78e63fb4123a9dfb308033eba7e9edf21efee389d8237611b5ec7b10"
   ],
   "title_hashes": [
-    "5cfcb6af43d12f133c19ec842769697da431580eefb426af8817131bc42de2bc",
-    "d06e9244beeaafd00a39a69764b15caaa21c6a187c5eba5f985fa59267c2372e",
     "8c824954eceffcf5562c4e3d6245ef0a5d9f86a47e953ae8086d1ef95df4f04c",
     "7dd094cd63967bc248bff1757ac402582d108d45dfcbf0a6ad9339779861cbd4",
     "284e64f73a707a37e81ba8b38f413ee96012f6afd5a7e47157a73d617bca9588",
@@ -8002,16 +8000,11 @@
     "4739253c9daa41b2aaa4bcbbc28f84f886f2b74474161b8c68ed1037a39aae3e",
     "7772887520ea0a84c153c66735e24b54cfdcbb7cfb1d1284444c5a4f75b0ef62",
     "54c5fadae884eacd0a4ad0fba8dffaf1e6e5774ebe16683f69032d4a7e825998",
-    "53ac648b963524d34bc6f67d0f6192d38ba907f4abd3612f65ea01952533b51e"
+    "53ac648b963524d34bc6f67d0f6192d38ba907f4abd3612f65ea01952533b51e",
+    "297e044c7458363e670a928676a4474cdbc1c9d8011df7a8a49150b483816c2a",
+    "5bfaa01b611a58922e573e0421a63fc7bf6dee199889f7f5efab30cbd6acf57b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 US REGULATORS PREPARE NEW CRYPTO REGULATIONS FOR 2027 DESPITE CONGRESS FAILING TO PASS MAJOR CRYPTOCURRENCY LEGISLATION.",
-      "title_ko": "최근: 🇺🇸 미국 규제 당국은 의회가 주요 암호화폐 법안을 통과시키지 못했음에도 불구하고 2027년에 대한 새로운 암호화폐 규정을 준비합니다",
-      "url": "https://t.me/marketfeed/1095251",
-      "ts": 1797004995
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美联储Barkin：倾向于对加息采取缓慢且稳步的方法",
@@ -15004,6 +14997,13 @@
       "title_ko": "우크라이나 개발자, 클로드 코드 활용해 25일 만에 1:1 키이우 방공 게임 개발… \"실제 공습 대응 위한 통제감 제공\"",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
       "ts": 1797172267
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Anthropic CEO Dario Amodei Thinks AI Could End Humanity: He Turns to Horses to Calm Himself - ‘It Sounds",
+      "title_ko": "앤스로픽 CEO 다리오 아모데이 \"AI가 인류 멸망시킬 수도\"...불안감에 승마로 마음 달래며 '눈길'",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64104974/anthropic-ceo-dario-amodei-thinks-ai-could-end-humanity-he-turns-to-horses-to-calm-himself-it-sounds-crazy-but-its-surprisingly-effective",
+      "ts": 1797172595
     }
   ]
 }
