@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797194277,
+  "updated_at": 1797194432,
   "id_hashes": [
-    "dec2445d935ce34139b21ed410ded7c00eb5d6e6174639681d4b2e8002b63f63",
-    "eebba1e66d943cf9bcf12bdb457c1596109c9b34d1b0fbf8308d2acbfa4162eb",
-    "341a51cee1c83196bb7fbec6cf2f18a5cc4e3152a9f8a51a20a54e32d343fc02",
-    "9378ac842d679fa95efc9e0f8c185be5003580b998ef3e66cd83e51cea5db8eb",
     "32c5a5698f4a75a031b8cb18ec07feb2f1656dbb1edbfa0c7a15f9c7ab420af0",
     "5df558d955f3384a2fb2f34e2fdee39fc922e836687a41b9a077c7aeaaea47f9",
     "754bb340904131d0a83df7053e6d01cf0312e58f5ad7b2651a55723bfb7a1d46",
@@ -4000,13 +3996,13 @@
     "64db8b588e14773ac9c28b85ad45ee71643c61f7eacaf60772f17effe9af15d0",
     "fbc0095968f8b5238427094078b6b4414ce1ed4c1bbe085647babbd54eb78733",
     "7422ef7e5abaf15a51d3a902d39df315332e5ebce3f1032247b72796128bdff5",
-    "13c60313e89f08e680447c32685570f6e69c77f79fb0c998983be24ff9c8b974"
+    "13c60313e89f08e680447c32685570f6e69c77f79fb0c998983be24ff9c8b974",
+    "a94ddd2e9d23e34b62461b954f84363e8aad82cd0d7f6d207ea8e897d7a51854",
+    "799ce4c260fd227aef10781c93f64ca59f38893b0837a5a8d7edbbcd4471025f",
+    "9614af7aa82baf4aad9d419fc8e6612a0c26f55481c2e0da357d2c6f601f22a3",
+    "d16d6b3eead221c06921927e1a5f149d7aa1992b721516c18042bcaa98f4cb1e"
   ],
   "title_hashes": [
-    "f687063baf7e7b512655bd284fc932b9adf4e5488a4931318eed573b60d532ba",
-    "fa73b27e2a2c4611ac6d22b78ea4eefab9917dbf6aeac5595d88c93f4b97a7f6",
-    "430da0d73632c9256dc5ae32e3cb81b0fc7d5aab88d1ed040ff2a735a3d1618c",
-    "f0092c1c7e9ee918bdc2174e96b9dcd5d7ac861140060a7603667ea3c143c8a1",
     "cc05741359a65c3d9ebc2727405edee09a784b2916e71c2cfd0c4068abb2a44c",
     "3067e07868ba18d3af3cfcb89bc48663a6e375d0cf162141af0601f673b10fc3",
     "4ab501e761ad7e7659c48f3af41cb1907790d0239438072d4aafdbbe25b256bc",
@@ -8002,16 +7998,13 @@
     "5ade8e83315eb9e218e7d1fddfae2fe76fdd7f2620f7864deb0a62891fc66266",
     "1c572abdb59ab32b578e858f26478c3a6ee65d4a29426db98856cf41cc847edb",
     "d3d1d3d6ee03f9d77be3e03a7b0915105e5481b99036db265fc210fa59be7a4e",
-    "4dd4fd9c55ac6c98a8780a1815602c3c974e738cb03b2684f265560528b6a406"
+    "4dd4fd9c55ac6c98a8780a1815602c3c974e738cb03b2684f265560528b6a406",
+    "621e2d2ff60cbebd1aa1491ef3af5fde6fa7be77c428f5ec6f8d45a2036fe1b7",
+    "f9a4b5c16337f67a9eae9db76935eadcd87ad09f59bd680738122a0a525730bc",
+    "f244fa08068bb8e8c08c3b11ea5e698305e54d2bd36b5ff60eab2738bbd83935",
+    "7b3350ec656406e25e7f23519d76304a3ed2906d985a02e1f874d5181aea52d5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "马斯克否认SpaceX与特斯拉合并估值谈判内幕",
-      "title_ko": "머스크는 SpaceX, Tesla 합병 가치 협상에 대한 내부 정보를 거부",
-      "url": "https://wallstreetcn.com/livenews/3214267",
-      "ts": 1797012805
-    },
     {
       "source": "MarketFeed",
       "title_en": "FRANCE FINANCE MINISTER LESCURE: FRENCH GOVERNMENT FACES 6 NO-CONFIDENCE VOTES, 2 ON MONDAY",
@@ -15004,6 +14997,13 @@
       "title_ko": "오라클·케스트라 메디컬 테크놀로지스 월요일 실적 발표, 클라우드 및 성장성 시험대 진입",
       "url": "https://www.benzinga.com/news/26/12/64105421/oracle-kestra-medical-technologies-on-deck-monday-as-cloud-growth-face-test",
       "ts": 1797194276
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Stock Futures Poised to Trade Ahead of Oracle, Micron Earnings",
+      "title_ko": "미 증시 선물, 오라클·마이크론 실적 발표 앞두고 보합세",
+      "url": "https://www.barrons.com/articles/stock-futures-sunday-trading-4ad67214",
+      "ts": 1797194431
     }
   ]
 }
