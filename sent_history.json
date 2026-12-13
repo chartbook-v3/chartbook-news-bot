@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797193067,
+  "updated_at": 1797193219,
   "id_hashes": [
-    "0844b7fb10a6bf89219670163f68b54727230efc506d63b11255743b2a9bcd72",
-    "23330a00efd8a2f80ee20a8eae6a6e5dfd7c06c393144c804868f174ad69191c",
-    "3bce986398fcd579f5b1ada818a052fc92c74736aae161937edf77fe02a4b6c9",
-    "5c7d44072d89ac46cea6498e478eec536d5ae75c5fad18b7a6bbe61c1514cd25",
     "cbfe986e4ea1cf6f1d7621b916baee0a9d0eb3d9595ab39b8d9eba4faf1e202b",
     "b8101f6207102b44fe4552129c9b992368119d762b3f10de1a0bb42055decefb",
     "5f38351dde07d8804251bf77aa3f5e40bcc88a8889a5a72533e2e384e8d795fb",
@@ -4000,12 +3996,13 @@
     "67e1b82dbf653a3c2f438acf74a09d0205df365d069be1a51613627346ea56c8",
     "4e95b6c269b2c125d5542fb3c3fda1b871ea60473a8fb20dde4b9cce5bde1e3e",
     "01504f0307f57e16a031b0dfc7d59158b14e89250835d526507728ce3ebf5373",
-    "ba2fb984832a25a19b27f166e4fed81316b2d743f15c71cb9c43b137edb10173"
+    "ba2fb984832a25a19b27f166e4fed81316b2d743f15c71cb9c43b137edb10173",
+    "f1edf8aaaec0671f2ebb1a6f8032d415b36b335625881d24c9041a2445488689",
+    "41730f3915ad8e863b15cbf8a8028c20883e4a03dcfd900c35bf0077b3adec61",
+    "f018b74bd8e43a3caad7e3ee11dff41f68483c507f212be2f09d656b2e0adc6e",
+    "625943cc8ad496fbdbe43a2a731b405003f13720bf184a755d93207d107a22e7"
   ],
   "title_hashes": [
-    "c0b63b9caf6534de8a7c219c63d97ccf195fc37819dca5b26f61d7b62cc6d553",
-    "659bfda1a5745fc57ce154c26d07ca6e3d242b7542ee4af0fa4d90f43f1e910d",
-    "a0bc8afd769f80088d1a6699d9288bd6d14cab66b9ef494fe5c641fdcb809c0e",
     "6b7fd0b1fe7d2919a8895cc7daf5cdde3514fd04d0745bf9fb674384b00baf7c",
     "99a8b8d70a0477c29822b57bc2f68855b3d99af850ab68af946ea9e340f76216",
     "f611392a7f1b942da4a8e51c79da7c357f86a4f32ee59ab8b91f2b2692e0a8c7",
@@ -8002,16 +7999,12 @@
     "25fb2b90e1a4ffc9d1f68484e6434529b36be77ce8295edda831cc58a6615d0d",
     "10ed619cfb5bdf3c4cea4ebd71d9bf008d7a4f019eef905bf287ca3ef941b32a",
     "fc1e6dde2627981497b86a8ad9d578b3152a50e7d37d1eef71e8b6b9f09ed10e",
-    "ba879847f94a5f1cf0e28cbecfed288d30fe8d7bbf65377be094e4163996c8f3"
+    "ba879847f94a5f1cf0e28cbecfed288d30fe8d7bbf65377be094e4163996c8f3",
+    "e5d5a8edce28398a8c5577cbd6293fc260ed30b09c3fc45bbd7879b8f7ac59c0",
+    "8495c683c2d44212a545fc35fb0d609e1656ab81fe59a93e9e375c91fba61733",
+    "3a4a335fbd87bc50185f88ea89999aaeaf0ecdabadaa4838eeefb08865faf354"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "Meta首席AI官Alexandr Wang：我们推出PSIVal，这是一个面向个人AI智能体的新基准测试。\n\n我们希望人们能够把工作交出去，从而腾出时间。\n\n为实现这一点，智能体需要具备强大的记忆能力、适应能力和判断力...",
-      "title_ko": "Meta 최고 AI 책임자 Alexandr Wang: 개인 AI 에이전트를 위한 새로운 벤치마크 테스트인 PSIVal을 출시합니다. 우리는 사람들이 업무를 중단하고 시간을 자유롭게 사용할 수 있기를 바랍니다. 이를 위해서는 에이전트가 강력한 기억력, 적응력, 판단력을 갖추어야 합니다",
-      "url": "https://wallstreetcn.com/livenews/3214262",
-      "ts": 1797012275
-    },
     {
       "source": "Benzinga",
       "title_en": "Broadcom Stock Hits Highest Level Since November as AI Boom Keeps Buyers Coming: What's Going On?",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 \"원유 쿼터 갈등에도 OPEC 회원국 지위 유지\"",
       "url": "https://www.bloomberg.com/news/articles/2026-12-13/iraq-says-it-will-remain-opec-member-despite-oil-quotas-deadlock",
       "ts": 1797193066
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Treasury Bond Market’s Revived Connection With Stocks Puts AI in Focus",
+      "title_ko": "미 국채 시장과 주식 시장 상관관계 부활, AI 섹터 주목도 급증",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus",
+      "ts": 1797193218
     }
   ]
 }
