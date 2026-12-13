@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797192771,
+  "updated_at": 1797192918,
   "id_hashes": [
-    "8fa1c39f6dba0f65afe7e272480c37c5c9bf74c305f9e1c0abd8efa87fc1944f",
-    "b41ef9aaf738255a78d238c930a4cdd7d28b71c354652941a04e6ab6d84a8009",
-    "30c3b96cc448c1562a74f93417ab34374e7f84b29f9ec9e96f9734638ae6aa5a",
     "b07dc8fc76fc3589f384eb653b20ec8039db311508713468972f7e5b2476d5d4",
     "88dd1bc3248305ea34017aadda5eeeb2a715b49ab2fb2efcf61bc2bed463a691",
     "0844b7fb10a6bf89219670163f68b54727230efc506d63b11255743b2a9bcd72",
@@ -4000,12 +3997,12 @@
     "0a404eac4454a0d018c97621582a78a2c1c6b42e57e83ed7c9e461c8d7936908",
     "641b755c60433e92b2005dcc2f558329f978ae66cb7a63108366bcf25815f0f6",
     "8558b23744017c81eeb37213e9157dca03a94af2bcbef9039adce661baf2b507",
-    "ec5729bc7988ec549c33bc5c4e2e1593e9a869ad7ef11492c855e0026777cc9d"
+    "ec5729bc7988ec549c33bc5c4e2e1593e9a869ad7ef11492c855e0026777cc9d",
+    "6efa8ae3643c88fab4b97d6563768755ab9925d39510a08cf0f741a775d00428",
+    "67e1b82dbf653a3c2f438acf74a09d0205df365d069be1a51613627346ea56c8",
+    "4e95b6c269b2c125d5542fb3c3fda1b871ea60473a8fb20dde4b9cce5bde1e3e"
   ],
   "title_hashes": [
-    "fd3ad71b08f8fcb9e2fd5ab6a199fc328de6b166506b8a4fb708c2d34da526d1",
-    "dfefc0e27e52e0f3bbd6fb76b81f97d53e6902c640f5acd7ff35225769096ee6",
-    "4a01733dca0c7df61a4ce2cab8f06c49628c037a65df7bfc8e03780453442755",
     "024ead877635dfe433ab16534a26b95a0746b2a5c1bccbb67a45e8f4ba32e901",
     "7c60b925e6ed8a9e2af56b7ea1b07db664577d3f1ed98c69881a9d8d3df85b33",
     "c0b63b9caf6534de8a7c219c63d97ccf195fc37819dca5b26f61d7b62cc6d553",
@@ -8002,16 +7999,12 @@
     "a1be3a430881c2b7a2923f91d44990e7c2affde7791ed1465e0543ff264fa7a8",
     "d18ec0761ee56ca589d4676f96ffc7e08011ae8e32d6f1c07adfe14d17186639",
     "91fd0240d45f59715f256bff961916e2a442d2b60547c94371b61483a0f6c4b4",
-    "422af7ca179362526aad6cde45b82927978c5d4c6b496bbc7a65099b2df76d51"
+    "422af7ca179362526aad6cde45b82927978c5d4c6b496bbc7a65099b2df76d51",
+    "e66c98ec90fbf72a59bc957a68dc478f2b567084527ab34d7f0e3b98c1410f1a",
+    "25fb2b90e1a4ffc9d1f68484e6434529b36be77ce8295edda831cc58a6615d0d",
+    "10ed619cfb5bdf3c4cea4ebd71d9bf008d7a4f019eef905bf287ca3ef941b32a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US BAKER HUGHES RIG COUNT 11-DEC: 608 (PREV 607)",
-      "title_ko": "미 베이커휴즈 12월 11일 기준 원유 시추기 가동 수 608기 (전주 607기)",
-      "url": "https://t.me/marketfeed/1095292",
-      "ts": 1797012183
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "俄罗斯卢克石油表态后，雪佛龙称：与伊拉克就西古尔纳2号股权谈判继续",
@@ -15004,6 +14997,13 @@
       "title_ko": "아이젠코트 이스라엘 총리, 이달 플로리다서 트럼프와 첫 회동 예정",
       "url": "https://www.news1.kr/world/middleeast-africa/6385283",
       "ts": 1797192624
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPAN'S TOP FINANCIAL REGULATOR WILL USE AN \"AI INSPECTOR,\" WHICH IS EXPECTED TO AID IN MONITORING FINANCIAL INSTITUTIONS AND MARKETS, NIKKEI REPORTS.",
+      "title_ko": "일본 금융청, 금융기관 및 시장 감시 위해 'AI 검사관' 도입 예정 (닛케이)",
+      "url": "https://t.me/marketfeed/1095873",
+      "ts": 1797192855
     }
   ]
 }
