@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797146770,
+  "updated_at": 1797146916,
   "id_hashes": [
-    "3f0ad2333f88c88f8fea0cf8ea52db62bda19a5281222d88faf37f514282b994",
-    "49a8c1e5ff627c086fa0083c01f0dd7cb29eb19ba111a405f291914f48d2373f",
-    "86ae2f5f26de1c432ee5da4cd2c13af9ebf8a8b4b35d377b04e272b25b2ff31b",
     "0badce8e5a1203aef69786333f8624588368de8cca00b41d9992800d1d2d1be9",
     "6ae279210f5d3de8ff374e28f52d87212fd2c062b5ef607c975a275f17b9b151",
     "ebc5963fefdeb8a2505ef1d65c589e30b491baa2a4bbe4556a3ad8fd93959af6",
@@ -4000,12 +3997,12 @@
     "3db390f75a75c38ec0df60538f9fcfc1da4c02828b864a07fa2a73acf80eda19",
     "5fd5656fc21639db552cf422eb50a488df52d565731df3cc1955d9c0cb69445a",
     "6d608989478c38fe028ced9b544b423f7f9a257ee47590521e94d4729807eb50",
-    "a7c3a66775949637e60a5429ee7ccb0b9ab4446eecf870420f71ebe5b757fea0"
+    "a7c3a66775949637e60a5429ee7ccb0b9ab4446eecf870420f71ebe5b757fea0",
+    "3cb2973360e5b4736ec614e5b6ca37a0c60f76e905d9242367037c4f0252094e",
+    "7ed7c58dc88c56c34f94f0440db2dd2bc455ce6dd768d020906d17527559eef8",
+    "0271f1262ea6c5610e2d2621e20981bb8d12ca90ae8ab60ff31fde6a39421eb3"
   ],
   "title_hashes": [
-    "ffc4c9759c7129526ae244562e580a198fc0a3bc14a93dda60c62f20f7520871",
-    "31367407b95ec833d5c8fa645afcdfd4f31ff15d63dfa2166f2e8f4b01ba3676",
-    "75e9deba29d6248a47dfdd97d9ffbbed45342b4778fb1a7960e12af9d20c249d",
     "94426199be5d3c0d491cae528d31706c18fb2d4ec642b3c92d6dfe24905eab5b",
     "08475c6bc7384821b30e63d18dd469413058721d9fac789d11399acd07ce9843",
     "49cad62aadb3ab028f9956151a15e1c791a82b7777b6d3fc1b84f216568a4dd2",
@@ -8002,16 +7999,12 @@
     "94670bd92dfce65096613abaf9ebe9de8d2a8afe17d214f166348a0e93768bc1",
     "e8504b48f856a6747c11addb4c20f469084ef92adcf09f84e8155a67a313856c",
     "32179f52d167fa71f8ca5786ee304000e323ec2e0598ecc9e55bd6edbf0fd7f9",
-    "6ff4955fe6a6b8a96d93306665bc5573e1b0cd86ab963dc33a8acaf5564fa8a1"
+    "6ff4955fe6a6b8a96d93306665bc5573e1b0cd86ab963dc33a8acaf5564fa8a1",
+    "eee5380e5d1c946a8e065ff1863b01a6b736062d9d846c1681ab594a24bb55f9",
+    "50e2a8da1b425f2220a6f590791a7875127d07a8b3e83515fd7973f1fede28eb",
+    "49dad199fa614066557a9dddf80c8f141aba8be088d7e6a343d45dcbecd84709"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "戴尔科技美股盘前跌6.7%，恐将连续第二个交易日下跌，此前英伟达宣布改变商业模式。",
-      "title_ko": "델 테크놀로지스, 엔비디아 사업 모델 변경 여파에 프리마켓서 6.7% 급락…2거래일 연속 하락 전망",
-      "url": "https://wallstreetcn.com/livenews/3214180",
-      "ts": 1796999096
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 의원 \"이란 빈곤층, 중산층 및 상류층까지 확산…부패 및 민심 이반 심화 경고\"",
       "url": "https://t.me/marketfeed/1095776",
       "ts": 1797146735
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "5G 단독모드 켰는데 왜 LTE가…배터리도 오래간다는데, 5G SA를 둘러싼 궁금증",
+      "title_ko": "5G 단독모드 켰는데 왜 LTE가…배터리도 오래간다는데, 5G SA를 둘러싼 궁금증",
+      "url": "https://m.ddaily.co.kr/page/view/2026121315260948484",
+      "ts": 1797146791
     }
   ]
 }
