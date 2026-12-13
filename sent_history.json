@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797193970,
+  "updated_at": 1797194123,
   "id_hashes": [
-    "07b217c122091879232e420ae5e1ec2ba306f76c0a900597e9accc538890b108",
-    "5f4d479badb04eb9c8d95ad7cee26c278da1a14319eca9d22a51713f4893efca",
-    "3735d9f3ed622032c4f89b206db2630e0546c99480b346f3e5906988ce601c19",
-    "70e9a78707667877adc0b21bad072ba28084a0741647a71d7d518e8251e8a65e",
-    "9f83645ca4f2e6b659c86884ea53f447fdcc01c908658db7d828984d298f55ae",
     "059a8df418c08a792252f86ddf869efa9df85bc3d567f12e4283fb397563998f",
     "a885a211d684f42798fbe3a1200e0b30e21350499d709ee253ef1065fb9cb0b8",
     "a076ca3758b73adf30eb254239e446b9a7cda9af9aea54f3f511c363222f7763",
@@ -4000,14 +3995,14 @@
     "7fdd25bb76e4e19c07b3ac0de2f3c1a09aece47c7b42ccd01d3125e2e9bb3ea5",
     "dc700348ddaf61623d3d67b2b2dc48b573e37b66febf462b63aa3bcfd35c97b3",
     "f73f93ae335d5f2666d7c7460b53a6c426ab3b3f4c9ab71eda43328799630e26",
-    "d2089774abfa20edada8efb436e958974714fa54ee9c1464bcc9db5101b57954"
+    "d2089774abfa20edada8efb436e958974714fa54ee9c1464bcc9db5101b57954",
+    "46f0d73b4f121f27803236dcfbc56b6884bcafe756b211ac61212c00070398d4",
+    "d34094d231dd9e49476629d1c982ce7036d8e69adf745d7baa91f1a4d17a0cd0",
+    "cc61b64c49213598f6d711669aad1d3bf9fdc9b6c98cb821225ca6411f4c9d63",
+    "99a50820f349c058bd2a2451242aea7151ccb328e5db916a9ce68331a729830e",
+    "84e3187454764c7ee6e5923753611265583ff7160b4a7f699363f34a799e2960"
   ],
   "title_hashes": [
-    "6850a21dc5d2d27a81c20dc394bea8489eb89be6a82fdbdac233ff2ca70eaefe",
-    "80e41adb35d8f47b97fea09d2a235892c4a424dbee775c0388933f989ad1a5df",
-    "f14fca86d9e0e6ccd962919d33d1c8cfb5c76f50dc52dca90b581c8767c3e65b",
-    "24b9a48cf0a247053b19515f3189fa01f4bdecb336beb9580f9df6a892300218",
-    "5eb3617bf63aa0f6a170ff2499d574979618681cdc178257bd22e1ed7cfc90e5",
     "a9f71008cfb742b808f8bf250b22d664c3215cd3856eb64cc19c98588e2a869d",
     "bba531b1ad075cdf7adb6689be6de6d4fca60467c263ba301cb7a84844f3a2e4",
     "b46ef5ddbc233e449f2e468e8d146e1920923ae797830f51e9e9831c58fadc68",
@@ -8002,16 +7997,14 @@
     "0ad1246dbfa44eeeeff3c93f32f7dec5dda01407ba2f4d8e97c14130927ab17e",
     "4643e1b7c2815b872f9e1151e40af3e1a071c074ecf24673413fdd8a00248667",
     "7491a391d13d7f7d5899d6a67520829ebec61379ecd504f45ebee0a4a3a8de7a",
-    "a573856a50dac6ba6d56f62eac3c01a3d0629b4769a77872861b6f7d47c05b3d"
+    "a573856a50dac6ba6d56f62eac3c01a3d0629b4769a77872861b6f7d47c05b3d",
+    "af131d6b13535549dab16c1f09a457d882f5a4d73d24a02e8f24346db445886f",
+    "02d7dd1582023181823c43f3aeecfe6b602ac5569d562e0715b9bf5afb927bfe",
+    "cca8a5a75161d789a3d9a4074ff9246f02776e7aef22a153213ecb1a378f5c94",
+    "7ba7f3d19ba1b28c81f6494ad27c1cd4bcd9c12e53a3b73fa1826ef0f6984de2",
+    "830a3ad5ca4abeb043aa4fd8eea6ea3933eaadf4aa0e15faeb564e5b22419944"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketWatch",
-      "title_en": "Why the Fed changed its tune on inflation and started talking tough on rates",
-      "title_ko": "연준이 인플레이션에 대한 태도를 바꾸고 금리에 대해 강경하게 이야기하기 시작한 이유",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&mod=mw_rss_bulletins",
-      "ts": 1797012730
-    },
     {
       "source": "The Verge",
       "title_en": "This is Microsoft’s new Windows 11 wallpaper",
@@ -15004,6 +14997,13 @@
       "title_ko": "[단독]'8.32% 최대주주' 우리금융 우리사주조합, 독립이사 추천권 요구",
       "url": "https://www.news1.kr/finance/general-finance/6384083",
       "ts": 1797193666
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "'7조원 수주전 열린다'…내년 송파 정비사업에 건설사 집결",
+      "title_ko": "'7조원 수주전 열린다'…내년 송파 정비사업에 건설사 집결",
+      "url": "https://www.news1.kr/realestate/general/6385157",
+      "ts": 1797194122
     }
   ]
 }
