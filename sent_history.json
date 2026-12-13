@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797138233,
+  "updated_at": 1797138393,
   "id_hashes": [
-    "a101ed230e23505dd44e7e8a56060879e7a2e224b492b46df48b1e0de9c9c083",
-    "8a7cc8cad2b4b784a0cad3c6da004fda339c39202ff8d983d552a2799743ab23",
     "5f5b5ace9152cf76d6916400fd17c9dc5ecd1cef2e9f178e8a7d2c5c0eae66c0",
     "b0dab7bc07bbc3561c7119c54738e2d8be31fc7d29184131a83ec71c9f844543",
     "cb8a4ed15cd1810b4febc946981f555013ef0f3c10158f93763db231a1a6d484",
@@ -4000,11 +3998,11 @@
     "6f952410619538117a7aca75833909f76baa187b59c33b9577a1807905a61800",
     "7ef48d63651b77c0a6aefd9b09be20ed705d5c6d3388589b0da8a1acad6a4227",
     "3a68fbde5e1a4226029bf3fffc9792a896043675cca2902e2304215902c56b90",
-    "1958f5f2c9474f27dad93334a8603b1f5d2626136d184c0c62c975f4b95b6c0d"
+    "1958f5f2c9474f27dad93334a8603b1f5d2626136d184c0c62c975f4b95b6c0d",
+    "c00bd0b7128e61ba86d06d528874c03ac86c684321d81259e3b5d9b341238160",
+    "2ecedd1000ebfaf1b4768d7d619f140e41ae15237ce95f78ecac0485c4551ede"
   ],
   "title_hashes": [
-    "c89b99870f600064ac964ff111c1d952bd3a2f58c1a678bb1971fb06aee0e3a9",
-    "e33a1add93724e3e26ad89a0ce1e8a7421dcf50699ca27b9f58309166da25582",
     "77d34c6caae0f36abf9b8bc5e8d1ca24236cfda330e0961e0c1ecb46f26a6948",
     "3718d389b0d5a885589a224705d4d643ec768261d9cf810cdec9af171d122fef",
     "ae9514466ae4ba11b1a0492e82540378015bc6561266a389ad02c503f478bb70",
@@ -8002,23 +8000,11 @@
     "4b15c43adb2dc187ce6d6c197e43f425923d104fda563a567aa0f88711a882e7",
     "5760ac80380b9539945e6f848cb8a360f5dad317bfe463b70d1f8c1160e44a86",
     "6e5c6bfd4b773a84342685b718c2e072fc3737a918ad7085db98758aa21fc29f",
-    "8028d617dbaf9e7500b15fe0878b93e36309c5b9dde933b013dfd7e914afd736"
+    "8028d617dbaf9e7500b15fe0878b93e36309c5b9dde933b013dfd7e914afd736",
+    "1850fc161ad7b45ef7579d75293d99c7ac4a11d5d14a53ba0f7cf93cb3ee0ab6",
+    "3b1066e550da99c92bec3e9f2c0d886f60d5cd22ef2400f42a27db370fab7179"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "[단독] 한국앤컴퍼니, 이사 보수한도 소송 2심도 패소…法 \"조현범 의결권 제한 대상\"",
-      "title_ko": "[단독] 한국앤컴퍼니, 이사 보수한도 소송 2심도 패소…法 \"조현범 의결권 제한 대상\"",
-      "url": "https://www.ddaily.co.kr/page/view/2026121122034212832",
-      "ts": 1796995013
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "AI Funding Fears Spread; Nvidia To Rent, Not Sell, AI Servers to Regional Clouds",
-      "title_ko": "AI 투자 거품 우려 확산…엔비디아, 지역 클라우드에 AI 서버 '판매' 아닌 '임대' 전환",
-      "url": "https://www.benzinga.com/opinion/26/12/64068979/ai-funding-fears-spread-nvidia-to-rent-not-sell-ai-servers-to-regional-clouds",
-      "ts": 1796995077
-    },
     {
       "source": "StreetInsider",
       "title_en": "QTREX Confirms Joint Engineering Work Continues with Leading Quantum Computing Company After Declining to Grant Preferential Acquisition Rights",
@@ -15004,6 +14990,20 @@
       "title_ko": "WSJ \"공화당, 루이지애나 마지막 2석 확보…민주당 하원 의석 260석으로 마감\"",
       "url": "https://t.me/marketfeed/1095749",
       "ts": 1797137937
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ASTRAZENECA NEARS $10 BILLION DEAL TO ACQUIRE RARE DISEASE BIOTECH RHYTHM, FT REPORTS.",
+      "title_ko": "아스트라제네카, 희귀질환 바이오 기업 리듬 100억 달러에 인수 임박 (FT)",
+      "url": "https://t.me/marketfeed/1095750",
+      "ts": 1797138326
+    },
+    {
+      "source": "블로터",
+      "title_en": "美 자산운용사 피델리티, KAI 지분 1.4%p 축소…차익실현 무게",
+      "title_ko": "美 자산운용사 피델리티, KAI 지분 1.4%p 축소…차익실현 무게",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681153",
+      "ts": 1797138392
     }
   ]
 }
