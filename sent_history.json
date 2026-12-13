@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797124029,
+  "updated_at": 1797124182,
   "id_hashes": [
-    "c8c9e7bcf26d2be265d7bb8b277773491ec7ded60a22739b5104e9613432a029",
-    "a96b30619306077b5bb3fdc53360da7b151e43dfc22cecc08d9aa4b699c5e2cf",
-    "292617eaf5e6c02006e82fb0db03cfbea429a4ed5f46678f4d313f18c9e3de79",
-    "d979c787f414239ebdf3a3f1c5c710b591c5aba9da97e77be77452f0cbe2826b",
-    "6c02f8160c82a0c0f39b701aaeeff4126dd3acba5b9d9c5d111ac026be72ec12",
-    "63ca07a2b77630d199c6cd0a91457e98544770c1d9dcc4de997eebce5d8799db",
-    "7211745eb3ad85b8c5e6ac45635b775d1c3f060e4fc0e77c16604c2ff5ac0936",
     "137c952a73b4f9506aa460f95e567c010990233ce8fc3b0700783b5ce342c62d",
     "6bd8bedda3b3b1c72a599f81cdc841440b3716a1fd4ce7964f22f6388d9839c7",
     "461242579cf9820c6e4ff76c922f716d20ef5dd102e03183b649c09cf379c7b5",
@@ -4000,15 +3993,16 @@
     "00bc17a6ed4d7fecb4b82405142e8f1349d14e660ef4d7e3b72a09bb14a4315a",
     "960ae52cb29911e868adfe1c54c77c7fe4072f25392b89fcecdb54e839494441",
     "19861d6e0def622f655ae59b1a0b057f70ced7d9f5616e40464260a3977bf21b",
-    "32c88ebc2af73aa4bb9c6db62951a535fca9e5b3a388cfb441dd08f70c64b458"
+    "32c88ebc2af73aa4bb9c6db62951a535fca9e5b3a388cfb441dd08f70c64b458",
+    "a0b935ddcddd4b689e59472a8642ded845e732990bbfa01513ddcea934b20b82",
+    "cb50b6e9aa768692395f4696b9fb7f07559d3289f479d75519af4875fdce6b11",
+    "50820dbeef462767266dd4d0f8e44faf6c096856819326fa08962262957ad682",
+    "7faf3d1f4eee30dbb3bce256d2f248bbe3d856e66d44b135d908268876903b45",
+    "e7953b13284a26abbdf1c56e7899ac23948cbc2424b17e4577fd809fc262198b",
+    "8347867017031b2a19a21cccf0dac5eea8f6c0d8f07b7c44684ec34ee40eace3",
+    "d4af4f601f7505ca3a1137ab84ff7747d166e6a6bb98446612945a53b81779f1"
   ],
   "title_hashes": [
-    "5eaec0bf7851074562ae1fafd6e1ef9fd602009a88e5835291851e3b604a7cea",
-    "d92833811b490876374e4dde5c7e3a1f06ea44cca4f122fedb6baf072189661e",
-    "90a4c7bdefe375bb013a9d036f195d3e5d46444ad653d5fbb214617db755c6e3",
-    "4016079ff0d56064b238517c994792dc95e2890232cdcea54e8b04945c254f82",
-    "f1d1c14d565be3d2e8cafdf6d718472b8a5341e5b853c0c095b8a37caf6618a7",
-    "a72768d330cd75c8d5f167e692a3182c9d9444e8d27c4c239c39d4c493819fe2",
     "4f13f0beddc63b1fedb2dcdde89917acc33d30518c80b995bca5d59c2d52f11c",
     "d32e622bcede40814be0b03010a2d4ed646c9c2e8787a0e0c3465ced178b01a6",
     "72ddebe49e5668a28ba7eafdb1838455323a90b1a4eeebb6c4738b002c47f920",
@@ -8002,16 +7996,15 @@
     "b25f359819d402dc3ad28dc67a5b22738b73fdca199d9d9043c9d367b69adca8",
     "9232da72c286c5d613cd5dc0ac362fcfd3f2f25e4f5f52cf8a6c5f8c579ab587",
     "d14104bbffcf0e9d1993a07173aade684a112e9ecedd4481fff42ab23503497d",
-    "c24932579f29087c6aee2f79b4ee62742542e52dc1f58249c57a8cb977dd4894"
+    "c24932579f29087c6aee2f79b4ee62742542e52dc1f58249c57a8cb977dd4894",
+    "c6ba59d68c264ab7d43b4c433c5eb6560abcb49657a0344b84e4eabef8d259fe",
+    "ef40dbfae45b8ad7513d8cab8fffbe8531f80a7f7f34cb48546595c9a909c37c",
+    "bad523aafcdef3342977de57730605d69fa5d76fc04115fad16a8f8c38887ccd",
+    "b7594d3f8be8f5f234d0f12a8b38400fe7b1b50a1c917ca01b719b3b863b80b4",
+    "d4265f8f1ae9d549b6afc8efb370a89d2512aa48dd08d10e276291ec575b200c",
+    "934e52f58fd2e2956a6e43258ced776f5b4dd9a8ab7e30e70dec229d7bf2a7ba"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Johnson Outdoors GAAP EPS of -$1.24 misses by $0.45, revenue of $103.8M misses by $21.25M",
-      "title_ko": "존슨 아웃도어스, GAAP EPS -$1.24로 시장 예상치 $0.45 하회, 매출 $103.8M으로 $21.25M 미달",
-      "url": "https://seekingalpha.com/news/4681567-johnson-outdoors-gaap-eps-of-1_24-misses-by-0_45-revenue-of-103_8m-misses-by-21_25m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1796990638
-    },
     {
       "source": "MarketFeed",
       "title_en": "BRAZIL'S NOVEMBER CONSUMER PRICES CLIMB 0.36% MONTH-ON-MONTH, AGAINST A FORECAST OF 0.37%",
@@ -15004,6 +14997,13 @@
       "title_ko": "11월 목표 주가 하향 보고서 올해 상반기보다 많아...해외 IB들도 코스피 목표치 줄하향",
       "url": "https://biz.chosun.com/stock/stock_general/2026/12/13/GUYWCYRVHFRDCOLFHA2DKOJVG4/",
       "ts": 1797123864
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "삼성전자, 냉장고 벽면 얇게 만들어 대용량 702L 구현…CES 공개",
+      "title_ko": "삼성전자, 냉장고 벽면 얇게 만들어 대용량 702L 구현…CES 공개",
+      "url": "https://www.news1.kr/industry/general-industry/6384889",
+      "ts": 1797124181
     }
   ]
 }
