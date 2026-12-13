@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797176949,
+  "updated_at": 1797177095,
   "id_hashes": [
-    "3ec3b5e5c27d3a12efb445335c61700d45185d09526769966f22442bdc9de09b",
-    "1d78194bf9454331aa238c00a7324fe357e8d5bb044efa94350cc3a5086963f2",
-    "95623d2635f3d3955c9191855f9cdfd7a1373d7123c048aa4c52397434da0cc3",
     "dc0b2eeee7152ea99bb4c881b49df96190f0966de59a49ac37eda02507ab5f26",
     "c310cc9638626eb9bf8bd536e211eda9955195faf44f8af3f1dfc79e50597cfb",
     "003ea0da0d20118322b8143c12e36acc0c95344dd867270be5d4aca5461fab48",
@@ -4000,12 +3997,12 @@
     "6c43235f8c4faf11d6efaa7fd2e8b3e8b11fac66363fa5cc551af50bd4f18b81",
     "4ec04f20d262c70f8beeedc30ea3785a72619557305a092dac5c63dbb7bd1530",
     "f51b6b1eb593ca8b7675c2550f58d071a245fc5fcc22790bdc8895421b6ce96c",
-    "1ff2d24641ae4da6e4f911a5e3c09dcd1e8024ff3600fb20cb257a43ef9fddca"
+    "1ff2d24641ae4da6e4f911a5e3c09dcd1e8024ff3600fb20cb257a43ef9fddca",
+    "92dff936e7732ee553604537b09473c399d67c4263744093b36e85613cd6f79f",
+    "d4b9607735218bf0fa51ba7765e69959900dbde1e0b714ac0d7b85c414819b80",
+    "ea9b496e32f06f04bb7be4652c2127af92a060d5d67acbec69a1a817bbfc9c54"
   ],
   "title_hashes": [
-    "caa57776d6a1a5a6d92a68b5d61d73c0f4a10d6ff2200eb7503d81673ac847e1",
-    "04df1b73cba9b4085447ca31d6056aeadd6090ebba5558206728ce38ae9be000",
-    "3efa8c2ac1a8e2cac01b2d34212aad81fe5c8b9edfd01f2c48a455bf87b0c251",
     "0c2842306e59d36158425ca0c17218390cd9356f209db28a980e3af0d69998d5",
     "ed395b3433b07b14d56a4acdc91cd4d905eef6ebde517c4d95beac49351e24a2",
     "29969f6d4945436cc5f3cb90f95baa3ab20d4584d848a264c9e5ef64357aa804",
@@ -8002,16 +7999,12 @@
     "5ae6066b8e6bad9c3786eae523035d5bd0e17d50c502e239add664225c7a5adb",
     "e82ea2bfdafb3205757acb0779ba6545b3b3e1d66f51a2135061c93de9ca3d52",
     "80d557455ed8d2fa36195de857986eff0ad06722d55206d15c471e520210ab8b",
-    "2a72810945a1ee317feae1512bf16bd3756b62ee121659a4c83aa4640e3eadf2"
+    "2a72810945a1ee317feae1512bf16bd3756b62ee121659a4c83aa4640e3eadf2",
+    "5e707736fa3015e4a12ed01cf5a75a7c736fe15475687d5f201d1a2e82d9a1e1",
+    "8ab939a69d30575a432c8f711798cc9cecce844a1fd15c06e13866e33a700dc1",
+    "9d2873c19d30221ff5cac90d85f54d97ac49ec3dddf9f2e828055e4f6e0b3860"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Caterpillar's $78B Backlog Faces an AI Financing Test - Caterpillar (NYSE:CAT), Anthropic (NASDAQ:ANT)",
-      "title_ko": "Caterpillar의 780억 달러 백로그가 AI 파이낸싱 테스트에 직면함 - Caterpillar(NYSE:CAT), Anthropic(NASDAQ:ANT)",
-      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64080106/caterpillar-ai-financing-risk",
-      "ts": 1797006010
-    },
     {
       "source": "Benzinga",
       "title_en": "Iran War To End? Two Developments Raise Hopes",
@@ -15004,6 +14997,13 @@
       "title_ko": "앤스로픽 CEO 아모데이 \"AI 기술은 예측 불가능, 업계 리더들 깊은 우려 필요\"",
       "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
       "ts": 1797176889
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Rep Quigley Seeks Nvidia National Security Assessment",
+      "title_ko": "퀴글리 하원의원, 엔비디아 대상 국가 안보 평가 요구",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
+      "ts": 1797177037
     }
   ]
 }
