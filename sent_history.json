@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797174076,
+  "updated_at": 1797174224,
   "id_hashes": [
-    "7446ae1c96193d6151bfd445bb8886ca9a42f08316caa1924d4008097341f7fd",
-    "7d85059d2967a7a0cced9d70fe2bb1df9657501f137d8f7cdb343d2e5bab4a4a",
-    "4cdf5de1da26121b89b46d9ff228bcd50159746c573b395fa81e78518a30dc3c",
     "7f8aa5c6ecab362ee82fcafb0887e917e4c3982f5d81927bffd89ca6ea4e19ed",
     "7f89716dfc34f750f8bf0e0eabb9a32f612b7805ce124ebbcb22d114a99fdfc1",
     "787ff75d5bf4072a43720c12b23f2193159d8a267c10f0c513abe36dd8544e1f",
@@ -4000,12 +3997,12 @@
     "796d76ba1f814eb6b17f038f53a743401a32e35efc54220da1c40978c0c12030",
     "4b43dd11e7a62a0b712b0f9c3d610e59eca73763cfb1ce358a8d9b5aa196e0dc",
     "faf33c5546b3d5a1bc2446222a872b02c7d9d536c3a3cd603ae3b61448ba1461",
-    "07241c5c52a31a1bd61e05b4a4847d621d5c4039f6d7c20fb264e3aa586f03ae"
+    "07241c5c52a31a1bd61e05b4a4847d621d5c4039f6d7c20fb264e3aa586f03ae",
+    "42af6633bab445b94be1723d55610b514cadbb8ffaa78d4a40551fa2ffe6e652",
+    "76ae290acf9336b0b52ef96fa92f5733a8f3490cb0901457879c0904649f4dc4",
+    "0b75d0e3967653c819c834cffae6433a4737b09a9e3d2d863e1ad695a392426d"
   ],
   "title_hashes": [
-    "6ec463f575e3604354ad2736df0b1495848e04ca7c2cf577258e0e43dc4e1743",
-    "27ce427cfa7b78813e237b195955ad6a86ed192bfbee96e53f7dede06d48daf9",
-    "e1309710aeba9cf1fb7dee8e6086d9dac8a72249531dba10bf8f33656306438e",
     "f6af0a6364c84d29e8b650c4c2ab7b23e115756dc433350836973f6808aafee5",
     "d040774db28a547f88371bf3c495c50ed611f351a3cdb1b6c07e1f38196d4de0",
     "03f549e18faea7015f4d93f259c91237f0569098b136b33e460c41ef1af60334",
@@ -8002,16 +7999,12 @@
     "da59504acd6c14302de8e7fbfcd0025fe32a9ac00ec7ccad7c773d2a54ef5d4c",
     "a791f4ee12c4acde3312bd507ac22e3b9484307667127668b71d2220ccc9e467",
     "2b6901ffd860800486788931a55538e374919935a390b987767fa3cbab587c00",
-    "f3ca9d5949efc0545a6d6c6dc2a36fdf0d4abb4933b60f6dea9737d1b0d3eca8"
+    "f3ca9d5949efc0545a6d6c6dc2a36fdf0d4abb4933b60f6dea9737d1b0d3eca8",
+    "349da7bdb0175d15a1173c733704bb8b7a3ed10c008c0fcd7c45be319240acaa",
+    "890ee57e29f2c31d92062e0ed7581b9695c8a4f6d7da540e4c0d0726f3ea708f",
+    "87490cd39498bbd59ee80144b65a896cfe6add89b27ef60eeaef6e27b011241a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Oil tumbles to a four-month low on Iran de-escalation hopes",
-      "title_ko": "이란의 긴장 완화 기대로 유가는 4개월 만에 최저치로 하락",
-      "url": "https://seekingalpha.com/news/4681727-oil-tumbles-to-a-four-month-low-on-iran-de-escalation-hopes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797005599
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美联储理事库克的代理律师针对美国白宫听证会提出诸多新的担忧。",
@@ -15004,6 +14997,13 @@
       "title_ko": "中 주하이 에어쇼서 군사용 휴머노이드 로봇 공개…실전 배치까지는 상당한 시간 필요",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50082",
       "ts": 1797173789
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Apple 2027 Product Roadmap: iPhone 20, Glasses, Robot, M7; iOS 28 Multitasking",
+      "title_ko": "애플 2027년 제품 로드맵 공개: 아이폰 20·스마트 글래스·로봇·M7 칩 및 iOS 28 멀티태스킹 도입",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+      "ts": 1797174160
     }
   ]
 }
