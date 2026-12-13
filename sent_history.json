@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797190498,
+  "updated_at": 1797190650,
   "id_hashes": [
-    "0f579c3b6f566191d8d248f2c8fa3005db68f2d4bae157653d5fc8e3e5244159",
     "841b478cae47f0937ac9f0d8e23ea32d7f05bcc18bef223fef3e78984531e178",
     "5da63f5108ac0fd2cde74f700edcdc3ccabc0d23cee04a21364687b4bfc63f53",
     "818afe15da9e78e4d3908274a8047eb7e5fb316e51dfb9b679634160a88ae02a",
@@ -4000,10 +3999,10 @@
     "38f8d13f4e96321aa1db74ef122d25c6a6a0422c4eba32924147214ac11214f8",
     "06d5835a319d92609e3e4e48b565ad13f6f3db66ee551886f55ef3a253b9bfcd",
     "5a1db1d176f501c3cc975e922486cca15d30dfde3a9607dcf8812e5507b7b1d6",
-    "d7c4beb9916173e73b0992e5a1a098f75c6b09d8c34bff6d4dc4bd7a38cd72a2"
+    "d7c4beb9916173e73b0992e5a1a098f75c6b09d8c34bff6d4dc4bd7a38cd72a2",
+    "a1cdafda153da72b5362071082cd1f8a0cf3b5618587e57d35654850ebe7bf05"
   ],
   "title_hashes": [
-    "be5370442d633ead6de624a19550d7ca959dd910e4bad1fd153821ec59372007",
     "912a024210ef3f1c27a204a71f76e0021744011de75d1795c552df7db3e59ef6",
     "eca8d15d7a3be9b81d0b683037c0abdf103659d184c20385d9eba3e7fab49ed3",
     "724e9f08de6507d0e7a1169b966f434fc2d9d2a1685184c719361d97f89e3ec7",
@@ -8002,16 +8001,10 @@
     "1461563cf98a08dab06f3fa40b7ecc04b603376cbd82f8bb4abd2055f6605f55",
     "345707875bb20c9eb417ab116a5da07b6a724b7ff33f08167089e124c436f603",
     "b0a5b5837b9e395b8dc0e52d44a82d2879eb5761724e0c2156586a2aefa41ad7",
-    "e9b67ca158ba543ce2dca27ba0c8f96060955a70a1b4e71f10bc215c4c8f8cfa"
+    "e9b67ca158ba543ce2dca27ba0c8f96060955a70a1b4e71f10bc215c4c8f8cfa",
+    "0b0568ce39bc816ae8646d7963d1a953752c5bf29ebb6bc62cd611b3ee2ca302"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Lisa Cook lawyer questions DOJ's role in Trump committee's hearing",
-      "title_ko": "리사 쿡 변호사, 트럼프 위원회 청문회에서 DOJ의 역할에 의문 제기",
-      "url": "https://www.cnbc.com/2026/12/11/lisa-cook-trump-hearing-doj-hassett.html",
-      "ts": 1797011552
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Cloudflare CEO Matthew Prince: Added a Cloudflare WAF rule to protect customers against Microsoft's IIS flaw. $MSFT $NET",
@@ -15004,6 +14997,13 @@
       "title_ko": "투어리즘 홀딩스(THL), 인디 캠퍼스로부터 주당 NZ$3.30에 지분 100% 인수 수정 제안 수령",
       "url": "https://t.me/marketfeed/1095868",
       "ts": 1797190496
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Claude users’ biggest request is AI safety",
+      "title_ko": "클로드 사용자들의 최대 요구 사항은 AI 안전성",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "ts": 1797190649
     }
   ]
 }
