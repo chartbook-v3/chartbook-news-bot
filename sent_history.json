@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797170157,
+  "updated_at": 1797170311,
   "id_hashes": [
-    "1f1868bb3691dbfb9e47a95769d5c71d3a4bba566516cf07ecd0fe096ff1512b",
-    "5880cb8e92e989df361e966044b61ea5a315f4cd7598b9211d3a9dbc7bb9c77f",
     "d7d110662d8a54ae72e28948d66113df1c397acb44b80c3b3e740b1e2a1bb54a",
     "97c59796c212ecc824e1d36c603f8c1e7588850abce16eb42ad729f5411db6c9",
     "48dc38b7b6be8ac93e45e06a0755d9617e96609b38beed91f9020fe32427dd1a",
@@ -4000,11 +3998,11 @@
     "13dec521f2629be14b5a1ceadfd123ec30e0ef19eae52ab35690b3edc626474c",
     "9d60e82e136a76a7f74ab878ec92170e9ef3e1820186eccdbb1f7890c4b06c70",
     "e890e7a2969f576ae1caf793ebf894930b4b0796811d004c6d36b79672244f35",
-    "605ef8d37fa0099cd352ea1ff2adf43d4b403b40548ac065068933666c301555"
+    "605ef8d37fa0099cd352ea1ff2adf43d4b403b40548ac065068933666c301555",
+    "b18df2ea74c8e5542d1017edff0bd91ece1f64e075fcad82f58bdc53a9f8245b",
+    "c786a17b501a95b7d8ea41b3de2b6d2bd4ed3ca4545ffb5f913769d3cb1b7f23"
   ],
   "title_hashes": [
-    "295a3d6ff2ad187d08e6ee9628a4818b4ce30d71cbf6bc4f08ac1e6dbbb1b368",
-    "34c0a961c6f51a69bd2679014489a550567ad7b4c6c4e73358b77b9c23697f91",
     "543703ca397891fedbb0e7012792ba5b5674c7671a49abfe7fb6e7b1ce977cf8",
     "3d9e201eaff104b0dc9e1f6eee61210de2c453125f800ed4cd1dc7c3e502ce94",
     "6394685ec25ec94a781fbda31a19170c600ec9d64549ac4660a4d25221d20ca8",
@@ -8002,23 +8000,11 @@
     "deeedc39fc124b44c76ad072e92d334d90fd1673da7bf078c0973d56cfd52fe8",
     "81f23b41bf483f1afee46f7501d04ca5d365d54a92b105716c6e987996d7d676",
     "8e6dc0e3ee74ee49cf276defe0ecc881ec0d0dad4ddf0534f17a2cbbc21520f8",
-    "34ea7e1dc28efb58eeea3c8139a0ace41fcb7f3e796b4dcdc091ae747eff8da9"
+    "34ea7e1dc28efb58eeea3c8139a0ace41fcb7f3e796b4dcdc091ae747eff8da9",
+    "1d931d3cbbe2a71c19e6e0180b2ac6d60ff094c71e0f1a9d9df1e79810b77a1d",
+    "28b40dc5c5124416f6869c14302bca3d186d135addf5ad120da87677c464f6f9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "HOUSE PASSES FIVE-YEAR FARM BILL AND SENDS IT TO THE SENATE FOR A VOTE",
-      "title_ko": "하원은 5개년 농업 법안을 통과시키고 투표를 위해 상원에 보냅니다",
-      "url": "https://t.me/marketfeed/1095239",
-      "ts": 1797004557
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "纳指涨1.01%，道指涨0.44%，标普500指数涨0.57%。纳斯达克100指数涨1.2%。\n\n费城半导体指数涨3.00%，英伟达涨0.39%，博通涨6.93%，美光涨6.19%，英特尔涨2.24%，AMD涨1.98%...",
-      "title_ko": "나스닥은 1.01%, 다우존스 산업평균지수는 0.44%, S&P 500 지수는 0.57% 상승했습니다. 나스닥 100은 1.2% 상승했습니다. 필라델피아 반도체 지수는 3.00%, 엔비디아는 0.39%, 브로드컴은 6.93%, 마이크론은 6.19%, 인텔은 2.24%, AMD는 1.98% 상승했다",
-      "url": "https://wallstreetcn.com/livenews/3214218",
-      "ts": 1797004713
-    },
     {
       "source": "MarketFeed",
       "title_en": "FRENCH NATIONAL RALLY'S TANGUY: NO REASON TO BACK NO-CONFIDENCE MOTION AGAINST GOVT",
@@ -15004,6 +14990,20 @@
       "title_ko": "삼성전자, 16일부터 글로벌 전략회의",
       "url": "https://zdnet.co.kr/view/?no=20261213223059",
       "ts": 1797169855
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 텐서, 베트남 빈패스트 공장서 엔비디아 기반 자율차 생산개시",
+      "title_ko": "美 텐서, 베트남 빈패스트 공장서 엔비디아 기반 자율차 생산개시",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50075",
+      "ts": 1797170307
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 노블 머신즈, 차세대 산업현장용 범용 로봇 ‘모비’ 공개",
+      "title_ko": "美 노블 머신즈, 차세대 산업현장용 범용 로봇 ‘모비’ 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50076",
+      "ts": 1797170310
     }
   ]
 }
