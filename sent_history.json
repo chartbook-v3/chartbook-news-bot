@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797177557,
+  "updated_at": 1797177705,
   "id_hashes": [
-    "69e67f5f7bfea11afe3b4d224b9c2926092147153cd4df967b730778d8c84a79",
-    "59030e08da25c91322bec8b8eedf9df6239e5be0f8a2523436880ef7ed15d035",
     "cebcead69246ec989b398ccf77b21ee0c893ef727eb7b54c0449a4664c637235",
     "b97664506af80b519f444fd8d8497fb8b089d57797498554493c37282580b816",
     "717d95df9dfefcb0a9b1a2330b377c30b0eeabc0eb301ef439dc59cb639e922c",
@@ -4000,12 +3998,11 @@
     "68e8b6545b2bd4788f4e573e1f2d11b0687b5662d1782cc43895f7a374186fa4",
     "ad36558a0f2449ad8fb2313396070fabc21c16a195dc32610abdd689891928de",
     "9228395a1cc8d5af11706ff7e9e4a9b17df352f1d5371baa13b618a5851ec0c8",
-    "bd75498db0432f672d3852ed98981c4a2c262c0f8aeac5d7a6698e82f39f0de8"
+    "bd75498db0432f672d3852ed98981c4a2c262c0f8aeac5d7a6698e82f39f0de8",
+    "34022ce8fe413298b4911af29c2fa41222dc17bf6260b31c763827221f782b73",
+    "8630b0d2a759e7e5adcf1a03f5ce41afac0ebfd977b9654af1aa8d53c827319e"
   ],
   "title_hashes": [
-    "f699f36f597251bfecbf7ef459d370838f0cff11bc0ce0bdbf59a0e2c974b505",
-    "b9cea516824cef8a20988f2a16d5de922d3d41e8ed7673880aef73786449ea8d",
-    "61bda77e2fea528236c81b3928b2209eb87696dce4a7b9bbc1b063a235d9867c",
     "3ec5ed84f97378955ee362dc6499f77fdeb3a16db4d4b1f1fe5bfbf1829617ae",
     "2561fca7b7d4cdc7af3260745337fad05232c5695ca313fa3cbaa3da0d066ea3",
     "4ae1e1fff2728f6e836a50e9781842a71d2ee1f69e683b785f9605988b458655",
@@ -8002,16 +7999,12 @@
     "87fe4b6411805050b4dab6e5b7d3554db955273a4fcce23c5753185ea0cba3d3",
     "ebf56db05c4e7551115e249c7c89fc8a79286e83dcf021099a708e21b6c38482",
     "ed7819ece7abaee860b4369c642e5170dbc570ce45be63cdc0a0e9c66bd077fb",
-    "92293214aae8326e4cb801aec13baefdfc1cce385978598f11d312655efb8eab"
+    "92293214aae8326e4cb801aec13baefdfc1cce385978598f11d312655efb8eab",
+    "602c2b2e1b597dd45d4dee93095af65e220ab1411a338fdf2396be1d45a207c7",
+    "d0a4e50cc3c18ffb716541f75f3daba58e999a7860f8333c223335b38e2dd73b",
+    "17cc91c8a5950bbf06ce579754c9321a8529b8ba10c99777386180cb12b7f215"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "JPMorgan cuts target price of SK Hynix to $175 from $260",
-      "title_ko": "JP모건, SK하이닉스 목표주가 26만 원에서 17만 5천 원으로 하향 조정",
-      "url": "https://www.financialjuice.com/News/9890663/JPMorgan-cuts-target-price-of-SK-Hynix-to-175-from-260.aspx?xy=rss",
-      "ts": 1797006622
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Dell falls nearly 8% amid Nvidia's supply shift, weakened PC market outlook",
@@ -15004,6 +14997,13 @@
       "title_ko": "베트남, 미국산 산업재 관세 0%로 인하 예정 - 미 무역대표부(USTR)",
       "url": "https://www.streetinsider.com/Reuters/Vietnam+to+cut+tariffs+on+US+industrial+goods+to+zero%2C+US+trade+chief+says/27468788.html",
       "ts": 1797177556
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "The Fed has suddenly started talking tough on inflation. And here’s why.",
+      "title_ko": "연준, 인플레이션 대응 강경 기조 급선회… 배경은?",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a969390b-1844-4ac9-a703-3bd818cfcfde&mod=mw_rss_bulletins",
+      "ts": 1797177642
     }
   ]
 }
