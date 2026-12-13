@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797137789,
+  "updated_at": 1797137938,
   "id_hashes": [
-    "3660e3e3bb3dc5b9ae05bc7c3aa2a6c9047aef51c7fccd2b2382a723f3004a15",
-    "8ce1f32115a8cc7a829478977a6b6fbc2949163a1fc63293b36c1e6ed04c2faa",
-    "8c7f8f0daa80e7f108b7e220dff81dee79b04eaec60bbdf4cdb04e8f5d8d5405",
-    "90cc0dd446e5b34daa93439e270b73e36b5ea0b0bf12c4f280e6b38335d2d232",
-    "80c0905cbf8b2ab7c4ef9abac45121c2a1853d683ac82b4160b6bd84218a5faf",
-    "d19d40b254f093f090802f1b4285de72bdcfdc46f814e443e2c198473d5541a7",
     "768ce418a6af5c34b6568375ec3133b438e6a8240d2c634ef2ab753dbdfdf079",
     "a4c66229fe4dff6799ed84ef5943a7da8802c9de289f4547e287d6021e0f91d8",
     "a3acbf25f4c89a1aad3e63569c2782b2d48d9616397ad95fd4f329e41dde8674",
@@ -4000,15 +3994,15 @@
     "105eb14eb39c955e354231a6f19c9303283a4084de5374780fa80448bf99a2a0",
     "9392dda2e9c17fbf18c7e1b48557d99ccc4de810013b13aa7f7198cb771269f6",
     "70071d07aa96944e0cc1444932a155affc2757771f6526fc63497d8832d11ec5",
-    "a1ac08dbf9e3ef923eb9ed3f14001889d27390b9a88d7892ebacbeb6a7816d71"
+    "a1ac08dbf9e3ef923eb9ed3f14001889d27390b9a88d7892ebacbeb6a7816d71",
+    "6b705460d1d196f6c4fd79fea4386cc096ec6f1b587d1a6d05f70aa844ac5c7c",
+    "e53a3e4006f6a6cdebf13e0a68c42bffe0829d14dede6e5e4bae5cc53c8ed19f",
+    "683a17fffb35c1ce30908f115a69a005e6475f29b089bbfc484e70de3d196af3",
+    "9f05c8d6583c4f9d76b611adfad98f5ab18baa2abc69dadad39c023c121d81d3",
+    "5baaf38d466410ee19f00ecc7c565284b36b7fae308e2b036d7c2749d1838c82",
+    "c1f4576f4e1e8cbd8ffaea982a5a48394ca3c5bac655eb49f43303c4fc23063a"
   ],
   "title_hashes": [
-    "cbeac2524e806d4d86b24b071b4867b5b4abb4371339a461ec0e869af002cba8",
-    "c327eb57c802a9faf9856c27ec0d971438d35c55268f60866b770beb3516c636",
-    "9fab4259c9449c7ffaffea97c64f23eab5bb37f06232a5e505759df05e2c82a6",
-    "a7197d3d6bd0dc39c6b04ebbed7d1cc16775c7740196f8a442dc0a2a1b5f72eb",
-    "4b6d789644eb30adfd138ac213deb11e66ee1eb15539ad133b04134305f4c96c",
-    "7a695732fe1ea508c6104bb257625f84d0d54ffb70c3a2e8a680a9d005d2b23e",
     "744dce30cc09eb85e6d553a07968f9fc0936c3352f6bb17b0f026363f8ba3976",
     "acc7e594ebfd52f65ac0107c3980b3e34d233bf343a16552772a0370110713cc",
     "6280fc825545e0b8e4e8e97482ae23e5bd9c55d68ce58e3c0f8d0e7e03fbf81d",
@@ -8002,16 +7996,15 @@
     "46c36170c16f9243f45d4cb0b5fa05fc72f75f7809c9e6e719757674ce7bf33f",
     "13c9619833c7decdedcae8763e1a9e43958f5acf3175e6b0dad130e9736e3301",
     "33f0933adf030e3857d2b01cfbba279a0321da2126a7e934b1365d61f868dfbc",
-    "8ce1e32d6a9b0cc00086bbb65acbcc4e7ec7957911435d59f8de5a596a5088a7"
+    "8ce1e32d6a9b0cc00086bbb65acbcc4e7ec7957911435d59f8de5a596a5088a7",
+    "4bf2bb5fb6111741c49124fbf8edd22db90612d2724acfe65f8b3e0402eac4c9",
+    "b7697133664e1cfd6c502437bd96d408495d2c887dbc7da4255d8b975f0e7fe1",
+    "534a0486a9c6a2fc6a8736eff92f38ab507438ceb4cd1b419043314a63d7c2ae",
+    "af4ffe80e5b8d7016d712a8d6e2291f1ce53aa1340fc47c4ad0e4f2a43def869",
+    "0f96b7f3fe231e7bd093a28aeca1dcd3171ed404d88afa3d24568846ed3c6457",
+    "e9b3ab47fab5841cbb8451a1e861982b52e6319363a01cf28299aff6fa5b123e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Wells Fargo cuts Uber, Lyft on Tesla, Waymo robotaxi threat to U.S. rideshare",
-      "title_ko": "웰스파고, 테슬라·웨이모 로보택시 위협에 우버·리프트 투자의견 하향",
-      "url": "https://www.streetinsider.com/Investing/Wells+Fargo+cuts+Uber%2C+Lyft+on+Tesla%2C+Waymo+robotaxi+threat+to+U.S.+rideshare/27465148.html",
-      "ts": 1796994984
-    },
     {
       "source": "디지털데일리",
       "title_en": "[단독] 한국앤컴퍼니, 이사 보수한도 소송 2심도 패소…法 \"조현범 의결권 제한 대상\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "우크라이나 파르티잔 '아테쉬', 러시아 로스토프주 화물열차 사보타주 주장…자포리자 러시아군 보급용 지목",
       "url": "https://t.me/marketfeed/1095748",
       "ts": 1797137345
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "DEMOCRATS END WITH 260 HOUSE SEATS AFTER REPUBLICANS WIN LOUISIANA’S FINAL TWO RACES, WSJ REPORTS.",
+      "title_ko": "WSJ \"공화당, 루이지애나 마지막 2석 확보…민주당 하원 의석 260석으로 마감\"",
+      "url": "https://t.me/marketfeed/1095749",
+      "ts": 1797137937
     }
   ]
 }
