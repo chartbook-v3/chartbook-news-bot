@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797163183,
+  "updated_at": 1797163329,
   "id_hashes": [
-    "37f86575ffce1cb9a0447b52b09a5fe3b4a69b929b0818d317b7e0e4b85a5223",
-    "3e66c386049dea29d7b89b67e919974c128f6e7fe6cfea7175022739e576330a",
-    "3a4d1ecce5fe91c350c3331be99de33fe4c6bf6073f729512d2014a377fdc436",
     "0ae09df726a4a8a228d20b1d16e32a5bb2346fad407881ece3e0c006bc5e1872",
     "7c885e7b3eec26ef29d5caf0464073e9dbf2c55e4fc71bdad8ab7cc9df01cbdd",
     "0945973fc0fc84a0e82ba2567bea859f0f67f1b3cba8af0624683cdd0aef6e43",
@@ -4000,12 +3997,12 @@
     "7637d81eaa63c2e148729ee02029b9469650d7c80f285227b4db5bf3618ac0c5",
     "5e5b9ccba4463044d5b4ddaa72643e33e4d27aa63c9587dde765d4dc2d522094",
     "02947bf2526f36fb4163a1df9d3d827e7ae1f16ef132401db4bc9b8afc74e40e",
-    "335ecd24c7d8268ff3bea4f8f72cc7ecd1fa9b7d4203c323d1a33451b20c4563"
+    "335ecd24c7d8268ff3bea4f8f72cc7ecd1fa9b7d4203c323d1a33451b20c4563",
+    "e37ffb776661a1222f09bce02ed127f5cf79b94de0b58be71e8106b8b34daef3",
+    "3f51c3b3c0c95e60fddafd7990be5abb8ca8efcbd290fb1735cfa54e3f4fdab8",
+    "d13c77e2a95cf704b7148102fbd974f4f54b8d671926ac20d6052d250fd6d897"
   ],
   "title_hashes": [
-    "97be9bde39fb724136bf0ac6c0fe22b01aa25ec79cbcb8bfea656ea8b5003d61",
-    "93f86c699e11adf077cb57af5010d80e381c1db81fd26215f64d8c05e85a90e5",
-    "95df2ccbbf45368fc1868e21cfd827435d6a4a5deda21451e5a1ca0905b5357e",
     "79b67b95257e66443e2955682c5678c532eb7026a7b3fcb62610912e8420b904",
     "445ea1e02ab5b8b5fa104300af83ccab636eaffb31c1ef8ed61995adb0e3be70",
     "bc821c84a9bf30d780458d84da07df320c678b5fbba92593ebb58dd1f87be825",
@@ -8002,16 +7999,12 @@
     "e244af6fded0e375b450bd384086674468e9b3e4878d093d7eb9490e8b93fd48",
     "faceab5719196d5009d4c6e734aec7436483479b5302328c0734fbbd2c99c56d",
     "35d9da01acdfe9e0c4490ac2dc5d370426a252b1f171d611984dd146ba09741a",
-    "8d7bc410ed454d718df17f528a5588ea83105c98503975cb9ec0ac16675be7f8"
+    "8d7bc410ed454d718df17f528a5588ea83105c98503975cb9ec0ac16675be7f8",
+    "c1db3fe83f05d33c28e60b2a59b779b85a503f2ff6d14ea5af251a0d7138f27f",
+    "f875714f1fb532f42de4c2d46ce135baccc406d7bc4da080850f911f9c61ce4c",
+    "8ab9f2c1ff859aa8178748617c58266878fa8255b01a02e72cadc84baf24dc8e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国里士满联储主席Barkin（2027年FOMC票委）：很难看到就业市场在2027年回撤。",
-      "title_ko": "바킨 미국 리치먼드 연방준비은행 총재(2027년 FOMC 투표위원회): 2027년 노동시장이 후퇴하는 모습을 보기는 어렵다",
-      "url": "https://wallstreetcn.com/livenews/3214210",
-      "ts": 1797002978
-    },
     {
       "source": "Benzinga",
       "title_en": "Occidental Petroleum Stock Falls as Oil Retreats on Iran Funding Fight, IEA Outlook",
@@ -15004,6 +14997,13 @@
       "title_ko": "GPU 셰이더로 구동되는 MS 워드 1.0 버전 공개, 웹GPU 브라우저에서 80년대 워드프로세서 실행 가능",
       "url": "https://www.tomshardware.com/software/microsoft-office/intrepid-developer-releases-version-of-microsoft-word-1-0-running-entirely-on-a-gpu-shader-late-1980s-word-processor-for-windows-runs-in-any-webgpu-capable-browser",
       "ts": 1797162078
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🌅 Market News Digest: [Dec 12-13, 2026 EST]",
+      "title_ko": "[12월 12-13일] 글로벌 증시 주요 뉴스 요약",
+      "url": "https://t.me/marketfeed/1095811",
+      "ts": 1797163265
     }
   ]
 }
