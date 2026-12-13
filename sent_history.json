@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797188800,
+  "updated_at": 1797188960,
   "id_hashes": [
-    "9cd2af2610e363aca0fd9cce1b6396184582170a9046fd3ff40f5491545fc44b",
     "d93b2686f2b45fadb2438792f9df781326bd9740e651442b2b669fbd80eb13e4",
     "9e8f4c7f30710ea13d01984b55c9f159df2cf4e2f9544373124a101e747bae6a",
     "ee8102ea017526de935f5080a1b54e6bc6b4892d22c3661b5621640097151f44",
@@ -4000,10 +3999,10 @@
     "361072e13b8a94d82e3e94face7744bb8e6077410640b5e523346d791f3fdc8b",
     "6fda853f6dc8ed4a08903f8112b124098344dd9494b417178586ec022a567ae7",
     "b0f36b4e6ec0a4111d2f053525e8ca2eacbd269b9bc96b26fa57d21b60c1136d",
-    "aac3c1d649b6af6f3b0057d75fa90b2ef3b6ed5aeba71301c9eb9a831f7d63c2"
+    "aac3c1d649b6af6f3b0057d75fa90b2ef3b6ed5aeba71301c9eb9a831f7d63c2",
+    "e9ba35b9687095d9d6b53a6b9c16322fc510ef1f629d8876daf33ad9b04844ac"
   ],
   "title_hashes": [
-    "4d8e078d275576cb333053f2f8e00a9c5ada645e1c2f8fcad85b47bac78f8bf0",
     "2fd793507102a609ce2ecfe948a6c0fabf8ef56e7b690ed55e2bee3357dce848",
     "cd499caf6593d197805aab6db12ac42d6d96c9ba5b7c79c8bb9f290f91833572",
     "e45200e6dcd50896e2ad01174b1f7b50aa4d2e8189c23b1da1a1ae981c21d40c",
@@ -8002,16 +8001,10 @@
     "95d04dffaa7231bb7d2c99ae862016a5301d685d3e6b6771080749a5b41d267b",
     "887799f6bf9634990723e8793d4b5e59bd53a306a21153d3c67f9358a514adbf",
     "018bf3c7f9fc4a6e8bb37a4c277a457dfe8f793dc8040d83f8b5a0826509063a",
-    "28b6c078c59ef9aa4a006bc5ee8fba5c047dc56ff8dc4490ad554efc791f3bb5"
+    "28b6c078c59ef9aa4a006bc5ee8fba5c047dc56ff8dc4490ad554efc791f3bb5",
+    "c5571567b0eed8bc72f65365e4123d73c65008d0671cfd6d1dc29fce0977f68c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Fix WordPress text highlighting in Safari on macOS 27.3",
-      "title_ko": "macOS 27.3 사파리 내 워드프레스 텍스트 하이라이팅 오류 수정",
-      "url": "https://9to5mac.com/2026/12/11/fix-wordpress-text-highlighting-safari/",
-      "ts": 1797010780
-    },
     {
       "source": "매일경제",
       "title_en": "오션골드, 오스골드 인수 완료·2029년 카타닝 첫 금 생산 목표",
@@ -15004,6 +14997,13 @@
       "title_ko": "스페이스X 스타십 부스터 플로리다 도착…첫 발사 준비 본격화",
       "url": "https://www.g-enews.com/article/World/2026/12/2026121319283269389a1f309431_1",
       "ts": 1797188797
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Microsoft: Azure storage facing disruptions across several regions",
+      "title_ko": "마이크로소프트, 여러 지역에서 애저(Azure) 스토리지 장애 발생",
+      "url": "https://www.financialjuice.com/News/9892197/Microsoft-Azure-storage-facing-disruptions-across-several-regions.aspx?xy=rss",
+      "ts": 1797188959
     }
   ]
 }
