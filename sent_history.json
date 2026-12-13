@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797181207,
+  "updated_at": 1797181352,
   "id_hashes": [
-    "46e8c96efd2e4915c2c80eb611a383fa1ce5d5499c77e8517d04606040c530e1",
-    "43a6d872e690ca5221b0504d168fb8af73860b7b301ee3ea953b9830b9d82ec9",
     "786fd19a31e083341f109a8ccd45a6249b8058a3c8e980d3d8c6baf525aa10c5",
     "8e50e680bf433078945ea8b710db7a2bb3d3f26178e8ba689c77a49aaca49814",
     "90120cbad24b8e0723859af98807e35abcda11df0d6ba143dcbd0867a03ad7ab",
@@ -4000,11 +3998,11 @@
     "5cf87072d0a0a855c26ced06f6ceb67db18c2b6eb9e8145e724691d6c92d8844",
     "cb8abb1457ab5f06f9e4faf35e693975907351d7737927a84e7789a8670e4cf7",
     "fce1c862b46dd253849c5251e1aadc978b1fa1db5e323517640a9a5e1e3e9b15",
-    "8c9351ee64e1093023b800d5b8d9fad699077c0090e4db06f9e0a84c3d810ff3"
+    "8c9351ee64e1093023b800d5b8d9fad699077c0090e4db06f9e0a84c3d810ff3",
+    "3e8c5e44a331a09de5021f17760e87f85c94ab5b0a8e7a3164a4d1fc202a7e49",
+    "4c709d13ebf3e46be3fff49c9150a1b0989b1088f6c4c32e30a8d96825fce490"
   ],
   "title_hashes": [
-    "651f77cbce066a74b6ffb53a11c40f799b8363509fc18b67f8bd29623dd13c80",
-    "cb26154b7896cdb50cb1d321ef2ff34100e409abc90d33191fbdf29c548d2ead",
     "aedce3f61d8f42fe8b112054889dc0dbb68992ce759eb09e6dcf25ec2bf9ae52",
     "63e0cf54210dcd7706829f71e1407f9cf267ee2e182192a67b00ea6a4208edfe",
     "9182f4eff84f1e8e880adc8cd98437fb0cd5a3b8bdaf286e5e55fa64e5fbbe86",
@@ -8002,16 +8000,11 @@
     "3971ce803c0ddf8bad69334a50a622505a6f8c8e029fce47425c78fcc5879e25",
     "d8c8559fe6abff3dba4ebd3b9e3bae234f050a2beb0d2cfae5262ef1237fb73d",
     "4b3b43c4b464009c11b8269cacd508d29be5ed7aa88d223869034c56c3a6bc7a",
-    "8a45a1c87ff0a91c90ac628c114c136abbce2640c1b3930f78d4a599579a172d"
+    "8a45a1c87ff0a91c90ac628c114c136abbce2640c1b3930f78d4a599579a172d",
+    "b0759cd53251b37b2dcd57be2fd1793afb414edafeb55c0a25f02c7d12a1fa82",
+    "c5e8b4c3f3374d072bc14e5f90ae2d309081c68096ebd49f29c242033fc20437"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 TEXAS BUYS $500,000,000 WORTH OF GOLD USING ITS EMERGENCY RESERVE FUND.",
-      "title_ko": "JUST IN: 🇺🇸 TEXAS BUYS $500,000,000 WORTH OF GOLD USING ITS EMERGENCY RESERVE FUND",
-      "url": "https://t.me/marketfeed/1095267",
-      "ts": 1797008033
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Capitol Hill now turns focus on Trump Administration over Nvidia - report",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플, 아이폰 출시 20주년 맞아 대규모 신제품 출시 계획",
       "url": "https://www.theverge.com/tech/1055546/apple-is-planning-a-flood-of-splashy-launches-for-the-iphones-20th-anniversary",
       "ts": 1797180925
+    },
+    {
+      "source": "WSJ",
+      "title_en": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+      "title_ko": "엔비디아 AI 칩 중국 수출 차단 위한 '1밀리초' 테스트 도입",
+      "url": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
+      "ts": 1797181290
     }
   ]
 }
