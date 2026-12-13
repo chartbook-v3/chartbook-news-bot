@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797125750,
+  "updated_at": 1797125911,
   "id_hashes": [
-    "e1647d52403f487248bf12943ac19b90128947098bfe594958bf88b528029621",
-    "4d7c14382eb4fec56dd505891e81b3860eb920971a341b00248c68096d96e1fc",
     "551f771d728cc96df5f2b768d007022fec742b574842e8fb78b049b2180c115d",
     "9cb9cca818cfe39928fcb37d544abdb17d329d3740c38e0f9a40168be0eccd19",
     "579d912b5f6860095027a9b298af3995bd778e2df2580a94bc5cc92c4a9fdf30",
@@ -4000,11 +3998,11 @@
     "c2c4422d7c38d7aa93f7c969b6b0d764c264e79ae6a7d6a2cbdad462b94ea567",
     "f571e005a2d7ca7344bd1613a30dbb3af3d29b871a78aef9207666864302d77e",
     "ba5b08ca87d0e88840b689d6e8adeee0b97165ae30a400a459b1ec561ac50148",
-    "bd6bed0b5cbce85429184b33004dd431f2b29bfd788f902ce045ea7cb6f26b57"
+    "bd6bed0b5cbce85429184b33004dd431f2b29bfd788f902ce045ea7cb6f26b57",
+    "270af4aada7e0a86c4f5ee85bec36f7491558f6ab120a59f7d6a2ef29937247d",
+    "33c87136413069eb3649a6a06efc76fa5abb0a1b1eaa5f930021fc3dc35030a8"
   ],
   "title_hashes": [
-    "d88c73fc51b26ce6ba9ce6bc3657e7ed468423b78ae3cba40e55107e0c5dfdaa",
-    "2b8d39c7dd537ca2f44fb9fbb116b0acd94b0fa8e14265a099eda6ce8efbb6ca",
     "dc91e8149a1d863c33642f8eec97872a92dc84a09cf159e2f157b2ed07bffd6e",
     "6a718fe9175020feb5dcb09666e874f5727be59a821358bce56fec3327822344",
     "247f40e0e2d92821779e6d073a2634ba758f44abacf4c32f13e505682322dbcc",
@@ -8002,23 +8000,11 @@
     "10b48fcb7f6a4c6f8597626206bab2e1cadf39831959539ff7f709e77e6ff6c7",
     "9f53c372ecb34415c634ba89c91d9d5a14b602fced2632b541fff9be84fe653a",
     "cd437481548887d8a6b81d6339376b01fd24e68594fe0fc8307cd4a65e41662c",
-    "0cc605a678f4ebe2537dec1134d8c849d0d86b50377f2e08f7e5c35ea0815725"
+    "0cc605a678f4ebe2537dec1134d8c849d0d86b50377f2e08f7e5c35ea0815725",
+    "4d9eae5514271377e751730b25dfbe91663a0c75d5985180b90010c702869ef4",
+    "f94c4a0370ab4d2fcffd0a94e62c01b0be3f42d12cbc8587c3e2546c4937e122"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Premarket movers: Planet Labs, RH slide on weak outlooks; Nvidia rebounds",
-      "title_ko": "시판 전 움직임: Planet Labs, RH는 약한 전망으로 하락; 엔비디아 반등",
-      "url": "https://www.streetinsider.com/General+News/Premarket+movers%3A+Planet+Labs%2C+RH+slide+on+weak+outlooks%3B+Nvidia+rebounds/27464885.html",
-      "ts": 1796990884
-    },
-    {
-      "source": "Reuters",
-      "title_en": "TSX futures slip as oil retreats, Fed tightening concerns linger",
-      "title_ko": "캐나다 TSX 지수 선물, 유가 하락 및 연준 긴축 우려 지속에 하락 추세",
-      "url": "https://www.reuters.com/markets/europe/tsx-futures-slip-oil-retreats-fed-tightening-concerns-linger-2026-12-11/",
-      "ts": 1796990917
-    },
     {
       "source": "MarketFeed",
       "title_en": "EU'S CHMP GIVES MERCK A POSITIVE OPINION FOR LIPFENDRA",
@@ -15004,6 +14990,20 @@
       "title_ko": "'주가급락' 엔비디아, 신입사원에 추가 주식보상…이탈방지 총력",
       "url": "https://stock.mk.co.kr/news/view/1216293",
       "ts": 1797125746
+    },
+    {
+      "source": "매일일보",
+      "title_en": "KAI, 사천 취약계층 겨울나기 돕는다…김장김치 10t 마련",
+      "title_ko": "KAI, 사천 취약계층 겨울나기 돕는다…김장김치 10t 마련",
+      "url": "https://www.m-i.kr/news/articleView.html?idxno=2030312",
+      "ts": 1797125908
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "로봇 이질감 줄인 '리얼 페이스'…LG디스플레이, CES 2027 출격",
+      "title_ko": "로봇 이질감 줄인 '리얼 페이스'…LG디스플레이, CES 2027 출격",
+      "url": "https://www.fnnews.com/news/202612131016524933",
+      "ts": 1797125910
     }
   ]
 }
