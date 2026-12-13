@@ -1,7 +1,6 @@
 {
-  "updated_at": 1797189880,
+  "updated_at": 1797190032,
   "id_hashes": [
-    "3ce62159cfad946de343c384bbce292b789381c92b2ab9ed17bff8aca2254644",
     "7af50514d96867026d2af941ffa4047b07a1124c2177553a912fd52fa6e02dd7",
     "e620e7789b78154283869245b6735f7c4111c6bc9b85f26ed553f707a45d8f2c",
     "487c2f8fbe195a7bbf57a197694b1187863e88a1b7f80521ac90f316e8456295",
@@ -4000,10 +3999,10 @@
     "4d6c242d43f7668e983024904a35ea0a3dd998bf9bd793b4424a571cd6010b1a",
     "eee85398e830f0278687b821f4dbfc9077b63f8bc74b268707b71efaef8527ff",
     "6a22d6f96009d4e557ef2a675306a87baf850cb8f13e7aa344f1c567686329ad",
-    "6391dd7b9dc42705fcbbd55c78c9ea33dbeafbe55514483ebed921b2844af058"
+    "6391dd7b9dc42705fcbbd55c78c9ea33dbeafbe55514483ebed921b2844af058",
+    "f4c2be5f4cfd6a43b5d91ad2f1c541afcd3ab17fc0e4f51bda2261b213fc7b31"
   ],
   "title_hashes": [
-    "aced3e9645c1f95e150fc166a4f431ccfb055a6bae1384b15ad8a3254ffba8c0",
     "8edb37f2931fb6de4778d237d6eb6af54cbe2c5469a05c6960483b9dba00509f",
     "9f9ace7c4fbefe7cf49681fc6ed830ac685fe5cb82ef049b19d7c002e268fa63",
     "1bf2a9aeaea3fbe72310b20cf45138a86ec36194216341b595ed8ce4352b5986",
@@ -8002,16 +8001,10 @@
     "b1e12c9ed89f361abdde6abaf287891b3c2dc43f0398799226a0c65574a3778d",
     "ed6a93d0c2a6637c27fecec8223f6f10944f303361ac2282c624a441cdb016f3",
     "57eb04a9c6709b80deffdf07456f95944dff64a6807725ccd925ecde23ed6c7a",
-    "5397c6e8e7d8109c00bab0f201e82ddfc8d2763dd475c4dadbf1224ab26a25d0"
+    "5397c6e8e7d8109c00bab0f201e82ddfc8d2763dd475c4dadbf1224ab26a25d0",
+    "1461563cf98a08dab06f3fa40b7ecc04b603376cbd82f8bb4abd2055f6605f55"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "on… When Tech Workers Sit as Far as the Eye Can See - TheInformation.com",
-      "title_ko": "테크 기업 사무실 복귀 가속화, 대규모 인력 현장 근무 전환 본격화",
-      "url": "https://www.theinformation.com/articles/when-tech-workers-sit-as-far-as-the-eye-can-see?commentId=3391",
-      "ts": 1797011269
-    },
     {
       "source": "Wccftech",
       "title_en": "Anthropic’s Internal AI Is On Track To Surpass Human Experts By 2028, As Its Model 7 Crosses A Key AI Research Threshold And Exhibits Deceptive Behavior",
@@ -15004,6 +14997,13 @@
       "title_ko": "앨버말, 리튬 가격 급락에 중국 정제시설 매각 검토",
       "url": "https://seekingalpha.com/news/4681944-albemarle-is-said-to-weigh-sale-of-chinese-lithium-refineries-amid-price-slump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797189720
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "F1 racing ends its CPU-only era with the introduction of GPUs and machine learning in 2028 — new 125 kW TDP limit for CFD makes CPU-GPU optimization a new competition",
+      "title_ko": "F1, 2028년부터 CPU 전용 시대 종료…GPU 및 머신러닝 도입으로 CFD 전력 제한 125kW 설정",
+      "url": "https://www.tomshardware.com/tech-industry/f1-racing-ends-its-cpu-only-era-with-the-introduction-of-gpus-and-machine-learning-in-2028-new-125-kw-tdp-limit-for-cfd-makes-cpu-gpu-optimization-a-new-competition",
+      "ts": 1797190031
     }
   ]
 }
