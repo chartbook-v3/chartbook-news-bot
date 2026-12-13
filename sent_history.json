@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797187380,
+  "updated_at": 1797187535,
   "id_hashes": [
-    "ab59ee83108a26febc8b069d52644329cec30bd8d1855db827a1c4b2947f1a9a",
-    "cb073b9a74d58bbd2c1626f23ee0f09e88b78db85469918a5c712af6b53530c5",
-    "87289729892562f21875eb13282d03a79c243665172a0b343ab857127e532a16",
-    "68f719e78abcf5aa3e9347a138853c539fecedacd56d6e50671ba204d0a3bc84",
     "f1aead0d1663a855b9f87c4a8d4f4310394ed34594da578a28de543b5c862757",
     "c49788da1fa8ad5279f09b56ba700f49649c256da8dc8470afeabadbcbcbfc34",
     "0ae2279a30ed9a1971432b1601c765fca955a48b2c24aaa80eb46f96a8b3eb58",
@@ -4000,11 +3996,13 @@
     "686be9c9c203923a9cbaa9dd94f9c8a4fcb29c565dd6f80e79161faa65874a34",
     "b6576b57ed87c32832dbb86f886a93c188380bb44b5cce9db4958b514a9c444b",
     "66fcaf179a478cdfaa21f9b01f12d17a8c6fdfd836ed71c432fc52e4f446b6f6",
-    "81bb1e8dfab37b1cb3d8a66c00e2992fecd08d2c83cdaac423a4b05c0c7b3b05"
+    "81bb1e8dfab37b1cb3d8a66c00e2992fecd08d2c83cdaac423a4b05c0c7b3b05",
+    "feb05a36aef814876b3d6531d65c7b761f54cbca21a8fcf6d81437076130f760",
+    "9ddb73a7c449bd37969eeabf6a530529d4e8abc0b359d1cde727fad43f47e347",
+    "f32824d47fbe53e4b10776f3ce500fcc441770f6df57c49ed1779e292e14186e",
+    "4fc6e1be1a3efd514281e28c9bdff4afe61320ad1a6fe3075c93c90e7482be62"
   ],
   "title_hashes": [
-    "817ccae2b5b890ff2d6f510f20b48bcc74463c68b14ae64352f0e0a7a5505922",
-    "cfce7aa024fbe64af915716014491b323a8f040d615a47048186391a8c6e8b48",
     "7ba2c564add232d1de32294ed61ce1c0cc8949c9b09aa8115c515ea4ca5881b6",
     "edf71955c4b31a5badbcb996833599f0da54d909ee49edcc9ee48bb869628609",
     "144039341872c5894c97485eb36a5f1ee1b31a536fa769a105cbe8b1197f8604",
@@ -8002,16 +8000,11 @@
     "31f6a7d1ffe47b9b6336406b6af3216fd1a1c64227885c61554b5835eb8a7690",
     "28a42ea748e4f1447cb6ee8459eb9bddf93b31645d22fe90e175dd197bdcb905",
     "750943aa0aa1c8fc06fae193c8adadf6c2d75ae3cc70699183bdfc2fabcd1ab8",
-    "d840713a1ba8be0ff0857849a0ebe889e8e9289f3c00afee35c7593092b0033b"
+    "d840713a1ba8be0ff0857849a0ebe889e8e9289f3c00afee35c7593092b0033b",
+    "ddf0e19ebe68c67437268e33e73aaabd18a3192e21d65fdf8e0979b313c243cd",
+    "e93da015b3953a4bb23cb3adaa8723edac8b8705fcf3f085b72d18b6afa76566"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: ANTHROPIC SAYS THE RISK OF AI CAUSING CATASTROPHIC HARM HAS INCREASED.",
-      "title_ko": "앤스로픽 \"AI로 인한 치명적 위험 가능성 증가\"",
-      "url": "https://t.me/marketfeed/1095277",
-      "ts": 1797009985
-    },
     {
       "source": "9to5Mac",
       "title_en": "Apple Fitness+ Gym Strength is coming with iOS 27.3",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 상원, 엔비디아 칩 스캔들 관련 루비오·베센트 증언 추진 전망",
       "url": "https://seekingalpha.com/news/4681941-senate-may-seek-rubio-bessent-testimony-over-nvidia-chip-scandal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797187010
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Wall Street Bets On Abu Dhabi Finance Week Amid U.S.-Iran War And Saudi Troubles",
+      "title_ko": "미-이란 전쟁 위기 및 사우디 리스크 속 월가, 아부다비 금융위크 주목",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/64105255/wall-street-bets-on-abu-dhabi-finance-week-amid-u-s-iran-war-and-saudi-troubles",
+      "ts": 1797187534
     }
   ]
 }
