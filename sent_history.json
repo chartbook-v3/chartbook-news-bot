@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797203317,
+  "updated_at": 1797203465,
   "id_hashes": [
-    "e9802a1e683cac48df207536c1dec6059021ce2d12653f4bb4457175fb96d0aa",
-    "96d19c3171d221e1dfedf794637ec8e736086118db8c07a10054856d61771435",
-    "1cfb060d019807e5ad31c1fa07926420156677a19b5b3c4c1e3a4cea39aacbeb",
     "28726f1ce895938525d76c55cbe91831adb1523ff60839923e40e94342de7789",
     "6452a3548e4559d3146a68923d7739fb272a6aa117d9ca8c0ce8d172f164b952",
     "6c3e08a3742856d2a66a7d2b4a30054850f9cca7ad5529cc6f695bbf21ea0f53",
@@ -4000,11 +3997,12 @@
     "dd4558d48fa647b0db4f8bb5bfacc868a748d390fe692fde4759600f9e86d406",
     "7c0d28e94334ff4b64b08a4d689ba96ba68fd4ab91a7d67e93925f41ce6b8c6e",
     "eb67eef4d4f3cef25e2735fef2d354b15fdc4337c92d5f2742750b581e9b6f3c",
-    "95ac8a7c582cd2b3425495a2b240fce70a96225e5383fc7dfc7d5327680244e4"
+    "95ac8a7c582cd2b3425495a2b240fce70a96225e5383fc7dfc7d5327680244e4",
+    "ce2b00519ca18c8fc0a6bd6fe11222b9c23bfe53b0370ea9bf373f2327b72905",
+    "7bfe03a1554c4fd93c7d2ef9ce416161fdb089c516ddd94966d58b56da814ca2",
+    "8a56df641af5a8069434ba184cdfef8b976f02a0d09a4d84be0a478e61fa57ce"
   ],
   "title_hashes": [
-    "ef4d45e0f356e01063969a7ee404d4240286f4676e83cb03b0ec83b7980bb567",
-    "c728f25769d2651263b7cd38dd18c4dc40adfd8d4ede39d2506a7f2ec88eea78",
     "4dd4cd866f8fa4c18cec574badf0c159005034321a570f96cbe872022b52f9bf",
     "d78ea9ad408d599608a1ebc7618572510f059a040bfc6f46bf6680fc42488981",
     "238c2f42b5a4b6f5caf1eafcf71c9196c8903d302c20fc2a771e5fd180a75e42",
@@ -8002,16 +8000,11 @@
     "532e09650628aa3beaa9489458a58d638fb9f866c88518a9859d87f7aed0e1d4",
     "3a641873f9e8cbf10fc699c2207c7073392a2f9de53d6d4e4b9bb5511485f625",
     "38c306366e664e497db20a0a375444811533cd090b6d7bd753cb2d798a9ddcd5",
-    "db542b3399bc4aa6aea655e95fbd37b10d2274f686bfcf54e01bb17ea1d8a167"
+    "db542b3399bc4aa6aea655e95fbd37b10d2274f686bfcf54e01bb17ea1d8a167",
+    "50fba191c4ee62f3a56ff57a7596216795a0031df4c6ad867cc8302e7f5a5419",
+    "8bbbe8d015dc69b2cc9f2163b477990f7dd3b9f2eb605a3725b0dee473f335c6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Fed's Waller: On communications, don't see the need to throw out what is a useful tool.",
-      "title_ko": "연방준비은행의 Waller: 커뮤니케이션에 있어서 유용한 도구를 버릴 필요는 없습니다",
-      "url": "https://www.financialjuice.com/News/9890909/Feds-Waller-On-communications-dont-see-the-need-to-throw-out-what-is-a-useful-tool.aspx",
-      "ts": 1797017334
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "WTI 1月原油期货收报77.20美元/桶。\n\nNYMEX 1月天然气期货收报3.9710美元/百万英热单位。\n\nNYMEX 1月汽油期货收报2.3563美元/加仑，NYMEX 1月取暖油期货收报3.2193美元/加仑。",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 무역대표, 中 보복 경고에도 반도체 수출통제 강화",
       "url": "https://m.g-enews.com/article/World/2026/12/2026121408003531419a1f309431_1",
       "ts": 1797203316
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "澳大利亚国民银行：澳洲联储2027年料宽松利率100基点，从5月开始",
+      "title_ko": "NAB: 호주 중앙은행, 5월부터 2027년까지 금리 100bp 인하 전망",
+      "url": "https://wallstreetcn.com/livenews/3214501",
+      "ts": 1797203406
     }
   ]
 }
