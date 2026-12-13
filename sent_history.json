@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797139296,
+  "updated_at": 1797139446,
   "id_hashes": [
-    "fc892cf0c63580b0faf83830c7935ee93b564a1f15b86e60b86ae3ba27af07bc",
-    "5b8f6611ca80a167324c6fe95ddfbde4a6a2758c0974df059c5e061278ccf5ca",
-    "d83387c5feff2c23bc65e3f0a3f60eed5c4af41ee4dfae667fe0c2a5bb8cfc3d",
-    "4876077088c0b29d74a3ad6056c6f8ed773a706a13bdf9493cb4bf4dee5628f3",
-    "2bfed187f0e17aacfc035b4ae9c5d74710826728df1fdf8332644815cc5461c5",
     "d1716c69560de28b7b73d712f61b0595186d11f234dd5a2a4904ec8fe3e9845c",
     "583918a7a1776fec06599bca6117fdc72ca19ff53e6bdabd355236ad5d0a1653",
     "f6fe92ee520b2e99cb1fd94b1c06c4bed8e45d998afeba10ad0b7d266285e919",
@@ -4000,14 +3995,14 @@
     "b565a0ed5b52e2fc52a9d30c4903def832120bd00d7ccd0418468522e2ab73d4",
     "dc8696a34653bc5253a4353c0e57a70e0060a537e4f1d24e725c7709bd94aab1",
     "b940f868b621579cbd86a30333398bae5f1767059ca196ff5b25d034f34fd664",
-    "29347dc23817882ab8961a358269d2a30ed261975849b891b5e9849181f63c49"
+    "29347dc23817882ab8961a358269d2a30ed261975849b891b5e9849181f63c49",
+    "e5730667891e4c1f545efdf2f628415206c3fb9b2ff7e92e4d5474e05aed0bbe",
+    "14c8ee3dac38cf93e98dc7c8ea1782c6bcc3cf50a53416e320abc24be088b304",
+    "d562d1547f3085106c2cc9b1c051d25b655620a601645f6f8c426baea6a9d482",
+    "853c28261e0e7a7151ffb7545b4e36c98eafeca981490226434ab3ec7abc8150",
+    "b07022caaf233e49bffe8b88436cc81f14c80c989d39690504ca14263ef06916"
   ],
   "title_hashes": [
-    "180fe0fa0fc7dd65cf772c8e4bd492453058f4bcdff0366b45114ec9463079aa",
-    "cb1a123784e27a042d59cc2630f5e6db2b26ca2c2c3d048bb8ff3545b4a8748b",
-    "49cc5c315a152d83880e967b7e9dc60118c9362aa5fa6215dc9f751b5ba7b6f9",
-    "4fcc8521265f56e5bf547f8b851b242aa156cccea3cd97e2707b376f9a78466f",
-    "dd29597fb69cc7c9579239f157a4214f5518fe9e3b901c8d1d65a65ccca2042b",
     "90ecd4c21de3584cd1dfe5e8b300d972524509c067e7fec78c9425f8c7598e79",
     "c9e4ba9ac718bb024c84fcae548b0e252cc76f681114c12eb20cc0ca4d471480",
     "c0a5e838cdfdce526ec9679928a5fd084cc9010b679f19201de1ee7aae511ea3",
@@ -8002,16 +7997,14 @@
     "474136e4ee8f655d800d9948e97bc4dbd5049301851f8cc523337fa291326709",
     "6f141b074f9e5dcec144d9c4192447a4ea21db11a1190d11ac346d9cf11a1e59",
     "bafe5a234db8cededf7ee6d4dd18cafe4942841a7e47ffd19739782264fbe043",
-    "36500dce577d69bc00622aa798e1726b1416cec37d8d66c90f0943fca68a223f"
+    "36500dce577d69bc00622aa798e1726b1416cec37d8d66c90f0943fca68a223f",
+    "f4c20f2516f55d4d110b81c8e53fad513f265aad77b8db23dc9b2df5b787c64b",
+    "1e37c6fcbaea749893d1b42b3b975a62b08bb832f2ac056febf837f092ead1a1",
+    "2ac316f98cf10b419714180b0c48b3c4e782ed1c3260856d3127f22b5a134e4b",
+    "085a55d43dfe2096f9f6e319c2efe3853030800b231a56c7d06622c8e7aba188",
+    "b2e15f93a7169283de16053cdf5d7efaa22750b93fb1e659d6db12869dbf3319"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NEW YORK FED GETS NO BIDS AT OVERNIGHT REPO OPERATION",
-      "title_ko": "뉴욕 연준, 역레포(ON RRP) 입찰 응찰 0건 기록",
-      "url": "https://t.me/marketfeed/1095121",
-      "ts": 1796996076
-    },
     {
       "source": "Bloomberg",
       "title_en": "VOLVO CAR FALLS ON REPORTS CEO CALLING STAFF FOR CRISIS MEETING",
@@ -15004,6 +14997,13 @@
       "title_ko": "FT \"가디 아이젠콧, 이란 대응에 보다 광범위한 전략적 접근 취할 전망\"",
       "url": "https://t.me/marketfeed/1095753",
       "ts": 1797139236
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "中전문가 \"G20서 미중 무역휴전 연장해도 내년 기술전쟁 우려\"",
+      "title_ko": "中전문가 \"G20서 미중 무역휴전 연장해도 내년 기술전쟁 우려\"",
+      "url": "https://www.news1.kr/world/northeast-asia/6385091",
+      "ts": 1797139445
     }
   ]
 }
