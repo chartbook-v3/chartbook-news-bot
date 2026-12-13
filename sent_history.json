@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797148728,
+  "updated_at": 1797148880,
   "id_hashes": [
-    "cf0dd0e042440553047f1a409109f23b58065230417f79ff4931327b26b75e3d",
-    "615bf8103a96aa9b4b97bb054bdf3a76cc22c3888dd6c82cf78672faa5865e36",
-    "92aa70bbbf5a5c0a7a2c9ae335c35a083db2c133458c66cfd7e96009e54dad1f",
     "c2cdd759348b614182b6f8143db7a3695333119fe321daaedaa44a65511b07f2",
     "af1cbb81f07944a349aec6527671709c1473d3745c5d3f5f93b1dbeea55ae685",
     "2a97140e59061e0e7f9e94afb655cd864b5e8afd224dd39a049cbe7c28072670",
@@ -4000,12 +3997,12 @@
     "8039da1e058061cd2ac22697b67eae7a9397dcc6a6873987d5da31ad7c8cc552",
     "1658587467edd565147800a5b8e8cbc1bc6dc3be9a8439c9bae379bf044b88ce",
     "25787ecf4c286ceb2651456788a760b7cf3bb2be2c58491c495d56ebd4d53fbb",
-    "a3e0061fe5bdd7e8b458e27fb16611e21f52df0558a42eb15b63c0ca62a3b4a9"
+    "a3e0061fe5bdd7e8b458e27fb16611e21f52df0558a42eb15b63c0ca62a3b4a9",
+    "a1d59c7e1e3d9fd6cb048107eb73f88f4a75ec8642eb1b1daab68fd3e26da891",
+    "919eb0cd951ffb92ecbbd3e8f16089a56a650afee21d6e3f41ca0eccfb8913ac",
+    "423c5f369e7e53de52cb4298801621d8589ae82f025014a96aa975348762c499"
   ],
   "title_hashes": [
-    "ce25cf73c20ef20902a0d9cd6382ad72176a4fec56bd43e80456ead680c5d554",
-    "5ed9b0166bdb702cdb5154f7961d603bb967f2d22879f9b5c153aec883b8204c",
-    "34ba42767a3897873857ddac332afa8f5a56a4b44bb898aaa0a98518b4d733c0",
     "b7f2a4f67db8af68c193dc1c640c9ef28a6bcc2d0003b7a91016240263f7681a",
     "37b2167546e89411c9b844983e68f036d1000c1862e8a75ce47eba2dd0692147",
     "91d4fa4b55bb38d585d08a18dd67452f4d199da6e38af292c6ce9d3dba49a86a",
@@ -8002,16 +7999,12 @@
     "84deae101765b8b17d83cc60c2ce595c80ca168f127fe69126f0d22787ee5899",
     "7c1c176f5ea30a6df089fc4ff92c1404f9f18b9055b1b793e5d5d24bce16ce27",
     "78781024496884d00949696ab035c18d46cacb1482efacb13de7b85e7ff7f870",
-    "b925122fa95250873e8280c1a9b17d8f6381edc4b2ce9ee8c6f8a4951bd4b6b4"
+    "b925122fa95250873e8280c1a9b17d8f6381edc4b2ce9ee8c6f8a4951bd4b6b4",
+    "55e5d73655df3165e17139f77a44788f694dd0e64908c990db2ce653ec7d328f",
+    "5785e85d2edb07edfe8d68bc76398985728b9bfa59b6205a0cb1a2c785dad24b",
+    "0b306712acddb2e20192dddf39fa26ed976bbf94d4bcf69ce538b9278035c9ae"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "What's Going On With AMD Stock Friday?",
-      "title_ko": "AMD 주가, 금일 변동 배경은?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64070859/whats-going-on-with-amd-stock-friday-9",
-      "ts": 1796999382
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Oracle Q2 earnings on deck: Cloud revenue, cash burn in focus",
@@ -15004,6 +14997,13 @@
       "title_ko": "AI 전력 수요 감당못하는 한국…\"데이터센터 건설 여건 최하위권\"",
       "url": "https://www.hankyung.com/article/202612136620i",
       "ts": 1797148657
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Putin Set Out to Capture Ukraine, Now He's Trying to Destroy It",
+      "title_ko": "푸틴, 우크라이나 점령 목표에서 파괴 전략으로 전환",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/putin-set-out-to-capture-ukraine-now-he-s-trying-to-destroy-it",
+      "ts": 1797148879
     }
   ]
 }
