@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797168614,
+  "updated_at": 1797168771,
   "id_hashes": [
-    "dad3897e53a461f9c84fc8ec9b19aadb42cdcad9983af3f1b01494ba38e51792",
-    "46182a002adebc99b9d0cf999eebd5999244ad30cbc33ce979654ec2828cc36a",
-    "611f77becd88ac54ee1d9f7ede8b8a2dac7ba4a8a87d11d2afd0188cde4f675c",
-    "02dae2188ba610878c55acff7687b74de2cff25826c04e21a4be2f7d9209f8be",
-    "a606ef6373e7bb09980651d680bf9151e6468efa237b8b500f6ec8c1838f52ba",
-    "b0939ababc380c673ff26bd1a7558ba2ee0bff2a52f56bdf5b845d32a61fd742",
     "656ab1a893b31ae8bd90e1dda6f2d67ad2777491ae4779d975e913ec2bb9717f",
     "58c4933769f7a94ed9ef5427f6baa53625b02c94e8f42ab4efca1343db6b5b52",
     "afecc742c1ed0751d593b80696b5f744011fcd5772961c66d82f3cb1998230be",
@@ -4000,16 +3994,15 @@
     "50794253c31d7f2774a23c8805190136ca247b057e75e74be727396c2ebe3aaf",
     "b1a52336902a83d951fdcefec0c03d57b6049fd1a5054e44aabfa8f62908aeb5",
     "ed353ee5c8b0019668f7af0aa44682012c79ce1907459e8b96707dfab82784b0",
-    "9c9dfa472788563cb0dc58f3c046b46d10eb00f722849f0cc63483185c987c1e"
+    "9c9dfa472788563cb0dc58f3c046b46d10eb00f722849f0cc63483185c987c1e",
+    "463f1258ace0bd437cddedd7561038087e99e8b4e95a099380a4e9f1f3887e7d",
+    "27eef6c683f75abc820c57290e091ee71db98c46edffb86cc3fe3a8e796f36f3",
+    "bda62d841e57f4cc0376df20028d3c85810239b48a2d5c5f41d7fd6c23920a93",
+    "c6d0e8e844f19d41610549a88ffb38073f3888cd4253479d8b1faf95eecaaecf",
+    "da064fff8f6374c149b42aff90bacf9addbe8217d65a78ba1918b4905b455e46",
+    "e3bef8b6cd13684c6df75b3bcb667edfcc3e4309172c4d98ed609a8b66cea6b9"
   ],
   "title_hashes": [
-    "c316e3f4c3e497c3a001635943ab563fc1441ab27b62575c34f633b90d3bf978",
-    "adeccc3918bb3543a1f810cc0defa9087fbc2579f0040402db05e0ed2b934fb6",
-    "2858defbf41c3af42b6920373e7e0ebd9e3adf6fb9030ccec7a68136d2b39b2b",
-    "9e8778662ac44d8dd2d828cac48fa75189486bae5061f2e773128598cb38a95d",
-    "ac4314253c23026682355b836a5f1dc5a4049f766eaa5c6ec3ada92f2133cd85",
-    "14b3e574ab7cfb2be2d6a171474edc3a7bcb5db8534bd25da786d55921310b5a",
-    "237a2dab7919aed42c2c68008044c7427a0a5e6c1f69ebe5cba076909fd0cfa7",
     "9d1d75a71c60bb0221471dc3ad0ac0db43fcca71dd3133f76041ecfe7dc63ffc",
     "b71ce61e7d2ac3a11331f6c34ec837090aebcc09c3ccab4e70c667bc54b52593",
     "0866edbae07bd909359b9de8f6e9175011b58c9573df22c11ca59c9903066bc4",
@@ -8002,37 +7995,16 @@
     "4a85412d05811fcc18bc980e7faf07256b59846947566b5e1bbc1a9107cc63d7",
     "4877bd7cdca72c10be85d2bfbc41e593b2cdd7adbbfff13be30b886b71664dfb",
     "ae36fbcf6ebed41a59af028b8af6beeac3d13b3e449f210d4986e5933bcffe60",
-    "812ba649d7c1442ca0b25e65c2a5a984048ffb36a2f46c20b72e3f6fdce9ba38"
+    "812ba649d7c1442ca0b25e65c2a5a984048ffb36a2f46c20b72e3f6fdce9ba38",
+    "4f56fd8e0f281573b22fe76293827f9c7d8358a7d38213c65394ecda09191513",
+    "a21f4d298e082d8bb786c1fbff22e917f587f0fd0597d140ebbf6a1185fcea14",
+    "20a310e761e8bd7f5dc1ade1b78bc7b6a64f39478b1d66746d81c9322dd18a75",
+    "64cf95014c0e08991b2e932f2c889045602b061f264cd23aaa6bf00d0cabe905",
+    "3074d181e399380d38330b79f4e936f83670c2e11f83a82bbbbaca816375538a",
+    "006a2a7859f58fedceac9f6b6d9079b2bfde1091cd6c98f1f5c79648457e8dd3",
+    "4e334253bf28b2a5a6029ca6e5b1686668c9318653c22043aefde7850264c775"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "EU Bans Ex-Russian Soldiers in New Sanctions Package",
-      "title_ko": "EU, 새로운 제재 패키지에서 전 러시아 군인 금지",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/eu-agrees-to-ban-ex-russian-soldiers-in-new-sanctions-package",
-      "ts": 1797004280
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Intel CPU Demand Surges, but Supply Remains a Hurdle - Intel (NASDAQ:INTC)",
-      "title_ko": "Intel CPU 수요는 급증하지만 공급은 여전히 ​​장애물입니다 - Intel (NASDAQ:INTC)",
-      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64077860/intel-cpu-demand-supply",
-      "ts": 1797004283
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Alphabet Stock Falls as AI Safety Backlash Puts Weapons Policy Under Scrutiny",
-      "title_ko": "AI 안전 백래시로 인해 무기 정책이 정밀 조사되면서 알파벳 주가 하락",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64077996/google-stock-falls-as-ai-safety-backlash-puts-weapons-policy-under-scrutiny?utm_source=googlefinance",
-      "ts": 1797004287
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Elizabeth Warren Asks Whether Trump-Era Regulator Cuts Played a Role in a Nearly $2B Bank Collapse",
-      "title_ko": "엘리자베스 워렌(Elizabeth Warren)은 트럼프 시대 규제 삭감이 거의 20억 달러 규모의 은행 붕괴에 영향을 미쳤는지 묻습니다",
-      "url": "https://www.benzinga.com/markets/macro-economic-events/26/12/64078056/elizabeth-warren-asks-whether-trump-era-regulator-cuts-played-a-role-in-a-nearly-2b-bank-collapse",
-      "ts": 1797004291
-    },
     {
       "source": "StreetInsider",
       "title_en": "Alta Resource Technologies Demonstrates Protein-Based Rare Earth Separation at Scale, Raises Additional Investment to Transform Mineral Refining",
@@ -15004,6 +14976,34 @@
       "title_ko": "中 저장대-홍콩성시대, 먹을 수 있는 자율구동 로봇 개발",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50066",
       "ts": 1797168159
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ISRAEL ERUPTS IN PROTESTS AS NETANYAHU VOWS TO CHALLENGE NEW GOVERNMENT",
+      "title_ko": "이스라엘, 네타냐후의 새 정부 도전 선언에 대규모 시위 확산",
+      "url": "https://t.me/marketfeed/1095817",
+      "ts": 1797168637
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+      "title_ko": "월가 은행들 \"신흥국 증시 랠리, 추가 상승 여력 충분\"",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
+      "ts": 1797168702
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+      "title_ko": "CNBC 설문 \"트럼프 행정부 부패, 유권자 최대 우려 사항\"",
+      "url": "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
+      "ts": 1797168767
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Co-founder of China's leading chipmaker says country is now five or six years behind TSMC, collapsing from one year at its best — SMIC blames US restrictions on chipmaking equipment",
+      "title_ko": "중국 SMIC 공동창업자 \"대만 TSMC와 기술 격차 5-6년으로 확대… 美 장비 규제 탓\"",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-restrictions-on-chipmaking-equipment",
+      "ts": 1797168770
     }
   ]
 }
