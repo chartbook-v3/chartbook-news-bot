@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797160644,
+  "updated_at": 1797160794,
   "id_hashes": [
-    "6bf564529845ef0b17f60bb073ba9b99044b0e78f902aaf8c31c38f9fb43cfd7",
-    "83531c2c24278193213905b7a8880339334e035a60d6e941a16b006bb31ea376",
     "48a301776b88e4557fc57f7a97fe5ea3195abc6adeda267991a563a79fa14acc",
     "d207477da5b4c785c5937b239262def3085f1a2c239a5e74d0eda7bed61efaea",
     "dc844e7dd63c6621ae92196e907a38e239fd3e0c62b8473755328a19bd7ea976",
@@ -4000,10 +3998,11 @@
     "840325a3883e58f079cd821c7a586887bf99004a39a3fc51a3cbaac4a3c78777",
     "a024f8ad545e8cb5acfc24048b182d87301d85f0a5d91390fa65d5a1badbdcea",
     "94aa05f3214885a406ec3fd28a834d4c8306e1572b901e2d1ca222773e11fe03",
-    "c248852a8b509f2117ab63703941eb4713860017d7c0eeb5c49264c877246f1e"
+    "c248852a8b509f2117ab63703941eb4713860017d7c0eeb5c49264c877246f1e",
+    "c637b0a66d6f2f20f764cf017009763417871132c8e997c06321a78482ec150c",
+    "65f4802222dd1086b9679b56cae82aeb827b757d5e83048bbc22dc0db755cf43"
   ],
   "title_hashes": [
-    "d789c44ab694ab7e1dd178c0e5a7d26c584411e1bff4f490fa1057433dfc71a7",
     "dee103fc0e37eddf69ded8e8a73a12a3ce9c0cfab0d695bf422685635840b0c9",
     "66b944947a7ef9075938348c5d309b515870d7a24ae2fd4287027f02b7bce730",
     "00d15348796e8f75da9e0ae76e068e991f8f9cd58fb952c9aed37d6da1497dc4",
@@ -8002,16 +8001,10 @@
     "80c3c2700182650d5303c85373132cdbc3e78686a7663f4943ebe710527293bc",
     "d51cf8636a6460ae9bdaf5dec5235246f0155315463eb88ab9605ae8084eeaae",
     "9cbe48d1194f9f7e3759c2948a7351f33ce29b05e6b19b724586fc927bfec5e7",
-    "0bd75767051d805629a86d6d53707c34981549f9184cb4abe6e7fe42f604c1ff"
+    "0bd75767051d805629a86d6d53707c34981549f9184cb4abe6e7fe42f604c1ff",
+    "caf06400fbd2d8a92d467860bc24a92a5f35ed9aec4609d46668b99900b3be2a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Dan Ives Names 7 AI Stocks That Can Weather the \"Perfect Storm\" - NVIDIA (NASDAQ:NVDA)",
-      "title_ko": "Dan Ives가 \"완벽한 폭풍\"을 견딜 수 있는 7가지 AI 주식을 선정했습니다 - NVIDIA (NASDAQ:NVDA)",
-      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64075849/ai-stocks-hit-by-perfect-storm-dan-ives-says-the-strong-will-get-stronger-his-7-stock-picks",
-      "ts": 1797002529
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Fed's Barkin: Employers today regard the labor market as balanced.",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 입지 약화 속 플로리다 G20서 승부수 모색",
       "url": "https://www.streetinsider.com/Reuters/Weakened+Trump+goes+to+G20+in+Florida+in+search+of+win/27468758.html",
       "ts": 1797160344
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포",
+      "title_ko": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포",
+      "url": "https://www.fnnews.com/news/202612132016404249",
+      "ts": 1797160793
     }
   ]
 }
