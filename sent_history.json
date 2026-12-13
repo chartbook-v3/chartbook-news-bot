@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797177248,
+  "updated_at": 1797177396,
   "id_hashes": [
-    "003ea0da0d20118322b8143c12e36acc0c95344dd867270be5d4aca5461fab48",
-    "9076e1e2e505a3336a25c4247fcc6dadbb6d66ba1d12dd4888a4e29aafcbd8cb",
-    "b07e297ac6c5456f9f44ea027fa5bc87bb77a95db9994fd85015ef382acf16b6",
     "a4b787dd2a8e867d75337ab9c477e819b6da34c268bf47ed7e52e01bb3adb6e7",
     "82cb0dd032c509fbce1dc3275e6a690c252d03ba7634b830071026aff28cca61",
     "f25ccc7629f1ea441043096a6670eb28aa5c3918dd1ea6d9b07a04136f0aade7",
@@ -4000,12 +3997,12 @@
     "d4b9607735218bf0fa51ba7765e69959900dbde1e0b714ac0d7b85c414819b80",
     "ea9b496e32f06f04bb7be4652c2127af92a060d5d67acbec69a1a817bbfc9c54",
     "3c0b276508684426a40b6308c6a96b90c34b44c342651bc21550a6d702b72d02",
-    "63edbefe4379f8dfa35bf80e4dc4ff45ddf0fd3958b2aa2154c085143c90bc24"
+    "63edbefe4379f8dfa35bf80e4dc4ff45ddf0fd3958b2aa2154c085143c90bc24",
+    "cdf80ccd9b9c63935dd63f207e77b13ac53915e1f902fc906e4d099a6156de9a",
+    "b5835515ff1839ddf0e462a8e3b05c7c7684e0df22000c9318c17fc51e09e55d",
+    "a46f08e347ca8cf795c682f97798eb5064b7c729f21dbaa0ca6c75eadd8bd9bc"
   ],
   "title_hashes": [
-    "ed395b3433b07b14d56a4acdc91cd4d905eef6ebde517c4d95beac49351e24a2",
-    "29969f6d4945436cc5f3cb90f95baa3ab20d4584d848a264c9e5ef64357aa804",
-    "b8f87924e52ae5165a9f94695383cfd6c95e3d7837b1d9602b04677ac004edc6",
     "efe9a7a00c244f57f279011e0b91ed467ee290af1f99c82a5f16f56f7825bdc7",
     "a6bc0e9a427aa9f64a4afa439541374bd2f5cf1d7ab936bcb6ae829f12f1a431",
     "297dd455a37eb12dcfac1529a992ee3ba57ed0133d5db950665d9f7485c0f041",
@@ -8002,16 +7999,12 @@
     "5e707736fa3015e4a12ed01cf5a75a7c736fe15475687d5f201d1a2e82d9a1e1",
     "8ab939a69d30575a432c8f711798cc9cecce844a1fd15c06e13866e33a700dc1",
     "9d2873c19d30221ff5cac90d85f54d97ac49ec3dddf9f2e828055e4f6e0b3860",
-    "04a331ea4e1cfd74b69948a9dbba147d2a00b732ae3ee69c4a3c517dee6617b2"
+    "04a331ea4e1cfd74b69948a9dbba147d2a00b732ae3ee69c4a3c517dee6617b2",
+    "6816f75089fe0afb03d49341ab820cc67af13d5934bea5a229bbf56fd252138d",
+    "988cab71dfa6ae97c9d8d9dbd231d0f99a9cce0e8c561b951e3e47084eaa843f",
+    "98de2d7c570cad8660a691f2786391930090447383a51d7e5abc29b7c13555a8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Iran War To End? Two Developments Raise Hopes",
-      "title_ko": "이란 전쟁은 끝날 것인가? 두 가지 발전으로 희망이 커진다",
-      "url": "https://www.benzinga.com/opinion/26/12/64080306/iran-war-to-end-two-developments-raise-hopes",
-      "ts": 1797006013
-    },
     {
       "source": "Benzinga",
       "title_en": "Airbnb Analysis: Will ABNB Break Out? - Airbnb (NASDAQ:ABNB)",
@@ -15004,6 +14997,13 @@
       "title_ko": "퀴글리 하원의원, 엔비디아 대상 국가 안보 평가 요구",
       "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
       "ts": 1797177037
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Has AI cracked Russia’s infamous “The Buzzer” military radio?",
+      "title_ko": "AI, 러시아 군용 무선 통신 '더 버저(The Buzzer)' 해독 가능성 제기",
+      "url": "https://www.theverge.com/tech/1055535/has-ai-cracked-russias-infamous-the-buzzer-military-radio",
+      "ts": 1797177270
     }
   ]
 }
