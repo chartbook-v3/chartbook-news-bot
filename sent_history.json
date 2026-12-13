@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797202702,
+  "updated_at": 1797202857,
   "id_hashes": [
-    "1c9e03176ad02f510dfda804fa0fcccc01f8379fd9c08b138b8496ff7486aa81",
-    "dfef2b77fa4ed18e9e1d2ea70102fef40ef721d68ad40b26f1bda49e33e11c52",
-    "9af763fa66613bbb6ebee6e789f8a063c087079111a0232c6025a643ca8b964c",
     "2d85e5c6efa34c4b8eef4cfc292a7a6443b5af88585749e8cdad5e2bdaf465ff",
     "5537a6a7d6484e8f4ac35ddc4b2c44a4813634461b55589420260a3ea2bce1dd",
     "e13cbcafc06440c8d3cf9182aad93a0b5b846311f3677b912ced702a3212c644",
@@ -4000,11 +3997,12 @@
     "f0c6661f856c700efde6b65ceb68eef17fca6cc00ae1a2231d011a1016319f59",
     "acee72b4f4ef85dfae32b32d7bca85cb129c58a2fa0f6d67d9fa2e4a126a75f8",
     "1f31f835664e7326d0ca7cc47dd22135d789f2cfa874a1cbc4b7d73b27a8eb4e",
-    "e397464c4ecb438232a8d40ea33c8d2d46d7ae3f4f18eea163849d91034f9360"
+    "e397464c4ecb438232a8d40ea33c8d2d46d7ae3f4f18eea163849d91034f9360",
+    "f2722c6c4200c160e2fcf9a8e2b2087b25f27402ca6c68509eccd15bf93e318c",
+    "7653645d1438c30a96475c90b42f4d35d715976ea3671f87e60b588ba543c985",
+    "fbcd5acc3fd1146ce8799d2a1ec5eb83df6785f3301fbf33b811b0b4fd696526"
   ],
   "title_hashes": [
-    "0c52d3bc30ce3764789982c1b40b059fdfdb11a3581c7a2dc726087f2e25288e",
-    "fff7653891611f9eb27cf7ed54fb97f4df04677d293c401100b0fa40c3df7e51",
     "51abedbdd12b5d3050020afc1da5af90fd9d74a2d60abc31206f1312862fbefe",
     "45056dade801686e4d4b6cb636eb602e0dd6d82436775b2e0b0cf31e4f1f1323",
     "3ccec6d1df3ade2d2491b44fc44dda6ee309c9fc2e0d54e77deeaaabbd21d3ab",
@@ -8002,16 +8000,11 @@
     "a8af6752206d78ca0414a308e5ac43253e3a3a00b5a55f393755703b1ec270dd",
     "556904182e7954e18a874468a775b191de1a0b3929d80ec1b0157c9c82552240",
     "b732a23ac898b946afe2a2307545af5e356ce02f01185c97ba5c9f60be0d0061",
-    "a599efbef5b3473d40d76a8d7f268990b0910dbfbdbedafa4a7b93736fab2ca2"
+    "a599efbef5b3473d40d76a8d7f268990b0910dbfbdbedafa4a7b93736fab2ca2",
+    "cff3e81d47ca7e7e17b5a0c8ba943cf1c5b8373f4b87b222bff688189d709141",
+    "f8308524e7d18f63d279c01f9a71edb032a63a0d6981d9db7b4baa014f118eeb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "news8000",
-      "title_en": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing",
-      "title_ko": "[단독] 트럼프가 인공지능으로 만든 링컨 산책로 이미지에 건축회사들 도망갔다",
-      "url": "https://www.news8000.com/news/politics/national-politics/exclusive-trump-s-ai-made-lincoln-promenade-images-have-sent-architectural-firms-fleeing/article_fcb95d46-a4eb-5323-ab8e-eab9de9cad8e.html",
-      "ts": 1797017023
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Fed's Waller: Interest in CBDCs has waned; many countries are no longer seriously exploring the idea",
@@ -15004,6 +14997,13 @@
       "title_ko": "시진핑 중국 국가주석 \"AI 통제 불가능할 정도로 강력해져 우려\" (NY포스트)",
       "url": "https://t.me/marketfeed/1095894",
       "ts": 1797202701
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Nike Has Become a Fallen Angel: Will Its Earnings Boost the Stock?",
+      "title_ko": "나이키, '추락한 천사' 전락…실적 발표가 주가 반등 이끌까",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64105684/nike-has-become-a-fallen-angel-will-its-earnings-boost-the-stock",
+      "ts": 1797202856
     }
   ]
 }
