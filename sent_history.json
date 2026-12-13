@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797172111,
+  "updated_at": 1797172268,
   "id_hashes": [
-    "cd7dc2605099bddf16af95e2ddad11092e1a4081a9ee4381fa758dc93dde36b3",
-    "e1893beff40b1bc993bd3f960fc048a62f48886dafe2013e1f127dfd03c02857",
-    "78c479421663d9e346ba6af44719e2390c2c0df8894311f37dbc23687ae90eed",
-    "9d11dd0465c3ea55c8836701bc105845921f98409ef80629adc7ebb71b3ec924",
-    "8692acad3261847b76a3c1ee33d5a3bf35628c69cac7a83a9733f16d1c4231d6",
     "10b73309146a88dde122b41343f331cd4359a6f8858289c8d44be3d94a1fb087",
     "b31a89072599ce1375a68e7e88d09b2bb655bb44a82e67e202a2d0769924cce3",
     "a0f8b1ef74da58ced0b64bba8f7877041c509688a44b18f68e04040309a02c88",
@@ -4000,13 +3995,14 @@
     "ebdbcfadcbebef72d1272f184f7ca97d63d4afde997e8e711ad24bfd88eae3de",
     "d10b8fb788f5db3ecb3cadeb97b8ba6a878230d8a344b33bebfdaaa3f29626c1",
     "c182e55519ad661947a4bc711ef7e096525a1827ccf5bda85743d6c18c183bbf",
-    "add3daebf07167c64afa9450f9b5e2ec7f143625eb3e623e2880a275fea89982"
+    "add3daebf07167c64afa9450f9b5e2ec7f143625eb3e623e2880a275fea89982",
+    "e93e06903ddf7924a6f89f3c42f89052a122e34356fca47d79ea2daff909a931",
+    "41c13db91542440c01a91307303a0410bf0190b75518bb344782eedb13efc444",
+    "df5b634fea262992e48681d0894f0c3ebc95c0d63fd1e86efc729c05c37e03dc",
+    "0050ca74e0692a22014abdac872fda36fb2b497e8ae85bfe0f8872c40b00eff3",
+    "8a41eee95eebc049e1cbef2d84a7869624f1ee02ab0bb58dceeff71b3e77d22a"
   ],
   "title_hashes": [
-    "873825d24be9e95d26c38406f35c7d33e6b99c7cd640e138adfd77e713c3ba21",
-    "591ab020993000077f9f40f9fd5103a3be318c330d63d2a68d0a978cec7061b4",
-    "d815a88f14899069800204da33b887c35541617ca7b35d608c7a6291a5d496d5",
-    "3e4cca969e568c227b4230d060a1956a3f9ad29206746ff619f73c1ff53c2c48",
     "243d4af5e1b5766483ecc24f935cea6a168fe40f7af33ec5d00a618191be5c5a",
     "c9be95d0e1a438cda6261a9ed924e4aee96aee2da4629a43e13e1e01e5ac5196",
     "11855d59693d1d3e2c83411c109add3f8ad4c92f4bb3b516ab851ae574c8b80a",
@@ -8002,16 +7998,13 @@
     "ef79fc4d2e7ffdda0ad46ff2c89e67373581a1909ccc3c7d14d564bcffd9b223",
     "9dac998938345276b28f700ab6ca074920e46f2b3dead80f7305103ca28aab87",
     "456db642f87d3d2419ba32004a4c729226543d1ed044e4bd22545039af5470af",
-    "56ea188e73ea140a05e33569ce5ad931c8d15d1a760a3dc23ba679af319be8cf"
+    "56ea188e73ea140a05e33569ce5ad931c8d15d1a760a3dc23ba679af319be8cf",
+    "827b8eb986870c2a8b09ad62812b40eaeb356504be7b975929425596dc416634",
+    "cdd7b3fb2813b7d2024393a204b08d524888a3b3187d4c98a7b0f8ef301624cf",
+    "a87435e4dd039c039ebdc68b4a0353ba9c6da16c66e4eae610307a6e69d4ca90",
+    "8fe323ce1ddd6c0981ccadd993dfbc7503a905e7a90e64a74fe7194e9e96669f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FED'S BARKIN WARNS OF BROAD PRICE PRESSURES, DEFENDS RATE HIKE",
-      "title_ko": "연준의 BARKIN, 광범위한 물가 압력 경고, 금리 인상 방어",
-      "url": "https://t.me/marketfeed/1095248",
-      "ts": 1797004992
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇺🇸 US REGULATORS PREPARE NEW CRYPTO REGULATIONS FOR 2027 DESPITE CONGRESS FAILING TO PASS MAJOR CRYPTOCURRENCY LEGISLATION.",
@@ -15004,6 +14997,13 @@
       "title_ko": "미·중 AI 대화, 마이애미 시진핑-트럼프 회담 앞두고 교착 상태",
       "url": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
       "ts": 1797171667
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code — dev says game offers an 'illusion of control' to cope with real-life attacks, 200,000 lines of code would have taken eight years to write manually",
+      "title_ko": "우크라이나 개발자, 클로드 코드 활용해 25일 만에 1:1 키이우 방공 게임 개발… \"실제 공습 대응 위한 통제감 제공\"",
+      "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "ts": 1797172267
     }
   ]
 }
