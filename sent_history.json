@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797188634,
+  "updated_at": 1797188800,
   "id_hashes": [
-    "44309ae25be2930e955360dc9d6d3ed4b4e64e68dcd091d2c79e9c9a9f651a58",
-    "da41ea78e3715e015ea446f0df56aca13b034119aae8108dd3672a54f7286afc",
-    "f1b14408faf7b5512a8ab2f72ddd6b10efe92b76c1d9fb61edb1279ebf4a45d3",
     "9cd2af2610e363aca0fd9cce1b6396184582170a9046fd3ff40f5491545fc44b",
     "d93b2686f2b45fadb2438792f9df781326bd9740e651442b2b669fbd80eb13e4",
     "9e8f4c7f30710ea13d01984b55c9f159df2cf4e2f9544373124a101e747bae6a",
@@ -4000,12 +3997,12 @@
     "5ec9464839af24c54f5ab732a602b999b68b070f2f04964a6bc23f2249d3bda8",
     "2d61aa4365e457de71e82708fb098362bfa9679cbaf1af0819e4c28d0e8cb334",
     "de8b32d112246e5ede64197b14f0d41751f6b51c9ef5df6cacb5b3510bfb502c",
-    "361072e13b8a94d82e3e94face7744bb8e6077410640b5e523346d791f3fdc8b"
+    "361072e13b8a94d82e3e94face7744bb8e6077410640b5e523346d791f3fdc8b",
+    "6fda853f6dc8ed4a08903f8112b124098344dd9494b417178586ec022a567ae7",
+    "b0f36b4e6ec0a4111d2f053525e8ca2eacbd269b9bc96b26fa57d21b60c1136d",
+    "aac3c1d649b6af6f3b0057d75fa90b2ef3b6ed5aeba71301c9eb9a831f7d63c2"
   ],
   "title_hashes": [
-    "9be3a63b882d285ea8334a77eeed3888ca70313127290b9e0139fdcc4b8e2334",
-    "bef736335879ac436d9c297688508faf8f8e3722b68c4a420b84b0a50104e344",
-    "73b3bc1cf94b746f5c64106e123ba4cbc873e5b3d3941db069a13e1c428e3094",
     "4d8e078d275576cb333053f2f8e00a9c5ada645e1c2f8fcad85b47bac78f8bf0",
     "2fd793507102a609ce2ecfe948a6c0fabf8ef56e7b690ed55e2bee3357dce848",
     "cd499caf6593d197805aab6db12ac42d6d96c9ba5b7c79c8bb9f290f91833572",
@@ -8002,23 +7999,12 @@
     "ca81f699fc8aab05de09752cc119610c561047e145d553edc4342c7ac81d9044",
     "6c6ed43451c7330e1ebe5a58650187980561020f0a3cf76e58200ca38d0b94f4",
     "afd815a12322043ff3afc75f9baf16fe2b5b3413934ac42b4c323fb627c2a8e4",
-    "95d04dffaa7231bb7d2c99ae862016a5301d685d3e6b6771080749a5b41d267b"
+    "95d04dffaa7231bb7d2c99ae862016a5301d685d3e6b6771080749a5b41d267b",
+    "887799f6bf9634990723e8793d4b5e59bd53a306a21153d3c67f9358a514adbf",
+    "018bf3c7f9fc4a6e8bb37a4c277a457dfe8f793dc8040d83f8b5a0826509063a",
+    "28b6c078c59ef9aa4a006bc5ee8fba5c047dc56ff8dc4490ad554efc791f3bb5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "The CoreWeave panic is overdone. Here's why",
-      "title_ko": "CoreWeave 패닉이 과도해졌습니다. 이유는 다음과 같습니다",
-      "url": "https://www.cnbc.com/2026/12/11/the-coreweave-panic-is-overdone-heres-why.html",
-      "ts": 1797010495
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Fed's Cook Fears White House Hearing Into Fraud Allegations 'An Ambush': Lawyer",
-      "title_ko": "연준 쿡 이사 측, 사기 의혹 관련 백악관 청문회는 '매복 공격'이라 반발",
-      "url": "https://www.barrons.com/news/fed-s-cook-fears-white-house-hearing-into-fraud-allegations-an-ambush-lawyer-d7fa52ef",
-      "ts": 1797010777
-    },
     {
       "source": "9to5Mac",
       "title_en": "Fix WordPress text highlighting in Safari on macOS 27.3",
@@ -15004,6 +14990,20 @@
       "title_ko": "고객 5%가 매출 절반…마이테레사의 명품 유통 생존법",
       "url": "https://www.g-enews.com/article/World/2026/12/2026121321310995339a1f309431_1",
       "ts": 1797188633
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "스페이스X, 팔란티어·안두릴과 美 국방 소프트웨어 사업 따내",
+      "title_ko": "스페이스X, 팔란티어·안두릴과 美 국방 소프트웨어 사업 따내",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121319224982079a1f309431_1",
+      "ts": 1797188792
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "스페이스X 스타십 부스터 플로리다 도착…첫 발사 준비 본격화",
+      "title_ko": "스페이스X 스타십 부스터 플로리다 도착…첫 발사 준비 본격화",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121319283269389a1f309431_1",
+      "ts": 1797188797
     }
   ]
 }
