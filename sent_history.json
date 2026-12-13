@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797151967,
+  "updated_at": 1797152115,
   "id_hashes": [
-    "6f0debd610953079d055eb6cb23c9d285be4829fb439666fc38bd0be362991af",
-    "e823010bb893bca9c0b6b3a755feb19c7c88e3f37b0e7dc541e05a153227831b",
-    "ed7d200a4c83a65b97eaf714323184333fa3706fce83290eb917ec9e31995fb3",
     "f40ebd8b2a1adebc1d3f161e92713edffaf296537f2fc06eb6eca396a833f663",
     "cedb37d07b1bfcec92493f4d9d0128c066ef30f4ca8743c90ca4802b82820123",
     "50996f70bf6dee225934422f02bbc13e962e38d6d2e725926c1234d1df873a5a",
@@ -4000,12 +3997,12 @@
     "6e56f14f56a610b448788a0f5056890f51fed3269a674ce1d8f4963c11e3d9d3",
     "7d7cfc87ccd95dfa6bd2cd40522b2a66b5376d6732e9eb3f589277ae43eb63ae",
     "c78330ee4c26bcbf7ed1e4f05273155df23c49e2db03d9d711a4e010c6d9d2e8",
-    "bcc02ae93f118f8bd39702f74bb4922eb4db46c7df1a3ddd93ee479d07991749"
+    "bcc02ae93f118f8bd39702f74bb4922eb4db46c7df1a3ddd93ee479d07991749",
+    "0ed1d74344d535639b404779abfd4ecbd835ca68ac5f3c28875759576c8d88ee",
+    "ac6eff6f5f1e78288916c5f7172db73919bedda1a5de3e4a607ae47cc41e1b30",
+    "94738fe9d25cbc4d93c17789ff3b45133e6f0f23913ef1d1621d691b750da899"
   ],
   "title_hashes": [
-    "8bd687124f6a356c2ba68b8930c47da7516462f095cd996188a7bcced5ad6618",
-    "2fd236320356e237edc6826a6664d22b5d62e32d2c1dc2d3226a5718877ba3a6",
-    "2182f52e19bea1d29a66018f70a28be5adea9b8528e3933b5419445ff96408bf",
     "1eaed960a655c880aff96a30a1aecbde831bc753f6bc2f1e01dfb86fede6d5ac",
     "4175e5d25c93dc1213064196a4b8c0d5d76d870501bbbd227833ffa8db45dbfd",
     "674b34e71a808802f68667fd547b1d3d248b776eab96491caac67b6521bb567b",
@@ -8002,30 +7999,12 @@
     "b2e5111505bbecbeb14187c59103f720d78eebaccaa726df3d963c5e919c7669",
     "400915938991a7a8ed34c4433fcfa5b2fffd09769ee7bbdfc6a7526b2a740797",
     "974f785d810d60d250ce2f2d5b65355d03ab1b75c63d621df68d56575c1aab14",
-    "2dc64bbc80ca0205cf5467752b39dd8e916df907f7c0ad354d821888d3e29b85"
+    "2dc64bbc80ca0205cf5467752b39dd8e916df907f7c0ad354d821888d3e29b85",
+    "02952d0295ef220218472aaa77dfeea2de4f406dcd68e3598e1e5421d0d1cc2d",
+    "8e11031a96fe487c7152d14a72a9e12a71a6d01491b1da09ed45fa991316b2dd",
+    "5804fee3010ef9ae0a1b0e9c0e8525b5b07d27cbe034eb6ae81d11502b54bc56"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LAWMAKERS SEND LETTER TO KPMG CHIEF EXECUTIVE ON THURSDAY, NYT REPORTS",
-      "title_ko": "NYT \"미 의원들, KPMG 최고경영자에 서한 발송\"",
-      "url": "https://t.me/marketfeed/1095144",
-      "ts": 1796999883
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Wall Street vuelve a mirar las acciones argentinas tras su fuerte desplome",
-      "title_ko": "월스트리트는 급격한 붕괴 이후 아르헨티나 주식을 다시 살펴 본다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/acciones-argentinas-inversores-apuestan-por-la-reeleccion-de-milei",
-      "ts": 1796999908
-    },
-    {
-      "source": "NYT",
-      "title_en": "Democrats Question KPMG for Details on How Trump Uses Venezuelan Oil Money",
-      "title_ko": "민주당, 트럼프의 베네수엘라 원유 자금 활용 관련 KPMG에 상세 내역 요구",
-      "url": "https://www.nytimes.com/2026/12/11/business/democrats-kpmg-venezuelan-oil-money.html",
-      "ts": 1796999914
-    },
     {
       "source": "MarketWatch",
       "title_en": "Dow, S&P 500 and Nasdaq see cautious start after heavy losses",
@@ -15004,6 +14983,27 @@
       "title_ko": "美, 수입 배터리 추가 관세 검토",
       "url": "https://www.hankyung.com/article/2026121367551",
       "ts": 1797151498
+    },
+    {
+      "source": "서울경제",
+      "title_en": "[단독] 은행엔 횡령 막으라면서…36년 전 낮춘 양형 기준은 그대로",
+      "title_ko": "[단독] 은행엔 횡령 막으라면서…36년 전 낮춘 양형 기준은 그대로",
+      "url": "https://www.sedaily.com/article/20126070",
+      "ts": 1797151990
+    },
+    {
+      "source": "서울경제",
+      "title_en": "캐나다·인도 무역협정 타결...교역 95% 관세장벽 허문다",
+      "title_ko": "캐나다·인도 무역협정 타결...교역 95% 관세장벽 허문다",
+      "url": "https://www.sedaily.com/article/20126075",
+      "ts": 1797152053
+    },
+    {
+      "source": "서울경제",
+      "title_en": "원화 파킹 ETF 순유입 55% 급감…금리 오른 달러형은 6배 급증",
+      "title_ko": "원화 파킹 ETF 순유입 55% 급감…금리 오른 달러형은 6배 급증",
+      "url": "https://www.sedaily.com/article/20126100",
+      "ts": 1797152056
     }
   ]
 }
