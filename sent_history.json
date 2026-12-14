@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797252412,
+  "updated_at": 1797252558,
   "id_hashes": [
-    "ca06311c4ad2622af99afebc0349ebe770d960fe0d28f1d2a7b6a59f5ce1c408",
-    "87945dad9c807e1a9f4033d583b4744f88319f919a0cfdb9ceaff7634b2995dc",
-    "3b0b2a5d6ed15e68f9dbc1db775d9dfcb1084d5ee9f243c1bec839575b42d91a",
-    "041b662164f336ccbefcaaf3535e738e97a3d63c3def3e4f423998af15d42341",
-    "b4cd90ace83bfd39e71584b09eb0359887834fb4628bb9a97c6480ef121b0685",
     "55d546d6d7cd7b40fcc4a11db65cceac6ef5543a2a3cc5e11c84c0767dcd9bed",
     "9c5da84a88ca9df2c7c1712a700b78a26edc4850ca84e9962da8423ed9bca1cf",
     "0755df1ca62a45a94501c8da0c749dd33b97a874dd4215e4f86d79feb3b290cc",
@@ -4000,14 +3995,14 @@
     "3602834a284f820be3563b25610819fee37c0f0db756bb9fdff357f401934b0d",
     "e9adcd0b6eb80489b9c7c6694481b2ad2b12a92598003a4c454772088eee17c2",
     "ae201215e13a4d36ad4e60c22320fe3e15062856f944a6224f6e42dc9c324238",
-    "caf7996f8902b7507f3316674d1e462b7d90661888137fc5eb3d20d326c88c46"
+    "caf7996f8902b7507f3316674d1e462b7d90661888137fc5eb3d20d326c88c46",
+    "637ac3e9b18a202804108d3ad9ee16ac79e6cb552ecbd8863fff5607ab73fd6b",
+    "0ce68d252b10a070b37fafdeaff1cf46ba6406a747b24eb195ea1085dc54ae2a",
+    "bfcbbe5ffbb76dcd274f3e10c29c7e885b44de6b5deeda146e7d1a173817d7ad",
+    "164f1a8bf344b6a26ea8e2fbe0b1d046c03006fb9972a24dc2734ae1c9b17e4a",
+    "7c1040fd2971f730037a5a9970b74e49ab8db0491502904f6c22d51f18f76ff0"
   ],
   "title_hashes": [
-    "069146427e676d0290311d2436932ab583175da4c019074f7e7a2b0b3829c09c",
-    "8c2ae0346dac131aaeba1efc09ea70f4482efc54606501d31d878b1194ce264b",
-    "737fc9be8c14c02e89ffb1ef082b9121fa6e6322347f3adbc0fad2e01c11d525",
-    "233390669495210c16e0071f85327ae5b5b902cde9c50252ee18a690f92a516b",
-    "e30e74bbd9b00ccda93865cfa871cc105351caffbb78af9e7bcfb8fc231f5c57",
     "0442e67716aae8c76aabd57007def8ceb52904ce9856898f079599ece1df3103",
     "6b83b245752fc7e79a7e8036f435f6a1935600482a1f195df9ab479f7ab6989c",
     "1d6c33301be38316bbd483c9fbf1c98c816cf7e85d2c0b404fab42bd027100cb",
@@ -8002,16 +7997,14 @@
     "36d7bf39b42eedc8538734a8bc86fb1320b447c3d68dc9d23049f1f89d437f2c",
     "308b78dfc3e528d2ae351ea059a725c3dc5806ef8cfa9d0135f56aeea956907b",
     "d716ec0806199492de49db32e9fc16711ba752ecaee3e89ba5533a25dc0396e0",
-    "c29555643f16684a7ff76e6681cfbbc45953cba6ec070e29bacf9fdcff9525d7"
+    "c29555643f16684a7ff76e6681cfbbc45953cba6ec070e29bacf9fdcff9525d7",
+    "12591665abea1c51dbff0e74b2cc17f35c82ab39b9cdeccd25c91c1b952db6d9",
+    "fdc6316670e054f974425c70f0ec06266dc87cfc64b2ade8feb0f7d6979d4eb3",
+    "82ec369e16cb4c8caf3f9809404fe4453f10507d36dd19d0e560e62401a492c9",
+    "4ef63228310ec915a706c779b64ce3d813af3b800c88758242bf76be62a4411c",
+    "e20467528f1710d5204f6fd58bb67984f735c29b7c0bfc48c17b94dd1170d369"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Rep Quigley Seeks Nvidia National Security Assessment",
-      "title_ko": "퀴글리 하원의원, 엔비디아 대상 국가 안보 평가 요구",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-13/rep-quigley-seeks-nvidia-national-security-assessment-video",
-      "ts": 1797177037
-    },
     {
       "source": "The Verge",
       "title_en": "Has AI cracked Russia’s infamous “The Buzzer” military radio?",
@@ -15004,6 +14997,13 @@
       "title_ko": "아문디 \"시장, 장기 인플레이션 과소평가하고 있다\" 경고",
       "url": "https://t.me/marketfeed/1096149",
       "ts": 1797252109
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Oracle, Micron, and the Key Hurdles Threatening a Santa Rally",
+      "title_ko": "오라클·마이크론 실적 및 산타 랠리 위협하는 주요 변수 점검",
+      "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-6948c7a3",
+      "ts": 1797252430
     }
   ]
 }
