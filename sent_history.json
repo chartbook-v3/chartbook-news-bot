@@ -1,14 +1,6 @@
 {
-  "updated_at": 1797253579,
+  "updated_at": 1797253765,
   "id_hashes": [
-    "a515abb22032481e182d4da4117ebb00fbafad4b34126727b5fa747b01789e3e",
-    "417f8f07d31376d8f9ca585d2b6a9be5d057ee639ea5693cac505b731d4d0c57",
-    "af36a56fe92159c5c601d03bcae56b4eeb4f398d77997591658fe6098eda260a",
-    "d566161264b2b5f84e51c778931b53f6c95ca4674aa29fc590d6d64dd13e3567",
-    "3a206f151806953cd7118c198f1dd5f67a501256558931758994418c76af059d",
-    "d235a88c49b78788876ddb13c1b0612eb65df9cf42543e89a044b4f95339524d",
-    "99dff108aa8eba07a4c1d7b28c966bea20c2cb7665cadbaa72a9e90ea9cd72c0",
-    "782fc23224bfa6d64aecf97c9bc4e91e81410bb382b68678d0c531f958f00cce",
     "f50b936e565246eb0156ba06881f4e0f69189256843e153854c8eaff665053e9",
     "3837f71744fe8f4a262b722e1269bdbd3af2137d78b701f268e2cf5f3acdbb44",
     "592817e3b83cb8d654232e81aecfbc15b00078666f776f36ec3c4a1bd708e040",
@@ -4000,15 +3992,17 @@
     "0cce00554973be83fc8d5a17b44790e82d26be4167da809eba885c2d450c3df1",
     "29de9e10219db1efc65aa2513e3adae9eca886a489b0a1c25a1e951d23004dd3",
     "31b8d4ee19360060f666fc019f2eab2a69a73bb0dee6e0e375bc6b85e0da5206",
-    "3b2a23ac24d5473e0dc8d5c0052b2196f3a365fc85ab8c3bc1b7c6dd2379d6c5"
+    "3b2a23ac24d5473e0dc8d5c0052b2196f3a365fc85ab8c3bc1b7c6dd2379d6c5",
+    "457126abd1d91f3905e8733ab47d9e4810d1a8dd1d8658efa5524dd11dee0471",
+    "75aff8917e7716ecf2c8f0094be4b5ac34c54a935f5377824b3b793adfab527f",
+    "eb90a8c8989d98bf2bf31e9799499bb08a1251e4ec73fdce0a54f28f93c1bae8",
+    "9668f595086f76537f333833691b4cff484c2cfcd43b09b95b3279b13243a0d5",
+    "d8f20b8dc7a3f1bb791c5d28054981ea2ecfe4154cf2574e07172a71118ba9e3",
+    "b858ba1462ca1ae9ba98af68fcf9db0c43b73d8b78474c19058c241aedf765ac",
+    "2c7bcaa1e34ea3ab9ba3723c15f38a3552b7b66830451e3b0a59ead86ad61450",
+    "182f2f4480edc60fa288be0e2989a7166d88958add2168412f918546fdd03411"
   ],
   "title_hashes": [
-    "bd08ff4ef4e5b18b40bc1cf6baf5d92f1d18df943afa72291a47857ba57a7136",
-    "58c6549719e700ef42f0bd4ff298358614ddcf626fe03739a6f957264346b3c2",
-    "14ed5353818cea9f3804fee5399d9502e8d82d40e661398ada5464df8f385f27",
-    "e4f5f7bdf5fac5fa05291f83ebb99c58e70a7aee4fd17a36944be4f455b5a25a",
-    "5a91dd66a1f996250002e8eefc92783021cb124993d9712e99fcb13cd830f8c9",
-    "b271a90394f48d2118a2deb3df10374aff13561594e6e618851ecdcafed83f48",
     "9a14877656ddba071ae0958e7074753fb261436c39337bb6cfe3cdf955296625",
     "7fee07a38528bbfbada1f6fbbc87d317d5ae91800efb9202ccde0401492b674f",
     "c674e98f05f6f31a23ef38f8b8caa718a9c9ff29ae9fe30e6e725d9dad051f96",
@@ -8002,30 +7996,15 @@
     "120d7ba2a23c575ae21f5b5fda9adb558a2ab4df9f3873c7e3e9a40f44d21134",
     "a8da3738b17ca1603ed2d8f4428b7d81484802e42ba6f4b45a4574b573eaaa04",
     "79125c4a84f97ec411b6c22bd796936f0c5f4ee04eebdb3cfa2f8997c50d611c",
-    "fcdc2cb788b0280742d04c5048473dd9a3e90716fe5e5ca25e977a890ae95b50"
+    "fcdc2cb788b0280742d04c5048473dd9a3e90716fe5e5ca25e977a890ae95b50",
+    "99f951fee94c585d7e72e5be6deacb3d17f78db1f521859d2664903a1a84ed49",
+    "a55721dff9c9e0899c9d1c1c80280c064d743a19c120eb19ef10d4cf5166d06a",
+    "8098a9254d6df2ef2eef5bf9f4040e947a4d1d8632021c0e879755331dbb485f",
+    "190508ddeece867570bf95d5205adf74cacb9d9b2711e5a0d17df0dfd8da46ca",
+    "d5a87854f8e7ea4810e5e640f5179c2020339e619457ebd2cad4a9d1ea738f41",
+    "104a1bcb30dacacf4ac5e2e9047eda846f2bca1738641d162d21c6270fbc7752"
   ],
   "recent_sent_articles": [
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "메타·엔비디아, 베라 루빈서 AI 학습 처리량 최대 4배",
-      "title_ko": "메타·엔비디아, 베라 루빈서 AI 학습 처리량 최대 4배",
-      "url": "https://www.g-enews.com/article/World/2026/12/2026121320180023719a1f309431_1",
-      "ts": 1797181510
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ISRAELI MILITARY: OUR FORCES TARGETED THE SUSPECTS FROM THE AIR WHEN THEY FAILED TO MOVE AWAY, AND WE OBSERVED DIRECT HITS.",
-      "title_ko": "이스라엘군 \"공습 통해 용의자들 직접 타격 확인\"",
-      "url": "https://t.me/marketfeed/1095845",
-      "ts": 1797182130
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ISRAELI MILITARY: SOUTHERN COMMAND FORCES ARE DEPLOYING IN THE AREA IN ACCORDANCE WITH THE AGREEMENT AND WILL CONTINUE WORKING TO ELIMINATE ANY DIRECT THREAT.",
-      "title_ko": "이스라엘군 \"남부 사령부 병력, 합의에 따라 배치 중…직접적 위협 제거 지속\"",
-      "url": "https://t.me/marketfeed/1095846",
-      "ts": 1797182132
-    },
     {
       "source": "MarketFeed",
       "title_en": "ISRAELI PRIME MINISTER’S OFFICE: EISENKOT ANNOUNCED HIS INTENTION TO APPOINT GENERAL NITZAN ALON AS HEAD OF THE NATIONAL SECURITY COUNCIL",
@@ -15004,6 +14983,27 @@
       "title_ko": "OPEC 12월 월간 보고서 발표",
       "url": "https://t.me/marketfeed/1096171",
       "ts": 1797253578
+    },
+    {
+      "source": "경남매일",
+      "title_en": "진주시, 우주항공산업 도약 방안 찾는다",
+      "title_ko": "진주시, 우주항공산업 도약 방안 찾는다",
+      "url": "https://www.gnmaeil.com/news/articleView.html?idxno=600944",
+      "ts": 1797253607
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+      "title_ko": "주요 투자은행들, 앤스로픽 분석 개시…일제히 '매수' 의견 제시",
+      "url": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
+      "ts": 1797253741
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TETHER FROZE MORE THAN $3.7 BILLION IN ILLICIT ASSETS IN 2026, FROM NORTH KOREA’S BINANCE HACK TO IRAN’S SANCTIONED WALLETS",
+      "title_ko": "테더, 2026년 북한의 바이낸스 해킹 및 이란 제재 지갑 등 불법 자산 37억 달러 이상 동결",
+      "url": "https://t.me/marketfeed/1096172",
+      "ts": 1797253758
     }
   ]
 }
