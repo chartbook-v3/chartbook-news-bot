@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797247332,
+  "updated_at": 1797247490,
   "id_hashes": [
-    "dc3342733bcefc8e9c741c6d6e5759501b005cba71a3aebc8debefc122f6172c",
-    "15973d5e76ccfd76878136b1e199c483f17661ff766c84bcf8eace3ab9b36ef9",
-    "c74d9e76df47d5d06721394c625c146b39afad69b27a550109cd92574746a2a4",
-    "1f27072f53a45d6ae613d9701b304dd87014e39ccd63f88df2f54fac32962eae",
-    "f5c011c03556a105a8c955426271272eefee8d2f7bb70c7b1cb9e4af21b46b75",
     "3987ec315fe83651656c992dd71ece544b17a85c0edfaad945df280c0f8a4903",
     "91f4c37526c951b12e2b61a6cba9d312c5be6520af3fb70cff30625bb98226f2",
     "d54a0bb1a30daa9f84034b07601dc1a4a3789ad8c811781a3668e5e2d7a51da5",
@@ -4000,13 +3995,14 @@
     "e2fa7f28f1b4fce618dc816d9eb62ee3ff154cba6ad7a80fb8cee5249a389035",
     "71e9d47c6525ba6b506f09485e31ce98c4f533deb6b6950661ca250ee9441d4f",
     "ee620333271b446a5084ca1aff98091f45a852482d7f4ccd2565a18ffa786e83",
-    "880db5df3690d501c0803979da3428f79d308ca7a02f9594f6e69722de22a96f"
+    "880db5df3690d501c0803979da3428f79d308ca7a02f9594f6e69722de22a96f",
+    "5589b7b60d165e8952b336cb27a07e7047a4456b32f4dcdcfe447b5571f907a4",
+    "be90228d325747de8c529179146a0cb67f369874fd0e4a8b945296d31460a89a",
+    "052c4e0cef8d028617a700604acb3d54d2128938166c922cea5cb8ed594441e6",
+    "77ef40384efc463461feec3c6744c8d420b4173c048b39d14298ae289b955c0d",
+    "c23495e89077b5ed09eb40e6f25e4b99f59f92986d9291328ad95b8a4baaca49"
   ],
   "title_hashes": [
-    "dd1dc9d9f09e9602dd2609ec71db5bd712f935f1f82c00ea490c177bf26e60f3",
-    "4988d55a0e42d579a96b7cc090e772c6e76594e3ecd211b8eef1db1f1ee16882",
-    "f191493cdf9107e6a162da31c53da6730bf579af6098a81ef10a6201e543cc0f",
-    "867c37fe8f59fdce802bdf4efeeda003dc9f08acba930da5ff4169bbe36938a7",
     "2965cedb9cb3bdc5c58597f90a8b929146acc9e11ed90d7eab87a42cdae048e7",
     "73fdceb0e927ea30dc0b7073c03ac8aea452fd9abbd0d9b0e1a0fe7ce71ddde0",
     "fa78258e900b4c2f2f9bd01997f5644ff96e14bab0c20a7faf179dd7bb3d8703",
@@ -8002,16 +7998,13 @@
     "5265dd38d96e63a799e95e52571abdc473f400eab3d9d9457a37cde71a1d65ef",
     "45b6243d6cf2881a696f57eaace3297c34055dd9bb3990e51bc62c9e2531bbf5",
     "fd94d46828db07b2697c1868a29e157329fb9c27bc0afaf0826747e638316a2e",
-    "2258731f6b0a46f3de7e009287d111ff888f69e08ec0c1d70d1f75151bd3c7a5"
+    "2258731f6b0a46f3de7e009287d111ff888f69e08ec0c1d70d1f75151bd3c7a5",
+    "85d35bc94ab05182a48de1551f297e50310ffe8cd09e6575ec5ee700329e7ad0",
+    "0807119a616a3d6ec91a98e47a86bff5cd407bdab4be0fdbf248230e41193194",
+    "95b2f790b8852631c171ab21bf54021da549c7d4bacb87e93b01a3a8c6fd2c03",
+    "a9a2cda4e9f9984b84ed9aa0422dab9afda8ccf5ebe8750a9d47c07362064386"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LEBANESE MARONITE PATRIARCH BECHARA AL-RAI: WE CALL FOR ENABLING THE ARMY TO IMPLEMENT THE STATE'S DECISIONS AND MONOPOLIZE ARMS.",
-      "title_ko": "레바논 마로니트교 총대주교: 군의 국가 결정 집행 및 무기 독점권 부여 촉구",
-      "url": "https://t.me/marketfeed/1095797",
-      "ts": 1797159680
-    },
     {
       "source": "MarketFeed",
       "title_en": "ISRAELI PRIME MINISTER’S OFFICE: EISENKOT INFORMS ISRAEL’S SUPREME COURT PRESIDENT OF HIS INTENTION TO APPROVE THE FORMATION OF A COMMISSION OF INQUIRY INTO THE OCTOBER 7 ATTACK ON MONDAY.",
@@ -15004,6 +14997,13 @@
       "title_ko": "바이웨이 스토리지(佰维存储): 첨단 패키징 기술 확보 및 샘플링·검증 착수",
       "url": "https://wallstreetcn.com/livenews/3214918",
       "ts": 1797247331
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "FDA Rejects Vanda Pharmaceuticals Skin Drug Application",
+      "title_ko": "FDA, 반다 파마슈티컬스 피부질환 치료제 승인 거부",
+      "url": "https://www.benzinga.com/news/fda/26/12/64109660/fda-rejects-vanda-pharmaceuticals-skin-drug-application",
+      "ts": 1797247489
     }
   ]
 }
