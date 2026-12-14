@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797276732,
+  "updated_at": 1797276885,
   "id_hashes": [
-    "fbf066bb32fde09330e11e3c94114a1102a540e1dae21b0a155d4336bc2c6fa9",
-    "578790bb5172d2d3efcf49287479e7f8411a73bb7fc9931b15f2a64bd2b66465",
-    "a71b80b62ea4f7927534c1dd7b59d3ac5ee2d4da14a8a0580eeb6d7ee01a0f5a",
-    "b472ccbb37a956642dc6e617066ea005a167d07f0ff2b66d750d8febb43f9bc0",
-    "b79ae5f81e0d19b4047d5470e697b551294c193076c92e8e5771793f61904672",
-    "024fd58d2b4212e3b8b0d5261f19fd038326096c29b92b4ea1c0e2f42ce6b34c",
     "ad260d9c284834d050cb582fcc8b4949342d3acd702cd29f3da2c598359b3016",
     "b6a2e13f2c6835a5018ac250ee651fdb01b05f48359d13f70ef22c86f968d4ce",
     "b47f29a3950d6a69b1af6beb7d18b827e3be1ee9bf82d869ddff1c39f3c1ded1",
@@ -4000,12 +3994,15 @@
     "b6a2cb11cd35d840c8f62f9e0dfc76fe4ad609e3037dde87f162d2f636f28884",
     "518bc55c875266ac4ffcfbb334f2c80dd29ef437e420895f15ef0d9e99df9f55",
     "74e05f41c9f8040db86a5595716809e7e9cd6cdd4c5b2d39a541d646f92dc119",
-    "b4ee9f5ab400c15785585f631dc8a72154f6255125aae545794f93508eab40f8"
+    "b4ee9f5ab400c15785585f631dc8a72154f6255125aae545794f93508eab40f8",
+    "b127d159e0137bc6dd74d047ab2c7f763ff32f3b9b87c7c638c1bcbc9ea6c41f",
+    "8c77201d8de5572c9d6d75df7f1227324bf83b18e78434b367429186c49b8e9b",
+    "2ee9c78a6c768b39ddd614e95bf572762b9c2393464a548fb048fc1c6fc0ce92",
+    "39aa16341436f67031dd3bbcd64addbd08eed5ecc9553809397b1d83ee9226c8",
+    "362cdfa2637237591942d038c5fc40b0336550252eec96a9820c5419a334ea32",
+    "b1fd0adca9184c6307f8e159aceb54fe6189aa231e35bf365245a81331a7a551"
   ],
   "title_hashes": [
-    "b7e9b9a13b57dde58c18a0c8a1bd40b26d22dc702922d55dc2a04cdb7519a9ce",
-    "1577ef2bfd9024511d2077ac3689222af5531425400585af21615df4fa96b0ce",
-    "3d891fe006659178c11e12f3aa00f4915d5e6c83f974ded7d3f9afb488db3519",
     "1e48eb16b7f51a8a29d1ebd4faefcb3190ce3cdd41ca44e7692ed6b891556594",
     "45f6251332db605afc4920b98ea3fb368a789caba93decc2d2edfb4076c8edbc",
     "def23f74464c9b1d8baef12f5c5589d4eb5037e28a4787484f0ced5951e96eb1",
@@ -8002,23 +7999,12 @@
     "31d962355e1c700f093566563098d1c9e36880f0d6d62e4b7d34b928eb812238",
     "dbce9d51d14362b5b63a0e577f7bf7af6c787cf74cd467ac228e718b3b5213f1",
     "3d1d444ff0dbcb1799a5fc3b6efd7f6ceab8db0e9917e2d88a2697a620e6f90e",
-    "09c689e7a7b41e052bfbdf40cc8cb5a2ee955b9de46b10fd4b35eaef979a35d7"
+    "09c689e7a7b41e052bfbdf40cc8cb5a2ee955b9de46b10fd4b35eaef979a35d7",
+    "e4c20c06e398b9ac605c5f63ba592ebec34217152cffc506ae324835fdec4f13",
+    "9293057f681b2ae6e75f890924f64ae0514ed9f696c965016695542531b47657",
+    "e566abec0eb71625fa9e3ad46fa145a28391c0a46c5049b80acbd7a2aefa555f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "MICROSOFT INVESTIGATION FINDS FAILURES IN SERVER MANAGEMENT SOFTWARE SUPPORTING AZURE STORAGE",
-      "title_ko": "마이크로소프트, 애저 스토리지 지원 서버 관리 소프트웨어 결함 발견",
-      "url": "https://t.me/marketfeed/1095979",
-      "ts": 1797216524
-    },
-    {
-      "source": "한스경제",
-      "title_en": "메이사, KAI와 위성 관제·전처리 소프트웨어 개발 계약",
-      "title_ko": "메이사, KAI와 위성 관제·전처리 소프트웨어 개발 계약",
-      "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=893629",
-      "ts": 1797216590
-    },
     {
       "source": "연합뉴스",
       "title_en": "구글 클라우드, MBC에 '제미나이' 공급…AI 에이전트 구축 지원",
@@ -15004,6 +14990,20 @@
       "title_ko": "NYMEX WTI crude Jan. futures settle at $77.52 a barrel, up 32 cents, 0.41%",
       "url": "https://www.financialjuice.com/News/9893575/NYMEX-WTI-crude-Jan-futures-settle-at-7752-a-barrel-up-32-cents-041.aspx?xy=rss",
       "ts": 1797276728
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+      "title_ko": "애플 주식은 싸지 않다. 가치를 추구하는 시장에서 여전히 가치가 있는 이유",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+      "ts": 1797276817
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国总统特朗普：与印度、越南签署贸易协议。",
+      "title_ko": "트럼프 미국 대통령: 인도, 베트남과 무역협정을 체결",
+      "url": "https://wallstreetcn.com/livenews/3215119",
+      "ts": 1797276884
     }
   ]
 }
