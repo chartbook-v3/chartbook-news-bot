@@ -1,18 +1,6 @@
 {
-  "updated_at": 1797238621,
+  "updated_at": 1797238779,
   "id_hashes": [
-    "abae8059257d10b881ee9a122de8e9ae8cc221072353bd68aefef48d5baad56f",
-    "b0ee0a29248d459d9824c57178e2b19b93a9ac988afc4c1d148a91324dbc3f08",
-    "4f9877932ee0ed1a3cd82767b924a3c8536afe845b7056257b5ea97c43a357a6",
-    "f40295b9259031e7121b6bb5cf48ebfde6b8509db43eb55a57c716e5e5eec1f4",
-    "3204b7f7589f40abd789853d33ecb4f46deea34660e8e0fdf3b03746b25b556e",
-    "4091b3a601fa26aaae20c4422f9840a051c7e02aaac5b1a7e380654db6c38810",
-    "a74326932241008b8cb201b5cf382b12017099c36c37f937a4e47df822babc0e",
-    "5c1003e98639ca4ebf4c6c66095688293b2e7dd2433f320489645854c147bf12",
-    "2588400d5ceb8bdd2c4c70f8b99c32a30a30baae7e8726d4e654aa4c4cc5df5f",
-    "d23c0a7cef7025ead3f25a9e548795513ecebce9642b5e85c47adf276176248f",
-    "c022de02aa606f2738d8bfde9c29c61ac28c8097b09cb39abb0808fda0d005ff",
-    "c75fc3bc1515ace6b08f61431fbf902299a223e7bba99b0955fe24df6b744343",
     "4c9e03cee91960bc187f8e100b80561c815c9d29d875722874245c5bb77877a5",
     "6760ad6cdb7dcd885eda5cfea1184a4b728953b1808a33eac4f8e9ec572e4fec",
     "af89c5ed5ce79e323130c70ab5c6a8ed0d14a6f15aeda95f6bb3dcd5b34e33f6",
@@ -4000,24 +3988,21 @@
     "4ad7cd1aca9093cb9220b0e937e1fead024a48c811a7510cee52b7b2f0af6b68",
     "c4441f50ce17de5ffd0036e11afb024966239bcc851a452918978ad444882c01",
     "3c119f0cc5529a12f77f973cd62681a9919a4108046374a9280b98fc03d52455",
-    "27383c95990c0ea1d28dbb7fd85986547d44627224e341ad84e12fd5dacb7fe1"
+    "27383c95990c0ea1d28dbb7fd85986547d44627224e341ad84e12fd5dacb7fe1",
+    "d5a7097fd979f08ba751c541f5a8b284fd98f88ed65e83e5f91cc6de7ee77380",
+    "f7d0d4df2d07e139669f8e79365b3ca92e446038d27a10623c50d4c738b64273",
+    "f27d93606c20e996232c0e2d9e4c2a5bb16db1ecaaa86aa99ccc96338e741a7b",
+    "67dd1bba6719251846413f6e47d447ac930ad513aa7d6a654d3efb2e32f97ec2",
+    "b4cee9571d35ea43fa74fb222ca9d37043edd0c5c34b9b1d3355b62da377e40e",
+    "a8f54445c5f1a04599ad7d1e52ea269fe9bd23275b347058c8d324843fd5f943",
+    "cb407e61ae011e0c0032fed2cf8e08ec06423318c61c69e3bbb32b10976229f4",
+    "4d462630b62e326a6f8a9307d92288f29ab2dfa90089058fe2a235d5ec8468e2",
+    "98d6f5f2fc003d8b5a496fe5f5e0a61fb15b09719cce1c24c82e3e44788b57eb",
+    "3634f239f113b1ac9d660bcb98a08c8fcc67eab6da0f95d140806e5b6e8a75cf",
+    "8f13c31bb4801f60f46cec7739327cc2ff740343189240bff02656737b46ac25",
+    "83e9dabe8132de2b940770243114cdf53b22f2bd05728ac5740c9acb3435e8b3"
   ],
   "title_hashes": [
-    "4b1ae408703cac46cb5dfc21c4c86bb7c0d7cbe0c660134cb9c39697a0f0afce",
-    "c7c0dde624de7181dc7e974a89191a6e32d0410890dd3cde77b8fd331e189faf",
-    "da9e77e8712453f0c0f6e8292c7042dda57112f5c4f9ada3ed8b4b38b17169f0",
-    "b1c2109bf8711c95e1a85d471b797343c20882640a4b88223c7fc3d4b048e34e",
-    "f657c1b8c38576ed72a39b8df4950fcc10cdf7e60b6682eecd73b37bd5080973",
-    "7d815a276ca214e1bcf146718c59a6783e130e570832750015730b56244aa4e3",
-    "9178b83b1bac04c28ed8160748318653fc66468a6f93688e26cf076535b8c846",
-    "57c4b72fbe05f94c45c4b10a0e79332f4970844640dfe21d111faec10d14f84b",
-    "aa9eb8fd67eeb6bad5b9448ecf6192a0c47ab5159ba9b9df47ea36a2db23fe68",
-    "264c0edb1a1d4f4f755c8717948a1628a9e5a919068a019c25b5fc41927e52bb",
-    "f16724f76e0b479ca4e8fc0d7a12b6cbbfceb64d064dbe8eaeaa4a09efbbf221",
-    "bb395d80d8b9f57b355b558083620125354483b7797ccabac02779cd7313e59b",
-    "5ca59e86093142f3fbfb3d6a6e55e1b126906147b1b2cf6b1f6b3c58c99ab6ee",
-    "31fd6bdfc7a3fdd78cd33d3012f388c89cd3b97d2b54a1eaeed4cc2e9b4a7b13",
-    "bad4301e5c2135bc90146fd9c443bddccd8011086dee690a03789e5c046aa078",
     "5167c4b539d56902d635d36732e03d73825f3315f8ad1c83f381cba69cf2517e",
     "4b96267c853b4ee81799e1a2b71a59520e0378d9479608137a6d66854e73ccb0",
     "55374c3889c238be94314fdc49d690a47ab650cb14a6769840edc7c26deac36a",
@@ -8002,30 +7987,24 @@
     "c4838cbf99e340f3ce08489b63c161c415abaad19b1c2bc4bcd0f4878f8da58a",
     "28a751aa637c391edb039b4acf2687b3958326955254eacb05ee687ab351695b",
     "ed07efbcbc8977c3e3e91130374850ec2db4305ea61269aa19ab2b379ba2743e",
-    "ae48d68e2b64c3bc7602cd17bf78e201f3d7714c8e9a46625bdc0401ea4a7116"
+    "ae48d68e2b64c3bc7602cd17bf78e201f3d7714c8e9a46625bdc0401ea4a7116",
+    "76a75d1325f5974eec748bc5ad75cd13b703a14caa979e6eb2c523b8e515c2fc",
+    "1dfc424e916ce6aa0c8680ca3278ee1da790dd224ef92914146facab80602c4c",
+    "881b280daea27dae60dc09454cd984e9c077bdb1ae6c249c131db52403e56456",
+    "149efe697b6cd1cb282932f4328fe2d7c3918cf8dbfa6d88c1eaea813c656df0",
+    "bdffecbc497df7f6850c8051d78a1e2d6990330f8cdf0b1f4341caa87dca93b0",
+    "5ad3d7f2fd497de18a33219dba0af26e8d43335c20477ae627802c80743232aa",
+    "b978b2e8faa6ea41cbe4a1b542f05541de3a3246dd0d71083886c14c0d6cc461",
+    "9209bcf7cbc34d32b162f2325a219b3a159478f17c29c965615e4cc0044c00ab",
+    "340f4b8c6ce9da43b067876082480f5e623156875fbb51cd43764bd4f28e74ba",
+    "fc6e4e4eaab14f07acc63980b2c7e16486eda749d2fb5b0053efafcc330cc2dc",
+    "8f96b369fd8ec08b0017ced042d09290cb3390d8cde31a8f5a8cbb212e79d7b1",
+    "48778dd0dd32074eaacf06b3ae8f968fff1ad12edd0745511c1a246ae73ca940",
+    "d443b1d56b78e371f58f333bed30d8c81006175c44df2b6813bc63ba4e21f657",
+    "f361061f755dd662b63acc1ec43795e980fac3c739fcdddfbb74a5f7c7f6feb5",
+    "9cb1763c56da30c2dbdb0dbd0985cb996398d4d0dd45cf0abdb158d7f4834cb0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "블로터",
-      "title_en": "美 자산운용사 피델리티, KAI 지분 1.4%p 축소…차익실현 무게",
-      "title_ko": "美 자산운용사 피델리티, KAI 지분 1.4%p 축소…차익실현 무게",
-      "url": "https://www.bloter.net/news/articleView.html?idxno=681153",
-      "ts": 1797138392
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "금리 올려도 외환개입 해도 '엔저'..日 내년 10조엔 적자 경고",
-      "title_ko": "금리 올려도 외환개입 해도 '엔저'..日 내년 10조엔 적자 경고",
-      "url": "https://www.fnnews.com/news/202612131350164487",
-      "ts": 1797138416
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JAZEERA AIRWAYS ANNOUNCES DELIVERY OF ONE NEW AIRBUS A320NEO AS PART OF ITS AIRCRAFT PURCHASE AGREEMENT WITH THE MANUFACTURER.",
-      "title_ko": "자지라 항공, 에어버스 A320neo 신규 항공기 1대 인도 완료",
-      "url": "https://t.me/marketfeed/1095751",
-      "ts": 1797138481
-    },
     {
       "source": "매일경제",
       "title_en": "“김치 1000박스로 온기 전한다”… KAI·사천시, 이웃사랑 나눔",
@@ -15004,6 +14983,27 @@
       "title_ko": "'호남 반도체 클러스터' 본격화…산업부 지정계획 공고",
       "url": "https://www.news1.kr/local/gwangju-jeonnam/6386487",
       "ts": 1797238620
+    },
+    {
+      "source": "토큰포스트",
+      "title_en": "엔비디아 CPO, 광엔진 정렬 수요 3배 이상 전망",
+      "title_ko": "엔비디아 CPO, 광엔진 정렬 수요 3배 이상 전망",
+      "url": "https://www.tokenpost.kr/news/ai/454669",
+      "ts": 1797238769
+    },
+    {
+      "source": "Reuters",
+      "title_en": "India's Midwest Energy plans to add 5,000 tons of rare earth magnet capacity by 2029",
+      "title_ko": "인도 미드웨스트 에너지, 2029년까지 희토류 자석 생산 능력 5,000톤 확대 계획",
+      "url": "https://www.reuters.com/business/energy/indias-midwest-energy-plans-add-5000-tons-rare-earth-magnet-capacity-by-2029-2026-12-14/",
+      "ts": 1797238773
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "대신증권, 자사주 552억원 소각…기업가치제고 계획 이행",
+      "title_ko": "대신증권, 자사주 552억원 소각…기업가치제고 계획 이행",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/14/MFOWN2KOWNHGJP7KAV5H4DGXQ4/",
+      "ts": 1797238778
     }
   ]
 }
