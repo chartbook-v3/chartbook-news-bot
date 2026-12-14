@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797218093,
+  "updated_at": 1797218249,
   "id_hashes": [
-    "a1ac08dbf9e3ef923eb9ed3f14001889d27390b9a88d7892ebacbeb6a7816d71",
-    "6b705460d1d196f6c4fd79fea4386cc096ec6f1b587d1a6d05f70aa844ac5c7c",
-    "e53a3e4006f6a6cdebf13e0a68c42bffe0829d14dede6e5e4bae5cc53c8ed19f",
-    "683a17fffb35c1ce30908f115a69a005e6475f29b089bbfc484e70de3d196af3",
-    "9f05c8d6583c4f9d76b611adfad98f5ab18baa2abc69dadad39c023c121d81d3",
-    "5baaf38d466410ee19f00ecc7c565284b36b7fae308e2b036d7c2749d1838c82",
-    "c1f4576f4e1e8cbd8ffaea982a5a48394ca3c5bac655eb49f43303c4fc23063a",
-    "f81c9300dce387914a2488669e83b6b2fdd4dbed583266213bade8796775e31b",
-    "c9dd7546db72bc2458224eb8bd359b5005ec7c7635405b9b882edd5333a34550",
-    "2afe6e845d0fd5d79b75850364594c489adec5d5b9e527c8aba9ba1e3ac802d5",
-    "3ad2ead5ac304aee9cd94de09a5a789cec041aa8083cc95f28cd2a9367e260c1",
-    "7e993ca2eeefd80e60917bd3fd1be026e450bf79bb3265bdb7cb870639597279",
-    "53f6206a1d48909021c0a4e4e652fcc3f04d22d794f71a681b475c955e0c4916",
     "261fdfa959da5aff207acc6e3c8e7cb2481f3c703a62d61a725754276a8a3090",
     "f2554aa5814d9952f0db6a1ec8891cacdd214fc1d17c90d7d14d3aacd1d352cf",
     "43c4a3b8e05fd33bdf6d94916f22a4d5a97b44f7b4ff0b42a26db3f3a8b43e35",
@@ -4000,21 +3987,22 @@
     "b7b0d26c4fe8c744acc99f65940a1f552c8a04afa49e1344d6a1aba6644023b9",
     "19fc8d6444aae90bd52e09527b5e083e1b1217311d308bb28a4cc219d23b8d17",
     "27d0c2e8f352b537faa28fa43833361ff69573c009cc872641dfd75cddbc6209",
-    "55b7b06b3779b85c8a65c85621be71dd8ba11f4ccc7b2641b70d902b5cf04db8"
+    "55b7b06b3779b85c8a65c85621be71dd8ba11f4ccc7b2641b70d902b5cf04db8",
+    "cb9ab84b60ead5349f1e5bf5c984b555de5252ce3a15b85b9c1994c48a399959",
+    "9ee90522d0ffaec88a6330e9f20e0f4a4684747fdea296506c96d3e06dc0c500",
+    "ed4030527d2831a38e3d8a825e11b7efe33025d921914ca9e07a49e212c4918f",
+    "2df4c622db20f021b0a829e2201c9f57ddfb106794e6bbba8405ea8fead74790",
+    "b0c8a9b896a11e043cfeb997f7dcb29e48953b02e768064c83d891db8d7dd3db",
+    "16a0193dcebee9a7ca823fc887a8ca8639aa89e7df8c1a07da1ae66dc55f0a48",
+    "86a370ad991ee46fe624c9cee423c1cc15090a568e94eaad08fe06f55827a0b1",
+    "83d9be6451d6d172f5275b8a7f15f3f83f4157bf357ab738612f4f43c5be3365",
+    "cbf76c6110cec5083448e5b846df05b8047d9074e6c3c971167204875f6925ae",
+    "c1c7af459b5b03bf1964b392dfee09f34b308af35709c8e857766eecaf681103",
+    "8980005ed4f8cb18807ba3ab08081a99110a1ea5ff05e2e505b9761bab01ce15",
+    "5766b5dadae76d4e8973a44dabaf4c4dd922983e688ddb75a3446c7ec43fab29",
+    "c9419249fd63f7f04e05f6f228c2ee8a0018a44c52103466561c9d431ed64fc4"
   ],
   "title_hashes": [
-    "1771c0bdbd10913d604d1d81b47c29f561c566d4154f308896d0855fcb73bdf7",
-    "401280078fa2f8bb60dfc091176ad059a525157bcae813f893a493d44ccb9947",
-    "b7f13ad18230231a4f55fdfff4f91b16239a95a7b92ab65c28e1a455ca938f62",
-    "6a33cda3679727fc594653d6bcde82afda80677058d4ef9ef0c8fe1b001586ea",
-    "07a6d01cd1b7bbdb39d24fde154411170182e8e22fbcd6c1a707fce1b3191598",
-    "451ca8d69b628f2b3ec5350e35d9938ad55874fc85ff76f1fa589fbb58b44707",
-    "efc0e61f717fced8c6ec5d75ce09ed59080bb4691eb40c9ce0154b4bfd2fd39e",
-    "9ad270b25ca0001185ef20ef87d43eaf6aea05dcfaeb2375e286ec52d3c01e34",
-    "046c3ab554bd263ef72f18382f076bb465d95ea1263a8d25c05b17422c549824",
-    "1c54fa118e7726fc535e807f8cbbc6a76538a33c09d9bc4ae4c993e2d5ed1d15",
-    "e736641560568796acbb3d1c59889177d1ba39aea9c62dfc8c6aff7ccbec9cfd",
-    "a08f32103b8bbfe468417d418d784488c4f57fc5b78dd4149ca46a103a9d5f76",
     "e45aeaa7e0525c528f8a803461e3cb5a3b1d04ca7c7395276e39dd07b43a11c7",
     "f2890aa1e6df3204979f0e12e16d23312dce206e63fc17efca9b43570f7393f3",
     "d135428dca0cf53fd38319d4894db17c9f469357b3ef41a26ab1b9e33209dc89",
@@ -8002,23 +7990,21 @@
     "6501d8fe56664525aa5d1aa7d1ab20d39ad1db46b9c4e8e02dd10f8d28cdba74",
     "92241d5b4fdfe834a9051e16c941171edbbc1f56c02bbc367927305a7f2ab7a4",
     "67daadcfad759ced3d2a77995299dd138a479ca497ef163ea5c3224cb5a8e9bd",
-    "fcb7a4f18b32fdcf0e2205ff63547081dcbba35af4f0d253da9313f004031a06"
+    "fcb7a4f18b32fdcf0e2205ff63547081dcbba35af4f0d253da9313f004031a06",
+    "b729f4cf8849cbccbfe36bf8196097ea61d9f5a1f2520489b581498959be2077",
+    "7f1571671169dc2fca37bde9ef70438b8469679b4b94f16a315787d003c9d1b0",
+    "526927609e168fc0151d607ba57cca5d9cb1cd096e244c6c563f4b3039519f06",
+    "2ca228fe3263ed2fa197e6b3264334b8de1212d0cd43b78351cabd2522508a7a",
+    "4df7e6e2defb4c40a7bf2ee26ae2aea727555f0d521e43312e3770ea07962c26",
+    "b8b37e6ed8fa9940e04faca788c41188e23c39fe87d18ecdf0754761b8340a58",
+    "a6c9bab053cdd16e69a9f9c5abdbf76a1f646d4b8897c4e341fd9346d41ece80",
+    "2fb36f955e71b25f9804f02a3566adb02773da61f1101ada405d40057c43883a",
+    "bc2e6872200d869763e5a35f948b0e30922310ca55029dbc8dfa6a332cfb267e",
+    "4ccbedfae293a9d1cdf5705b9a318f14627977f220b4cdbaff1301ac7ee2d574",
+    "3c10d023f537701da80bcb75ef89cbcbb33bd831c8354dfe98ff0fb4273fb891",
+    "e7fc5039f775244662865749cbb0c04afd5920aa2eddd5342d162bf94e5ec60f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia’s Business Model Faces Major Overhaul",
-      "title_ko": "엔비디아, 비즈니스 모델 대대적 개편 착수",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-12/nvidia-s-business-model-faces-major-overhaul-video",
-      "ts": 1797080539
-    },
-    {
-      "source": "CNBC",
-      "title_en": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
-      "title_ko": "아마존 출신 파우나, '모두를 위한 로봇' 개발 추진…휴머노이드 상용화는 과제 남아",
-      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
-      "ts": 1797080623
-    },
     {
       "source": "CNBC",
       "title_en": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
@@ -15004,6 +14990,20 @@
       "title_ko": "\"中·개도국, 트럼프에 반기…G20 사상 첫 공동선언 무산 위기\"",
       "url": "https://www.news1.kr/world/usa-canada/6385900",
       "ts": 1797218092
+    },
+    {
+      "source": "TrendForce",
+      "title_en": "Rapidus Advances 600mm Panel-Level Packaging, Unveils Prototype with Eight HBM Stacks Reportedly from Micron",
+      "title_ko": "라피더스, 600mm 패널 레벨 패키징 기술 진전…마이크론 HBM 8개 탑재 프로토타입 공개",
+      "url": "https://www.trendforce.com/news/2026/12/14/news-rapidus-advances-600mm-panel-level-packaging-unveils-prototype-with-eight-hbm-stacks-reportedly-from-micron/",
+      "ts": 1797218243
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\"",
+      "title_ko": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\"",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449443",
+      "ts": 1797218248
     }
   ]
 }
