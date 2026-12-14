@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797279335,
+  "updated_at": 1797279484,
   "id_hashes": [
-    "a86a119e271801de6eb284b6364a60766321d75e7c854546b4a2d1e314493add",
-    "c896520c3dddacf2d590b2f83cde61b6b1886689406f3ae9fe2fa4746d2be931",
-    "787be4fe09bafff519544fd335ad5abf30dd4964230b0c00fc7359abce2e6f53",
     "884b09f79f3b676e9d31c1ef24dc063b1373f2da9d5fdf429783b0e65b3d2938",
     "137cf4a5c9fb14fe09d370cae223e5b424241caee17cf949649e3efcfccc94c5",
     "801e99606de7df1d5df87bdf871230c4f0681647a8589f8ad3aa3592dfbe5b27",
@@ -4000,12 +3997,12 @@
     "afb0bb29bfc89180cc0d072d3db88b55b1bbd7f54b4e1dd873ca0c8d2fcac1f6",
     "88c802f1057b932397ce4f2405941a2b14a9a6c1b14d74821ae52c00759924c0",
     "33a04be70fa8102e8607a180bcbd240211edfc8ffcdf0b5b88b0d242c002fedc",
-    "dd7cffdd3832eb051dde7a52cfd05026e3a1c2cb4523638b422e7067e2e0764f"
+    "dd7cffdd3832eb051dde7a52cfd05026e3a1c2cb4523638b422e7067e2e0764f",
+    "a7b8ed38cb507dedfa5a80a003104ef240593148c5db4dd650891976a818d4e9",
+    "6647b47c6a2443147095481a146368797600ea31f49d33a91edbe4568459764e",
+    "65677f965fb99f83f215cf5e85fc70a9c4db2c43cc018572bcb08e5755c442ac"
   ],
   "title_hashes": [
-    "22d0589506e36f055b15df629255c986e593040e543c3a777695573596286c79",
-    "ea0c41a743f5d96a25fd668b0bc9a281eb2d381795abd2562db5c555e50fe5f3",
-    "90b1c7e70c1a17e3491cba3aa5255bf6c60aa375ac3c4b884723e6724311c348",
     "48576ba7386c72c354407ddf918dafe230a0c600e1de66cde62e91600826e501",
     "1f46e2fc178e8fdc32b2775c9d9fa994fe707bfb1ce591d80371f527fd0976f3",
     "b7f8d62bbec5e9135dddbfd49cd5b2c9087400e64a6c9765d20c0eee5013a9f0",
@@ -8002,16 +7999,12 @@
     "92bf990034c1cfd50631969ae28810c39a8a216f7a7c2e6d94792f83cd7221ba",
     "a1585be42d14ecf2662cbc0c55f033d05c1e239ef253f905c2a2d6273d1594eb",
     "2a6fa1a68a26922c295ace73c74da36004c76454b8af850749dac264a405b26d",
-    "6aed2d59e04d4c7c4a43bdc251bb61ee61750b1c2c1b45e003c01281f11c2bc5"
+    "6aed2d59e04d4c7c4a43bdc251bb61ee61750b1c2c1b45e003c01281f11c2bc5",
+    "ba972006ff48c4daf9dea6b286e83e29ffe442c4e86f0ed88562bd0cc001b4c9",
+    "76b4ca7b583bde8c1cf8577b5db00a5c6cddd564d16ef2d740d04f6856a32eb4",
+    "26c326030916570d86127037505ae4102dc0afe0ea7f520e3da613d280bd1a22"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Hillhouse Raises $2.5 Billion for Buyout Fund, Well Below Cap",
-      "title_ko": "힐하우스, 25억 달러 규모 바이아웃 펀드 조성…목표액 크게 하회",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/hillhouse-raises-2-5-billion-for-buyout-fund-well-below-cap",
-      "ts": 1797217654
-    },
     {
       "source": "연합인포맥스",
       "title_en": "[2027년 中 통화정책·금리·위안화] \"부양보다 버티기\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "THUNE 상원의원은 이란에서 백악관과의 회담이 진행 중이지만 아직 합의에 도달하지 못했다고 말했습니다. 잠재적인 트럼프 거부권을 무효화할 투표가 부족하여 NDAA 통과가 위험에 처해 있어",
       "url": "https://t.me/marketfeed/1096489",
       "ts": 1797279272
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "U.S. stocks down in final hour as tech sector falls ahead of Oracle earnings",
+      "title_ko": "기술 부문이 Oracle 실적보다 앞서면서 미국 주식은 마지막 시간에 하락",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0b289674-3a05-4757-a91f-718c761df569&mod=mw_rss_bulletins",
+      "ts": 1797279360
     }
   ]
 }
