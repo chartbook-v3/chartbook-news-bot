@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797252724,
+  "updated_at": 1797252888,
   "id_hashes": [
-    "d746c528a6004c6df38e1067c0d7e691b798c9c9a6d8d3cbc3a7278e2de2989e",
-    "8be126f4e9f935feffcd62ace029d9e09bc714bcc602aeedf07c9de90a13be12",
-    "1acdf6a29d224ccee24838e590966a2eae922ad6d368bb6fc906520e5ff375dc",
     "c35bc8a946f26abb58b12f03d6e9f5e15ef235c59d761fdc3bcb446ae6636b8f",
     "553cd228065576b6126e123fdd7f061bd9f518cbad4585b000b34fcb42aadc18",
     "94eda7f10d28895ce9a8ae20eb3808c744067a498946ed795c31179cada43faa",
@@ -4000,13 +3997,12 @@
     "b08ac58c248b0b98eb24ea6b7263d25c70e0cc5e791b00ba6996c730c9b75b31",
     "6e7c11f514cf4cbdfd6a88f4cebacdbe0f419f546a19aaebf11584b91961d764",
     "cf4975715a3a1408792eb63a1d7ba885494b2b3f23a10407678aaa3f96bb6aa0",
-    "636b83cda3c88ee445f97b119488a295def698f29ba83a164f97a09f278ef732"
+    "636b83cda3c88ee445f97b119488a295def698f29ba83a164f97a09f278ef732",
+    "c4897d1cab13f67d795c2208bea4ad974c96c5a1234f6773579e23e746f9669b",
+    "0daa9b113640fc95ff0ab091b97e6b1038430901e5e86d77b07572a3fbe670d8",
+    "b6227fd752e0cf25b46f891d8339cc62c387875bd65ad33af01a6a1e6de683a1"
   ],
   "title_hashes": [
-    "5d23434abbc1def9c2b82d94ed7b69657e0cbe4c51016caa6e6673ac01ad8c41",
-    "4776dccf8e83b79df86c9a69521b5745d93bc28048079194ff302820af250a10",
-    "2dd5e017a302ebd3237cf33a1bd24faac2b2596439abdf13494c1ceac958ace1",
-    "74baa4777aa930d421f185d77caafcb870ea3f9ad051fd93819efa16b7dadd4e",
     "9df52c2c7516b03af87625c833c6af65eefc10d00f932fe445179623003c2914",
     "b22fd7bcbed67a890163631ced1a78581c60fd1022eaeb9e142619ec936fbd95",
     "127cf8e065f6f4bc944b7019742af33b56c328733e463a3dc59587bcbd8921e2",
@@ -8002,16 +7998,13 @@
     "b6f9330eae96ac73ccffc51821247abcc12829281638737f26045513a84b8b13",
     "ae21b5051c8c10a3da0b23512344745671e86e6754fbe026f602c6bbdfce21c7",
     "7d775812ffdca78fa5a6ef667b3fcaa1f3748f51f85ed953d249526a260f2a78",
-    "9ce45f6b33c48162b0c31288cf1770528ee8abd179795a3d8fa9fbba0bd9e9c0"
+    "9ce45f6b33c48162b0c31288cf1770528ee8abd179795a3d8fa9fbba0bd9e9c0",
+    "5e0232db366021d06e18d129366f6b673ddb670c8dc1d20d0aad7f50871e9a29",
+    "3e741f5e6c12b63ead1aa4467a72ced66b89bc956bb0ce1ac8c1eeb515c6b6ce",
+    "d2cc52809f70a9a4d705fad095a681f05122f7496e7150abc6215ecefb7bbc96",
+    "85b0dbf70aadc435f3da734b2acd81b26f6110a67e9a5ed4bbaa40131fd4bb5d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "RUSSIAN DEFENSE MINISTRY: WE TARGETED A LOGISTICS CENTER IN THE ODESSA REGION AND A RAILWAY STATION IN THE DNIPROPETROVSK REGION.",
-      "title_ko": "러시아 국방부 \"오데사 물류센터 및 드니프로페트로우스크 철도역 타격\"",
-      "url": "https://t.me/marketfeed/1095834",
-      "ts": 1797177495
-    },
     {
       "source": "StreetInsider",
       "title_en": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
@@ -15004,6 +14997,13 @@
       "title_ko": "전략가 경고 \"크리스마스 전 나스닥 100 지수 6% 하락 트리거는 엔비디아 아닌 애플 될 것\"",
       "url": "https://www.benzinga.com/markets/tech/26/12/64111405/apple-not-nvidia-could-trigger-nasdaq-100s-6-drop-before-christmas-strategist-warns-eventually-the-market-comes-for-everyone",
       "ts": 1797252723
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Chinese sovereign wealth fund CIC says 10-year return on overseas investment exceeds target",
+      "title_ko": "중국 투자공사(CIC), 해외 투자 10년 수익률 목표치 상회",
+      "url": "https://www.reuters.com/markets/asia/chinese-sovereign-wealth-fund-cic-says-10-year-return-overseas-investment-2026-12-14/",
+      "ts": 1797252887
     }
   ]
 }
