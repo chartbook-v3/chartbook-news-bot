@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797274391,
+  "updated_at": 1797274545,
   "id_hashes": [
-    "1c9dac29a1d65c2e8f59ff913433065a64e3b83ee7bb7ce58670190f56b49095",
-    "6c2e9a13a0c138cdf3d1ce230adf609c8c73f91cf3091067121fc86eb7867694",
-    "dd5da102c47eba13975768f0ba8c35ebe7299bd4827626448eccb5a4121c2f00",
     "89ffeaf29d07155f1836590edb9b0210b1ef691bc31fca154e20674f7387e240",
     "06530ed35143c4255f265faf3d41f0832156560f070526cf89b33c007b54c585",
     "4a3bb87ae1c9f81e52ad1c3c7cb4318e4aef9a8ce1cc5b7e1d71de1a9073f054",
@@ -4000,12 +3997,12 @@
     "9b5b0445de9f23af7473cbeb9b3f377976ec84af40d606ef5cbed5458b4be184",
     "0f1a8f581e959063aedf5772ea1da71991c035d5923b9f0d2ec9cf7fa44715bc",
     "2a8e865587b8d81f73fe06a8ed606e6aedf45c6548309886a530cc4d1d5a357b",
-    "1d3bd1baf42495354e7e8dca52d8d36238db51a3b001ed2ea2b95d613b1336b4"
+    "1d3bd1baf42495354e7e8dca52d8d36238db51a3b001ed2ea2b95d613b1336b4",
+    "fa8c87770aa08da500dfcab51cae79722541d0bc6e0985a1657bdebbe1ed3720",
+    "c40ed223db4a60751007529987a798d231cd19256c0f4d7f6dc83376767b1e75",
+    "c2fee35964669d072a32f59fecfc65eb78727ae92a6c39ad6609da4cf73afefd"
   ],
   "title_hashes": [
-    "bb03d4241e619c6eea4bf1eb4518a8db7e2e9c076a733e8ffbfd6242af065049",
-    "8ee2c2f3b082d0925d585ff5cb20716bcf474b474672b48e6083037862d0a3c6",
-    "86f1e695933895c369f44570a8b8f89cddbcc1110146d5eb671771f555f33eb9",
     "04752a3a0a696f146b6818c0215b15b069c19a896b6f8efb2264965a40d50021",
     "6e2869ec0bcd754e81d4f2dc1ceb3098fa6c8def80329350726d0c8553253fb3",
     "b2a20d79768c0fe486289730bcbe678cf1d8b46e1b7d695e749aac12067cd196",
@@ -8002,16 +7999,12 @@
     "4aba75620d0f3855502ff852083b0dc3c8a1e8f5516cfbc685942e49d7a82d6b",
     "16fe358f432d5a10edbf46ca6bb4bdc3c24cb7e9deb9aa5ca2ff6de1fe6bd85e",
     "e1e275813d265af22225f0bc55afed4d627bb92e220dd208975f741ae29469c1",
-    "1fdefffa230bf2c2628fb24c899947d541708b2d0fac55988b704fa942fed799"
+    "1fdefffa230bf2c2628fb24c899947d541708b2d0fac55988b704fa942fed799",
+    "20e1741b3f7e5b99d649f26b8a55f81c6376fa5a8bfb28bd5d3b090ab09aead4",
+    "c9d6cf099ebd960e9aafff55ad678dc38a5d06a4d9e976f5f31285ce323098bf",
+    "546087d3ba4d600e093a2511fd4ed8da4ef7ed496bf7738f2ee3c1a555da9849"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FITCH RATINGS: EMERGING ASIA FACES DIVERGING CREDIT RISKS DESPITE STRONG INVESTMENT CONDITIONS",
-      "title_ko": "피치 \"신흥 아시아, 견조한 투자 여건 속 신용 리스크 차별화 전망\"",
-      "url": "https://t.me/marketfeed/1095971",
-      "ts": 1797214414
-    },
     {
       "source": "MarketFeed",
       "title_en": "JAPAN CHIEF CABINET SECRETARY KIHARA SAYS MONETARY POLICY IS WITHIN THE BOJ'S REMIT",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플, GLP-1 사용자 위한 신규 피트니스+ 프로그램 발표",
       "url": "https://9to5mac.com/2026/12/14/apple-announces-new-fitness-program-for-glp-1-users-and-more/",
       "ts": 1797274389
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Google, Microsoft Back AI Cooling Startup Karman",
+      "title_ko": "구글, 마이크로소프트 백 AI 쿨링 스타트업 카르만",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-14/google-microsoft-back-ai-cooling-startup-karman-video",
+      "ts": 1797274477
     }
   ]
 }
