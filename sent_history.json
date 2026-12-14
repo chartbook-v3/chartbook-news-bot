@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797268483,
+  "updated_at": 1797268643,
   "id_hashes": [
-    "bca7535349793fb06ec63f7ccd3f518226f36598d94be4c301f9993b8a7e9c82",
-    "26daf904cfec8e5d30ad5ee32966b9357e43c61057cf7741e0b3baeecd9abb00",
-    "edac0eda1948930accf6b75565d23dac56076c1509567813454ff3ddc1451f6e",
-    "22e3de0062ce7a66acc2fceebada91ef702660235cf6fd9081db7366180d123f",
-    "0633fe79c3bd5a0b160207a7dbd671c8f9e16d0364083c649e19f5a50ce456b8",
-    "807eaec8a21cf2a790c6266ff82411f5f6d581fc774a6c1a2769f1f7a4c8765b",
-    "e9f2d6302ad6261662c46f26532f33e204519903dd471b2e9649ca18c68efb90",
     "08e378fa1eb0d5321e451b92026b7c28bd395ab886c4830911da3919ebc64231",
     "03efdd3d6ecafebc8626081497250e1831ec5fb43df8ef0975f7edd4757a80b8",
     "a5cc078f78ebec2b536482dfea8b89d623f019aed630c6d6c3c805d17f9be9cb",
@@ -4000,17 +3993,16 @@
     "e1b6e7c89e14564954c205670b887431f9a2561ed9e4330e8d14a5aa316f6cb7",
     "99d61ed930d84ac7502ed92a7de342aa79df7968e2b77658edf75944ee9dc9ba",
     "d19e866f18acd51b49ad915da5c277f663961c1bae47fe309d348a57e72b25c4",
-    "525d4a5a62dbc6ef0fede283babc98e0b61bfdd10c93cc8db964957f75175bb0"
+    "525d4a5a62dbc6ef0fede283babc98e0b61bfdd10c93cc8db964957f75175bb0",
+    "4da39a309e44ebd714e8423054ee4cdc844e9c20744492a11e407f121e9916e4",
+    "82e7a9012cc3a7c826b360a76e3bc0b7914ca5fac5cfef575175d864baddc77e",
+    "cfe405f62c8aab32ccab10d0b060ec5c36174c11cd571dc76737f520509d1084",
+    "1d1bdfbc9d9dbd9516ba533cbb11ba52b6f49044b80aec50f8451a0df195028d",
+    "f2bb656e5aa99b108a0b9c53660ecf81434ab594cea3ff15d2fc5c2ecb6f3144",
+    "e6837f0b88a920ea00cefe2fb6f6af93b1ee406d07ac790e275d5431927c80c3",
+    "84157da7424d6090cfb9eded39cdd98fce71609349cb9858c287e0fba31e04a5"
   ],
   "title_hashes": [
-    "df32512bf181820c04ed0c651d41006dab09e1815056891346975d6537c33c98",
-    "46fb9df6c77ac36b2696b5f1c002aa874cb0933f8cdd5a5f749e58e6fef5cff5",
-    "7828e4b8cd610474be422d250f1c420bd76dfca342f9cf71d6ec1e2169da7087",
-    "8bfaba0d8168f739735cb86efc1102737b0d0aacdb9702ef88be0ac4fd779984",
-    "4138b58115c9581e24e09ad7ee4459953cd342e33c6dc3593f9cb1085f47ad32",
-    "de8a63cb24ae593a3202dcc637d1ff69eb4083dc266cef3b220c9aa7792e22ac",
-    "750c6f9a3aed95ece19a089d283497095a86893b62c4efe801fbd199ca668b6f",
-    "dd8bf8063db3b8066e9b44e05f8be3f60cec9bc6496b8910d239e515aa48d4b3",
     "a7a11083ebdf8f5b113ee212b0a0a74827ed24e50e56069d40f68a32e9d2ee59",
     "684dd760a38e47323e0237100d0ec30e1d68732c263e83e7d9b7eb4e881416ca",
     "a55701acc998b3e05de99b4a951b51c90148f400fb4ec4de3a48aa12aa20dc9d",
@@ -8002,23 +7994,17 @@
     "950a1df1c8508719aab22265d0265c9e62d8e8d23bbe3d3df2cb026ac2c6aa6f",
     "bbeb4b9705fd13136ed9bdc55edfcbf3840ea8e8314c0be5b8af269b50cee884",
     "82fa8318e1a4b8632a117c0378745e51e78678859dcc2e8133302e910e7676d3",
-    "a87e00e36c62823c795c6c17f8577a27d705b4f176232a1f371d3072f478efdc"
+    "a87e00e36c62823c795c6c17f8577a27d705b4f176232a1f371d3072f478efdc",
+    "c86a9dcba3831d41f4935986ef839f3f6228e62b4d866459c0115bd3c9c7bcc4",
+    "868aff2aa6f3a1aff198d61eb5d4c5dd60555a23eb97fa054cdfd1fb64a270e7",
+    "7dd39fbab92158d02a53eb4fda97827283ae13d8fc327ca6ed1b21f54a5873c3",
+    "3eacefee68b9aa8a72947c16dc3810d31269e05aff8ab671aa5609cc5636b77f",
+    "04c1a5905c33a42625a8ecb5f8bc2db2352451fa8d239da49010b76d81997f7f",
+    "0f08ef038818b9240d6cf1294d671ae26543b90039d3faa29d807e1d173ebd28",
+    "ee741c41ac0e1a97d8a338cede7001bfdc3d72a3bfdd1fb521fd17a99dfe0559",
+    "eb99f9b9d6e0af1904cf266a7e2a2413a69e24eb3bedfdfbdcf9a5882159fa8b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "\"삼성전자가 3000억 베팅한대\"…덩달아 줄줄이 몸값 뛴 주식 [종목+]",
-      "title_ko": "\"삼성전자가 3000억 베팅한대\"…덩달아 줄줄이 몸값 뛴 주식 [종목+]",
-      "url": "https://www.hankyung.com/article/2026121476186",
-      "ts": 1797209789
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "라이드플럭스, 국내 첫 ‘운전석 비운’ 자율주행택시 서울 상암서 첫선",
-      "title_ko": "라이드플럭스, 국내 첫 ‘운전석 비운’ 자율주행택시 서울 상암서 첫선",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/14/MVIDLQY5B5HB3B4UWB4EICOVRY/",
-      "ts": 1797209790
-    },
     {
       "source": "조선비즈",
       "title_en": "[특징주] 실리콘투, K-뷰티 글로벌 유통 수혜 기대감에 9%대 강세",
@@ -15004,6 +14990,20 @@
       "title_ko": "비트코인 랠리가 사라지면서 암호화폐 공포 지수는 5/100으로 급락",
       "url": "https://t.me/marketfeed/1096386",
       "ts": 1797268482
+    },
+    {
+      "source": "Barron's",
+      "title_en": "CoreWeave Secures $4.3 Billion Funding to Fuel AI Cloud Expansion",
+      "title_ko": "코어위브, AI 클라우드 확장 위해 43억 달러 규모 자금 조달 성공",
+      "url": "https://www.barrons.com/articles/coreweave-stock-ai-cloud-financing-360780a3",
+      "ts": 1797268638
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Stock Market Rally by Christmas? Why the S&P 500 Faces More Risks.",
+      "title_ko": "성탄절 증시 랠리 가능할까? S&P 500 앞둔 추가 리스크 점검",
+      "url": "https://www.barrons.com/articles/stock-market-sp500-december-rally-outlook-9ed80b30",
+      "ts": 1797268642
     }
   ]
 }
