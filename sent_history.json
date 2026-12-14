@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797275490,
+  "updated_at": 1797275642,
   "id_hashes": [
-    "870e7c75ac79625ea42b246fb1ddafcbce20fae830fbe2215253e37dfdb42719",
-    "48669c14f759e5015011c79a4de0c2692d6ab49d4b57cbe223981ee110db00ea",
-    "a2fe91a465e6ab04a1b873bae4f6e58cf7f83b87cd0be20bc52df03dda6e8cc8",
-    "8861d6f106e315a0391a173e0a2b4eed4ffe91698a1dd5bc3f0110cd64eb113a",
     "fa2e74dfd79c4c275f84eddcfee254850703f1f1c328c429825f8c1ca5f406a1",
     "7868d1d8bd7227b028268d9c0fde2fd357a86ff6d0690d234842a60642408cda",
     "6085a2be5bf3ca1dbdb3588267a1cfa68219069f2f6e3b1798a459ed9b0de499",
@@ -4000,13 +3996,13 @@
     "d38e0c7167c825ab61c66644326631191ffc2c1471538815197c2625714c0b75",
     "118a63cbafa5a46d796ae90496e17e03726ede0fad53c95e1a4daa0c902d31db",
     "42b76e10d7187c3bbeb4dfe22db976c93a8b5405212a5a57c0de7b621b3394ed",
-    "a51ad0ff9f07e5f013b0c774f41cb5bc5b459066cbb92879624d01ddc7fccf5c"
+    "a51ad0ff9f07e5f013b0c774f41cb5bc5b459066cbb92879624d01ddc7fccf5c",
+    "8c32aab0a48e3d9d6875f7a88367c6cde87d820401194d043ab41335d9877067",
+    "97ef88809359eef8408828f2aad5e2c04f330383a546d572b499a200d0755a88",
+    "7a10fe41b6c41612d22f0dfcc9f648e3a4687e406388793816beb51b42beee36",
+    "514964b10aa0672f582d930beacead0f6abc9fe32276a57ce07f72aa73b65221"
   ],
   "title_hashes": [
-    "1da7365e11d897a2e5b8ea93727807d04fd975717f827040e0fd2db877fb8eb1",
-    "96d371308886ea86f5e486430a4dab39f556feb9d12708c9eccb3b5ef7d71158",
-    "3066ca771277bd8b119a34f93e987c49d2082af9e74ffc5fb728ca53187554fa",
-    "a95b3295701f3aef5ce4a3a4233e761ac9caf54ecd157654de79196e97b7762e",
     "eb7d55434d5a1f6e7d423cb8b0aa9d3dfcc6443c9dc51708bbe78aac85fa4870",
     "5dda69a65a4bd4a877faa0c8741eac703208ab27dc8dc24c9b2843c2c16d884b",
     "421ac76cce3216c3099baf9557ef712cea29a9db49ac053474b8a57985701467",
@@ -8002,23 +7998,13 @@
     "8bf1e7114856e47f80156020f3832e8a2d888c9ad1ae897c86804be23cecfcd8",
     "d8c764e940eec3e433a4983896a3fd79442a7ebf2861610c5ce93f9049682ee5",
     "c65652552833e2f8f0f00bab2f8dbdaf9c504a96e61f0597e2f7e65a47b1c511",
-    "554c5ec2af153005e2b672c2aff6fcfe0c055a7b88d04945cf79a9587c92e334"
+    "554c5ec2af153005e2b672c2aff6fcfe0c055a7b88d04945cf79a9587c92e334",
+    "43d622de09c20cefe4615f40ba0bd277959331d40a201f934188dbfab71d53f1",
+    "05b9ef4e7c89df8af8f4be7cc88ad919b913957556f5fd36adb9caceef203984",
+    "1306a34a0e5a50cd71c1641961e22297f2e23b8a9ae32ae27b88fed1c1fe4836",
+    "42012431845e9eeaed318984890a76d6de7c06dcedc003db1c800d253d7565be"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "微软云服务全球多地故障超八小时，疑与软件变更有关",
-      "title_ko": "마이크로소프트 클라우드 서비스, 전 세계 곳곳서 8시간 넘게 장애 발생…소프트웨어 업데이트 오류 추정",
-      "url": "https://wallstreetcn.com/livenews/3214594",
-      "ts": 1797215490
-    },
-    {
-      "source": "인포스탁데일리",
-      "title_en": "현대차·기아, 산업통상부, KAMA '전기차 생태계 경쟁력 강화 이행 MOU' 체결",
-      "title_ko": "현대차·기아, 산업통상부, KAMA '전기차 생태계 경쟁력 강화 이행 MOU' 체결",
-      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219432",
-      "ts": 1797215646
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86850元/吨，较上日16:30价格上涨1500元/吨。",
@@ -15004,6 +14990,20 @@
       "title_ko": "TP-Link의 BE6200 USB 어댑터가 Amazon에서 36% 할인된 $68.98에 판매되므로 케이스를 열지 않고도 모든 Windows PC를 Wi-Fi 7 연결로 업그레이드할 수 있어",
       "url": "https://wccftech.com/tp-link-archer-tbe401uh-be6200-wifi-7-usb-adapter-deal/",
       "ts": 1797275489
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "패러데이퓨처, 5조 3044억원 쏟고 차 20대 판매…완성차 매각하고 로봇 올인",
+      "title_ko": "패러데이퓨처, 5조 3044억원 쏟고 차 20대 판매…완성차 매각하고 로봇 올인",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121421560188032bd56fbc3c_1",
+      "ts": 1797275513
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
+      "title_ko": "MagSafe Monday: Casely MagWallet과 그에 어울리는 케이스는 iPhone 소유자를 위한 재미있는 물건입니다",
+      "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners/",
+      "ts": 1797275641
     }
   ]
 }
