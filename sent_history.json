@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797279484,
+  "updated_at": 1797279641,
   "id_hashes": [
-    "884b09f79f3b676e9d31c1ef24dc063b1373f2da9d5fdf429783b0e65b3d2938",
-    "137cf4a5c9fb14fe09d370cae223e5b424241caee17cf949649e3efcfccc94c5",
-    "801e99606de7df1d5df87bdf871230c4f0681647a8589f8ad3aa3592dfbe5b27",
-    "17aa1ee6837639db5f3729a62030be59e1c003950fc76b5b56084b706998a293",
     "0df1b0adc84c5feda9fb97f676a9cf5bc472a04abcdd85c36fbadef0b443b5c3",
     "e2abf8517556331d3fdf0008105faaa1ff1c1c19fcff268549fe836e641841d8",
     "bc5701128e7428d6f16ec14339160818e0257925acdc185d56ab8baab744151d",
@@ -4000,13 +3996,13 @@
     "dd7cffdd3832eb051dde7a52cfd05026e3a1c2cb4523638b422e7067e2e0764f",
     "a7b8ed38cb507dedfa5a80a003104ef240593148c5db4dd650891976a818d4e9",
     "6647b47c6a2443147095481a146368797600ea31f49d33a91edbe4568459764e",
-    "65677f965fb99f83f215cf5e85fc70a9c4db2c43cc018572bcb08e5755c442ac"
+    "65677f965fb99f83f215cf5e85fc70a9c4db2c43cc018572bcb08e5755c442ac",
+    "1f8d96c0763478dd21ce865d8acaac07280b43579105aee7101663d848fe5120",
+    "40dd63ba33ed9ec93bb7a09f1bdaf2976b594acf9ee15044d6fada58acc6a296",
+    "a16cf975d3fb06a4ee9a5e6faab35b499e4d2e5826887fc2736620f1eb4794f1",
+    "287c61c68af6da3b167539c8be251b7efb0188567a4bf859620cd477f4cbbf5e"
   ],
   "title_hashes": [
-    "48576ba7386c72c354407ddf918dafe230a0c600e1de66cde62e91600826e501",
-    "1f46e2fc178e8fdc32b2775c9d9fa994fe707bfb1ce591d80371f527fd0976f3",
-    "b7f8d62bbec5e9135dddbfd49cd5b2c9087400e64a6c9765d20c0eee5013a9f0",
-    "0bcd633cf6283e739d7c7ffe2455b0eaa3e9296ac0347140eabba26e6106b8d3",
     "e7149bc544d7d9afbe21d2ba2bf920aa466be9114ce850a37ab685f2f767f9e7",
     "725c1542d6ebc00f87baad891cb4a62f102e36227a75ec8dc8899183f062b8ef",
     "9d8a30612395cd2667a48726ae257a378e7e47699e912b539e6de9c2de12a041",
@@ -8002,16 +7998,13 @@
     "6aed2d59e04d4c7c4a43bdc251bb61ee61750b1c2c1b45e003c01281f11c2bc5",
     "ba972006ff48c4daf9dea6b286e83e29ffe442c4e86f0ed88562bd0cc001b4c9",
     "76b4ca7b583bde8c1cf8577b5db00a5c6cddd564d16ef2d740d04f6856a32eb4",
-    "26c326030916570d86127037505ae4102dc0afe0ea7f520e3da613d280bd1a22"
+    "26c326030916570d86127037505ae4102dc0afe0ea7f520e3da613d280bd1a22",
+    "1bb5289936a5800e69550c7739289dbfabed4416490345b3af7ad24255350d20",
+    "dd7afa095124ec19562ca965f8e2d09daa56a91a4e331ec1dc64eaeb42558c95",
+    "a4a27b3387092c6e852a77b740392d08287441acec2b61cc7b21e7ca19464cea",
+    "5a278262c844ae102ad8692431619c8427a534cd4efed7db09933485117d289a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "[2027년 中 통화정책·금리·위안화] \"부양보다 버티기\"",
-      "title_ko": "[2027년 中 통화정책·금리·위안화] \"부양보다 버티기\"",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449437",
-      "ts": 1797217657
-    },
     {
       "source": "MarketFeed",
       "title_en": "ANTHROPIC STOCK TRADES DOWN ABOUT 3% IN EXTENDED HOURS",
@@ -15004,6 +14997,13 @@
       "title_ko": "기술 부문이 Oracle 실적보다 앞서면서 미국 주식은 마지막 시간에 하락",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=0b289674-3a05-4757-a91f-718c761df569&mod=mw_rss_bulletins",
       "ts": 1797279360
+    },
+    {
+      "source": "Barron's",
+      "title_en": "2027 Stock Market Outlook: Why Nontech and Consumer Stocks Could Outperform Big Tech AI Leaders",
+      "title_ko": "2027년 주식 시장 전망: 비기술 및 소비자 주식이 거대 기술 AI 리더보다 나은 성과를 낼 수 있는 이유",
+      "url": "https://www.barrons.com/articles/consumer-stocks-2027-winners-e897d48d",
+      "ts": 1797279579
     }
   ]
 }
