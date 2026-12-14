@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797241637,
+  "updated_at": 1797241796,
   "id_hashes": [
-    "44040b9621cebe99fd36e6c0995648df5623ae330809efc51e627f457dd11dba",
-    "e80248381796083212aae3715e8fb83f2e6245b2482f0c7caac85f0fb78bb189",
-    "94491c5b0263a7603902943d12c77b1d45adee1821369e0d57c14f5e0d2aabab",
     "8a1f2c0f81756112ea5e3cfc43f4824c178143298aaa50a30682ede5c0691071",
     "9248a1a48afc607da266cb2593723efe448d78841e879b24b7b005a818345136",
     "de5e864c93c8bcaae49ece2569196d199658af95bf7f47806cf9692fb163d609",
@@ -4000,12 +3997,12 @@
     "a0bc82e2867a825603260d56959887e0ccc30b633cb898934a4baa85392b9399",
     "bd78820083ad902486cfffad1ffc55191c7f633a757ff227b20a37ffa9768a50",
     "00ca496a0182ce74d0a7bae6cfdab7e43492947741f345f716fd9d8e8412ea4d",
-    "63357841b2bfe14acab5d01cf7fdfc51aa97d3e2307f242cc9dbd8617f196d86"
+    "63357841b2bfe14acab5d01cf7fdfc51aa97d3e2307f242cc9dbd8617f196d86",
+    "8bba5ed54e04cde698f8bee7a0ad220096832b906b02f00e758004b51a67884f",
+    "a37b7b59947acc0030574e143c6d4d8d23bf8f92e4b9a98671e4c8286cfa89df",
+    "254543197b5933cc02e5df9a7a419e07a9342db4c6da442c677d7c781640b49c"
   ],
   "title_hashes": [
-    "58688f35e3a34e327fa97719a86ba18232896d28d26ec491f30e17bdda49f635",
-    "99e2ae9523cdcec75871eb537f527388826a76e7315f74aec6d2f025caa5107c",
-    "36ebbbf81dfc0a73a89d6c99f6df359c1dd33abc718078dc90163d266418c314",
     "f039d0c277bf61f641bdf6298a14ca3d1ad81c93beb28b84a86fa9e3dbbcd3b6",
     "4ca38d0c8e72def77de28589aaca71b4b96bf10c545ac182302dd178089b1c9e",
     "6c2be933230b63e94af8f1afe51fe26dc98bd8c45e36e91112bb6a2697510cfe",
@@ -8002,23 +7999,12 @@
     "64a7f20f92cee76a0df162fa3387c377e1fbd3ff7afb36b5b37248be17821165",
     "54f677505457bc031921eeca366a13a5f24294fb93d261cfad2aee87a1b8495b",
     "8ffc89a4f5a9433cff57daaee1bb9524752f3a0f622ace06de17ac0ba8e0a58d",
-    "b20989e0bd24fff5fd895f8d36b3e93e3135cf0b4fc1491af38801feb1d5c878"
+    "b20989e0bd24fff5fd895f8d36b3e93e3135cf0b4fc1491af38801feb1d5c878",
+    "13d2226925ecc00e051ea74a221b7db51b6091224c9e0c89d10c67650247e06d",
+    "b3158dbde6d2b50ff5f3fc8a0d5798b1cbc7a117cf5f6f65bc5178798ab6613a",
+    "43b628618806c691bb3a1a71d72fcdf95676dbcba8a60e8ce2fcd418940f7871"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-      "title_ko": "[단독] \"수조원 투자 놓칠 판\"…MS, 한국 대신 일본행 검토",
-      "url": "https://www.hankyung.com/article/202612136369i",
-      "ts": 1797145150
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "홍익표도 '평화공존' 방점…대북제재·군사적 대응 놓고 부처 간 조율 과제",
-      "title_ko": "홍익표도 '평화공존' 방점…대북제재·군사적 대응 놓고 부처 간 조율 과제",
-      "url": "https://www.news1.kr/nk/politics-diplomacy/6385146",
-      "ts": 1797145416
-    },
     {
       "source": "매일경제",
       "title_en": "엔비디아 가고 … AI 판 뒤집을 추론 5대장 온다",
@@ -15004,6 +14990,20 @@
       "title_ko": "삼성전자, 낸드 설비투자 신중 모드…향후 18-24개월간 웨이퍼 증설 제한 전망",
       "url": "https://www.trendforce.com/news/2026/12/14/news-korean-giants-turn-cautious-on-nand-capex-samsung-reportedly-sees-limited-wafer-expansion-for-18-24-months/",
       "ts": 1797241520
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Gary Black Says Tesla Has ‘Only Done Half Its Job’ by Building the ‘Best Autonomous Product on the Market",
+      "title_ko": "게리 블랙 \"테슬라, 시장 최고 자율주행 제품 구축했으나 아직 절반의 성공에 불과\"",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64108235/gary-black-says-tesla-has-only-done-half-its-job-by-building-the-best-autonomous-product-on-the-market-urges-musk-to-invest-in-fsd-marketing",
+      "ts": 1797241790
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Rubio, Stephen Miller Signal Nvidia Chip Sales to Saudi Arabia Can Continue — But There’s a Catch",
+      "title_ko": "루비오·스티븐 밀러 \"엔비디아 사우디 칩 수출 허용 가능성…단, 조건부\"",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64108244/rubio-stephen-miller-signal-nvidia-chip-sales-to-saudi-arabia-can-continue-but-theres-a-catch",
+      "ts": 1797241795
     }
   ]
 }
