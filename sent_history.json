@@ -1,29 +1,6 @@
 {
-  "updated_at": 1797254409,
+  "updated_at": 1797254580,
   "id_hashes": [
-    "8fb07d9d1681ec2c0da0c02cfd78fe3b160dca809c5f892ff2f4c6a332d4632b",
-    "f50d451fdbe6f03d9c8cc66f56c82206196574ddffa3025cf3e164b6c6df3d9e",
-    "c15d5d056b3d9d0bfab8f14c56e6e3a1f9bbe1466f8cd744e5f42bba19fae112",
-    "3a6c8d567e8ce75d123e283d7cfc51bbdee462ed689e0be2019bba0aada17bc8",
-    "68b8ebec1a9434ce2a8525c4163bcfb80df64052a132a139148237a42ad0049d",
-    "c23011c05d1a0c48abe1db0dc434f77b6b8c867d9b71e7293c49631ca9fff31e",
-    "77d7b0d7f9a07cc09df61a3170c6d2e1c6ed50d8ee6e7736497c06bf1d58324a",
-    "cbb00a6053cf2164804d11c6c909d61393a2e1180198c44bb48e9beb1cc4535d",
-    "6ef017456acdf2e49a40d778789cb4fd6bb02e9b395ed12b7e4771db2d57b71f",
-    "a20d00a39003ed221b29e829b38a8fc9e208e1b75c96ff04348cb6ed972902cb",
-    "eb4719f9f79f75d4d205480841d6eae5f926f66cf44f19d590bb00c272145d9c",
-    "708f18eab32d286a4357e6b1bd0b2a8dae1134854d4f07739f561da3cc5db2b8",
-    "c11babef760e90c461645763285cd69e1e70cc5705486058491d3e3f6c9009cb",
-    "f767e974ca5ac3c4d6ec7ff5b3976b57d0d92787927f1014ee97cfd1fa8a851c",
-    "039a10cd1440a63eb57c8bb537b9ac0b49920ab140103a60ca82da63aa672a22",
-    "c4fcd4d1937936197811d60405d7e0803ac0fcc3c23694309f41fe7377125fdc",
-    "7ffddadde6307f18868b814ec9dbd34d4e4d3b7bae6f62b391fd9554a7c206fc",
-    "3c1e6cc569e01e0920cee1246ff1cef7927673dab489c3c19a53d49b32ff1910",
-    "4052d294e684afe92021cea19639028430443145a41f8d68c74eae8cbfcec542",
-    "20594f06f7c0eea4944a8229141ed58476213a0c500302cca12c412ba3994864",
-    "f44c98426b1315885d21e71e8b9b37e2e657ba2065016fab52a24c8a61ca55d8",
-    "8f0f4491f71664dadcb717eabc5abaa96518f245c4a4d59216c73a8f3149c910",
-    "3a68bc3d826095044feae1c509c9a52b6425971677ec9701925562984c76ab7c",
     "3b15cb00864ef2703c8091813de4f9229ca6e52f3a5642da8702816f0f3afe6f",
     "6a5f293e25535b2ea2d3d5baac5e67b06fc38e9a75d79fe0db98f51306293ae1",
     "2afc470fcdda5937e46ce6ab9c3f99b9958dd10e4da4b5ffafb1f0b02f8dcfa7",
@@ -4000,30 +3977,32 @@
     "d5657eb76f90906ed23845e0454280f961bb48f0d3b5b620ab1d8015a2a4eaca",
     "ffaf3213f78c169b40254939d4ea06f704a0c9ed51a0d409e8b9c6a48edd068f",
     "d7e981b6e520b23dd8df796548dab195524b8ebc558d93d16bcddf2b8b83db03",
-    "01ce533b9f6489f611c98b8b2c53b0eaf729ebd04dd171f6204e76b429f10878"
+    "01ce533b9f6489f611c98b8b2c53b0eaf729ebd04dd171f6204e76b429f10878",
+    "e4ebd6afba67334145c546e92af6841cac4a6f19b01002191ec5b642bc8bfa34",
+    "0ac4751f3574acbd49f6326e212c555e80c952ea028b17f2e8d8e354784acb71",
+    "82c154dba2cb50b91d93098328309782d15b4134f1227a337e2337e655cfad8b",
+    "c47ce3ebbb89d134499ea37ee52f627653a86f76acc8442b3f9c8ce968b2af9c",
+    "7aa61cf353ba3c43235338abbb48f91ee6ead13ef5db31da076aa33310e8c1bd",
+    "9cac3ba60315ef38d6bf6e5faefc91612635b7c2620c42ea0ec2191203c66650",
+    "732323dc5048d39d0661fd513950e0ecdd574a16b1e7f934f36df798e9a64189",
+    "fed479b2db6a2a0322667c00a935f9442a3e5a1437300e47ec64b03b1fb6bea4",
+    "fdf8ded844d8ca37db1fec0c04d52a1429d13acee2d78903bb3d5fd960d66182",
+    "e28ba613713b76ac0d14b374af36051b6667e64678fbc5cc3905f470702961b3",
+    "014ebdc4b4b1deda470ad5ff97770010172a02b05cedc9e54630f90c53b0a83d",
+    "bf62b218534f506cec6e0779f360c7b370bc42d1edcb1d5ff107d16ea727a027",
+    "723026893ac70b9b0a01bbd6d0bb868d7937d02f8afa54bfc5ec8b8e4c1354f9",
+    "86ce7ed814fa4e07afa285c5a4af47300608c7b59814c9a8247fa620e9f7dcf8",
+    "a6638adfd553ed4e9fef4cf64a84dc07d27e4433c2306af69033a773cee279ac",
+    "152e77bfb61df0b9da54a025e17238a3d88eec04310a036109c94b4520f5902c",
+    "8ccd777b2b3aedd119b6486e7cdbe3520950c1bb33d20b0e2aef2a98a17ab1ce",
+    "a305f3ba89bdc6dc616b5c20e1c6cfa5609ffb42be618a73cedab0b1d2a636dd",
+    "c2df40be0fda8aba9f92f3a1cbe7b765dc05492b32b081503f143f44ec0087ad",
+    "eb4f31611a6aa433159bf2e5798b2330505cee038bb06d7564bab72c2022042a",
+    "a6e50b31b4a1623a099728efb698392da8bb47a2467e0a4b91d9eef25780d99d",
+    "ddbda6519621a6c44585852428579f5f6260226830471035b2881ad96ae9049c",
+    "8efc9204fecaa5e3e805c9ed90dcd5415ffd9451d55fc4ec5dea46a77401a18d"
   ],
   "title_hashes": [
-    "5ecb89e6badb13c3e542b27ab5b6dbf77e034e050bfeb749139a3c3d2e25c54e",
-    "b53dc26db71b9bf236377eb6aac5ed62e9ee4e2c734b6ac5c8620acd4893146d",
-    "c0806f236191d383dcb81f1b98c908966975bab085d0b419cbe9280ccba582b1",
-    "43df6b4c23b351cee075bf9e2c41d736bb56c7e0dfa24cfa225a3a408ea8d4b4",
-    "6bab6f914f9cd5cfd273301a73daaea36c2ec647e07400fb03e48ed6755c7280",
-    "c73dc5139ca971f51ff5e33cea5ae13a0ee395241e0fc3b5a4e918ab212c41e9",
-    "f23848d18a6da7570bdfb814c3fd6417338431a34b7510b5bbd598531c412ea6",
-    "1b1f35b896e76d44a3ab0a9c513d16b0da632a957e87bc88716d36f670256897",
-    "bb133de93362ac51af5e880a8f00f3b187db013459acffa8bc826e4a094c3da2",
-    "c947f208be8e5633b9e506b2b5b45d7d2df1e3f09259d4021a97b3f61c7e743b",
-    "047500204d23afa9121c917e0cb79ef10eb504ab22490ab0b1e6b2f3af547011",
-    "20ea1ef28707687d5810410e4e4f7bb90baa991cce13d78245c454603096331e",
-    "b81cc7bfd521d729fe9c830369f4e2211b39f9df41a52c0b0224c93f853495cd",
-    "555bc48f1b589c9b81eaa5a034bd871cf05570c0874599d2189b72c8a2cfa9b5",
-    "ac838939909e05fc1f9ed843fdc7b95263acdc8ea7005be5a58aa91cbe01fb72",
-    "3100e9aed9a8ef53fc65e24b6b59fa0fce05dd662a9a55ea486a2ee669fd4840",
-    "b2b1c2ae42a356e64fd34224ad4508d7df73280839462b3489f1a886da06cc4a",
-    "49a9424fd25919ec2c2c4978f4cde0647791345af55e46f01a206b757adf83ee",
-    "798f11b1b9d3d9e40d75d63a88a6beb7b2557bffc3d8c776ccb9c03df7542aa1",
-    "48706c9b43de05cb0879e0341f4327911e304dd8fa8624bbf201207992473460",
-    "a0487fd7c896a60a49a9a10e3d9d8300bfa60dca86996708e4f462960796e2de",
     "59a8ec78ae75880047edb19548cbbf2e89fb40edefc64451c9c39eb0d841f8d7",
     "2164ac6b0fdb8a47ebf9d89ae6b350dbb41893da92a31dcfdf3df8f1b66e4ab4",
     "cc4474563616b257c1243b357392ba41d7abac473b3b84eba180bf4ceddf3ba4",
@@ -8002,65 +7981,30 @@
     "b22580e71ac711eaaf4b7bee66e1dbe499ac4c208c51e8b2e003537d72fdc236",
     "230c1b47e06c6f9d12cd332f747c8d6adf5d4c7e33173f264b3b9e3de133cd65",
     "dd2712f6dfbc32068db191fd4f19c7f903b0a9347da8d85ed631128d75eadb09",
-    "bf5b4b7e669c5a530e835e1f7fc5fc4e2dada8181acbc5afd878d00837503740"
+    "bf5b4b7e669c5a530e835e1f7fc5fc4e2dada8181acbc5afd878d00837503740",
+    "8321a178bd82b8a9100510a0114de4d8e94f7c038c77988249b877a3e04a2c2b",
+    "416c3ef82ea03fa3e46764f2677ce871f595424bb37d71cf6e68d7d8ef0778c6",
+    "5d7d1a2cb23a6cca8ae34d27399948f7f3a9dfb3d85fb61670b67e90bd174556",
+    "7c566b138a7864a4be05644e5df9b6058bb0cd3343d122d4aa0e086d7af8e3ed",
+    "df348834e8627a77c9cc5883f015cce3849a7141fc64bf5dd879ee3a0cb0f7e9",
+    "ed5160a41da078a7855ce8a3b1147bc96394c02f273bca6e6ed433cb68fed566",
+    "72456b93e14c48ba9e133489e0eda0cce55af639d398e1818bc1f8376aacdb32",
+    "ff031aeb314581498d6cd5bb0d4ffb51d181897c2869bf00d3940c5be376008a",
+    "64395728733547a42c732052b7190b7d5401e26b2373d609b63ba64cb034a2b9",
+    "48007fc28ff27a536a71c9b562673b7b392928d875359fcd666107efdf25beef",
+    "c9b377ce5f6daef6c6487ecec8ffe8ff2d792e4281cd2b4c156b379e93866f3a",
+    "caae26a5fddb9bd496a428bbb55f4ed02efa6f0306139b15da4d18ae42f5bcac",
+    "ef30790baa58ed8466638c49569631ffbc6370215b832f4396a8ffbd79379870",
+    "3dd3055a66c33f5532a1cd80c12f3f999a521d5584a35e22530709822f16e5a9",
+    "a68d985418f8684421cc6f35c09a432e63405d2857747bb9b8ca01936ce97225",
+    "3e335b2c6c7c190dd6375490ef707cd406f2c7df9ac3fd9d4c10d2a7b01e3d55",
+    "9e2ccf4871d31dfba7237e02342230d0f4bf15a601bb699d31e23a224789e0e2",
+    "deea016803883c4209bc18f68e9f6312b46fb3585d027ae63c0de59b8a611bdd",
+    "af8cc7f27dddde1ed286115f6c0a33951b8740f1cf84ec4047fd03729ab6ac5c",
+    "eab2490a1f2065db98caa2a2f1ba245a15454400c3f0e973687905a4562fadf9",
+    "ecb97147395f363f9a99566c2bab813615c941dc802ae60136b4b7c87c31628e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "UK In Discussion With NATO to Relax Defense Spending Rules",
-      "title_ko": "영국, 나토(NATO)와 국방비 지출 규정 완화 논의 착수",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/uk-in-discussion-with-nato-to-relax-defense-spending-rules?srnd=homepage-americas",
-      "ts": 1797185793
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Leaked Files Allege Russian Fintech A7 Moved $10 Billion in USDT to Evade US Sanctions",
-      "title_ko": "러시아 핀테크 A7, 대미 제재 회피 위해 100억 달러 규모 USDT 이동 의혹",
-      "url": "https://www.benzinga.com/news/26/12/64105197/leaked-files-allege-russian-fintech-a7-moved-10-billion-in-usdt-to-evade-us-sanctions",
-      "ts": 1797186001
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-      "title_ko": "美무역대표 “바이든 정부, 韓기업의 중국 내 칩 생산능력 확대 방치”",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/14/Y5MSMGOIQZCQLJ2EFXZ2WMPUVY/",
-      "ts": 1797186124
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "EU, 러·우 전쟁 참전 러시아 군인 비자 차단 합의…제재 36개월 연장",
-      "title_ko": "EU, 러·우 전쟁 참전 러시아 군인 비자 차단 합의…제재 36개월 연장",
-      "url": "https://www.g-enews.com/article/World/2026/12/20261214031730497320990b2dc5_1",
-      "ts": 1797186325
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "노르웨이, 러시아인의 나토기지 주변 부동산 매입 규제 추진",
-      "title_ko": "노르웨이, 러시아인의 나토기지 주변 부동산 매입 규제 추진",
-      "url": "https://www.g-enews.com/article/World/2026/12/2026121403195690520990b2dc5_1",
-      "ts": 1797186329
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "나토 해공군 vs 러시아 지상군 우위…발트 3국 지상 방어 취약",
-      "title_ko": "나토 해공군 vs 러시아 지상군 우위…발트 3국 지상 방어 취약",
-      "url": "https://www.g-enews.com/article/World/2026/12/20261214032214287920990b2dc5_1",
-      "ts": 1797186457
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal",
-      "title_ko": "미 상원, 엔비디아 칩 스캔들 관련 루비오·베센트 증언 추진 전망",
-      "url": "https://seekingalpha.com/news/4681941-senate-may-seek-rubio-bessent-testimony-over-nvidia-chip-scandal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797187010
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Wall Street Bets On Abu Dhabi Finance Week Amid U.S.-Iran War And Saudi Troubles",
-      "title_ko": "미-이란 전쟁 위기 및 사우디 리스크 속 월가, 아부다비 금융위크 주목",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/64105255/wall-street-bets-on-abu-dhabi-finance-week-amid-u-s-iran-war-and-saudi-troubles",
-      "ts": 1797187534
-    },
     {
       "source": "Bloomberg",
       "title_en": "Microsoft President Calls on Congress to Move Faster on AI Rules",
@@ -15004,6 +14948,62 @@
       "title_ko": "러시아 국방부, 연말연시 및 새해 기간 임시 휴전 발표",
       "url": "https://wallstreetcn.com/livenews/3214969",
       "ts": 1797254351
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Musalem: Economy is strong and labor market balanced.",
+      "title_ko": "연준 무살렘 총재 \"미 경제 견조하고 노동시장 균형 상태\"",
+      "url": "https://www.financialjuice.com/News/9893076/Feds-Musalem-Economy-is-strong-and-labor-market-balanced.aspx?xy=rss",
+      "ts": 1797254497
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Musalem: The best thing for the economy is to bring inflation down",
+      "title_ko": "연준 무살렘 총재 \"경제 위해 인플레이션 둔화가 최우선\"",
+      "url": "https://www.financialjuice.com/News/9893077/Feds-Musalem-The-best-thing-for-the-economy-is-to-bring-inflation-down.aspx?xy=rss",
+      "ts": 1797254502
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "RedHill Biopharma Receives $5 Price Target and 'Buy' Rating From Wall Street Analyst (NASDAQ: RDHL)",
+      "title_ko": "레드힐 바이오파마, 월가 분석가로부터 목표주가 $5 및 '매수' 투자의견 획득",
+      "url": "https://www.benzinga.com/content/64112474/redhill-biopharma-receives-5-price-target-and-buy-rating-wall-street-analyst-nasdaq-rdhl",
+      "ts": 1797254562
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Abishai Financial Asia Announces Outlook on Potential Tesla-SpaceX Merger Developments by Year-End",
+      "title_ko": "아비샤이 파이낸셜 아시아, 연내 테슬라-스페이스X 합병 가능성 전망",
+      "url": "https://www.benzinga.com/content/64112475/abishai-financial-asia-announces-outlook-potential-tesla-spacex-merger-developments-year-end",
+      "ts": 1797254565
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Technical Analysis: Coherent Stock Rebound Faces $297 Test - Coherent (NYSE:COHR)",
+      "title_ko": "기술적 분석: 코히런트(COHR), 297달러 저항선 돌파 시험대 진입",
+      "url": "https://www.benzinga.com/trading-ideas/technicals/26/12/64112522/coherent-stock-rally",
+      "ts": 1797254568
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Arrowhead sells FDA priority review voucher for $210M",
+      "title_ko": "애로우헤드, FDA 우선심사권 2억 1,000만 달러에 매각",
+      "url": "https://seekingalpha.com/news/4682088-arrowhead-sells-fda-priority-review-voucher-for-210m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797254572
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Musalem: Monetary policy is meant to tighten financial conditions",
+      "title_ko": "무살렘 연준 위원 \"통화정책, 금융 환경 긴축 의도\"",
+      "url": "https://www.financialjuice.com/News/9893079/Feds-Musalem-Monetary-policy-is-meant-to-tighten-financial-conditions.aspx?xy=rss",
+      "ts": 1797254575
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Musalem: Sense is that financial conditions are not restrictive now; capital markets and banks are providing a healthy amount of financing.",
+      "title_ko": "무살렘 연준 위원 \"현재 금융 여건 긴축적이지 않아…자본시장·은행 자금 공급 원활\"",
+      "url": "https://www.financialjuice.com/News/9893080/Feds-Musalem-Sense-is-that-financial-conditions-are-not-restrictive-now-capital-markets-and-banks-are-providing-a-healthy-amount-of-financing.aspx?xy=rss",
+      "ts": 1797254579
     }
   ]
 }
