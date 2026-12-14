@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797223106,
+  "updated_at": 1797223255,
   "id_hashes": [
-    "03fe9817a5e753d2d06f8fe597bff127fbee8d64a84b4611afe20508240f9b35",
-    "31e9d2010b767eb29b86b7eb56df13b55c2299ec9869456382a6798e0135c608",
-    "a6800b5f67b34c6bedf4037c1cdb538e4b1fd445bb425bbd2b05e3cfdf235042",
-    "fe84200b1f119810e2426cb73140f594d2207894211b308cbedb40ee3e3e5dcf",
-    "5966255f07fe2388e02f794916073177a0009f23b0adbc8e28da15a4c87d2c7a",
     "4cc0ed670a771d34382e793f7f1bc6903ce8e65e299de401fdc674c89b0cbd52",
     "8287a640ed1ce8175de92f8145a0cd5dffc856e20300c1a281ac36a6c0e4a59f",
     "2703c9576bd8d1a8fc0fc1e1629ce6a783bfb1629d98583ee5c25d5f707e35df",
@@ -4000,14 +3995,14 @@
     "8430894a2313dfc94aad89d604e2d2e90d5838d38a1fc2cd8b8125fe4d43ea48",
     "b58ff4e0aff69634e4d68ed9a4e885ea78ba8ae7149c32f61f4ac7ff652fdd70",
     "32a8e5cdbfe1a6ec640e1ab9785695b365b6cad6687f80fda6958d465cee9442",
-    "16862e92b29d4e4361443d7135250e3f636867f8bdfcaccd4dc55d9b40a0793d"
+    "16862e92b29d4e4361443d7135250e3f636867f8bdfcaccd4dc55d9b40a0793d",
+    "c2c474e102fddfbac7c8e719e69f6361df2ffd545a04380fc5da0aeec68d0934",
+    "5a9b25f0b18b5c0fd25e9dccf99a5e7d53cf7f2bb9681547a2394bbfb196d7f1",
+    "3486457fb6bcb84995cc53afad43e83ee54837bb2fd2bc6db214ee8591a3a659",
+    "b1444cf6a2a066e5274ad03bf60564aca6c8ee31202a0b58ed6e48de6f5c8a90",
+    "d5364324685e734d16bc795278730d4948edf211ac85b0ff9f95a18ff39b406b"
   ],
   "title_hashes": [
-    "46c36170c16f9243f45d4cb0b5fa05fc72f75f7809c9e6e719757674ce7bf33f",
-    "13c9619833c7decdedcae8763e1a9e43958f5acf3175e6b0dad130e9736e3301",
-    "33f0933adf030e3857d2b01cfbba279a0321da2126a7e934b1365d61f868dfbc",
-    "8ce1e32d6a9b0cc00086bbb65acbcc4e7ec7957911435d59f8de5a596a5088a7",
-    "4bf2bb5fb6111741c49124fbf8edd22db90612d2724acfe65f8b3e0402eac4c9",
     "b7697133664e1cfd6c502437bd96d408495d2c887dbc7da4255d8b975f0e7fe1",
     "534a0486a9c6a2fc6a8736eff92f38ab507438ceb4cd1b419043314a63d7c2ae",
     "af4ffe80e5b8d7016d712a8d6e2291f1ce53aa1340fc47c4ad0e4f2a43def869",
@@ -8002,16 +7997,14 @@
     "80b6fdedb84e6bd2e34269b9b4b773d98167eb6faa1b36b6fcec717fb138a292",
     "0a54183172dfd28b804a66163377361b1467ebf8039806aca116db31e1b61408",
     "0ba1ff853bd9080d4fdd3b3539487c04d15f814a86285b155bf3c2d6722e8451",
-    "7f68206918fe9ceba4c652a0dcf5da9d3dd1c80abb8480803cd93876100022d8"
+    "7f68206918fe9ceba4c652a0dcf5da9d3dd1c80abb8480803cd93876100022d8",
+    "4b64c1f270f6879011eb8531ba1faabe5d5974afd5cce46c3f4b7462a741da3b",
+    "43f88da2866195a50d57fcc0f2a763c5d0d00f20876a330c94d5d5a77331fad7",
+    "f5e49b3b9b48f99380376ee4a06faf83c2719ccf2e94c9d8551ccc5306cfae01",
+    "3765e7c66770a432c92619cc68d81bb5612a76abac6282270e7283b5300c04f2",
+    "a948920a696f10b4891613a709bce91218942933a83aa8d514e9a45532177112"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출",
-      "title_ko": "영국도 잇단 사이버 공격 몸살…원자력청·항공사 피해 속출",
-      "url": "https://www.news1.kr/world/europe/6384866",
-      "ts": 1797089831
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Trump to meet Turkish president Erdogan at G20: White House",
@@ -15004,6 +14997,13 @@
       "title_ko": "일본 10월 산업생산 전월 대비 -1.4%…전월 -1.6% 대비 개선",
       "url": "https://t.me/marketfeed/1096002",
       "ts": 1797222739
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPANESE CAPACITY UTILIZATION MOM ACTUAL -0.2% (FORECAST -, PREVIOUS 1.6%) $MACRO",
+      "title_ko": "일본 1월 제조업 가동률 전월 대비 -0.2% (이전치 1.6%)",
+      "url": "https://t.me/marketfeed/1096008",
+      "ts": 1797223192
     }
   ]
 }
