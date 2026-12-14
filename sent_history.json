@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797288255,
+  "updated_at": 1797288415,
   "id_hashes": [
-    "f42547bfc442af0c611b30b4ab94a2a205e48056e3742df41c8d7ee6ad0be014",
-    "27c75834274ab7564fd69a612d756b4dfd5a5605fb9b3a6ae18adaf8eb57cb14",
-    "d2212dbacb4f51e99a1c7d2fdb5f884855cccba66316856b01f7d1868419faaa",
-    "d20b28a942b522e034ace39bef831035e9df941a776f7454c9a2031b9a32cbfd",
-    "128e87883557fa4ef7be7943ca9f328987127a9610a20cbbff106ff7f6ed3397",
-    "beb8e34c4128ba02e5627de5733df4e24f3a5c9e51d7dcca5ac4e65396aa005b",
-    "f0fa96452b012b176795bf86b2f68f18b4565a8c5ffbe0d972aa60e79fcf096b",
-    "4ad7cd1aca9093cb9220b0e937e1fead024a48c811a7510cee52b7b2f0af6b68",
-    "c4441f50ce17de5ffd0036e11afb024966239bcc851a452918978ad444882c01",
-    "3c119f0cc5529a12f77f973cd62681a9919a4108046374a9280b98fc03d52455",
-    "27383c95990c0ea1d28dbb7fd85986547d44627224e341ad84e12fd5dacb7fe1",
-    "d5a7097fd979f08ba751c541f5a8b284fd98f88ed65e83e5f91cc6de7ee77380",
-    "f7d0d4df2d07e139669f8e79365b3ca92e446038d27a10623c50d4c738b64273",
     "f27d93606c20e996232c0e2d9e4c2a5bb16db1ecaaa86aa99ccc96338e741a7b",
     "67dd1bba6719251846413f6e47d447ac930ad513aa7d6a654d3efb2e32f97ec2",
     "b4cee9571d35ea43fa74fb222ca9d37043edd0c5c34b9b1d3355b62da377e40e",
@@ -4000,23 +3987,22 @@
     "4d99ee365a17ee84f5df09d6bf9ef1288286d7a540d3c3089199e438e698096c",
     "c372c454db4e957ca87fa3584469688b7b10d2c415cedf7d2ade162b7e4c9701",
     "854453d446dede24698cc8972a86233ed185fa87373f3d6507f622be66eeb26d",
-    "ad73399dd6b93a6b8b52137e922bf51442de5e45270dbc80deaccc7c31706cf0"
+    "ad73399dd6b93a6b8b52137e922bf51442de5e45270dbc80deaccc7c31706cf0",
+    "c1398185c295fd0fab45bbb7735be9b2328423c0e8fa4ba6fbd7fe4a56e36879",
+    "772958f3e40c1375dd1ecd3c4b104a9aa2bd09864e0181a1a35aa65845c4e58f",
+    "83f8d352b2b16f88b3d01b0b26aa13d72598b5dfab2db2357d908350be86a0a3",
+    "05ee28b9e897c582da6880d57b698b759a39870a0d0cb6b15a2bc2c4d2c47071",
+    "feb67e360e4a70622fd164c58df050eee9ab961f2789072ba14dc29d256ef4bb",
+    "97191495d452b25158deef27d95ee96f751fd29c15e9b83242ffff80c8be6191",
+    "0df641d813949339080bc116a54361738a2dd38d304716990c4b70fdc9d9a633",
+    "2fbfca13e8bfcc28c0cb5eae2f01c399ba3b53505f691ed8497d0b38e71c3909",
+    "29c90004d68f1cb85379f2fd7ae8106d2231d9fa37b1639241ca78283023d8ff",
+    "7fdd2e554b033a739becaa210b147043324a6d766ea9522759af458cd615cffe",
+    "d20b28a942b522e034ace39bef831035e9df941a776f7454c9a2031b9a32cbfd",
+    "e3eecfa4263badd26643dfbd4d9bd38bb18ca8aadacb0405e539ea5ca2dd3430",
+    "ffc8d88b9abc40400e5f7f87db6c44476262135201f0cb71f3b0ae8477d027b9"
   ],
   "title_hashes": [
-    "c6d0d047050639ed3bcf7499f08192809a863794244ef77f9966fda403359871",
-    "9803faf4e40e941231f61c064e55af20640783e00f04591acfca1bb362997239",
-    "a810eff13a0eafc856b4df8eb9b70f79892f9fb1575c1456f31e0e5563a065d8",
-    "30a1e9ccc5b9c1aef2a2bf5495f8679ff89d2f78af12f5ab68659850581d65b5",
-    "d1712577683e859623a379e32e8b8ceda55a3fd3fb3a4ee118dd079a32b12935",
-    "0c018e04b51e2ad4e8ca8430f8ef92512fade70bf0fc64cadaa7043c5ca4043e",
-    "81df07783b642d26363913c0a12deb7470efafcd6b6d923ead0c78a53ebec691",
-    "48d45141deca8f30ccd5640e857f6d4a0493a09f51ef75479c5812f215fc8755",
-    "8214bf7312075f7c906e72037be3f657b5e853ff308666922c0f33551eec44ae",
-    "ab326fc351fe82841a36372a254b5f5cd9db6d8053dac25bcb04f330e61ade2a",
-    "9434a40665b53142a7d67abffa63b53db6eae11eaf6f7de9dd4d2daaaa32867c",
-    "14838eb4c14230ed64c48d06565bb724f7e2d6242622a014076682a071e4f1cf",
-    "d3f9db8f80d375cbfec3b72e53468867f85bdc4113a8c58f936825c157a45cbb",
-    "68474ebf382ccafe8ece64d4d093439ec90ae1b2ce62fd2a6e9cadd9bfc12e95",
     "ced404ec472230642fbe4ce6e2cc6b707283fa392422e1dd2360c8a8b41b3701",
     "156c69ef27961191c26dee4358f0445b65b6e75dd2ff369c504fc7b34efd24d4",
     "89f4b77adb88bf7cab1bf72b6c337d5a2fc13460c87884e6a33585388a9e7f8e",
@@ -8002,44 +7988,23 @@
     "4db02b4fb28805b7b081c83237a4ad3c779f8a9d00cfb97a122937b97446b654",
     "1d02586697412700325b269a263d40742b3f59d96376ab9ab4279324ca085d06",
     "ae1790a6b5141a161d92a874e5f4f83a5d6ac1819cf9c029e35cf0eae5a2081a",
-    "217c028adff05d4ee1cf4d866baa12c32d9f2be06449a4eaa6e25284bcbd6748"
+    "217c028adff05d4ee1cf4d866baa12c32d9f2be06449a4eaa6e25284bcbd6748",
+    "dfa40fa55e0c5723fc3bd37320a6fab8db934ec75ddb71311f2666634ca76908",
+    "e573e8a663cf174478a171d48673315333410aaec5b94dcf47a1f4f5983c4e6e",
+    "7bace28e5cc89e9f311cf38eee8ac9f7d8efd06c666b28118749c796ffb4d979",
+    "f47627f43be64f17b60626302361558cfb9c436000c6fdc92429c5cbcb30aad4",
+    "92cd17e6ae5de11021ca60306dcb834634253c4b81a9f660ec0342ddf1a232e9",
+    "b4eb8d0cb7ded5462016764f9f27798015088e05d35a2dc49d6acf23dc0d4a7d",
+    "c722358206f62afd145eaba730c83a6c8eff49cc99e48e8dac676cd004403339",
+    "ecbf550bd25d528fb379336e2115689002ad10cc94d6d5fde13cffd41d1741a8",
+    "efa4411b5a207aa6461587afb5f2ecc1eace47251087f3d79ddf1939837d622c",
+    "83561b9f29c6ce99aed877015f1e46e0f8ba8609d9e6608a625598603f952865",
+    "82058d8282aa2f2b8495d49cb85a2e8e0cad586e91fea6a4125d1d0ef255824c",
+    "a32aa606efd7360c64065e437f1e9a29990bb00d4534cb96adabd408213fc49e",
+    "ec5173960917cdb69f77bfec95357256f6245dd35c2879ebc58259a1f2d473e6",
+    "c91f7416478fc5f224310ec465c73e465b7d93b2276a29bc871590d09968e076"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "솔트룩스, 오픈AI·MS·엔비디아와 AI 컨텍스트 글로벌 표준화 동참",
-      "title_ko": "솔트룩스, 오픈AI·MS·엔비디아와 AI 컨텍스트 글로벌 표준화 동참",
-      "url": "https://zdnet.co.kr/view/?no=20261214155938",
-      "ts": 1797231679
-    },
-    {
-      "source": "Seoul Economic Daily",
-      "title_en": "South Gyeongsang Urges Special Law for Aerospace Complex City",
-      "title_ko": "경남, 항공우주 복합도시 조성 위한 특별법 제정 촉구",
-      "url": "https://en.sedaily.com/society/2026/12/14/south-gyeongsang-urges-special-law-for-aerospace-complex",
-      "ts": 1797231757
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "英国竞争与市场管理局阻止Nexfibre与Substantial的合并。（彭博）",
-      "title_ko": "영국 경쟁시장청(CMA), 넥스파이버(Nexfibre)와 서브스탠셜(Substantial) 합병 불허 (블룸버그)",
-      "url": "https://wallstreetcn.com/livenews/3214694",
-      "ts": 1797231826
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "CES 기대감에 로봇 ETF 날았다…한 달 새 30% 안팎 급등",
-      "title_ko": "CES 기대감에 로봇 ETF 날았다…한 달 새 30% 안팎 급등",
-      "url": "https://www.fnnews.com/news/202612141558553314",
-      "ts": 1797231885
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "잠수함 기술 유출 방산업체 대표, 실물 장비 밀반출 혐의 추가",
-      "title_ko": "잠수함 기술 유출 방산업체 대표, 실물 장비 밀반출 혐의 추가",
-      "url": "https://www.yna.co.kr/view/AKR20261214129300052",
-      "ts": 1797231972
-    },
     {
       "source": "StreetInsider",
       "title_en": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say",
@@ -15004,6 +14969,41 @@
       "title_ko": "AI 컴퓨팅 파워에 대한 수요가 급증하고, 열관리 업계의 인수합병이 활발해지고 있다",
       "url": "https://wallstreetcn.com/livenews/3215181",
       "ts": 1797288254
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목",
+      "title_ko": "[투자노트] 로봇이 바꾸는 자동차 부품사… 현대모비스·에스엘 주목",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/C7QFJ3M4HZG4TACLYDWVCN2YAU/",
+      "ts": 1797288344
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "하나證 “코스닥, 연말부터 코스피와 수익률 격차 좁힐 것…로봇주 주목”",
+      "title_ko": "하나證 “코스닥, 연말부터 코스피와 수익률 격차 좁힐 것…로봇주 주목”",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/15/2SGZYQWEWVGUNIDXM3ODRKFBRA/",
+      "ts": 1797288346
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "信用债发行利率上行，市场关注企稳信号",
+      "title_ko": "신용채권 발행금리 상승, 시장은 안정신호 주목",
+      "url": "https://wallstreetcn.com/livenews/3215182",
+      "ts": 1797288349
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA’S XI MEETS FRANCE’S MACRON – CCTV",
+      "title_ko": "중국의 시, 프랑스의 마크롱을 만나다 - CCTV",
+      "url": "https://t.me/marketfeed/1096579",
+      "ts": 1797288411
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "23家A股上市银行已派发逾2600亿元分红大礼包",
+      "title_ko": "23개 A주 상장 은행은 2,600억 위안 이상의 배당 패키지를 분배",
+      "url": "https://wallstreetcn.com/livenews/3215183",
+      "ts": 1797288414
     }
   ]
 }
