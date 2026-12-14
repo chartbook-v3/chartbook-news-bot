@@ -1,26 +1,6 @@
 {
-  "updated_at": 1797262271,
+  "updated_at": 1797262426,
   "id_hashes": [
-    "08d87a13b109739ddae3c2a8f588c3e396cf65a1ec364ba7cc4bbd1179cd0fda",
-    "f0143784cec904090f061d67c4564678e47b37347269f3e85506da534a683dd9",
-    "50f48e81c527bca4fdcbb9157a0400303ccb38ddd00da78e85ff30fb08a48448",
-    "e344125f787d495825569facafa39b5eaa07ed1788b2fb527e8a3b45178091da",
-    "bf05361d1c224967dae12c7dd8b0e7a115e10e4a707a746cdea9bb491f20cc9c",
-    "4350be93aa3ca2f30300ef5bc5997e2845d77962eedc1b8c6735349b4e79ea82",
-    "8c8189f2fa079e05560b7798692396093056028dee7980204337304ed296e6e5",
-    "07ff17fc740bdad53957330697448f8cd77c354e7e20f681b004d656d168df90",
-    "5e1a21975c388eea53fcbb24daffc48b915a22d2aa8442f73d42d8b10a375384",
-    "3f4d7f711c0cf596a6e56b5f74d75d96e37f78fea504fce19166a7e3b76fed3a",
-    "4abc216cf42c9a4689527a70f263951cd9854beb4ff498bd0bc1a4911087bb20",
-    "3a0559f6f606b947ee47c4a33b4a3c43b3699bfae59f7b471e3c0236a87099e1",
-    "03600198befb87b3ca07fb74130d6413f72d3e0a32afff3883037fd699991d02",
-    "92ff0d3dbfa6795c194d4e5f5e3c1612f6f1ca0cec87912cced3a869f0572ddd",
-    "b5859d25bc70a0c61d9026d6df81982ff4f0ebef1762b29b85832177b2597e85",
-    "e7a78d8980e920dfdc8404b2141400363c6b9cbd37728afc061e7b85184be4cf",
-    "323bd08d1e12a4e3b947061a781ae5196744d28a6b5584da1519a746fe62e86d",
-    "c49898bf2c44f8ba3307bb6b36af9540580505f40b73970982607ff78c040784",
-    "e7133a30b0d85118cbfb09908f01317a5be8c2aa01edc18d63656f9939ff84ff",
-    "8b1d219a3e862beae97d83ea920ebffe54fd87ada81b2c7c62d39030c4a771b9",
     "0b583eff28ca31f22e9f4a84fa080bde7c11b168c962c99201959d23dbae0fa8",
     "c93340ad78ca019c75f325b48c1b8e6663d58451f4370d867f986cf4a92c00c0",
     "e63bfbbf7264af31b35a0740cc08a36aca41e727949a2f67091a91c6223c663a",
@@ -4000,23 +3980,29 @@
     "8b1a61a1fb40ab4ec5cddad87a7fe751658c6f6f29d7b612d65dd199a41d56f9",
     "26f48abd111b2b4a36c0c4ff5cdb22d9be21430e14def563d8b7162d529a1b9f",
     "84e4834e9d119a4c32787a32cd13865a6d0b3df924aac0e9f13d51397a1c5f90",
-    "1dd819f002e69fe689d93119009baa58673b1039bae91ab5f782a7bf95df3de6"
+    "1dd819f002e69fe689d93119009baa58673b1039bae91ab5f782a7bf95df3de6",
+    "40fd43ec9435411a049e6b2dda2afce3f335a58a72bec4c589bfacddab407583",
+    "1805b947c9f495b02522bc121da52f5d217cef1fffbfdb07ea972816dfc5b912",
+    "66265058fc1563983859999c9177db31001cacfb0114338cb35d0c288f47ea05",
+    "5b2fa735fac01663617f50e05b544b8202fa199cd0f611c84d1d66f3ec958871",
+    "34060583ac921a90f2d98ae8c544bcde5e5a8f69c88187a4bd3a675cc591dee1",
+    "42b566e5ee980a8273f0140e6c1ccd9cf2e305be9b0552800fab6480847b8914",
+    "1f809daaae4f8e53c3afb6c7379e967a30ea4f5bd511b344f53e7e0a26763b8a",
+    "55752bff752f8f2f674459b0cfda3f676bea4d6c8e9215f349fd00c11f6e02a7",
+    "e29433f04fd19b8405a6061395ab8af2ef9f806c194ef8746ba127548750b1b0",
+    "38d7fb5e6f799ea922fb3f7b66a182e40d8283e28162836ca89995832f54bdf0",
+    "d97a60a37f979145452b0a405d907809f7c9b9d1b3626203a7d2ee04597c3769",
+    "986b78f444c4f6c628c3cdd36344265c11beb0c769925c017070276fd07f22c5",
+    "67fd9bfca31a2dc3fa04d084dcf682eff4aecea4fb2ba85d032f81674631cc10",
+    "e681e9a52d9730479b4147592d9e464b139c50b5e7f920d196a438038f706e78",
+    "8c2c5c0979f40dc47323c4c50e3269463b8f12e13432221de86be466d079c21a",
+    "a0cd8a472f4e9436d7ccad9049eaa0a7522df196341a4eb56107897eb6b2f304",
+    "f864ce76d188a1892c8795d810e750bdaf5fa427442f26c9e4bcbb32081cd4b5",
+    "019a24193bfcf7d985c9c4cb789f58c1d66dea762a3fa436b7ea09467f674f5e",
+    "3c8218183a9bc0d9b1270847cf4e7281a7801d918f49444b6cffdb70b7543815",
+    "0877e71fc9a028060a0f43678db131cd9bb184d705aad07bfb944420d8504a50"
   ],
   "title_hashes": [
-    "fbe1b6f09770edc4f001a44fc3e90867ab96ef319718f0df91457833ced24c7c",
-    "830b91428bf4e940e24355246c29c459a8f9caf25ee792308f4ecae8ffcca7e4",
-    "6c44503212272a53f2f9a410c1cad84f709a106456563bb3d9a42c35c5bd4c3d",
-    "b89a93687b23d5c2e6a73c8b3c4bab699a431932e9cbc98f2074002ce6c57fb8",
-    "6132254361d8ea6d61fa58ba75997bfe4d8b49027b3749d1716b07bfe348bfe0",
-    "13a41aa22ca124bb18256f83766f5efb6ca0325552a5785f4d0b4bff614eb830",
-    "f44a43141f8bd5bc9959356aa9b37034a101eb64e811509879bd4139ff8ad583",
-    "0ccc0fb2e184b3a5371df9e2988dbfa7b1a855673a26c97ba2dfcc873a260775",
-    "199eef2efac0ae940c8886bccc88ec244d4374cb584aa1b8713c3961aa6ea153",
-    "c13495b5737c84e29004b0efeeb7ba17eea42ec54e1aeed4d280282108b050e9",
-    "8fc579a8a194d0f90eef9df058647abf3dc1cc15e503a30949547b97463c9e86",
-    "9833a1ef2843c3c06ea3f8d930046e184d1c9ba2f10cb0bdf7be5a2608111b1f",
-    "041ead8dabc0c65bb2a2066ef4a86a1f4e04ed3e968f98a6860da6385b9634a0",
-    "aebdd9ef48e2c594812eaba17cf8b7d31aedec732817c3b3c9721f3c9c5a6371",
     "7637d3ef43bafd8366dac25e6cf5d28f418b7e9a93d78824eadf47187805a6d6",
     "f1b6d6ea2ed0021723a5ea57e73a35c6502f68543b3b87ae9fdb942f83dabfb4",
     "bc045841f57838b93485dd034af9f7aed4190ef39987b5cba7b1795e64515f57",
@@ -8002,30 +7988,23 @@
     "818afa818a4ab5806a5cc09d1daf76be35d7c3f4de8a2f3dba03c6cf2f3be3f8",
     "a26d10acf4a7a31607aa0fed4fc129f9ffebc5269077e2cfff102d27d2ced8c6",
     "f4c51d6e6500c6cb8a8bb0e0333641e7f359e6788f7537d8c4d8c018d5240434",
-    "e1d469e1d19c81b990f2b7ea612e6159d17b14ffa5df9e61ea4a7b1bb8f083d5"
+    "e1d469e1d19c81b990f2b7ea612e6159d17b14ffa5df9e61ea4a7b1bb8f083d5",
+    "eb7232934668d85825979c428273835dd70882893967ed0b4370666be356738e",
+    "80a93afd6c26fc2b91e336dd8701a01e43d6196ced8332e0280f2d47f955cd35",
+    "35d01e499ecdc9c0bc187d66cd4e572e4ab8f7c06482e636c06e15ab5bf736cb",
+    "608000f1cc8a8303f0abb0487ddcd59f3e4b8703d0ebd10e3214787128724a58",
+    "f615c2a767e6f29a94c2e5a0dae888bcdd44de92bf191595e2287e6e008e51c8",
+    "049075fde6e8c635b2ef9940b6ce638a724eec175c1aaa2646dfa3c75c194d48",
+    "22a79bcf5540e9fca38a431f0977d3c7c309a161099874e1ba5646e15329440e",
+    "d80e9ffd812a80d0a3c9af19d3e40e1ce54b6d831a92aac9563ca9e7d6010510",
+    "ad4c5cbb1e62867cce354630e7f5525a31d389d6d949f5d71d9c53f85212a740",
+    "10e00e7fdc3b44f9558f265591a6a5b2abd620152e27ecb801751500c805eedd",
+    "48d8895400155547a1ce00f9fb175f21fa5bff01aafaaf2aa345a2c5b4164bd6",
+    "277d31734888d15ba9137179c844ce488b554531ec6481805107091e8fafe256",
+    "992af629808d2249225ba44dd9ac39ffa2b322a6caee5cd32fdcd29f67ae1439",
+    "3307676e68bd673c8cc1de64eca86b536fc71e46ad1c145fffac58ac7e6a8cf7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Exclusive: RoboStrategy sees robot makers, hardware suppliers gaining leverage as AI models become commoditized",
-      "title_ko": "로보스트래티지 \"AI 모델 범용화로 로봇 제조사·하드웨어 공급사 영향력 확대 전망\"",
-      "url": "https://www.digitimes.com/news/a20261211PD209/robot-hardware-investment-manufacturing-demand.html",
-      "ts": 1797205381
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Amazon's launch procurement spree put the economics of independent rocket manufacturing to the test",
-      "title_ko": "아마존의 대규모 로켓 조달, 독립적 로켓 제조 경제성 시험대 올라",
-      "url": "https://www.digitimes.com/news/a20261211VL212/manufacturing-launch-amazon-commercial-capacity.html",
-      "ts": 1797205387
-    },
-    {
-      "source": "한국경제",
-      "title_en": "\"한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-      "title_ko": "\"한솔아이원스, 반도체 장비 부품 가공·코팅 한 번에\"-IBK",
-      "url": "https://www.hankyung.com/article/2026121472326",
-      "ts": 1797205446
-    },
     {
       "source": "Bloomberg",
       "title_en": "Oil Steadies Near August Low as Glut Concerns Outweigh Hormuz",
@@ -15004,6 +14983,27 @@
       "title_ko": "영국, 민간 원자력 관련 일부 러시아 거래 허용",
       "url": "https://wallstreetcn.com/livenews/3215024",
       "ts": 1797262217
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FED JANUARY RATE HIKE ODDS SURGE TO 80%",
+      "title_ko": "연준 1월 금리 인상 확률 80%로 급등",
+      "url": "https://t.me/marketfeed/1096276",
+      "ts": 1797262299
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Indian Inflation, Record Trade Deficit Keep RBI Under Pressure",
+      "title_ko": "인도 인플레이션, 기록적인 무역 적자, RBI 압박 유지",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/indian-inflation-record-trade-deficit-keep-rbi-under-pressure",
+      "ts": 1797262367
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Clunky Apple Watch blood oxygen workaround will remain after Supreme Court decision",
+      "title_ko": "애플워치 혈중 산소 측정 기능 우회 조치, 대법원 판결 이후에도 유지 전망",
+      "url": "https://9to5mac.com/2026/12/14/clunky-apple-watch-blood-oxygen-workaround-will-remain-after-supreme-court-decision/",
+      "ts": 1797262375
     }
   ]
 }
