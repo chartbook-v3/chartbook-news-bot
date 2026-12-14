@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797277659,
+  "updated_at": 1797277811,
   "id_hashes": [
-    "bd25c034ee22951d17a07641550ac824330f783462705a63d6ae2452119788a3",
-    "400ac3f7276ccaa1e8f866fc9369ff1e3b3eb829fb1f3f2c5662bfb6033c3493",
-    "92bba2af7541e59008ec5e42b6dbc1912ea972e7de10765d608a28429162b3df",
-    "6f8f99a24c613bf0aa80e8608f292654efbba9fd52958dfd0aff9f6758beaeda",
-    "bc04082da991098a4b0ecc88e7017899588b2f82af2e793cfa9d756ad2213a71",
     "fbb7efb55a0a01b6520ac6c8eb53a6f31086c828f660a33db9229e7c3fd033d0",
     "9bd9ac8e33359f6ae27d1603942580148e24d12e0559ea2d035c1d013ea738f4",
     "ba2cbcecc44532fc0145528383a4432c02b9fc16b2cb3fdbfb7a354ad4f8e2df",
@@ -4000,14 +3995,14 @@
     "c687e1548712652eb50119a7408b45512cedfcccff288b4211b9bff1acb7ae5a",
     "22a08552a19fb89939b682589cfbd3ded4c744510697661cb3a6e1e673ae6326",
     "da8ee21e45a3403462765e8f28841e7798d1d012a66632eacf364761645f6c01",
-    "8fc23b492eafb3e4a14e1794d20034a570ed21044257bce614ffb9c7d0bdecef"
+    "8fc23b492eafb3e4a14e1794d20034a570ed21044257bce614ffb9c7d0bdecef",
+    "f8fe23915b99094b221783b17aa710e2e778dfcd4eea11c0b09ed6cc9a53a882",
+    "b65491ce1198891fe229bf8c5d0825e166ebce23a515a39744eed1f48a3fe75f",
+    "531aaa77dc853a690ef4eb5be96ac1b8fc36a7cb493ca0d4f2056bc2aaa5d614",
+    "9be74c1c1cec7ac6144a879ade86dc4c7e99cdc20b8648d912ba67167e4c451e",
+    "a632fa82f922ce57530bd57cd78672247142d2aca9dfbb81bd56a9ddd33a1729"
   ],
   "title_hashes": [
-    "95ef23c5b6a5f0342e8ccdf6dc76171470940944b4e8508f92e66f6d058b7737",
-    "b32acf7a28fa225de0067577a9d63e4915eedb85069748819902d93f38e45111",
-    "5d09423c040a6e1e904fe1698404929735010b3e48ec34c2effbf143dade5d7c",
-    "d5fdeeaf8a25ec339feafd5bd4e3241b5692aefe6c0e44fd9c96b2ba1b960c01",
-    "68645d4c1f9346f40343efee3959002cdcce679d4857b89a7754013320817055",
     "c1afd063cd6281ddbe2be0b20bdfa2c1536396d7dd893785d3a45d4c7be44a41",
     "963e7bd38e6bd1793d64bad6716dd8f450243fb14fa196766550f08d975fb02a",
     "2462bc64a490a27a83e9e736bc711361f72701bf4680f116266614d4da39ac27",
@@ -8002,16 +7997,14 @@
     "2db419e3ada9d42773b81e9293305626cc6611a203eaac35e2ef4f1856404c7f",
     "bf4b888541dc2426b67e9b9a7594f9411afdca06f4bd0808f6168b8c7e9ca973",
     "efed38aa3c81424a7d78f69b74966ff3ce78481e856cda68f6fb7f2ef08525a6",
-    "4fb1e8dc2632641170b3bff97f5e6952e9abbc0587390b3618a3e67dd5448c24"
+    "4fb1e8dc2632641170b3bff97f5e6952e9abbc0587390b3618a3e67dd5448c24",
+    "5b4c8beedcb1d9ad501a1407a2bd2894e1ffd962984ab74ad9052b03be1faf63",
+    "22ef3d5de803962344f810f241f711a2d5926d73cd4493ab222eed19d41bb17c",
+    "61d1e4b470b350d914c283fb742fe1dd84cfb6cb6597b0d73be99beca8c3906e",
+    "f121d402b6e7b94bbfd24f52a532dd43a76bab5a8532afb5f0e87be92b84403b",
+    "5833ea299932406d6e8b49380e85be674d14bb13d39256f2c1b440e935adfbcf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "OpenAI Posts New Math Solutions, Including Approach to Riemann Hypothesis",
-      "title_ko": "오픈AI, 리만 가설 접근법 포함 새로운 수학적 해법 공개",
-      "url": "https://www.theinformation.com/briefings/openai-posts-new-math-solutions-including-approach-riemann-hypothesis",
-      "ts": 1797216945
-    },
     {
       "source": "MarketFeed",
       "title_en": "US FIRMS: ACCESS TO CHINESE RARE EARTHS IMPROVES, BUT LICENSING REMAINS A BOTTLENECK - NA",
@@ -15004,6 +14997,13 @@
       "title_ko": "\"시계가 대화 엿들어\"…애플워치 AI 기능 출시 무기한 연기",
       "url": "https://www.news1.kr/world/usa-canada/6386672",
       "ts": 1797277658
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Claude now lets you make iOS and Android widgets using AI.",
+      "title_ko": "이제 Claude를 사용하면 AI를 사용하여 iOS 및 Android 위젯을 만들 수 있어",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055954/claude-ai-now-lets-you-make-ios-and-android-widgets",
+      "ts": 1797277749
     }
   ]
 }
