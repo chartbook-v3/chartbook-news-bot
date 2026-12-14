@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797243757,
+  "updated_at": 1797243918,
   "id_hashes": [
-    "440f95cc29ae2dc9a4fa820bbd8060e7f9f0e6d60939c00c04da8e97a1b023a8",
-    "9528aefbea6bfe0d8837b74287b7b31b86def63798e18657973145abefcbb872",
-    "c22da6e383df269f3c5ece573805611d5f8bcb90d9d2dad789cbc00b027ab6f1",
-    "a2e1c62cfc073fe26d6995610bc234c228cdc2739276cb783f86f3266aaf979f",
-    "c9efc5fccb9aa4f301f58742011496f7b10febfca44f471ec7a5f5c2387a4776",
-    "634b3ceb3298b860f314f436ff4ed1f09da590275de4df324bb3480f1ae6156b",
     "70ea2b3e0d4b7401ef6d25a9b580cc4a9575f6c43292e758c0ea5a0840b2bb45",
     "b152046ace144b7c7117be102a80f4301e4123801dc32ee53a5d53047a900385",
     "ef6ce34421ad5e1af1727bb2df1143c6abbc21289b3f1cec82e4cad44c80a591",
@@ -4000,16 +3994,15 @@
     "61f35cf24970d4968118f61542a0993f64eb9375af72d83ecb82b62935201cab",
     "eae611c19a5f1eb0a1dbf55fd02bb343366e8e375f86f5f428145d0c6b68395b",
     "d838ae6be44c4fa9a10e03fdb6a10472748a218df817084fab1b3dbcda1c662c",
-    "f3a55bde177c49ae1664a44935180ac71afca2c9dc2d8ef10451e4109a10b65f"
+    "f3a55bde177c49ae1664a44935180ac71afca2c9dc2d8ef10451e4109a10b65f",
+    "16ffa8b5930307613600a9fce8a27f430fe3ae84befe5d97b9d0a32ea0a3025c",
+    "1c4efe4208862b074abe240691c3b475212269074484d1ce034ad2bfff0bec47",
+    "e4f378f6abb128a2521513112246d4bea78cc494dd1ea5d3d4b88c8247c262be",
+    "b15b8bfcc7e25413cc8c0d4690a9face8c2fe94c10d53cc49a54b47e984358a9",
+    "73a7faaa008184ecf8e222388cbeabe3b40b4d9b3eadd114ca3b3c9d57708c22",
+    "e02be15d7d7a1bcdcfc0b7cf583a335ffb03e02997c033e69cff8f542610c4b2"
   ],
   "title_hashes": [
-    "9e6446beff4362435befba2e7f5113196ffaaee8330cc2fc24a0c09310e30e76",
-    "1846f012d1b9483e179a7cef5b54ba084df008ec32eb8fe3d59937691afafb67",
-    "3853a9ca1db0acf63d33d54d97e3c346d2db40e911d8dd8f7cba2fc98ff61c74",
-    "b5560a8bb9fdb0b53c79582737419c38353d64767f1d087a1b0db4f1a21f4391",
-    "e65454d0764c0f2d13575dd217303bc15003cf2d64d9254817bb88002df5d65a",
-    "e85fa3c750e03345a9de8f1c97c66869bb54c44e282a6a0ccb1770ccb4f77f06",
-    "faf2c22a012a56452bbab8a414c0771e5b8f814270d7704b7cfeddfbafcd4ea5",
     "4d877964c1f4057e2d37ff1d90715aea31201def936ae1401d0cb93173ea251d",
     "2dbe411be6ad1d4d4e4b3208d409f3d31d761eaef5d014d645ba4c9e35b1ca55",
     "18207bd03befb43bd927b8d283d973358a204f4897a6e790ab5c71ede40ad7b9",
@@ -8002,16 +7995,16 @@
     "7fafe5b53356284f7862087b585aeb23e0e9edc2cb20e0b6d3447ad4bb957b9c",
     "becf506e42489ff9d4602de996bc7752d512a6af7e79eddef89ab69f12480610",
     "92b0230a799e1f26163080af769b4412697f6897f488730c362f58d2a6544f67",
-    "ac5b4f0f6ecb614f26b74d685101ee3f65248500bea76ac21bc7a12c2c3b60f8"
+    "ac5b4f0f6ecb614f26b74d685101ee3f65248500bea76ac21bc7a12c2c3b60f8",
+    "83cd41a76176575fca03054e40d3c384c9618fa3095e51fd6f1d373593b4866f",
+    "86058539c291f90cc0cd88f3867d8f7c6cc455caf8d94fcd4a41c4af3880b144",
+    "488f29034927e46429ee13c9f70f22a186a9a4749cc53e7f1ecb082e7d59114a",
+    "f48bbfb2aa6ab133e19ad2d8db0a5c286a205614fdcff0d1d9f70c0c34dc58cc",
+    "2ed73c2f7629bd51b0884063f7c648da4421c44e296bb68a1c028e1f1b6629dc",
+    "1ea7896ba6e30e9209f9a8436b17b52445b95b787a4e6ebd1b8c940fdfe6e6e4",
+    "5efdb5fecc4e1c54847aa5afef932df42f26d61634715e53e50d91f0c6162361"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "Huawei VP Zhang Xiwei Foresees China’s Grand AI Scale Without NVIDIA GPUs; Domestic LLMs To Jump From 1T To 10T Parameters Using Ascend Chips In 2027",
-      "title_ko": "화웨이 부사장 \"엔비디아 GPU 없이 AI 대규모 확장 가능…2027년 어센드 칩으로 LLM 파라미터 1T에서 10T로 확대\"",
-      "url": "https://wccftech.com/huawei-vp-china-ai-scale-without-nvidia-gpus-llms-1t-to-10t-parameters-ascend-2027/",
-      "ts": 1797153638
-    },
     {
       "source": "Seoul Economic Daily",
       "title_en": "Unification Nominee Calls Unilateral North Korea Sanctions Largely Symbolic",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 H3C, 엔비디아 제품 구매 신용보증 20억 달러에서 10억 달러로 축소",
       "url": "https://www.streetinsider.com/Reuters/Chinas+H3C+plans+%241+billion+Nvidia+product+purchase-credit+guarantee%2C+down+from+%242+billion/27469226.html",
       "ts": 1797243756
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "央行：11月贷款利率保持在历史低位水平",
+      "title_ko": "중국 인민은행 \"11월 대출 금리 역사적 저점 수준 유지\"",
+      "url": "https://wallstreetcn.com/livenews/3214866",
+      "ts": 1797243917
     }
   ]
 }
