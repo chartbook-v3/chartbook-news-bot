@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797259714,
+  "updated_at": 1797259877,
   "id_hashes": [
-    "39713221eb25f3f42e68dbe16ff6d210df954f28fdecf169a7878d8bc9eb1414",
-    "94fda3849461a5dd8936330abe704f085f8d05afe29ec448d241b5e4ed0c89a1",
-    "19e2e82e3da3daf739da6b7f4ae9ebcfee0af892f0d274140811fed2689de2e1",
-    "3b47745330a864344da673c6191f1407a40bf9902f8bce36dba90aef15e89713",
     "e9dc8203167e033a4166bec2a1351607dc427f29206efdedc6fe210904fbeb3e",
     "3c2ee9fbecdc821b806a8350c1f2f7dd0f05045df3612ded132491c27435f0fb",
     "45dfc2e0dbfb14a462dd2f5bc4856b44e25343452e698407d069b4ad9ff9f101",
@@ -4000,13 +3996,13 @@
     "ab79791641a621636277699745f33b4ba030e6286079a68377c5e12d21bfd9cd",
     "d7bc80d3cd5187d57e4771d5592511891041a57d52576d514e41b9b249ef5c01",
     "2b5b5f6cfc5d45e784450ef19933ee24d77da67dc51ed6af822a7c67a8a063f6",
-    "7af1a04b26038d6464a1e6ca9d24e721a9edbc52dbd21e8ccbf9ca6a62997bb1"
+    "7af1a04b26038d6464a1e6ca9d24e721a9edbc52dbd21e8ccbf9ca6a62997bb1",
+    "1137105d6544942bb1b294fd339722cf744e850407f9bf55369bd35a9018418b",
+    "7c521b4b895fc6e4c271701d51ed9fd218d79352ff93e2fec911da0d85af7257",
+    "8c8dde6bd88a294e470e5d43ae4db6f956f9ab17c84e628a516455bee8c4b426",
+    "eba896421bc670dce256258186564366b97188cfe002df9087e8a4d10ebd4113"
   ],
   "title_hashes": [
-    "d3c136522dc8646150528f2f890ee591f05382f8bd85187b29bd7b2aa12e4c91",
-    "4df4be0ed936aa426b650d170fc4ce7fce22976ba6c2e324255da717d2967b52",
-    "d31efca1029e3eb2b27c294f5bf430e1857800e947f4dd419af81f02c11298b8",
-    "4138f2d9122cb907b50c62f07d2edfd2a97b88611242e56c3d25311da58727f9",
     "6036e6cb3f94f306f27de0cfc42b2a4c4961cf263eef246887de249aee5a4088",
     "a01378d6f351c90ae855f838e83ed8d49760e1f32d967efa7f3782722f5354f3",
     "d6aea8359fe08f4dba1a5401b20b309e199f80f2296bea0260d51c658c4ce606",
@@ -8002,16 +7998,13 @@
     "9197e8c89c2aed03a108a3923e30412d59d9118618cf642223721857beece3be",
     "7942119eaeab7860687b9730a5d55281f9ef099d63f0b7e5344d2fe754de0801",
     "8838949ece7550e894dd9c976cffe47af99028d0027a0ab10e2f7024ba39f11a",
-    "4065d85737d64c6ada8b5fba5bdc81773acec9ddea71d3b2da9f37edd9279a4e"
+    "4065d85737d64c6ada8b5fba5bdc81773acec9ddea71d3b2da9f37edd9279a4e",
+    "93025b66eae97303dd952dc4bc0d10c5b5c4104178ec851126f4380ed584c9c2",
+    "12b42b999ef248ec76f9077a8423d6b980ddd8fc918a01c21d01c6309f32012c",
+    "3f31720ede87029f665a4bd69340751f250a1164e21406f9d03555b45380f7f9",
+    "f3934b61c9f5549bcb1e41049d5a70f424c1e5d1d45fc9cc3946bbd31628a831"
   ],
   "recent_sent_articles": [
-    {
-      "source": "경기시사투데이",
-      "title_en": "메이사, KAI와 위성 운영 소프트웨어 개발… 우주 협력 확대",
-      "title_ko": "메이사, KAI와 위성 운영 소프트웨어 개발… 우주 협력 확대",
-      "url": "https://press.yitoday.com/newsRead.php?no=1049292",
-      "ts": 1797203311
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "美 무역대표, 中 보복 경고에도 반도체 수출통제 강화",
@@ -15004,6 +14997,13 @@
       "title_ko": "시진핑 주석, G20 정상회의 참석 예정 (CCTV)",
       "url": "https://wallstreetcn.com/livenews/3215010",
       "ts": 1797259712
+    },
+    {
+      "source": "매일경제",
+      "title_en": "시비스타 뱅크쉐어스, 파머스뱅크 3375만 달러 인수..EPS 10%↑",
+      "title_ko": "시비스타 뱅크쉐어스, 파머스뱅크 3375만 달러 인수..EPS 10%↑",
+      "url": "https://stock.mk.co.kr/news/view/1217040",
+      "ts": 1797259748
     }
   ]
 }
