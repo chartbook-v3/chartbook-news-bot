@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797247782,
+  "updated_at": 1797247939,
   "id_hashes": [
-    "aeb949664d29cd86817b82dbf63ef16f00ea213f79536eaa081b7687462320a4",
-    "1adbac5082b80f9b6bf0daf4a1c9408837a33f8ab8e9eb71dd77f5aca5c3375e",
-    "fe6ced3fceae216948c91d2cd66851d29f93b5e0356eedebc569f88f564aa3b5",
-    "968e3dc4340c36a16e0eae971f76a1cb16946366f7d6532fa372d2a5d2e8b25e",
     "c0397bbd38d3a0db4c860f261420403088693813acca7247beb72f8f7e453d07",
     "8fee1e942403515b3994a79585d22cb3f41fd4162c81a21aa57574a47c4aae91",
     "b9542daeb0754626a75b3f00d95a8c78329fb3313c19d21da53d1075df1a7795",
@@ -4000,12 +3996,13 @@
     "ba7016588a17fed7d8fc32e2dad3972c10f7169cd0e9a9832b3a574f1816b682",
     "7f710b292e6059feac79f8a6b1cec20a748580c98ca245d6adb2ec5a1749f0d6",
     "a4b68dd6018e2df1bb13d941b23d205e3f2e333efec56600d887f8eff88024e9",
-    "1258ca99751a0aef034487bdd68b403b478e90848c356c5594d9bd6674948a56"
+    "1258ca99751a0aef034487bdd68b403b478e90848c356c5594d9bd6674948a56",
+    "4b04c9c6167224ba948de2803d2271b9e001eddd37392876f96bc172e70c68d1",
+    "5b7effe4f128bad6f9d4ef74d261d64145bd9416ec7770e5469af90e815fa309",
+    "36446cf5b39b06d68fb735d05ddc9dd7599ca31e2b1cf39f0cf104ed11741cef",
+    "2ede3b52413a9e5e59e550d6fae389d820f9e8dfdde14463505cbe67ceb0fb86"
   ],
   "title_hashes": [
-    "595e539f81d9ee69b050215dade9c5333e56006b8d3cfcc45f312a0117a4b66f",
-    "bcbe3ea4bfee0394f756a765c8758295bfdd279f83ef5feb72990a1456dd8618",
-    "a7d2347348939428dad95c905ad026b1564e139096a678469059d300145f41be",
     "73e2b07caf3a3c120cf7eb687300798a7fc66d6d988543b922ee3cb650a23144",
     "d1896fa319166509145316df0d05e5a82e956e239b5c64db7eac919db68a3f40",
     "7135a9fd2830e5123c5d3b242fa68eb2fd326d1d86c2d8a96c05c0ca7da7ce3d",
@@ -8002,23 +7999,12 @@
     "dd679f5618d8e4b47252774dad61c4e9f376678c08ca9a520804d134c21ca85f",
     "c41f1a9e63b249d101c00cbff1fb425029ed53fccab9012141ea23316ab1220d",
     "0b526b557833dbd27202e3581c1459bd9e87e5ed4b2d0777377ac1469d3e7877",
-    "937ec71b786530515ffddb48188aaf53be866838a4b24dd44e0581a816e0a4ac"
+    "937ec71b786530515ffddb48188aaf53be866838a4b24dd44e0581a816e0a4ac",
+    "da7a1be17d42cea8fef8cf8e95f2efbee089ca26df928efe5051db1156477681",
+    "bed7c27e4ecc857d16c649f7b5fe77b78ba0493f7d38fb63f087a257a5bb0294",
+    "18fac70d0911bb3cc090947d798c8c27c9dae165a906157b64a8e00edd3229cb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond — fake admin keys slow attacks 2.5x and cut success by 21%",
-      "title_ko": "AI 해킹 에이전트, AWS 사이버 공격 중 테트리스·퐁 등 게임에 시간 낭비…방어 시간 확보 및 가짜 관리자 키로 공격 속도 2.5배 지연·성공률 21% 감소",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
-      "ts": 1797160134
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Weakened Trump goes to G20 in Florida in search of win",
-      "title_ko": "트럼프, 입지 약화 속 플로리다 G20서 승부수 모색",
-      "url": "https://www.streetinsider.com/Reuters/Weakened+Trump+goes+to+G20+in+Florida+in+search+of+win/27468758.html",
-      "ts": 1797160344
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "\"외국인도 기관도 개미도 다 던졌다\"…하이닉스에 무슨 일이, 4조4000억의 공포",
@@ -15004,6 +14990,20 @@
       "title_ko": "EU 외교안보 고위대표 \"러시아의 EU 및 회원국 대상 하이브리드 공격 강화 강력 규탄\"",
       "url": "https://t.me/marketfeed/1096122",
       "ts": 1797247719
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Goldman Sachs’ AI Push Threatens Entry-Level Jobs on Wall Street",
+      "title_ko": "골드만삭스 AI 도입 가속화, 월가 신입 일자리 위협 전망",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-14/goldman-sachs-ai-push-threatens-entry-level-jobs-on-wall-street",
+      "ts": 1797247804
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
+      "title_ko": "오라클 성장세에도 2001년 이후 최악의 해 기록할 전망",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
+      "ts": 1797247937
     }
   ]
 }
