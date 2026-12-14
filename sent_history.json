@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797249505,
+  "updated_at": 1797249666,
   "id_hashes": [
-    "1c1d06f046239766837cccdfb4baef289efaff2fa6d364ac8ab2622cb375eef1",
-    "42ff48cdb63c7ce80a306dd922937683d1a2424b77230661f192fef71abca6fe",
-    "bf08e24a19ae320245ead66a999a093d5798347de4fbf65311926d28e960b512",
-    "1e87f42f6afa668e0ef673f72bec2f2c44c5afac1c4abdbee701ece507d96d29",
-    "5d185028a0ca6347a4800932a1f965cb56cb5e301211e3b034219ea784aba93a",
-    "6f6f0565070057329020e64bbf2dec99e178008fc04c23dcb4592b7c72c18bb5",
-    "582a71b1c52c164b173832fee326d3c5a5f99acb665189d1ba41f41ed34066cc",
     "1774afb9ab691d07d58f59b2a09f3ea634cebdb095b6d5b1bf4f6cbf14101469",
     "277b12b1d38c92b9c4e704356e79534efaf35382ac1d9d3a9882659811e0d56c",
     "7cd841ea7bb1a5a7d884f4cf7e73b97f3a10710f068b17322e6f9f88335ca058",
@@ -4000,15 +3993,16 @@
     "9c4e13cf94ae257e093ee17b7682e5cfe4050b9bdd5bc20bf5803ca02be5f1f9",
     "40d9aa403a25600d178fe6090a52eea1c353e28dde7ec26eca7ecc399ca92790",
     "0a213dc197e8557f458be0c9eb7158441060e515d9568d58ce7c21e62ec0695a",
-    "5587c786e7904a7f0321aeb3b04ea8449b3a57b8b92ad692b37b7db0d52aa9b8"
+    "5587c786e7904a7f0321aeb3b04ea8449b3a57b8b92ad692b37b7db0d52aa9b8",
+    "a1ffc86574f9cca6bfec05713901182fe559d4246f090c85a80aa9f127b97d3f",
+    "d988abd422617d5accb109b4414744c493da2c2f19187339eb0850b2d796f892",
+    "112465fb87e1da8b176343d885ce1d10d0e6444f712d9bfc04039bd6d6ebab99",
+    "0b27b1e266bc373984127fddf6ce217c07d994ddcf5ee42f0017bcc8af57fe65",
+    "d963506b108f9aa87544322e2d4ff178c4b197e864563bb07ad4cb1e74388f03",
+    "d31412678316e6af8ce2913f35ad3817a36e0414fb80e9a221753669d5957591",
+    "6c3e7e07d346213e1a8b97f23cfdee484b9415688477f9c31b8cc899e4b91274"
   ],
   "title_hashes": [
-    "bd5dc77a4983ed0e30a6c8a6e8a26e5d9ccb6cd39d530dae4c6d0c4a2e7d8958",
-    "dd8828c6704e6c2d85abc95ae91af48d0b01378ac697ada84a4e16b523649503",
-    "5efab39cabffa45679ff9cbf1dd6e3b5a3bc57806d646d39742963fb24225c55",
-    "00cfb314b1343b56e5e9120e6af68882706a89ca2a650b61a1a04829fce6a89c",
-    "3efd3d57849a8a7efaa6852b8faad061c3dc096085f9fbb8392de6eea04e68b6",
-    "17c7619608e667d223dc1a71f4b544ad4c6c412307f061817941c7b586adc243",
     "6b7a658f62e832a8c8c50a7e5788211011be8fdb9b4c664939b17120f098e4b8",
     "7c1b9db23690af63114e2cf4f1d6b6e1ac4e2437f33762bd63e45a4f90b1aadf",
     "c1f19cd6e15e29ad088690754bb1d8f6b65a3ccbbc0f20af058663f52738b9ee",
@@ -8002,16 +7996,15 @@
     "402570203bd2b70132201a437c747f1ebc237e0d81aee169f07956b06997a549",
     "88f4e77c643f67a506081f2e2ece2abc9bc1e021859482b4881240bcaf1df780",
     "cbf4ad3241fb0d7d68740c01ae51082e8b9f4fcf2e4d2832d3183ae724e319e0",
-    "58f08e2baef6948365d9b842e013593aa375308fff9989797e96badb9ea983d0"
+    "58f08e2baef6948365d9b842e013593aa375308fff9989797e96badb9ea983d0",
+    "e4d363f48e3227d3b84098e88bb62dd2bf1352ac9d89416207319806652053f1",
+    "dfff41bb6a12ba94dbd56fa8fc4c6db08673e00ef8dbbbf05c866a19c9b7e99a",
+    "bffee3e3081489b1c115d9ee9c0fea841e97abf1c25225a79881440e109ac860",
+    "b7731b55d98fd805b320b8ed1387bc9ad0b081b335d08c0d4ff91132afb15189",
+    "debf2ebc5c8bb4f839d07d009ad556e7f7b1bf586b93bb9daf734dbb98755c1c",
+    "4bcf4b50653a42bc2d5895d76a4444b43ebc72f73b866ffd01439f77db8ea138"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Turn tech reporting into a live signal inside your systems.",
-      "title_ko": "기술 리포팅을 시스템 내 실시간 신호로 전환하는 솔루션 출시",
-      "url": "https://www.digitimes.com/services/newsfeed-api/",
-      "ts": 1797163656
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "Deleted GitHub bug report posts suggest Baidu trained AI models on 6,144 banned Nvidia B300 GPUs — disguised 'B30Z' cluster packs 3x the chips DeepSeek used for V3",
@@ -15004,6 +14997,13 @@
       "title_ko": "민주당, 트럼프 관세 대응 전략 마련 착수",
       "url": "https://t.me/marketfeed/1096126",
       "ts": 1797249445
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🌅 Market News Digest: [Dec 13-14, 2026 EST]",
+      "title_ko": "[12월 13-14일] 글로벌 증시 주요 뉴스 요약",
+      "url": "https://t.me/marketfeed/1096129",
+      "ts": 1797249661
     }
   ]
 }
