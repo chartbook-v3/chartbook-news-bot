@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797261633,
+  "updated_at": 1797261791,
   "id_hashes": [
-    "c64219521ed90c22e480bf09ae65a8a5a6c226b0d69a7e80516bacaa3c73bf44",
-    "2e21f21d0a4f9aff3643c262dc9718f63b0fb336a1f4a3acae102a5628db495a",
-    "53b1b13cdf146441bcced227edef77e396cf7a2441614a94b35171ef25e86757",
-    "85921331a7414a4dbe54c021cf5870a93fed9de16ba56399e755328c654700b2",
-    "14179a7e72abf007f01c764cdc45207f31b8a71147c98ae62b66d8d2c986d0f7",
     "ce7b703d099edfdb37d42bc6ef65d17d4ebee4d3acadfd7a3d13ac4e8e4f6492",
     "cec857e6c4ddbe1f5d3fcbaf684a29d14ec89652cb588fd57ca7cca328cb5026",
     "4b17da3702edefb1f9e2a4abb9fafc68563d077c496b553ed271705514ad965c",
@@ -4000,12 +3995,14 @@
     "6d60705295cfc4cc35602bd9055b3512310f02b9d14ceb9dcfc61a056c900f31",
     "296ffbdac47d370a1dbfdd1315cf9c61e9864c158fddbf4821a442cb28cc1290",
     "a2ed6508c9b1a2fd49548d3cd40b478ba24e4c95c2c9aba271643b1007110a65",
-    "0bf2e07e405c51b5954763b3c655dd4124cc60aa9e850693d6250870566fc79b"
+    "0bf2e07e405c51b5954763b3c655dd4124cc60aa9e850693d6250870566fc79b",
+    "d40f5d22e80ddab824d377de83ec67a300fc2b6776a339373743f6b61d23dc4f",
+    "d54ad15e201c7d9357ececd1ab770e44c362452cd0ac7204ceaf1b6e6e713a47",
+    "861ad8c22e65383380223d753e17d97624b79b10da55dc884d28e9d3ab95ef87",
+    "9d5fe2eb9859c5d65e7118aed32bb7fb3bc322cebe7c616f537a87ad48ae36e5",
+    "e71ec18ca653b7f09c17cc900e8cafc8bee862d9bf303fae5837df2f0bffefd4"
   ],
   "title_hashes": [
-    "94a2942d23a0120676c6ccbbd8fc22efaed5aca96ba3490dc09a3a3a9c53a9e7",
-    "55c3e49bbc5dc0b6b92e564dc07ad809fbcb91a78acc4eb40d64a017a9f1bb67",
-    "7372e98b0d0226a2439b1e0fa3f04b53ac0106210a848010b2c221b8a9bd53fe",
     "fbcfd46e58b4236279d1c92359836dca92ce06e67f9e879a83693e2874df9f10",
     "675084577305ea3185fcc60c1992ed042813fe3269ed1a96e79a1bf637f3dc92",
     "3aaf78b582e10ea99cd2f187cace3c8d29549307707d9e3648872a9bff1e0a1c",
@@ -8002,16 +7999,12 @@
     "0681d89c80731e8fb876517b4a4e0bdfb3859e5743c1f21f472c180577db23cf",
     "f23f6b6ce3f441f3cf4a628109f5b90dc0147c1064588c9679535ea81a2b758f",
     "66e63f378f36d3f5ae8c6ffe50d27f5d023ff6fee7beb6fc3ababe06840cb3b4",
-    "c0083c6282706377109f5fa8b4c5364b2ae50403dd7b85b4f370b16946747c4d"
+    "c0083c6282706377109f5fa8b4c5364b2ae50403dd7b85b4f370b16946747c4d",
+    "381af8e3d7974bdb85b4b963f2a6446032c887cb0e5854afb8aa8a143e9ce92e",
+    "d678ffea6299394acf28e65f2e9ceafb045809243b914ef0e149107165055e2c",
+    "b896121e3d680e261444cea31bf9c236d1eefa38b298b8ff4955a7b969d30dc4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "[개장 전 주요 공시] 한화솔루션·한진칼·영원무역·대우건설·셀트리온 등",
-      "title_ko": "[개장 전 주요 공시] 한화솔루션·한진칼·영원무역·대우건설·셀트리온 등",
-      "url": "https://www.g-enews.com/article/Economy/2026/12/202612140825239627923c501012_1",
-      "ts": 1797204899
-    },
     {
       "source": "지디넷코리아",
       "title_en": "\"애플워치13·울트라5·SE4, 내년에 확 바뀐다\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "OpenAI, 텍사스 시골 지역의 새로운 데이터 센터 프로젝트 범위 파악",
       "url": "https://seekingalpha.com/news/4682158-openai-scopes-out-new-data-center-project-in-rural-texas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797261575
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "摩根大通：美联储购债有望缓释年末风险",
+      "title_ko": "JP모건 \"연준 채권 매입, 연말 리스크 완화 전망\"",
+      "url": "https://wallstreetcn.com/livenews/3215022",
+      "ts": 1797261666
     }
   ]
 }
