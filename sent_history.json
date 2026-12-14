@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797218395,
+  "updated_at": 1797218554,
   "id_hashes": [
-    "6f952410619538117a7aca75833909f76baa187b59c33b9577a1807905a61800",
-    "7ef48d63651b77c0a6aefd9b09be20ed705d5c6d3388589b0da8a1acad6a4227",
-    "3a68fbde5e1a4226029bf3fffc9792a896043675cca2902e2304215902c56b90",
-    "1958f5f2c9474f27dad93334a8603b1f5d2626136d184c0c62c975f4b95b6c0d",
-    "c00bd0b7128e61ba86d06d528874c03ac86c684321d81259e3b5d9b341238160",
     "2ecedd1000ebfaf1b4768d7d619f140e41ae15237ce95f78ecac0485c4551ede",
     "accc9b180fdb96e53d82501edc2c5f244e48afb93b2bb15b7774479eb932bffb",
     "8c85f8f21bb98d0defbfe67c55e27a55b29af857282875497d27cd833e32ea07",
@@ -4000,13 +3995,14 @@
     "7228b61625e7254f821d1b3353421fcdf6174971d8d3f231d1899db3e3b4401b",
     "0d591e443d6e43e148fbdaec2d40d6ff88bf33085a3605728af950b038bf4efe",
     "b4bf7f923a3424832ae1951988218ee5b9a438d41e07a0ea21a55b437efbff70",
-    "62f855b3e8d5036fc51f154ac93dba78e822cfd7f4c399508eafd4537f91eb3f"
+    "62f855b3e8d5036fc51f154ac93dba78e822cfd7f4c399508eafd4537f91eb3f",
+    "a4ad9d3b593b4a123e33df6192d272d6ed55395a23c10ce4a61e9a77f930ba20",
+    "86f317a72a133a1d4920a69b22119bd1121296b987d4329f4f7c55dbf9b41a67",
+    "99d39995b1f8082fece8e8cd4b2825202862303ead29213a28c49e995b56bd4f",
+    "c8b531c9596c2acbf2b1d918a0ee332c3c180026ec06b60eb4fb552df0cc3ee9",
+    "8cf5f93830124eb9cb0a2d773277ee75170325fc24eecc78e7721f9370a6e4f0"
   ],
   "title_hashes": [
-    "9a4e25fac5709cfe6edab1db743244da112572f04b08a553297cc85743541da8",
-    "41523c0cb052c1a74648c95ebe4905955f30f7c0ecd894c23adf0e6978552f04",
-    "37cc25cb15ca0f5af8c6167924a5290e1aba11126fc7a29492eb8b50514d46f4",
-    "57e9ae9ec5bc18356e9f53668c9ed1bc9b87c279b6dee8471e4a275a0001c61d",
     "fd148de5d2d5697a75f298b34119fc0afb07adf8b2794ca76004f7def8de826e",
     "e8638320a1134bf7ef0fa7a6ed5ac170134aa950438da47f6f726853294a34e0",
     "f647b859296aec2086e22c85e57869e6ddbd506500610783e39c4a5825508d6a",
@@ -8002,23 +7998,13 @@
     "7c2cd796b7563b5425a4f978e83cd190c821517c0c20550c5f938dc2a32b87e1",
     "0da20408a1e1a84f3be9434683e57f81ca0dee5b31a2475e1acbcf3da8f75d1b",
     "a4daee9e5477d28efaf4eab6b959ee27840743b4e8dc1b6a95a56b390b9643b1",
-    "3d908f4d1abd5f1194d5a6bbc6cbc5d0d646545c5cdac30d6c419eeffbce5117"
+    "3d908f4d1abd5f1194d5a6bbc6cbc5d0d646545c5cdac30d6c419eeffbce5117",
+    "5f48ff01db6aab987d2dc5bcdd287f76060e4cea179f4a81abc388b044dd58cb",
+    "14d32a8b1d743838c00892e6621ed0196a4bf88f1eeddb02b2858c1e5bd17b2b",
+    "ce90999158e92b59ca4e62f2aeec70597e846948eae187febacdb7751cb28ae8",
+    "43f20c9922f716263465bbf5c914c9ec75b2e88f3c92c0041fd82eea8b91c088"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "title_ko": "CNBC 설문, 트럼프 인플레이션 대응 지지율 역대 최저치 기록",
-      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "ts": 1797080689
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Benzinga Bulls and Bears: Broadcom, Costco, SanDisk",
-      "title_ko": "벤징가 선정 이번 주의 강세·약세 종목: 브로드컴, 코스트코, 샌디스크",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/64102500/benzinga-bulls-and-bears-broadcom-costco-sandisk",
-      "ts": 1797080837
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Ukraine’s military: strike targets electronics factory in Russia’s Novgorod region",
@@ -15004,6 +14990,20 @@
       "title_ko": "마크 잔디 \"연준 추가 금리 인상은 실수…부동산發 금융불안 우려\"",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449443",
       "ts": 1797218248
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "롯데이노베이트, 보안 투자 확대 수혜 및 데이터센터 성장 가속화-iM",
+      "title_ko": "롯데이노베이트, 보안 투자 확대 수혜 및 데이터센터 성장 가속화-iM",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219437",
+      "ts": 1797218549
+    },
+    {
+      "source": "데일리안",
+      "title_en": "우주항공청, 인도서 양자면담·제1차 우주 공동작업반 회의",
+      "title_ko": "우주항공청, 인도서 양자면담·제1차 우주 공동작업반 회의",
+      "url": "https://www.dailian.co.kr/news/view/1727002/%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EC%B2%AD-%EC%9D%B8%EB%8F%84%EC%84%9C-%EC%96%91%EC%9E%90%EB%A9%B4%EB%8B%B4%EC%A0%9C1%EC%B0%A8-%EC%9A%B0%EC%A3%BC-2026",
+      "ts": 1797218553
     }
   ]
 }
