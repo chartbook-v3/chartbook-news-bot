@@ -1,30 +1,6 @@
 {
-  "updated_at": 1797283160,
+  "updated_at": 1797283333,
   "id_hashes": [
-    "66038dee3561b2d8ba8cc777a2266e7826bd52354664ec4143b9b938f1052e3a",
-    "756033b9b2b6949e3f904791b0c2986842b1971d72002f255cc804b3356c8b52",
-    "448b6078e22c7a0c417118ccdf86906341b4f8a5b5d16f64688413300388b18d",
-    "119b60d753e1771f775e810209330151cef89dcaccaa885c2882f5f67ad7ead4",
-    "402cfb22942cb855a4f7b9630875ef5f9d4c43cfd877bbd308aec3d9dc59e5d1",
-    "b6e8ba7295c5bb3e6300b3452c1bce53151b612fa0181bd6adc8df0c04df7b15",
-    "27f89033226edaad148b128d0b5d4a275d0f0c2e20d4aa0dd404340138df1306",
-    "d08cbc6f36517e8e320370aba3113fb286d0f50e58fd5b6bda97a9418188e9c7",
-    "6e32b1e8816da9093b6e2b169087df6010c8936a584746e804fdcedc67524c99",
-    "0278af984adddd42258e689052bf32faf7f260947bd5cf625672fdc2632ee523",
-    "f02f65126ef35c89e2af76f586dfbbe4a58f031b45ebb25e3a129b0422bc313a",
-    "b98980dd04ab4169df6e57bcb6c83213d071e119ef6c118f7a24bb04272c5fc4",
-    "42d7c3483b538e72723736369a17e0dc378a9097b053a5c91acfccea6c0c08db",
-    "953bf93ff1d8caea5d820638e55f0e61f4692d9c45df882b7994d5c76abb1893",
-    "d249e8a45632fc22b765ef1f7e94c2bd00b2167503cf8a0632745d3baa3cd1d8",
-    "e65724bf8afe40753126cd81a217b92743a8b8731206ad8534056a5095dce144",
-    "43fa116cab478650c5d5fc4e302c0c961c39cbb17e510758a0f8ebd1618d36ca",
-    "b1b2a231d4684a6cf3cb1a80041c9439817129a2c0a83ac4e348bc6ebcc0c615",
-    "179cafa84c179a367d040c64a9b4ae72dc7c622f79d676f0029cc9b78cba0311",
-    "86a27fb90ef651733d658042b6b28191c4bd4310a72fe0b4087bd83438b9364d",
-    "0e71f663f25712f95546fc3c2fa6090cc662bef1d53c9e45b323c7955fdf152f",
-    "7e43f8aa05ab3fe94fd6b38a49bbb950be92901e7f002dc7000500b8c6fa56de",
-    "8241008da2bbbba54c255b6aca5b386759d77b72facad31c6cadef66962f0c55",
-    "e4f6a0c25f40786bb10b533379ed23be20f41e1ec58ff807c714c674becb5a53",
     "b9ff83f28c57923aa3ee2d7b5767f485e2be930042d2fb1a90eac785ef6e6572",
     "92c45d1b739f1da114162b2b778c6c51cd9f9b0ccb3186daf9bb8d0324400061",
     "79715df93251d5b3f44681315274318738532e5e68082dc90107b6ead88f5681",
@@ -4000,31 +3976,33 @@
     "79ff55309a26c22240fc74e5ae2261b9c9d51f598f67a829298e4ef0176abbf5",
     "728e2014469e637d26a6c64bb5c567c83a2b654c8019af0451c5712e87818401",
     "92dd175c817f6483ed7eff671995c1dd70db05c040fac86861655a001e3b0eae",
-    "179a24d8e585abfb141db97b00d246af79f1fc13c76de3c152effb1e3385f945"
+    "179a24d8e585abfb141db97b00d246af79f1fc13c76de3c152effb1e3385f945",
+    "4ac0e106c2462b029055d74b3ee209bce038c6933d93ec8bfe33c7bb22230a3d",
+    "42c37923f0f3694dd0d6ab2167ea644b0e0b2d2fb28025b9fa9be9c75702efc8",
+    "5e23ca2c81e178e7a1a27a7e9550597dd5f4f5cea74bd1406c718872e6a3b618",
+    "3a9d39a1691b5295a07d00a60a06487a0af4cb0ceffd16691e5f1799f510970f",
+    "404ac88992f6e6293f4d47070a93ee8834815a9d2e571abae7297f644f850c5c",
+    "d26ea9031fcfb008b863d1298a06e1aa2ab4f9c8a3cc9b02a40a0d45e441e56a",
+    "ff4d61c4a8ff498954962f0b0b397a825142d80ddac31b56e7abdc61d6a12ce9",
+    "1b258d56dc317c51b3ca77a454b431a730bb60d29f4745e4850ae2f0af39eb65",
+    "688bbda9bde31907c9bd0f3a40d98215de0051b69b28ac3b30c18f919ba31c91",
+    "81f7c3c4148b768ef13c7bd00bc72f69a4f9efa6d4b035ea8c4bcfa65b781e17",
+    "2dccfd0d73de2f8055b952e9839ed7ee3ed4f78d536088cab1bdbef3e7256d3f",
+    "a387e390d070b07b2d7261b3d1439d6719e0930f91f508cdccefef4acc75ca3c",
+    "5cfd3382861dced3f7faabde11c0f68afae905460d7843d738655c2e14bc7831",
+    "dc5e07e75555340d5feb0e7234c070bc1fc509c50dc4b9e88a4c12224ec1c569",
+    "402cfb22942cb855a4f7b9630875ef5f9d4c43cfd877bbd308aec3d9dc59e5d1",
+    "2779d0654486ce90305da75ac70e931582e3184a3f04b9f0e59dc3588f0f7fea",
+    "5c752681182af0340918162f554a8b2fb5f84dfcb3f5330aa0e659292fbda541",
+    "dea884381d843ca0845774ebdc0fb674a820dc20114f6bab12265eb34befe2c3",
+    "66a3f56ad82f16d12ff276277a1b0a2c1e44a031bfec8a7d7fd3b3ba8eca8fb6",
+    "4e8681bec628f0d1012c2a9515197fb99f650a5013a78918d630ff67eff176ed",
+    "1e2b292de20d0d1ab0fce2ca89a13286cfd52f393a2d8f47aaf82e83d2a1a915",
+    "be13daadce07eabf46cd6f45bf97370a96c62f15bb9df946510b56ad7d158240",
+    "378d34e1001d386f7c5d317ea875ac814b00babcc5225fd04091405e0842160f",
+    "3e15d8aeb334ea1ef5035410510c76f2267f69b04b045020e061f2886d9050ea"
   ],
   "title_hashes": [
-    "167adae269a96199d49399b6169a7934e2d69a36e2b3423433d559beffda6491",
-    "ed5f899b2837714cd2d7b7beafa8f189f4d865620ed2b12ddbb17aff427d9f0f",
-    "e70ad235a63b87d230d6f8767574225e1b8b251e4d4e4720f09afe9c88694381",
-    "a423a9875abd32aed979e2b93e483e15d9a2f3f3c85f780a3f64c4f0253879e5",
-    "ddd29735214798b81c8987a5cb5d71b581e20e306279c1f5f2d5ff833ab5792e",
-    "edf00fe0c34b7fcca84c5c626494132a7d0cdcadfd9473a7fa09765bc31932dc",
-    "b58b8da2ebce1395d94caa15ebc759ebf1a001632a9d961e6f18b97c01230ec5",
-    "3bb86ffe4d6e92b4d15929aec2740e402d05b587e66c225b3dd2b7eb15238d26",
-    "698bdb2ee7bc51a34773a280985dc7f344532d1876ac7b04b6a48c8a33b65a99",
-    "7a96c79efa20d3cb51b63a406acef604d5a27123a7f44e63271fd15ce106894c",
-    "a67f09483ca9b9222ad6433b852960b1e663754e0028f663c19637709d4fdffe",
-    "d775140ebff7cc07b79b01501c7dc4afd01a022bb1520016b60cc4103c285a12",
-    "ce1bb8446792a81e4f88c442168d3d5717cc2d97f89988843daa3ad4da935095",
-    "50b67e64d9b50a6cf90bc19ceb49cd5693e8a94bc5a974e95023c09edce49443",
-    "4116cbfc60294c4b044ae384a83a09682f16d11e76e182b8ea712eeb28834494",
-    "573bfabaabca90984eab1938c0e85029aaec5cfa2d8b038783af9503667dbcab",
-    "0ea1ae077eed7aa03eb13a79f69517abdff282d562f5accc79ef6ef6b7f57542",
-    "56db5f3e8a862ffccd7e4ae66726db5f2f86d000d3392567240be8eb7ff4b331",
-    "031c453daf0585004ed9eb8be8a31ec626cf5bbf7d51ac909a9a2fd9501c43ef",
-    "b9615600ac57e13fbe2321779198e2d92b9a46b5a879e1854988c288e02b5898",
-    "f83aa090bcb3e1913c77baf00b290e6d3d24c686e9da894ca59ed3a2edd32fe0",
-    "38c4b09f439498f43797fa1db7744c91859e6eb47a248f1bad6e1287c0f7c9d9",
     "78ccd9157256f614ffd44e0da1e1f0589f29e67fd1e6e91e514aecd0d202d413",
     "e84ddb03831f90cc336868795d3ef9638654e672257374be6fb183d75558dc86",
     "e7a6579cfdaf0db08209769b33c6905b02d93135ea1216b2b1ce44787410cd20",
@@ -8002,72 +7980,31 @@
     "d77f3b27ec6a267061d64c80e5a9ee14d4e9e09e848eae8c53d0801e53a0cf37",
     "5b582eb0c600b678f58d2298a89a98bee769d0d0dd6164b9c37166fe03c908cd",
     "fc47b9070a39638a9105de7674dd231300c39f86c4e75d221c0b18804b628186",
-    "8658917d61626e9974607f54149ec2a19df5ad39126ddfb03a2325c325c9a45e"
+    "8658917d61626e9974607f54149ec2a19df5ad39126ddfb03a2325c325c9a45e",
+    "92aaeccb7a472c3477d34a7ef1a7b56f0599ea2de7ca573c64580d56852230d3",
+    "e960c72fb8eafb2700d644ea853b941e59b38561eb0fa9fb7a639665b75c0171",
+    "b64e46d2e1526ffc28e6bc054e1b141f5751a923624f02793d73aaa2b93417d0",
+    "5f9c5624212bbb0a42ce53def3ec6965e23b85e38bc8229365c04989c19d1579",
+    "d160d850a71e920b4538fdbf3b055dff9982897133c67b07f116f9a781b3e021",
+    "575c62bc25a97641b85cda6a668f4dc955557b0537cc9b0820629f195dd46cf4",
+    "ca10896acd5a83eca1688b664a1fccca8034361ea7fe0ec8242134649e8c2cbf",
+    "5f1fb1951ed8719b18e9c274fad134577def37aa202fa987bda3663edd9d7737",
+    "812fb461e72f377256a689c53d0e542fef3f9057209ab7ee4162af5f3ad1c32b",
+    "a8145be25e842a4d723b35a3a4de7f93128de9be5a5985cd2b668537f728084f",
+    "d47c57811436c49260e7b6cde389a41c21b79a7c4f18b91bac357df99e420deb",
+    "cd99bdef51dbc96f6a2db8284027e58e9aa187d9115dcaa2e8eaded3a6549eb6",
+    "693b918bb183fdab4334b16b7c0a84e27c557d4aff19b91056b92dbf5fa1f871",
+    "6c257305f689f6b0bab5f4e48fc0452c0f37a5fa9b83984c040037e9f17bf1de",
+    "33e8ffcc3fad582661916048223b1c5975b3161714dc7b3edf181ff7053f1b26",
+    "7e8bf5c505de3fd5fed9970acacb7bb8ef5cdb07bd2f16992e5ce526aa072ee9",
+    "e9f3f5f783a5b06ffd8c97060e18e77b414fdf8c16f69e0b4508a8ed5bf184e9",
+    "1b4d6aa31719dab668a7b47bfb4f0dd777c60646409866cbdebbf8bc7de914af",
+    "71fd44ab940f893f226b154b274ce1690b035c6aac54a64edfd867d422259ea4",
+    "e069d92a2c1f524b6d99f15879bb9d3f29ab6ca8d8ea0d9f87f9774e3aff4437",
+    "c96b4cc13af4f8950b8ae147b05f3a5d6336ab36b494fc96bc85928c91fb15e1",
+    "4036b33396b863817a717822a9b4095b1bf75d706c0c63ed4409457740c87585"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JPMORGAN RAISES WASTE MANAGEMENT'S PRICE TARGET TO $275 FROM $260",
-      "title_ko": "JP모건, 웨이스트 매니지먼트 목표주가 260달러→275달러 상향",
-      "url": "https://t.me/marketfeed/1096024",
-      "ts": 1797226190
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Meta status and outage page show disruptions affecting Facebook Ads Manager and WhatsApp Business API",
-      "title_ko": "메타 상태 페이지, 페이스북 광고 관리자 및 왓츠앱 비즈니스 API 서비스 장애 발생 소식 전해",
-      "url": "https://www.financialjuice.com/News/9892539/Meta-status-and-outage-page-show-disruptions-affecting-Facebook-Ads-Manager-and-WhatsApp-Business-API.aspx?xy=rss",
-      "ts": 1797226242
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
-      "title_ko": "애플, AI 분야 '수동적 역할' 아냐…존 터너스 수석부사장, 시리 성능 차별화 강조",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64106750/apple-ternus-gurman-siri",
-      "ts": 1797226366
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "AUSTRALIAN S&P/ASX 200 FALLS 0.1% TO CLOSE AT 8,865.70",
-      "title_ko": "호주 S&P/ASX 200 지수, 0.1% 하락한 8,865.70에 마감",
-      "url": "https://t.me/marketfeed/1096027",
-      "ts": 1797226374
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "창원시, 주력산업 근로자 고용안정·정착 지원…4천346명 혜택",
-      "title_ko": "창원시, 주력산업 근로자 고용안정·정착 지원…4천346명 혜택",
-      "url": "https://www.yna.co.kr/view/AKR20261214107900052",
-      "ts": 1797226400
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "현대홈쇼핑 오늘 인적분할…현대百그룹 '단일 지주사' 속도",
-      "title_ko": "현대홈쇼핑 오늘 인적분할…현대百그룹 '단일 지주사' 속도",
-      "url": "https://www.news1.kr/industry/distribution/6385840",
-      "ts": 1797226531
-    },
-    {
-      "source": "한국경제",
-      "title_en": "서학 초고수, 반도체 지수 상승에 베팅…마이크론·엔비디아 샀다",
-      "title_ko": "서학 초고수, 반도체 지수 상승에 베팅…마이크론·엔비디아 샀다",
-      "url": "https://www.hankyung.com/article/202612148362i",
-      "ts": 1797226533
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "SHANGHAI'S BENCHMARK ALUMINIUM FUTURES CONTRACT DECLINES 3%",
-      "title_ko": "상하이 알루미늄 선물 가격 3% 하락",
-      "url": "https://t.me/marketfeed/1096028",
-      "ts": 1797226620
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "SDC wins US appeal upholding key OLED patent challenged by Chinese panel makers",
-      "title_ko": "삼성디스플레이, 중국 패널 제조사 제기 OLED 핵심 특허 소송서 미국 항소심 승소",
-      "url": "https://www.digitimes.com/news/a20261214PD227/sdc-patent-panel-tcl-technology.html",
-      "ts": 1797226686
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프, 차기 유엔대사로 장녀 거론…이방카 본인은 \"생각 없어\"",
@@ -15004,6 +14941,69 @@
       "title_ko": "트럼프 대통령은 인도가 보잉 항공기를 구매할 것으로 예상되는 가운데 미국-인도 무역 협정이 곧 체결될 것이라고 밝혀",
       "url": "https://t.me/marketfeed/1096543",
       "ts": 1797283159
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "A bounce in the S&P 500 is likely, says SA Analyst",
+      "title_ko": "SA 애널리스트 \"S&P 500 반등 가능성 높다\"",
+      "url": "https://seekingalpha.com/news/4682343-a-bounce-in-the-s-and-p-500-is-likely-says-sa-analyst?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797283249
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP SAYS THE DEAL IS WORTH MORE THAN $500 BILLION AND CLAIMS INDIA IS NOT CHARGING TARIFFS ON US GOODS.",
+      "title_ko": "트럼프는 이 거래의 가치가 5000억 달러 이상이며 인도는 미국 상품에 관세를 부과하지 않는다고 주장",
+      "url": "https://t.me/marketfeed/1096544",
+      "ts": 1797283252
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Oracle pops as Q2 results, guidance top estimates",
+      "title_ko": "오라클, 2분기 결과로 가이던스 최고 추정치 발표",
+      "url": "https://seekingalpha.com/news/4682209-oracle-pops-as-q2-results-guidance-top-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797283254
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "오라클 실적 예상 상회·클라우드 매출 80% 급증…시간외 주가 4.5% 상승",
+      "title_ko": "오라클 실적 예상 상회·클라우드 매출 80% 급증…시간외 주가 4.5% 상승",
+      "url": "https://www.news1.kr/world/international-economy/6386683",
+      "ts": 1797283317
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "오픈AI 챗GPT, 실시간 화면 보며 PC 조작…`스카이다이브` 공개",
+      "title_ko": "오픈AI 챗GPT, 실시간 화면 보며 PC 조작…`스카이다이브` 공개",
+      "url": "https://www.ddaily.co.kr/page/view/2026121506164320935",
+      "ts": 1797283320
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CLOUDFLARE ANNOUNCES AN AI INFRASTRUCTURE DEAL WORTH OVER $8.6B, INCLUDING A $7.9B CPU INFRASTRUCTURE CONTRACT WITH AN AVERAGE ANNUAL VALUE OF OVER $1.2B OVER SEVEN YEARS.",
+      "title_ko": "CLOUDFLARE는 7년에 걸쳐 연평균 가치가 12억 달러가 넘는 79억 달러 규모의 CPU 인프라 계약을 포함하여 86억 달러가 넘는 AI 인프라 거래를 발표",
+      "url": "https://t.me/marketfeed/1096545",
+      "ts": 1797283323
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CLOUDFLARE ESTIMATES $2.30B IN CAPEX THROUGH Q3 FY2027 AND LAUNCHES CLOUDFLARE EVERYWHERE, EXTENDING ITS PLATFORM TO CUSTOMERS' OWN DATA CENTRES AND PRIVATE CLOUDS.",
+      "title_ko": "CLOUDFLARE는 2027년 3분기까지 CAPEX를 23억 달러로 예상하고 CLOUDFLARE를 모든 곳에서 출시하여 플랫폼을 고객의 자체 데이터 센터와 프라이빗 클라우드로 확장합니다",
+      "url": "https://t.me/marketfeed/1096546",
+      "ts": 1797283326
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump, asked on China trade extension: Good relation with Xi",
+      "title_ko": "트럼프, 중국 무역 확대 질문에 “시진핑과 좋은 관계”",
+      "url": "https://www.financialjuice.com/News/9893719/Trump-asked-on-China-trade-extension-Good-relation-with-Xi.aspx?xy=rss",
+      "ts": 1797283329
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump ends remarks to reporters",
+      "title_ko": "트럼프, 기자들에게 발언 중단",
+      "url": "https://www.financialjuice.com/News/9893720/Trump-ends-remarks-to-reporters.aspx?xy=rss",
+      "ts": 1797283332
     }
   ]
 }
