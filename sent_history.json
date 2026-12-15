@@ -1,35 +1,6 @@
 {
-  "updated_at": 1797303826,
+  "updated_at": 1797303990,
   "id_hashes": [
-    "a10de04c9eef0fe9f7a93b8a761a8da16e04420e93b412b29716fc7ee0a760b4",
-    "ac00a6ea986f3cd428cfe9bc51b41f9f2585c5eddf099c579b2ae91316449f70",
-    "496277145b4fd45cfff3f2cc89feab32ea8f17b90b60cfd3c11277263d6b345a",
-    "e928353033f60e13d883cdc10d94d12afeeb77f2b24655fa3373a5626331a292",
-    "dc2f2595ff59f46ec10e98449f9e7bab568dd113e980e078c2ad370d4894b1a5",
-    "4f966dcd83cf6d080a29e86bbe5c951682b87fd88684ecc068a02f141b62094a",
-    "0699e751eed069626be4731dc97b7cf2006c8be4fc3b6da3d3b50cda47393235",
-    "3249050e99bd045c8e876760e1a7980a2c8b9648af6433e48dea6de9df594b0e",
-    "bce900db54b1e9c68293a7c8db158f5405f5c12209ff671c1c3ac41e5913b1fa",
-    "298e75891462120b3ccf6eadfa8c983ad9cf1548ced4cd68f29ce40ee81ee499",
-    "f443a181de3a78bbee0bf412278de25191c14ec65796d8112ab31abbf9a89d0b",
-    "6d9af7fbca9180418d39fb07f86010225d1695d0f3f527dd9f666cc4c5490640",
-    "ec1c66cfc56ea19bf0ae46b9f777f4e8ee3bc256646b45629280471affb81bad",
-    "511b47f14f3a268879c8b5fc71f681a375da0f2a45293051f120a5d7bc271170",
-    "dab069cb717edd534935159a13a7b9e0e0debe8481d2848a62230c2e4d5761e0",
-    "71c9f3a892d0549fdf88e04427b8cef9dd48b1a1a9198fb3ebd91c52f807f68d",
-    "fd3624c447cbe1dfa841157d21d95b982b5f54f125d0dabf649118b7401b4e6c",
-    "b014bac9e235e94c32b72ef54cfbc512f48138c94fc4a5301e05a24adbd62f80",
-    "00d1b395b671b3f0e6371ecd0326dd1bb6cf90d41670614c9dfc061359e35652",
-    "b4a6e165cff06a53d3b568fc6b7a20478ab9f82e4e04d096aef996caab4871f0",
-    "9be324e16a595eebd461338f406a8d692e82be2c8e67b668336fc7da3a77a4e7",
-    "cc1416aa4b66f275e7bed5e55babde95d8da238d90c9f8fc5136e95820864fb1",
-    "2f3715174daaeebab4e13a224eab03db5be78cdcc3f8d6e83698447fe38adb04",
-    "7c899ecd3406e0c424875294a3cb299f9acc649b52b508acf4e2a9bbfdef2d92",
-    "4517e0112c24c0919222c644125cd6e56ccf2af760a6f44e95b212cf24ae7d93",
-    "0b0e093dc957b1764b8b0226cf5fd09cc748426d99f244ae789423b3fa6ab690",
-    "fbd0e9dbe9c5060990d7a6a41c2b228a017a45e68c313de220d8720d7c3709d9",
-    "95f132d0f45250872725d815a802b3699def98b4528cf72caff0093437556322",
-    "e1b6e7c89e14564954c205670b887431f9a2561ed9e4330e8d14a5aa316f6cb7",
     "99d61ed930d84ac7502ed92a7de342aa79df7968e2b77658edf75944ee9dc9ba",
     "d19e866f18acd51b49ad915da5c277f663961c1bae47fe309d348a57e72b25c4",
     "525d4a5a62dbc6ef0fede283babc98e0b61bfdd10c93cc8db964957f75175bb0",
@@ -4000,32 +3971,38 @@
     "7b80325d9da42d2dd4105861e2463f02ef4b2b1a5e29cbe51f87f1797d9f293b",
     "7868daf21c39aff7bfcbd81123738eba22cf09b8d81f50ec8ed575decce98950",
     "4c9b5885a3835775af02e833e7be428fb141aa1bb5abee87005978c607f9945a",
-    "9540b36179319b6600b7850464bca94c600467ca52f6fafa349a8fc6e7dfc62f"
+    "9540b36179319b6600b7850464bca94c600467ca52f6fafa349a8fc6e7dfc62f",
+    "1e24dd886b00870baf984319a0611e31faa4363b557b8f511a0f1a5c2502654c",
+    "84822a6550c4133474b059f30373a509ae761bce45b76503e61b24c7260495eb",
+    "782bf5904e1eaea866e19652256086da6a6b00bd1a824ee77c37e5bd63e3ede6",
+    "20ca63e948b5fe8fbaea8c5dbf5a3a847c76a929a4a9779df7009defdf87be86",
+    "edb89ba6dfcdb548bfc817d38dbd3f1f471ae499b77306b32eeb24de0156ed7f",
+    "b059e382b89b82c0eb19f3413c9cdae9fff06aa8ba5bf73d927627981f29d18f",
+    "7425a0f4ecb62006ba0fab5364e8dddb543ce898391993fcca770a3ef8e145ab",
+    "2fcec81001d50defe3fc9d8563589756570e30dd0a3716c7f61b8b06c56a2c5c",
+    "2d40a257c0027d7ade711128850afc73ae9ff9c7a58a92c4999e9b434c60108b",
+    "d9ca37cffbc02e473fa6dd39a7017a2573d8f19ba563f3ac238ebcfe82c166d9",
+    "5d6603c2707f253cb3dcbd8b85f589214e8bcbf6cc327c2a2e0e61e16d46d993",
+    "1caeda7b9f4f5ff084f4a3b392b879952986fbadab723fd4bc42a672aeae933f",
+    "7e27a38178ffc1e6788fdea0487804fcd32ad396c6b69453ef99f60c21f1fb97",
+    "e2cf680a16529d0f8353ad27ae14bb9391b542e460ab966f2f0a74453043ddee",
+    "a17e8482053917dbf06db566e1875b5ccf4bc8f7a76ddc578ceebbceb8c99fc1",
+    "e6589d1df60b2cec935908ae4e9c72862795278382dcf0bc7af27f980f955c46",
+    "5bcb5fe6fdd4f74f96909ae2ba8ef51129f5487d510ec269b062e3072e66fa5a",
+    "69beac1dd878f15172545d06a6263f4f99b88c040f70c29037619dfd985f97b1",
+    "9e7e1145df776b1b7e4d818838b3d0d7e078127f06bf1f63122d2c46e3af35bd",
+    "64575573eab92b1a3f6283e4f01fc6158906568c5023091f87c13843141229ad",
+    "d2998b17e8a016fd37aca9a7bd6852f9ec4b752925d4408863954a51db1a7d1a",
+    "f59a75c67d4544f500b7a71aedc66cf732443f8f6f9754795d500e8d9a38ed0a",
+    "a3f2a1894cbcbfd44e4f95626e7cee21f206c7e61cffecabaa366d801fe49777",
+    "9a0ab70a8995f6f862b3f92c2feab8f43023d9fc6f2e9168c31f07b0acf1c04a",
+    "e3c838029fd47471acfa927f1953e51e321c339d0d4e2e6ac057475a712f63c8",
+    "a20cbe53cd21abfd0bb41d2a0c60dff1b7d751bf55a2b7a4d1a69af311715086",
+    "7805ae87e13c8d2ac44ecf30116fac196c703e0c9cebe8accd8307d877a19d9f",
+    "6c2b77a66a74e37e5335eac332f5f1a9b3194b0f63aff3b9bd9ae982a4d1dde6",
+    "6bfae504bb6fb3c074a7f2078ccc22b88c2d1a356b32d9f7aa3d21c50f3899c7"
   ],
   "title_hashes": [
-    "0e8cfbd76942d9c01515fd62ce18efb8fba6b746eb864366c4523f9becefeb40",
-    "8e6053d760fdd1b1f56aedcb8bdd1bac10847b6b99042ce1eb450281a00a6cee",
-    "9e25f062d2fdb346cb6ebc88601421fbbcb098ab2ea07721281bd66751066aa0",
-    "512e9651dd9b348f44c2e5c56341981f1ed0fe39533eb3520db76044baf90289",
-    "6816bc2559be30943b749b72d4df1014c27f4194b9ae2304b6123a789305106b",
-    "d1a0315e4ac9e42084ba9754234e64e6b9f11d3729042ada5da7fb9e6c53dc5a",
-    "741f2356ac2bc75c616da21af21e26a1d19734219a07fdc01042aeaead7b5e8e",
-    "463487717e6cb966da560abe535e7e5177ac1dd3f19e9e268a30204bc9ddff61",
-    "63178e988c623b40e07c9b6750557a3bb41f85964758fd47ba8c9abf846238fa",
-    "99d2344288fcced776a0ea51b8543aac5c49948a4a6d7eee708323742ad4a3c9",
-    "b59c7cb176736416d305246a9bbc08494eb80b99e1bd2d7b640c32340b796474",
-    "610524a3212cae5e308935cd15889f7ebe4be63fe5cd8ddfb9c6432f0cb16f57",
-    "99d27b026ced74c9b6040015d152ac343faeb0ffa9d6a687bfeb2f4bebf7b8d0",
-    "1dd37a62b643e7790eaf5d4bcda1646474136f6c6c10a650c9eca314efacd387",
-    "0681d89c80731e8fb876517b4a4e0bdfb3859e5743c1f21f472c180577db23cf",
-    "f23f6b6ce3f441f3cf4a628109f5b90dc0147c1064588c9679535ea81a2b758f",
-    "66e63f378f36d3f5ae8c6ffe50d27f5d023ff6fee7beb6fc3ababe06840cb3b4",
-    "c0083c6282706377109f5fa8b4c5364b2ae50403dd7b85b4f370b16946747c4d",
-    "381af8e3d7974bdb85b4b963f2a6446032c887cb0e5854afb8aa8a143e9ce92e",
-    "d678ffea6299394acf28e65f2e9ceafb045809243b914ef0e149107165055e2c",
-    "b896121e3d680e261444cea31bf9c236d1eefa38b298b8ff4955a7b969d30dc4",
-    "e798d49c39cb04672d8b845cd9fe71acd718efc8d857722a517d6cdabd08b11a",
-    "4e43d0c81906effc39c902c8f24422f150a5ffca33f47c76379ea92164907033",
     "0bf8d0ebb311853f520274449d232e5517b097ba608066e0cc50ed2b98daeea3",
     "8f45614bece138d9ecc9b5e41e99bc13ac20342712048fdd8489b66ec033a39f",
     "e7b8779a23c5900abd015fb39dc5eb82ef326c23587bb94b9d6fc1b7d5bf4fa8",
@@ -8002,79 +7979,32 @@
     "d82b177f54b8b53fafcba311c72eb295c6eeeb11c8fbf0f9a5116d79cf88638b",
     "0b73cd5ae9f3053001d65c7a8a18e592c2b53eb3fde725fd5dbd129d35ebc778",
     "bf4a04426683b2273826e67217fd2b8d44e4e228b53130b0e7797498249e9147",
-    "bcbe1a4f54388e5764eca512fbf3479495b90728a9378fcae5a5211e886cae86"
+    "bcbe1a4f54388e5764eca512fbf3479495b90728a9378fcae5a5211e886cae86",
+    "6f7c225450972265e9a31fa1d5c7443a5613a4b9dfa6def557d7bd65a45fe2a7",
+    "1b4a9071ed6cf8e5db0beffdff31d71adb54e332e0595684b144a0bdeae512b5",
+    "bc2cfd6fcec304c7fef5ae50599cec55209e43be71bed354ca89372b61f7004c",
+    "5c79796836089768f7e9d59df1de0293a3fd8bf9979e91c62ab2c57105db6256",
+    "b26e1702af5adaedf135bbbc5b2b4125dc18eca886056264551e28ae50720c6d",
+    "174c11079074dbfa8f87abf41c1066ceb5a630945ddee3a1323ab1932c97f6f0",
+    "f402c4db44e442e4f792d966ddcfb74e7985e6f9bf87513c440c1ea2d595aa09",
+    "da3eed45f9824c96779a58ec5be3536f541f1f2d592c95bcca7be315763ac1b3",
+    "bf2d9b4656723269f429fe6fb602f00fa52dd3b05fb80d778450e00fdc9949d1",
+    "44472f1d9395373eabcb5c5231c108946179261af782252f13ced5d8d184c930",
+    "f38356c61c5cc05b3c71a3beb96fd3cff0a20376349bc3c82f2b13c329adfa96",
+    "b15dcf9361fa5b6939b55dbf43ac52ab4bb23ddc5c0fe4437a91ec791e3a79f6",
+    "457206a83131d9ad39c5c2b6276e144a4d43f21fe3e887971631bd3c6c952593",
+    "7c60d0a96df5f5cea8adf8a45750af74d171a45a19b7441900778afde215c218",
+    "fdfb01938ff69308f601ec713146276c0b4539fef0b10e1f095f4d3550ece109",
+    "f8cc79e33c9472e0b921d608019f77bfbc986602be0b06b3ed4804931f7039f5",
+    "492c6586806dd21e538e648e2e0ce51c492b405b6a85c1ab2d4c6dff31f90ea0",
+    "36dc203403352e2581bfaed96028c8d2cde5ca5c1ee59e64921d43158163d13e",
+    "5e9d63a228c2779fcf8f6b22980fed6b572adc59e7901d7f2ff4179cc8ee176a",
+    "2692fd206bdcaca613513d2806831b81c0e6d3ae455b1822274ca0a26caddd26",
+    "a74884fee381c8de6d9e8facec598b416d36f1d642902962a4e108b03b2fb742",
+    "2904ffc2bfe5c1fd6742021016c88f2dea5f68119974cbab8b00dd60ae9f1dc2",
+    "042fa56d13216cc5f95c46c6943709e32598aa53a864466f9015dd13404de80b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA'S COMMERCE MINISTRY: TO ASSESS IMPACT OF NEW US EXPORT CONTROL RULES ON QUANTUM, SEMICONDUCTOR ITEMS",
-      "title_ko": "중국 상무부, 미국의 양자·반도체 신규 수출 통제 조치 영향 평가 착수",
-      "url": "https://t.me/marketfeed/1096162",
-      "ts": 1797253402
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Saudi Arabia tells OPEC that it produced 9.30 million barrels per day of crude in November, down from 10.563 mbpd in October - Monthly report",
-      "title_ko": "사우디, 11월 원유 생산량 일일 930만 배럴 기록…10월 1,056.3만 배럴 대비 감소",
-      "url": "https://www.financialjuice.com/News/9893040/Saudi-Arabia-tells-OPEC-that-it-produced-930-million-barrels-per-day-of-crude-in-November-down-from-10563-mbpd-in-October---Monthly-report.aspx?xy=rss",
-      "ts": 1797253409
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "OPEC: OPEC+ crude output (including former member UAE) averaged 41.45 million bpd in November, up about 110,000 bpd from October",
-      "title_ko": "OPEC: 11월 OPEC+ 원유 생산량 일평균 4,145만 배럴 기록, 전월 대비 약 11만 배럴 증가",
-      "url": "https://www.financialjuice.com/News/9893049/OPEC-OPEC-crude-output-including-former-member-UAE-averaged-4145-million-bpd-in-November-up-about-110000-bpd-from-October.aspx?xy=rss",
-      "ts": 1797253422
-    },
-    {
-      "source": "한국경제",
-      "title_en": "SK하이닉스 자사주 매입 종료 임박…'수급 방파제' 사라진다 [분석+]",
-      "title_ko": "SK하이닉스 자사주 매입 종료 임박…'수급 방파제' 사라진다 [분석+]",
-      "url": "https://www.hankyung.com/article/2026121490836",
-      "ts": 1797253447
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "AMC Robotics forecasts 25% revenue growth in Q4 2026",
-      "title_ko": "AMC 로보틱스, 2026년 4분기 매출 25% 성장 전망",
-      "url": "https://www.streetinsider.com/Corporate+News/AMC+Robotics+forecasts+25%25+revenue+growth+in+Q4+2026/27469736.html",
-      "ts": 1797253453
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Saudi Arabia tells OPEC that crude output fell 12% last month",
-      "title_ko": "사우디, 지난달 원유 생산량 12% 감소 OPEC에 보고",
-      "url": "https://www.financialjuice.com/News/9893050/Saudi-Arabia-tells-OPEC-that-crude-output-fell-12-last-month.aspx?xy=rss",
-      "ts": 1797253459
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Citi lifts Apple stock target, says it is \"poised to outperform again\"",
-      "title_ko": "씨티, 애플 목표주가 상향…\"추가 아웃퍼폼 기대\"",
-      "url": "https://www.streetinsider.com/Investing/Citi+lifts+Apple+stock+target%2C+says+it+is+%22poised+to+outperform+again%22/27469753.html",
-      "ts": 1797253575
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "OPEC DECEMBER REPORT",
-      "title_ko": "OPEC 12월 월간 보고서 발표",
-      "url": "https://t.me/marketfeed/1096171",
-      "ts": 1797253578
-    },
-    {
-      "source": "경남매일",
-      "title_en": "진주시, 우주항공산업 도약 방안 찾는다",
-      "title_ko": "진주시, 우주항공산업 도약 방안 찾는다",
-      "url": "https://www.gnmaeil.com/news/articleView.html?idxno=600944",
-      "ts": 1797253607
-    },
-    {
-      "source": "CNBC",
-      "title_en": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
-      "title_ko": "주요 투자은행들, 앤스로픽 분석 개시…일제히 '매수' 의견 제시",
-      "url": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
-      "ts": 1797253741
-    },
     {
       "source": "MarketFeed",
       "title_en": "TETHER FROZE MORE THAN $3.7 BILLION IN ILLICIT ASSETS IN 2026, FROM NORTH KOREA’S BINANCE HACK TO IRAN’S SANCTIONED WALLETS",
@@ -15004,6 +14934,76 @@
       "title_ko": "인도 무역부 장관에 따르면 인도는 이번 거래의 법적 검토 절차가 2-2개월 반 안에 완료될 것으로 예상하고 있어",
       "url": "https://t.me/marketfeed/1096792",
       "ts": 1797303825
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Taiwan-based Hu Lane targets double-digit 2027 growth as ADAS connector demand accelerates",
+      "title_ko": "대만에 본사를 둔 Hu Lane은 ADAS 커넥터 수요가 가속화됨에 따라 2027년 두 자릿수 성장을 목표로 하고 있어",
+      "url": "https://www.digitimes.com/news/a20261215PD205/hu-lane-2027-growth-revenue-adas.html",
+      "ts": 1797303856
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Huawei's Eric Xu bets on design to outrun China's chipmaking gap",
+      "title_ko": "화웨이의 Eric Xu, 중국의 칩 제조 격차를 극복할 설계에 베팅",
+      "url": "https://www.digitimes.com/news/a20261215VL202/huawei-design-chairman-ascend-materials.html",
+      "ts": 1797303861
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Taiwan's enterprise AI race shifts toward data governance",
+      "title_ko": "대만의 기업 AI 경쟁이 데이터 거버넌스로 전환되고 있어",
+      "url": "https://www.digitimes.com/news/a20261215PD207/data-taiwan-governance-google-cloud-supply-chain.html?chid=10",
+      "ts": 1797303865
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "SK Hynix eyes first chip packaging plant in Japan",
+      "title_ko": "SK하이닉스, 일본에 첫 칩 패키징 공장 설립",
+      "url": "https://www.digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging-investment-manufacturing.html",
+      "ts": 1797303869
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Cloudflare signs seven-year AI infrastructure deal worth more than US$8.6 billion",
+      "title_ko": "Cloudflare는 86억 달러 규모의 7년 AI 인프라 계약을 체결",
+      "url": "https://www.digitimes.com/news/a20261215VL203/infrastructure-outlook-cpu-2026.html",
+      "ts": 1797303873
+    },
+    {
+      "source": "이데일리",
+      "title_en": "연금상품 수익률 한눈에…금감원, 통합연금포털 개편",
+      "title_ko": "연금상품 수익률 한눈에…금감원, 통합연금포털 개편",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02906086645678848&mediaCodeNo=257",
+      "ts": 1797303877
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "INDIA’S AGREEMENT INCLUDES MEASURES TO ENSURE ITS TARIFF RATES REMAIN LOWER THAN THOSE OF COMPETING ECONOMIES, ACCORDING TO THE TRADE MINISTER.",
+      "title_ko": "무역 장관에 따르면 인도의 협정에는 관세율을 경쟁 경제국보다 낮게 유지하기 위한 조치가 포함되어 있어",
+      "url": "https://t.me/marketfeed/1096794",
+      "ts": 1797303879
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Panasonic abandons Blue Yonder IPO to prioritize AI integration, profitability",
+      "title_ko": "파나소닉, AI 통합과 수익성 우선 위해 Blue Yonder IPO 포기",
+      "url": "https://www.digitimes.com/news/a20261215PD201/panasonic-supply-chain-business-software-equipment.html",
+      "ts": 1797303980
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Hitron to sell Vietnam subsidiary to Lite-On for US$43.52 million",
+      "title_ko": "하이트론, 베트남 자회사 라이트온에 4,352만 달러에 매각",
+      "url": "https://www.digitimes.com/news/a20261215PD203/hitron-lite-on-subsidiary-alpha-networks-production.html?chid=10",
+      "ts": 1797303984
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Samsung SDI secures 10GWh US energy storage battery order",
+      "title_ko": "삼성SDI, 미국 10GWh 에너지저장배터리 수주",
+      "url": "https://www.digitimes.com/news/a20261215PD206/samsung-sdi-production-materials-plant-tesla.html",
+      "ts": 1797303989
     }
   ]
 }
