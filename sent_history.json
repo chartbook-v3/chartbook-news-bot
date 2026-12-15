@@ -1,26 +1,6 @@
 {
-  "updated_at": 1797362833,
+  "updated_at": 1797362986,
   "id_hashes": [
-    "5fee0e61e8a3eaf315ca6577a462cfa4905d604ab156a4be0ebeb2860ae8a7be",
-    "c09a8c0c3a5cef957c2bf4ce566e3c9ea15c4c041f53eb49f46c3e695de51dbb",
-    "a0d2f6d2a0e70bcd308f845dd87d1c39f3766e507c4f3222253015ddd26afec5",
-    "70c633360ea2721f693d967d88dac7f106c688d303cd85fc7039dfdcb245d09c",
-    "795fcd83fcba56546551130956069c44d2096b139bf0de9dc14e72ebc63b1470",
-    "d01abd12ff30ddad8002a28c80111d69b068663a706bc693e76796f644ac4c5e",
-    "df6e22403fa8af40314e32c18aadf535fddfba8eff83928b2578038bd31d203d",
-    "1a92e38b842d3281ddb61d02b06aaa561144e5078df2efefbb92ae55be80d98b",
-    "155aa03b20f7dad6bef8ee32b66f9d74c9f42ff1f78243758f8cbff1a3d12cba",
-    "9a64d8346f6b6ef0f5984e36c5f15c42615c4c4cbb089c0a34e093f68aeb2c75",
-    "aa6f822cbd62c97dfd4840a452d735d8fa9150a5eea8207bfef884d78e68014e",
-    "b3b9d75f186397f4e4d214da4f6d59c971d14dcb172ec80288715240333b78ec",
-    "739020ed4921afb96f294a7aa80a97807e49616eafda307efb3e230d4b1f02da",
-    "a3a5e6f6ed6026a840cce7ce70b42a82ea3925768d123b815a1d75dc21264e6d",
-    "4f2a2c048e7d92a843f9e5ff782dde41a8fb5c7e67432408948ac016be10163a",
-    "e4216e836de3353beb379092f9afc10ac0a2ab14a55e25f7756c0c388304a149",
-    "f35cd77be35ab001157b79a60b021d3bcd091580dae30a1dfb23791d7f2d3ff4",
-    "7740aefbe8883638c284f61033996350da95b4fbf98f2bb42fabaae022e01270",
-    "6a8120c176e2b164f886dfbe300cd44493c19f37ec201800044fbca6960da44c",
-    "f24a91517f92eda4de169562087ecc330703b99a7a2a8d06547c6b0f4c8eef83",
     "8a085c2f2cbbe39d1033ce888bd3c88538425e24b5281580ef1f192e73a2aecd",
     "86340808e57a69ccc46b164509108c3949357c5ca44177b382cefaaa46523777",
     "51fb298f433881a2ac1cc0a0f72de734f3aab4ae9abc522c8914374164a0d7b0",
@@ -4000,23 +3980,29 @@
     "06ac04907dae5b23acbb5aa14615e8b2198cd3827edf52523199d46ae3320528",
     "e46d76b51bb6db22b1cd0d47502df3674f044c01fe1eb0a4618ba6d86404cf6f",
     "b26b97f708047ac8ae9d079af8ff8c93341717ce020c1ea888610966cf66d8fe",
-    "c47521802079f87e765e5d54ff4f73d9cd58d45f2b9fb4dfd44af371edfce011"
+    "c47521802079f87e765e5d54ff4f73d9cd58d45f2b9fb4dfd44af371edfce011",
+    "1716bdc922939341df4767ce10c4b939dc9751754cef5ddcc462c43fec77f4f6",
+    "97fd219fcbdd80ae1105c718d94dc6104d804ec6911ebc7e22ae0fd1513e4371",
+    "41c7331e654127f0b2ea4517c9afc5042cafbd158112d2ec3d7f84c9e0c8a2fa",
+    "785ffcc08543fb30972e1d3467066ab9ec573cd670832a6b9c23edfb44a3aa02",
+    "866f7eab1e1de90adc05977b60e357964a5fbfdced82e9b8f6367c35f83879a9",
+    "5c53394bcf97f18561430360447ad02bfd988c98bd3d0ec8b7ae714397f541c6",
+    "9b2826cab3acb8e27a53d053cf252263e39ef49f7a2c3c8a69a924ddd0f76f3f",
+    "f798c31a9003bd72cf1e97386b2742dd78e87e95c2ef4b8edaa88e303a55ccdd",
+    "466f0b1c0d5bcd35074e61d5b047ed471c9e91f039b2f35092ce267b0f70446f",
+    "ddf304982a99f620cab379a93f7bc568874a8c591ea3a5417668b69394e19fb5",
+    "bc12624536edbf72a7506861527ef2828dde6156d4b7ce9b30a18fd7e74e78e4",
+    "dfe3c202f9f59af9b64804d4bcd3e4c353036370ee9074099cfe98ed60d68770",
+    "7be85fdab10ef43ccb7840e0ca9595d1f9ab047f3671d5a568b70dc8a3aabf89",
+    "5ef377747696787157d18a628b1383386edb874de268e9df62a2a465dcd7d434",
+    "68e264e22fb1ed3d0c9aaeac6f34a5f9d29c91ea0a4bbe392c95f783dec3c64e",
+    "ed3abe0e9cb5e4b448f5df451e19cd1e71d2ebcf4b0500705c0d6479aa3ee7e8",
+    "a65c0cca7ec2647dab07b1e108cf3f0b1c5fa3bc8f2a312cadef6382dcd33b90",
+    "9b6ffbdda67c972aca37f55b55bb66d3843792e773a412149133820671267533",
+    "b3ab1797a4ce9a4a8dbd2a9674edde9d504788646bb53b4ffa8ee00537695aaf",
+    "ede88033c05e212b8324224e174943ae02278f83eeaa8f981cf511c7d7817876"
   ],
   "title_hashes": [
-    "ab9404ace489a9c13050ecb7ab2aa0c427c9dc8c55294dea390ebaf3003fa21f",
-    "5626a1167a9f4549b89a8c0b0c7100b9523b06fc4cb9860aaa75850a2d4f0c64",
-    "de0fa577ec390b488435c56fab7f1c88a7d28675efa129c1608f43dbc4532a94",
-    "07d2f87253bf5ae96f4b60c01b3dcfded18f7a09d81553509b3baac722828a24",
-    "2adf3c394c3abf35bb7e4f3de2b71ad91e8f0f881282db463a1deb3087afad42",
-    "268c21104adc73129167d3121b35f3e7b4f8ea45ff13232fc5f44c8cf535e421",
-    "662cd88ef199107a544f4e18f1fac4e3f68f935a2eff71fdfac23326331e7994",
-    "e6ca632558dc905447e35c6b88174a45fbc8564c89d51237a1810dc8b6b78a1a",
-    "f537e8220c61f35cd38814a2268d6716859b8173dd677bfcd924956a20ffda45",
-    "619ca3f5915dfa66f1d428d0e8671cc31c7a4e8c78bddb961650ee75fd256134",
-    "7705b3dab1c6f44c228a33c49f7be3e4bbc5ac645127263fbd21647abdf7cb7f",
-    "af5ad6bce93fd35e36def47567cd713bbede51da81ed465e9df59925337ad898",
-    "eaac38be0aac272279612c18957c388a9a66145393447a64f5e76bcfb564e542",
-    "d0ee89b48c9e5ff84f7a6c94ee5e1b3b868b6546e2963b2ef24805fdeea88591",
     "f52adb3063f2091dfaf5049a2960abcd4a6321089bcc1fe4d514a3cbe85946bc",
     "2e555f7310acc63ca650b9ad3893ff5aaf90fca39ce9954abc9521eddc652d42",
     "d50b741841cf0e70e1e787e583851b80ab8084005b1bfd1af96e67edacf1a797",
@@ -8002,30 +7988,23 @@
     "4d89016d6b5e7e0d1ce5ad337bb03fbb68d630443b7e6029a39f4e23d63be448",
     "4042cc8289cc1b5ec7fc2fdf7d314112bbfe1335e5e98d2b66cdc0f20da1eea1",
     "833674a1742c3e7e4bc0f83376d2634e1fb91ee63bbfbf4d397509e5e89e1e99",
-    "697b702865c9e62f49eb10084510c5ac43d71d41c4683f592aa52f0f7d61a0dd"
+    "697b702865c9e62f49eb10084510c5ac43d71d41c4683f592aa52f0f7d61a0dd",
+    "9bb2948d90e229ca6b636d21d5431ee77e4636ea81dc94d511c65170a47c80ee",
+    "05630ee14bdadede9ab8757848a1ebc79be29e5f33b2a4a64e22cbdcc2d21d4f",
+    "10cf2816c933890781b27e05ecfbd1e347a1182b59b98259167ae29ba9837db5",
+    "9124877730df220d280e71a3aaf4a40559391cd6eaf5ba608159a32eec9ac4da",
+    "e40ceac5ad01b70116491aa75b2ff9411dc5e10eb3c36741027a5c6a0c796b7d",
+    "75cc64c44b63f3531e36b52d630983aec1b0ae00cf6b31d73a6a4138d27c935f",
+    "d03ad7adb424ee168c0598b9f55374a293052eed17563f5c2da9e3c0c4483085",
+    "171a47b96c08138b38bf43617d0f9501c69df8d1590dfd4eadcd8940dd2229a1",
+    "c870723507bebc44ed68fa1f9db8408d7f2f358966af096feba331e82efe4df4",
+    "5a5e24aa00154f4826ca61cb4ecab7f396edbe3a09de468b4abb887facde1b4f",
+    "9a76c85011cf72a2d2c85296bb93a208dd8a3248493cc6bdee0459d90b37c18e",
+    "dc8a976803d78b3f2689f8311e1342f392c8fb779b96542a051694ce8d6e1521",
+    "f3f65f284e896217f19d65531392a62650a7883f4aecda5b596a92c4ee5b42b8",
+    "bd57ae8beffbf61afa24c66a412348f9f1a9235f8446c08a31272f479b4760c5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Trump Hopes to Send US Oil to China for Refinement - United States Brent Oil Fund, LP ETV (ARCA:BNO)",
-      "title_ko": "트럼프는 정제를 위해 미국 석유를 중국에 보내기를 희망합니다 - United States Brent Oil Fund, LP ETV (ARCA:BNO)",
-      "url": "https://www.benzinga.com/markets/economic-data/26/12/64148898/donald-trump-xi-jinping-send-oil-china-refinement-deal-futures-brent-crude",
-      "ts": 1797310385
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Russia hits cargo ship in Black Sea used for Ukraine military, Russian newswires quote defense ministry",
-      "title_ko": "러시아, 흑해에서 우크라이나 군용 화물선 공격, 러시아 뉴스와이어 국방부 인용",
-      "url": "https://www.financialjuice.com/News/9894306/Russia-hits-cargo-ship-in-Black-Sea-used-for-Ukraine-military-Russian-newswires-quote-defense-ministry.aspx?xy=rss",
-      "ts": 1797310412
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Russia hits Dnipro river bridge in Ukraine’s Zaporizhzhia: Ifax cites defense ministry",
-      "title_ko": "러시아가 우크라이나 Zaporizhzhia의 Dnipro 강 다리를 공격했습니다: Ifax는 국방부 인용",
-      "url": "https://www.financialjuice.com/News/9894309/Russia-hits-Dnipro-river-bridge-in-Ukraines-Zaporizhzhia-Ifax-cites-defense-ministry.aspx?xy=rss",
-      "ts": 1797310481
-    },
     {
       "source": "연합인포맥스",
       "title_en": "[표] 은행간 단기금리 기준-코리보(15일)",
@@ -15004,6 +14983,27 @@
       "title_ko": "USTR 그리어: 중국의 주요 광물 흐름이 개선되었지만 미국이 원하는 가치나 속도에는 미치지 못",
       "url": "https://www.financialjuice.com/News/9895479/USTR-Greer-Chinese-critical-minerals-flow-has-improved-but-not-at-the-value-or-pace-that-the-US-wants.aspx?xy=rss",
       "ts": 1797362832
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "U.S.-CHINA TRADE TRUCE COULD BE EXTENDED AS TRUMP PRESSES XI ON RARE EARTHS",
+      "title_ko": "트럼프, 시진핑에 희토류 압박… 미·중 무역 휴전 연장 가능성 제기",
+      "url": "https://t.me/marketfeed/1097366",
+      "ts": 1797362919
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "On the 20th anniversary of the arrival of the Apple Smart Phone, spinal surgeon expert seeks to have the day declared \"National Tech Neck Avoidance Day\"",
+      "title_ko": "애플 스마트폰 출시 20주년을 맞아 척추외과 전문의가 이날을 '국가 기술 목 회피의 날'로 선포하려 한다",
+      "url": "https://www.streetinsider.com/PRNewswire/On+the+20th+anniversary+of+the+arrival+of+the+Apple+Smart+Phone%2C+spinal+surgeon+expert+seeks+to+have+the+day+declared+%26quot%3BNational+Tech+Neck+Avoidance+Day%26quot%3B/27478486.html",
+      "ts": 1797362982
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US TRADE REPRESENTATIVE GREER SAYS BOTH SIDES HAVE TIME TO EXTEND THE TRADE TRUCE BEFORE ITS JANUARY 10 EXPIRY.",
+      "title_ko": "미국 무역대표부 그리어는 양측 모두 1월 10일 만료되기 전에 무역 휴전을 연장할 시간이 있다고 전해",
+      "url": "https://t.me/marketfeed/1097368",
+      "ts": 1797362985
     }
   ]
 }
