@@ -1,33 +1,6 @@
 {
-  "updated_at": 1797358562,
+  "updated_at": 1797358711,
   "id_hashes": [
-    "32959e4eb3406a1686a6ff93f96f625f7ccaec096d915e1f0c1f4e7528d49618",
-    "15a7e406551de015438a3a81bb2bb3bad8830b55a3ffeb24342190a12da864aa",
-    "b0c382206d9e1b87575394ab41fb88cf6e1ab50068c834fc3a35f24b840d91cf",
-    "70169db835897f71f4b587a8b9215c0306bcb7bfccc078c9e9aacb3d3f4a1d58",
-    "decceb18bd4235df686aea5edf64d79f9cef5588b98746b203ae5ff7558aebc9",
-    "80c25ae216aa4e02e8e6cf11156c952aadda2b3b299d42f5e3b735724ed69bf8",
-    "e38282d5080e0f1fb74720a0562707a24aa0e48a47c0c692b249270f3ea95483",
-    "1ec5bdb97e65f7f661f6df080fd3625e4d7eed6b905a54ac8276ce6b747e5052",
-    "8c270eeb92a2a0d924bbee19c0fffe828d3edc248e4f1a752d61cfb15f026e0d",
-    "5b1aebb403b4a321c8a3e8975041e565d2306c9e6a3a03030c7bc01509a23486",
-    "9fc71e892577644e4b9e904c0a05e8d9c9576fe51a3bcaf35aef191f2a1c4606",
-    "5781a07e9b23b46c565bb97a917f9f649f43913211ea7f63e2ceaa1b897a987b",
-    "19a255f77f88456d31f1eaa250038eec2e4b243d92fa2f128c9525498ffd6cad",
-    "f1464369f17e0ea9cb9dae8bba9c1529e1d7ae5c47f674dec18e4c13d27e1959",
-    "7e1e5badb9d4ec5bbe1a03f4b7c1cce84e429328148d6a22bf9464bc7322e511",
-    "95712f6dc757c9c05408497aa5c00a86b446491accab62b085bfaeab7f19e72d",
-    "e39293bbca57a8fe9e2e860d55a3d94b792244184bf2ac4a2d267639f50fa9b9",
-    "ab9cbb64c3bcd20eace20b7a14acd872d7565bc19703462bc5011342b5a9a42f",
-    "2a4eba31d95332250471398e2ec17afe749957fc9f0ec67e81b3f514f88ced33",
-    "3473ab74fe53bd246f0a0c4a08a264c2bfaa03df92937d7a35aa7ac1a4ef7138",
-    "4582013f441296229dc9aeca98c3ce366a193e1cf17441eab80cfaf2e9cc715c",
-    "523eddcfe6b26b2b62b53c9b3d936eb18c19ef0855fa55c6044d273ed4fca738",
-    "0c7376528dfebb649b391292279a2ba38924313a8809bee6d20a7dea6bf408d8",
-    "5ec42438c280d920f02098fb158d69ab7743e264065bf29e6afb09cc25ddfd3a",
-    "1036d46177e80e21faeb23d8e8731fe10a2eea4d36f67e0b7cb43b10c1fee06a",
-    "a0cd73584bc3b91d32ec4d3af4a93f16ae5bf808c537bf57e4603f92fcaa7487",
-    "4b9638809d9f50a3d274a4c2688a2fa96ed8f36d410cec91152aaf52190ed49a",
     "dccfb90d7c6cfcc63f7b288e0424e709c2f035102d2306bdbdfccd00e6039eb0",
     "8227ef561d3d514f71d5c42c770cc8823515d4fa7d252780dbd40398ddb97fb0",
     "e561cf3a712cd3feb4fc763500ff950c7e9dfef0178fa6d20a7b5add3902a273",
@@ -4000,26 +3973,36 @@
     "696f53e9286c23ef81d416c451b1001cbb78c8327b1dd6d65c8bf362ac909917",
     "505a75ec93543bca3fdf1994d1dc20a6c64600e15cfdea9ac35dd289b7d1f18e",
     "25c2c710ac5929616d04bdfdf02cab0d5faac00950b17b37ec66a32b460eb3e7",
-    "a3f768fd3c3b9ed85f9315078c2f629de845299c7b06080d6854f79e0b9b7ff6"
+    "a3f768fd3c3b9ed85f9315078c2f629de845299c7b06080d6854f79e0b9b7ff6",
+    "f4df141b0a47707fadb84893bb03b2ee6487f435e1faaf322361221a67e1f039",
+    "1b5a71d74846455ef20a72d3cbf081053c44ade34c1253b24aadfb858bf3b004",
+    "4bc9b60dd5fccadda9490b2deb8a57de50ea55cd9f4c91904a346555b4c1807c",
+    "06178d65828b2e8a3a9ce119dc0176f870d72389990abb25f1e371ca6ac29d3a",
+    "df34d6ee650a7ba3746a0e73e9751ff4b5be055831178dcaaab01e051a72e651",
+    "b0ce49c6a7246b2603739b6062f873b9ae67a6977143e9716fd403f22f251914",
+    "54abbb9a920e225626db147c7d4aee463bd3d5cc3d66b1523141c03fc9fae47d",
+    "0a0de680a4803001a6bb48aa5f6ce4e233af7dbacbb7ae713e6a8eed6835098e",
+    "db299c4bd02e0d2bc6ba8b09405d8164aef255f8b86c2621e00951655b64825e",
+    "696141b0f2b0831744fdf2abec6617d0ddf155bf1aa0c9fb59047529500d3e78",
+    "3ebd4c7c160319d8701893a5bdb534df55a9fbced0c7b67aba333102db6ff36e",
+    "50b50a408ce278ac90cc404e8f789bed6d8a8f91440ddd921020feff560a71fd",
+    "70875f35126678dd6df49ae4edebc35d63f851e26a4de0865181e6d79b832b7f",
+    "543421c6a697b800f8efd9d1cd99014670e21523b836cdcc0b42e66f4391ca7b",
+    "ae0b18c4de36d083c417d1b9df43c3f1e5adea520dee2df6ad120bc588d7fa14",
+    "da2e702ddab9eb9e8fae28c912405261c7905f6bdfe300cf07f7c9a87b28866b",
+    "3907fc327a55ddfedf3da2a97dfee0641a32bf4b94d2efbbbed4ee068de25885",
+    "48745aa2d99f0f71c62cf374c53e658b94973ee74a70858a5fccb1520a458382",
+    "61d595a08df357f19c300645cd92bf1b4adc331a286979471cecad278c80c5d2",
+    "043342b073eaec32c23f919e73c446f02a704bcd76d9b9a3dae1e7240a28db62",
+    "28a27e865dd3aa1acef041632b18b59cb94f9fc31022dbbba4f8257491555d77",
+    "6fe21467e777678862a83511be1653f0495423e5cf14ba98a94e2307483b44e7",
+    "482a79b71f7ec3abdbe60535682252c13eb9a002e76ddcd41e733a8974a74947",
+    "9310d34768825c4e306a350710720caaaa471f2ee8ac0edcd135af179dbfb845",
+    "18807b0db931b4b7cdf1e361bba40cf8bcc2eb0edb6b436ccbfd40003acfbe0f",
+    "e88b80df5c12a0ce92c16e9c968287cb253333bdd9b71a5ca5123d765693cdc8",
+    "1e11ae876c754da2e0d1b61abf3b45e2de0f8bb08e365eb2538b0f93d120099d"
   ],
   "title_hashes": [
-    "65c15fa598d9393f55a53ae0f7b5ef711087a440e0e8127c992a801873c664e1",
-    "740ad4330cc58a862ff1e49087391007a8eb2981b3f30f26cd6bd9c97022c8d5",
-    "223938b61d36ee2dc488025def4ca09a68bca336ab771344331df1da941f6f5b",
-    "110568ecbc69e7b21a52dc52970ccd40368c402bf7e88b7f2a9046a90bfe4a8d",
-    "6c4fd31b3f12de5c4dbc451e249d831297873e997f14221696d58f02448a35b5",
-    "a38ace044bda676208a6d0bbfcb8ffd0d0144a89755a5d912745ce750c8adb6f",
-    "70f8e059cfb6d89b9d2abde6e9b2302b56e4736fb25673d7a9706a302fb5fac8",
-    "3e0aeeb62e15c2ab2022571b21a72b7d1d7e512889a243fed71bd743b0032950",
-    "8eb1056b58b85b8ff7388510bedcb2beab77a82c6f525083fd713608f6e3625a",
-    "5f6aea5d6da0001c7e8e196265a572bf18fe4441f6ddbf5f27f7441f422b376d",
-    "e42e66dffcf1738e39b1f50b506f0751288a279112f617adfba8519cd5c9aa5d",
-    "8212137140d38d8f5078300aa25cf34d4f181ebba20016b957cabebd196ed090",
-    "9a6cb9caeb97e470115288cd17f49a6137dec54a0d0bcffa15e0ff4bae70f7bf",
-    "d15286e4d99c987c55ebc0c0fbb95ce32e14ec353f0703ef9b177cf541348ef0",
-    "7cc0054ccc8aaea5dca1e8b997f3e0d4d675caa1212f3ab878bfe46020fcce1d",
-    "bed05c5fec30827080b85a7b2578a1bb0d3105b1964a2b1cc5efb1f5e595d334",
-    "4454479f958a3b040b8901213632f63092deb5b17367fa39e1d74705a78ce485",
     "7bf25383ed3bb932737e2cab7a02a5f89add924939f46c20e6197fc446c7252a",
     "1b225014584f11d5426b6cc85b3cf1b2b79b4a85814faf3b75667377efb37cdd",
     "5ce76a4b8767d54995ee75a44fde8fc6ab77f152372b6fe178d5766b64318fc1",
@@ -8002,51 +7985,26 @@
     "705e4fc85d92e6eab1b185c50faf8d6ff92abdf755e83d8e4dc744d6601597f7",
     "b33aefddb6229a94f698b45402c8c917d72006f200adfba0561dab1c000904be",
     "51b36eb01ee1a87b41f614a6b1c286889fd80518edee05ed9487bc4cf38a01fb",
-    "dba9422853d5831770535857143450268db4a4538588feb121f5ebe20ce55046"
+    "dba9422853d5831770535857143450268db4a4538588feb121f5ebe20ce55046",
+    "c28e982a2101f15baea43e3f6ece3f8df196e9254e6af0d58a2176276978fdbd",
+    "7bf6ff247bcbf1d6e2f9decc374411b2f23d53ab6265d7abcdd1dbd51c07a0c4",
+    "dafb97dafe66ac771e4cbb802053976b1e2001ce7351a686976fe149526accd7",
+    "fb95a4f953f06fcd9555a661bfe19da4e055b2d5075f197e851af7343fb6cd41",
+    "88caf6416be78cbe13c0ed36db524eb9edaf88b982ce50be4e540c81393f82db",
+    "b22bcf52aa4b4d7e29da98f6ac0a3c7ba4b061079a24f8328655231aed8c8dea",
+    "38372ae95a02240205eb3062c49f94900e0f0ce9b190e7151a6f3d83c1602995",
+    "a0eefd0906280128808c0c6c8fbf3e9f5d71f50bdfab27987748ba09030ef642",
+    "d59d115db3cc303619bb13cae003a0acf226a75d59e324492444845c38b0627d",
+    "f849e38bcc1ae523f3a8d1f36aa3668f34601e68d21709518081a4324ceed69a",
+    "2e92d71b69b1bf46529ad11bb0b4db4d95d097d0a6610205d2734585ced0d901",
+    "fdec3dabf163466c026c2806544a528a16d3f269036b057c83cb6120a617e113",
+    "72a2220aa35c0a7a85b0fdca20b0c6ea72c774358378945c6daf0b1aa576d929",
+    "0c7722f7a980e65eb78ae8543f70f6d55ba4eaabcaedd05aebb299b06dcc4999",
+    "f6f85977d98904e9b26b2d19a2175bfa49eb859e778d4c370d060b20e5a75105",
+    "6003931e089b92653945dab9c52a954f93bc78eb15c3c05d1d3df155b1298bf9",
+    "5a21a15833b295ab0be21498e7b398773d05a49c27ac9cb891ceffa6e4dfb1c1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Taiwan-based Hu Lane targets double-digit 2027 growth as ADAS connector demand accelerates",
-      "title_ko": "대만에 본사를 둔 Hu Lane은 ADAS 커넥터 수요가 가속화됨에 따라 2027년 두 자릿수 성장을 목표로 하고 있어",
-      "url": "https://www.digitimes.com/news/a20261215PD205/hu-lane-2027-growth-revenue-adas.html",
-      "ts": 1797303856
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Huawei's Eric Xu bets on design to outrun China's chipmaking gap",
-      "title_ko": "화웨이의 Eric Xu, 중국의 칩 제조 격차를 극복할 설계에 베팅",
-      "url": "https://www.digitimes.com/news/a20261215VL202/huawei-design-chairman-ascend-materials.html",
-      "ts": 1797303861
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Taiwan's enterprise AI race shifts toward data governance",
-      "title_ko": "대만의 기업 AI 경쟁이 데이터 거버넌스로 전환되고 있어",
-      "url": "https://www.digitimes.com/news/a20261215PD207/data-taiwan-governance-google-cloud-supply-chain.html?chid=10",
-      "ts": 1797303865
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "SK Hynix eyes first chip packaging plant in Japan",
-      "title_ko": "SK하이닉스, 일본에 첫 칩 패키징 공장 설립",
-      "url": "https://www.digitimes.com/news/a20261215VL204/sk-hynix-plant-packaging-investment-manufacturing.html",
-      "ts": 1797303869
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Cloudflare signs seven-year AI infrastructure deal worth more than US$8.6 billion",
-      "title_ko": "Cloudflare는 86억 달러 규모의 7년 AI 인프라 계약을 체결",
-      "url": "https://www.digitimes.com/news/a20261215VL203/infrastructure-outlook-cpu-2026.html",
-      "ts": 1797303873
-    },
-    {
-      "source": "이데일리",
-      "title_en": "연금상품 수익률 한눈에…금감원, 통합연금포털 개편",
-      "title_ko": "연금상품 수익률 한눈에…금감원, 통합연금포털 개편",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02906086645678848&mediaCodeNo=257",
-      "ts": 1797303877
-    },
     {
       "source": "MarketFeed",
       "title_en": "INDIA’S AGREEMENT INCLUDES MEASURES TO ENSURE ITS TARIFF RATES REMAIN LOWER THAN THOSE OF COMPETING ECONOMIES, ACCORDING TO THE TRADE MINISTER.",
@@ -15004,6 +14962,48 @@
       "title_ko": "연준 윌리엄스 \"경제는 탄탄하고 노동시장도 탄탄하다\"",
       "url": "https://www.financialjuice.com/News/9895348/Feds-Williams-Economy-is-strong-labor-market-is-solid.aspx?xy=rss",
       "ts": 1797358561
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FED'S WILLIAMS SAYS HE EXPECTS INFLATION TO EASE IN FUTURE, EBB TO 2% IN 2029",
+      "title_ko": "연방준비은행의 윌리엄스는 앞으로 인플레이션이 완화되어 2029년에는 EBB가 2%로 떨어질 것으로 예상한다고 전해",
+      "url": "https://t.me/marketfeed/1097275",
+      "ts": 1797358586
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Williams: Disinflation in core services has stalled",
+      "title_ko": "연방준비은행의 윌리엄스: 핵심 서비스의 디스인플레이션이 정체되었습니다",
+      "url": "https://www.financialjuice.com/News/9895349/Feds-Williams-Disinflation-in-core-services-has-stalled.aspx?xy=rss",
+      "ts": 1797358589
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Williams: US growth this year likely to be 2.75%-3%.",
+      "title_ko": "연방준비은행의 윌리엄스: 올해 미국의 성장률은 2.75%-3%가 될 가능성이 높습니다",
+      "url": "https://www.financialjuice.com/News/9895350/Feds-Williams-US-growth-this-year-likely-to-be-275-3.aspx?xy=rss",
+      "ts": 1797358592
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美联储威廉姆斯：需要通过继续加息来遏制通胀。",
+      "title_ko": "연준 윌리엄스: 금리를 계속 인상하여 인플레이션을 억제해야 합니다",
+      "url": "https://wallstreetcn.com/livenews/3215759",
+      "ts": 1797358600
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "周二（12月15日），美联储隔夜逆回购协议（RRP）使用规模为3.32亿美元（交易对手8家），上个交易日报3.29亿美元。",
+      "title_ko": "화요일(12월 15일) 연준의 익일 역환매조건부매매계약(RRP) 사용 규모는 3억 3,200만 달러(8개 거래 상대)로 전 거래일의 3억 2,900만 달러와 비교됩니다",
+      "url": "https://wallstreetcn.com/livenews/3215760",
+      "ts": 1797358603
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Williams sees jobless rate ebbing to 3.75% over next couple of years",
+      "title_ko": "연방준비은행의 윌리엄스 의장은 실업률이 향후 2년 동안 3.75%로 감소할 것으로 내다봤습니다",
+      "url": "https://www.financialjuice.com/News/9895353/Feds-Williams-sees-jobless-rate-ebbing-to-375-over-next-couple-of-years.aspx?xy=rss",
+      "ts": 1797358605
     }
   ]
 }
