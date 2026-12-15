@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797346207,
+  "updated_at": 1797346356,
   "id_hashes": [
-    "f9641c8e09a5df5576ddea411722336102517cbed134cf5940a099d66c470d82",
-    "96afb455b82b3431eafbc4f9e3494ad35c51105f033a327207c6e26d716c9957",
-    "143d0bfa87d33f522a4a6b4da43316fa73377a8530c6fd9a55a36a01efa8d6dc",
-    "0780819650f7cb875fa5e343dcb7c184d3d4c66ceb1d93ef3bec14878da9ec3b",
     "927bf52569606c0f14e309c91798c211b6b87605c0c2f25565312eedab0f1ad3",
     "dd1f1bc202e001e861c8aa4ea271d1191c34af787956d14df895815fa8fd2acd",
     "b3df0ca059987cb7a4d57370a4fa77db80eb06706eeba16b22cc6b6728f006ee",
@@ -4000,12 +3996,13 @@
     "a6d21067e3fc84f88f779f9efceab16cf3998bea021269d292d6f77bdc31dc4d",
     "5e45071df49601ba58b4489d78bc0919574d59f729ec8cc498ad2ab42c79f915",
     "d877b054427ecf95cd232cf46e67dfa7663283336a40c2c4c21e747e93456528",
-    "169a74518b3cb8d9b07646baf8e6490ccee86016965d3126a3f8aa0f40f5723d"
+    "169a74518b3cb8d9b07646baf8e6490ccee86016965d3126a3f8aa0f40f5723d",
+    "1ac0393cb7c9b0c7207b9048b8e916f2e7532184038f1bcf4abf627ffe1ef121",
+    "f5d025c51db3be1a3ba702c2853853a245260dc531788b0ba42e91e34343a3fd",
+    "10d19a627ec15743d7f23953b9bff0b39799dcf52f4368949698d410dff0dd74",
+    "4336fd80b8abf13e38761365106b50b57f1d69d55c0a529c88943d3de948a7d5"
   ],
   "title_hashes": [
-    "6422944bba7d5de1bf8b641b8a9b49bc026fc8aeea3e74a5535f9f0501f62fa6",
-    "a368524b9f67d6098d7db3af5a306090590f01862a4aa3c1321060ebe45b24a7",
-    "777a91934d23046971ba37f285fe5b56924547d49014ea22a9fda21a8aaaadaf",
     "8df8a5c280ae7d8a95dd41c34d238440d286dd9fce8c337667188230c50fe2a3",
     "f82b621ea23bd24e74563480358b2b901a35f5fa95ca9b68bf6cb5a0f0866334",
     "1caaa5235309852bb932775578e82a0b5d8c8e54d6852c85cc96636c2f207db8",
@@ -8002,16 +7999,12 @@
     "85132a5315f4bbf7f6a413d882dd6bb3b25ffbb13aa0a192dbe970d0ca9d65ad",
     "074ec32ed915f6db4d4f323ff00bef40809e6014d2165a39b14637d7b2ef2e0b",
     "357704c093260ea1534b76300bd242e13fb9a5de6d25623d14b31bfdea765938",
-    "d9c5f8003702fc0d45a880e1ee15a0b7a42c1456e27584b98bfd4da8599225f5"
+    "d9c5f8003702fc0d45a880e1ee15a0b7a42c1456e27584b98bfd4da8599225f5",
+    "e5d59428b0817e5e467b5e42a96a30e3f8c15a859f542cd6ad68f15b9baeb5de",
+    "832787e69592b8974299f7cf7edccdd13f4eaf32171a08bbde56c240b38704d7",
+    "972e76a49a27d1bdae0e2d593015f889e733f6df5f3ea6577518166b8a87d4d3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "China PBOC likely to set yuan mid-point at 6.6933 per dollar: estimate",
-      "title_ko": "중국 PBOC는 위안화를 달러당 6.6933으로 중간 지점을 설정할 것으로 예상됩니다",
-      "url": "https://www.financialjuice.com/News/9893921/China-PBOC-likely-to-set-yuan-mid-point-at-66933-per-dollar-estimate.aspx?xy=rss",
-      "ts": 1797294274
-    },
     {
       "source": "MarketFeed",
       "title_en": "SAUDI CIVIL DEFENSE CONFIRMS THAT THE DANGER IN RIYADH PROVINCE HAS SUBSIDED.",
@@ -15004,6 +14997,13 @@
       "title_ko": "GERMAN INVESTOR CONFIDENCE FELL MORE THAN EXPECTED THIS MONTH AMID WEAKER STOCK MARKETS AND FEDERAL REFORMS FAILING TO MEET EXPECTATIONS. $EUR #ZEW",
       "url": "https://t.me/marketfeed/1097155",
       "ts": 1797346206
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Marvell stock rises as BofA upgrades to Buy, lifts target",
+      "title_ko": "뱅크오브아메리카(BofA), 마벨 투자의견 '매수' 상향 및 목표가 상향에 주가 상승",
+      "url": "https://www.streetinsider.com/Investing/Marvell+stock+rises+as+BofA+upgrades+to+Buy%2C+lifts+target/27477042.html",
+      "ts": 1797346300
     }
   ]
 }
