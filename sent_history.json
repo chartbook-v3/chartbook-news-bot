@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797362212,
+  "updated_at": 1797362369,
   "id_hashes": [
-    "791391ab8e4fb20e34bd739b04db59459e711f71d117073ed1ae3390649b963c",
-    "dbc89e618a65a2383cbbf15dead957fdcac1e922db94a6b3cee8c272df2b8f62",
-    "ecb5bd88e53ae0a48730f8c15e9733826ee0e5330cb53c42b1bbadf94837101a",
-    "6da3f4fa924a23c897a55848453ba67b593b9e630624727e355a7b89d09678c7",
     "71d2363f842697a66a80cecd453f846af8ae72bb1083da7d806a7c64170974ad",
     "a9ba549f6394098a74bd0164d6f24d1cc43301c05d71b63c7f4cf444eba5c0e9",
     "3ebbece413c05ba188d0f7a24acf3f30327a60e544638b7c6f715bea10d88581",
@@ -4000,12 +3996,13 @@
     "b5241c079e75704d0744a1486e9623776b031818a05b2ec3bf181eea7140c695",
     "a23d67845bc9e02da0b7d4b9860991aa602abbfd683d2e1de93e72cc59fa1b8e",
     "94d12cd58560cc2dabdff7be0eac9397a5813fc1e829dbda9973bf98c33b1ef0",
-    "208feb7a0d50312c050af1c1bfe7050d3f668c2a3f69145fff93cfbce3aa3aa9"
+    "208feb7a0d50312c050af1c1bfe7050d3f668c2a3f69145fff93cfbce3aa3aa9",
+    "1973446361a8ef0eab5d552422cefd1f75aa6920d1b92121034fd2098a13bba9",
+    "0d3a0336c28ab1de5bcd74794d4c2a18596760adff82ee8b8a871b2b4640339f",
+    "cc833f981fad327818e6eb42826b11bb49d5719a6a0f135927f661315e99b0cf",
+    "d6d0cef98e1f6e53a6f0f1b6b9fd82874c5df7c49d48b35187c9ea2a44d98ad0"
   ],
   "title_hashes": [
-    "c0be24dc034b05aa093950677bbf212794a9a4f7dcd7509431f35b7c4f438cde",
-    "ed37a8f6fb9c2cfbaa9eb537ee9043109d6030f9644cc5fd5ea7a9003027df1e",
-    "f10b622a91a80593f2df0dce8cc55b7804efd519c7e130480bd1919f27dd4a89",
     "9004d06adc20203a7b325a79eb8e8fecb44a908700d00baa1daed8ba5e70b6ae",
     "91180da43d51ec1a64c1a2afac9bc467cf2ec99b6381b200a9d6ef750c066c42",
     "822a31adb3a72ec6883b20c83020937f0ee7a037b0dd0066292141d515a3e5c9",
@@ -8002,16 +7999,12 @@
     "1e3dc60a3d6bf1d1cf2bc8a8e3fa8c876255bd64cad24e87e78047251ec92a7f",
     "936573b84698a342d45e5151a883ef1421249929c8361aaeaf55564b3c0515d1",
     "be4b7b51bb162ff73fbb38fc27a6782b77303a2e12f7d002c9dbbcab94e1c044",
-    "cf87e92827df6baef9144b56a08eeab7362b26cd8d66b83024d1f466d8727246"
+    "cf87e92827df6baef9144b56a08eeab7362b26cd8d66b83024d1f466d8727246",
+    "7b0509543acc4c0730103f9cea778db7f6383c08b38414390ee97663567326c1",
+    "181b6184311501b169e03f0c1f24d0befc32c2ad40abaaa10a55dbf3b57f6638",
+    "8d2d233d66518d8f6cd5c86ab3630fb5769cd547b9b0dbd90abc5255841774c8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "‘Never Happened Before’: Elon Musk Reacts as NASA Commander Barry ‘Butch’ Wilmore Recalls Boeing Starline",
-      "title_ko": "'전에는 없었던 일': Elon Musk는 NASA 사령관 Barry 'Butch' Wilmore가 Boeing Starline을 회상하자 ​​반응합니다",
-      "url": "https://www.benzinga.com/news/space/26/12/64148870/never-happened-before-elon-musk-reacts-as-nasa-commander-barry-butch-wilmore-recalls-boeing-starliners-terrifying-thruster-failure",
-      "ts": 1797309766
-    },
     {
       "source": "바이오스펙테이터",
       "title_en": "리가켐, 첫 ‘Closed DAR1’ 적용 CD33 ADC “공개\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "Sweetgreen은 Meta's Muse를 주문 옵션으로 추가한 후 이익을 얻었습니다",
       "url": "https://seekingalpha.com/news/4682732-sweetgreen-gains-after-adding-metas-muse-as-an-option-for-ordering?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797362145
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Argentina Monthly Inflation Hits Lowest Level of Milei Era",
+      "title_ko": "아르헨티나 월별 인플레이션, 마일레이 시대 최저 수준 기록",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/argentina-monthly-inflation-hits-lowest-level-of-milei-era",
+      "ts": 1797362367
     }
   ]
 }
