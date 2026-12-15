@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797367723,
+  "updated_at": 1797367879,
   "id_hashes": [
-    "c61af520b04eba1846ec91163f2a13b7f95b2a59266cc2a89cd0dc4a75feb738",
-    "94d7800ef725ab94f3beeaaf7b982253c1231053993c98114737ff49ddc4b4bd",
-    "047e75c0b047ddf476e18fcd52b59d74bbca4b80ae5db0844f8d9ddebc5a7a81",
     "ac5fd7e4b08c947e622a4dade4e187c1cabd4e545b2b0f7e1de7c747e9f280a2",
     "d91a45beb1f648626e3c6bfb71403ff4e664b40c8a7f14fd4eb7e6e5089fb34b",
     "6fa8044d408288edc2f3d2fe61b821f6caad766f1a1b52ad6a77a411576b8636",
@@ -4000,12 +3997,12 @@
     "de055939570b34f44104aa2c0f32384489a6a065691f4258ff533292e42fa180",
     "802e2b201b64a92626425fc43563788bcb424946be9f696ae929e1d9d7257a2f",
     "55354631cd9da0c7b8eec555a4655935d0332d6fe1f40f8f0629269b65b22d08",
-    "4d6b1000787bc9fbac84b3d7dc6b5c502dfd21feabfa071492e0bbb4c5580cd0"
+    "4d6b1000787bc9fbac84b3d7dc6b5c502dfd21feabfa071492e0bbb4c5580cd0",
+    "23a65d8f549139ae91943b8fbb3809571b1e0794e001c0c37154a650a426c00c",
+    "e07c184ae4dc72ca363a5c4f715e14f94bce7d7c50dff6961d4c91b439372763",
+    "7c77d51f3698e64c7db8931b5c7e78af3f52244c1494bf9c64409615f25197af"
   ],
   "title_hashes": [
-    "35bf2f6e86751062f7d5be66de1c134018c8805442b6513c86a21d1a155ce54b",
-    "17ee6403a6f80140714d509298a43051c9443930faa33184aa88fccb1e7fdf9d",
-    "88f7b9e49d2e511a5e167eaadc22f7a62715c5bc2da6c1778f92fe8f5bf4cd54",
     "fc3216a962950c9a271e61b62fe02c1404096bf85bf6bd6622814554d9250515",
     "573125f8992885a7ff937e0a8fd2c191aa9273e231248cd3cccb67da538f021d",
     "98c49370604eedd356b8cac5568379aa41f4ad7c17fbe4b1ba69d860d2ca0ec6",
@@ -8002,16 +7999,12 @@
     "1d77ec5ca9d035b3235334cd56a2ec645ac201978e1f485e512b0b6f0cd24b7e",
     "248af630e6aca4157022527af81ade03701ce46bc723574067a71cfe27682a29",
     "f71b23292244725d56393d80030162bdca2d4d24484ac0433dfb60bce892d24c",
-    "2a4efdde21fd5e5062794013e0ab60ea9b3b5c56aef866a3b29a8f900a8dbd3f"
+    "2a4efdde21fd5e5062794013e0ab60ea9b3b5c56aef866a3b29a8f900a8dbd3f",
+    "5ced47317547a46e9a2f283ef42d64d2e5270bfa0688f054997e33e69790b3bb",
+    "aa5d662cfa6a8d657e55fc354fbe91018320437c149b91d01ae30e2ba82ebc3f",
+    "34d3e88d41dfdda06970ac47578be1a72de323f7ae3c0f2d61833c08ff737ad9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Saudi November CPI rises 1.7% year on year: government data",
-      "title_ko": "사우디 11월 CPI는 전년 동기 대비 1.7% 상승: 정부 데이터",
-      "url": "https://www.financialjuice.com/News/9894376/Saudi-November-CPI-rises-17-year-on-year-government-data.aspx?xy=rss",
-      "ts": 1797313479
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "삼성전자, 장중 시총 1000조원 붕괴…SK하이닉스도 4%대 급락",
@@ -15004,6 +14997,13 @@
       "title_ko": "GM, 전직 Tesla 임원 승진시켜 그가 CEO가 될 예정",
       "url": "https://www.barrons.com/news/gm-promotes-ex-tesla-exec-boosting-chatter-he-will-be-ceo-6d898891?refsec=topics_afp-news",
       "ts": 1797367722
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Oracle Bond Yields Retreat From Record as Earnings Ease Credit Fears",
+      "title_ko": "오라클 채권, 실적이 신용에 대한 우려를 완화함에 따라 기록에서 후퇴",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64186196/oracle-bond-yields-retreat",
+      "ts": 1797367878
     }
   ]
 }
