@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797341820,
+  "updated_at": 1797341999,
   "id_hashes": [
-    "564a441ec686101a7b4a3fc4ccad1a31d6c09c390af450b83eade8c7533591e7",
-    "199b52131c84d9ab2cb809b0e534943941d786ff3adcd23bb755124523bbc8d9",
-    "e69c7533f74eadf4818cbab9bbd803849cbd9170a47c7ed36859cb66aecf014d",
-    "d110eeca1be04674175b10cbc1e1f61b1d89c7f1ace3af1af12539660272c2ea",
-    "4c07542b480a2628d3c8ccbdac0831511f3ff73d9c31ebf1b202aaba3772562f",
-    "11b92e6540f638a73da4de6a2c7271402cddcd37439b4aa714c7f54afb9f5ad4",
-    "1653115280b9d6bc19ee9197141e187df9c37d86991fb01d39665ad959d27fb7",
-    "607695a52ee2162b7d2e370a3ffb884b3dd81b407767a90a1e96dfcb25f10054",
-    "6371f9c3f50440830e8e2b20b3efd6ff254b17705b5d42a43fff096b13f22d19",
-    "f5eb8e7806f2ded8a020312957b4a7f599b01d7cceecf7e5f1dd52024a408736",
-    "6a78d686b3445e171d5e3b318811a4a35d584ef095a174900cd4a783460af93e",
-    "3d118ded75e5fd80d883bea61fe887e2e4369bc1707885e411432493c4899b02",
-    "7c6bba21ce2f17f0fb1d3c0d2253fabefec086ac713d45256df72108f5cd84bf",
     "111a4a2633610bace1091c194477e6decb1c1c1c61574b2b8db2828a4e1d4c24",
     "18af09e9c50da60ed0be8c23850bc66e4e6a13097f6aeb37abc91ea568b820b1",
     "6bc74a00f27464df034996be93b8f9780c8fdf62afba44fb7cbe925ced7ff628",
@@ -4000,21 +3987,22 @@
     "6deeab1cb8bd4507ca5225609f6587d3d31ba73d498944465d09e52e8980c04a",
     "2894977f3077a67377b5308cdb917ba668b274559dc3981abfea5f3220852657",
     "0eb532223b3f5107d0ccf3dcb2e8e3a36b2fe73d8f5fe3ad86fff5dc2475eba8",
-    "5616a3bcfba2b1d4612ed6b65020ace07ded3966a4f13cd6d136346bf5cf71d0"
+    "5616a3bcfba2b1d4612ed6b65020ace07ded3966a4f13cd6d136346bf5cf71d0",
+    "9713c7bead98fba15d06d7ca7e431f80e76be6fdf1917c3657230df70308acaa",
+    "04d5649b0905f193db367a99a03a0589b12e5dcb1eeaf293532d94090b7cc0de",
+    "d505a11dad3b272fb5ac1a91daf9543b93855c9e83fab59f7510d8f282137a2f",
+    "052d346efed732516bd3a764d44b871edd784d213e6c9d925967d8ed7457d3b4",
+    "ee3dc730d39db10922e4debf03155753f6e455c369360079adac39cc374a2418",
+    "3ed3f0e2f3ceafb65864cbe1b4408c4e2c2c4939f2dc00c39a3bddb4292ce4fd",
+    "9253bedbc5081bfbfb7d2a6b490672520c844708dafd3e78e0e18a8949349c9c",
+    "f75c53ad4e699bbd0e8b2b110ca4adc32026d94298b508a047809c1f9dc2d3c5",
+    "3b556a3904ce1720c4a4a968076d6c4bd53daa315df3a1182185b824d2888c57",
+    "123037e6b42964163e017767fcfba330dffb98f6f9984ab981d559173acb17b2",
+    "fee58164164de3bd6f01cf6caa7fa4eefd3ebda3052fb8be069fdb1addde5085",
+    "43ba9ed5b593b3845414d29a069ef2365f2bbcb4d5c0ffa974cc08d71f1fe59f",
+    "b9c755535406a07e3878ee7ee3c6c5c1bb4a6bc3b71f7536cb3361ed6423e860"
   ],
   "title_hashes": [
-    "880326e89cedf2d33cd37c52589020319aad61a2fe1f6a4855cf7897b5e1744d",
-    "748341ba227860138750708c261705e2cb3708f4c5ec0f1c0f572664ccff07b1",
-    "d174e2b411d5a354718b614d8597318de2ecec05ab91c8598752fbbdbe793a0a",
-    "bb3a3bd7c73ac861bca2880323dcdbc70bab148478d4297b6f27b6886e5c8bcd",
-    "4d6e7f06c6fdfb42713c06ce65cbcdc749abec50e0b9cb4a1250a9a2ba1f0f51",
-    "a1545ce15e555d727a7585a170a0e7c84c80c6244f7f2008539e3d612a4ca0ba",
-    "13a2f58dd7f98ebf7795b84bb1c44110cfa65b7c9833c19d32b53b245b6d9764",
-    "616ad22fa477c4577478e4736b95b6979c501e435ebf6f1afe6da86f750e3e74",
-    "305b9394e5cbeafe4f2d7321164be23273a7e90b69a4169cb9ff19a33352d496",
-    "fc115a6132e70af50d30bce92cfaa4430434ece36375d41b316a2e46b28b3cb2",
-    "b89f6f0197bdc096fddffdbbc12c5e7c482e24f4d995741d6210e71b6548e28b",
-    "c79d3d2e13be9512b13b0838530c7966b925796a68921cc91611a1e22dcff346",
     "a3a6739674196857142f6512b53901cac18521d0d9191a2542ebae241a28cda4",
     "188719e3c6e451e16020362e9517947a09fbdc85fc0b9dff8bb81967f5c2d3c4",
     "cb85c305ce13d1ee2933915d470e0f2aae9985431c2fad48ce29206ffb3a5ee5",
@@ -8002,37 +7990,21 @@
     "5cebe39bb101cded06cc4ec0cd12d6c976cbd0d8f26b10ad1a5dcfc4b12037c4",
     "caf0f3c023f4f987eabbc233f49d9b7c934b88e2a53978e851c32b55a75bbf3d",
     "1c7e1592dec798a865d3adfdeed2ffc8c660d457ed100f8f5ef6ef4706647d11",
-    "7ebd0eb14d4249a3a1bbc28bbdcfef83a3025f1dd3536f8f0e314aa1367ebd4e"
+    "7ebd0eb14d4249a3a1bbc28bbdcfef83a3025f1dd3536f8f0e314aa1367ebd4e",
+    "594c7068696946b49e4621a60b7c78d68d3e276364d8b3fbd3eea602ba6a641c",
+    "c114841ed39badf391a300f9a679b01122c2593bc6b97197a2d233a9416cdfea",
+    "21323ac1de5474b186c81ce15b9ee0e244b441f47399306a5b85c82373657673",
+    "ebb28785309527d449431207d0d3e8a31d325b4fa96e0d8bc7df9450f5c442c8",
+    "c4977a1e96c5c6eda9bad81568dd1b36a9f4237c8f55947562e8b4ba8e8fec8d",
+    "f7cf508444baf66bef6ba25ce8921e26110a7f75bb531e5da29509e0b6d44e86",
+    "4ea4e446507b6c7eb0be47f43ba6a2429a4dc113d2e23e257ce267dc4ec61e10",
+    "46c66d2b81cb909f58e63ed01c7eaaa25cf242fba7236cc8b3d96d04dfb08eff",
+    "e6462ba0eeba043505d64d8b636a0b828403811f783bf4f0eb6380d8ba25eacb",
+    "3c34988d90b8d2a304376bb4283beeedcc012100a922de1d219075d0f0fec28e",
+    "177179d4bfcacd8a07f0984f8d8090395bd197c244433785f5e912dff78aa920",
+    "e1be5b561e677b4a79ade8872c9cedb70562ffbdbe06ff0cdfc67872a7bb304b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "월가, 내년 美 증시 20% 상승 전망…반도체 쏠림은 복병",
-      "title_ko": "월가, 내년 美 증시 20% 상승 전망…반도체 쏠림은 복병",
-      "url": "https://www.g-enews.com/article/World/2026/12/2026121508195427179a1f309431_1",
-      "ts": 1797290777
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "中际旭创：相关网络传闻均不属实，公司已采取法律措施",
-      "title_ko": "Zhongji InnoLight: 관련 온라인 루머는 모두 사실이 아니며 회사는 법적 조치를 취",
-      "url": "https://wallstreetcn.com/livenews/3215191",
-      "ts": 1797290780
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "한화오션, 한전기술과 '바다 위 원전' 공동개발 나선다",
-      "title_ko": "한화오션, 한전기술과 '바다 위 원전' 공동개발 나선다",
-      "url": "https://www.yna.co.kr/view/AKR20261215026800003",
-      "ts": 1797290803
-    },
-    {
-      "source": "한국경제",
-      "title_en": "최태원 '한일 반도체 동맹' 현실로…日에 SK하이닉스 공장",
-      "title_ko": "최태원 '한일 반도체 동맹' 현실로…日에 SK하이닉스 공장",
-      "url": "https://www.hankyung.com/article/202612159801i",
-      "ts": 1797290866
-    },
     {
       "source": "뉴스1",
       "title_en": "LF 킨, 러닝 매출 32배 뛰었다…트레일러닝 이어 로드·베어풋 공략",
@@ -15004,6 +14976,34 @@
       "title_ko": "iOS 17.3 '건강 나이' 테스트 기능 체험기 공개",
       "url": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/?extended-comments=1",
       "ts": 1797341660
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "This Coherent Analyst Begins Coverage On A Bullish Note; Here Are Top 5 Initiations For Tuesday",
+      "title_ko": "코히런트 애널리스트, 강세 전망으로 커버리지 개시…화요일 주목할 5개 종목 선정",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/initiation/26/12/64156214/this-coherent-analyst-begins-coverage-on-a-bullish-note-here-are-top-5-initiations-for-tuesday",
+      "ts": 1797341976
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "ChatGPT AI Traffic Share Falls as Google, Meta Push Agents - Meta Platforms (NASDAQ:META), Alphabet (NASD",
+      "title_ko": "구글·메타 'AI 에이전트' 공세에 챗GPT 트래픽 점유율 하락세 유입",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64156274/chatgpt-ai-traffic-google-meta",
+      "ts": 1797341985
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "'We Have Oil and We Sell It': Iran Pushes Back Against Scott Bessent's Zero-Revenue Claim, Moves to Break",
+      "title_ko": "이란, 스콧 베센트의 '제로 수익' 주장 반박…\"원유 판매 지속 및 제재 돌파 추진\"",
+      "url": "https://www.benzinga.com/news/politics/26/12/64156408/we-have-oil-and-we-sell-it-iran-pushes-back-against-scott-bessents-zero-revenue-claim-moves-to-break-us-naval-blockade",
+      "ts": 1797341988
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Form 425 Miluna Acquisition Corp Filed by: Miluna Acquisition Corp",
+      "title_ko": "밀루나 애퀴지션(Miluna Acquisition Corp), 합병 관련 증권신고서(Form 425) 제출",
+      "url": "https://www.streetinsider.com/SEC+Filings/Form+425+Miluna+Acquisition+Corp+Filed+by%3A+Miluna+Acquisition+Corp/27476272.html",
+      "ts": 1797341998
     }
   ]
 }
