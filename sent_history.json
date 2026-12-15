@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797350401,
+  "updated_at": 1797350568,
   "id_hashes": [
-    "ea969cccff20931388f600febe6e061a2f29fd3a479c4ee1761d445b209423bf",
-    "a42e2c1badf302a7dab1ac0679acbd212151fb728d9a0042423ad8305f967c7e",
-    "708da896f1af691798bd3d104d5afee7db5a3af02b74527c15b7ad1fa601deaf",
-    "8e05bf86ae12d3529295ba3b769879b4cac507567bb03f84b947b199713a6355",
-    "ed27149c04042745793d3cdee355294c1b2eecc7d78b76b0f25c211703560ac5",
-    "33f33076324154e6979825e0628c058f1ae66f0115e67e7814d15a63b580403b",
-    "e6ac84dc5112793caccf145c35ca49f1996b9f268d62cc2bb24a9a895394ec57",
-    "066eb452d996c10f9450cb1046b59af5ef505e8b3696712b0cbd2dbe23f9044c",
-    "8af18a1ae4788de52460d9161c9294cf14fa201184585d63509ce5993527cfee",
-    "870df1439b099a1b81b83d7f25fc3383d31dae35ea464281e2b22c861cff3cce",
-    "e6c75a065fffba3ad109781e1716881e6648ebc87f4dfdf91db1e719106f67ea",
-    "625a55ac516d83aa7444d38903d19c262e8986bf10ef8eb7b10c4d33b7625d6f",
-    "0f8928b4c38fa6c805e7a969f2c5b97658342c7cfb72c4d772e9ae250ab07b14",
-    "d158aa2651861de18cbb1019df747bdfb0e4aa6eb37365dddf44e3bf5cd8ebe5",
     "d4798abd5cc687c6dccb98a3e11fc46f29b599c2dcf6099071434eedfee1da0f",
     "3c657b48e1aaaff15a685dd596a9b793f789096b3cbc6f7984b936bd94811e02",
     "92d7a8f69986862f3efe5f0e0cd486d4e3dd24ace3624050656638e6a36c14fe",
@@ -4000,21 +3986,23 @@
     "db7aca0fe1c91073eadae01274c556ef2364c4946db652b0a989a745425c8545",
     "af8ec35b69c064affa05e0fe3dabc9ed2c0d216323c512afe536c7a0461bcf3a",
     "a4c04179cd9969ac3c846bb190bc9f21e36644224ef85d89ce764bb7362c7e0b",
-    "e20856fad9b820990bcb90d3aa7bcfad8685f458361ab93ec17cab5b1ab57d5e"
+    "e20856fad9b820990bcb90d3aa7bcfad8685f458361ab93ec17cab5b1ab57d5e",
+    "de26b3d9a654c5d4c6acc8d2ec958304283df97759c427475f9cb1f2c2bded97",
+    "e15a0eb567664388afb12ad2359d610ee89eef9b3347f93682bae3e6d3e6475e",
+    "d57ffe95caa6b393c60e904ffa3f35d624234e22a41e105938f40a9bac61665a",
+    "9140956b30fb35c2a94b291397cec61efdcd05f1821e1f902410835e08e02062",
+    "a6dbbc4fe9485abbc49edd954fb9feb0ef51f917ff48b18dd54ccc50d93ac959",
+    "c35c5cd8ef3b3621828b3d2ee1c58fb443e770d41bb1036d3c6080fc320df40a",
+    "10f8601e992a73c45cd44fab79a9c029f48de9bcfbb22350fa26bdc9a82a5366",
+    "fd69b772bc9f5cedc99c862028c7e5e17cf5d47b642e2634d09d5a3a0306b63b",
+    "306c2d3f1b2694c2990be2abb65c6de1256d08f93357ef47cabe53b315b138c5",
+    "acb86a9c10beb8a31307ed81920ccbc66c907892aa6ff71f91270cd01b0bf514",
+    "9b0360539b60cbcaa29dc5cb2dec097c5ba7a7e99ece3fd78b1a01ca837d885d",
+    "0810bdbb0f0ec991a18409e798b14b9679b15bac0cf69bb7d966b0d5ddf1521d",
+    "fc6e4ec5cd064467bf063c816e9504ee9e22236abc936f63511567421685df43",
+    "a9aeb92b1fe0f43786989303931b19a65364f44645d1455412c104897404419f"
   ],
   "title_hashes": [
-    "865baefd81696017fa68790dc2bc75db6279c4c8f5f80e6384d4b0a94e506fd9",
-    "1c73a066e93dca9f052aacbbd003a808c853c19aa5e892ae33cb3d3b49c148a6",
-    "c223190da90f874bd03bdd09a203b0f2f70a447707f68fa7ddca209064f58270",
-    "7ec1487ba5e23baf9dc9026251b41319790e51eba166a494316bbe0ba11643d2",
-    "119a3e68be2c9f0be6f6b4bbf8a32167d9dceeab322bfb4f1ee59435f3a9e51c",
-    "8972330606bde339a6ae88a24027d0f59d7a1aa86a0aa402ecb40877a77abf99",
-    "5af1f57944f8d3e192a40221197d0758a2113fd7433672aa18cbebc4d4c9cfb5",
-    "0fce5f3577fdee638cd50769c53e2948cd0dd3ed0ad4ad807a8ee14a28f810c2",
-    "d0bc14f757effeb14e9d8561dc5bf9d8b2d0b4451ca5e71d91344fbe299ab1b4",
-    "3018b204c401feceffedf35a5fc0c9b6c5d8675294f29e10f21ddc7fcb1a048b",
-    "c8f946a8e76dff6bd63ef2dd7a618db336db8c14eadcd339f99dbce49321616a",
-    "f0a7853b8e4eb6cea15f400cfb2d7c33b8dfc2ef5f7ca06969192ee290132e98",
     "2722ae0eb8f68e622d0235fa0684808fa5df60581d94beb1005061400c7295ef",
     "c619142328432c90185bd28ab16cd9e9db9100a6b5219e63c10c6a92a6fb7438",
     "c4d18f8e2edaf945547220032168286357faf00a9937dead85aa3ec042ff01a5",
@@ -8002,30 +7990,21 @@
     "17b18ee3d03a969fdf1178e42fce2b96a003aa9acbb290842bca5c5cdf43afb0",
     "b1ccf28a3a3a794eeb0d6bd1616db7d41508d153acaeee6e59560d0e87751227",
     "224366bc53931d4b08b59999c4ad2fbaaea94fc72bc277ff1671c4195d9bd186",
-    "baf1c7b4bffd0e07b709c41ae83eef4f941cbd67b0cf16b6bb8c34d716d5689b"
+    "baf1c7b4bffd0e07b709c41ae83eef4f941cbd67b0cf16b6bb8c34d716d5689b",
+    "ac3cd16ddc18068102c77aea2722816ae2444736e8d6e0a9176d90d3a67662c0",
+    "bd7832f21c4e465e17fd77a0089d2e1a43f361c8e40e959ac21d251ef3ebfffe",
+    "642c73ecaaf9e594f98d90e23999262261553462b195a06d7236ea3236f9b144",
+    "2b366121655231bdcf473f7f974b02e1217fc18fd4c6cb7b064a71bd6a4d6308",
+    "b668ec612eec8bc4b83f37fdd5a638316b30b4237838bc498dc7bab67e5f240d",
+    "eb1bef1ec83519fc50eb504d96291a39f409f044c7973dc9f1e3853eac164adf",
+    "1597234fc625d1af089792245a15134dae6439fdbb6de060699be1bcb735df24",
+    "faf45e66232a39c7578d984afb500d719fdf3160d94ae5a80cf60a2775c052f2",
+    "fc6ae3b2dbb0d889c5cfbc70e8d87c8773ee5183d0c5ef09ace8907391919a02",
+    "20bc8e6f43f536b93758cb6d11e38cc1e4180c0e2cd4b94c8a26f9a903dd4a93",
+    "15c94bf47d324e6aa45533b802cd4617572502eea235ce1b054809aa0556f0a8",
+    "64c76ef819b5df1d8a4cd295f866ab72635714af9ae246ffb190b3fa16fe8275"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "人民币兑美元中间价报6.7066，下调9点；上一交易日中间价6.7057，上一交易日官方收盘价6.6877，上日夜盘报收6.6959。",
-      "title_ko": "위안화 달러 대비 중간환율 6.7066위안 고시, 전장 대비 9bp 인상(가치 하락)",
-      "url": "https://wallstreetcn.com/livenews/3215236",
-      "ts": 1797297439
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA'S CENTRAL BANK FIXES THE YUAN REFERENCE RATE AT 6.7066 AGAINST THE US DOLLAR.",
-      "title_ko": "중국 중앙은행은 위안화 기준금리를 미국 달러 대비 6.7066으로 고정",
-      "url": "https://t.me/marketfeed/1096682",
-      "ts": 1797297441
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "China Puts US Carmakers in Crosshairs Ahead of Xi-Trump Meeting",
-      "title_ko": "중국, 시진핑-트럼프 회담 앞두고 미국 자동차 제조사들 십자선에 넣다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/china-puts-us-carmakers-in-crosshairs-ahead-of-xi-trump-meeting",
-      "ts": 1797297523
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA'S TRADE-WEIGHTED YUAN INDEX ADVANCES TO 106.07, MARKING ITS HIGHEST READING SINCE MARCH 15, 2022.",
@@ -15004,6 +14983,27 @@
       "title_ko": "메타, 오라클로부터 GPU 10만 개 확보…AI '뮤즈' 개발 박차",
       "url": "https://www.benzinga.com/markets/tech/26/12/64167662/meta-muse-ai-oracle-gpus",
       "ts": 1797350400
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "국제 금값 0.9% 반등…美 물가지표에 촉각",
+      "title_ko": "국제 금값 0.9% 반등…美 물가지표에 촉각",
+      "url": "https://www.g-enews.com/article/World/2026/12/2026121521424033459a1f309431_1",
+      "ts": 1797350562
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US TREASURY SETS $100 BILLION AUCTION OF FOUR-WEEK BILLS",
+      "title_ko": "미국 재무부, 1000억 달러 규모의 4주 지폐 경매 예정",
+      "url": "https://t.me/marketfeed/1097205",
+      "ts": 1797350564
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TREASURY PLANS TO SELL $75 BILLION OF FOUR-MONTH BILLS AT AUCTION",
+      "title_ko": "재무부는 750억 달러 규모의 4개월짜리 지폐를 경매에서 판매할 계획입니다",
+      "url": "https://t.me/marketfeed/1097206",
+      "ts": 1797350567
     }
   ]
 }
