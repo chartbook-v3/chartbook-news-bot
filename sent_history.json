@@ -1,29 +1,6 @@
 {
-  "updated_at": 1797300638,
+  "updated_at": 1797300797,
   "id_hashes": [
-    "930bde70638811b15254c9f800ab523a258f3b4b96eb859c3dd8c00df873a42d",
-    "faff7446aebe94bcefbb2586d538d06f783d682c6b7489f674ee62b2b858649b",
-    "855c8627c414c6d20255f6f41ff32f98798a48839f1f3933beabb0c46e99564a",
-    "09f1b6700dbe46aff381240329e23f4c2a768d23784120c5b2f87708210175af",
-    "14a1a7c6db7db4cf54420b2f5d2734d4fbc0fbd3346cc9a930ce731bb6a29b04",
-    "a7930bf4202a065f4ce5b7356f396f4bf4bedb3bd9e2c4b062371d8397441a69",
-    "4971135b6dd8c41274ecd457d1b000d3fbf0d74b79edc81f74c546a47ee3ae9c",
-    "db0d8fcbf51261316a354a64da3ee68b4e1bc42c8a44c4c6f658c7cd0bf9046d",
-    "ad0da8050dc9af39e4c2b8b5f05947d02569c3cbf34a2ce068acdcb1f7daf3c6",
-    "48956c5322aafab850248437b69b112f0920f8b0c8d0abf72b4bd41b92939f7d",
-    "e0a73c9a313d973920d123580fd4030ab33f7797bf3ec3d7321f4d7f61ad8714",
-    "163f61a6b7648c9dbfc6d272e230934ee63bdfd61e4956033475736794f4110d",
-    "01d8cfea12efe94d0e2ab4e9222f33a68cb04a6651ffef9a0e7baccd6f73dbc5",
-    "cac71805cd9c28806758f904845fa0a3109d0c5574894ca9f6bea53489606833",
-    "ec2f69c8ff8b1829b6913e24003c91b0b45e0185f2c5c95b17ccf9a0c86409c9",
-    "34979aa766bd90e31e05207d8c74a1628ef101c54d268493411227945a5fe8e3",
-    "618472d53725ebbdd6ed7393df393c1b6b830f22aa071ca467ff6008a0677f9e",
-    "588befba0a164784592747c02ba757b2ad09f4aca116e568862ef87cb0adedc2",
-    "e6cda582d6028f3ed252deebd480d0b6d468bcbb27eee6ba488599b3f14693d3",
-    "fdc0ff6e6b7d464913a8443fe59513d44c941f1c2c4b0e795991af374cebb82e",
-    "9d60ce1e4feecbde7db4985b1c00f6fa51a861fb71b9c52c461a80f88f5aab15",
-    "995abd9353a761d7b07239a13d82229901577fb8588c09d91a6dd248b4add426",
-    "90d123b8739ba217bc1b4901b71ddc8c53b06c687eb3737ad76c1f548efc6b4d",
     "1089c4638529ba14c0e5f7866b2c25dc0be87d2ed0924e083dcdeba835383c15",
     "e718ca441b11025775df4f91bb35a4d3395b4e876fd40b935b2fcd32edf9d6ce",
     "dc924d87f29658baf8146f373dab41fd617b87aa94103c436e48755fac66c45a",
@@ -4000,30 +3977,32 @@
     "adf55d95d6c115908ea0986168e07054641171253155fe48eb5e872c1ec53530",
     "144682536053195311a27c9634bb5f73c5dccc51d0b883da2502ff88b9a121be",
     "fa54d8ab2ddd386bcae707fa7ba9c2af30af2efaa0bf9baff26bdeff51fd1d0c",
-    "648281b9e8cad1eed283bcc14764f85909032bf95693393e29f0517648d208c5"
+    "648281b9e8cad1eed283bcc14764f85909032bf95693393e29f0517648d208c5",
+    "0e391ad90676d86101a0548be34f2e5a33bdad1780bb1fb0e56204108bbb9587",
+    "7db8a79c0135976c73be32fdfdbd686f53b3ff9ddbec2478d7a3963aee5108df",
+    "68cb895079e607ca0c3f70b16398a2aaf4916623d83fdbdfb7fd6ac632c9763e",
+    "73b448e081db1b55f36fa61e69b9756b02ae165c1faddc985fb2acc032da1b3c",
+    "84665136f20599dcc30a99682d1f7877f0c430ef8b67fdf97003a0f74990263b",
+    "f31a80852a4ddde6a1b1cfd545f2ced8ef95943929b2a2584cd6b00f8691ba62",
+    "5df56a2c6f339226dbc356709a756527f984c8898b6206638b5c366f64631bca",
+    "8a2095904140e06e7b249d0fdbcb9aad7eb2aed4c276d05a403e312b4a11808c",
+    "ea57c60afbb734404868652cdf8d19ec1ec026a1998550aa1127d7285e3c3951",
+    "ec2ef8eafaaebc0db7dba56c5e3122cf760460f8023bd0e3984269588097aa0a",
+    "8e95be125da6a33393209635a6d88c8f74bc6df98f7361d129ae9dc50175ff38",
+    "f234a292980205ee0758dc589c4b51c9308c2b845b51bafa9884d5f77077d058",
+    "ce11eec1b2d8ab8e60553d159111213d6d402f8205c86418a87f57d6dfb9ebc0",
+    "4f09f21aa5f9d5b6ac23b1e3e0b23edd57db8414257bf3b9ca5d59035ce082de",
+    "968cd3f95c2dacdfbf5d59d7ff7375e70514dcb8a1eb4bc11df3ae4810f376d0",
+    "f2d80204aa6fe8852a090730ab2a436d090c16be9e0c06def062b606bf0f6c0c",
+    "569e5ab5979f233c99544fdd9c907eba0bf7c974e43eb4a49e27720d4027471b",
+    "3d27e68fbeeea76ba7e0af53575b9e0946f7b58288079e4cb62db2f2c2a1e2ae",
+    "2d218b5a6ebff7c5518edd0ef1c8c985497bb054089814d11d2ad218e1161ad9",
+    "b5df6068622f158e0ca2a13d794fdb292c92ac525809ec69bf70b9ffbd832777",
+    "b13e15a21dd5d6de2c95eec8afb0be1d32d060e051d05e0d7461eed84faf3605",
+    "88aeb118e9da08ef16d2b9c36fd803c49ac9cf6214e6d599f99c366371bc5891",
+    "1703be0c78d38e048bf5078ea260a6c42578f366c3cabd282946e004aaad5200"
   ],
   "title_hashes": [
-    "b10c26c364fce1abf15f3a8b104774e7244cec5ea578dc160309b382bf99d446",
-    "fa7098f5b9935fbcfcec869b2ccd210a2d63219b6c48002e9fa443e8ca0fc44b",
-    "b2ad621df1024c2dec5c0831a4445f8815e89ed6ad142eb631b50b28ac05da8e",
-    "407d4ef89096e2c746700658972ef93dae21e260f985bdad69f16ebb552210bd",
-    "fc655ec456e76a1dc5943be4b7a259380a36d8c118a47ef794c261e194e786d0",
-    "d33dfd323f7abfaa1bec32c3263e4589a62dd9f9caa4de346c7e04cd66a089b3",
-    "b7f0ab92515835bef10cedb3d0b7a50c3057186de817de8291fd7dc13e270eb6",
-    "159e9a69cf5f0d9691f8decae03d4b2902856def1990be7eb58023ffd2b5e672",
-    "a4ac7e9068584e502bac486b776ba4132a4d7f2de0e36c11e2a8c9c0433eda05",
-    "f2582fd248f8e0544ea4444c22a0bb3b20ad3ad82d766cfb5442166e1884b2e5",
-    "285c8358e1f7a491369edb6ca7f0a011cf0cee5ef62389de3d580cb1654a20f7",
-    "539abaa92a09c30dcb9f3951da4e0f549ae041638f0fb9d22c064bc5a2bc49fe",
-    "a90df559abc2f90794a74d9c44e454d643dc0fdf668918445d09d692a11bf3e1",
-    "bef496ff3629c7af58a5a76e95cd4435969bc5dd6c1023b6f7bdacc49b56912a",
-    "ce64be64a52bf8350339e7a718a520375b46d49cafbb4e86113d5cc89772ac7b",
-    "4d4922966fcc9c98d3bc304b7f7b66806db5050ec2005e0f373f9197c3db1517",
-    "cf44a7b3b223b0b8bed10d52ab8fb87db15f701fcf9c40bb881a02bd6ebbc585",
-    "eafbf25d782e1c20f2fb178793bdd31c1c59c1a91dbe37e6f226a9eb59012d69",
-    "bb87dee14376a4b31af0008ca93d4c643edb1718b87ce3d934504d22db90b494",
-    "ee3eb9caef5481d404ef30ee0c6f554beab440cbc0136b7983556c5788bdb016",
-    "5712463f60a3d62f5c73ad6a174d6f4977adfeb85731e8d20a1a30abc6fd401d",
     "41d3f3dc7e389e87ca3e33caeabfac06683aab70913b29d797853a461c1a0820",
     "8b9f916959f1cd5635c8ca3c1d83ae5d51d379db0fd85caca1f61e044c28bc2e",
     "0ab2aa4a21de7efc5823678f4f003e65cde6f256b137a6301d2f98ffdd3434f0",
@@ -8002,58 +7981,30 @@
     "0e54e679a1003f585145f6ef693183605c5bda53572e892c8fe1f427243fd942",
     "1d9bb9af6fe1fa3a89b2c14decea20df292bd9e697b80a2f21fe42ac9bfc264e",
     "4beb1c156de772fe3649688aa8ac4f745999d0a2fff14d8ae6d1a0bfa8780046",
-    "4efefb36083c369b3c97b52ea2c0b379590e821e915e6c2b78bacb1f70a9a428"
+    "4efefb36083c369b3c97b52ea2c0b379590e821e915e6c2b78bacb1f70a9a428",
+    "2d16c5b6f555a3ce09bb282ea66390f230c70b10830b486822e84985db11200f",
+    "7171ea4e66ba9737e1e9a21088e79aa208e50e0f4feaced0eac6d2d8a73350e3",
+    "ff93615eeeb2a689ce6389a6b36dc25563490f8a0c44826385886d1466e373d2",
+    "00de70a30e1ddc9e9ce6fe7a5ea98b41817fc95708d95d20bf115cd9ec133f33",
+    "5c4534514f1a332be19d3a3d27853f1979163cdad154eac425e7a4fd8756d1ae",
+    "55611049e9cfbda18038eb3458a3ada09bcc6262f0211adde9e14743fb441f2c",
+    "68a4fdbdb2d0f20a83460935eef21ddd8df12dab92ca1308a8449621947c6112",
+    "aa41469005a7fb561c3b9b454b165c34c9037b5eeec315e328b82dc16b4ad296",
+    "e8c62dda087340fb7eea55c34f1b5855f3a965b10cf1b7ce74b917af81298002",
+    "4303df0ffa804669d4365dddd770773f26e19acc45ca9a7db38be83df952ee2f",
+    "36fb29dab70875b14828d19c500a6f0c808b4a41fcbdab1301410667aaee6e9c",
+    "65ceeb30ef1825eacf33651f6c38af8ece003c94c55b5de9dd67ee378ad98410",
+    "f7a8d22133b271e4c1a2c13e5e0da14b8965be76e16a5e17ed7f7e88798c9935",
+    "fde9caeb11a6b484c115d9ef89ae92eba157c42fb9556357922a771bcd72fb89",
+    "30179d3375b775a65ac52a9b5bf1a8b848e37f91b24d89d2240f64abb0fafd9e",
+    "b8cbac56e0ee0101ba7470868f16a6c1fe8dbed51b4fa0333afdb90b4544903a",
+    "104b774f9f618b9ae9a6979598a562136c056de3ee5d493964be041d738a2cf8",
+    "0709ca1bd5de9d8e7a48cc17d7b6ba793eac5d54d0892a139c0a7535b059aff3",
+    "b13691372e1ac8a644d0aba4666df01787e1bca0f833182f2e567c3623ec31e3",
+    "b1122e23091b85993be32dd9d90184ef683f9f27eb98affe33e5b586e8a16df9",
+    "475bfa1911e8c7b17e3cd24f3ba90141ff576a5b1c77ea5834f3921c1a685cc8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "이정현 숭실대 교수 연구팀, AI 보안기술로 6억 기술이전",
-      "title_ko": "이정현 숭실대 교수 연구팀, AI 보안기술로 6억 기술이전",
-      "url": "https://zdnet.co.kr/view/?no=20261214204022",
-      "ts": 1797248593
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "中国-埃及经贸论坛暨第五届链博会推介会在开罗举行",
-      "title_ko": "중국-이집트 경제무역 포럼 및 제5회 중국국제공급망촉진박람회(CISCE) 설명회 카이로 개최",
-      "url": "https://wallstreetcn.com/livenews/3214926",
-      "ts": 1797248598
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Canadians Want Carney to Wait Out Trump on Trade, Poll Shows",
-      "title_ko": "캐나다인들, 트럼프 2기 출범 전까지 카니 전 장관의 대미 무역 협상 유보 원해 (설문조사)",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/canadians-want-carney-to-wait-out-trump-on-trade-poll-shows",
-      "ts": 1797248747
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Meta, Cloudflare, Micron And More: CNBC’s ‘Final Trades’",
-      "title_ko": "메타·클라우드플레어·마이크론 등 CNBC '파이널 트레이드' 종목 주목",
-      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64110016/meta-cloudflare-micron-and-more-cnbcs-final-trades",
-      "ts": 1797248880
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Why Is Elbit Systems Stock Soaring Monday? - Elbit Systems (NASDAQ:ESLT)",
-      "title_ko": "엘빗 시스템즈(ESLT), 월요일 주가 급등 배경은?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64110063/elbit-systems-scores-500-million-defense-contract-from-israel",
-      "ts": 1797249034
-    },
-    {
-      "source": "The Information",
-      "title_en": "China Removes ASML’s German Supplier From Export Control List",
-      "title_ko": "중국, ASML 독일 공급업체 수출 통제 명단서 제외",
-      "url": "https://www.theinformation.com/briefings/china-removes-asmls-german-supplier-export-control-list",
-      "ts": 1797249346
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Ifo institute cuts growth forecasts for German economy as inflation takes toll",
-      "title_ko": "독일 Ifo 경제연구소, 인플레이션 타격에 독일 경제 성장률 전망치 하향 조정",
-      "url": "https://www.reuters.com/markets/europe/ifo-institute-cuts-growth-forecasts-german-economy-inflation-takes-toll-2026-12-14/",
-      "ts": 1797249355
-    },
     {
       "source": "이데일리",
       "title_en": "[단독]국민연금, 성탄 전야 기금위 개최…국내주식 비중 손보나",
@@ -15004,6 +14955,55 @@
       "title_ko": "26년 3분기 삼성파운드리 2위 리드 0.3pp로 축소, SMIC 마감",
       "url": "https://www.digitimes.com/news/a20261215VL201/samsung-smic-samsung-foundry-revenue-2nm.html",
       "ts": 1797300637
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Kneron says NPUs will accelerate AI adoption in the next industrial revolution",
+      "title_ko": "Kneron은 NPU가 다음 산업 혁명에서 AI 채택을 가속화할 것이라고 전해",
+      "url": "https://www.digitimes.com/news/a20261214PD241/kneron-adoption-data-ceo-development.html",
+      "ts": 1797300665
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Huawei Ascend backlog runs to late 2027 after Nvidia cutoff",
+      "title_ko": "Huawei Ascend 백로그는 Nvidia 중단 이후 2027년 후반까지 지속됩니다",
+      "url": "https://www.digitimes.com/news/a20261215PD200/ascend-huawei-nvidia-2027-chips.html?chid=10",
+      "ts": 1797300673
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Oracle's AI capex set to slow in second half before Vera Rubin ramp",
+      "title_ko": "오라클의 AI 투자는 Vera Rubin 램프 이전 하반기에 둔화될 예정",
+      "url": "https://www.digitimes.com/news/a20261215VL200/oracle-rubin-capex-capacity-2027.html",
+      "ts": 1797300681
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "财政部今天开展国债做市支持操作 增加国债供给",
+      "title_ko": "재무부는 오늘 국채 공급을 늘리기 위해 국채 시장 조성 지원 사업을 시작",
+      "url": "https://wallstreetcn.com/livenews/3215289",
+      "ts": 1797300725
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 \"이란전·우크라전 끝내고 싶어…젤렌스키도 노력해야\"(종합)",
+      "title_ko": "트럼프 \"이란전·우크라전 끝내고 싶어…젤렌스키도 노력해야\"(종합)",
+      "url": "https://www.news1.kr/world/usa-canada/6386757",
+      "ts": 1797300789
+    },
+    {
+      "source": "파이낸스투데이",
+      "title_en": "한화시스템, 위성 8호 본체 개발 계약 1,292억 원…계약기간 2032년 말까지",
+      "title_ko": "한화시스템, 위성 8호 본체 개발 계약 1,292억 원…계약기간 2032년 말까지",
+      "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=407133",
+      "ts": 1797300793
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SOUTH KOREA MAKES GOVERNMENT-BACKED AI AGENTS AVAILABLE TO THE PUBLIC AT NO COST.",
+      "title_ko": "한국은 정부가 지원하는 AI 에이전트를 대중에게 무료로 제공합니다",
+      "url": "https://t.me/marketfeed/1096735",
+      "ts": 1797300796
     }
   ]
 }
