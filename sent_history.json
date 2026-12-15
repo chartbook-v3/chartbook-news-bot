@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797319613,
+  "updated_at": 1797319779,
   "id_hashes": [
-    "fff8df87027e740a08bd596577b73d06753f024b3a98418fc57b766336e4a5f9",
-    "1fa1671776d932a93c07a5f51c0d4855c60c4782ed2dea951710299c60a3cc15",
-    "61f1cf8b097d341ee1ffcb98f3a24b42a69216d973a2057ef0f12f9fa6c9781f",
-    "050329dfdeba5b9f8066f5a5b83a3dbae8e6605a7253b6d7d06b28cb19b76b79",
-    "168c1140544b225fe80829c5b69dd1df4c9b7b50855cdb10e8f399a18df5352c",
-    "70976869199111868a778e1227cecd2ee870d86f08e190ad168a214be925c624",
-    "f20d187dd50fe84fa0aca1e448f45bd2b3deab9344a1fdc501e6267d3606b98d",
-    "d270b777cf08ae5151f8dc6b6d100dfe0c5142eab2254943a940f51b701b54c8",
-    "7d0129a8ce65da33b56edd569fb82cd469e0f089f4acddc4722350a9253fd04e",
-    "f492ae0bd87d5daf66c032e0208995dae2dc1f076dce4502fb6f1683ed48d4c6",
-    "64556d83c2544188f78647c862fcadbd5c6b69bad9bbbf53f3eb541ba58aaafe",
-    "52d90a3d582893d91c70c991ca342bd9b69a841f110486038cff044130ad1f27",
-    "4803a8c6de5a8695097922d8aa579b12d3530512ed7d417172d5b3186b7a879c",
-    "9a906b1ce4a2fa15fc1b8bf0187e6d2edbb7ec6e954800b14dae2f252965f4af",
     "20b42fb55592d223ec4610b6168287a825844fa77d4b50c402c798242278550b",
     "a7b20a00f60c77c032b8a6fb5bf25c74a6c82c970751fafdacfb56c3b33edd8a",
     "0208df918fef300e5dab7247dc1034882e6ef707c2be9a508e23fe19c89559e3",
@@ -4000,22 +3986,23 @@
     "eb60082c3c06485949e7e8a9cb605f9480046572bc1548c029423eb60a075879",
     "2edd61999207976629a25c6fb90d5fec916ae0fa0ef9de45905f0164cb48cd1f",
     "5fbf968f669b45ad7fba1f331361afc839f1918b323b7e0a57cdf0b62b18d6fc",
-    "70c91f6b1200829fffceb466876c59d41e25536f557a0e72c2c212f17cd321a2"
+    "70c91f6b1200829fffceb466876c59d41e25536f557a0e72c2c212f17cd321a2",
+    "83922be3fbd2f4a6701cae80835009c413e8c12cf257e4c82cffe20b84c75d8b",
+    "d8171bb14d3838e13f116143d1011fd667214f4ba07452b735f06c30044d8bf1",
+    "041b3aaca2fc7114980ecfbe6d4b0f0c4fac6f7d863fc2143655afce461f584a",
+    "0cacb5e31ec9722fac7f732002d1a1426da4cae9f23f77de6b8437cb0f0b367e",
+    "cef4dc6d1735436eda3af8c15310fcdc27ab1e49d6df76a33a183a3d720a0906",
+    "8a6e21860b24e9f558d66bf43c52bb0fab6bd32e7716edab230b52d6ce07684e",
+    "bdf5d33a56fbbc4309ef7b5c2c8d7724cf602b8e82f4e385b3c8f5f4ff262577",
+    "eb672c97563c468b6b430880713c37edb7f6cad934d49ec7eb5f27d02dd57362",
+    "76e15e4d6bfc501adae6acc372d1fb641f9ba28e0c558b4cb977941ab6d3c98a",
+    "6ab2aa1cc0dcee98381138f7de28b0ed6463f3b35c9d3f7eba31ee71101c73d6",
+    "43ca8c6e683ef7ca62602895cd28e93eb17d870777926c1d5ccc2cc4d10abd42",
+    "ddf13efd723c6f6f61065957876775f0f14b0b7e700c00192eb1dd893a2afe12",
+    "81cdb0450a3610da836d00b160e5a55446399fb93bb699bc0d7b1bceea2a67d1",
+    "4b2f7b85f84744421f3a227170158f7e0f7bce1324a1d1451bb2ea6e19c1c11f"
   ],
   "title_hashes": [
-    "e4880a39ee8ea648027ccbf9eedca796830d796ccdbfb192e4fa09243a5ca046",
-    "5dc23564dc913733e51abe233471b6428353eacd2d06bf8144775e6db250edb4",
-    "7b3b2d72a4ce4ad3be0ab01fea71b7097f6a5cd3b14ade212f46132f5a242426",
-    "fb54ebf24ac11ce69143fbbdd75e6f70d6adbf4cc6e72e062169b46a84df8f82",
-    "21b221d46a0e2fa8f97a9dbf4376351154fdd36404e8662d9e160cf236fb1f08",
-    "68777fba9b133f03636af7fc346e9896fa64d69dd927b3857f5a8b94e24a9489",
-    "058f7da8a53d5cd1cdc31139429707fe4c09462e4aa71717ff1f3dca91e2ff5b",
-    "95875a124b40a8f93ddf1a98d004706204f5cfe89e0ae83f3de0695f8c4b6e2d",
-    "3d090b8d680e9ce54794220d06c3c063249638b9ab99f064f30f557cf8a87523",
-    "be63efd7c5a2c46069f6bfe2fc10a28eaaee8ae54a678fc201c4d4a19db3878e",
-    "165bd647c19ec693af61429b5acb210509e93e23adf678946985df06b92c0d0f",
-    "0291d694782a7a4fb5103c7234f02cd4f89e902797049384a5b2029dcba80fd8",
-    "a029e730b2f2a8bc7bfa569ac1c9d253f7e32dc284262f5ebcc658d31bb84cb7",
     "b6371de1d9dcf7385e4b8d096f68686c157780df933c1c2cc07861132b7c0341",
     "f171d2427e0abaa9688f835571d1e05b87bc358ab3c7793b7e26ce944365cf02",
     "7defd9cc21edca8d9df8d42691531d388521005858b7146568fed958d9451723",
@@ -8002,23 +7989,22 @@
     "1defc361b6ec93b6e9cec49b494ed490583b1af555aa741ed5f6da2aa3234766",
     "83f60233f4f4f8a2c655a544e9881b2e522d6eebeab43d860bca4c6c01a276ee",
     "6b425d8a05bb5e37d03688827b4e70d2ec3b428b018d7a1c0cf9227fc9c8b22b",
-    "142ae4553227ce0329f578a626aa64ba7f4d1662f98c36d44eb446fafdf9127f"
+    "142ae4553227ce0329f578a626aa64ba7f4d1662f98c36d44eb446fafdf9127f",
+    "3035d0546982edabf18f75aae564e7121b19e0c9321214867ecdb545afaa4855",
+    "59b15b847338e51ef70ef32b29fd46ce3f042dc1633f8c92751ab88c10443d8a",
+    "5c6e7ed335f58cca39b602120db0f91940ea2bf45ed3fcbad5b58546d675df6c",
+    "f030a7b23457d4034aa67c3b0dcf9eae6625ffcd551fe238d185e99fef9f0b02",
+    "4607be9d07161ce5a6c6e1c2b5ded7856bac9f489094a8b954b9f653f61b158b",
+    "c5a0be08251b6bd95fec4fb8b5caf2512a643271c55776a279cb966c9b246b9c",
+    "3a4ea1039626b8ea1670c07c2a21f5951222b1f6ef0ce5068142b3e819991472",
+    "a8e85e80365d96c48dc1bee9eea95609e6fd9824b50b4c32b10bd816936288a7",
+    "ace1372612b72cf21f297360c4ee00578252a182a1e414f6c74e9633d75d9d8b",
+    "1b5c44b6599846883ea655edcd674c8aa52be127905246f7804dd301b5388ce2",
+    "3ffddce198477b3fb1b2c5648aff4e5f0a8c4186c68aaff95658d54945d2c89c",
+    "0b86c63de1158ee5eb8d958480939f56ee3f3fafbc5473d5b41f0c0e847d5e80",
+    "d084d87b4e02c98564d3143cec74f06d988a92e33140b0cfa78fbe6ba5a5b87c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Oracle’s Backlog Is Old News — Capex Is the Headline Tonight",
-      "title_ko": "오라클, 수주 잔고는 이미 반영… 오늘 밤 핵심은 설비투자(Capex) 규모",
-      "url": "https://www.benzinga.com/trading-ideas/previews/26/12/64128600/oracle-backlog-is-old-news",
-      "ts": 1797267879
-    },
-    {
-      "source": "TechCrunch",
-      "title_en": "Google’s new Gemini agent takes on Muse and Instinct",
-      "title_ko": "구글, 신규 AI 에이전트 '제미나이'로 뮤즈·인스팅트와 경쟁 본격화",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "ts": 1797267883
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Samsung plans to start HBM4E production months ahead of schedule: report",
@@ -15004,6 +14990,20 @@
       "title_ko": "젤렌스키 \"성탄절·새해 전면휴전 준비돼\"…러 6일 휴전 선언 확인",
       "url": "https://www.news1.kr/world/europe/6387695",
       "ts": 1797319611
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Treasury yields steady as traders brace for wholesale inflation data",
+      "title_ko": "거래자들이 도매 인플레이션 데이터에 대비함에 따라 국채 수익률은 안정적으로 유지됩니다",
+      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+      "ts": 1797319705
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "\"통장에 찍힌 1천만원, 매출일까\"…4분 만에 진짜 신용 가려낸다",
+      "title_ko": "\"통장에 찍힌 1천만원, 매출일까\"…4분 만에 진짜 신용 가려낸다",
+      "url": "https://zdnet.co.kr/view/?no=20261215160800",
+      "ts": 1797319778
     }
   ]
 }
