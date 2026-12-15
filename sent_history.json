@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797376004,
+  "updated_at": 1797376162,
   "id_hashes": [
-    "50e2db4a7a0971a99a346f6ff6c5565bae1a258134b0e74dc9d103fac68a53cc",
-    "54d04d5d33bfc9abe60d109200d85a74279f3a65fcec16937dacaeace6c8ccac",
-    "a90731cd0119275101d33d18af07817364b782fc71e29f3a2279564337fc627b",
-    "0f1ccf9a6c1ccb618bc2d47a45da28940f0913f58edf57bcdf4078ce9f4708ad",
-    "e3222ead5f4f75fd069e4efc0459b7bae03c8797a3e35619729453a9b996b806",
-    "e072515e5102fa8d91edb3e66df6dbbd6beb68d26936cd12d908dbd9ba62255b",
-    "8071734b5ac58843ba4054744d5774b3e86b2eab86c2f7606d7c481196a821ed",
-    "0f73d9aceb9b7b3cd69abbfc93b9ec72eb98864b2b62d15cf07323b45fbb3007",
-    "a6b62c8d501f6f1d5df8abd03447830dc4b507930f234ccb3d913bf5405079e9",
-    "e1d56f60c0c484187aff14ca4ef53ace5da40fb02a075bac06aad5c0b9cdb7ee",
-    "7161efb4d5c6ea568e5008b27f1e734fb6e9d26db2df27b615f2147719159055",
-    "3866d5471c624c3f8016ca1389c44c34957a352c57964ab0c14943fc3195a761",
-    "5d2ec16a922d8d7ce765f6b9fcf47bc9e43fa2d6b158f057a01119e7fabc63b9",
-    "ceb3cf3993674c3ddda558a84423faec9d677eb45ca905f879e6c68a003941df",
     "39d36f27677448aed827579cbf7a6ddb29b4bef857805c81165c16cdf1ae1bb0",
     "6c616605f357e102dfe34b3aa34e785f7ebd8d5d95accbef94503a944c552973",
     "1d51db5b1d7012e476bc48fb17e636c4ca288a0d7896911835b4c749fde8748d",
@@ -4000,21 +3986,23 @@
     "1d6a11f5f1c7a2fb498f188cb801eaac59f5ccfd35f8e486b25e1b3af72b7b34",
     "b855a7da3037de48ff13c0544fefc1bab95efa0aa9178c3c43d028e395ce1494",
     "373fc9d44eed0ec62153b20bcd3c962fbf3395d5830bacbb650c6cc7bb3df33a",
-    "a55e71e7193289a55e2166d55cf85a9ae1943956d6247eb54548967e3a4ca2f8"
+    "a55e71e7193289a55e2166d55cf85a9ae1943956d6247eb54548967e3a4ca2f8",
+    "8ddcafc4b8bd39ee1790a648962bbfedd05e25ce75f1405c1e2fc9d4b4ca8322",
+    "17fbc9ec5536415d8137c8ece556596be96cc6f2ceae49fb79c224f6bda6a2fd",
+    "702936fccc7092a7481a6f715052ff45e7b2d10e4b1504a7337634b87f29b9c0",
+    "afdb1fe9ef13888779b76f37ad12751ffa064cf8de984af6a1097d6fc7a67070",
+    "77fef793d4cc5902cc9c0d3efd2877e149a5b6d1a5b52478aef86e3be552aa1a",
+    "d3bc1f59869e78d486de57ed3d9105a46f02ef48c0a0938657667166ce2d2cff",
+    "9cf99defdef70e0bfa9812e1d3f9f3bc947ee65eb3d5e860b172baa5071b4421",
+    "6811926141e744bdafd5da40f66359cf31b145ff5fb39ac15fa85d49384b7141",
+    "bf70b084327d9f4c3a9861253bd6338c6d0da39a49f938a8b87247447e7d3977",
+    "0709eafde141823405473ceb193f38337be1fd5995178aa86aa23cb840aaf00a",
+    "5a757e6096009c39f06c02b6201eb0e0b4e7a0e29ed84be2d23d4e8a51d7cbb5",
+    "c1912e293ca309fcdf40ff33f37d24f1176709863b782a0e432bd94947551465",
+    "f9e27d155fa65a1b554516cdd7a6a174b305cdf08c797abefa3ecdd0b9add17d",
+    "6abb4f296308b6e91bfb5891c6052630d6ec86ee975f9c74b1560fc1bb6f952d"
   ],
   "title_hashes": [
-    "4d4d99298ca711f980850e5cf5b029cb64f5d6e6216746578d111130d57032ac",
-    "460e7115766a207c8b016f64d26b85b275d98a1ccf7e2f60b4195dd9ee0b150f",
-    "c9f84337169973c6714c89a067330c9e142c50974c1ecba1de16d3a55f7f73ce",
-    "12f57d40f967006f1c2ae4c77ab4e6d9a6aeb067f791b6c9ccc08f531f6ce88a",
-    "fd7954f46b39e26b6ffc42d02d3085be8e80e21d4696ed7fc0ea51fd3fcdf95b",
-    "4d98db11c195052d98cad9b4dff65a2e967a58982878eb30c426162c840d4029",
-    "8c9d2b955948d55e098de99d83eb5bacb061cbb9317b3015c2a5a681c9e4ef36",
-    "ead1a040c14a99102a9366f24fcd730617e3ed3cdf4f4bc0889509dbb2556ea8",
-    "a1017ec5536a89f89727cd45447cc0c26b09ce13573e9bf8dd3742e03526fc0a",
-    "640641ae312b4368cbcf596c45146ab662a009d8630a22e2eb057f3fd0144ded",
-    "b2a4d6f1a6aa4816750d28e55a2e603ad76f3b565319eea12ff1108bf7911b5c",
-    "679e81c1982108b5d38950850d94a2bfa411df38054da27012fec7f469cea083",
     "3b5a740a69efdf28e5b7f4f7e1ed5336fa642913e99ae21f225b3e2b20451b16",
     "8aff89c3b1718fd3c733f8e05eaa25c00a487a9fa932b226100391ff27b68dad",
     "e10d844100863eb0c1f9551b2cb9215f65417515896f03f15500f730865fdcc0",
@@ -8002,30 +7990,21 @@
     "90f75e153b763eb6e2f7c2fdb5c5083ebf77466fa892299f57bec6033d72c1ea",
     "017608c99381cbe8030debbaff81cae125bb6c6a3523dcc95f74ec33f9f5183a",
     "c35595ad733c76ba1d73fb5ebf85649dbeb4ba498aaf245e83f03fe9ca467ea1",
-    "042ceb27c3413aed25cbc3a8092f679d48a55f8b0a12a074eb3ec0133fc93b57"
+    "042ceb27c3413aed25cbc3a8092f679d48a55f8b0a12a074eb3ec0133fc93b57",
+    "e9fedc32057274c9a565c7a4c7dbf1ddbfb670ca9ded77c0309af62dc693e187",
+    "9c0a6cb01d969c4008d10345d0c854982756bbc7bce5b285adf54fd01bdf8dca",
+    "2b9eb244ef89cd71c8871ba60cafa5fadd7a8a8712fc07130870c30bf83f7d74",
+    "dae2b3089a46c8707de4445d1520bdfdb9444d0497530fb3df6430ff0a243ac2",
+    "61d4ae49a2fa4b1eb64d0c30aae9dea7210fc9fe3fc4be225a386e27eafe0b01",
+    "3818e9610e54a942ac4c735edd6b068734793d69ba5b752dc2756fbeb5a4c47c",
+    "f808a51fd7b33c63c8d1bc9f2da62d0e43868be4f8813bd5086025c4962c1fc5",
+    "2e3b89264782eb86d99727b2cfef2ada7496303dedfff2aeb6550008bcf8c170",
+    "41d3251bcef4a3ee153d38b537d04ea48ded5dfc438da3d635228c61019ff73a",
+    "806a93e4f4fa8c5e344c169a3a22f238d34699f59863282c738cd85bea98a691",
+    "5f3005df943a793052f6bf464a7608f12eb006d7e18a54de7bdf64a09310c5da",
+    "d90425763aef6ccf270ab62e49471f843a7b26f2d51d1e5f9f3ee9563533a66b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SHARE OF BOFA SURVEY RESPONDENTS EXPECTING A 'SOFT LANDING' RISES TO 59% FROM 50%; 4% EXPECT A 'HARD LANDING'",
-      "title_ko": "뱅크오브아메리카(BofA) 설문조사, '연착륙' 기대 응답자 50%→59% 상승…'경착륙'은 4% 전망",
-      "url": "https://t.me/marketfeed/1096949",
-      "ts": 1797325056
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "BOFA SURVEY SAYS 43% SAYS COMPANIES SHOULD USE CASH TO IMPROVE BALANCE SHEET, JUST 14% SAYS THEY SHOULD LIFT CAPEX, LOWEST SINCE APRIL 2020",
-      "title_ko": "뱅크오브아메리카 설문: 기업 현금 활용처로 '재무구조 개선' 43% vs '설비투자 확대' 14%…2020년 4월 이후 최저",
-      "url": "https://t.me/marketfeed/1096951",
-      "ts": 1797325113
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "BOFA SURVEY SAYS CASH LEVELS AT UBER LOW OF 3.5%, DECEMBER EQUITY ALLOCATIONS UP",
-      "title_ko": "뱅크오브아메리카 설문, 현금 비중 3.5%로 역대 최저 수준 하락…12월 주식 비중 확대",
-      "url": "https://t.me/marketfeed/1096952",
-      "ts": 1797325116
-    },
     {
       "source": "MarketFeed",
       "title_en": "BOFA SURVEY SAYS 'LONG US$' BECOMES MOST CROWDED TRADE FOR FIRST TIME SINCE JANUARY 2023",
@@ -15004,6 +14983,27 @@
       "title_ko": "[속보]11월 취업자 9.4만↑…청년층 고용률 31개월 연속 하락",
       "url": "https://www.mt.co.kr/economy/2026/12/16/2026121607160996669",
       "ts": 1797376003
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Pembina Announces 2027 Guidance and Business Update",
+      "title_ko": "Pembina, 2027년 지침 및 비즈니스 업데이트 발표",
+      "url": "https://www.streetinsider.com/Business+Wire/Pembina+Announces+2027+Guidance+and+Business+Update/27480311.html",
+      "ts": 1797376024
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+      "title_ko": "호르무즈 흐름이 탄력을 유지함에 따라 석유는 거의 4개월 최저 수준을 유지합니다",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+      "ts": 1797376157
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "[1216개장체크] 美 증시, AI 투자 우려 지속…연준 긴축에 따른 경기 둔화 우려",
+      "title_ko": "[1216개장체크] 美 증시, AI 투자 우려 지속…연준 긴축에 따른 경기 둔화 우려",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219469",
+      "ts": 1797376161
     }
   ]
 }
