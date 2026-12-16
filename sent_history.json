@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797441036,
+  "updated_at": 1797441201,
   "id_hashes": [
-    "91029c24222883e3b3a4b23e20c85bfc80ccb3916f06675390a4bba420985ae6",
-    "86f7bd83c9b790b5ddad81f8840db14dbe9e72660d64de9868fba0daa80c6698",
-    "a52c899044d533919a078dcbc3ea7290ca9648945e54099810847b453eba66f8",
-    "8e42cfd2b7d2370ca782c2b9ddf9eb49863e226f8a54c34ad47c0188fbde5125",
     "8072a500ef5f46571f122af78b68c86a92aecb14655ef1db4158bfb20b00e8b0",
     "79bebe7541ece505b53a8d127e8c6413a7a1ff273ddf5985bf8aa3870884bfea",
     "697c3bb9819c4573ee0c2a93d0c5d5c7ffec0960c5146588df2da6ece1f2a40f",
@@ -4000,12 +3996,13 @@
     "f9e27d155fa65a1b554516cdd7a6a174b305cdf08c797abefa3ecdd0b9add17d",
     "aaef268d2fa5dea99c3dbb56f2ba7c3ec9e8064345e1b5265e8f7afb10c6e820",
     "d2d527b5c0d0f6321975c1cc6fd277c3d6d77f94e163ba9122e31aaf434635a5",
-    "bfa77b1a70a6b9ecb65aae6fdd5143410836061555edad5f6623e939f8c76f33"
+    "bfa77b1a70a6b9ecb65aae6fdd5143410836061555edad5f6623e939f8c76f33",
+    "bbb0be6105b0d3af9242a9c8f6b06fe8212a8b72426eff59515b74b1f7878e36",
+    "3cd54871aa749d133726d4cc4aedc4f3bc0ec16b548505b2fe7ad8466281e34e",
+    "479453cce4d9408c099729d62e4d2f6150f372b39c840048bb17113a5cc3c176",
+    "5d7234829291b1857931075b4c67b53ccdb664401c41b4d46ca3b265df5e916c"
   ],
   "title_hashes": [
-    "6a3788de4b4934d03f67365e40ab9f0823faa721413fbfb6d0e0730f05f3582c",
-    "81935744c3fd42814e0c8b481460ddd276ab3e10d283b7352e506f1ac9139a6c",
-    "7352a3f153ce4e23069dcdd1330150101dcbe942df2d027fdcbdb8a167fc110a",
     "b25ee5f75a8c6b39e6674f68f5e41d730cb3b7e1b6c4734dad287a54f984c9c7",
     "fa54fadf0d5f6b27fd6df334d3991d264a3d8c69b608309c063fbb315c856e5f",
     "c8a7d807143c0592d32519ef72b5c883f87451a5062b67dbed43e0e9edf2897e",
@@ -8002,16 +7999,12 @@
     "5f3005df943a793052f6bf464a7608f12eb006d7e18a54de7bdf64a09310c5da",
     "32c2ba6a9637d27bf4aab0332c83fc64b4a9d224c2c97d587e91dd704ba8dc4f",
     "ebd5cafcbf04775a733a12cfa2a7dfb42f901d1baaa99b1a30b708eabc70ea49",
-    "232b93857b48f6c7cb28dc82ebb0258d390fadee7afe7c849ff616042c954817"
+    "232b93857b48f6c7cb28dc82ebb0258d390fadee7afe7c849ff616042c954817",
+    "ee6c7a23f17dde14888a2640b7bc99fbb6bb4bee1dba35cca11cf5d9404a696a",
+    "79fb9f9cf17e7625525e7df000ff6c268347d8abf489e3837b02ac74f92b9152",
+    "3602d8d1b06300773b37a40d3e8d6ec54fef98a8dfee887197a92fc3db4e7128"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "부산 기업 작년 매출·수익성 개선됐지만…영업이익률 전국보다 낮아",
-      "title_ko": "부산 기업 작년 매출·수익성 개선됐지만…영업이익률 전국보다 낮아",
-      "url": "https://www.news1.kr/local/busan-gyeongnam/6388651",
-      "ts": 1797388013
-    },
     {
       "source": "연합뉴스",
       "title_en": "경기침체 경종일까…美국채 장단기 금리차 역전 눈앞",
@@ -15004,6 +14997,13 @@
       "title_ko": "쉐브론, 텍사스에 데이터센터 발전소 건설 승인 획득",
       "url": "https://wallstreetcn.com/livenews/3216384",
       "ts": 1797441035
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "GridAI Power Corp. (NASDAQ: GRDX) Invests $2.15 Million in First American Nuclear as Wyoming Power Strategy Takes Shape",
+      "title_ko": "GridAI Power Corp.(NASDAQ: GRDX), 와이오밍 전력 전략 구체화에 따라 미국 최초의 원자력 발전소에 215만 달러 투자",
+      "url": "https://www.streetinsider.com/Investor+Brand+Network/GridAI+Power+Corp.+%28NASDAQ%3A+GRDX%29+Invests+%242.15+Million+in+First+American+Nuclear+as+Wyoming+Power+Strategy+Takes+Shape/27483850.html",
+      "ts": 1797441200
     }
   ]
 }
