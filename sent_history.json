@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797421142,
+  "updated_at": 1797421293,
   "id_hashes": [
-    "a5d80577f4860cd2e02ee1538f14c1822dc0579865c73470f0336476c8985647",
-    "ff077d91d75e4974ab33b2c3e95337b6dd401d13d5425a133b77146435f6ee21",
-    "4d8a64c692e6dd6672c2e460c54d2e84523b4ef22225079f238cccc3eb0b44fa",
-    "493d203bd185c3ff519ea55ee95e9a2f83c7010ff538705544a251f269a21fbb",
-    "d43815a6b8cdb521c4102bc47047698c4af83c85e23490e06951e2a87a337faf",
-    "459a7b52a0c370da40fad0bc196077ce499ee2afdfb929676d67de97da4d6c32",
     "f8bb7225ff5fa05366ce9d993fa8f9c76ce35212542fad1a1526f5578c60bb1a",
     "d1918d9733bdf9bb0b991bda4b3e6f659d08757642eb3b834a72f7a344b87e00",
     "e98514999d867fb3a4f1371e1a8139f7657caa3ad843590e5a851a3e2a106034",
@@ -4000,15 +3994,15 @@
     "305e83ca0cfdfbc46938f55ecb6ecf7d299241ccb281ebb51cb92dd58f57316b",
     "8b4ee11fcd0823b6ee16b714151df1706d2886f9759e49f3557362e06cc9d2ae",
     "96831c283a27062c14d3da8d432e19b0d9ba91420b0b454789d66c9f1c12fd49",
-    "d69c1a4ea0028f7e3ae5c727dbf1339e4dc1813e2134ca537b22e5ee2249ba0b"
+    "d69c1a4ea0028f7e3ae5c727dbf1339e4dc1813e2134ca537b22e5ee2249ba0b",
+    "98c93aae8487201427ae0bce58082115d82226d49096cedbd07f4b5dddbdfed0",
+    "b0a4624b79e5e51c97a803418b5558f8905c7235d07aee51605b8f0065e0d178",
+    "078c74dfe9ebdc3dd27fbab6a60c535f127ab04fe2918c1c6ec3c6540a39c46b",
+    "47a7bff76b1443fadfb99bd8f11ea2ae0403fa62fefb77522c3db28f93b05568",
+    "51f3da7183901b1334bf486ef10ae2a4f1a2ab762dcde407a026bb9ca8fa1d3c",
+    "c0c7f564b1d8ccdd619f2a670b5a9b58eff77f22b25bf9862dfa92df6840cd76"
   ],
   "title_hashes": [
-    "4fea2e8f61b072671d413d4b2c4f896f9c99b4ad68f29063111fb15fd1e7c4ad",
-    "48f24249abf04193b649d01380a86b070924aca82afcc634caddcd34eb310870",
-    "54a2063583be9f7d94458e1ef406f555fd3ab548737bf50eb3caacbd65c385f1",
-    "5fd3280c79fe898396fa2218c8fa7129cf078010cb32431566ef6c43a86c23d5",
-    "904a30435adcf8d87e813c5e4afb282e2eecc4105aed6b9092f9f7b2478c3427",
-    "45f5b5a0fe88da65d063653cef6b470f9dc5a85044aad9ce1025ce8f0e997c2a",
     "4fc9c88c6f4d092ea9b68d11ba557ce8d31b7c1958385e3b4a857961b76be91c",
     "588369abb082e2ec8e7cab26cf966a60cbc884d8a42fc847f8ea2750dd14e188",
     "68e86a73283c1256be2131aaeb5679d8aca7cee3f0127d20f4eb4a907a57732a",
@@ -8002,16 +7996,15 @@
     "4f1d271deaad7024b98a07bad8bc61793cb1f50c8134df4946be05ceaf135c2f",
     "84257d2ad05947ecfcb99261fb66b4be1f7d1da2ed2ab0a85bc8878c1267025d",
     "bb3466afe7c0059bd791879c8fbfed42a458a98745d9c454cace6d9923cfa908",
-    "672cfcd41271e5b85a163db29168f18697b1d8bf6d7587cfc711fad159ee7dfc"
+    "672cfcd41271e5b85a163db29168f18697b1d8bf6d7587cfc711fad159ee7dfc",
+    "7d4f84de4f940666db2a56d0067c27da0c31c0e9e533e90b98f409fee9dff6fa",
+    "8b8ba59aad9f077410ce2a9de6aa6114d822f345ebacaaf9eec082df47c8c81e",
+    "8bfed8ad5af178956af45092ac0fb959eb89158a5add4dc96f457076fc5522f9",
+    "2eafcdd5d90c0d26f5bf2f5c33c2d93d41a06012d93d467a55054b6f67835316",
+    "bb6b0469106b2c2f5550917e6be9930b680d4accb898f553f65ba70219a0de5f",
+    "3d57cecfffe5261ba3ede95229dede5bdb67db378a7ff0d03e55b7f9022844c0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "DoorDash Is Back in the Hot Seat Over Its Planned Merger With Instacart",
-      "title_ko": "DoorDash가 Instacart와의 합병 계획으로 인해 다시 뜨거운 자리에 올랐습니다",
-      "url": "https://www.barrons.com/articles/doordash-instacart-merger-senator-warren-questions-dc4775cd",
-      "ts": 1797370336
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "현대차 로보택시는 무인인데 내 차는 왜 손 못 떼나…레벨 4와 레벨 2 차이",
@@ -15004,6 +14997,13 @@
       "title_ko": "[모닝비드] 엔비디아 주가 반토막 수준 급락(halved) 영향권 속 시장 주시",
       "url": "https://www.streetinsider.com/Reuters/Morning+Bid%3A+Nvidia+halved/27481530.html",
       "ts": 1797421141
+    },
+    {
+      "source": "Mashable India",
+      "title_en": "[Exclusive] Google On Raising Children In A World Of AI Companions, Endless Scrolling And Digital Distractions",
+      "title_ko": "[단독] 구글, AI 동반자·숏폼 시대의 자녀 양육 가이드 제시",
+      "url": "https://in.mashable.com/tech/117389/exclusive-google-on-raising-children-in-a-world-of-ai-companions-endless-scrolling-and-digital-distr",
+      "ts": 1797421165
     }
   ]
 }
