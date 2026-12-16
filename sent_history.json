@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797440870,
+  "updated_at": 1797441036,
   "id_hashes": [
-    "b3d6445c32c5011c8e814542952b32d2ddb5c11c641c2edef1ba518f43212e41",
-    "5b837c629d1ec3108d698742e5c692153c87747fd412c6b6859a79759e493806",
-    "368c9bb199076ae2b5cb7438e70b3caa69a88a804323c4c247b2e064197103ee",
-    "8691b0ebd46901a0fe5b31c8c1938f52f90c9e83a309852c844cbb53ec1993fc",
-    "aae8aa724a5dc3915ffc4cddbe64a9787b13499a3e9bb6a62dfc8a97e145da4c",
-    "f58ec9fef4b89f5702c563b03e82eceecce953f01f29fcd7ea3ead032ffccf2c",
-    "db2c614110279377078dcf72fe88b04a7a5f9e7321b3699fa3c10d5a4842ade3",
-    "92036f9394495f982a8b017ccd39f38bc1566e3ccb35dea94bad4f335b122b1f",
-    "d23d386d19ee77511252657d316aa5d828d7633010541d81bf543995456c96b8",
-    "eb2265fa229b978e26d01b29f40f37d8eff567add0f046f78f0715ccbe15609a",
-    "e31e4d1f34dbfdd7fb5800994c8a2e43767f789cd8c04732a4f497411b7a76a0",
-    "a35e0a79d72867543ad7304e13a743eed9217fdd7b7de4d1b941c5fe6de0f00b",
-    "e39be4df867e7c4eaf6dda31d1d1b41efc231ac61c1ce7e55b3d888a0dc38f87",
-    "d27cc9af900ff6b6f23c565300c1f03e005ab41570c1a31305b117a6b86d71dc",
     "91029c24222883e3b3a4b23e20c85bfc80ccb3916f06675390a4bba420985ae6",
     "86f7bd83c9b790b5ddad81f8840db14dbe9e72660d64de9868fba0daa80c6698",
     "a52c899044d533919a078dcbc3ea7290ca9648945e54099810847b453eba66f8",
@@ -4000,21 +3986,23 @@
     "10c67801adbfa6eb2749789cb578a0b9e9845559f6acbf8063a7b6872c47122c",
     "8fb2826d679a089fecdffef4e073b4e11a8d5ee36912ccbe0c8614f60afe725f",
     "dfce69e835702c08808a3439f3e5148b7d404b3bec85fe464ade95619812ea06",
-    "85a8c2ee336d8e26b38460bcd0ca63f2caf35f13d897e7eb21628fa3c2d50e0a"
+    "85a8c2ee336d8e26b38460bcd0ca63f2caf35f13d897e7eb21628fa3c2d50e0a",
+    "5d25a53eed43b58868f38efff768ce641588cb4f086baa825560531c7a68a8f0",
+    "ca23bcc8abb6c2f8e92329beb6396815ce1afbfca00638e0f81f56e1a804f929",
+    "44102a09049e3e6c63001533ac280593ba5f2c822363bf51614dbe4d60016c81",
+    "a6d725484afbe012a2a4f9a507f78050e7f963099ef3aa7053c1176f5fe31358",
+    "2ab4e1b0cc742e29ff9969b84f9cf2979e9c1699c044526ec9c9903c9c01d9d4",
+    "e8e5843444cc042cf81d905c4736fc2bec4790e313206d4bbb049176d46452de",
+    "7e89773aeb835c3fcd86d5e4ba400862472d348f118f2592782dc5eaed48a2d1",
+    "6fe5326589d79a96915009885e1d42d6328ff081bedefa6be0d0429a198c724f",
+    "f63dd630e3d7f582997584247d636966cb843eed9e1cf76b90cf6935d5a30210",
+    "23f22e0f390d6e91ddda1bc9e4dc003a62f56afefead31b821db9f812a6ac6ea",
+    "f9e27d155fa65a1b554516cdd7a6a174b305cdf08c797abefa3ecdd0b9add17d",
+    "aaef268d2fa5dea99c3dbb56f2ba7c3ec9e8064345e1b5265e8f7afb10c6e820",
+    "d2d527b5c0d0f6321975c1cc6fd277c3d6d77f94e163ba9122e31aaf434635a5",
+    "bfa77b1a70a6b9ecb65aae6fdd5143410836061555edad5f6623e939f8c76f33"
   ],
   "title_hashes": [
-    "221a8d378cb873bd94659745a8f3d3ed81cb9d71d2581eac421afe94f19b9fcc",
-    "5dd825952bf8c8b542a1a661339023abeefbf0a8ec98655a3079d81a5eeddcab",
-    "11d493b47238704838190b188fb9328e5c6f32ef33a2bf2debbfead542b89d32",
-    "19b893066706dbd5bbb2d3354bfc0ecfcaabadb683122062d3dbf4271f5e6905",
-    "8626bc199bdc48df001f7dcdb280e6aed4f4761b14bbe1d0cf3040d092ac2e6e",
-    "52ee07fce7a2838ee222c567ae06e46d2d18cebad237cda87c4c6ed9ad306139",
-    "c4c9df793d13675f147bc583b1c2ab91293d17bd7aec2853a2fe6c80363ff048",
-    "b1b51d7a5e6fde1df257e0023a25c1f48a4d4b6a75968734affdade4aa742f72",
-    "adeaaac955550c8de85aa662c59325df331338952d9ee4ad12d1dcfa29b29397",
-    "13554ea6316adcd4b8b5cdde069d69e9584edf1db4a48e0238ffff5159bc9881",
-    "3faf92f42eb3549429a59b9d9f7f812f1eaecc455ab1f70c2e2871cd9853a024",
-    "d8ffe6697249b965d978c7307750da9cabdeecefa5f36799f7b1d091b6e07598",
     "6a3788de4b4934d03f67365e40ab9f0823faa721413fbfb6d0e0730f05f3582c",
     "81935744c3fd42814e0c8b481460ddd276ab3e10d283b7352e506f1ac9139a6c",
     "7352a3f153ce4e23069dcdd1330150101dcbe942df2d027fdcbdb8a167fc110a",
@@ -8002,37 +7990,21 @@
     "619f3b849e7d7af1f991e89021a0e4a4e7971eaae80b33336862e78a5ee39b24",
     "3857063452da95b7a0682ba35075dc3f98f01f63ef41ef90a405f7e61c2d01da",
     "95088760c3a483c5271d607278e9729cba2ce61b7a9a5ca8bb786b0c1da26252",
-    "652cec7698c4177eccc2cc1d1ff3dd8e9bff06f238953e87288cff1363760b4f"
+    "652cec7698c4177eccc2cc1d1ff3dd8e9bff06f238953e87288cff1363760b4f",
+    "5748dfc318be9d0197b0ffec3da4d47b144f93f50e3fda39e2a251c6828f4618",
+    "e2f728c7234b5732b034b1c5fae64f6ccd53446e18ea0e79f11bbabb5a15831b",
+    "1928edf649880a4ec0975818b84bb26f1c45843a1102c21063f0e4235291bc7b",
+    "6ddca1b95677d890748996be95dfb61505d4186723ffbb05702626694b87d405",
+    "e4ac0283e6e21999f7bc55141c7a0c68bbd498bac79e8284427b2e0a1fe014ab",
+    "29c083f26a4df153025d374ec009ed6f70e9366554f0146d0502776b32c14357",
+    "295f78049ba3eaac770b25cb39b5081a31c04da1f6b3d446c7699c93b4086eab",
+    "a648a5443542035b1b451be89b06ba410afea5e99e5ce9e134dc91ccc2b51cdc",
+    "5f3005df943a793052f6bf464a7608f12eb006d7e18a54de7bdf64a09310c5da",
+    "32c2ba6a9637d27bf4aab0332c83fc64b4a9d224c2c97d587e91dd704ba8dc4f",
+    "ebd5cafcbf04775a733a12cfa2a7dfb42f901d1baaa99b1a30b708eabc70ea49",
+    "232b93857b48f6c7cb28dc82ebb0258d390fadee7afe7c849ff616042c954817"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "삼성전자, 미국 대형 건설사에 가전 독점 공급…\"현지 협력 확대\"",
-      "title_ko": "삼성전자, 미국 대형 건설사에 가전 독점 공급…\"현지 협력 확대\"",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449860",
-      "ts": 1797387857
-    },
-    {
-      "source": "연합인포맥스",
-      "title_en": "국고 3년 금리, 3.5%선 하회…증시 약세·외국인 순매수(종합)",
-      "title_ko": "국고 3년 금리, 3.5%선 하회…증시 약세·외국인 순매수(종합)",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449862",
-      "ts": 1797387860
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto",
-      "title_ko": "Cathie Wood는 밀수 혐의가 표면화되면서 4,220만 달러의 Nvidia 주식을 버리고 암호화폐 시장은 두 배로 늘었습니다",
-      "url": "https://www.benzinga.com/etfs/broad-u-s-equity-etfs/26/12/64191485/cathie-wood-dumps-42-2-million-in-nvidia-stock-as-smuggling-allegations-surface-doubles-down-on-crypto-stocks-as-bitcoin-slides-below-45000",
-      "ts": 1797387884
-    },
-    {
-      "source": "한국경제",
-      "title_en": "[오전시황] 트럼프 'LNG' 한마디에 철강주 20% 급등…코스피는 4900선",
-      "title_ko": "[오전시황] 트럼프 'LNG' 한마디에 철강주 20% 급등…코스피는 4900선",
-      "url": "https://www.hankyung.com/article/202612163254i",
-      "ts": 1797388011
-    },
     {
       "source": "뉴스1",
       "title_en": "부산 기업 작년 매출·수익성 개선됐지만…영업이익률 전국보다 낮아",
@@ -15004,6 +14976,34 @@
       "title_ko": "댈러스 연준(Dallas Federal Reserve) 조사에 따르면 미국 산유국들은 생산량 증가에도 불구하고 신중한 입장을 보이고 있다",
       "url": "https://www.reuters.com/business/energy/us-oil-producers-grow-cautious-despite-rising-output-dallas-fed-survey-shows-2026-12-16/",
       "ts": 1797440869
+    },
+    {
+      "source": "ABC7 Bay Area",
+      "title_en": "Nvidia CEO Jensen Huang told lawmakers he had sex with additional foreign women, sources say",
+      "title_ko": "엔비디아 젠슨 황 CEO, 추가적인 부적절한 관계 의혹 제기돼",
+      "url": "https://abc7news.com/post/nvidia-ceo-jensen-huang-told-lawmakers-he-had-sex-additional-foreign-women-sources-say/20168894/",
+      "ts": 1797440899
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Worthington Beats Earnings Estimates, CEO Says 24-Month Data Center Project Cycle Could Cushion Growth",
+      "title_ko": "Worthington이 수익 추정치를 상회했으며 CEO는 24개월 데이터 센터 프로젝트 주기가 성장을 완화할 수 있다고 말합니다",
+      "url": "https://www.benzinga.com/markets/earnings/26/12/64216138/worthington-beats-earnings-estimates-ceo-says-24-month-data-center-project-cycle-could-cushion-growth",
+      "ts": 1797441030
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Cresset Acquires Seattle-Area Tax Practice Specializing in Family Wealth",
+      "title_ko": "Cresset, 가족 부를 전문으로 하는 시애틀 지역 세무 업무 인수",
+      "url": "https://www.barrons.com/advisor/articles/cresset-tax-kovarik-kim-63d48a27",
+      "ts": 1797441032
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "雪佛龙获批在美国得州建设数据中心发电厂",
+      "title_ko": "쉐브론, 텍사스에 데이터센터 발전소 건설 승인 획득",
+      "url": "https://wallstreetcn.com/livenews/3216384",
+      "ts": 1797441035
     }
   ]
 }
