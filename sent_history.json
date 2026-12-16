@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797439311,
+  "updated_at": 1797439462,
   "id_hashes": [
-    "58b213f2663e788c758f504c302353f9e2e91cb9114fd324a35ddb732ff294c8",
-    "33cd2b0f0b0b20d7c24337879e47c5fe8aaea0374f348981c052d2747a82e460",
-    "4be8d42e5683ac3cf58fae1298fd0e7650ad4aca88a00aa4c6e13b0d383d8f6d",
-    "507730ecec1f5bfa7dcf5618c88a5c0504a2c6ef72dce2993afd84a53888e737",
-    "8c776c2b30787dd061ccbba0d21b8b77fbda7d0a6e6603b85d0e51c7c60cff18",
-    "ff0479c3dc1cb2bab73d0396ac747f923c3e4ec3c5a01b3be35732e150cf39f9",
-    "c615746b31b776cda277d0f94223cbf596393c95f1df4aebeaa873ac747f54f0",
-    "d5b323a0f23060c8d8c12932ddd25658fa902f115317517cb2b882422d113c3e",
-    "b9f9eb50db8485065098d8dc55e526bc7b0e2ed225aa1de7e7737d55235b64a5",
-    "189d0b3a1174e1903ffa9b362328a779f145207b36c05e468738968b0880c229",
-    "70db42092c149742065316cc7a3a180ef99b8bc91700714e9b12ee3707f6678d",
-    "420ed6d230e48a2ce9ce86cd0387a6d6bf33fcae21cc0efbed91b1aa4bf4ccc3",
-    "a12c4699d5a917436d1f37a2ca9dc2b57055c8332c3a69776bd6c03905cb37e9",
     "80057ef865d2488ac05f55425237fda6cbe22a6ee421b7bdc3a25e384d8d48f0",
     "7ae318bd9b59c39e6d39d32ad4f46ec27724c1b166a2e6f781d184ce99d7a883",
     "84b275c15ac5775fb8b8ae7a817d328da2a4abb2cb1b3443a92c12b5d1d6b68e",
@@ -4000,18 +3987,22 @@
     "ca92d34cd20d06351dff0ef361d7e594030cc7ee44df96222e931bab17f7d514",
     "46769efd12f4542c9527be64d14200c552d9f2b824b7fad178c3d75f3107c9c2",
     "6d95901086d6bd2d6eea235ad1c5162d3dfb1c30969f09b8645156626ecb267b",
-    "dd84e1a065dfc4f8e19ecb6397483a11d1f48b5d20d6ea0303a0c015dae94cfe"
+    "dd84e1a065dfc4f8e19ecb6397483a11d1f48b5d20d6ea0303a0c015dae94cfe",
+    "f515bcee6df2db1792005d373eb840671c5ba6e6ae5b9eb5503b9fb27c5c20e6",
+    "27bd343593b8593449691297c2a50421fa10006bedbeef2019a6e2f2f737762b",
+    "14708d475216a7e702b2748411a74d890b09fe6a29d1ea7dfe37662728f33e36",
+    "d0e24f59676e595c3fdeca79e7ad069ad94d764945309b9b99ac31f26ff7db52",
+    "2883bd3e63645f47b67df8a49d0b223b7f74f610ea4e074e7b2e0749f295b6cb",
+    "29b549249bc0df2c033f379ef7d8d53ecfe5433449d437fdf562315009c4879f",
+    "1be9c2c874a1384ca0e6cc0b940b927b11ec7af13f1ccbc560f6ff47c1508814",
+    "79157fcae8ba6dc24b4b99dd3d67a9bb9ec07f616fde66e0382639671d35ee6f",
+    "eb9291c375406537711373612599ba6e31200d0e92f773a0ef82ec3dfbe36fe0",
+    "acc050f815cf29f339995d67bc59e3de7e2d9cc6031f34f8e12824a90f46b35f",
+    "841327b0f2548f51c72f04470807fb723153fc3b88c925b96f485988ee88f7bd",
+    "6cb0d4c36e5d766ca638062c9160c5d5cdd6720ed4914e9329e7f96fbec1a1f3",
+    "4937557308205c6ca15d0eb0be81e6d9b00fd4fb12512f71780376034cc1cbb7"
   ],
   "title_hashes": [
-    "45fbafb14d914f78082cd4cc75f15ff170afbb9010c51ba935714335809bce94",
-    "e8b9d1227aba41b1409ba6f0cf4b3be5fa945c59dee7b00de2c68c54cddb4893",
-    "b76e4805f96a86b0cea2f2eb568894a02d9a13b14f22d23203f97d88f134162a",
-    "ae1675ad584be5adac3bc1d3e493da5e4149361c2277bf19c1e60b1b72e53f3c",
-    "5cc8fef2f67cd812d7f5ebfb355edd71932a7feacff1be67abd777387a5ca8f7",
-    "09974a678a6c3bcdc1432d57cafaff8f699b0bc2104a5c70904cf19f3a08ecc1",
-    "b6597a3068aca8332485de975f36223490450fbd9ed29960621c75bf57a5e180",
-    "1508ddc7966ac67fadee0780796d4ef833224b1e28b27c780ff795e7da9ecb19",
-    "01479fbcfe76505f29d65074ae5791ccb52801c3797631b5a5c8a5ca583d8532",
     "db195904963117b6b611f4c386295aeff245f3ff6d523f4185434fa95f0b146a",
     "b9701cf99e49368b06cc4b7ec0c99ead8e11b8d2b6ca13fbdbeb4e2d22023157",
     "699f2aba0983ec5de5e32c9d861ab1bbf8a7e4be21bd6c65aa793aa80b200181",
@@ -8002,23 +7993,18 @@
     "b4ddc51a20f5007fa9612ba6c4cf4e825550b3f7c90cb73eeee2cad33f69a9e9",
     "791b805b24200d88a3ca46d50e4b21935162a811e39f7869851d0f69b0906f17",
     "2211558bd29db0fb70593768315bba7884e4819498bfdfa8164ae4e459fb0ae6",
-    "75d328a716f6bae8ce975f74271c8a75aaaada3fd93ac7b21a2e224dbbf74eca"
+    "75d328a716f6bae8ce975f74271c8a75aaaada3fd93ac7b21a2e224dbbf74eca",
+    "cbfcf580d79cb80b4fd4e6965f03243562b1dc3e6b08360927f3d7f3588e4ed7",
+    "099a7b2a044851ed979d5693056bd721e25d19e75afb36030695e6c0b64d4149",
+    "50af3460f775e3a4816bf3bdfed29d900d7d425613586233dd3e458b5ab37747",
+    "0afaf2b384431d977b7f483fb1ecd998d0cb6dc64bf50cdb21f27445b30b2cb6",
+    "b0ac048d28534acd6134a2188a30e8185a0078a7c24895827dda83640f9ec36e",
+    "855d9b532654c5fbc8bb296394bd486ee9af64ed3e8f02fae6692069e05828c1",
+    "ffc7ff57f5e7a168ad5f914da23da73faaf0bb17830a68dea416cef952d832d0",
+    "88ad106706e782b78965e053c75f79ab8a24aac98b4a9c2299028911e37373ea",
+    "38da7044ed5f8f4eabec069725bebee1b0b03e9590128c54989284a679fa4af5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
-      "title_ko": "중국군은 Nvidia 칩에 대한 만족할 수 없는 식욕을 개발",
-      "url": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_Technology",
-      "ts": 1797386578
-    },
-    {
-      "source": "MTN 머니투데이방송",
-      "title_en": "AI 병목 뚫을 '빛의 기술'…K-소부장, CPO 시장 노크",
-      "title_ko": "AI 병목 뚫을 '빛의 기술'…K-소부장, CPO 시장 노크",
-      "url": "https://news.mtn.co.kr/article/2026121610435296897",
-      "ts": 1797386582
-    },
     {
       "source": "MarketFeed",
       "title_en": "2-YEAR JGB YIELD FALLS 0.5 BASIS POINT TO 1.810%",
@@ -15004,6 +14990,20 @@
       "title_ko": "압력을 받고 있는 S&P 500, 하락 가능성이 더 커짐: 오늘의 차트",
       "url": "https://www.barrons.com/articles/s-p-500-under-pressure-more-downside-likely-chart-of-day-2781f2b2",
       "ts": 1797439309
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Apple Vs. Micron: Which US Manufacturing Push Holds More Upside?",
+      "title_ko": "애플 대. 마이크론: 어느 미국 제조업이 더 많은 상승 여력을 갖고 있습니까?",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64213793/aapl-vs-mu-which-has-more-upside",
+      "ts": 1797439343
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Putin Tells Aides He’ll Take All of Donbas by June (Video)",
+      "title_ko": "푸틴, 보좌관들에게 6월까지 돈바스 전부 차지하겠다고 말함(영상)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/putin-tells-aides-he-ll-take-all-of-donbas-by-june-video",
+      "ts": 1797439399
     }
   ]
 }
