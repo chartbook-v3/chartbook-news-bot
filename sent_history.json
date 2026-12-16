@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797417837,
+  "updated_at": 1797417991,
   "id_hashes": [
-    "d37b046ac9de7215f49f3809699d3a41732cd1c90d4d800f2a57737e366788c1",
-    "6fa359c68f2baf368359e3e9e3ebff785194a7974398229ec6259dde2ce5ed42",
-    "b82f121cdca4f85f416e66a48fad7faccf50a89ee4e072ae6b172126f0f932fb",
     "a9bd74d5292ebceda265a03d86d593889e82247a7d5d908b9e76e9fb9a16307f",
     "7061ae751bd67071387d86424a6d6e86c708ea5d9aa58069821590c7b0afc557",
     "7188d6b7e94cd0d1095371c2598f94eac52d4bf81257ad72c306ebf4b95cc724",
@@ -4000,12 +3997,12 @@
     "29da90bd50e68fb247dbe79b2f5ec94e499dc5b4623992fa58b28a12184f7a04",
     "f99c2ef1cc8acba5145def9ff8c1627295587bcb3109e9168209ba710397474f",
     "b7f73fc2994aa799a691f12fcbdf132b84b0480b820b7812c44aaacd5738c29e",
-    "d508eb2240d279bb9f972da52cc1ccc495f8a742ba95997addcfa183470425b5"
+    "d508eb2240d279bb9f972da52cc1ccc495f8a742ba95997addcfa183470425b5",
+    "0c29a7d129b8fe139e988bde7439990ef6d08065c043e9f8d69896329b59a461",
+    "9a213b54200b45675b4fe94d60655e33da8f7f64a12f3c65922f092edf805c9a",
+    "207068ba3f070b62845da93f8845c38a8bcae3f90bb4cd7e2db4c49b1f7ada10"
   ],
   "title_hashes": [
-    "09f1bd5fd644ce64dd77ea143c87ce5dacf98d217c490884478d89b175eb0ed0",
-    "9bfdf7f11def2883888a5a95c6a8d0bd539b7105168d888360d592b9874acad4",
-    "59a068ead48b7c1428b0d4bfe5b7fc701325e6105b707564d1caa938a6ed9da5",
     "56fab19808c532862116e3586669aa65e4d0f86423d7752056565372042f45d8",
     "9a55d1fed2b84daec50a3e9463d3ca74ed17d92a82c86080db9c54f87c9cb7ce",
     "b760ffff16a720cf1f043afaec026f7d44593fe8361eada862d5a4008720e278",
@@ -8002,23 +7999,12 @@
     "07cd42fe6bff578e1e4e4a1393b5b618bcb0ed2b2400493f40ce3eae552e3eac",
     "65c2f1ffd7b4cf1298a609979517903027a4371200bdf329ef3a441ae6b7f829",
     "f8b150a28358b49637d9db5d15947b8a1cc3fc42ee752f2a2412a1baae1825b6",
-    "61ab00ac41ea17ed9c7943c8a44e0bb20e8bd990864f1c7543d91a09c97ab66f"
+    "61ab00ac41ea17ed9c7943c8a44e0bb20e8bd990864f1c7543d91a09c97ab66f",
+    "e2044802ad8f4349bd8f398961c6de7141df765f6352ff79fb38ecaa288e8a0e",
+    "7da5f0156d020aacf62638c83bcc12379f4b346a674f0d0cd1315dab5545a817",
+    "85f18e876677973c9d930e824b47002012ca4004f8527759e05192349a252951"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US STOCKS EXTEND LOSSES AS PERSISTENT INFLATION FUELS FED RATE-HIKE CONCERNS - US MARKET WRAP",
-      "title_ko": "지속적인 인플레이션이 연준 금리 인상 우려를 부채질하면서 미국 주식은 손실을 확대했습니다 - 미국 시장 랩",
-      "url": "https://t.me/marketfeed/1097448",
-      "ts": 1797369102
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "롯데몰 웨스트레이크 하노이, 베트남 산업무역부 장관 표창",
-      "title_ko": "롯데몰 웨스트레이크 하노이, 베트남 산업무역부 장관 표창",
-      "url": "https://www.news1.kr/industry/distribution/6387943",
-      "ts": 1797369160
-    },
     {
       "source": "뉴스1",
       "title_en": "[속보]뉴욕증시 하락…연준 추가 금리인상·AI 투자 부담에 다우 1.2%↓",
@@ -15004,6 +14990,20 @@
       "title_ko": "오늘의 증시 주요 뉴스: 트럼프, 엔비디아 CEO 지지 표명 및 중국 반도체 규제 강화 등",
       "url": "https://seekingalpha.com/news/4683177-am-markets-need-to-know-trump-backs-nvidia-ceo-china-chip-scrutiny-grows-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797417718
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
+      "title_ko": "CNBC 설문 \"트럼프 AI 대응, 유권자 대다수 부정적 평가\"",
+      "url": "https://www.cnbc.com/2026/12/16/trump-ai-approval-cnbc-poll.html",
+      "ts": 1797417987
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EUROPEAN NATURAL GAS DROPS AS MUCH AS 5.1% TO €68.01/MWH",
+      "title_ko": "유럽 천연가스 가격, 5.1% 급락한 MWh당 €68.01 기록",
+      "url": "https://t.me/marketfeed/1097857",
+      "ts": 1797417990
     }
   ]
 }
