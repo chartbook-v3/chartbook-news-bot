@@ -1,29 +1,6 @@
 {
-  "updated_at": 1797397435,
+  "updated_at": 1797397593,
   "id_hashes": [
-    "672b50e50fe5782c908a4b69e3026fcc178b0823141e4d57d33eaf8ab13251e8",
-    "0e97c9f27d0b9c69f07e2314295bed2d63c15469aa50350da80b80d752900622",
-    "6b2557181b9742f29f398f1493787b23f4d7c3195b69d36b02aff69c7d11b8cb",
-    "f29ec55383647ab84b9d89cb57e5d5e6f3a7c3c48ed3941f6186946022f464ce",
-    "05ff16300a78cc254ca252663c27814554a6233b9abe6c50489bda4c9c292f3b",
-    "ab332790b320ecb2c53013f6ffbfc240b43ae8088d942ffa4487f4006bfed977",
-    "821647f8eae73dc6da38b549ee2e1e5670c42618572cd7f245a790381533c04a",
-    "1b0567e310738161707ea5d8380a3e245b1bbb12e02ae3e562a6061ac7093d6a",
-    "dda460bb671b3a352230896394c8a2f46808066c7bf38109eaa4fb1ed665f72e",
-    "30cd98f238909feca2956da1b4aca4bfdbd57afe0d6b5291358bdc879abd4a71",
-    "68746b8d177c6c1d1bf19efd6fc0d0fe3dc769494acd22cfd2530a3a2543b4bb",
-    "32da2d4a9cce323ba697b244afb77a8b8a90b820c482e0c8b4557f6a317ea742",
-    "babd23744d6ed92101d7b1c797ec592def76c4170fd05e5678982d35a682c01e",
-    "a7ceeaeb45a3b34a5b4d5a01b7970d629c1a04c9cb9aff91eab4ca6e8fe212b6",
-    "f20b9398b57877b8312111d7c6ed3466f33b73bd27926d152625b5b6079cca6e",
-    "730feb097f24b82df28db6891e69d978f0efb0d5259d1ce777c0103254576124",
-    "2a51447a719ddf0e2d1534df1a2bbc7876ef7dcc4eb02dbd8ba351a0bfe72c36",
-    "93cdad7f943a5c312a439ab5c2e07e96d0aedca57012b2574372a3d52c04cf0e",
-    "45856d752ec1157af92bf701b6981d87f4aa6ee49facd55ff6adc31540b1e17c",
-    "6990abeadfbafa66a4689a61996ecd0b450b7b40677387b3eb1e927969dbb63c",
-    "a17469d04c6aaf4cd627c62a38c1737bdcdf8a2fc05e00ba8f7d519a3c58f81c",
-    "5c6edfcedcf4013039d186a15812cb450dc74df69319715535122d74a7af23ee",
-    "4a56a12b723c4174436baa59860c10f369604015711581988d20ad7868ae135c",
     "3b9456c95c0f4f2c85671457cc06233530444eb9d367ed2a9f920c9f4f8c2080",
     "89809160f4a22b29c70ae5ec726ca6ef3770829fc96aef997820478c6c463f22",
     "b2e4d0bf59b588ee589fc04c1f5b2e2a9ce96970844b088ce8bc53297b1a9d00",
@@ -4000,26 +3977,32 @@
     "8a894bd86735b006e6557b37bf4d4827bc788737eb3af6205f43b0b1ddb0991e",
     "bfce270d1c5ba0f23809406835f409339e3d01655d97f9d30407d36ee2b6b217",
     "5c7fdf8dae91ef1302b91367e45840451a7c1b26473a759056f20323f87fc715",
-    "461787cadfb5dfd00a99ec3f0bc3282154609a9548ddb3a6bbb11fbe1577302c"
+    "461787cadfb5dfd00a99ec3f0bc3282154609a9548ddb3a6bbb11fbe1577302c",
+    "d2570146a87d44e93bdf5f943659c8339d8cf8778052b9db34efbda13ccbcfe9",
+    "3b50e03de5b7ca47c27324bee83935f951cf7ebcbf972889e277ce9320b66b78",
+    "cdc13200d26307ada520782f8e0c032bc6403f3f314feacc4b2aa00ee9070695",
+    "6a4fc696e824e856de12e8234920e0a9c743c38a178c1e9e2aa0f200045a41c8",
+    "96584a09ad043ce5cf0edd899cf18cb2a0109ff6a04c0445feadf231be481838",
+    "4c18c5fc335213342980546793d97f6a27d0942684ffe7cd7695a66cd1327d8b",
+    "beeaa1d21355bbebce64103f82e00cf554d401461b1a30fe78d693d6ae3a4422",
+    "ffc620f35a43ff08fdf9aa4a6adc09795e1854b925c55b5cdf7e433bc04e7c08",
+    "cba22af525092000df230364ec21e137bc9863e820936c04abf26e9a0af6be0f",
+    "ff9bf178fc33996c22136927d1ca5b8b42af71f14f2ccccb6dd094798ae01f7e",
+    "0b5cecd0c4bfb4c24ffb51ff13875a890a7366993221e69dfb9cefdf89382ed3",
+    "05a39c1c7a75775bc24ea9c7b9ad21c578f96267c0e07d543105da74c03fcccc",
+    "7394eadfae4429ea173d71e598f1295fd61bdd0b546fb4b5d101b13428539ac0",
+    "cc7ca118574c8f89be9c3fb6c5b14448ee789b244f3a4fddce16ae1da97f50d7",
+    "47743313c75db84dfdadb3697fe588aded41aefc8370a516ddc1cc18c4e4744c",
+    "492225d83878cda5c0c0817ba56491b297e01e9b3e46290e8f89c66b1dccdafa",
+    "e77177cab4ef4c467cb6e94dd518e8befab1391ad7587119fc6d4eb2239544ee",
+    "41d82b7d6228f36bf3d6fd3015ca334cb7b82103f9aed7f39db6a1ac5b1bf1e6",
+    "c6d65fc61a2671d9319a4eefc901515b92ce73e5726f8cb1b43be6cb046daf82",
+    "d2c749dacaae880b49248c3d86caab961a5110641b9d05914b93f4e80a50237c",
+    "b8f6d6f6de8977ae3d28f5e4fab5bfe0f832e0f81b442d6bb95d18dd14a5a061",
+    "5671706a9c9805fbf6b0a80a2726935fab2e13183069e48858d15fc40576f545",
+    "b408f546f96eff0e3115fad22ec277827987e24557688948c9f791828306f075"
   ],
   "title_hashes": [
-    "3433304c3b1a48bff47a8d7671167e449e64b1ce31a643eb7ccaf13b4440cfb1",
-    "5e01d8561c3cbd183de08971867c5339addad64bbdb9fea1e289645cd25d1307",
-    "2bd3604dafb01e9689df7ff73a43799ac193d7ce8cb66e56438e77394b9c78a5",
-    "82f07bb63a3d2caede2b4412780d65fbcd3b1cd87f9a64d308bde9546c4eef34",
-    "9055cc2f460db6c668e55b35f93c4294c7672c7686007e3af16ac15b026dcff9",
-    "a2de6ee0391ed88ade6c6b566e652223b0b3ced46db0d7f1793a50f70e20c38e",
-    "c90fd6e59e40bdaaaa2512c7c383f83b066c71cc393b143d603a6d99b97b11d4",
-    "78c1576e1f7d9596d917bf56e5ad0e15af19a7924f1371b075c1edf7ea01e355",
-    "9e70c88c04a0ff428c73d9de9b93a8ffc60fb1e91f01f655b188f5d13672576e",
-    "4656513f1afc7295171e847a62991b79a032defc8e91afac10ff213946729148",
-    "4127006ab59d864d23c9a580407c5ab9621c15fa822541d3d2d24301d9189637",
-    "a2cc4a4eafc57b3ee81b43cf4246e971121d6f2cb090a1cbb4973841fa00ded8",
-    "e5e6acb716bb097d5de03a37b142efdfc6db59bd389ca9c94be310054fff06ac",
-    "2b6247cf60afb9c5e4a8f36b37084c3ed638616230c77e807cd630a817af9ee4",
-    "1652de9f350137199d0fdbce816303f37499dcd0b5e57bdbce2ccd313370874c",
-    "2545ae27f86f2cc471e492892c19a0c6eb8f91cbdc6e40a2babd67b450223d25",
-    "032f4bed9de61ef7b61550fbf1f666a1a170ac06741ff43b0fad6960161566da",
     "ccd8953b0f821e7be3376a447b9e59a0a5b62aa361ddf506eeb6abe6c7c2baf6",
     "be2fa0031724b935c4b19aebe0f25f051ea58ecab8461dac324a3db74863b10b",
     "00ae6befbc9a8f6b08685b408b504847e883d667c847e59b31132ee98d714027",
@@ -8002,58 +7985,26 @@
     "087532733724b429b93308a5fed57831cd70c31c9b5f23a80c2411f4487fa67f",
     "a5e770ca75968ff5fbf0cbbbf7e9e790a9c81144bc805ff5ff1f4823adbbd78a",
     "030c04a39467f0b2c24ec88e02a262d3002f335e325a80489c92e0c62db7cfc4",
-    "6a7df1dac1eec2ae1475c7fa3d4e159559079fb141c3198ec0e8b701a2516af4"
+    "6a7df1dac1eec2ae1475c7fa3d4e159559079fb141c3198ec0e8b701a2516af4",
+    "5e8cd139ab7bf66fb25439ab03aad3b8d999dd0661a19a397fbcd711da8dcce7",
+    "c12c7b9f37a686f717df94fed04ab9867774b06973afa5552eb9f6c842ea159b",
+    "56f11cee6d653acc2b855c6f43cea778fd422db5f1c491447b95b2fb74518d0c",
+    "e994d6cea5d828126c4e14c27d6e9293a99e0e9305e409b6739903827fcf9f5b",
+    "69bc62f94835427934f021c9562ce304e5579c576100d9c37a6f410e45cb1286",
+    "8208b03ba1ec42fb28e37b177bee8f3786f57d2e61e0bcd9d38c4608d06affc3",
+    "3e9dffaf6260312856bc66cb0056394575a959b4876e078480fb0f846059e034",
+    "b7e6524fd7c21bc06be33929f4b31e0db28e8b9a4425b76c54cd983caf615934",
+    "92770e35f0061fc84c9a387a47cc76e79ecebb573e77cab6fb763a8960b315f3",
+    "57f325ca34d416a5be7c91ffc56850eb3c81b3a6490bfb4b7f69003e32cfa858",
+    "6a298abc13672b2a7650c7787101aa15339b7b91ad509e93c35da86cccebfe47",
+    "db701fb6b12bb31920808aa2e526c9b12c54065b80ce79c3d957f1ad8a931706",
+    "fe1e9fb2b5964594a1baa8e44fd673f4acbb822b90155bc14c1a18e0c1f829f7",
+    "050d2133ca4882b2988ccb47070f7eb39057db09685cdb47f7304f476b3d82c0",
+    "8a97e3093b88d3e32df61831698104c786df89ccb59a36e6fca909b89a1366d3",
+    "a04a05e830c51b85395f85f3e8952a75039beedb86b733e70e712c3f6e8480b5",
+    "bf8b261796a282bad86b68cd48ccaff8d0cd68bc49a7449c6f2708ebd80e8ddf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Lennox, nVent upgraded by Wells Fargo as valuation takes precedence in industrial outlook",
-      "title_ko": "산업 전망에서 가치 평가가 우선시되면서 Wells Fargo가 Lennox, nVent를 업그레이드",
-      "url": "https://seekingalpha.com/news/4682754-lennox-nvent-upgraded-by-wells-fargo-as-valuation-takes-precedence-in-industrial-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797351497
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump on refinery shortage: We will work to make deal with Xi.",
-      "title_ko": "트럼프 \"정유 시설 부족 문제, 시진핑과 협상할 것\"",
-      "url": "https://www.financialjuice.com/News/9895230/Trump-on-refinery-shortage-We-will-work-to-make-deal-with-Xi.aspx?xy=rss",
-      "ts": 1797351530
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Morgan Stanley, Goldman Data Center Debt Fees Top Energy Deals",
-      "title_ko": "모건스탠리·골드만삭스, 데이터센터 부채 수수료 에너지 딜 규모 상회",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/morgan-stanley-goldman-data-center-debt-fees-top-energy-deals",
-      "ts": 1797351663
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "TRUMP REITERATES DESIRE TO STRIKE A REFINING DEAL WITH XI",
-      "title_ko": "트럼프, 시진핑과 무역 합의 추진 의지 재확인",
-      "url": "https://t.me/marketfeed/1097213",
-      "ts": 1797351667
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "AIRBUS TO INCREASE FUSELAGE PRODUCTION IN US WITH BIG N.CAROLINA EXPANSION –",
-      "title_ko": "AIRBUS, N.CAROLINA의 대규모 확장으로 미국 내 동체 생산량 증가 –",
-      "url": "https://t.me/marketfeed/1097214",
-      "ts": 1797351675
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump: The US is short on refineries, China has great refineries. We're going to be selling them a lot of oil.",
-      "title_ko": "트럼프 \"미국 정유시설 부족, 중국에 원유 대량 수출할 것\"",
-      "url": "https://www.financialjuice.com/News/9895232/Trump-The-US-is-short-on-refineries-China-has-great-refineries-Were-going-to-be-selling-them-a-lot-of-oil.aspx?xy=rss",
-      "ts": 1797351759
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "AIRBUS TO STEP UP A350 FUSELAGE SECTION OUTPUT AT ITS NORTH CAROLINA PLANT",
-      "title_ko": "에어버스, 노스캐롤라이나 공장 A350 동체 섹션 생산 확대 착수",
-      "url": "https://t.me/marketfeed/1097216",
-      "ts": 1797351824
-    },
     {
       "source": "MarketFeed",
       "title_en": "AIRBUS TO CREATE 300 FULL-TIME JOBS THROUGH 365,000-SQUARE-FOOT FACILITY EXPANSION",
@@ -15004,6 +14955,55 @@
       "title_ko": "철강 관세 협정에 가까운 EU와 영국: 브뤼셀 무역 협상가",
       "url": "https://www.financialjuice.com/News/9896208/EU-and-UK-near-steel-tariff-agreement-Brussels-trade-negotiator.aspx?xy=rss",
       "ts": 1797397432
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "G20 Doral Declaration: Members commit to diversified critical mineral supply chains, embrace Super Intelligence",
+      "title_ko": "G20 Doral 선언: 회원들은 다양한 핵심 광물 공급망을 약속하고 Super Intelligence를 수용합니다",
+      "url": "https://www.digitimes.com/news/a20261216VL211/g20-ai-supercomputing-exports.html?chid=10",
+      "ts": 1797397459
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Realtek's RTL9072Dx Ethernet switch wins Hsinchu Science Park innovation award, targets robots, physical AI",
+      "title_ko": "Realtek의 RTL9072Dx 이더넷 스위치, Hsinchu Science Park 혁신상 수상, 로봇, 물리적 AI 대상",
+      "url": "https://www.digitimes.com/news/a20261216PD209/realtek-ethernet-switch-hsinchu-science-park-communications.html",
+      "ts": 1797397462
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Indian industry bodies see semiconductor, electronics opportunities in US trade pact",
+      "title_ko": "인도 산업계는 미국 무역 협정에서 반도체, 전자 제품 기회를 본다",
+      "url": "https://www.digitimes.com/news/a20261216VL215/electronics-exports-equipment-technology-manufacturing.html?chid=10",
+      "ts": 1797397466
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "LG Innotek to invest US$2.2 billion in chip substrates",
+      "title_ko": "LG이노텍, 칩 기판에 22억달러 투자",
+      "url": "https://www.digitimes.com/news/a20261216VL205/lg-innotek-fc-bga-substrate-investment-production.html?chid=10",
+      "ts": 1797397470
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
+      "title_ko": "AI 기반 거래로 인해 월스트리트가 연간 5조 달러 규모로 성장",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+      "ts": 1797397517
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "欧盟贸易专员Sefcovic：欧盟与英国接近达成钢铁关税协议。",
+      "title_ko": "Sefcovic EU 무역담당 집행위원: EU와 영국은 철강 관세 협정에 거의 도달",
+      "url": "https://wallstreetcn.com/livenews/3215997",
+      "ts": 1797397587
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "A股机器人板块再度走高，天奇股份、龙溪股份双双涨停，浙江荣泰、五洲新春、宇树科技、拓普集团跟涨。",
+      "title_ko": "A주 로봇 부문은 Tianqi와 Longxi가 모두 일일 한도에 도달하면서 다시 상승했고, Zhejiang Rongtai, Wuzhou Xinchun, Yushu Technology 및 Tuopu Group이 그 뒤를 이었습니다",
+      "url": "https://wallstreetcn.com/livenews/3215998",
+      "ts": 1797397592
     }
   ]
 }
