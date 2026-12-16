@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797388186,
+  "updated_at": 1797388346,
   "id_hashes": [
-    "403277d38ca08b42f638d18f2ce8eed72a545fd54b9f93612ef5a6b0d86d8183",
-    "1d550b8d37c6b20b6472cdf7b87960292a5bbb5aa6a0f6fd2b64bb70f00dd37e",
-    "a9b9cbe754a2e43281da0867b2d2d4cd7bddcffa4cd047241712f813ff1089d1",
-    "2bc3495700481505a6edb2bcbe3abdc009e9d8aa09a5771ae0a3c9c2afc244b2",
-    "278b41912143e964674a7e982bcb2048f4f283d4109f65ea99f2e29b4e0e41f1",
-    "6e7fc6da89ce4e56c8c6f53ce2db0923bfcaf32251f73a40347bffe6cde3f7e2",
     "61427ca2b70f5e9680179ba12495676a138df3fd44fb98a7744123282084a8f2",
     "3bd9c00e23d38fc5d2a6e34cea248de29b04fd78bc8535cab4ffd32bb4c465a8",
     "e9f3d9db0bf3e132266904f38fa8867bdfb0b79a42e9947dbfedfdb4009127d4",
@@ -4000,12 +3994,15 @@
     "2e74788b0d5006c548f649f839e204768136bcb7056a5c0ee844ae6a945ea4d0",
     "4f41e05397adeb68274095c64e21fc863ef9d033191838faf6d6cd8f5dd41000",
     "440c763ac3a9dbda5d8a0f2edb0172f490070763cf12212d0f3edba533b04436",
-    "a7227c2e84f3e5130d5198c4dae4bd847d5be52cd2c1d0d2a7643cac26211151"
+    "a7227c2e84f3e5130d5198c4dae4bd847d5be52cd2c1d0d2a7643cac26211151",
+    "13eab2a851d5d2a840114803a2eb267231a8f8f739824587c630fe573a326467",
+    "988c9503212dc6cf64b0850961e3959cff29119031da13b2f9d2d71afcbea057",
+    "6204caf9c8d5825c3c5c27ff1a431b905097384f08c175737883b351e7f50adc",
+    "2c8228687f848e09ea173754c583aa46e9bac58f5312b8f571b8b2c9cebd46d5",
+    "385871e1ea9f9bbf1165bcc00953a033e8e137491d7667940198af4f4d4d9f85",
+    "bcea64d6d131e3207c9c1868c7fc416bb4e5d0325ae624f1b2f26e125125cb33"
   ],
   "title_hashes": [
-    "81bd678a32823e633df9d564e36bbf9919f8d461b9a81eacd24857cb04bb4a43",
-    "b22417abb5739967d8fb729d5e8662a53f12a6b7a3ae2eaa2706f94c891d3f14",
-    "9f21e56cb32da34382babd3a0a56c44982026ba8fde5e85d54cff8e4650eae90",
     "36a4f1c3f16f9e6b62d798bdeeb735ca6b8d13fddee43885a22b12f87c8c2cef",
     "d2a074dbcf5d7ab0f3cb4482378228c58586dacceade14d5872623c111fea51d",
     "e64a5d7c49358bcf016c5ec77bd79156ef779b7060b34cc799386ad054657a4f",
@@ -8002,16 +7999,12 @@
     "a0e305e25afca0348fe47c794c58a05c8caee4b4bf270834fbc62c417fd3dd61",
     "a632769eb0dea150844e65e9a43d72dcb594c8ea92f9d1eb53702bb2eaf8dbd0",
     "4aad9c50ee7019f30dcd05c36b5243947aaf86408c8705c94a0b9d31047cbf8b",
-    "306fa3928bd01917759cc3700351d194802bf2a1068584e34110d49cc927b5d9"
+    "306fa3928bd01917759cc3700351d194802bf2a1068584e34110d49cc927b5d9",
+    "5f3a20a3e0cdee8df1a3ac67b6bea9d604bb6e64fc2d1b617c34c8b82c872e6e",
+    "9b1536e6bfb27fc75deda429911a54d5bbe012107178b59f6aadf2ac38b8a99c",
+    "37ed9f9f932f7c1d13bbbad0d1dc76e14aaa01518a9bc2d2b9402297b2d7cb5f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "WATCH HERE | PRESIDENT TRUMP PARTICIPATES IN A MULTILATERAL SIGNING CEREMONY",
-      "title_ko": "트럼프 대통령, 다자간 서명식 참석",
-      "url": "https://t.me/marketfeed/1097140",
-      "ts": 1797343998
-    },
     {
       "source": "Reuters",
       "title_en": "Oracle rises as cloud growth eases funding worries, but AI fears linger",
@@ -15004,6 +14997,13 @@
       "title_ko": "핵심 인플레이션이 연준의 추가 긴축 기대를 불러일으키면서 달러 지수 상승 - FX",
       "url": "https://t.me/marketfeed/1097653",
       "ts": 1797388185
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Commentary: Huawei bakes five-layer AI cake, but chip supply runs short",
+      "title_ko": "화웨이, 5단계 AI 생태계 구축에도 칩 공급 부족 직면",
+      "url": "https://www.digitimes.com/news/a20261216PD211/huawei-ascend-ai-server-chips-2026.html?chid=12",
+      "ts": 1797388283
     }
   ]
 }
