@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797397096,
+  "updated_at": 1797397270,
   "id_hashes": [
-    "8c62238cf164d7090cccbe83ed627a9225479f30e0722c92ea2d47c2ee9a19c7",
-    "f167bce7c87df3fee574c8db5e5192e1a0a9023c1232ac62aa1c7c766117d9a5",
-    "6257726c41544e39346c334b9c3a5d953271615cea90f2a304fc79f855ea0c2a",
-    "b0cff9f10bd10c4abb188f0e1ed1d1f52a464a256a30b7585290c45a81bb1ffe",
-    "182e0b93fcf44a19e495488536dcbe854d50f21cf877d544fd7fb9884fd8c2a4",
-    "abfb516361567fba19580d75d18ea2a1a533f6a540a4b5fc42b36a05a351487c",
-    "863402b29f7ff31b19dfe977f91dd8980edcd854e5132c800b51623b9154cf8a",
-    "8971497ee7196bd1e20c963ebb05a17cc21a87b3c35fb7bb61cefbf0553d718c",
-    "43883cae2b4a914d51ed904d569ffc77afd63a83ced2c41180210e759a1691b3",
-    "f515af71b3770cc6828fd67b9f78530d4be3da66a6ea6e69f0f218e6f1f05fcd",
-    "2e740d3b16d1fbce18b8ea572bd49a8f29cd218ae3ad365b6450fd85e8d25518",
-    "f3671b74e3e9ebed8162bece0de7e12b73797d2749aeaf21b42133f796258d1f",
-    "54c7a63df87b3bb8620086c9a1787fd97a113a56c59f0bba18ccd8f528a5b1e9",
-    "ca65367677368ded2cb67fe4a59a4acb45f38cc635228429bd649f786b5b9f58",
     "740c3856ad17dc8123968a8c4bc19b42bad78a6b7a91156f366a26a9dc6f2523",
     "d785f222f0e0fc3102adf05776c0deaa3444cd76d882b9329bceddcb9c0366bb",
     "c6276b5d8742f733509330cb721349f793dd0565b990c1046b98caf3403a7a73",
@@ -4000,22 +3986,23 @@
     "cd7211dca87ee817188e98b35570ee7085a16ac6826719dfcf80900f83d902e6",
     "7b61df8ed92a10e5a2aeaa2097a86681e546c70ce9e20fe7b57eed8d791888c7",
     "53b8dd73f7765a3c0d50da2e2b2b1822a7b9628fd9941c76cad4c17357762051",
-    "5c2bd561ab9f582a98b46f3d9b30acacfe08689c5bd3e7246ba8012e49af19eb"
+    "5c2bd561ab9f582a98b46f3d9b30acacfe08689c5bd3e7246ba8012e49af19eb",
+    "4a216760ed9537f9b3fe76d3c62c9ad76d6b22f08f6dda3742230da24145c3bd",
+    "3bd322d9215e6c0e99affdba761b7b5280f8b2de91134a5870fc2b3d37c671e9",
+    "1878cf32ff52c374c0c7a3741495f44a5f6b32010693a7c41b417849eab2f357",
+    "fde0208215f82a5ac5c244ebe3ef94ec9118f9096f4921528cb7e5d9a0a6b372",
+    "4f593461052d119fd86b9fcaed0d8067e8f5339931da5573ea91a6a3fbeee81a",
+    "626fc602423f293ac7726b514a79f6104aa16e793c83b9e9a5158a0afbcb941b",
+    "4000e164ab686d478db25be31bb2517bdf3968b436f73eb4164f87a2fa017827",
+    "7a449e26f462085d19867a238c6a65e59c4251336468f973aa5003cf539cc621",
+    "cfd35d118a1664b1f8a0feacdbdd21e085b2590dd9c8b98ec708891926f82572",
+    "7b50db8fa851c39055a73b106bd2eaab6c56694678b4a54c1c91eadbe957354d",
+    "9d43b6309b6381a9fc66c208890e24c6db4b75c562243b1ab6f87a39ef34d219",
+    "3073f10257bd0c17d3191d1d70a984c8d41c01cdc1c30b2f88dd67bf650dda19",
+    "332bf25a5824f8679894257847d0b44bee2e56a62f9defa1cc09ff9add0399b0",
+    "ea2dd4fc85eaf5ea93bc54b0d2c9b627e919af3db53c28ad278445f1ba125e47"
   ],
   "title_hashes": [
-    "eec3dbec11d65fcb22a1baf28ad858bf694e4601a60991da15d5f2ae154e8fda",
-    "5b91b29745535dea3344297de62053fc7efb2f17a667fae73ccf96fcf0e99eda",
-    "b293b7b58fa705d0a783aa3b3757ca559f5395f51ec7d860ee1cf51854b3b13d",
-    "5da420f04ce0b02e81daa2d43939b0f592cc7b957b7bcfd0b84b309b8294a826",
-    "705e4fc85d92e6eab1b185c50faf8d6ff92abdf755e83d8e4dc744d6601597f7",
-    "b33aefddb6229a94f698b45402c8c917d72006f200adfba0561dab1c000904be",
-    "51b36eb01ee1a87b41f614a6b1c286889fd80518edee05ed9487bc4cf38a01fb",
-    "dba9422853d5831770535857143450268db4a4538588feb121f5ebe20ce55046",
-    "c28e982a2101f15baea43e3f6ece3f8df196e9254e6af0d58a2176276978fdbd",
-    "7bf6ff247bcbf1d6e2f9decc374411b2f23d53ab6265d7abcdd1dbd51c07a0c4",
-    "dafb97dafe66ac771e4cbb802053976b1e2001ce7351a686976fe149526accd7",
-    "fb95a4f953f06fcd9555a661bfe19da4e055b2d5075f197e851af7343fb6cd41",
-    "88caf6416be78cbe13c0ed36db524eb9edaf88b982ce50be4e540c81393f82db",
     "b22bcf52aa4b4d7e29da98f6ac0a3c7ba4b061079a24f8328655231aed8c8dea",
     "38372ae95a02240205eb3062c49f94900e0f0ce9b190e7151a6f3d83c1602995",
     "a0eefd0906280128808c0c6c8fbf3e9f5d71f50bdfab27987748ba09030ef642",
@@ -8002,30 +7989,22 @@
     "3b5703eb5eaec2e03592b0bc46c9d0d6fe9e5e68e2bceb4bfc723c25a78045d9",
     "4884c4a334386cb9595ca998f72eb1e414a3b1bf7419600b44e9392ae02e5f16",
     "7c05cd3be5bb7b9f373f2ae22be3db25abeb1965d1f3ff0ca54465ee70f5a1ed",
-    "fea8260481e348ee602f4df88e0f3c77e32342d8617a95d5b52389296c90e8f6"
+    "fea8260481e348ee602f4df88e0f3c77e32342d8617a95d5b52389296c90e8f6",
+    "92d1d8e8e75cdc11be3d6e1cc50668a55214ff8c245a9e44717dca9d1281323d",
+    "fcbc01e66a747011824781108b005903ef32dea6a62375405b8e6331fdb4c400",
+    "2610f7bbeb55569b7d2eda04da35b0dca371b155120d3114ef9f60a4bd739f17",
+    "3a6407db1defc0c04a5c3bf0efa53703cdaadc3e182fab7d02cad22066a419c3",
+    "075b323c1fb6a27129465fdcc31b35bab7ee53fcfa05e660055e9f6101dda929",
+    "0163b171aa10b5f9f475646500472e8ab89511d846ed431d057091fb5d545522",
+    "c4a77aa6c11b1652768152dafa291290345291d7761d57352c535dbb0098708b",
+    "723cd9e1d546090e0ee2b39a197c7c5a7a5ecfb7654f71f482b0bb8ac9900fcf",
+    "c4c88eaa04b883b5e6d5f8a329e7235eb16f555b2cd833ee3ea238e8736a3ca4",
+    "32f7866c09c4659ad1d586948ac6bfc0016ab1bd3c46684d0d69a7a2d67e42f6",
+    "fc1eebb4dc9e7ffc2fe4c72bd0bb31292e6d7e06bd9a117f0ea939c3dce9f6f8",
+    "dcc81454b9d1a781beca999c0c89d8a41bc58d2854e04ff4f9e675caf7390f5b",
+    "32dd894bb0ef95f5bde32f520a298ed16214b05e34802e01dbbd5103176aa20f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple Music’s latest feature in iOS 27.3 requires newer iPhone model",
-      "title_ko": "iOS 27.3의 Apple Music 최신 기능을 사용하려면 최신 iPhone 모델이 필요합니다",
-      "url": "https://9to5mac.com/2026/12/15/apple-musics-latest-feature-in-ios-27-3-requires-newer-iphone-model/",
-      "ts": 1797350720
-    },
-    {
-      "source": "Barron's",
-      "title_en": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
-      "title_ko": "오라클의 수익에는 이 AI 주식에 대한 2가지 부정적인 요소가 있어",
-      "url": "https://www.barrons.com/articles/applied-optoelectronics-stock-oracle-earnings-ai-e096d773",
-      "ts": 1797350722
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇦🇺 AUSTRALIA'S CENTRAL BANK SELLS NEARLY HALF ITS GOLD RESERVES FOR $4,600,000,000",
-      "title_ko": "방금 진입: 🇦🇺 호주 중앙은행은 금 보유고의 거의 절반을 $4,600,000,000에 판매",
-      "url": "https://t.me/marketfeed/1097208",
-      "ts": 1797350725
-    },
     {
       "source": "Benzinga",
       "title_en": "Anthropic—5 Financial Metrics Investors Should Watch In Future Earnings",
@@ -15004,6 +14983,27 @@
       "title_ko": "토스증권 \"내년에도 반도체가 증시 좌우…AI 투자 성과 차별화될 것\"",
       "url": "https://www.fnnews.com/news/202612161336392190",
       "ts": 1797397095
+    },
+    {
+      "source": "FT",
+      "title_en": "NVIDIA SHARES DROP TO HALF THEIR OCTOBER RECORD-HIGH LEVEL",
+      "title_ko": "NVIDIA 주가가 10월 기록적인 최고 수준의 절반으로 떨어졌습니다",
+      "url": "https://t.me/marketfeed/1097709",
+      "ts": 1797397193
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "印度12月综合PMI初值 58.2，前值 56.6。",
+      "title_ko": "인도의 12월 종합 PMI 잠정치는 58.2로, 이전 수치인 56.6에 비해 상승",
+      "url": "https://wallstreetcn.com/livenews/3215994",
+      "ts": 1797397263
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "India HSBC December services flash PMI at 57.6, beating forecast 55.8",
+      "title_ko": "인도 HSBC 12월 서비스 PMI는 전망치 55.8을 상회하는 57.6을 기록",
+      "url": "https://www.financialjuice.com/News/9896178/India-HSBC-December-services-flash-PMI-at-576-beating-forecast-558.aspx?xy=rss",
+      "ts": 1797397268
     }
   ]
 }
