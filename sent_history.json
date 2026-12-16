@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797438197,
+  "updated_at": 1797438347,
   "id_hashes": [
-    "154ce76f7ea5d2dc337d8ab27222c234e8cf1eb06463614ba8fcd1b56ce3be76",
-    "beb98289d46019d504e72f4fad02824f71d0a4ce9923a41ce4f1388ab7d9b0f0",
-    "025acab2637f67c851acad70f04435778a0c249c05fba5b693e3662dde73e223",
-    "dcdfa0e6f6d2c9bfce30b213a988fbb8073f79ff4d4b09cbdde886e37f85c025",
-    "1decf26f3d6207d9f3000ceb96f1579f2de9fa2f366eb02053628288c06c0ed9",
-    "79ce7686ea595af88df6a2606dc055bf08cc009381cf612780875b30b218ccbf",
-    "bacacb8a5fb6844252baa84f7dfe5b14a7978fb60d1e4054a458599280a9afa8",
-    "ee3e4178cf6bc47a15358c85c0be8c14a8a2191aeddca1ea136e99ffd5c30de9",
-    "9da4e8e29ac5436a04f0593f0070da970991c305de38ba6cfbc727afe8b34422",
-    "db5e74e5e2603f95a09d5259bdc0b754c099f63991626c7ce95179d405af9661",
-    "e31da7d88cb9001d1f9b54e3d320b2ec8968b35274557eb05bffb0d158bd5959",
-    "29da47f69b3c9a2c26a59177a73e713c6a25419ebf71469a143d21ef939b3aad",
-    "761040267b73082ef5e00973200bd755510c792b84b003142e60a17c51741b75",
     "471761faa92d0e0cab86c2b01c141c19cdb81964de3a4ce885838e1762734ce8",
     "de94a8732c1f9db6abd0ed262221f39e7cf08778ddc42079d53c7775faae2188",
     "cf10d25e0a71cba1e11d74919b1acaea40f4bdae5864beae5fb9947328660145",
@@ -4000,21 +3987,22 @@
     "6d6d6cd22e57ea368fd2e5a2961cd423368bd19ab73243386dfca0b9727f8d44",
     "20935041774244eeb3b3bb5e7b982a0a846ad3d702754d60583efa7350eafe7f",
     "d6563a33f17158ea54683c90afa3345bdb6d5e6c5938006e1c6d6c5e0d1bf070",
-    "6bcd6ff866cdda69c0f38b629fee3b4f6c3a2ee6326cef1adefe3c7bff424b14"
+    "6bcd6ff866cdda69c0f38b629fee3b4f6c3a2ee6326cef1adefe3c7bff424b14",
+    "971bd23b531f588b0717f0fdd6301489902c25e590f1e7b09d8ae20ea31c7b2b",
+    "91d5786c7a21abf1cbc0b553624a7a78e9ef0fca99990cdf857e160ee1dd50fa",
+    "2ec32b4809924c8f92299cb3cda4372566ba56821513c5c8bbd0ec3e9c99de20",
+    "79f08d791e7e39f6c20d20c47d8e87aaeab64f5ab3218a18dcfe6f69adbbe09a",
+    "9b483a92ffb54b1be90cd0097d57f59f0bd12900a2af9398777679e7f0d35e70",
+    "a0d99c168c98b95370ae4bf1ca65d443425d2f927001b51f804a2f7f30fdadce",
+    "2779c5877b94552240109f67a91092cc044315ab5554af679c519fb8adccb224",
+    "444a34f482c1180b126a19530af1ba6f16c48e5764e85f9860e7977ef8efdbed",
+    "72e11f9d7e3804c5b71987a61f0574034f4f9734c7a3ad8f3405206e3717a446",
+    "c4fc2b8046e5677729c933a07bd1b0a0dd2aa7772cb193dd0072080369d0aca4",
+    "2fc51a8769d0f632d449c1dba47cb5be6594e917b6fc0ea174dd9c6525cbe5d3",
+    "ec9fa42083b22955b53b2846b982105c8737a1ce16740f26367b386aaf02f5fd",
+    "199f287aee01890cab9e3a140a5e5a8161d331a367c0784affb861b963ccf22e"
   ],
   "title_hashes": [
-    "55dc7840163ebb1e54932e631767963dec356be4e7fe9f66d5bdd45bb3ac6202",
-    "97d83e18b7785afb3eef24851d3e9cdfc4417b1663fd7e25dec94d7b87493155",
-    "5ff0046316c239977f9162ce40ca2e68f725a2e4076f8b48b8b876e6b96ad034",
-    "11ece8325e11985ba4c95f2e7d175b338355b5d784f8a670f3030bf32c8a56e5",
-    "b40186920d71f8255a53a3f687d8a4a0fe4e3b2a39ba8e7b60a82cb13672485d",
-    "f29506a137a21e130c32f9b84a25a2b606ed9dd2d235d265b5cda708c7958f46",
-    "c8101c3025edcfdc5ea8d06a53414545b81d7c091dcb9de63950346e6b221d39",
-    "8ba4681951a81a11a32b6e5df39577abee735c3c2d16b4b077c0105707413c39",
-    "927ff02efb81ee3fe09498249a30724a12f8bed7946885079703f0f79cd4cf71",
-    "54e2a9b9725a09f3c1c1403b0aa39a5629312091e19e1df02863f1faa06846c0",
-    "eb41fd9dbb1c794cec4f15a4ebef73dd581ed4c4de24bcab7c49c493b8b8ec4c",
-    "505bebcd93526f38f2d08134f3f27948690bac4b3822ab8cad53c0a64a04a878",
     "0427b2bfa2d7937a89adb0180d80ef64e24083a0b7dce61be6407dbbbeba6de4",
     "fbbe0252f9d12b733f947711df2ff04a8354afdace7e5b36f46da2807b0949b9",
     "4161b67fae7b4fa6feb13a6fc503cf55df32bc9e15b209355fc11162e3078c41",
@@ -8002,23 +7990,21 @@
     "4f9995ad446805139b5d1d8c2684f21ea852c841089e2b9c6d801ca577665d49",
     "a0612443157bbacdf3ccae3c44532c6c8a560d4aad2229e569fab0df8a293c18",
     "456a7f8d82ecf322990d494f7e617038186650954234f9789823b9433ac4581b",
-    "46cb453e0612dc4fed6db80293e62fbc89f45b06dbc3f29f57ee510d50a69141"
+    "46cb453e0612dc4fed6db80293e62fbc89f45b06dbc3f29f57ee510d50a69141",
+    "f8b93c2dd986ba1f8629a906302d7d1e802656bd6706cb09c33b525c35460bdc",
+    "f4085ecb11afe4186503d85f5e6e779a13dd43b01538ca43cce856ec2ff7533a",
+    "836f11a552283b6dc19402975204e46b3a6a7a2a097220024cd50fe59fba7dcc",
+    "cfa5b2933a2cdeccfc412fb25f6e523791695c5cd643bbbc0291bec129d6ccb3",
+    "9a36c3899c42c3f6bfdb17d121bc73a4b24a34e377fe959d64bf47aec1d9ce84",
+    "0ffbf06309b2d077d5cea22bf8ec8dd7de4c0069e098d100b02b72a96bf8bc17",
+    "183e12b88d0ddf086082b078770c9b3381b781a691e1d46059871814f088b66d",
+    "c7a6ed3366c1d9043035794f79853b8334fc70a140f5e2202d7c759c1ded3d75",
+    "4f7bae66c6f2956b2b21f98190f2ab0b7ae5916d0cb5ca42f8f5321f72544391",
+    "08d04c1370b6683103e319d07f953c117db2ff7297df73d5efc1f72c03f6efc2",
+    "d47e8b3f8f2187743225c437fd962877680b708a358bdecd2971e61eec741b01",
+    "85eb16d1e250a6a944481ba3ce4e3ef9fbad137af1de77d5d19ae8ae9f14e940"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "메타, AI 에이전트 ‘뮤즈’에 카카오페이 결제 연동",
-      "title_ko": "메타, AI 에이전트 ‘뮤즈’에 카카오페이 결제 연동",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/16/VLIANYPHURC75CVPC4MYHW4AJE/",
-      "ts": 1797385155
-    },
-    {
-      "source": "연합인포맥스",
-      "title_en": "[오늘 외환딜러 환율 예상레인지]",
-      "title_ko": "[오늘 외환딜러 환율 예상레인지]",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449843",
-      "ts": 1797385158
-    },
     {
       "source": "MarketFeed",
       "title_en": "HONG KONG TECHNOLOGY STOCKS COME UNDER PRESSURE AS HANG SENG TECH INDEX DECLINES OVER 2%",
@@ -15004,6 +14990,20 @@
       "title_ko": "DOJ, 마크 월터의 보험사인 구겐하임 조사 종료",
       "url": "https://www.bloomberg.com/news/videos/2026-12-16/doj-ends-probe-of-guggenheim-mark-walter-s-insurers-video",
       "ts": 1797438196
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Nvidia shifts some VP duties while Kimberly Powell is on leave, Bloomberg News reports",
+      "title_ko": "Bloomberg News는 Kimberly Powell이 휴가를 떠나는 동안 Nvidia가 일부 VP 직무를 전환했다고 보도",
+      "url": "https://www.streetinsider.com/Reuters/Nvidia+shifts+some+VP+duties+while+Kimberly+Powell+is+on+leave%2C+Bloomberg+News+reports/27483595.html",
+      "ts": 1797438220
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Bond Traders Bet on December Rally Slashing 10-Year Yields",
+      "title_ko": "채권 거래자들, 12월 랠리로 10년 금리 하락에 베팅",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/bond-traders-bet-on-dec-rally-slashing-10-year-yields-video",
+      "ts": 1797438346
     }
   ]
 }
