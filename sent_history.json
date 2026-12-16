@@ -1,14 +1,6 @@
 {
-  "updated_at": 1797425336,
+  "updated_at": 1797425490,
   "id_hashes": [
-    "5fc18bda455945ab7e8d45ec0b84256a310dc97ff8ae1e829d3fc896b33dcc9d",
-    "3c8c9b75616602237df2ed9bf6bc3403e8a64cac139f6476f957c94573b89a71",
-    "ccc04d3ea068c35c2b43feb66d5dabbd568422c8e149b6a7f0ad13bd32ed516a",
-    "05f786a393ffed8206442d5bab9066245651c5d6282ce0a6be992aacdea220a6",
-    "68796dda757bd8f8b8129dd5ff40b434cc8a51c4edca3947d349f41203c597a6",
-    "740daa066dca0cbf230a376ae16e8691f789a8050ec0125b17f813a78aa3b0b1",
-    "cae3145d21e42b6ad02b352ad925a28587ac2a92837c92babfa10a241c6d07e4",
-    "49a8c7c9b55fb7acfed98914f982caee31c2cd966095fa9102de533ba1d0bb4a",
     "871860d941459f5091eccfc14022d61ecafc115a869c626669049bccdbcf80fa",
     "57c4e55dfe5f14d8a9a70ab30100f43c1b07a007a470669db721a1c4b6899ebb",
     "339e516b24b8f2cb788a6e6391bcee2df6c513be298d61f44293fd750ba9279b",
@@ -4000,15 +3992,17 @@
     "e538214117d3b80f7167cc7f52eae5fe506b9265d58bed1ed60c9a5ef51ebbeb",
     "bf9f1860cf3443306db4e2f59605bb10869b960aa4cb15693cfd3150e6352a19",
     "3c66d779556f03e4d5a12f4715ac2df802fdbe0f74be648d75946d617e425471",
-    "31c9c945e65e3c40ecd19079354ab91a3d18f7dac87408aec0c165ea090fa0cf"
+    "31c9c945e65e3c40ecd19079354ab91a3d18f7dac87408aec0c165ea090fa0cf",
+    "58b1f6309e6277f398d1dad33f4a30e24dd44981b954345a6c5a8cb969feed82",
+    "80845124e4d4b8653ef5d360c383257163825f3362fcfe5b815948ad9dcccd07",
+    "807221b0cdccd13fc8841d9911019b946632bc4cbc2a9c8a08bd05020dd5555a",
+    "b5abb493f5b1cdd4c156226824547366bf2f5c78889e913419813acca1da82cd",
+    "a3a868b42a15f0a5026e081a378dd7413585506f43e0c2a8794408cda196d64b",
+    "b645d89712b60585b3bd586cea3858bd663da127477df55e1e4c74e05c5eecd5",
+    "2d18ce8f1901b557da25d1785e24433a663a9d0d07ba396015e9d31f0f77926f",
+    "b847da602b1c30e281d84ee64f7ee2dd657b6a6191e24c57d6732055b1c7a305"
   ],
   "title_hashes": [
-    "23dc22b25b5515e8ba5493d03c30b33d23f45e21b8bbd90c4300b855d9abfa03",
-    "72dac3ea50f985b16341c4be92a6a3b72e544391589ac84331edcb2b732c5a2a",
-    "1e7e0fe1ba2971a1839984f947898915b32cdbaf5b91aff2da3f91e4689aa750",
-    "57f62061fb9aa590fc5742acf6074d13c250f5ba972ab6f74fa967c34233658e",
-    "90709a837b3dc676bbcb3ab17cde26d3809991a99d6b1c82e1eed1e4d9cb628c",
-    "3ebe59c389d84ac53ed08c1dfc2650ca7be6bef795dbc1a9a78a2bb07d0587b4",
     "c2bd221392aba296051d64ec89b5883c951a255a1aef29a9477af3ef517ec4c9",
     "2b561ceccb96d499f39bf62458eab2367c88f48f59d53571b5f7519aaa4b1912",
     "35354372ed71e001787c63839ef91c944035adf5319773cc0970d6fc8da2078b",
@@ -8002,30 +7996,15 @@
     "5158b2b46d57cbeb91b0c14c4be454293a79bd34023a2c860eb62b190d54ae94",
     "3f6e1417654f4180c9803809072484cae848d66ad786925239fc759df288adb9",
     "1096f6d6c9472697cac0348d01ab250c5fae288b206a1d66f6172fd16b154481",
-    "07534765c4f136e31cb9861d034119b2bc5d5435efa1a273c828ddd134eab9e1"
+    "07534765c4f136e31cb9861d034119b2bc5d5435efa1a273c828ddd134eab9e1",
+    "ee70d950bda4b71aeba5cd6099ba137922e9ffe4e4cddda44f2ebb78128cbefb",
+    "a58b544dc34e30546260f081cf55df490114335eaf05cda6857eaecd366e1332",
+    "f6b9a1bda8266318ee5fc90870bddddf1f161dbbbd3a22f140fab0814c6ab7e7",
+    "b6afa723ef87cd8629a8dc4c201357c2f30fa7b4dc3c6ec471dfe5d5b0eea115",
+    "1e63b17ee6b8b1953eccc9012fecbfa8dcde38110b2e2ed1ccb81c0ff14a4beb",
+    "aff192611045a018c16d8d94c0ce0fa16389b63e98ef9b82d81485dbf3b08195"
   ],
   "recent_sent_articles": [
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "美 생산자물가 0.1% 하락에도 1월 금리 인상 확률 83%",
-      "title_ko": "美 생산자물가 0.1% 하락에도 1월 금리 인상 확률 83%",
-      "url": "https://www.g-enews.com/article/World/2026/12/2026121607185924279a1f309431_1",
-      "ts": 1797373355
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Trading Day: S&P 500 posts lowest close since April",
-      "title_ko": "거래일: S&P 500은 4월 이후 최저 종가 기록",
-      "url": "https://www.streetinsider.com/Reuters/Trading+Day%3A+S%26P+500+posts+lowest+close+since+April%C2%A0/27480104.html",
-      "ts": 1797373359
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "아스트라제네카, 비만치료제 틈새시장 진출",
-      "title_ko": "아스트라제네카, 비만치료제 틈새시장 진출",
-      "url": "https://www.yna.co.kr/view/AKR20261216017100009",
-      "ts": 1797373417
-    },
     {
       "source": "MarketFeed",
       "title_en": "TRUMP: \"OUR NATION IS NOT IN DECLINE. OUR NATION IS ON THE INCLINE.\"",
@@ -15004,6 +14983,27 @@
       "title_ko": "엔비디아, RTX 3070 Ti 생산 재개설 부인…'신규' GPU는 2022년 재고 칩 활용 전망",
       "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-may-not-be-restarting-rtx-3070-ti-production-after-all-new-gpus-reportedly-use-2022-silicon-from-a-stalled-chip-order",
       "ts": 1797425335
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "法国总统马克龙：必须努力将停火转化为可持续的休战。",
+      "title_ko": "마크롱 프랑스 대통령 \"휴전을 지속 가능한 종전으로 전환해야\"",
+      "url": "https://wallstreetcn.com/livenews/3216256",
+      "ts": 1797425424
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BRITAIN'S SERIOUS FRAUD OFFICE OPENS PROBE INTO INDIVIDUALS AT COURIER FIRM EVRI OVER ALLEGED SIGNIFICANT FRAUD",
+      "title_ko": "영국 중대비리수사청(SFO), 택배사 에브리(Evri) 관계자들의 대규모 사기 혐의 조사 착수",
+      "url": "https://t.me/marketfeed/1097930",
+      "ts": 1797425428
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MACRON CALLS FOR CHRISTMAS CEASEFIRE BETWEEN UKRAINE AND RUSSIA TO BE EXTENDED INTO A LONG-TERM TRUCE",
+      "title_ko": "마크롱, 우크라이나-러시아 크리스마스 휴전의 장기 평화 협정 전환 촉구",
+      "url": "https://t.me/marketfeed/1097931",
+      "ts": 1797425431
     }
   ]
 }
