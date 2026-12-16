@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797453477,
+  "updated_at": 1797453656,
   "id_hashes": [
-    "c74d15cabbeeccdaaace08e463af2e9c21e87a3df9f8e18dc39536b2bc4753a0",
-    "dc8b629334e1cf30ccf10f32b216f4ad960c228e206eb90288b0d7fa8d47d1d5",
-    "d3238ff5257c7e8d4a23fd9c1a8910ef98176077e045169bf480bdccbc33c7ef",
-    "5bc4ba273e083565e3a6b1827e975540d98936b658542dc327fb91e75ef720a4",
-    "1cd2928215ec49190867aa6eec4fa1636e4478b112d383dd88851c5354403884",
     "84a4c0c57581a38bdae9b21f306d5b8f2ed52e28de87258cc5caf55b750b92ee",
     "a165fe9e2d84c9ca4f7b0beb10e499a8776b60dd8ac60ca541f1d780b5c8e580",
     "7b49683ab0bbb60d17a0d4b05185d18c2a104af9e18a09c05f8c1d0f1a43461d",
@@ -4000,12 +3995,14 @@
     "7ba36d349d3f2850df4a219969e177f4d7e99b7985f120010edc4e3d33a66d3d",
     "be64178399121bc999d0c9930bcb3cc31cce9f6ffc154d4c885a8d2b7817bfdb",
     "3984a99173e1f0e8d6a96250de3f3f1a46bcb3380ce2e11a8691a2e319affcdd",
-    "203652178ef88bf694265ebddc6cd018c5f809493e9894699a05ba5c5b451783"
+    "203652178ef88bf694265ebddc6cd018c5f809493e9894699a05ba5c5b451783",
+    "033cf271b277b234934fa7761d69845f7b6870b4a2411e840c28d384c7d9ace4",
+    "a91ca01dd90ec2f9f030911592daac8ac4774393cf78c3340d81882bb6e0a89c",
+    "f948ef1b44a77057553f26801796c09f6b992ff912911f1c28aff4e107e22381",
+    "ca6fc98b6acbc2b2fd53d1e6b6dec1e71adc0b5bcd2dd6819152184126ac9e97",
+    "2d76b8568349271b68c437946dd069fdb5e4fadd599649cfd4de83fbf8cf7bc6"
   ],
   "title_hashes": [
-    "7d73b935e5740dc67e84392bbd373d3a463ff6db24fc134a7c26830ffa3c0707",
-    "35297c0146abdca22dab00e737964ca5a92db4451537fcb70b5fde0de227124a",
-    "9b4ebd1b44395e861094613a8fb4ec7742fd4e9f58802fc4d322d9c1eebc4ece",
     "dd478bf27bc017143504bfb68e28638d2c5e78bba1ffb23935ba3a2ff68b7b52",
     "52b9e29599549590c851540b84169eef2918d85b46839a725c917c044aaada31",
     "52c83f26514dfe7332c8b31210949a6f80b99eb33f2dd4e0e1bceb905e60da81",
@@ -8002,16 +7999,12 @@
     "0deb0bfe0f3bce6101790af96bfe5c909911bfe9605a1e7d14d28f501ae4a798",
     "b4073c672d7762c0920a2353a046905d00ac3820502fe3b87b6d238fad2c076a",
     "a32e36233885c8e03eb4ec21e1c6e1499fc7ff165f59f66d7712816dcc582ca8",
-    "2db63963c16d0b2317a14e6cef080ae2cd42c262a58f9b6d9071b52c325797c8"
+    "2db63963c16d0b2317a14e6cef080ae2cd42c262a58f9b6d9071b52c325797c8",
+    "39d93402748b66b39e65c4a37520448ed0e2e7bf88bae31705d1b262302d07ea",
+    "15cc5dadbe307a09c07112fca3f5fd40f5f6a4c6a702a8ea1f17236a1b48f94c",
+    "80afe8f786ae7f573c6f3da7cf04cc1527ecbefc6b76b70a5882f5f215759efd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "亞증시·美선물 일제 반등…미중 반도체 협력에 中·대만 증시개입설",
-      "title_ko": "亞증시·美선물 일제 반등…미중 반도체 협력에 中·대만 증시개입설",
-      "url": "https://www.news1.kr/world/international-economy/6388888",
-      "ts": 1797399912
-    },
     {
       "source": "연합인포맥스",
       "title_en": "美 장단기 금리 역전에 현대차 북미시장 부담 커졌다",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크론, AI 수요로 목요일 액센츄어 온 덱, 컨설팅 슬럼프 페이스 테스트",
       "url": "https://www.benzinga.com/news/26/12/64228795/micron-accenture-on-deck-thursday-as-ai-demand-consulting-slump-face-test",
       "ts": 1797453476
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+      "title_ko": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
+      "ts": 1797453654
     }
   ]
 }
