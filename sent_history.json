@@ -1,14 +1,6 @@
 {
-  "updated_at": 1797417356,
+  "updated_at": 1797417512,
   "id_hashes": [
-    "194eca54bf642c8ed284fb2b8c225b63cae4ad09a11be00333aa53611787f02d",
-    "585c22f68c0ea69bdd9ac518ca1f4a8fac947e46800d109dfebf84ad33553808",
-    "220e0123e9c8a8d31ff559c1ac96e23a70641eaf173c0574be6c6dcdfa71e688",
-    "f2e37b22fdc0899f1615d754eb85b51c182f65ea3160cdac927e0e3f0068f80b",
-    "d963e1acfafbc8e46eb0f79f8631140eb96b36f7463797cfbe91ecc0927eb0f0",
-    "6c6d8790dad54e21acef347ffe1b532c4054bd32f8580e985bd2330cf5848079",
-    "2b482bdf2b1c0a68baa7516ac156ba5ef1c49ec01028b7d2ad144ec103d01969",
-    "7a4a8fc08eb873af6392527941aecbc6fe46965dd2ef7e79d13c3f831151c575",
     "1c30f471b897f7fcf7d15415517376995faba2e1fadc9a329d8bd47dfe4c97e9",
     "c5f71e83eb19edaee2109d15f834b42ee74888f76ddada7f1df59d41b1d10e16",
     "f0f2598096f13be79c660473627283a895a07054b569a2f35bdbce7dc7ba20b1",
@@ -4000,15 +3992,17 @@
     "15b7de0543c135d277952edb9c65b834894211776f4d447b5aab8ba81c3eb5d7",
     "1976b6a4a6008d997baca73254d02b459cae4522926a68f2e1133384e413a254",
     "0b86732750bbdb9567e23c8b0c90a8be7dcfa2a83d13327731e8436500ed9e85",
-    "4483464b30de37feb9c80e083f318adf7b4458cc6f165734951e6309ba16c32f"
+    "4483464b30de37feb9c80e083f318adf7b4458cc6f165734951e6309ba16c32f",
+    "ea3859142ad06d14dd5afa3cb489efb4e43179c700e6fa7b32ae784773c1e83b",
+    "18fee94889e919193a95fb019fb6393d3f1305375dbf1a1c3fd3126c557749c0",
+    "43ecec53315c7a52709432f6767a0565030f53db2f141ac9396bbe3f33039352",
+    "b402d5e910cbf0b66155c1b048811ac23688c3b11e2f7c465ebe269979e52020",
+    "8f4844e85f161dd47012f020d878bfda7549cc7d4e30105a89c74afa0f5721c4",
+    "978f7a6116cbdab7f9c17b9c9322ad7e2ffd1c3ecc2cf596676c48f6fd10489c",
+    "d129f7637821f71f21276758b4924316a486f126f926502b7ecb8328a38307d8",
+    "71b80926a69a4c3a35d18051617736ec16c003cfaa31dc28714e45cd21e744c8"
   ],
   "title_hashes": [
-    "d0a83caaa556ca5ab635ee67362b6172c61301ffe751a25bc30d9c76091cb694",
-    "2dd2eed52ceeeb1316088bf893bbca5b0a27621ad41fd56e72df6fe87548e63f",
-    "5fd183f4a410f756be7563844e749ca704645e2dcc7954b35bb0a7d00f15cd87",
-    "aa740943ccc45ccb026d111bc62de416da78fa42b65fdde8339cb5983c2580fe",
-    "a3f747d9ab5ed1031b8aa0300e64049921fb1b28f97507146009790405a2cf59",
-    "de3b1051f96ad9ef5faed5cea657326d35f41f8ee306cd04fd939b4b9bdfb221",
     "c665455bf7b9f7bdbd2daa45f5d92009070f1f3a32a8ed782ec4076e76eeec1d",
     "4c6a1ed9265d6dc73474e877d48be4d3875600b7cf1bb27838affe13f3294767",
     "4166c18a1b5b5159764a81e4a61221b5a4ba8d84c60909117097896b0675752f",
@@ -8002,23 +7996,15 @@
     "1bdffb78e205bc00b59136ef7ededd3526ad0766b714af355db0d38e134c9771",
     "85eb3174e9f0cfb1cbe93185e3c08f0ebe563c02f63b952efacab5a3c897289a",
     "da7956804a2046f933d02c9cb96848e11df76fd9a8396a47d1d283ca1030191c",
-    "335aa8c6485e241bb5dd601a3ddfac068eb4dee34edb4efd523be7c7eab8a314"
+    "335aa8c6485e241bb5dd601a3ddfac068eb4dee34edb4efd523be7c7eab8a314",
+    "101cf067cf6729156a69b10fedc30e5845d7db899eed7abaeb1fe6ff9ab55768",
+    "a72e3ebfc8dfffbcb92f4afa08c2d32489e1be11ebd515caf5fec7d942ba8f26",
+    "8754055598555c4f247c5a4f4d3c79caee16722de9d2acbe986f1a1e1bcb61ac",
+    "2dd2eed52ceeeb1316088bf893bbca5b0a27621ad41fd56e72df6fe87548e63f",
+    "71e5c9ad4aa4d3aa6c5cc6ff3c318c5b1769e68f1f140206276376c5a9f9145a",
+    "fdb9f250f434fc55d07d9eab5d13be09312d3404d1b61e463a880c42a9a03304"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "올해 공개매수 역대 최대…대주주·일반주주 '동일가 매수' 확산",
-      "title_ko": "올해 공개매수 역대 최대…대주주·일반주주 '동일가 매수' 확산",
-      "url": "https://www.news1.kr/finance/general-stock/6387863",
-      "ts": 1797369030
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "떠난줄 알았던 외인, 이 주식 담은 이유…손보·운송주 5600억 순매수",
-      "title_ko": "떠난줄 알았던 외인, 이 주식 담은 이유…손보·운송주 5600억 순매수",
-      "url": "https://www.news1.kr/finance/general-stock/6387834",
-      "ts": 1797369032
-    },
     {
       "source": "뉴스1",
       "title_en": "한미약품 이번주 '수장 교체' 이사회 …내부 출신 무게 실린다",
@@ -15004,6 +14990,20 @@
       "title_ko": "트렌드포스, 광통신 칩 수요 2031년 49억5000만개 전망",
       "url": "https://www.tokenpost.kr/news/ai/456377",
       "ts": 1797417200
+    },
+    {
+      "source": "제민일보",
+      "title_en": "로켓랩, 이리듐 80억 달러 인수 최종 관문 통과…17일 거래 종결",
+      "title_ko": "로켓랩, 이리듐 80억 달러 인수 최종 관문 통과…17일 거래 종결",
+      "url": "https://www.jemin.com/news/articleView.html?idxno=852273",
+      "ts": 1797417507
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump Admin Extends Obamacare Enrollment Deadline as Technical Glitches Disrupt Affordable Care Act Sign",
+      "title_ko": "트럼프 행정부, 오바마케어 가입 기한 연장…기술적 결함으로 차질 발생",
+      "url": "https://www.benzinga.com/news/health-care/26/12/64194606/trump-admin-extends-obamacare-enrollment-deadline-as-technical-glitches-disrupt-affordable-care-act-sign-ups-report",
+      "ts": 1797417511
     }
   ]
 }
