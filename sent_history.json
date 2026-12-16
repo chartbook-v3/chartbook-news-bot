@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797443673,
+  "updated_at": 1797443826,
   "id_hashes": [
-    "bb6d0d99b814b461e9b99944d105b8513960623d32cc7f143848772ba65555ee",
-    "fc8328244152255355d4f07817699b2e7dce3181f36af56408a90aadfed276a2",
-    "d37daf7cd9c916061a291e56a53728c6716a17ce663259092c4517f6c048ae8b",
-    "1230f9b2f20b8a316476c0c8c05858371588155d1c73b160407bd4c7012477de",
-    "43016ee822392939437afbd1d5e4dc6e8b33ce9e4828d11e078e336b07c794cd",
-    "1e411772afffd753dbcd52b71faf5159826d2e404ca83e19e51c5e54b8778fcc",
-    "8ee415c3bd690bafc1cc163c4a3e87ed7055a0a6f742eccc5841f28f1cba26a5",
     "48aae0f8315721f1a893408a5466599b9953ad679be9041b0626b9724b59385c",
     "18463dd652d96ef98c08627cdd811dd592de2b16e3a77dfee85fabf31ab8ead6",
     "02446677cca0e68bbaf17e8c2789035a7465b33be80bed91672d303294fedebd",
@@ -4000,15 +3993,16 @@
     "854c5dc1c15b094b2df801ee588f19d0b59a2c96e14e8ced7157fb612d03f46f",
     "65570c236d7381337db61960a91213bd1c99c626c1ae34eba53007fa14c9e707",
     "1822553b8ba684ed8c451e522cfbe2ae0ad4a13af14a0dececb699b2d8c3750f",
-    "b3cd30b31e7d61e6e1dac1fc05a177050584fb5d591e2478b6eb81407c1be25a"
+    "b3cd30b31e7d61e6e1dac1fc05a177050584fb5d591e2478b6eb81407c1be25a",
+    "6f154ddd82a023c8252d41425c9f74c29722131a735a1621f529d677a2a191d4",
+    "2f4dc5a542b506b224d1211fa04f5adf7aac89594d64bd04b682d809369cb0b8",
+    "b0fb059a0fcc2848e0a10cadf5af9bfc7373da965a4c5c36090a4d7c211b252b",
+    "ee708c9423dec8f6c3bc4cea05564bd8c127fafc46062f94c59f65d1e30f5cc4",
+    "69a4e850edcce07f46454be7f0e11f35af8da928b24751f0d8ff4ee59827c0a8",
+    "3e881118be2a4801fda6f0fc1ae41eb150560b5366196f98802515cdb4d13e32",
+    "a000196a49a061457f730e778937133bc237c735008aff47df4d4991418d94f6"
   ],
   "title_hashes": [
-    "6bca7816e1723ed8adb56a180e2f895192d29a3cefab89a35a3dbc587d22b934",
-    "c7725b3dc9513a580f5ed29e5de29221382bd4454120bfa42d146571e196351e",
-    "466440bbc119295e1b2ce5142c914b86c22f4ecc4e14ecf2a85725576514b132",
-    "e7890d5b440f63d861b72e8478caf92142dd66bb69a9700dd7c44dfda1cae292",
-    "4d746bd19b380018c41aea55d2a123c11fb15f45b6ce585614c303927196239f",
-    "845ab95147148655348cd8f0a92617ca71f307c5211cb85e4c51cf6a774412ad",
     "375bad16001c60a386fcb9cb28ca3df9ea44db872741c55cd03abd28b3d3a875",
     "29e98cc47948e477b92be4bd2d0356e7e990e33693cc860553a895398f5a65fa",
     "4a920064f03aec7d7fccbb0599c9f210bd186612000f135f67411fe8ff53a501",
@@ -8002,23 +7996,15 @@
     "ee2e34c57cf61b07964688419a6637edd22025b8f4a896acb222a370207e5fa3",
     "8953505fb1988900abdd662044ba54d6992ba1e24fe53a6e1fc6a010e52e4444",
     "6b3b6d73802e19e56af2efddf61cf0b9fafe72e3a9995d00dd179fe94aad7b64",
-    "e2d0abb9fcc0a836e965d793d6a69d05f116e04d288db30e2fadc6bad0e7566c"
+    "e2d0abb9fcc0a836e965d793d6a69d05f116e04d288db30e2fadc6bad0e7566c",
+    "be0551a7070b77d1c26e419590e5edcdaaa79fd36904b7985119ef7e2c293283",
+    "f67e34f8c75ee59b5bbb50c6cd0f768d3aa250053a14bf148993aa93d9bc5c27",
+    "3a67bba5596ccf4a79a3814398553565a4ef8b50e9f4c77e15637a1ede00bac0",
+    "6d6988d0ff5bf0021ad15c6ed3eb20eac553589ab5b84ed56331aeedf745c148",
+    "923d5e5099fce3ee717761d0a063df02812c16c735ba23c85f3cae96cb0c1231",
+    "67c8100c9928399ccd60d11fd5f501cbf8bc05b94f2cde264a8653aae93670ed"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "서버 한 대로 구글 수준 날씨 예측… 서울대, AI 기상예측 모델 개발",
-      "title_ko": "서버 한 대로 구글 수준 날씨 예측… 서울대, AI 기상예측 모델 개발",
-      "url": "https://biz.chosun.com/science-chosun/science/2026/12/16/FPCUHX67SBHGXOKPDRHWEQKWWU/",
-      "ts": 1797390444
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "농어촌 마을 10곳 중 6곳, 종합병원 가려면 차로 30분 넘게 걸린다",
-      "title_ko": "농어촌 마을 10곳 중 6곳, 종합병원 가려면 차로 30분 넘게 걸린다",
-      "url": "https://www.news1.kr/economy/trend/6388562",
-      "ts": 1797390446
-    },
     {
       "source": "뉴스1",
       "title_en": "美 인큐텔 투자·누리호 탑재…'K-딥테크' 5팀 본연구 돌입",
@@ -15004,6 +14990,20 @@
       "title_ko": "지부티 북동쪽 바다에서 유조선 한 척이 공격을 받아 침몰해 많은 사상자가 발생",
       "url": "https://wallstreetcn.com/livenews/3216397",
       "ts": 1797443523
+    },
+    {
+      "source": "JTBC",
+      "title_en": "한준호, 인공위성 알고리즘을 짰다?…박정훈 \"거짓말, 과금 시스템 개발\"",
+      "title_ko": "한준호, 인공위성 알고리즘을 짰다?…박정훈 \"거짓말, 과금 시스템 개발\"",
+      "url": "https://news.jtbc.co.kr/article/NB12331652?influxDiv=NAVER",
+      "ts": 1797443692
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Nordson Stock Rallies as Operational Strength Drives Q4 Earnings Beat - Nordson (NASDAQ:NDSN)",
+      "title_ko": "운영 강점으로 인해 Nordson 주가 반등으로 4분기 실적 개선 - Nordson(NASDAQ:NDSN)",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64218799/nordson-stock-rallies-as-operational-strength-drives-q4-earnings-beat-fy27-outlook-tops-estimates",
+      "ts": 1797443825
     }
   ]
 }
