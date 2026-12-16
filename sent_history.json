@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797406067,
+  "updated_at": 1797406219,
   "id_hashes": [
-    "cbb7798d1099e3cf92dc04962da3160f06608a0f9cb817cace3a157957818868",
-    "b85fe7bbda4be2f215acc1e9e1fae7073dbcc8a495656126cf52ba0eafa5adbf",
-    "3b53828473a4db35e1d3763dd75e9e21eb8db4e56c5196da4ae0099fc723ddc4",
-    "cf8fc310cd3e8f61d8576f5ab120e9c50b68a79c98a908c56375cd1c73fd949c",
     "776c8bbe43871d763be76a9f45375760212bc66417d475bee07d173bafc60eeb",
     "14e8fcf315c36525cd8f172520a5d452de70b764e2c630a0d1bb48a00a6a86e9",
     "09a86047400b07c18cd93ce69f7b9f9a606b3318d5badd63afa1d21c411914e1",
@@ -4000,13 +3996,13 @@
     "023feb2807b9c52babeae84710fd2a614555cb34ff32b26eab2c78339a828211",
     "92d6a414fc8812e732847c40c5d245976756e8a9d73155f56e213ad123baf35f",
     "3f87a7a5d8ecedfb30b8a59fb16f5f95969eea9bb3bad39b878952b6f7ff5419",
-    "1baaa8eeeeea8347d89dd353dfd4e37083e50713405c920cf359023de6580c26"
+    "1baaa8eeeeea8347d89dd353dfd4e37083e50713405c920cf359023de6580c26",
+    "cc060c1b344d5f81a6511aaba194ab7cd9c8f574291ad5feb5a8bef85573feda",
+    "3eac9bdc8abcf557cf9742b0980a190bb324839b83686c213723cffe460c2774",
+    "7507d118bb8547773a78cd17fa21008ad247709978a61c64f04c06723d8d72b1",
+    "3fa67ab602c2cf6347b44dce10f694496de480c61b4a52980a981a7bc94222c3"
   ],
   "title_hashes": [
-    "41fe373f7297fb86cdce91d75152c62e7e66ff441a6fc7e0e5f69f408b802b1c",
-    "ff63c3b9714df086229dd091fa8177799b92c2f2d3e9369a8a5930538ff5eae6",
-    "67e3d2a2351eb2b63ffa0b4f3b2a561a9f3f09adfdec4440e93df0bb3c8f8068",
-    "d27316a7110e3c01c434f6f30b3552a7f1026797d971a838b2b9687fe41a533c",
     "fabacc9e936c2462f7a82c5bd8e884c4400e8db0e706a80a39762034012a9089",
     "e1a2049cc93f9174a0b6b05fadb444a78757bbbec1a1089e2ba35d1475f3bd14",
     "a958b37f4f509f6cff03b055e04d501594d111d7d4d331c1be48df96f1d56110",
@@ -8002,16 +7998,13 @@
     "36c2b9bd2d4a17c56c90901bda7f8cec31268400ff57b9a2836393a55f3324b7",
     "a2c89c4feb470e3e116991f8edd772e46a51a4d859cbd864b1466c58c7244e7a",
     "496d4cdc066b83336e99dbd8ae7d1389948616cde6836655f622757c7d99e604",
-    "60c4bc36650015d232ebea5ac2a551e41d55a622bcde3fadbda9b88ebe5b3752"
+    "60c4bc36650015d232ebea5ac2a551e41d55a622bcde3fadbda9b88ebe5b3752",
+    "3cc44f7f17de2791d818c2291ad3efe7db67e813689c9b5238c82bfa3f144cb5",
+    "b03eed555139775190d7e85a7926220919e20cb7522209e8f8a7ee0137b45ba7",
+    "3322fdd1298f7be1f2640cd511556e2cbbe4587288080735dcf704295a4873b1",
+    "828f4377f70285892daef21dd134e8d2477a83a923e480e24ecedf2bb1a97d71"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "macOS 15.8.5 Archives",
-      "title_ko": "macOS 15.8.5 아카이브",
-      "url": "https://9to5mac.com/guides/macos-15-8-5/",
-      "ts": 1797359017
-    },
     {
       "source": "FinancialJuice",
       "title_en": "USTR Greer: Want to see more rare earths come to the US from China - Fox News",
@@ -15004,6 +14997,13 @@
       "title_ko": "JB Pritzker는 Anthropic의 Dario가 AI 모델의 작동 방식을 '우리는 모른다'고 인정한 후 AI 회사를 비난합니다",
       "url": "https://www.benzinga.com/markets/tech/26/12/64192981/jb-pritzker-blasts-ai-companies-after-anthropics-dario-admits-we-dont-know-how-ai-models-work",
       "ts": 1797406066
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "BOK Governor Warns Relocation Risks Central Bank’s Independence",
+      "title_ko": "한은 총재, 중앙은행 독립성 이전 위험 경고",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bok-governor-warns-relocation-risks-central-bank-s-independence",
+      "ts": 1797406161
     }
   ]
 }
