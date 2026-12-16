@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797449199,
+  "updated_at": 1797449362,
   "id_hashes": [
-    "fef1623f18f69fb6f0a694891186dd87929eb8552c4032df4041480bc573c37c",
-    "590d41bf6ed35f7c3620386efc87ff92f668857a44fb7f892d0f96c822eec53e",
-    "9cf3fe0867780d7e5da28a8aa031badda0e8052eb37b6c58bf641f2894a85b34",
-    "942256620e6b01fb2f5e71c4498245df5c31ca76c428ab741ce0459dedcde9be",
-    "8e1c5d86703c983e35e078e16c3602249483de7f17a51a2db1ea62b05607d23f",
-    "5faa69a704f64e1ff1654e4c29e0faf26f26ff017d89e886b675b90d7eae09ec",
-    "f42534dec20172720ea62a93efea82f6a773df35e2424bffa4302e8b489b60e0",
-    "4cb77f435b0d1f54f94426325101c463bea424e8f3fe0dfdd801c9e556f5d238",
-    "0f3f07c22dd8727d228f08e37190cb52e5edb356aacf1e61d98111b1b7c8b658",
-    "20c247c9427c069d0da459ee6d3fb9703ee943c04c064588a158e0cae4f29b40",
-    "f9347ce4e294a1ff7839a1ab578dc08c7bf3c769cbb90f0b3eb4b4f687e976f2",
-    "badf9226ad59ffc5e9a57c90bd94363192a63c91fc7982c72e6a5d6843deb09c",
-    "14d2a32e2ef643dfc9844e67d3cc82d7dc491d42caa830176be536908e9a18ac",
-    "c7848725f8888f39d86d9b8419f1c3c54651de8ba9863a0a785510634ce55df1",
     "6571a61a621b53b55754eac3856b3b7038c347cfd75622cd51827714e6798402",
     "c63c63d77598e3a750b959d0a6f5a2856c80787fd5870605f7ebf2e5f47b6a5b",
     "484cadce6ca37e56a1796c9e4774498d1810d8ad86fad057055f09c981762282",
@@ -4000,20 +3986,23 @@
     "e9163a2145eba78ecc59a09b8850bcfaaeb0522280e8c22f62dbad06fd7cb68f",
     "636022b6d157bbf334449476e2a282c58949ce5b9b4e07286c34e5c59fa4b518",
     "0df98ca0feb1079aa6f2046da90f470dd266244484ee99cbb4ba20a2b427bf69",
-    "802e9dbaa6bb41ff020d03cc76fc78354e1d2d2929627fc744c958abfb91bda0"
+    "802e9dbaa6bb41ff020d03cc76fc78354e1d2d2929627fc744c958abfb91bda0",
+    "72d6b2f93a37b794a742947797cc3b4a71d9e8a8ab69f8212638a7f02e233b61",
+    "08fd57617e8410ef5160ba507b6b4a1ce9595047dfde452618cd896704fec68e",
+    "2667ba71c449b937ce6c8b615b5bd13f62f51153b56db5a2920be34e96b5fd4f",
+    "62928336b31b9926930624b9f8572a1e703ea5e583f82a46c8e71d7757f1dab5",
+    "593a702bc3dbb9298fc0d38465ae7009f86e75b09a1d8b8a832dee7c46bdd60b",
+    "f49fb9893573780fb8974a44436181d78cce091b9105b88adb4ae61b8ce2af50",
+    "4c7689929e968770f09a44f55ad95f0b154f1e027b0d568982715836666d27ab",
+    "e04a4532b855fe1c173e442b18a0c52c0a16a8741b611277706a14b8afeabc86",
+    "748c8b9943b507318f1d0ee9e87dc7828fa63173a916a34359ab004703d11083",
+    "69ba76a5a17d6515c29cb6810636838f7756392c08a4c610be153a7e7049daa7",
+    "1e73a44564b7efcbe9ad64253364cd769537e09aa7d99b4ee151728af5fbd430",
+    "fb78220c92b90a34d4cf81570b1e38666f6910b8fed4217999827d05e5db3a20",
+    "fe414f4040dc1eeb51fe3e4701e6ec2aceeddcb7736b3a7bc9096a985756112b",
+    "6588b9b84225caadc5819606710371dd770c52d198bcdaee6ba525e6ce7516c8"
   ],
   "title_hashes": [
-    "4569ef68102570e83502ce37b9345374e450bf2f146997a3614db9d0a919b6f4",
-    "8503fe5e4c84c17f465ee94ad63268af2861d328f311a0dde0d8d7c9adbc2742",
-    "af8266a2cabeb60b755f23456192418b23bd46d904ebd2e9176d5e72f9cb6fe0",
-    "d619e7ff50361ed98d0934d0a847e37554eea298e9d601145a01a206d37628f1",
-    "2b94431af655db1fde4128687ce30e0fc622cd28932346ac89a4d1ba4890cc4f",
-    "0fc95aaf370582dffaa2790d3f3325c8bf472574a5e5569483aef5a53ccfe4bd",
-    "5cb5dc33007ecbd3674916b335e09790cd7eefd871d2c8d5f16297edad1755ec",
-    "b4cae35c561bc58d61b6b29dda10aafd4f8cecd595cbfbf558fb738fb7232109",
-    "9416bf7014e7048807b0f50d3555af4c83ab2fb724e9b4b99ef801445b3f0f7d",
-    "b2ea43b5a192e791e35b25c839bcd073e2b0d8ff060562a12b7a61d0faca5430",
-    "7ebcf51683b90ef87ea4ae7a55b3fca033f3794ac8ee978d1d468977f192b391",
     "a4470bdda8486304095f78babd19ce6a7d4b4abcbdfd11348bb5d18930a8d95e",
     "4af86baf8cd234a0122f2c64109be65fd0d4ea5345dc0a56f4d5983a142fdc4f",
     "e1a27e4c035364ce789d9432e8cdf143cb4abbdc5fbc3f076f10985a5d36d0a0",
@@ -8002,58 +7991,20 @@
     "695b8144d4b41fc04e48a0238ef61b7cc5a88cc344c51035714f3060f4ea1aa9",
     "b56348c4713692fca230d2b00e4cc89312f210e6902095c8e2242a87d6577d50",
     "e26b978de132abc9ec2efbd3c676b59027015b227715bd1283a4eae38b71de43",
-    "33f5ba68eaf3640e945ac8107dd12bf79b28abc4dd9784545198a2e360d13536"
+    "33f5ba68eaf3640e945ac8107dd12bf79b28abc4dd9784545198a2e360d13536",
+    "c44934052131442627141f2118f753e402643f30f4a484c5070b5747fc516196",
+    "45afff690b699da82d2772c8c26548d1bf65a458a38edb9a475ea301c1fadf0c",
+    "71887cb838918932a0101b3ddb1e72382082d4437e8f525c00c425a6f8b5cf6a",
+    "e23c0bd5a99e698328c013afbe5cb584e98cf7e39023f77a12b34f2c1a42e5c1",
+    "d1f371752c3dd1f4b65817e7642c351ebb299b1bf3c06b7c6fd0f94f7b9f8569",
+    "a8c79e1fab16c19557c7784b1131a7ca01919186ffaa88d6f93be665df9577d4",
+    "34ca843a32640712ceb201f10760f536fdee8f26ca57ada7e84190fc7e1d89a9",
+    "1824b1396d16c196be8e05e7f7b4d1264d3bbb4af693d16d0621e91188b652ac",
+    "6db51cb7286f8e8a90ae8cffb1bd6681bf9fd70e0c200a6938b2b6dc427e407d",
+    "8c16eb9ff2c955d3ec04b152c2f04c53a9f9b0ddfd6af30a1d7d352fb615221c",
+    "1989a2636e318aed3e0a03851a718dd770c8043aa4f3295fe70dc9923f529282"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "SK海力士股价上涨3%，扭转早前跌势。",
-      "title_ko": "SK하이닉스 주가는 3% 상승해 당초 적자를 만회했다",
-      "url": "https://wallstreetcn.com/livenews/3215988",
-      "ts": 1797395008
-    },
-    {
-      "source": "머니투데이",
-      "title_en": "[속보] 시진핑·트럼프, 마이애미 만찬서 한반도 문제 논의",
-      "title_ko": "[속보] 시진핑·트럼프, 마이애미 만찬서 한반도 문제 논의",
-      "url": "https://www.mt.co.kr/world/2026/12/16/2026121613204223287",
-      "ts": 1797395209
-    },
-    {
-      "source": "FT",
-      "title_en": "CHINA-JAPAN TIES MAY BE HEADING FOR A THAW AFTER XI-TAKAICHI DIALOGUE",
-      "title_ko": "중-일 관계는 시-다카이치 대화 이후 해빙 국면으로 향할 수도 있어",
-      "url": "https://t.me/marketfeed/1097702",
-      "ts": 1797395361
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JAPAN (DEC) TERTIARY INDUSTRY INDEX MOM ACTAUL: 1.1% VS -0.5% PREVIOUS;EST 0.7%",
-      "title_ko": "일본(12월) 3차 산업 지수 MOM ACTAUL: 1.1% VS -0.5% 이전;EST 0.7%",
-      "url": "https://t.me/marketfeed/1097703",
-      "ts": 1797395514
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "South Korea official: potential Trump-Kim discussions may arise at Lee-Trump summit",
-      "title_ko": "한국 당국자: 리-트럼프 회담에서 트럼프-김 회담 가능성",
-      "url": "https://www.financialjuice.com/News/9896170/South-Korea-official-potential-Trump-Kim-discussions-may-arise-at-Lee-Trump-summit.aspx?xy=rss",
-      "ts": 1797395600
-    },
-    {
-      "source": "연합인포맥스",
-      "title_en": "삼성전자 \"AI 추론 확산에 메모리 수요 급증…KV캐시 매년 2.5배로\"",
-      "title_ko": "삼성전자 \"AI 추론 확산에 메모리 수요 급증…KV캐시 매년 2.5배로\"",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449895",
-      "ts": 1797395669
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
-      "title_ko": "Nvidia 주식: 숨을 멈추고 매도하세요. 주가는 100달러까지 떨어질 수 있다",
-      "url": "https://www.barrons.com/articles/nvidia-stock-sell-shares-could-drop-to-100-f490e6f8",
-      "ts": 1797395675
-    },
     {
       "source": "Reuters",
       "title_en": "Japan's November oil import price in yen hits record as Iran war drags on",
@@ -15004,6 +14955,55 @@
       "title_ko": "베센트 미 재무장관: 미국 산하 G7은 부채 해소에 계속 집중할 것",
       "url": "https://www.financialjuice.com/News/9897425/US-Treasury-Secretary-Bessent-G7-under-US-to-keep-focus-on-growing-out-of-debt.aspx?xy=rss",
       "ts": 1797449198
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Direxion Bets on Critical Minerals With 2X Rare Earth ETF Amid China Risks - VanEck Rare Earth and Strate",
+      "title_ko": "Direxion, 중국 위험 속에서 2X 희토류 ETF로 중요 광물에 베팅 - VanEck Rare Earth and Strate",
+      "url": "https://www.benzinga.com/etfs/new-etfs/26/12/64224717/quick-spark-rare-earth-minerals-take-center-stage-as-direxion-launches-new-2x-etf-during-china-risks",
+      "ts": 1797449225
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF (MTLX) Stock Price, Quote, News & History",
+      "title_ko": "Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF (MTLX) 주가, 시세, 뉴스 및 역사",
+      "url": "https://benzinga.com/quote/mtlx",
+      "ts": 1797449227
+    },
+    {
+      "source": "CNBC",
+      "title_en": "UBS loves SpaceX and these other top picks for 2027",
+      "title_ko": "UBS는 SpaceX와 2027년의 다른 최고 추천 상품을 좋아합니다",
+      "url": "https://www.cnbc.com/2026/12/16/ubs-top-stock-picks-2027-spacex-palantir.html",
+      "ts": 1797449287
+    },
+    {
+      "source": "CNBC",
+      "title_en": "A massive trade just happened in Anthropic. Watch Options Action live",
+      "title_ko": "방금 Anthropic에서 대규모 거래가 발생했습니다. 시청 옵션 액션 실시간",
+      "url": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "ts": 1797449289
+    },
+    {
+      "source": "매일경제",
+      "title_en": "CVR에너지, 마라톤 정유소 인수 완료 후 차입 부담 부각되며 약세",
+      "title_ko": "CVR에너지, 마라톤 정유소 인수 완료 후 차입 부담 부각되며 약세",
+      "url": "https://stock.mk.co.kr/news/view/1218779",
+      "ts": 1797449355
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Argentina Entered Technical Recession As Signs of Recovery Emerge",
+      "title_ko": "아르헨티나는 회복의 조짐이 드러나면서 기술 불황에 진입",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/argentina-entered-technical-recession-as-signs-of-recovery-emerge",
+      "ts": 1797449359
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Pembina Pipeline upgraded at CIBC as 2027 guidance shows expanding growth runway",
+      "title_ko": "2027년 지침에 따라 CIBC에서 업그레이드된 Pembina 파이프라인은 성장 활주로 확장을 보여줍니다",
+      "url": "https://seekingalpha.com/news/4683499-pembina-pipeline-upgraded-at-cibc-as-2027-guidance-shows-expanding-growth-runway?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797449361
     }
   ]
 }
