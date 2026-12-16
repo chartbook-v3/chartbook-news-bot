@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797401628,
+  "updated_at": 1797401797,
   "id_hashes": [
-    "39304234c109988210d97f3e06e82007f259a18fe7dfc8e1bc81d386b90e838f",
-    "eebb94bf9193ad987ac428e9c93d7e42451501a0507c12d46a86d89a01753197",
-    "7fe46d9ad8ed8d57f32ab9b9d143f515141869cbf53af1fdb74e6bfc615a0852",
-    "185be56ce69bdf3b5bc0b28f2376b65a9ee34829ee3ec5a4ef1a56472acbd9af",
-    "fb38d9dd3c0bb698317870cbe960cdf186dfcf9372ecea5b4e39727a7a704e09",
-    "1af94eabb213bff3f7183bc6f9f865f8564f50d831168467956b4b2805443200",
-    "edfe84beeeb55d9bcf016104e9d30d10f022075b5d86a78885cdbddf3f99e05b",
-    "953b308782a3b77518ba76a044494137af446196e915a99d9afa9912c47b9388",
-    "5dbff443eb3da0c9ddccef314d2c9bbd06dcd424155550606b3f0daf37752c23",
-    "1f9f70c62ff7f540a654531c813339cf7bc398407f33551da44054dda236f66e",
-    "7518a06c97f30ea159d04be0876988dfd428ec08d2f96552053d84318eb9bfa4",
-    "c7ae138310400e23fe6cca42ef64b25778471a6d36549847b8578e8b05d55158",
-    "9530bd0b7578525f407492883666a12875d05230810fac78bd79282906e9e4a2",
-    "b6f1d581b9711c3bde0a56752058be743acd0c8048a98168efeb723e521a9f66",
     "60ee9ba6ec41c3008d7de24bd113ac1d4bc1239a8ab2f71fb6dc21b25caf31bb",
     "31fe8f7efc3150256ee3f7af169734bf5d278ed6907193b8ffcfe6d881eec8d0",
     "b96389f77c0752954a2d8a279225ef13d76e69fb397415ad5753a74ef4d426c7",
@@ -4000,21 +3986,23 @@
     "d00bb871c2b75bb29ebee48fb6a9146571b2858db06767ffdef568969a91e89a",
     "10de1094f5b7bf0dd9e7e6586c62994a327773819466a1f23a6e093b0386ceca",
     "237c9aa0468fdddc342f33a3d1b89201fb9bd9eb150ce64fdc594f4d44e85343",
-    "e2b56515909fa606a41360e13181b028ee3b11b70f645a28f435bd39e96880c6"
+    "e2b56515909fa606a41360e13181b028ee3b11b70f645a28f435bd39e96880c6",
+    "d503df2432f6f3459222417fb33b789baba6719275f8628adfe4f7ba671b1043",
+    "8feb6745a6a2e7b375119540b26758420ae4a061b75b0236c28bf08d1876ea99",
+    "2050805b0d68df628c180d9dcb238ed0f10b29577ca9732ee27b17e24344f58b",
+    "436a944c89e32f6f26d2fceeb145b4181620b1433b72c202d424ad0a7efdc162",
+    "bcaed8b39eca784644ef20844b9a242bf5005561244b07cb7b6a276381b201e6",
+    "49f70860b13b9358a7ad20efe0cfcdf32a12c3e3db84b9a93171e7fffd99450d",
+    "f2e0e25e6a9348979700a4c9236f64cbe1ba0f8b761e916a73cccd07985bf759",
+    "56896ea71fd59edb17b812d0560e7e6c5f6d4bee4a9caaf636e0eadbcce98939",
+    "0d90768456c77e89358e42682d521b13106666f24f6bd15d7dc94c4ab2a58966",
+    "9b9c954e2c706ae0756c0ffff79ed1dafdb48ccd8530bb6895cea827c8024946",
+    "002fdd89375efc0e3a88cf1f8395fa798b3bce79d1d8bf75c4a1d33b823ebeca",
+    "f28d73c586f6e7855419c0c977edb55a4dbbe96b2471f7870a6e7517d8b16d1d",
+    "cd41f011ce1018f67b7171d4a099a94481ce8cff1e3c34a932c5fe593a026372",
+    "fb0fbd1d8a9a846781743ce4b60dfac845060f23f29aebae1ea1a298ae263184"
   ],
   "title_hashes": [
-    "1da6d8c714362f3ad7b99df6f7a64fdb716804ce3456e50aa5e7c4190aaacebb",
-    "b5ae3ab1d36e774e1008fbcbf319fba8af1e18d4f3d6e142ed94be209231f8b3",
-    "560407f3734992361b4367879795d2234e399dfb4ee75f4c03e4ecca21ab294e",
-    "2c26f5f901392418720418f34cdce79f6fff8a8d2905716a04d72d971a4efbff",
-    "86340a0fa4084d850b9c49f77eff2caefdbcfebe44f4af17db88b39ba76db668",
-    "d5b5e1d3f68b2194769d984099da196dcf89d5cf43f55b6ce1b4f59e57e88707",
-    "938de7c4c2bd6132464ae99d0c043e28a9b5a99be2692eac1a95b6d06c577aa1",
-    "c7d4606ba299c8b46e7ef872d1ece00df25aa63795da50f7ea1d61916a92df3f",
-    "b202ca4fe06248747f367c1c100cd1fdca11158ad3b1987d7d650a9ce2694aeb",
-    "28d9c65754058ae08c24bf27d5b76e9959e40acd9c620ae92bc37e8ca15e2adc",
-    "b767bcfe29a3a5c889c7b80686e3d6a32a8ecc468ff412796c9e0228d6b41cd3",
-    "589da7bcd950ed260c48b3e184a3330ab21d39a0c734bad3875c15381f2951fa",
     "bf8d65927d380e393a2a2919abc14c2d6d09d7ca000b6378bec6af13aa91fa95",
     "f77d5518808dbf23db15f2da9341955ca5e59f69010bf4ecf194dd2f4f3f5a9b",
     "6ff81818796642ffc4195ba8695f7edd3707c47acea322eb01fda9ee73f39921",
@@ -8002,30 +7990,21 @@
     "9844b34cf1a57960a110484a9cacca292d875d8e983806bcbd2208bdd1e8ae95",
     "ffbd678124dddc2c6b981b564d0eff163696d26588c2f541f1625c3852201ff7",
     "38d1706f01fb889ea96b783dff6dc6bcdecd09fd7baedf1c95e5f381003baaec",
-    "876b018a0b9e92fc6ac024217d658a2bc1ec04c2ff5ca0fbadd447d05b310c1b"
+    "876b018a0b9e92fc6ac024217d658a2bc1ec04c2ff5ca0fbadd447d05b310c1b",
+    "432b857ae3e4fb32f97a1bca8220400fd6c67c498cd02e1759f4e2cd19e7d3e2",
+    "b4842d5d41ea2671e0f2b454bce722e53a3927948819d049f58f3520a44ebda2",
+    "b798414a142ed86df588b864217dd3ecb6452dfecf8e9c086439c286ae99bd56",
+    "4786e26602ce1dc192071d51285579cd9faef720145a7faf0d043f0077ef7e6e",
+    "674642db244153a21bf736308f28f031b5f30ab798909a072508063070a32912",
+    "e94cb3aca7b741755f2d0104df6a4da55f0c8222f1220a52e6e8a97e44aa8f0f",
+    "f833e84052fb81c5db4df6a1c28169b6b9a5ee99628d30e02e8e8542690efab2",
+    "ddc7784368d3976bd469b830c2585b3a24c23a49cdcb3c218c76ab4185c5e140",
+    "1eac38c9f695bf01cbfe5afbc2b4370f293dc7eb4a09f2763b8828113b5d0b69",
+    "85c716851fba26140e08f1bcf5523953a9db0f371aad31c1687350b1bb325d88",
+    "7fb44a7669347764862b7c38135a2ffd1a19c648f0873e94b31ef49458d7acf7",
+    "569350674f67dd4a1cde12e11945fa9489beba2f05f3c1bbaf7461bb1a33558d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Anthropic detects Russia-linked foreign recruit operation.",
-      "title_ko": "Anthropic은 러시아와 연계된 외국인 모집 작전을 탐지합니다",
-      "url": "https://www.financialjuice.com/News/9895277/Anthropic-detects-Russia-linked-foreign-recruit-operation.aspx?xy=rss",
-      "ts": 1797354985
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "英国烟草公司Imperial Brands Plc.拒绝来Altria Group Inc.和日本烟草公司（2914.JP）的收购意向。（英国金融时报）",
-      "title_ko": "영국의 담배 회사 Imperial Brands Plc. Altria Group Inc.와 Japan Tobacco Corp(2914.JP)의 인수 제안을 거부했습니다. (파이낸셜 타임스)",
-      "url": "https://wallstreetcn.com/livenews/3215740",
-      "ts": 1797354988
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "高盛料登顶美国股权融资承销榜，行业承销费收入不及纪录高点",
-      "title_ko": "Goldman Sachs는 미국 주식 금융 인수 목록에서 1위를 차지할 것으로 예상되지만 업계 인수 수수료 수익은 사상 최고치에 미치지 못합니다",
-      "url": "https://wallstreetcn.com/livenews/3215741",
-      "ts": 1797355051
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇺🇸 US SENATORS INTRODUCE BIPARTISAN BILL TO LET TRUMP ADMINISTRATION BLOCK AI MODELS THAT THREATEN NATIONAL SECURITY.",
@@ -15004,6 +14983,27 @@
       "title_ko": "테슬라 '오토파일럿' 이끈 앤더슨, GM 합류 1년 반 만에 사장 발탁",
       "url": "https://www.newsis.com/view/NISX20261216_0003911627",
       "ts": 1797401627
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "[부음] 송호성 기아 사장 모친상",
+      "title_ko": "[부음] 송호성 기아 사장 모친상",
+      "url": "https://zdnet.co.kr/view/?no=20261216145249",
+      "ts": 1797401790
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Dan Niles Exits Nvidia, Once His Largest Stock Holding, Says 'Buy Low, Sell High' as He Awaits Earnings R",
+      "title_ko": "Dan Niles는 한때 그의 최대 주식 보유자였던 Nvidia를 떠나 수익 R을 기다리며 '낮게 사서 비싸게 팔아라'라고 전해",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64192508/dan-niles-exits-nvidia-once-his-largest-stock-holding-says-buy-low-sell-high-as-he-awaits-earnings-reset",
+      "ts": 1797401793
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美债收益率曲线接近亮起衰退警灯 华尔街这次解读却与以往不同",
+      "title_ko": "미 국채 수익률곡선이 경기침체 경고등 점등에 가까워졌는데, 이번 월스트리트의 해석은 과거와 다르다",
+      "url": "https://wallstreetcn.com/livenews/3216011",
+      "ts": 1797401796
     }
   ]
 }
