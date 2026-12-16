@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797437742,
+  "updated_at": 1797437890,
   "id_hashes": [
-    "559f5889809bca7f55b2e5f194ff9084419550b17506416d12f6d67c03f7d655",
-    "ba11c407b831f660b29bda69d064ea3f2b1ab9f7d9a809c6f9b256938b7da01f",
-    "85da380fd5a4c7fe8cf602af9ef95b6a678197effee338589e452ea08f0b1f57",
-    "1f48da24457191516871b52b1c5e487f74f8113bc8512f4c0e4e08e6bbf1f5b1",
-    "c62c47f2b64ec080f6eaab2a653a6120e3c81dbc60f2aee3ebe6dafe0d59805a",
-    "da5c9a4168a0bc5b877a63c4f2722c6072571afb7099bff2c4d046380f71e68c",
-    "f578418377cdddf5f92b6419fc9911051614ad1d912a51bc2347dd659a2dccbc",
-    "987c76ce9d535587d6582a434a2eed6596116f67a697712b5a13c03685c14127",
-    "aa2512379113458fc040f523add4de892996f2ca873ef6505990adf181ead0b7",
-    "f334033d484313c04a64c8a187b9718f6ba196d59c5d06be792ca5044dd1ec11",
-    "961948529a9b57bddd96b2e8ceb1599438f8b7354594ac329b9c97534f66b791",
-    "87d96ec5b42151e6bdf8cc332e42c82e1f83b0e3eb63ae1e0996029050082865",
-    "ae0d080e2c603d194e0c1096d2dd10ed87f6d49a026d914d4cd7b2c3fe05a7fa",
-    "e9b83cae174dc17c2ea1320d0fd5c69e925cafb8cde588c00c836df02628a8ca",
     "dcaefee41df46e83d11bafeeb01104ee1621a5187957233ada887d4c07a11579",
     "d0e2cff30072c8d0f7b2a3341aba2fc574d4c6f846e908d32e503818212722ac",
     "56ce4e789e048c95f70d5580fc5573083fac8906a7ebaa8ac1797f78469572de",
@@ -4000,22 +3986,23 @@
     "2f282fa76ae2e0ef4229036856a233de59cb1777a65016f3dbffcaf0c3bfbd5f",
     "da4f1ad45aeba437e2f28d4d3d5579393c20748b48766287c7e2f6f8624a60f0",
     "7e85081bf6cb27c2ca9a1644c631a8e3e7dcf09a3e69a5aea05e4e649b2eb33d",
-    "a49ae84e6ffcb11dafe7c7dd73e01df3ec2205b96d2945014b1fb2d91268221f"
+    "a49ae84e6ffcb11dafe7c7dd73e01df3ec2205b96d2945014b1fb2d91268221f",
+    "d325f0ff35287421285f6a63a1ee440d5ed42121e49f2f25ac217d2aebaad5dd",
+    "add36a54396d6faad79c081bde195af328f91d463c6a0aa28a97b7fce475e4aa",
+    "b2b7ea3cee9f7df39e473634e2a21001b570e2111d5e65581c6dc22ed135b0df",
+    "fa97f1ad4abbad04de491c65e29aab3e3c6dcdeaf90c03295901c44403d24340",
+    "097bfdcb37004ddb0c4338c53a3a6f5db451936d88e24f12a8c469ec719957ec",
+    "d4d45b135fd99443a0e67bd5e76b9debec1726386e25dc1f63ac4b5a55fe84ce",
+    "754fd62f77a9eb55be799a33f11c0abd3c820b4094c660aafe059fd9a5ef2fa5",
+    "9e7cc069bc04a4df1630d3c191965b58704e88e485a77eeb66187d9f39bda017",
+    "853035f3385d2df4cc346a10e67813553d6441395bad737a6621b221838f483f",
+    "39f5335e8b115772a08f5077a7d8aa21dcff6e1680e806b2281d63b2348e39e2",
+    "28ceff95e7d922ea74a5750e1aeca17145ebd0a9fa9a72a278098c60a6c82ff8",
+    "8cf3ed8e9ae3087fd4287ccb51d6309d0514ce900e9e90b859503ee593178c69",
+    "15ad20b9559c190c8240b2a9e75739b85ab85b884edc0c944f11f11f464ef799",
+    "6db5d241d2c0ffd64edc3b64b221d0b56c97baef80cbced7fd4392dc341c1a38"
   ],
   "title_hashes": [
-    "01c9780b1885c866f1afb3ad4ab8859aeba06351280f1c77bd0876efc3390c1b",
-    "f9427c8416fe4732f1a7495dba29fc9949b5013fb86d75afb651c09c9a1a9062",
-    "5e944b7c4a9e4e84fa63aa036ff3422331c0734d1d319087eb64d9f5b3d83707",
-    "f2ce7ee2658177955ea4d595115ecd672ed1bca32ba80e6dd21f33fd01c4da40",
-    "b4556355d42a0a2311b6e628e732d680eb5c5c181633d21b1ca6e24f5e11bdd7",
-    "48150afef1ba2fa47d3d14f0edf3d9055ad068488c3c85ed52a39c6d464e2535",
-    "2d1176fc62ea8c217c2766d8ad7961ebc32d51b06ff1059c9550c679baf24629",
-    "d903c39066286d439ef120510e5719c59f30de986d1cab6100c98f492e5da00f",
-    "25d023ca63dc40ec2ebb52f75aa588f119cd54a19c4d406d541be91aec8fb2b4",
-    "40cceca84406728820adfd66b1fd3bf2e27d8228aff3c20b95f2827631b51009",
-    "85c6578935a3300315c4e233b1bb10766f378893cd84cbca9579bc05fd75ede1",
-    "ae40cfe466f6cf3896ca498046c00ffbe833843a383864799a5dc7905b562572",
-    "543eb4304a963472b115820340a2c6955f129ca0eeb9774d1f419437230e1b20",
     "f9ce2f59bc8a71f7c30c76f7d44fb8a2c608b5f489552847286a47019e0dfe4d",
     "6b0945dc3d39135802cd8895e9354625472c5d52ea1f6a9014aa898942816fae",
     "d95014350297f1b55a92338f60615f7100adc0f92f7e237647bb277ab9c25dc5",
@@ -8002,30 +7989,22 @@
     "36dfc4cea4f8cac933c0b3de8608e3fbef0ab8b791815059e2a717a20333393d",
     "d153c2746958522f3a43d06942ea15f65c7528c45db3275ce89231e2ef8be526",
     "f77e8679ac75155b3f0785432ab1240d9ffda9a5bb9090f533cb120b15ab9fd3",
-    "bf1f02989fddd2c8b0449657905e752a3fd947385a9b3654723ded2daecc684d"
+    "bf1f02989fddd2c8b0449657905e752a3fd947385a9b3654723ded2daecc684d",
+    "d4e2c4b0a6fa354f1ab5282b634b8334b0d60db4e428dab3a369ed2bbf4f9d34",
+    "097bc37e5177e0bbe8fa494dd0a8dceccc418ed7ac9cb527579972b49c5d3135",
+    "569100f54a099a8e51817b62d3f52b828d31980a9a52591b9e5e1a5a75ac9623",
+    "fec7f877a24ad7f948393aa894298e09607123dcff5eec06adc4f4bc5a03ab53",
+    "2cbd5ace5d80cbed45b35b6ab839e04fe894f9c793518d400a3d48d7bcba1658",
+    "10c0474af4d49fcd12abd02e7e6aced29bb1645bfe474de5fd5a5e8f1fa690b1",
+    "2924925f084e2793b5640e7d26b24db96e987fcefb48a93403d21c6e08d5ccc6",
+    "1ecb39e58576c0291dec61383c0defc069b90740ef9485778e71427d4b970ac3",
+    "467e7365a73c992a0901b8b2c4bae66393127f811c22eac8f1826c9e498e6b00",
+    "d7717cf19efe33d2e1da31b7e4d1c690c655786b70804087ca8ba4244091bda9",
+    "b9a3aa7d86b321d043c40647b130f8424652a9fc414e0811363e6f032d980389",
+    "a1e87bfb367e1c7593c6142bfa152ff28ca4c376566e8754337a82543e1b7c08",
+    "2ff1e90102e0da9b79599df1c228774661441465c1e28f26df66bf22405e9c62"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "李대통령 19일 트럼프와 정상회담…핵잠·조선협력·북미대화 논의 전망(종합)",
-      "title_ko": "李대통령 19일 트럼프와 정상회담…핵잠·조선협력·북미대화 논의 전망(종합)",
-      "url": "https://www.news1.kr/politics/president/6388501",
-      "ts": 1797384676
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "国债期货开盘，30年期主力合约涨0.28%，10年期主力合约涨0.07%，5年期主力合约涨0.04%，2年期主力合约涨0.02%。",
-      "title_ko": "중국 국채선물 개장, 30년물 0.28%·10년물 0.07%·5년물 0.04%·2년물 0.02% 각각 상승",
-      "url": "https://wallstreetcn.com/livenews/3215911",
-      "ts": 1797384679
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "충북 5개월 연속 고용률 하락…실업자 작년보다 60% 증가",
-      "title_ko": "충북 5개월 연속 고용률 하락…실업자 작년보다 60% 증가",
-      "url": "https://www.news1.kr/local/sejong-chungbuk/6388517",
-      "ts": 1797384835
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA SECURITIES WATCHDOG INVESTIGATES SOLAR POWER TYCOON ZHU GONGSHAN - SCMP",
@@ -15004,6 +14983,27 @@
       "title_ko": "인류 반동; STMicroelectronics, Amazon 거래에 참여 | 주식 발동기",
       "url": "https://www.bloomberg.com/news/videos/2026-12-16/anthropic-rebounds-stmicroelectronics-amazon-deal-video",
       "ts": 1797437679
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Stellantis sinks 9% as suppliers reportedly face delayed payments",
+      "title_ko": "Stellantis, 공급업체 대금 지급 지연으로 9% 하락",
+      "url": "https://seekingalpha.com/news/4683401-stellantis-sinks-9-as-suppliers-reportedly-face-delayed-payments?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797437832
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国启动一项计划，监测人工智能（AI）如何影响经济。\n\n劳工部将与Anthropic、英伟达等多家公司合作。（美联社）",
+      "title_ko": "미국이 인공지능(AI)이 경제에 미치는 영향을 모니터링하는 프로그램을 시작했다. 노동부는 Anthropic, Nvidia 및 기타 여러 회사와 협력할 것입니다. (연합통신)",
+      "url": "https://wallstreetcn.com/livenews/3216363",
+      "ts": 1797437835
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea",
+      "title_ko": "이란 대통령: 이웃 국가를 통한 무역로 개방을 위해 노력하고 있습니다. 국가 무역의 75-80%가 해상을 통해 이루어졌습니다",
+      "url": "https://www.financialjuice.com/News/9897160/Irans-President-Working-to-open-trade-routes-via-neighbors-75-80-of-the-countrys-trade-was-by-sea.aspx?xy=rss",
+      "ts": 1797437838
     }
   ]
 }
