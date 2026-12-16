@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797394254,
+  "updated_at": 1797394416,
   "id_hashes": [
-    "b833178426fe8f4738a0948fa820c8fbf9b7391ff3d311fa4e1a6d8eca259030",
-    "ac009b72db966b0a7eba29f4b6dea776c14553090fb6306be8f5a3c07657db3f",
-    "e2f9baa73d67f045e0c3cee14580b0c00923fb8ed6f17dd6f3decee4b062a965",
-    "1a69ad805f8fd44109856d9c16f390b02cc8f12fbd82045e990497cf5f979b6f",
-    "2df77d8a93bdcbd92e5d6fd536ffae787e09215f1e6fd802ac4a03281578a413",
-    "4ca35318d1d20969e8ee55ddf86e8f2f851582c7411b3a7bd9961a5c0c73980e",
-    "b9c286522177b1dadb2cd8d56e0e14478b072b6e7a39f632f3e97720ef60fd11",
-    "766e88830a4df46943a3bb08e08a9a6e1f67d7dda431561312e5fd9855d45064",
-    "c70b73c96b330114f00d37cc946ec08c4ceb1c95e7103fbf035ac90c2df99234",
-    "1fe5f68cf76227c88998d382ca7b2a6c8b6e852066ac6af2f62a0faffa73a400",
-    "214cb40fb216f164969c04da0e0eebf6b18dd1bf31252b8e5a221d9e30121649",
-    "a59bc58be747d8455c1cb51a7d346e0c6d17601e963eb0d129766b519a7e4a7f",
-    "fd86c4f3fbc34404832146207713944ccd9c3395d261bca106b24b669865498d",
     "9bfaf00cc5429d0031811b1c69de62de3e17aacffc9e5c3faae994b42aee0e40",
     "a0a93751f2b03ad6c1bf243ceb9b9d9e11b1a5e0dd7cef2d2997f99632d1b7c8",
     "622f0af93ff738ea8730554eeac6fe0743de5879e0fb872a5ecd227908022971",
@@ -4000,21 +3987,22 @@
     "7fa3edb9c0f8e98046f307a2d5c0a92d414ecd43e9294d56bed7205f8d7d4c0e",
     "ed680df1a886a889e347c161871de5fca4e6817965fbdf6889c8d7d19ca3842c",
     "71e2f38361dc6ed1b6b985f7944ff7237f615061a1dbad2c4ee5de395e22cb83",
-    "c5adb5c6a6eab8f8691039d8b52c436437c5d922c279942d4194d6e7ac2a816d"
+    "c5adb5c6a6eab8f8691039d8b52c436437c5d922c279942d4194d6e7ac2a816d",
+    "9717ae0ccf8d591583bba9d4f03309271b5c58bef5c6e1975f4a40a430375c73",
+    "0bd7b9ee581db33324872895bf8780280c34627290ec94156b4b8690fe7e09da",
+    "fed9fa0578dba4c442868b5ce8e069d016cd4f1f93824c51f201874e74ba2967",
+    "d7b7c0b17136ab2a33d612319825f507d74172b5bf0a8bf1f3e846770c08d3e0",
+    "997d5ead9ba021c4e566c062972a20ae8118c99e1dafc8709e4a46318b70fa20",
+    "301050139e74be0e477846415a214bafe929016ffc09ca1c2100d2ed9e27c166",
+    "671e8312664e8f5bf833d39490c973d87d037f7705fff31775e8ea59777a3a10",
+    "c2a588b459a139de6e2d084aa234ca09218a26621f802d279b7b1f3028509245",
+    "3f58702166894fd4fc259e2610ece9db180b08f7ef54b7dfe2326a82d850b1ad",
+    "66a9e015c52bf71daabbf214a33e173fe12221c7f6ff9310670d20d5a3b138af",
+    "175a6143850e0e7ceb51e9b2eb728ee74a043c74f32be2435f9f9f26f74b684f",
+    "59dbfb8ec3501afc8f0404696fc9a366a18f44edfeef8677a66df5607a114de7",
+    "2f52a12bb0c91310c77602c32651993a2d337ca619550ae3bab4a1f9744afb21"
   ],
   "title_hashes": [
-    "69bfb576ddcc62d5892555ea204088c931f57a4fe5bb583569e74429d5c01111",
-    "5d5c2f70c05798ca20ff3d100b634d507ea57fe98f734443c5ae2c6affde8126",
-    "c614d3014c903126044f2e6e900d7f899ca8c76760ce1043fbe3c4ba73b0d4ee",
-    "c89e31c3dd0aa60c0a955e22b8920aa7660149428bcf235c8895170687e477a6",
-    "32a590748bc5100c02c6aa53307adf2fcb10ce9749f3688838e0c5a0d3d4bb8a",
-    "850d12ba3ac6e1610cdfa1021c965203915fb31a6b579e12c2a5536d04505e72",
-    "5c0536f9767f9876603adf54fabde47199ce4fea4738d2d17241686526ed6a13",
-    "e444047f14f9d7c97d8ebed5145259291411cb2f77d61e87d9163c1e3b71ff0c",
-    "6971c096a49a9093995c4bedd04fa571ff94325147c2d87240603b733db8ae78",
-    "9c7ab81565eaaf000cbc95fbb206663b2f7850da550dfa2f9e84f3e682b3e49b",
-    "6908b44f3ff85f8ec23cbac9bf23a438dc19fde183a8dca259b349e3411bf4a2",
-    "a7ee5aad9b4e6ab98305c44331a0de206bf0a4c47fd0156dd498a5fbfe94e956",
     "8abbf408701e269ff37ab91694ba3b8b4f80f29fcc6384e1ab3f83abd558cadb",
     "7a24b81db8bafa575c53735f65474871712ce8efba1eeb47c7968ad801a1c27d",
     "6bb91757544fa6f99ec41dc19da0ed23261387c185cecec9cb17a6a7ff7d1eee",
@@ -8002,37 +7990,21 @@
     "6026b92f96357741d1bed52ce4a0c878bc8ae2ffd307d43358a9a27f87a4191b",
     "30025491876c593cfae0ed6d3c9d4faa7a11c4114162b2de18d6acd4b9e5f8a1",
     "e478f40b70d322dea964a019875d23d0fa17316bc91d8566c6a53d581802d921",
-    "6fb4a45856884184b8653af3a16785fc07b930a64b47da185bd6287aa7ab67e8"
+    "6fb4a45856884184b8653af3a16785fc07b930a64b47da185bd6287aa7ab67e8",
+    "88b3a9457df60afa6509975be90c5ae60b7fbd587c154dc29cf7f586e617ea95",
+    "2704e610fffa7645154e0ad4250da98d152a286c4b4120acc48d24465988464d",
+    "9627b71005a9c2d1bd30902e0e7c3fcd8e67f8822abbfc34f7bfe0df54fb9935",
+    "6df607223c691b04a11a71a5e9df2023fb51dc886604598b6b2e583287be65b2",
+    "a1ed31db7645550d62b87885c44bd8c42ffd6acf7b9d2c2f7bfbd34d0f3b677d",
+    "7fcabce71307ddf03e9c7bab5f75c0b9803f1592236d39b7f94120b6c12a3b97",
+    "9cbad25d3b8354221b8fc5adf7ff32393aa54727807f325147316ce241f185f6",
+    "41e1c1fb55b11ff760281120b63e8a9d5c1bd757eddf7d1b26c691a136ecc4dd",
+    "b2a461445242a920ff9e6023fc2164b2aca84b18049b24f6ff7cde23695d40a9",
+    "47fc62a522035a1a8e9b88e948bb696a18450b9c6d8e84c355cc2d76b7cf78f6",
+    "6d76b5e561f8de534759c06d99b39d85c0499de42f2cc193c1b5318763e14448",
+    "2fac8b6c3921c7c3cde29007bb24532a159c31c7d5118c5730a1c9e713258e7b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "“打字错误”拖累印度最大充电宝厂商产销",
-      "title_ko": "인도 최대 보조배터리 제조업체 '타자 오류'로 생산·판매 차질",
-      "url": "https://wallstreetcn.com/livenews/3215703",
-      "ts": 1797349100
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Trump Arch Needed To Protect US Capital From Attack: Justice Dept",
-      "title_ko": "미 법무부 \"미 의회사당 보호 위해 트럼프 아치형 방벽 설치 필요\"",
-      "url": "https://www.barrons.com/news/trump-arch-needed-to-protect-us-capital-from-attack-justice-dept-b5e883ef?refsec=topics_afp-news",
-      "ts": 1797349137
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US PRESIDENT TRUMP: XI JUST INCREASED SOYBEAN PURCHASES; DOESN'T SPECIFY WHEN PURCHASE WAS INCREASED",
-      "title_ko": "트럼프 \"시진핑, 미국산 대두 구매량 확대…시기 미언급\"",
-      "url": "https://t.me/marketfeed/1097185",
-      "ts": 1797349148
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "TRUMP ON MEETING ISRAEL'S EISENKOT: PLAN TO MAKE DETERMINATION ON PATH FORWARD ON IRAN",
-      "title_ko": "트럼프, 이스라엘의 아이젠코트 회담: 이란에 대한 진로 결정 계획",
-      "url": "https://t.me/marketfeed/1097186",
-      "ts": 1797349153
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Trump: I think Eisenkot is coming next week",
@@ -15004,6 +14976,34 @@
       "title_ko": "다우 선물은 매도 후 상승, Jim Cramer는 오라클에 대한 강세 - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ)",
       "url": "https://www.benzinga.com/markets/equities/26/12/64191972/dow-futures-rise-after-sell-off-erases-gain-jim-cramer-bullish-on-oracle",
       "ts": 1797394253
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "[표] 은행간 단기금리 기준-코리보(16일)",
+      "title_ko": "[표] 은행간 단기금리 기준-코리보(16일)",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449889",
+      "ts": 1797394290
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "[연말 환율 점프] 서울환시 \"반도체 네고 뜸해…추세 전환은 아직\"",
+      "title_ko": "[연말 환율 점프] 서울환시 \"반도체 네고 뜸해…추세 전환은 아직\"",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449891",
+      "ts": 1797394292
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports",
+      "title_ko": "New York AG는 황 사건, 고객 거래에 대한 엔비디아 이사회의 지식을 조사, WSJ 보고서",
+      "url": "https://www.streetinsider.com/Reuters/New+York+AG+probes+Nvidia+boards+knowledge+of+Huang+affairs%2C+customer+dealings%2C+WSJ+reports/27480694.html",
+      "ts": 1797394354
+    },
+    {
+      "source": "The Information",
+      "title_en": "Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor",
+      "title_ko": "Fireworks는 Atreides, Valor가 주도하는 자금 조달 라운드에서 320억 달러 가치에 접근합니다",
+      "url": "https://www.financialjuice.com/News/9896145/Fireworks-approaches-32-billion-valuation-in-funding-round-led-by-Atreides-Valor---The-Information.aspx?xy=rss",
+      "ts": 1797394358
     }
   ]
 }
