@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797429115,
+  "updated_at": 1797429285,
   "id_hashes": [
-    "f5747fb85a842be59c4c66a61f3b655a480552b44e32c10e049ce1ac15f1a553",
-    "e83496f63ad8788fd6c543cdd490466e3765106156e69d6b797f160fc625aa89",
-    "76d708a0a10fbb6a5ed64b6b5ea64adcdda70143ca4b5392347620b219576d19",
-    "ad92b9f90e1a815cb22f8f34e288f2162b28649c666eebfccd71de2c7cf3a3df",
-    "768510e48d528a8541a5f6bdecbb5b9e1364c24fb1a2cec26fb6bde614d5a6c2",
-    "6c923486ce5fa0875b0361c147223771e2af94af85a0a76953b6489b1642f56f",
-    "4370305da6d869cb75728f8f44b3fd979b0800de37888216a4286fb9b43fa848",
-    "4596e078784bf2cb5169e0119b2ce7878bc4f357213769e888a8943ba2abcea4",
-    "bc7c89627bd81935fae40fa7a365709ac7c388b84fe1a3219f0573c26d007059",
-    "7e74c6621f1363363633ae68c0acb7b4b64252f79f3f94c0a650e2c2f25b4801",
-    "ca5657d48ce3f555a44ace04889d2868eae234d33686c033ddf66ba2d2e61879",
-    "88a5a15a7d35eef6ba24daf0c4002364b10ab0c4f10f5487586f4409c4e354e7",
-    "1963fb28cbd0793467d56f7bd9ce8be7ac469eec3f50130e880251ab4f57db96",
     "0ec3e51743ab2a8b6f6db02b89c8b24a2d6d1e7c6265b98a6efe99e743b29352",
     "232b76a98da7873711e16d8d4cf303852ea6d0cd89ade97316034ca165d46bf7",
     "cad69881ff5c4fa9e4a1e3fa050208167d538fc77e832f8a3f49ee3b78d8a8ca",
@@ -4000,21 +3987,22 @@
     "a3d6d08d833b07f8101c9aed0cb2805a3dd5d7d8c98d70144625150968ba2739",
     "07069019786dd4ebb380aee73dd3d41c8d4d82dc5849bf4502ec8d1e5ecbb040",
     "3818f36701f7679b2401c383ba01915c2d4305d9c17fae9e82517aaae31ad6cf",
-    "3b2b7a10c3b6b31c6771fd728ce6eb6f7e5eafa5572a2402464d80cb72c54c05"
+    "3b2b7a10c3b6b31c6771fd728ce6eb6f7e5eafa5572a2402464d80cb72c54c05",
+    "edef7c1d0834e6d131096d93a2cffecb7d48c964dbd5e6ab2d2c2a77d4e7de3c",
+    "a503892a287a2522d443ef2f0a1c85496fb109304bc7123f4d9b61614d698f75",
+    "ce61e99e8b92de69ab16e1f6fb6a533ba51b53423a8963e9dfda3c9e1ac96624",
+    "46fae10d7dd3c80f014b6f741f53e96124bab3db5a827c4c0eaf19d267402252",
+    "25614d2640613127a3181eb4c6e17073aea2ee46acd5bd25a6269deaccdf75b8",
+    "fe13921bf5b8e4be7308dbfea16b09b95ba7aa7bd85c1eb35be6b08b7b1d11d2",
+    "ae2f9b82332ee419c8e863c54107b5cd70027b9a41311d72836ddaa8fe8d4829",
+    "ba97c0d64d9fcb60c36488dfb7df44613b6df0b2fd31cc72881e5b21585bd63d",
+    "4995e3211501b76c8e0aad9d07246ab95f8d3f0c1d50fff20ed7d6f3cba94586",
+    "dce94578a8d6de4164ae4edf638b16425d96e6d3f970375982619a95f8e6b1bf",
+    "06207ed7afceea3fd493105d582a605760991436ba0a396b57845329978aff0f",
+    "835a1987f51635ca76b4195614efd0858bd0f314c83fa676de3ff6cd712827bf",
+    "881417e33d9c9f6491893274af2d3bf6527976870a51a77199a3c7940f1a4614"
   ],
   "title_hashes": [
-    "7c37e1809cbbcba693975143fd59abd12ad25a6e08e06cde4ce0508099b15dba",
-    "88dc55e1264fd2e748af2e49e715c8506d6914cb92e823604c92f4102f032160",
-    "f8c321952238201078c6772daa0d1dbcdb240de5119d108ebdac12f1556fbdc5",
-    "84c15703bf5f8d8a14ecb5d8f68167413921a8161f2c3026d5f1a22a16d1c76e",
-    "925f293ebada8c16d02d839b37fc6cc2e26690e5eaeb8772da668619eccea184",
-    "e551f60a78ff7afbcb7780e2f645eb0c92cae41fc6c9b273acb7937512565865",
-    "99744fa8db34f5aecfc5bd6fb0cf9823f9c3d95257cc194385e74e1ab68a1fe8",
-    "f1b8d02f5282ee854cfa8f02228d9cbca80567391ce8b9805433087337a197cc",
-    "e13b3abaf95c4c5e56d2f32c7aa595047eda499d4962a97e8a326010a7bcb691",
-    "c2db6cbc2322aaaa4943580e51dde3e58f0551dbe0599e008fa72306d197ed21",
-    "36fce448ad76f7ddf65e1162e5c719975ed2bf5af3b5df0c03c5aba967e1a435",
-    "3cab07e3ede9a7e60a17727c53c6c8f00924dc8b8881f22005bd2998b245fcee",
     "3eb40b4dd061b2c93ebc133fa9f447fa5a324af929b5a9d5bfbe66278fe6c224",
     "34333633e5a2e43c60e9d3bec4d36e843e9b3faf74924b59cae4de7f3c27fb52",
     "f63edc6a6d486ccbef53b6413c299237bb9446deeac6d421a59b55356a622d23",
@@ -8002,30 +7990,21 @@
     "d5fbb4e673cf5c9c5d12aa78988759bb4544284d15c0c30aa759233e5e416754",
     "f824c05a535fd0303ecfe69fced3207fb6d4c102b45cf6e1e52ac19c88bc8647",
     "8d6bfcc9b1966474a1871d35ba02827f8ec00c0fadf25028fc53c5a9de5bc9a0",
-    "e4ad703dfe159929290029c7776ef3a2434d304ef1dd6acd4ec2e1b19830f5e3"
+    "e4ad703dfe159929290029c7776ef3a2434d304ef1dd6acd4ec2e1b19830f5e3",
+    "471da4c6ed23a54fb1fa7c02124391d9e574f2bc5611269caf2502c88f8efb56",
+    "3756ee7d7bc3a44603c616f6ce9ad36b1d3d4fbc01e922685e2d6391e16eb4a1",
+    "d0e026d50d85ab958078ad35f669c000b6d7c35c5787d1a798ad4e7090827672",
+    "2613aa2d7c87ec14fbd25b94d2c62032079cb4d78676f32bb93dd6fc36350b0a",
+    "291262253a7fcb3a3eb3984d2ea6b71c941d106d14f66f6cb38919ecddfcca19",
+    "d25da5058d30e06b4fae903fc0af4af400a802e4afa7e76120d91a8ef3234155",
+    "52ea42c4ffe9c190742ce83cc683ebfae14512b58e5d02b0fa540a2076e3a815",
+    "ef180fd94f6312fd899ca3c2e7c62597e2de2da4eaac177e74f079b4fc7798af",
+    "dbb545b6b24dfa9db65c97554ed8debd55b67c952d5aa49053b896c640bcb715",
+    "da045ef7f15b22a6c11fc7f185d36d6f4d4c57b761054ac08b5d9d76034ec84a",
+    "d948bb0624c8467aa84b20630719c6033566c29b16d398d5afe8e85e500202a8",
+    "5f5f7073642b7d311f4f94e329f9e2d6050729a6bcac89c8c77a6f7f536a1b85"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "\"세계 최초 '장애물 감지' 테일게이트 탑재\"…현대차, 신차급 '더 뉴 싼타페' 공개",
-      "title_ko": "\"세계 최초 '장애물 감지' 테일게이트 탑재\"…현대차, 신차급 '더 뉴 싼타페' 공개",
-      "url": "https://www.fnnews.com/news/202612160756025406",
-      "ts": 1797377699
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Japan PM Takaichi: requested Trump’s aid to free Japanese journalist held by Russia",
-      "title_ko": "다카이치 日 총리, 러시아에 억류된 일본 언론인 구출 위해 트럼프에 지원 요청",
-      "url": "https://www.financialjuice.com/News/9895825/Japan-PM-Takaichi-requested-Trumps-aid-to-free-Japanese-journalist-held-by-Russia.aspx?xy=rss",
-      "ts": 1797377701
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급…B2B 영토 확장",
-      "title_ko": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급…B2B 영토 확장",
-      "url": "https://www.news1.kr/industry/general-industry/6388183",
-      "ts": 1797377738
-    },
     {
       "source": "뉴스1",
       "title_en": "셀트리온, 자가면역 신약 3종 확장…CT-P77 비임상 결과 첫 공개",
@@ -15004,6 +14983,27 @@
       "title_ko": "사이버 먼데이 시점, 소매판매 지표에 영향 전망",
       "url": "https://seekingalpha.com/news/4683308-the-timing-of-cyber-monday-factors-into-the-retail-sales-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797429114
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Commerce Secretary Lutnick asks for retraction of report on Samsung Electronics",
+      "title_ko": "러트닉 미 상무장관, 삼성전자 관련 보도 정정 요구",
+      "url": "https://www.financialjuice.com/News/9896868/US-Commerce-Secretary-Lutnick-asks-for-retraction-of-report-on-Samsung-Electronics.aspx?xy=rss",
+      "ts": 1797429206
+    },
+    {
+      "source": "Reuters",
+      "title_en": "US retail sales unchanged in November as expected",
+      "title_ko": "11월 미국 소매판매는 예상대로 변동 없음",
+      "url": "https://www.reuters.com/business/us-retail-sales-unchanged-november-expected-2026-12-16/",
+      "ts": 1797429275
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Bel Fuse Completes Acquisition of Remaining 20% Stake in Enercon",
+      "title_ko": "Bel Fuse, Enercon의 잔여 지분 20% 인수 완료",
+      "url": "https://www.streetinsider.com/Globe+Newswire/Bel+Fuse+Completes+Acquisition+of+Remaining+20%25+Stake+in+Enercon/27482521.html",
+      "ts": 1797429284
     }
   ]
 }
