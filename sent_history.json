@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797480933,
+  "updated_at": 1797481083,
   "id_hashes": [
-    "9adb32827a4d243bf53d14fe2e1b80b03c449d74f18ea1d3dae2ac58af12e149",
-    "8ad09f1d86371571c244f58cde44585573d24dcc5cd1fd84bb8dbf712b0deba6",
     "829ccdcbe8a2b89183884c9feb8fd81706b655a1e99f84ba6d90b5b25b74133d",
     "0b379e6deb48c0e53b5d51a9f865398f917108b81aa1396396dd81fb96def94b",
     "3d34e2e6fa30be1c119f09901f122ce067e05e2c18a0545bdc4fd740043599e8",
@@ -4000,11 +3998,11 @@
     "27704991a8865a8bc047e2e7d5095c371ba37de08d379762bb21d5f3f3669613",
     "24a80152924ff126caf5f6c254a5b0aff85231009cd12be33b22a4cb4668db8c",
     "9b1bfd5a6838acfa46c74248c40866d37e4ecf4c24bb52168af3220fcb7805e2",
-    "4fdd0f39f99ab6d7c265236313443d0036c00271e7b7286c64d7d0cae7f5856f"
+    "4fdd0f39f99ab6d7c265236313443d0036c00271e7b7286c64d7d0cae7f5856f",
+    "8cab7055d521a6f282d5140a69851190bd6da52592ee22081aebb3ea6c15c003",
+    "61e3826b8f055efff8134bf7e8ca35bb065cb3287ef516267e894fa4363e9c7c"
   ],
   "title_hashes": [
-    "8172f55e6a02976ab1b092eec7939d71bb1470a34630a7a99d23cd6980086bef",
-    "ad33222659a14840e81148771aa0f424b3c84976b1fe6e2252bf352d8d6e1b90",
     "dcf4651510b22f89d78e71f21d8b4bbdaacacccfc8ec5e839458b7c0acc7ea18",
     "b8efbfd863384ff472e64a95d508a9bed92d2e9cdc5a3dd82d844ba2670e86a3",
     "7e4818fec8efde2d042b249e6ab2452e2b2d615b9750b1a652874f81d43ab1de",
@@ -8002,16 +8000,11 @@
     "c4945be085a4c0aba1fd6dc276b564d067e9c03fb60fd6138feb0463ee584262",
     "34f74046762dd0d07508737581771abb33fcadfdc60b7bfce000bc3a4b6c050a",
     "b9f6b47213fe1e955ea9869f06a4337c6f7907418848b8619ab14fbde8a08924",
-    "6d5046a0f00f977278ec5d62c7c22e877149bb3cc58ce0f73e41957c5103706f"
+    "6d5046a0f00f977278ec5d62c7c22e877149bb3cc58ce0f73e41957c5103706f",
+    "6d86c1490e14c994d416fd80a7ca4c1b2deff075d9c45a0b072bb81ed69b18d0",
+    "c098dfab10bec307bd4e1b0d71ea88dd0d686ec47bd47cf7547b801a33d349c8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. INDUSTRIAL PRODUCTION FALLS, MANUFACTURING MISSES EXPECTATIONS",
-      "title_ko": "미국 산업생산 감소, 제조업 지표 예상치 하회",
-      "url": "https://t.me/marketfeed/1098023",
-      "ts": 1797430618
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Micron to Produce First US LPDDR5X, Invest $1B+ in Manassas From 2028 - Apple $AAPL",
@@ -15004,6 +14997,13 @@
       "title_ko": "Arista Networks, 익일 거래에서 우위를 차지 - State Street Technology Select Sector SPDR ETF",
       "url": "https://www.benzinga.com/markets/equities/26/12/64235316/arista-networks-shares-overnight-trading-tech-rally",
       "ts": 1797480710
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "[표] 은행간 단기금리 기준-코리보(17일)",
+      "title_ko": "[표] 은행간 단기금리 기준-코리보(17일)",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450116",
+      "ts": 1797480957
     }
   ]
 }
