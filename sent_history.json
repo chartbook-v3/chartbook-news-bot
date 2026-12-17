@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797532769,
+  "updated_at": 1797532925,
   "id_hashes": [
-    "d13629488a49628668a4c68280f7fdec6c8b20a50654960ebf8ee69da18f3957",
-    "468021ff96e3ac5a66f2eb3d298a5daca631735c3fa1716514bc0efd003b8e3d",
-    "bfd32e74a59ba658a30a25d6e5eeff6ffbdd5796990b7324b6cdcd6f32a5280f",
-    "3b5d130dc5a8075e7aae8da74142e57ccf3bcb87e2ea16e3bbcc27e72803a3f0",
     "1198a131992e0eee8695516af30925481191b58061defa343ff85da6f0a72457",
     "6f4534b35365cc52e6c250ad957610fa8db03f142f2fe699bcf9a75656d332c9",
     "fb6559953327db0d902b04b64c14130ba6caeba79692f84ead1a998cb41d30e0",
@@ -4000,12 +3996,13 @@
     "d954e5944bcda8ee3a13ca7009a648823a491d0e9baad20a44780b27da1dc478",
     "16b4b8db40854d59443faea2e28202cefb605c681923db0200382c4f982279a4",
     "538788a66d656c58e2c832518e95737807c232b254d3dd99ca031de17e73bb85",
-    "e837ded0498567f78b38b4eaf5ef10cf3911773638f23d8140857416799de85e"
+    "e837ded0498567f78b38b4eaf5ef10cf3911773638f23d8140857416799de85e",
+    "855ab51b113bdda91877e74689f76ee67d9a812f7996b6876ac4ec2c900a76dd",
+    "faff3ffce1816972681e07f9c8922e9c375ffe0c1bd93b7b1b85b62d0594b880",
+    "4e2efed7f9ca6ab46db587125e7ecd6f70c9b84cfa0558d2be1893c65079170a",
+    "4a68604e1cd5e23d95c7771eff8c47a511a651517bc4efcf36795f221290683e"
   ],
   "title_hashes": [
-    "5a10ca786ced537b57f4472a635a275470ec3fe58e3a5bd502f18bb1fedc731f",
-    "c29f8ba50742ad000840eb8cee8ff7c339219a5828cd205b1a10fd0514b13e04",
-    "9313370a71fce53300009b35cf457f71591c089fafde0a091db531f36aaf60e4",
     "c6b3c28d14f9ac4459c846e331842899eee4def99f0bd4328280c923e5999d0f",
     "d7305ebefb24a2233dc3b9942ccb7a0ce65c72667754f818acaa812907c9d938",
     "ec789f70def27c3f3897ce66abab5d56de29fa0fe46688612ebdab4971da1f6b",
@@ -8002,30 +7999,12 @@
     "005bf0d5bbb6995b7b7cc02daec08e80b7fba796ae969cd4b69561221f57af75",
     "3933a0d9c84df535536a47c7534c332f8c5b423f56f64e993a913ae77cceb352",
     "793adfdbdcd76782ce604a98d68e34f8eac4401bf6700e71a13e6bfa6efac001",
-    "81fd6475cde6947b87eaf499acd3905515ffbf92bb7b69efbf053cc538ce8de9"
+    "81fd6475cde6947b87eaf499acd3905515ffbf92bb7b69efbf053cc538ce8de9",
+    "c5a34020afefa598654f6618a165211cdd9eaae968657adbcb125edac95ee0da",
+    "a1dbc2eca09b1e0c1d8c8be586c5cf5ac97c040ad92ddddd4ebfd8b8fbbfaa66",
+    "5b38be7616092a91283d70fb2193919879a66ffa2927c6891b61967bfda4689c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "국고채 금리 일제히 상승…3년물 연 3.510%",
-      "title_ko": "국고채 금리 일제히 상승…3년물 연 3.510%",
-      "url": "https://www.yna.co.kr/view/AKR20261217159200008",
-      "ts": 1797493706
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "SK海力士完成20万亿韩元股票回购。（韩联社）",
-      "title_ko": "SK하이닉스가 20조원 규모 자사주 매입을 완료했다. (연합뉴스)",
-      "url": "https://wallstreetcn.com/livenews/3216704",
-      "ts": 1797493713
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "沪市ETF年内累计分红已达285亿元",
-      "title_ko": "상하이 상장 ETF의 연간 누적 배당금은 285억 위안에 달",
-      "url": "https://wallstreetcn.com/livenews/3216706",
-      "ts": 1797493826
-    },
     {
       "source": "한국경제",
       "title_en": "태양광에 반도체까지…폴리실리콘 부활에 웃는 OCI홀딩스",
@@ -15004,6 +14983,27 @@
       "title_ko": "첫 번째 macOS Sequoia 15.8.5 및 macOS Tahoe 26.7.5 RC 출시 [U: 공개]",
       "url": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
       "ts": 1797532768
+    },
+    {
+      "source": "머니투데이",
+      "title_en": "[속보]한-페루 정상회담 계기 '무역촉진 MOU' 등 15건 문건 체결",
+      "title_ko": "[속보]한-페루 정상회담 계기 '무역촉진 MOU' 등 15건 문건 체결",
+      "url": "https://www.mt.co.kr/politics/2026/12/18/2026121803045370100",
+      "ts": 1797532788
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia offers details of business model shift announced December 10th $NVDA",
+      "title_ko": "Nvidia, 12월 10일에 발표된 비즈니스 모델 전환에 대한 세부 정보 제공 Nvidia",
+      "url": "https://www.financialjuice.com/News/9899419/Nvidia-offers-details-of-business-model-shift-announced-December-10th-NVDA.aspx?xy=rss",
+      "ts": 1797532920
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Nvidia to retain ownership of overseas chips under new approach $NVDA",
+      "title_ko": "Nvidia, 새로운 접근 방식으로 해외 칩 소유권 유지 Nvidia",
+      "url": "https://www.financialjuice.com/News/9899420/Nvidia-to-retain-ownership-of-overseas-chips-under-new-approach-NVDA.aspx?xy=rss",
+      "ts": 1797532923
     }
   ]
 }
