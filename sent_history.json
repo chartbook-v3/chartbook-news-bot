@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797540012,
+  "updated_at": 1797540160,
   "id_hashes": [
-    "543bbd9e1d952ba50170530d9b500ece8863be30dab60b09f55c8d4020f47f41",
-    "ccad7bfe8c515be2eabad55945c521ecf3c503dca23fdc909ddd60f2a1acf177",
-    "2f28b67a4ce7980571676d1993dc1a5a46655ee2b02e119b4e9e14ffa5449daa",
     "1caa441577dab0ecdd85693ad0ff7f9e9d5e56e3da2b66cece208ff1bda109d6",
     "5ce6c3516ce1b6db09d654c036ac9ef98e40d41cf5b32028252d6c9c1d46061a",
     "fcc4ca8d0c1082f95b88f033ccaa9d1e76241191aa599c306235e54277023010",
@@ -4000,12 +3997,12 @@
     "7b53d9beb38a0bbcb663bb2740bfea17ddf07156a07dc72ba5fbf8aa2b1bf6de",
     "442e2ceb728d9d80ebec42b4d81222739901d3137124c0f9ac2fe5b306cb4a5a",
     "b7b18a61af5964e638b672b0ae963068e4f16d57e3d4b32912b465a473738899",
-    "98ce403e25b18bfd56ec3c7affb46ace4b0be1f9f651a51cfb0818ae52c69d4d"
+    "98ce403e25b18bfd56ec3c7affb46ace4b0be1f9f651a51cfb0818ae52c69d4d",
+    "9c834d3d5fe99bdd56eb48104b63cb82be681c53b798d80f734efd6bc7843a00",
+    "4b26fe23033969f6da97feb163e6230ffae2c5a564f50e6ba0ffc857c6b33db9",
+    "db241c0e9563eb732e31e76617f0e3328b624a890129828e06ad0ccca6ac5dd6"
   ],
   "title_hashes": [
-    "4cb6175d93d59bfaee12bde0637ff74fb31e9e3591c51d452f56f030afe09858",
-    "cc0c95c1ba788cd59ba74cde59edbb82644d96538994dca762c25704b250979c",
-    "31d308f071de67e60261556579cbc2c68ea3f84a311fb222d522456bb9c317fd",
     "1ae46382bd0e28fcf1bdbbd391d70bab58d0962e77ec78c06eb87d80c297faa9",
     "51eb54630e93dd1ae30c0be83d5338541817c6b96473449b8bb917f903696906",
     "6581077927fdf0ee881dd0379a5d197e0db9ad58f72ce2c9ab31582cb4a8d6ed",
@@ -8002,23 +7999,12 @@
     "0848d89456f9c6a3c3def32312a502f862473225ae4f2d3195ce83c2b6fd5749",
     "91f113cc1ebed647d707e948dd41b4238af8ec725c190cc21d182659f9e0f2df",
     "2c30eca5e5dd74d6afd32c91a79af646e3325ae0933f1a4ee66cfafa43b7dfee",
-    "52176d25323b0eb397c6f7b4b528b09dc85ef5a45d6a2df19463fbfa9bab4d68"
+    "52176d25323b0eb397c6f7b4b528b09dc85ef5a45d6a2df19463fbfa9bab4d68",
+    "3decefd2e01cc859aee282e8a9f0adc78969953c7599b8319b113441d5d93f10",
+    "9877f45589e1d0dcf9fadac4b44262183b241cbfad987b8ae3e28d79bd112fdf",
+    "3017e3916314c334fc1b4fb1d4c86f76edd8a17fc0349a318c2112628e897ee3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LME NICKEL INVENTORY FALLS 1,134 TONS TO 274,728 TONS",
-      "title_ko": "LME 니켈 재고 1,134톤 감소한 274,728톤 기록",
-      "url": "https://t.me/marketfeed/1098556",
-      "ts": 1797498337
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US S&P 500 E-MINI FUTURES UP 0.9%, NASDAQ 100 FUTURES UP 1.4%, DOW FUTURES UP 0.5%",
-      "title_ko": "미 S&P 500 선물 0.9% 상승, 나스닥 100 선물 1.4% 급등, 다우 선물 0.5% 상승",
-      "url": "https://t.me/marketfeed/1098558",
-      "ts": 1797498380
-    },
     {
       "source": "Benzinga",
       "title_en": "Taxes for Expats Releases December 2026 FBAR and FATCA Compliance Guidance and Expat Tax Service Comparis",
@@ -15004,6 +14990,20 @@
       "title_ko": "한미 핵잠·원자력·전작권은 흐름 타는데…조선 협력 '빅 딜'이 관건",
       "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6390736",
       "ts": 1797540011
+    },
+    {
+      "source": "한국경제",
+      "title_en": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]",
+      "title_ko": "마이크론 실적발표 앞두고…나스닥 4%, 엔비디아 11%·AMD 10% 급등세 [월가 업&다운]",
+      "url": "https://www.hankyung.com/article/202612187587i",
+      "ts": 1797540096
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "US eyes new chip-tracking rules within weeks, Lutnick says",
+      "title_ko": "미국은 몇 주 안에 새로운 칩 추적 규칙을 검토하고 있다고 Lutnick은 말합니다",
+      "url": "https://asia.nikkei.com/business/tech/semiconductors/us-eyes-new-chip-tracking-rules-within-weeks-lutnick-says",
+      "ts": 1797540100
     }
   ]
 }
