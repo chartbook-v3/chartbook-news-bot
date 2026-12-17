@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797533389,
+  "updated_at": 1797533559,
   "id_hashes": [
-    "0aa3eb47954d52218d97e229b08cc8bb1dfab0103275833241b8837d867fb76d",
-    "be110efa033f0a5cb8cb9bb6d1f4822226ddad133c606d0933864142e972f5a9",
     "e865eb8c1e49e67be91d83ba35f43fd25455a7f6e169dd37b9b076b0098c4280",
     "53bdbcde3f7a821ccef8a4b28cfc082edd44f3d31d7ef8a6eb5ff15d7537256c",
     "0b534f6ce33812212226716ecc4049ffd3128ee731b947a34c156707a618c7ac",
@@ -4000,11 +3998,11 @@
     "e3673eda7b3856e717b38bd8dda6ad2246da4fca73eead9a578d0fe9789aa0f2",
     "bb0e7c68b9c90d4216ef7819ec3bde79261c862ae785cb5f56f0cd01e1cc2080",
     "53b5ea9f60a93cf1f436f682757e41a28b2c71f88603b61c989c649b6c53a866",
-    "09a414b9405d044429a2ecd72a4fd98e2d7c28e532be029e038df8440015294a"
+    "09a414b9405d044429a2ecd72a4fd98e2d7c28e532be029e038df8440015294a",
+    "757c14f833f20fc1658a43b1fefd9bdedf709389b33e853552e0a0ec39a86056",
+    "cd5bbfa4b013a62dbc9b8ab34630a81b7c0b05d3831f6b7bc75d1067dde094f8"
   ],
   "title_hashes": [
-    "08337a6fed80d37dc1f1889634ca4718792a84cd70b35b6d361a1040f57eb67f",
-    "423aabf5907a113955e8ef41c2c9774c6d76886ae8a39343e2e65551ed94b821",
     "fdc435105ba97fe74cf10e15a4f731fd1c5afe78c56617167bb82af4a6b9e0d1",
     "79d4922f76666c91ac999e78ce1a131e5aa5170351559634291b8148ca092b15",
     "b4b1fabf5c97e33d4d45cec295a87c3f71a8612ee8a534d27edac5370cfd7bf7",
@@ -8002,16 +8000,11 @@
     "846d89aea3948324c2b825d9046c8aa4a4189b3c0301a432dc0ee402e1ea1965",
     "1e9583ea288a881887b0380d60ac12c3595d632405350e4244f843354aee9620",
     "25cd215d8167d67a7f55af33258c4ddaf500d6d81ce51ec4f6faf4ecc3803e35",
-    "9302b2fbac500f686782edc7744144a92d81443bc3de98276903f83cf39133e0"
+    "9302b2fbac500f686782edc7744144a92d81443bc3de98276903f83cf39133e0",
+    "c257c10b9b47400682e8116eaa96b490d874551b69327785d53491c6bd8a243d",
+    "9746e52280d002d809040fe1c8e8e3885e082bba3ef27549a85fd210ac88dd0c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[단독] \"고객보다 배당?\"…보험사 환급금 완화에 법인세도 4년 이연",
-      "title_ko": "[단독] \"고객보다 배당?\"…보험사 환급금 완화에 법인세도 4년 이연",
-      "url": "https://www.news1.kr/finance/general-stock/6390600",
-      "ts": 1797494392
-    },
     {
       "source": "MarketFeed",
       "title_en": "SPAIN LABOUR COSTS Q3: 3.5% (PREV 4.0%)",
@@ -15004,6 +14997,13 @@
       "title_ko": "Nvidia는 새로운 모델 Nvidia에서 최신 Vera Rubin 200 칩을 사용하기 위해 클라우드 컴퓨팅 회사로부터 수년간의 약속을 구하고 있어",
       "url": "https://www.financialjuice.com/News/9899422/Nvidia-is-seeking-commitments-of-multiple-years-from-cloud-computing-companies-to-use-its-latest-Vera-Rubin-200-chips-under-new-model-NVDA.aspx?xy=rss",
       "ts": 1797533178
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "관세 장벽 허문 15년…한·페루 FTA 재설계 나선 이유",
+      "title_ko": "관세 장벽 허문 15년…한·페루 FTA 재설계 나선 이유",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450203",
+      "ts": 1797533432
     }
   ]
 }
