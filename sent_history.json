@@ -1,28 +1,6 @@
 {
-  "updated_at": 1797527284,
+  "updated_at": 1797527459,
   "id_hashes": [
-    "14cc7a2ac2c0b367935a922cef74cf74cc9251fc9ebfa61e7fcfa7d84e359f60",
-    "af5cb18bd362fcb3ed477b91a92882933ecbaf666bec4ce99c874f3ee2bbf016",
-    "281cc2bac27b3ead97da9b9f46270a68deb33c2427161ad7cdffdc2011fdb7e6",
-    "75963a3fa947de6f0e5a28fa6e58fd1d8f6c884b36bde2a4b13c496484c6e54d",
-    "b5679687922ee09a8d8b179bb5c92157346b4486989a4e1d8b46550dcf10d85b",
-    "06d522ba99c8ad6090eb6702ee71e0e293f1302153bc3e500a6657c6d10ba41d",
-    "4535b46c0a4ce6f176fab09935338153e886851a48d59f4543fef4b4e1e564e8",
-    "e940d6e27372c1947404936c645756ef2d1cf47207edc287c43985bc4de519f2",
-    "ed1ecfae5b9449e42f41ccbf917acea8812bd5564ac1377bdd2246e7b10065c8",
-    "5477400362259b965a2f8e0c487305a0ac869b20d307cc38331e4b440be30f61",
-    "f8e3b28596da285a0bd1b7f2eaa5566558b5e60d57425240dc76590709484234",
-    "a0eaeccbdc90d573776659784c924b54f2e4770241881cc5332a5b824ee9bc02",
-    "2dede46678e67dfd952b1ca28ec3666f1d596868a7bcfc6acbd2a7f105914f60",
-    "ec9a5c0da5412f1f97c198c1dfee83dd22ddbcebd266f3ab730a52a75f918a78",
-    "7a232537aa05f63d71f06d7dd3057686fa14a0b43fadc1f0821cf06b73f5fce1",
-    "013a083afb1c641048162561d1bf4d7ecba2af65b0692d4bede0136dba43dd8f",
-    "e1db08399dd6cec0076fb7e7e8be96ecfa3411cc906c025d394e4c5dd2a4beae",
-    "1195f18db2842a922b299b315e44d7044a9d6dd18e987bfc32160582fe25933c",
-    "a630e8a5b53ad5bcd737193d8c6ad84001640c72adc11fee74a83c5e54b129dd",
-    "90eae572b018d77cb1a92340c1079485bee1ce5f712724d3b26f81d1804bb3a6",
-    "3cfb6b7a1e40b5ad3b8f8111380b9d9a102913f015fa433e1322af4c2f79e049",
-    "0c8946ff7e0a18e7665ef397d426241479c168b9eb6b6ac14d19f3a4d6c49350",
     "ab3cb6ee838c18f41140f1068b7a47937e1eb88cb69eeaea3b46e3337f368acc",
     "33aba2ef12c46e7a6e4e5f3dd2c423b42998ac6b2496f5b516c7157b09a0c5c6",
     "102eeea9d80cf4e0779d8b033e2fb5c5d2a1b42545c92a3f32b312198a7322ff",
@@ -4000,27 +3978,31 @@
     "a2c297d399ee498887021e2a11a9e04246845ec3f7f1d0d4401d894ea948b923",
     "63eedc893caba32a718634270955a120c613d6d9ef3a2b1c956dd5fd6c313951",
     "a14bba4160e476baee8a0e620f40e1dd6299643c0991addcf53cdf20f6f11549",
-    "b2bd12a4e3b703f983e9b19ae8403d17987ebeecc07727f2f68f5580de9cf857"
+    "b2bd12a4e3b703f983e9b19ae8403d17987ebeecc07727f2f68f5580de9cf857",
+    "2f7e4610f399ba93ad42e28ddbea47890776ab89f7b3907e01a800bad5c12256",
+    "6f4d33c1843fb74a6744a1bc592f3aa6d44102233822d611d1e4f02c77dcf170",
+    "27f680e2b887aef129139eb4cda4c46239018ee3735f242b340aa3957e1dc2b1",
+    "85b1df17e8a332f3781023ce107b98b71b50326bab13d58ab916786f6ba754c8",
+    "8b30edb8b853d2670e97a3cb6505ca4f0642a9e1793c0a5a0ad1446e9b13b14a",
+    "8db73f3b561488b6289b49313b5c181db9f337f5767f64565eb2cb468a1ba3ce",
+    "0ccd351925ee472da5ad8eb5155e29926fb8785f0e95107d4c22c7f66edcefb3",
+    "4b2e95fbf425c793db8764a431a308e29bac36bb2c327d07bae2aabdd6f099d8",
+    "a9d21c8c8521bbdeb7cc8d2ea7faf6e0ffcceea4c98b9533969e53d385f31684",
+    "f82973fdb963ad2f1b2a6ce4ae11f0e8abab693325bd42c4a5acc7a0ffbdd70d",
+    "98ef3cadbc0395d5e2ac671d72edac0841f543ce7a50295a1386fb85d4613696",
+    "1ea4882d674bd44478b6f95f88ba5e80fa3d25af4c6fa9dda7ae50ac9733991a",
+    "8e8a09f27c717d482a6b16f07d3d2f9255e18ba606976ec05c11c52de6648aa9",
+    "90c0f1a8e5fae8087b0dda7285e0db420aba61ee24908681dd8cbedcea6e7631",
+    "dd1471b4f6eb4b1e598977fd36f0addf658e33dc2fa06b424b058619a1bf3245",
+    "c8e69c12d0e831950a0198c1ade625ee787720a035df830025eb5cf3c316f7df",
+    "19f41c5f3694f87f479ff5efb9079d7fc669976c30397e285f32fb6a62ed4c67",
+    "791e259be756b387cec1f9d6df35dee321cd2d03c2c879c0c28a6799aba56289",
+    "4661c43d2043f87c8739aad23050c2e7e320fa6bc1615de4889a23aa75066c0e",
+    "2d50c51e287665ad943780ffa56b4245f5c8eaf1e38d9a5657c277725f0fe24c",
+    "80dd1ea4b0910e22e24803663d0f9aa04f5f715ec7c09930d3bd8380e58aef1e",
+    "2e35b5bc3e455068a4c8e012ac4a0bc01898c049057f11514d6f5ee30ce69f47"
   ],
   "title_hashes": [
-    "08e0b6e59a0361e525de7f2a1d433836d18fc9fbecf61ff952f4abf0df1620e4",
-    "4656667228a5e918a60043d60fca44212160d42df34aa7dc20d819732e6ae52a",
-    "2caaef313a4fd6b8974d8e6158a1797632dcdab66248a0e22b521b979a9b7749",
-    "9f5890ca2a2e7b97af9399879e1065d6c8819e58316521eb39486b9a1fa33e5f",
-    "e0fa2ea0b0a30d65829db0783708255317080b6be90308f49b46da18dcfb71f2",
-    "638aa3bf3f4d67224e1a80b9614882fb59061c16c2918969037df7330c379c63",
-    "9f256be03bf9aa1279fa669656dc820485d7392c0a121757f905b62ef875fac1",
-    "051a7ff67c5f5949c599258493cdaa36f43a1e4b5edaeac97958025852a7452f",
-    "f20c21aa4df7ea14d4495a4f70b6b0c41b45d77fb8c1f53ac0ce1a2b93866da5",
-    "1c0ef7dd6c1b33d9bc53975daa9bc21b9e5203a2414f64b97f7deda716af4090",
-    "4f4e49b724c6e486c7871a9625d2ed7f55bf376e0b14d6a8773531772b4f6b2c",
-    "1f75f8ec5a0cbbad9020293e52ba76718701fb379a4ce8d7f24ce8a5080f5cd4",
-    "b8aca08112a224f3cb42f4dd919e98cf598e50f2914f07b849d9779d43181275",
-    "2638831621957875205312b67dde6db5d76ae4b2382336ee29efe0dc4cc2891e",
-    "6d79d33757400407b52526c061fa5c9810e38f768a43fcdffb7688896e89290e",
-    "8bf6b8bad1a23c7eaabe241250b69e98c28bbe10e07aee4e8fa3f938c167bf48",
-    "834e1eb9c10cb6fe6e6ed6e75f91800d297a88095f0c1ad9d333a30b534cc2e1",
-    "154edcfb54fa9db294a89a8b48215880893ed80b0dd55d3d9b5669dca753b032",
     "5d70c521c55fa29b2b5d3b9e9bbd0eab50680c514bf8c49f9ccc5590cb65b947",
     "6c067683133bc6f389cda98c25380076e00430feea9337a6bebc0504458acddf",
     "1ad82a4d20b310141fa760b0d75c2a0a75878d904d75a40a88e29a43d263fc7e",
@@ -8002,44 +7984,27 @@
     "e5b713d16bacfd1b5c918227e8f069c4c2f6ff285fe5efd23281cf44e2a26d62",
     "381b6748c5759a2fd08fcd9eee0edd4b3dba4ff83fb4b5967a59da89defd7309",
     "e97172c7a0db0c475a39f50dc18f59bddf9a85d4864eb2caf491ef99e580c96c",
-    "44e80bd9220660eef85ac1ade36012c959d71cdcd12d555bf8925000d7bd42ee"
+    "44e80bd9220660eef85ac1ade36012c959d71cdcd12d555bf8925000d7bd42ee",
+    "e0eabf55e91d3ad8913ea1c31d264f89f78471c27ef5c5d6c3a611adc0db397f",
+    "d53deb4215b49567924062569afd1dc136dfb6e8775c8d414f9ea706e01558e7",
+    "ee5baa266c18892691095f188661f3585a75dad462bd6b3252f8fc493179d9a7",
+    "15815ce8a9cd8e26106139cf1cbaa6e55f883706b9e0213c7342c314357fecec",
+    "7bc163eb9f4ad8876e3fb11ae6b2690de1b3d35523d198c57eede0f352e7dff4",
+    "60aa63fedb11b6221ae3336b4fbe273ce258fa086b1fb8c157b87b9e111ed031",
+    "6b7754a7f076a268b89ff67e4f8f0f9723fb1853a5c86c88e9f646ac66e34723",
+    "db65ae7bab7096e82aa12cd9f9cacba7f6b15af2cd871ac729f467be3edfb868",
+    "2c593b455777051ba25108d2c1ac97c41194ecd939f0dc6a5b227a95e24191e6",
+    "b3d086dae8947e484330daef4c6f15372f9071513eefc70492b7d11da095c655",
+    "074b7482f97dbef0186f94da494c781cbd3e3e1e1cfdf953b5edbcb7e01b2174",
+    "8e09dc7a695c57de9a69e598cd590081a663cf675a2d03da54f21a6184587309",
+    "ee8c8ed5825c090a37bb167f4860307f47a1782bb4cb00c40b75ffb17a7f2e75",
+    "80178ee12eabd559f7d103881c5d2a583a346db0fbe2b359b1e11dc6384bca6f",
+    "17e0bc74ed6e2af4fc858b9fa8e9c119dbbe126bf83cc89acf97f32c71d90e64",
+    "c448b4a6b2a00874b39064c1c4f5b22885fec89ce4cae5ce221b0338663e9b8c",
+    "76bbc4c6eaa9262f20af3c94be507781bf3e25fc5b3671e39636c5bca0b2b2c3",
+    "a57c573d3392b3fe64aa1d624bc12064a20cc526fe8e358d202d5d1c66c340f4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Is Wall Street Stupid Cheap? Bill Ackman Says Yes - Uber Technologies (NYSE:UBER)",
-      "title_ko": "월스트리트 바보는 싸다? Bill Ackman이 그렇다고 답함 - Uber Technologies(NYSE:UBER)",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64236005/bill-ackman-says-wall-street-stupid-cheap-pershing-square-selloff",
-      "ts": 1797489407
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "\"BNK금융, 경남은행 합병 철회해야…경남자금 역외유출 뻔해\"",
-      "title_ko": "\"BNK금융, 경남은행 합병 철회해야…경남자금 역외유출 뻔해\"",
-      "url": "https://www.yna.co.kr/view/AKR20261217139400052",
-      "ts": 1797489410
-    },
-    {
-      "source": "내외경제TV",
-      "title_en": "성호전자 ADST, 내년 매출 1570억원 전망…생산능력·부품 조달이 변수",
-      "title_ko": "성호전자 ADST, 내년 매출 1570억원 전망…생산능력·부품 조달이 변수",
-      "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029225",
-      "ts": 1797489565
-    },
-    {
-      "source": "한국경제",
-      "title_en": "'빅쇼트' 버리도 상승 베팅했지만...불안한 엔비디아",
-      "title_ko": "'빅쇼트' 버리도 상승 베팅했지만...불안한 엔비디아",
-      "url": "https://www.hankyung.com/article/202612176381i",
-      "ts": 1797489568
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "코스피, 2.26% 상승한 5153.66 마감…코스닥 1.49%↑(2보)",
-      "title_ko": "코스피, 2.26% 상승한 5153.66 마감…코스닥 1.49%↑(2보)",
-      "url": "https://www.news1.kr/finance/market-exr/6390467",
-      "ts": 1797489720
-    },
     {
       "source": "연합뉴스",
       "title_en": "[특징주] 해약환급금준비금 제도 완화 관측에 보험주 강세 마감(종합)",
@@ -15004,6 +14969,41 @@
       "title_ko": "출시: SOLANA $SOL은 양자 후 보안 업그레이드를 예정보다 한 달 앞당겨 2027년 2월로 옮깁니다",
       "url": "https://t.me/marketfeed/1099133",
       "ts": 1797527283
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "임기 막바지 ECB 총재, '절제된 매파' 색채…\"중립금리, 파악 힘든 개념\"(종합)",
+      "title_ko": "임기 막바지 ECB 총재, '절제된 매파' 색채…\"중립금리, 파악 힘든 개념\"(종합)",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450194",
+      "ts": 1797527445
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Michael Burry Doubles Down on Fannie and Freddie as Trump Eyes Pulte for UN Post",
+      "title_ko": "UN Post의 Trump Eyes Pulte로 Michael Burry가 Fannie와 Freddie를 두 배로 강조",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64260638/michael-burry-doubles-down-on-fannie-and-freddie",
+      "ts": 1797527448
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Apple Gets ‘Long-Term Supply Answer’ with Micron Deal, Says Dan Ives - Apple (NASDAQ:AAPL)",
+      "title_ko": "Apple은 Micron 거래로 '장기 공급 답변'을 얻었습니다. Dan Ives는 말합니다 - Apple (NASDAQ:AAPL)",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64260677/apple-gets-long-term-supply-answer-with-micron-deal-dan-ives-says-another-building-block-for-tech-giant",
+      "ts": 1797527451
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
+      "title_ko": "노바티스, 후기 단계 임상시험 승리 후 만성 두드러기 치료에 랩시도(Rhapsido) 라벨 확장 기대",
+      "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797527455
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Former Fortune 100 CISO Tony Spinelli Joins Jazz Strategic Advisory Board As The Company Grows Revenue 10x YoY",
+      "title_ko": "전 Fortune 100대 기업 CISO Tony Spinelli, 회사 수익이 전년 대비 10배 증가함에 따라 Jazz 전략 자문위원회에 합류",
+      "url": "https://www.streetinsider.com/PRNewswire/Former+Fortune+100+CISO+Tony+Spinelli+Joins+Jazz+Strategic+Advisory+Board+As+The+Company+Grows+Revenue+10x+YoY/27489570.html",
+      "ts": 1797527458
     }
   ]
 }
