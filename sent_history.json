@@ -1,30 +1,6 @@
 {
-  "updated_at": 1797513684,
+  "updated_at": 1797513865,
   "id_hashes": [
-    "887515c0bb0a4da3d95de6241b6334062f54140e04470d83b482a006284ec007",
-    "7a45ef17cebd03c0d58d46c0b63d202f526a343ed780348b8000d24c3234a535",
-    "7bdce0dfe1f8cd16b4ca6541348e35170fe1a1f687c11776a580d0632558ebf6",
-    "8ec3f5a12a1a4c324d721130ea60fc350c73bea2ec5dceaaddcc5df7effb6547",
-    "b76a3066de8f34d14c224eb5e86a855093e222da903c1d86b3a5760b22592bb3",
-    "e87d0d49fdfc4a3dcaaf3642c2dfd1a39901d75807a12c7e0ca04611c2e074d9",
-    "f0f6f4e8ceb26f1a75b3618b1416d31f065648b274c4370e60392109056bae77",
-    "e29173e0dbb150498f2265442ca462ffdfee0a407974320e6214644ad5dd7ced",
-    "61939b8316887ed160db0b8ccb1a2d41689bd60b81a822b4da2c2f4ca9b6e013",
-    "cdd31d865689405926af6726fc6320aafdcdd9ac59982a0af474bc524172c78b",
-    "1714e18303a00f5bf18fe9d4025f768088f09ceb68749ba4dc2280ff96966e0d",
-    "3c361094897adff00380a7facd9b8ad53da7f6730c5ec39bc48bebdc2d5d4140",
-    "d225053b06481b0e975a58cce2c30ad7b66ba5e8cd5f14c93beb32f50a3b7744",
-    "02f6c3eb5c5df65e36f0643c665904ce05bdf1a6690891b7e45cb618827bf6b3",
-    "064ddfa2c76dd3f74166ed7578cbdbbeb747b15dc3eb036fdd38c30f235fdfe8",
-    "49c9a1cceea2dbeb4a4c3ded14e9d77940501e7fed052e65c3c7c860a62f02e6",
-    "5de99e41fb2244af449878500419d18f660efe51cce5853bb3d455502a999b5e",
-    "2b8a7f95165bd8528957d623ed770214863f21d2f3674c2858c87627f63b1ecc",
-    "2528de3c6665deac78b800aed9d352373301843677123119d15bfc0a1aaaa3d3",
-    "4458c60ec858cc43db7507ba5e996e80274bad54be9f036b8fa65c2eab3c21f4",
-    "379acef97280ea9e552cda1fa247ac87e5dc7efdf18f0649db282836cfb3cdba",
-    "6794717a14a1170894483154b2c555ef4c77c0ad714bc4b2f2f680cdb152fb56",
-    "9681064f9b5c1dbdcc94a810bc5c35d04e680ad09612750489277c45f54242af",
-    "86051cd380a1cace2f245585933bb3a7587d4bcd4377606b6619c291a998761a",
     "87cbc2bd9151756d5422b0960e39c4e635bc2fb5e63851a1247d9cb6d1b5498d",
     "af9de6048a83c10816d963bb6009864e2c2a0f9cfa7e81abb39e401420493a8c",
     "43f0a9e05a4da862d18a6c1aeab6e7858d8eef3e552945fca9041e4a8c1f731a",
@@ -4000,29 +3976,33 @@
     "83e52262c495e15cfb7a77e926add60b6fc38e66c49d6bcfb2778ecb075b454c",
     "c15948c274dec483d5b5a75fc7a7c09c6a801708bfedcc9e43a2d6a0532aee80",
     "5282d1c9aee2fc4d3e6dae0c540da739777d5f4710142ef1bd54f583503afba0",
-    "e6440a5fe5c366640ba1dd34131239ed7c33d719d2f61ea0d6863ee7635b2946"
+    "e6440a5fe5c366640ba1dd34131239ed7c33d719d2f61ea0d6863ee7635b2946",
+    "7e233ad95610d9899733a6fe12e37800d1920df1a8ecac8a804cb3ba0c768e26",
+    "e6795883f6a38b6a2959af0e9e4829166b7f474013604a613ffe099e7968698b",
+    "ae209f5d8ea33625e44e26a728bab5e467bcb0317d5722b42f25e5709b36d02a",
+    "89d7a1c65121396ff5e92c76472bc79796f76354a0dfac26daffe2df25e33d63",
+    "8d27e20ca8eae13d4e4c395766328eb52c87384ca8b5459f480069c461ecf196",
+    "4282b9027fd017d65e167dddcce7f61ded7d2feedf0ced245ab498e16ab81e45",
+    "e1417bdb1744355012f1730738e85ca967f3ec012af0898f6793d15ca3d1d691",
+    "83c0ac90b89787a9794c7ff7eba51532518ebd49389044219d4654cea80ae7e3",
+    "4f2ccd4c3d690357d7cda51785094e6353767fb14d0b01d3fa46a4784651b297",
+    "2c05702ee0018eefb4fbfff4a48b45053d2f0ffcd0076d23206a4f6f50ae10f8",
+    "08e3e6dd7a53780e556cae209df5ac7242cc62e404a5655b9146d7dfc18b6d0d",
+    "a61eb06c1c9997c65776e91bef9e22f2575514efd705543066f47f934e3b8f05",
+    "191eb726c97cf1acdec147f077eb08d890a91c533a3b05060b12ec4d8d974e06",
+    "c307777294de515367a8ca7d21662e228adf74c9831ab2af4ab9f872c800b887",
+    "790fffc279600c51d0ffb55721c205b9c174908ceee15e486dcea66c960da7cb",
+    "a0cd9b782cf06e1b8bbfa7bbe40331396dd48dba8846bf0731daa878a7eacb41",
+    "62a11e67013fd085ca2765e8e92ef8f256690a764ddddaff5864d9f35053cf05",
+    "fcc1fe8326654904f7f693626ca289f7282112887a50b1e51a21cddb871870cc",
+    "a198c5cd433d2e553274a87b283898328c0d8047ecc975d0c50d642bf0e57419",
+    "95bdf6ff0634760e5d3a640a43451a25e95d44e2fe0ad79b35c070f06935032c",
+    "05beb02b003f4a42eb6139221434427195e39caa2d835405cfaa99c3a9e5dc09",
+    "e33ddee5f0deb37ab762dfc4d029a0aeaed625dff32618b3837b8cfccad79f80",
+    "bd5458a8ba93c21fc08b6e366782d845eca7ce463ff06709e5fd49df9cfc2b1d",
+    "8fdfc74c12bcc83196b346cabadf9665e3a4aa637440cf93af470aa301ea2df5"
   ],
   "title_hashes": [
-    "16558689489ddac0853f91d1cb40c9c45021a0dd5e8a8a8630ef613200803514",
-    "3e8803cdd7e3b5c4b27ef1400403dc7bb5061892cd3ca332b7127683bd8f0b4a",
-    "a4a6dc0e12bc2fe2b1894b8446a0431059d5677d27bf563e07b3a2245349491f",
-    "6ca08a0b5eb08775970c139fa5185dbac06db2549a2dca79ee4a41dfca9fb69b",
-    "82d6ff0347a0b8adc5e685d405feb926e2d39ad20a6b10dd0a3365f2d20c4671",
-    "e71cbd03617c9f9ab732d486584c709803c96b3353c4cb6f1b949289019d7a75",
-    "30647cc55187e3e751c090add265297034d6044065e1d5c4b8536ad427840d39",
-    "78d325811a585e134621e1e3e0e025c3d6d210035a68d36f76476f42956bdac3",
-    "69f30d9eb678f16512aaef5d0e88f298344d4d2cd04e52e3a2ff6c024aab4810",
-    "fa5626a0f002134cac8ecadaa0a19d985590462daaba00899f9f826127984609",
-    "6143c28401cdf4ec01b3bce9fba95d24e44921e388493af8b059197b6d1ef37b",
-    "7847a4376fae9f5e4d6102d6bbebed2f90bfa1fe959589048a67a389efdd1102",
-    "3c37be602816f1ec4220dfadc5b7f268033e493eca985d28092d8dd0bd498324",
-    "36499e23b61f06834559815ca7c5f84ff62ef58208f9f6b17ec86abf9e56373c",
-    "82521dbfbe70de508239a95340269a3fbf307529251b3f599b248450c6cebcad",
-    "177c22f16b9d95bccc8b02aa471b9ae0c803e4067aaf465fd4c88ce271ad6040",
-    "51d7621c7d1f144553dccc24c2b56dc25912a33eca0912cfaf06cb90478fc69b",
-    "baf8a38939c37bc787237d9be0c99867890adc837887f1800cf111c0e29f5fbd",
-    "75afa5b842c7e33080d7632cf29280d67232936c1149fe7ccb62a1c849a56fa8",
-    "d484257b910f827981f929aacfaf7519162cc9a6670e7e4dddb14f0457c79522",
     "e2702dd6559a3fe878a9718f12cc6bbc121639eb92fc3b0cf0eeff0af0d19660",
     "5b1183b2ebb5a3d2da59cd2f6dd7bd86f77b064c5abac74637547ade4dd77505",
     "5cd78621b6cc92fef926829dcc6469f3c237b2290f5f6ab8e59a9c7eaeb2aabe",
@@ -8002,58 +7982,29 @@
     "11635d552961d57db027b942c4ddae8548272b5bc2ab1a11403d8bfc9ec8caa5",
     "4b882a9751a052d6a0f77a667bd4698436e66e41a73e938b27cab406cd865a81",
     "9007651b7731c44d006405c5a5dc5f7a165384d934c4f545f1873e1f14fd31f8",
-    "5e172c4ece4fb4fa833a1e7cb9886276b7a3792bfb2729b61b9986fe821634db"
+    "5e172c4ece4fb4fa833a1e7cb9886276b7a3792bfb2729b61b9986fe821634db",
+    "6427c6aa6bc5fc26a209be9fbd8814eec636dcf1b9aa77e60d7041ae4f787e8b",
+    "1eaddb1df06cdd2dcfe3d5fd62ae247755b50cb738757c3568e48fcfe45fc3bb",
+    "916989726490844bd0bd9b46226ab790e17142f9c798295b7d49a6be86df87f1",
+    "8d302ad5639aa4ec7b1fd582cf32480342cbd7e95635aa1abd647088b794ef50",
+    "ced3546b2b5fa579ee6dfaa81ddb684a8337ea53688cedff688df5aea4bd7a24",
+    "92d0035474cb0e69870073f07162fb6ea0cfd317edf3cf5e2251d94f9e162063",
+    "07d9bd9a960925c7dd8b36cf7fcf651f1d113a7060adeac2a027673e03158f6c",
+    "b7554702e856d106b4c23688617e970368aef9b37746b4edd4acc4263b95f385",
+    "d51824f6e718d9a51d415800a08845ee8a27684f633189a04123d8348dffb8a0",
+    "46510eaff4d83b695f5e3c18a986dbe9420cfc3487086702741645b46ef066af",
+    "6970097768b51e61224df14b422b3c692104ef09c32be93154e751d3bac4cb4a",
+    "8866ee4c67df532839e3c727aa814cc3d01b71d4241851954b569efdb2b85e4c",
+    "c36962d89d61acc9bc48d01abd6ecced8fa01094d30f09ac52b92b71b83001d7",
+    "5a6da6259e55d85f6ed2f74b0d09ef3d26ccfe0eb9a4ade1a35663edcd563bae",
+    "11f23ad9d4c59c1026bbd9b79a143da07bcc65ce363307d58494c2b119f7fdfc",
+    "5d91e70bb6b6bee538935b594d502e80fc31be41412ab7ff45f009980d4d5dd4",
+    "2f36c7a8e88ad939c72a20f239bdd71953ea6d517b6152cb2372ef74423c837f",
+    "d788b4e0e588b255c84443b6f3d15b1a4233022dcc3f2b0be2319c7bac700dd0",
+    "74c26709052418c7d120e897733b882cccf0fbff17820445b992ef4b77fb62da",
+    "d760655f7f1cc2b9ec0cd360b654122812739af0d50abbf3db71960b5829212c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "\"하이트진로, 주류 소비 부진에도 수익성 개선…목표가↑\"",
-      "title_ko": "\"하이트진로, 주류 소비 부진에도 수익성 개선…목표가↑\"",
-      "url": "https://www.fnnews.com/news/202612170845197708",
-      "ts": 1797465738
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Form 4 Tesla, Inc. For: Dec 14 Filed by: Zhu Xiaotong",
-      "title_ko": "양식 4 Tesla, Inc. 날짜: 12월 14일 제출자: Zhu Xiaotong",
-      "url": "https://www.streetinsider.com/SEC+Filings/Form+4+Tesla%2C+Inc.+For%3A+Dec+14+Filed+by%3A+Zhu+Xiaotong/27486316.html",
-      "ts": 1797465763
-    },
-    {
-      "source": "전자신문",
-      "title_en": "프랑스, 15세 미만 SNS 제한 추진…메타는 美서 하루 2시간 제한",
-      "title_ko": "프랑스, 15세 미만 SNS 제한 추진…메타는 美서 하루 2시간 제한",
-      "url": "https://www.etnews.com/20261217000035",
-      "ts": 1797465826
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "AUSTRALIA CONSUMER INFLATION EXPECTATIONS DEC: 4.8% (PREV 5.3%)",
-      "title_ko": "호주 소비자 인플레이션 기대 12월: 4.8% (이전 5.3%)",
-      "url": "https://t.me/marketfeed/1098368",
-      "ts": 1797465829
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "정부, 23일 ‘지방 이전’ 공공기관 발표...한은-금감원 등 포함 여부 주목",
-      "title_ko": "정부, 23일 ‘지방 이전’ 공공기관 발표...한은-금감원 등 포함 여부 주목",
-      "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/LOAO2SX4JJALBPW3LAB4LNWL5A/",
-      "ts": 1797465832
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "[속보] 코스피, 3% 급등 출발… 5200선 눈앞",
-      "title_ko": "[속보] 코스피, 3% 급등 출발… 5200선 눈앞",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/LYCE3OXRKBBLPBTU73M5XE6OCY/",
-      "ts": 1797465836
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "NH證 “LS에코에너지, 신사업 본격화로 구조적 성장…희토류 매출 지연에 목표가 하향”",
-      "title_ko": "NH證 “LS에코에너지, 신사업 본격화로 구조적 성장…희토류 매출 지연에 목표가 하향”",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/17/GZNY2L56CZCXPEJXKM463UHQKU/",
-      "ts": 1797465839
-    },
     {
       "source": "뉴스1",
       "title_en": "토스뱅크 체크카드 캐시백, 달러로 모은다…'애플페이'로도 가능",
@@ -15004,6 +14955,55 @@
       "title_ko": "트럼프: 이 완전히 위헌적인 법안에 대한 나의 거부권이 뒤집히면 법무부는 다시 소진될 것입니다",
       "url": "https://t.me/marketfeed/1098775",
       "ts": 1797513683
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Yen Jumps Ahead of BOJ as Traders Mull Intervention Risk",
+      "title_ko": "엔화, 일본은행 회의 앞두고 개입 경계감에 급등",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/yen-jumps-ahead-of-boj-as-traders-mull-intervention-risk",
+      "ts": 1797513781
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "交易员加大对欧洲央行加息的押注，完全消化再加息25个基点的预期。",
+      "title_ko": "트레이더들, 유럽중앙은행(ECB) 추가 금리 인상 베팅 확대…25bp 인상 기정사실화",
+      "url": "https://wallstreetcn.com/livenews/3216912",
+      "ts": 1797513786
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Yuanbao Q3 2026 Earnings Call Transcript",
+      "title_ko": "위안바오(Yuanbao) 2026년 3분기 실적 발표 컨퍼런스 콜 전문",
+      "url": "https://www.benzinga.com/content/64241185/yuanbao-q3-2026-earnings-call-transcript",
+      "ts": 1797513847
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "UMC expands capital budget to NT$138.9B to target AI with SiPh and advanced packaging",
+      "title_ko": "UMC, AI 시장 공략 위해 설비투자 1,389억 대만달러로 확대…SiPh 및 첨단 패키징 집중",
+      "url": "https://www.digitimes.com/news/a20261217PD237/umc-siph-budget-packaging-capacity-expansion.html",
+      "ts": 1797513851
+    },
+    {
+      "source": "매일경제",
+      "title_en": "퓨얼셀에너지, 시장 예상 웃돈 4분기 매출과 풍부한 현금·수주 잔고에 주목",
+      "title_ko": "퓨얼셀에너지, 시장 예상 웃돈 4분기 매출과 풍부한 현금·수주 잔고에 주목",
+      "url": "https://stock.mk.co.kr/news/view/1219592",
+      "ts": 1797513855
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[개장전특징주]마이크론, 모더나, 머크, 엔비디아,",
+      "title_ko": "[개장전특징주]마이크론, 모더나, 머크, 엔비디아,",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04828166645679504&mediaCodeNo=257",
+      "ts": 1797513860
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "德国国债延续跌势，2年期国债收益率上涨8个基点至2.99%。",
+      "title_ko": "독일 국채 약세 지속, 2년물 국채 금리 8bp 상승한 2.99% 기록",
+      "url": "https://wallstreetcn.com/livenews/3216914",
+      "ts": 1797513864
     }
   ]
 }
