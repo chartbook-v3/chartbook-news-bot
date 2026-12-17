@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797537255,
+  "updated_at": 1797537410,
   "id_hashes": [
-    "53345a7c1ad947ccc4dc7d33a8455d3dc2385c402e8d3ae5f44dae33db8ccc01",
-    "f8e24779bd9cff7b8c961fb386237c9e0774c300db94d8490fba1f363d6f2ef4",
-    "3de25c2186022b796fbcb4abbe08343127f960dd772b87aebe7a030a6645f9bb",
-    "74a6fb4da15acbd5182e0c0a8e864b37dc20844b676dc44ff88acc97b04a62d1",
-    "ff0efa3cb82d96abc348782391c893fb467c84b3c54bae0640fe96964cd14cce",
-    "e79722fc98db5b06155f0fd87e7c21ba57a029aeb3dd3ce9e73b63b6d66c449c",
-    "e87f8bdc015941d0bb162c1b2bc9b8733beac345090de136ac63bd467cb59c6a",
-    "11bac28af89cc7165c5bb52d65ad1f713b09b4860972ba1e2bcbbd3e373ca8e6",
-    "bb23a482b85dfe58596e61c2f42eb8eb8c648a5eaab4eeb926264469ade532b1",
-    "f48992d7128e9e8524860bab771319ed2ca4e38c663af04ab59654cf59c4d2de",
-    "99b9c982b523b5ade566e827d649f8820e6872200cf1e1fee373358a5b1e6f3e",
-    "f13fe6b625f57e705a8e62924963d68131df750575a8ab3b77036f65cdc6e93c",
-    "0d88b76c1aa40aea5d2ae51dc2864e12d8a14c04b41a28642f7bd16168e894b7",
-    "468a109483187f5dfbc5ba5bec559cfec9aff9affa010a13abc54e0bf3e2536a",
     "1ef96d0ac244ecd18490da0b7b2dec7a498218709b3a9b1341f3661df5ecdfd2",
     "478fcee00592ebd848336400cf96986e11f521f80fa0877ab1741d4ca14e1f55",
     "3bb2df5953311fd98bd02695d704dd0a94e63215029ad99a553d64041790597e",
@@ -4000,21 +3986,23 @@
     "5abfd964c1069dd45f69a47fdec4fe3685df8a88cdbc459d6c59a50eda9b4338",
     "fd4e9b599956a89a3e2e92814fe4cc097c99566c42e248e08b50f5a5b44287d5",
     "8a68153685dd8dc6109dbb74a1acb3728b0b31abc3dc1946894a2f815b705a4d",
-    "b94ff6b1d75d8de344aa673e7dd956e6c88f767147644ccdeecb52049d0ba6b5"
+    "b94ff6b1d75d8de344aa673e7dd956e6c88f767147644ccdeecb52049d0ba6b5",
+    "28f3d40aa8d9721bb1cb698aa8b34ce02235d4dc9f187e08843617c06e0bfa58",
+    "ea40afa8bb0e1b2527520c851abd173b6cd93e908565def45a39d395b59d4283",
+    "e4e31e46bcd67bfc435161cd5ab2fc51d45080f50a4a606eec32a5c55ae39e0e",
+    "acee331c74a111f11537599f782ac3fa7a0e678c44df16b963a610dd2f90155f",
+    "849d629a02f070ad3211366a4b9ebcd5579f49efec9a9f65c95fcf552338f967",
+    "9077da9e6ec13830ce566ddc3608cf41842bded83164064f876e6bca3978e178",
+    "870be2e8934736959e727a6350815970230cf6885a9700eb462d7d02e73c7a70",
+    "b86a47f60cb9072636a2093067083416a4d57320ae934db00f0cd8963e363adb",
+    "2949360269725a30ff2010c6feba5aae5d673a9e031131abd3c88ae553ccf229",
+    "9efdc414eaf61c542d91c007274d906dfb2deb3d7620bafdb32adc786b246da2",
+    "579650bb9305236eb271c3e1c17af9c560949507bb8508e1a1588363731fac12",
+    "6c45d9135a993db9eb17b580ca76cc749ee31dcd5ef048268ef1fdac683e3823",
+    "2bd2f01b9d617c6a954c674ceabcd22a19cacad3b95b623f7030e0ce1556b918",
+    "a2925f9e4494132b38a57ae675833f3cb32b20549f9b5903a77cb2939424649f"
   ],
   "title_hashes": [
-    "d02abe29b8b1024a83a6b12b8d38ddffca9e1e04336bfdbc11c77889d32ef39a",
-    "1568cfa70d28235cf71a5dbc6c6d80bc78145d9696df4d49b5f00692abead498",
-    "53e47acf42a8ae165d6e93bbbfab474897373a1b1c585d847d6941cac157e9f6",
-    "472f1eb2f625911f7e1f92deaea2c639b93045a870c14cde0dbb2007659ce038",
-    "bcc4253a65ecf37e33d8b1ce8d6b37604e763d2166b14d6aed2da12a26e835f9",
-    "96472d15bfb8f521273ab2d7b1bade835af475e6bbfe29644453f924e711f010",
-    "dff460217348590832a2e018b9b7ba2bae6eba8f0e6c2cbd3170ff7f54514383",
-    "75307f9e14461481b31fe15a1c3ee1c3a1bf151fdaeeddc86764425b31c040d8",
-    "b17e46ebb0b143cac034ddf6da1b25c1d550f6378e8cfb5a955e9a64c625e415",
-    "bd33c2d32863279a744b4196450cd8319274c734f2ed35ce077dbefb3e20495c",
-    "544984d1172f832198ed28ed5b01d04b3980adba120e1e0fdae3310e15501ade",
-    "e937e6ac4822bbcf31c7621db18788a7b4e7d9d988484192acefbee64c3bf5d6",
     "9e4e2b9c1f892b8a49abdb77c3d7de8caa66573ac98919045958a34d10c0d4f3",
     "e1102979d763a86369749ad05d63fbdb1c55e3325781b595701282c3eb92b7c4",
     "b68b0ae11d7fb2fd617a8d2fcecd70f2fb78830c53741a535aab51dfae7dd8c5",
@@ -8002,51 +7990,21 @@
     "0159ab84f040d7a7b021baaccf7111a23fd40aee405ed6a680ad8f3915cf66c4",
     "9d158aa802dd8868be18b81cceb67ea6907f87abf22785b33bbb1de3063262b6",
     "4a20f81d73da10a664cbc0216be40b41270cafc90e20d3360f54074fc3273b56",
-    "74c4e33b5d61e36b19661068c2a28c48dbdfedb995967be84917312db853e7d7"
+    "74c4e33b5d61e36b19661068c2a28c48dbdfedb995967be84917312db853e7d7",
+    "22968a3d60f275b142429cf303815132e0a8529481d27e5bed02ce3f65f0e98f",
+    "ea98a5e11135730f0a81c56aaf5e7f278deaef7667cc2848c7000524ba809da2",
+    "cc7b39637ed73703e810cb3fc1426de76952d5d7586c9fa0b44a3300ef17d584",
+    "99531c4d924feadc8fbb635cd5ef7ad7b7d5cdba5839e21dc8a71d8a656a1611",
+    "9daf3ffb14d5ed23d78debb6fdab368c81c05f66743801902764b221743fc673",
+    "8441547a49b6428c2ee11dd6233bb74934b57a8bc350ee632f7f499465094d94",
+    "e7ee9a6da25c04001b7e961105202add96ee26c080bb5e5ac27a447e5b0eca95",
+    "0bbc75bc8f6632d32b431f2aaf5df1203ef8130a5a147331d28d4f6a45e09fd9",
+    "ca5b1102c3c4649633b5ceb7d5446b7f17cc1b0102802f00d627ac6e0e92b41d",
+    "045ae6c6ab5cdd6dce46c161c4333d8b1146cbdafc5aca04309d7efe37847437",
+    "644e51676a9e66e04a3983a8d16a1e3b49cad07743bf6dc0514b36711dc38e6b",
+    "74cc4a0f024ddd91106969a70a1e2fd05e0c206980c3e09e77b32d343baebaf1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "UKMTO RECEIVES REPORT OF INCIDENT NEAR BASRA, IRAQ ON DEC. 15",
-      "title_ko": "영국 해사무역기구(UKMTO), 12월 15일 이라크 바스라 인근 사고 보고 접수",
-      "url": "https://t.me/marketfeed/1098526",
-      "ts": 1797496203
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UKMTO SAYS CREW ARE SAFE, BUT THE VESSEL'S STATUS REMAINS UNCONFIRMED",
-      "title_ko": "영국 해사무역기구(UKMTO) \"선원 안전 확인, 선박 상태는 미확인\"",
-      "url": "https://t.me/marketfeed/1098527",
-      "ts": 1797496209
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "IRAQ OIL MARKETING CHIEF NAZAR LEAVES POST AFTER JUST TWO YEARS",
-      "title_ko": "이라크 국영 석유마케팅기구(SOMO) 수장 나자르, 취임 2년 만에 사임",
-      "url": "https://t.me/marketfeed/1098529",
-      "ts": 1797496264
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "UKMTO: TANKER WAS STRUCK BY UNKNOWN PROJECTILE",
-      "title_ko": "영국 해사무역기구(UKMTO): 유조선, 미상 발사체에 피격",
-      "url": "https://t.me/marketfeed/1098530",
-      "ts": 1797496268
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "LIVESQUAWK MID-MORNING RUNDOWN (17/12/2026)",
-      "title_ko": "라이브스쿼크(LIVESQUAWK) 오전 시황 정리 (2026년 12월 17일)",
-      "url": "https://t.me/marketfeed/1098531",
-      "ts": 1797496271
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "지투지바이오, 월 1회 치매치료제 유럽 기술수출…9200만 유로 규모",
-      "title_ko": "지투지바이오, 월 1회 치매치료제 유럽 기술수출…9200만 유로 규모",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6390702",
-      "ts": 1797496330
-    },
     {
       "source": "연합인포맥스",
       "title_en": "두산밥캣, 美정부에 관세 환급 소송 제기…\"관세·이자 돌려달라\"",
@@ -15004,6 +14962,48 @@
       "title_ko": "트럼프: 시진핑 중국 국가주석과 좋은 관계를 갖고 있다",
       "url": "https://www.financialjuice.com/News/9899496/Trump-Have-a-good-relationship-with-Chinas-President-Xi.aspx?xy=rss",
       "ts": 1797537251
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Disney Approved to License Tech Behind Chatbot Said to Harm Kids",
+      "title_ko": "디즈니, 아이들에게 해를 끼친다는 챗봇 기술 라이선스 승인",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids",
+      "ts": 1797537339
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump to Appeal New Epstein Law After Veto Fails",
+      "title_ko": "트럼프, 거부권 실패 후 새로운 엡스타인 법안에 항소",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/trump-to-appeal-new-epstein-law-after-veto-fails-video",
+      "ts": 1797537341
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Innovative Aerosystems outlines $27M-$29M Q1 2027 revenue outlook while targeting $250M midterm revenue",
+      "title_ko": "Innovative Aerosystems는 2027년 1분기 매출 전망을 2,700만-2,900만 달러로 설명하고 중기 매출 2억 5,000만 달러를 목표로 하고 있어",
+      "url": "https://seekingalpha.com/news/4684064-innovative-aerosystems-outlines-27m-29m-q1-2027-revenue-outlook-while-targeting-250m-midterm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797537345
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: If China doesn't do AI guardrails, we don't want to.",
+      "title_ko": "트럼프: 중국이 AI 가드레일을 하지 않는다면 우리도 원하지 않습니다",
+      "url": "https://www.financialjuice.com/News/9899497/Trump-If-China-doesnt-do-AI-guardrails-we-dont-want-to.aspx?xy=rss",
+      "ts": 1797537347
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations.",
+      "title_ko": "Trump on meeting with China's Xi: Guardrails would prevent violating rules and regulations",
+      "url": "https://www.financialjuice.com/News/9899498/Trump-on-meeting-with-Chinas-Xi-Guardrails-would-prevent-violating-rules-and-regulations.aspx?xy=rss",
+      "ts": 1797537407
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: Think we'll extend China trade pact; expecting to extend it beyond January 10th.",
+      "title_ko": "트럼프: 우리가 중국 무역 협정을 연장할 것이라고 생각합니다. 1월 10일 이후로 연장할 예정입니다",
+      "url": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss",
+      "ts": 1797537409
     }
   ]
 }
