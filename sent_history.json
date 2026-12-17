@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797531320,
+  "updated_at": 1797531480,
   "id_hashes": [
-    "6faec7c15e8a05bfafee621df61d5ca8d434f23f8ef03e43f11001ac0c76410f",
-    "1ebab9c699508512d6d510a9d4d604e9ac418fe2c01d5be992e250e354e530b2",
-    "10f62eb83750add81d185e09b9f6af2843e79182c87572136bd7a6f8de4eda14",
-    "76c809d28e57c8d1788c8a5082557c1d09707170ec4f88e086fce210481e81b8",
-    "94f4e19396e1d756a7f21882e0cb69386e18659d88b93f6a3d2d9c10a2e9307b",
-    "3fe61d76987ac1d3968278f1d19e6ee9a2536a034bbf9820453528b0532fc75d",
-    "0dd479e9ad3ad94573048729a7bd9f30a8d949c0796b0cfa5cc7464aba7e5b78",
-    "b752be890c66c64f53fed5a4d9f7f423fdd3b02dc4c37545336764c45c980298",
-    "23ad3afbf9b54d448ac816a8aa6b9e9bb0ddc7d4441547c4c5deac6acc5cba03",
-    "54d25d4dbcb8f65f9f441fb0ffbe6ece15f3fd9544e165397aef6e197a5712d9",
-    "a5e63d84eacd89acc686275aaef2c1714a4bccfe4f112e614472cfe1b31df85d",
-    "f4ba81d54a4afbc37236de7c7cb6d133840e7cf491f11f6e6a97a1e08d275589",
-    "aae55d78ac9651fbd3fe2d785e8a4128c227232fa69f486dfd8f80124feeba21",
     "7e89a9388fea99101c485aa0623f5246978ecffab07f454df37ff4d5ba82ef67",
     "0568f1832a447887ad792ccb0e88701adcbf0a7a471ef42cd700f1aa601531de",
     "d18fa15662e2bf4e34aaabe44a98336cb11f5cccef0103036be676af3368d7c8",
@@ -4000,21 +3987,22 @@
     "64bf6cba52b3fd56a343f7915f2bd0caa8f50e42b0f09a8a26e0dc7c96d66620",
     "1b701b3b099f914382f1f75856d7b183d7de2a2eeeb0f105dae4721132377b2e",
     "5408f5641f6ccbb9465e92935be71c658e6b4cfac16137f6ae041a71afbaf2ed",
-    "d23d99dba03a2a11418c972b1cd2cabb5c42fafc7a086854e632c885c0376115"
+    "d23d99dba03a2a11418c972b1cd2cabb5c42fafc7a086854e632c885c0376115",
+    "d76cc857740509fbc078c9a1258434ac128cf9bb7bfbd6108f1a04c72c6e2aac",
+    "555e9f4f33046c1198010b1db115939521b4e893c3c92fe64183bd7fcaf7585b",
+    "a9f9314cde3190b1b541b02c35d7ffb320df8270f3ef1673f58f5133c17f5351",
+    "6e897fb1acecb381762106bf6412a060fc5f521c51e6484dfab755c3c118ace9",
+    "a862f1c6b90bf8fe6fbed8dd166d7257953015d74830074b451b1067601a3ec5",
+    "5254a6c2f825dfef332803af1c3222f888609335684215df14b799c8bca604be",
+    "8c69ee3daa30de1f4fce18e3e9f84598b653a28eaff96806c5a60aa90e19d591",
+    "16c014fee7802def963a1f5235abbaca7fedf0e632c79eb47fa41c4f33c3b09f",
+    "325c6d92c7a8b323e838b00de1ef5ff8de91dc35b2dbba7fba810051c3f04ba1",
+    "9a8b99e056d634b174292f095658b77378e9401aea54760a218acb1eb4cb8ff4",
+    "9c8232b3b6782f7cdbe8f5a16b09e682b9c33f526b98b592f831bbced800739b",
+    "b86e1dd1fc17d6062d350a45f1a265bbb49388af93ad89b6048d60fcec3f2ec6",
+    "2f447f14d05ee47d79d723ee431c939115738e526170e48c6fb4ede8d96a0256"
   ],
   "title_hashes": [
-    "ba5db82a57366fd86b5e4b5c857c02e64c414c198c640f03fea2f30f4649a64a",
-    "766d59eb0c92e068782dbdcea61df3e63c1d41516b44396e0cf9c753eb276677",
-    "14933c239ce59f2201b3d266e65b272e7320b7dce31ca9c0acddad76be4f204d",
-    "21ed0fec96878bd0784ba43cc0cda3f7f4dfe4de392bbb5d36e4e2fd65979c25",
-    "a417c54c8ca6a8d42401e8a2a72c22fddac75ca22ea56a2cfff33b779684ab79",
-    "510fe61aabc9587dcdbc26dd85a8bc990917a983ef0c6ce9055b783ac9ac87ee",
-    "5b8ba1c712bb65e22f12b54d5cdb1d504df74a8e854709a7cec1e9b6832f719f",
-    "00407744812bc55c3c8b820ced56e98e5f617d66dcbdf61be63b891031e4db7b",
-    "c80febfd6dba2e5f52a110cbfb85c9929e51acaec9f8bdb371b530bb8d75fa0f",
-    "fedcea7f6fcdeb600da10f086469c90d335c8db6e28cbc4c1c0c8fa0fdaca6a1",
-    "7889fbc5a8599e5b57b0e2cfde524d6a99d52718dea59b2ea3a6ee7a8ec830ab",
-    "51ad76c39afecd00dbdb7043626d406bb0b69e4b485d5033c2a1592188516485",
     "a91abf4a5c91c911e509de329b742e9fb7f7abdbae70ed96f6a48cdfa75b01f1",
     "eeca3cdb147237a9824f11f5e885f06a76a7c23df1f46a541f56e7f9229f867d",
     "28107300a8c74a5eda7272d0d32771c3dc231d984cf664656cf3030fa634903f",
@@ -8002,37 +7990,21 @@
     "ec5bc1cf130f43c0609f115c0941344de8b2f09cd60e24b3bc2223973e36c09b",
     "d916093c7d4b53ab8c9a8117d3ae44108c17c191513d70cd0c076fa15283d330",
     "15c5a9c4452c36ff94d2d051df55fd0223ccf76c86526abb39a8449472ca3743",
-    "f58994342ee893852e94bceb1f3ce590df3dc1fe7694685e2f5424ce8cfc0fca"
+    "f58994342ee893852e94bceb1f3ce590df3dc1fe7694685e2f5424ce8cfc0fca",
+    "fedf8a996097aea6559a2ea42ba53510e7cfd1ee80820714e1c20889de383e84",
+    "5bdc923a333e4dc138774d00675fdd674b1355352ad48f0bd7bee41fc513bec8",
+    "9c284c91975737cfae51e65cb464a6e910a6e9f787dacce823bd4b965107b369",
+    "0427ed285a0edc05d73c6016f6a2545ee3f884863c5317eb4f9f146238fb3a9d",
+    "365169758a87b2b761223af9a47b9ec2b77db0cfc1ba41cf6b74430d07592042",
+    "5d2662be7258a14897e84a6e2eff2fc71d4e5df356c58ec279c5a32f2594225e",
+    "91d8e0d08a0e6e3644f4dfc081e155d90a1251374cf4c92e383582086aa11593",
+    "9b27c7b5b94d69a44cf0014264c80fce98559521a3bad8bddc2e3a339b7a9943",
+    "d34976bf8db4a19885e5edf0157b340f6eec7a35d47d0c2b9eacc2f654e305d0",
+    "3ccbd2a32e87e9ba15290aa4a64fc773c0b6d367b3965889565a192a7854cc3d",
+    "f6de1add5c2c2c2786c8b7843e9ce494153eb3c9ce4b0bdd56b5aa9988dc2832",
+    "bf3b2a0d79be71a8b4d8a45c5da475b90659d2e77d49a857abab8be5de26c0d4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "더팩트",
-      "title_en": "사천 하늘길·철길 열린다…공항 개선·우주항공선 국가계획 반영",
-      "title_ko": "사천 하늘길·철길 열린다…공항 개선·우주항공선 국가계획 반영",
-      "url": "https://news.tf.co.kr/read/national/2402489.htm",
-      "ts": 1797492528
-    },
-    {
-      "source": "머니투데이",
-      "title_en": "[속보] 中상무부 \"미·중 무역 협상 추가 연기 이행\"",
-      "title_ko": "[속보] 中상무부 \"미·중 무역 협상 추가 연기 이행\"",
-      "url": "https://www.mt.co.kr/world/2026/12/17/2026121716234346000",
-      "ts": 1797492530
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Sweden’s Inflation Expectations Signal Fleeting Jump Next Year",
-      "title_ko": "스웨덴의 인플레이션 기대는 내년의 일시적인 상승 신호",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/sweden-s-inflation-expectations-signal-fleeting-jump-next-year",
-      "ts": 1797492658
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "피 한 번 뽑아 암 50여종 찾는다…‘사기’ 꼬리표 떼고 FDA 문턱 넘은 혈액 검사",
-      "title_ko": "피 한 번 뽑아 암 50여종 찾는다…‘사기’ 꼬리표 떼고 FDA 문턱 넘은 혈액 검사",
-      "url": "https://biz.chosun.com/science-chosun/science/2026/12/17/ME4GKMRUGU3GKOJUGVQWIMTCGU/",
-      "ts": 1797492660
-    },
     {
       "source": "조선비즈",
       "title_en": "中 “미중 무역휴전 합의 추가 연장”… 정상회담 이틀 만",
@@ -15004,6 +14976,34 @@
       "title_ko": "[제6회 국방로봇학회 학술대회] 초청강연 1, 2, 3, 4",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50172",
       "ts": 1797531319
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "周四（12月17日），美联储隔夜逆回购协议（RRP）使用规模为195.02亿美元（交易对手4家），上个交易日报98.71亿美元（交易对手23家）。",
+      "title_ko": "17일(현지시간) 미 연준 역레포(RRP) 사용액 195.02억 달러 기록, 전 거래일 98.71억 달러 대비 증가",
+      "url": "https://wallstreetcn.com/livenews/3217069",
+      "ts": 1797531408
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[美특징주]찰스슈왑, 거래 플랫폼 복구 착수 예고…주가 2%↑",
+      "title_ko": "[美특징주]찰스슈왑, 거래 플랫폼 복구 착수 예고…주가 2%↑",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01193926645679832&mediaCodeNo=257",
+      "ts": 1797531472
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Claude dictation on Mac now works in almost any app",
+      "title_ko": "이제 Mac의 Claude 받아쓰기가 거의 모든 앱에서 작동됩니다",
+      "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/?extended-comments=1",
+      "ts": 1797531476
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Veraxa Biotech AG gains 14% amid first-half earnings report",
+      "title_ko": "Veraxa Biotech AG는 상반기 수익 보고서에서 14% 상승",
+      "url": "https://seekingalpha.com/news/4684013-veraxa-biotech-ag-gains-14-amid-first-half-earnings-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797531479
     }
   ]
 }
