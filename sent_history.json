@@ -1,30 +1,6 @@
 {
-  "updated_at": 1797517828,
+  "updated_at": 1797517986,
   "id_hashes": [
-    "359f84f6a0ffc4746139cf4910cbe429b8da80650f0eb761a764858755ebb048",
-    "f8f8b99cbbc34f17eaf0eb3bdae2fe78e2b41b847772cdaf1fdbf6faefc71bfe",
-    "abcf0c8c34b3b11063290301b85d90b33769e4067b2e9214ecd782490db1203b",
-    "dee97e43f28b4d8801991a4ef18f6f1a4b6e45d78b07e86503d30b1dc18e0c1f",
-    "272dc88c29baa261baa0d7f78ec9c80193806257d094e9a90a97e61eb8332393",
-    "dc37d3e05ccd9adaa144b464bfb15ae98c868dc7c9ec41187c374933a3d8fe27",
-    "f41a7bf5c17cdd4afdb773f6afe52691072dc4abc1e1481600b85d28a8726f85",
-    "f4fe6110421faf988b4d4fecf80f53ccf55ed23e025c0199e4396021485aa517",
-    "756598da60582c18e3f8e511b2793b608bb092ee750a021326d0cddfb3bc5996",
-    "adca9e335b3ceb681ab28ccd67f1db8a6e58e33cd0f2f1461fce29daf44fd49c",
-    "a3e12293c1cccb96d6146ab8008c5d4dbcb21c928c03fd16d36c17532a639be9",
-    "1d51c63d8b88e05c39fae21c8e6b151bf6e9e9795f7c18da7f4669568a20c7d0",
-    "7ae265de979b0efadc1217fd2a73086c2378caf2f55c4f955d545be0238dcb83",
-    "48c7c4643a9a2f8a31e088dc4f8f8af0efb943bed6ecd23299fd06e6d98f5e74",
-    "86513efa8db49fc9761b7bef28e3c7216f580d20aae39e7d3e77b0adcd35211e",
-    "0707722212c3cd4208e8ad3bc3ca0dd3750cde35072cc0e0e182f29c1905ed1a",
-    "d00593defec5fccdbde6578db630a3d3acdda465e099fc15cea6cf83fccb78a3",
-    "06ec8ea6fa23f04e7925adc12e4a834a0fb215c043a7d715b7a0ef50f94be397",
-    "e9d8a139f956342e9b8153f956e418fdf642cc3be652f975b130e8bf76f2a1a1",
-    "de05ffb1d509100a7f9a1bd657e2a0271a0253b8c57c262fe28c107bd3cdf069",
-    "6a61f60dacd58f25c096d6ad659168b92683b0641a67959523dacad8bbdeaa02",
-    "dbe94862a508589af6e22810bec696c31b44947f6a731516d223da41a0431c95",
-    "e99f6b27e1eadf432933a3d6a0ba2c443baf51ad29488d47a4cfe423a8bfd6f3",
-    "d2f17c55bdfec9609bcd611768c2043ba024afca4ff37a62f1adc070b3faadf1",
     "2deb97eeecfe5d9f20d422a810afb52bc02b73d86e7b19e20d453a066b1e3cd8",
     "070719c8ca4dc5df3575dafeef8b36ee8e5a0bc4ddc59136939970dd7a122187",
     "f8acde722f0ee75f5500551eb102c3eef92d75fedd7a0490409e9976c769365a",
@@ -4000,25 +3976,33 @@
     "60538db851d8103d288a9a1fab34436dd85fd7390762fcce46ab8ddbd931a9e6",
     "49268f7ee95ef084cdeb9efc203363273062565fd4f43a3935a6b5c1c2a307ce",
     "ccfe6f892f20703bf123311c89f9e2d3ab81dbaf1e0bb8913c421917bba4bae9",
-    "23c51a7fc876d18786b2677a49d0265e109b842d61b6a9d078609dfb1c05d350"
+    "23c51a7fc876d18786b2677a49d0265e109b842d61b6a9d078609dfb1c05d350",
+    "9d6e39f8d2c0851fa277b27f41326d8e5848efb5bad214bdf4a702021a7d49ef",
+    "47a1ddca6cfd1e6ec73f8ac7721629273bec50e4c99ff86270d202ce9da033bf",
+    "2883e0792a18d189e5e9f99955d01e9c0890757f08fbcd081c7c1ff0f90bbe1c",
+    "de49b8cf07aa996cad87fcdcbd7b1747e1f2b855d4a4548e00df049d8a107409",
+    "8617476351fbb506ef1fb0126d319288ddc4d0818c8771e63a24a2586c073015",
+    "5aaf4b2128bd02ca69fdc1a346c10dcc19098dcf688110d1879ded6242a6c9dc",
+    "6b9f1b55dbf4780562912bcf5449ec1cd433963a334a247381d5bbe8b76b323e",
+    "8056308d74f4e5e8139f2b525d2e2c96fe3893761f44eb143bc9e1b7630e54c0",
+    "7c09ffc4ee37615bfc4d8cc46babe328b9b3754e745a9e29b20d02431f3e9477",
+    "e589ddd8a1390e5650287cae345e272d095dd1370dd9db22b14e21be20949547",
+    "299cc7345b098559814edd931ddc0739d53d180fb762e1bf95bb73028df80f2f",
+    "2a1ee1aab516d6dfc32d04ec3855f0a57283b899d0d6ec7e67685ad3ea7ee3ad",
+    "4d3d45f9081742740fdd90eb99630e5561132704909ea2cfd1bc74f16a0089d9",
+    "dc0281ae4d1ff6901e981c353cdf26b45995c1fce1cc09d90401408957a6e967",
+    "3ad6da25e4356836530fb32379864a62571ca428cfec04526a2dfdd1abc8079d",
+    "d19fca7289728fed37ebd885654c158e05e47a52e01d31c0c55aa3aed914fb73",
+    "23e4be4056d399bd839e72b941e1cdb146ff5f180a0d315c2dcd0485089d0e28",
+    "4345b22d97a117dacffd02fe88f614783c5046f6f67cf4768fdec36d73250eff",
+    "c9f6cc50e0d244f07513aa3419f2afb19ff87db384de8482a788194e665dd763",
+    "a8ebdc5d24098a74cbf062002a9f36729a22771fefde7af46fc4042111bd8462",
+    "622efb0031c55da5b8d19b56084a104a30f0c02a10ee137ec88dcee3aea46be2",
+    "e257397c08098134765457a180c81d50115f2edb64fef1fef5d55b7f0d484bd1",
+    "7817132c8b606f096b9097464a1b228329a5d6fe7f4caa2d0ef3d22c263aba5e",
+    "d4c51b7200e875d4e4bf63aee22b97cb840fba3a934bab61cb0b17d618616b36"
   ],
   "title_hashes": [
-    "2ae9973035361dc122d8fb061321a7cf9fd4acee1bee3fb577c868c4d45b2c61",
-    "f3ba4c7ec97af8b0b5299f2fcf56dc989838a0ec9fc45412f0ec3b5104c46849",
-    "661c30d150f72ce000d57c030075def166a1d2e524b79ffb970321a296ca9862",
-    "8facb57ca22650ec84cfa19dc4172dfa816a7d78fa475804d1004395148c67f4",
-    "71a1fd8e4946af43b7c100fc1b2186ec235f5bcea548e766d1ac913ade1fb6b3",
-    "84936354d09b35278106b77bba0d573ec67fe2e525106e7fb465deb7d75b5531",
-    "804c02a8d7c7c1523d288bdcae391874c5edf2b0767875cd4e6bd975dd2e2994",
-    "ba27209ef31523d7fada68080835960e855d04fc8affff2e857f3b67d4ebaecb",
-    "1d5447e58af346e56bba953c51bd7a6540f92000e1f64c0d3b5b381dd38467d8",
-    "5a128b68b5d32cd0a53c38185d2b367d0ec3a092ecd8379acffb243020096a41",
-    "1d01dd6854a16cb37868506898e812ddf43fad2c32c5e280c21f4fe9f291b145",
-    "5d2867070a63bf3c8445d870bb18dcd5073445933df07d0bcfef114d5346fb4b",
-    "68e6b9154b8d41da646877704b6c5be3b2379c4c4393ca3a6957e4c7c26e2886",
-    "059d45b2363ed9e817165ec99e7f204ee628beab335abad7e6a647c46f1bc0ae",
-    "43edd6bf4d075f1f3f8035f1aad12599b48b0c29a2f1d206b2078a94024771c1",
-    "fceec19eca15da9a4d2a2caf2e97dff4c819624a4249438f3bbebba2a0fe7105",
     "6467db2098976b0983cde46d7aa698845fefabde3de61cb74b56d4d30aacd8f3",
     "3c0f6e22aa9c0a871dd4cf6a503035e399c56b307a72423e9a22de0108ed323c",
     "d04b411bcd2959040a51efa77a4f95bc1957b95688f39a61ec99de9bbca9b135",
@@ -8002,44 +7986,25 @@
     "84168fea507b5116efb7cdf53dfddbb927c5864034f2705a25cd583a88f299b4",
     "bdf38a93987006f8e52cf8491e748c98b05e06b92e53363333308ac9f48399cc",
     "6730cece0d403d5f585738e7b3e9df7010ea2857ede4ae1ad0e1a7bceee617ee",
-    "73f68205a06a0a3a38306e233c73550f10f1929c2fb21b99fc3948480287a7a6"
+    "73f68205a06a0a3a38306e233c73550f10f1929c2fb21b99fc3948480287a7a6",
+    "7dc62d78b5f8318ad36c4af701f3b3e7145e9f82e1003c4905e210c8b195fc16",
+    "f89bb7d266dece9d1cd76516266aa5fe2a3fca33a0d5d995cb62131b1f6bf4c5",
+    "a3e796ef22bcf284191c56e8badd2fdef4b850179d191f8f747f45220e9795a4",
+    "e5b6dca09762d600bf8256f2738b58898459739607ee944f764fddee51733909",
+    "e14e0c277e41cf112f4084f82ed7b5a43d7884ad61186aebbee72818638f4955",
+    "d40f5112eafc11795a453797da63b68412a6d48fe2df605ca97927bd1dff8995",
+    "8fb54613ea093cdfd2307a638c8ad8897d122d0edf77796e817acba8865bda80",
+    "4d58e0dd996b4df03ee4d9beef5f57228142d7e750861e3b3f1cb0e7137442bc",
+    "af8201e35b34d42733113d7e44bd836777dfd8c05df2259aee2b7b38b23f111a",
+    "e7373d0981729db0ef66e4dee1bc1ce983fb76d69edef874419be3e0ac259dff",
+    "c40fabec7cca9963f1bca9911955e0c9dcc6ce9a8159a0dfeac8d79ae3997c12",
+    "dcea4b19738b9c594497b5b7a9fdded3df9717bb31a368a99003946368e31c0b",
+    "0c5778437c941092fa7ded9ee6ae3779e8edec82d7b57edda2a4ef54f757f488",
+    "71bf7afc45974c48602c38835123841313b614c567e66f9cefb8cf1c9900bd22",
+    "cb9b245f79e139a33ca6556fa2e7d4400bbabffb6e31bbcf73ba35a3a09c95ba",
+    "0af84a32cbe3658c404ffed67eea82eec6bbc62681c9bf0a64d023e5d64d1370"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "오픈AI, 韓 보안 인재 1000명 키운다… “AI로 ‘방어자의 시간’ 확보해야”",
-      "title_ko": "오픈AI, 韓 보안 인재 1000명 키운다… “AI로 ‘방어자의 시간’ 확보해야”",
-      "url": "https://biz.chosun.com/it-science/ict/2026/12/17/6YQBAHWXLNBW7ANGSURSWCZ7DM/",
-      "ts": 1797471351
-    },
-    {
-      "source": "중앙일보",
-      "title_en": "성호전자 ADST, 올해 수주 876억원…이월 포함 1000억 육박",
-      "title_ko": "성호전자 ADST, 올해 수주 876억원…이월 포함 1000억 육박",
-      "url": "https://www.joongang.co.kr/article/25488384",
-      "ts": 1797471355
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "한국은행 부서장들 “한은 지방 이전 논의 즉각 중단해야”",
-      "title_ko": "한국은행 부서장들 “한은 지방 이전 논의 즉각 중단해야”",
-      "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/I6AXGFZWDBCBZL45CFTEPAVSX4/",
-      "ts": 1797471357
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "경북도, 원전 유치·풍력·태양광 확대…청정에너지 육성 속도",
-      "title_ko": "경북도, 원전 유치·풍력·태양광 확대…청정에너지 육성 속도",
-      "url": "https://www.yna.co.kr/view/AKR20261217068300053",
-      "ts": 1797471409
-    },
-    {
-      "source": "Seoul Economic Daily",
-      "title_en": "Rival LCCs Race to Build Scale Before Jin Air Merger",
-      "title_ko": "진에어 합병 전 경쟁 LCC들 규모 확장 경쟁",
-      "url": "https://en.sedaily.com/market/2026/12/17/rival-lccs-race-to-build-scale-before-jin-air-merger",
-      "ts": 1797471474
-    },
     {
       "source": "Barron's",
       "title_en": "US Commerce Chief Lutnick Faces Senate Grilling Over Nvidia Scandal",
@@ -15004,6 +14969,41 @@
       "title_ko": "Lutnick 미국 상무장관: Nvidia는 제어 칩을 130,000개만 판매했습니다. 엔비디아",
       "url": "https://www.financialjuice.com/News/9898994/US-Commerce-Secretary-Lutnick-Nvidia-only-sold-130000-controlled-chips-NVDA.aspx?xy=rss",
       "ts": 1797517827
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美股开盘：纳斯达克100指数涨1.8%，半导体指数涨4.1%",
+      "title_ko": "미 증시 개장: 나스닥 100 지수 1.8% 상승, 반도체 지수 4.1% 급등",
+      "url": "https://wallstreetcn.com/livenews/3216977",
+      "ts": 1797517918
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🔴 MOO IMBALANCE: S&P 500: -93.4 MLN",
+      "title_ko": "[속보] S&P 500 장마감 시장불균형(MOO) 9,340만 달러 매도 우위",
+      "url": "https://t.me/marketfeed/1098915",
+      "ts": 1797517921
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Commerce Secretary Lutnick: We are doing a good job stopping smuggling to China.",
+      "title_ko": "루트닉 미 상무장관: 우리는 중국으로의 밀수를 막는 일을 잘 하고 있어",
+      "url": "https://www.financialjuice.com/News/9899001/US-Commerce-Secretary-Lutnick-We-are-doing-a-good-job-stopping-smuggling-to-China.aspx?xy=rss",
+      "ts": 1797517923
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "ECB's Lagarde: Seeing a few more banks coming to the MRO and LTRO",
+      "title_ko": "ECB의 Lagarde: MRO와 LTRO에 몇 개의 은행이 더 추가될 것으로 예상",
+      "url": "https://www.financialjuice.com/News/9899002/ECBs-Lagarde-Seeing-a-few-more-banks-coming-to-the-MRO-and-LTRO.aspx?xy=rss",
+      "ts": 1797517981
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "ECB's President Lagarde: We haven't debated opening liquidity operations to NBFIs",
+      "title_ko": "라가르드 ECB 총재 \"NBFI에 유동성 운영 개시 논의한 적 없어\"",
+      "url": "https://www.financialjuice.com/News/9899005/ECBs-President-Lagarde-We-havent-debated-opening-liquidity-operations-to-NBFIs.aspx?xy=rss",
+      "ts": 1797517983
     }
   ]
 }
