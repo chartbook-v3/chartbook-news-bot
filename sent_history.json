@@ -1,25 +1,6 @@
 {
-  "updated_at": 1797501460,
+  "updated_at": 1797501627,
   "id_hashes": [
-    "f48c8d99448a2415bb4fdb8e98cae31f1fe857fea3c17d41e370c1c9a9337352",
-    "feaccd5d6651849f374afe82d7e2b31d30e4eb448f58155ad209cdd494f9fdbf",
-    "9766a1b7e81c4c833689f58dcf44f7063880b4577d9d004953ef1b52e71de819",
-    "9c706cf0ddcdd0b1d8103abe09b3d24cb9d379db6b676becfe7b8071573be56e",
-    "ca9977b7e132246675177b9a03540e6c619749d2fc716bbc81b8035f08b2b71c",
-    "cfa523b70c54aa006f0245a112f7681c3eada3059aaaffc2848e4c7862fb97b4",
-    "af90382a50abbac21d90cdeb77314c93c9978c8f68aa4fc446c60843e92f596a",
-    "206c3298699756be967508a64bf09713e3612ed04470334fec21c4f366aa041e",
-    "37ab4f4950a69cb9373c4c66f07749216d5d29fe7f4d947a858e672a011ee1ce",
-    "275c60e6d8ac44b90cd27f302639abad7c1cf69178c564b04dc03dd05ee5cfd3",
-    "191b935f7010e0189335e91c1548f6f10c4e962c8ad90ec75744cfbc0788bcda",
-    "21d67ddc5b07f66646ee028222536a5d14ad7ab30221bcd3ce7d459727e3f5ab",
-    "79262550d16136c9114101671b05d88ef6b89a2ab5f9945fdc1611c60f0fb9a6",
-    "e85f3cc62b17a8bac7d812f5d8049f3b997f28db3eb5ac3bc68b1eb85d0de6ce",
-    "bf5ca03724dd56b7d9a3e5e63e35be3b964630067f5548d94800f19d2f2427cd",
-    "1fb057ac305e24a58d832f7bd94f036bfcc8725c282772648388a40d7db8d0a6",
-    "a8860c0d7f8c99d32cd0b9ce9f8c9c6ce0407eea86f12f5a94214ab8541de5bb",
-    "36bca092572819ba2534ba8f5da777d04d2fc4f5ad1107892cd1842caf75b41d",
-    "c32839d0bfb2e422a98dc7635b3d3bdd45308fb6504e3bbd8ee751004a31b813",
     "105d97626fec88236f6459bb99e1e2db5238b3280d318bcf6a1e27ea7a20885e",
     "0c9632dd542e6bf4f0d2506f67a75011dfe1cb7e9dd1b2c2830443c1b75a4512",
     "34d85e5ba6b54713d76ff3ec40a43d5d1367c00872941adf95d3947028acc843",
@@ -4000,21 +3981,28 @@
     "94fe5f9d9667544863c03088f94bb02685e5be49119d5864147b71e02ab0dc3c",
     "5adfa89436caa06cdfc485b844eafb83b83951064cfc31aa945f46ecbdcdae14",
     "18262d6a58ee7448bb2e02317a5fb7dc0bee1fb66fa8d0b7ef7b8ba18dfc7b3b",
-    "a2d220bc0a7aabedcd0c4e75de403648e9c9d4aa3fd20ad9ca6bd44ad103b9c7"
+    "a2d220bc0a7aabedcd0c4e75de403648e9c9d4aa3fd20ad9ca6bd44ad103b9c7",
+    "e28cf84f6768bcedc50776ddd6237c214ec3e79f189f8b7cb0bb02b6a6037e01",
+    "80307be662d9fcc38d3bbc0484a3499643f671ef812b585360c93a1ad1923e20",
+    "e1afe6ea9d678f245e0df72f5c952b4dbfb764cdc3d2555958ba5c6292e90078",
+    "22153cb835b2235a7d30d9a373667a70b538e43862b6e00a2f1dca9d4a12bf3f",
+    "1dd992e5f80455d436aed9305187ac0fc427a9b8bb4f17d724cdc9d5ad2038da",
+    "52bd7ea0d65571ce33e277a5b50b13463cbed88dc544c8f1520b54ee966748fe",
+    "01f437ce16bb652e10df637f8fae394dfc1ba9cb8f332e310f16a21a8ea413ab",
+    "3e2e28f8e982ed4b823e77cf2748af5bba2a049ca5813775b3b4bbd3e9796424",
+    "1a1a735714d08241c24753f3c0f107c3f97ec6f373751d99ef4a3fd61e8d6f61",
+    "164d0bed93c5e9ee951703b6eac53e86db16a6e7b17f41ffbc0124a45e3ee8c8",
+    "e2eb7856c70693a27b3db7ecdb4847db6382a6a65b908bdf3b0197937cf1d7f3",
+    "f33624ea5b797e30a9e1b1f231fae51dbd2924c56f8d06948741577b88fb2b39",
+    "a540a2d0bbcd061f8b09122001251a5b2f527734ca1173132598a0d81c603d4f",
+    "9a23d2f6166c797888bb6bbe3d0677b1a74b43ab07ad1f575e71a7c61cf43c73",
+    "d7b2f3f95d0dc228a47663dead3771396cd1caf4ef7470e4bcd8918dc37e04f9",
+    "bbbad8f3ae1c3ee9f6da1167a23399e48835b686bc03270c4a397c9da5b78b4b",
+    "79569df9338b6c7298ea72256242172eafba0cba4b371f241f21b6912820390e",
+    "28976b3128661cfa87708b87ec95c6eafa7e144cb5398386c30c75a72bbb456a",
+    "bca4b4aaca8df4308cda71695fa110290b0195db3a601a125045e490b2be9aa9"
   ],
   "title_hashes": [
-    "c9a28859cd0487d29c93005cf541bd4227fdda5bc58ecf81d4861db283a5566b",
-    "71b5fd9a541ffe0d410ead2190a12e71e1fd1320b364d86245f7ba7f2c9fb0b5",
-    "30d23c9a2bc99a5a7c67d1ca8805323d55ac00c4a4a8385980645f3b1abcb4a0",
-    "b8ab35ae74451015e18ed804eda35709286cf3330d8ba68457113d460b505883",
-    "810928829e5426f454404ad489e1fe0ac22305d8e04342ca756e82ae65682c91",
-    "d923aab5f7113ec5ce191d2cb402ee7162dcb4c2fe170a7860cf4f62e181f2b2",
-    "4ccdb0533e2460773135dd4b3b328bb628ed38880c62853a4986ffee13d71dde",
-    "220e6efe48289e2d0aacf90ecf949bf53a99cb9b6150d6267d41e6f0fd0558a1",
-    "ba64dd2949ddccb9701424bb5595a27ae4b83c044fb5742b0781d1b07a829321",
-    "bd8b72d7f2249dbf6ed47dc5415d0dc6edd2b6d89898f0bcd6ff5a7130498b42",
-    "cafe0299e11e6cc97c547dd8c81b87a5393b014579124a0ac3762bd73ef3e5bd",
-    "abe16d331e4e0bb47e28ba3685fed1d3a854d1a04962ae1936e7d48e90454598",
     "0df9f25e215edd7e6bec3a9ec061d3e01fa87ed725f6e33406b7fb3d97626c41",
     "0c5aedb0c5d72b51f3f82eeae4befb7b8003e34fdd76b7e79a29e286812da473",
     "98833fbb0f16f2d05a79d146e8c92b93610ba05eb62c727cdfc688afdfc547fc",
@@ -8002,37 +7990,21 @@
     "ad2610e7f51213586efc71438c12e3562a3e9555422e34f33462a8be0de27ee9",
     "258f30db9e7f562b2cbf091b55cbed4d6132a129ef6da68aeb88f9c53ac74953",
     "8fb694366624a849693becfb7f16178f3dd2b679146f83916d24e72989c9fde7",
-    "8217d9425d62731ee94902e6a580199bd588d9734a837db101b8aaf34e9afcdd"
+    "8217d9425d62731ee94902e6a580199bd588d9734a837db101b8aaf34e9afcdd",
+    "0b13dda08d1c1eb703e554d248912bb78892b36b35dc210d41e0f5b7bfef642e",
+    "b40b6d7a52d3b7a2d341aaab16136f7d55138c2c90e35fe4c5560deb086524ac",
+    "b6c02b4ad7dbc5d9cf04c12b371e026e9429fa1e176ee72cb6fe01ca772c93e4",
+    "a11805cdc715e19962a7d107788cd537f9780b8a9be1b4fdce11a543e4c920c4",
+    "b9e7075f5df8ec9811a0e61a5ec45aeaba18edfab8353a0b845bda9693902e95",
+    "12994235e3400a8e73a56716138a32ea3b14863063a42a21f6dfdc91d59d84fd",
+    "1b566ac6214a4052ba390fe74d64e0551eadd9eac41021d852bdc6e6a0c2468f",
+    "13e16b2afffa5b8b4629ac7ed7e77528cb47b0732312a90699ea0009edd2d792",
+    "aad751fd9f7894c1a5331ce6c7a7281d2064c65cdee042d891f6825b2460886a",
+    "117de5f6d19f2bba1d0a4e51dbc6cb909f062da31309f0838a0908d00b026d12",
+    "d486a7a95b9d786ec5e22cb079be25baa78ab1467347e8f5cc74f3eec499d02c",
+    "fa77c82f3df16d987b790edf9e8b4487faee938556a1246cb4651b564e906519"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "New York AG James Launches Probe of Nvidia and Huang Scandal",
-      "title_ko": "New York AG James Launches Probe of Nvidia and Huang Scandal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
-      "ts": 1797453654
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "SHENZHOU INTL GRP HLDGS by Shenzhou International Group Holdings, Ltd. Earnings & Forecasts",
-      "title_ko": "선주국제(Shenzhou International), 실적 발표 및 향후 가이던스 공개",
-      "url": "https://www.benzinga.com/quote/SZHIF/earnings-forecasts",
-      "ts": 1797453680
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "MEDIPAL HOLDINGS CRP ORD by Medipal Holdings Corp. Earnings & Forecasts",
-      "title_ko": "Medipal Holdings Corp.의 MEDIPAL HOLDINGS CRP ORD 수익 및 예측",
-      "url": "https://www.benzinga.com/quote/MEPDF/earnings-forecasts",
-      "ts": 1797453808
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "SOCIONEXT INC by SOCIONEXT INC Earnings & Forecasts",
-      "title_ko": "SOCIONEXT INC의 SOCIONEXT INC 수익 및 예측",
-      "url": "https://www.benzinga.com/quote/SOCNF/earnings-forecasts",
-      "ts": 1797453811
-    },
     {
       "source": "TechCrunch",
       "title_en": "Muse arrives on Meta AI glasses in the US",
@@ -15004,6 +14976,34 @@
       "title_ko": "클라르나 투자자 하트랜드, 1억 2,800만 달러 규모 자사주 920만 주 매입",
       "url": "https://www.streetinsider.com/Business+Wire/Klarna+Investor+Heartland+AS+Acquires+9.2+Million+Shares+for+%24128+Million/27486782.html",
       "ts": 1797501337
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KUBILIUS SAYS EU NEEDS A COMPREHENSIVE STRATEGY TO COUNTER HYBRID THREATS",
+      "title_ko": "쿠빌리우스 \"EU, 하이브리드 위협 대응 위한 포괄적 전략 필요\"",
+      "url": "https://t.me/marketfeed/1098596",
+      "ts": 1797501551
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "반도체 호황에도 다시 뛴 환율…내년 '1200원대 vs 1500원대' 극과 극",
+      "title_ko": "반도체 호황에도 다시 뛴 환율…내년 '1200원대 vs 1500원대' 극과 극",
+      "url": "https://www.news1.kr/economy/trend/6390557",
+      "ts": 1797501620
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Why Nvidia Stock Is Rising Ahead of Lutnick’s Senate Grilling",
+      "title_ko": "엔비디아, 러트닉 상원 청문회 앞두고 주가 상승세",
+      "url": "https://www.barrons.com/articles/nvidia-stock-price-lutnick-hearing-64bcc9f1",
+      "ts": 1797501623
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KRAKEN PARENT PAYWARD TOKENIZES 88 HONG KONG-LISTED EQUITIES VIA XSTOCKS, EYES SOUTH KOREA NEXT",
+      "title_ko": "크라켄 모회사 페이워드, X스톡스 통해 홍콩 상장 주식 88개 토큰화…다음 타깃은 한국",
+      "url": "https://t.me/marketfeed/1098597",
+      "ts": 1797501626
     }
   ]
 }
