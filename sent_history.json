@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797537410,
+  "updated_at": 1797537571,
   "id_hashes": [
-    "1ef96d0ac244ecd18490da0b7b2dec7a498218709b3a9b1341f3661df5ecdfd2",
-    "478fcee00592ebd848336400cf96986e11f521f80fa0877ab1741d4ca14e1f55",
-    "3bb2df5953311fd98bd02695d704dd0a94e63215029ad99a553d64041790597e",
-    "260e8d0d72c6d5bacad307b9dec5be2fd35530c16336b31a16ef6c8ebed65934",
-    "1fbdb8cf0d71095ef2d0d4b15b1b0a6eb382515960a87c53c806439364ed7830",
-    "d6c5fbd11d17c8b5dccb1f3eb8f526fd01679dc601254275bf810a2fbb7070a0",
-    "96dccce8a822526ce64a25b31c41fe88bb530d5139e3e6743fc6e2fe5e948f4a",
-    "13dc56231ded35ca6b26ad5dbfa025f25edc9c96fa184ef2256649e862942ca7",
-    "4a7c3119b6110bb0cb7d1dba86e738649521ac896ed10facef725b643fdeb74d",
-    "238d571babf6b97515dc2e29ff1db1b6129e30ad817c2adab8aab2d33146d20d",
-    "15e8170d63fd98bbe1947e81c74d45b23b36b74dc5e05eab78f4aa9fc3014716",
-    "a3d6d08d833b07f8101c9aed0cb2805a3dd5d7d8c98d70144625150968ba2739",
-    "33bba6810ba9049ab81e7a16199b891f6b811415c6fe556316d6f10b087bbd8d",
     "a023adb4a5fe9019345a3c2dc1986017e6bbcdbf88ce024713bac39ca159337f",
     "aea81b756949415ceb05c4dc2c7746721dd3669b26993aead15516a0b8af1fec",
     "94fe5f9d9667544863c03088f94bb02685e5be49119d5864147b71e02ab0dc3c",
@@ -4000,19 +3987,22 @@
     "579650bb9305236eb271c3e1c17af9c560949507bb8508e1a1588363731fac12",
     "6c45d9135a993db9eb17b580ca76cc749ee31dcd5ef048268ef1fdac683e3823",
     "2bd2f01b9d617c6a954c674ceabcd22a19cacad3b95b623f7030e0ce1556b918",
-    "a2925f9e4494132b38a57ae675833f3cb32b20549f9b5903a77cb2939424649f"
+    "a2925f9e4494132b38a57ae675833f3cb32b20549f9b5903a77cb2939424649f",
+    "3f84b5fd39813525fbdb001fd45eaaf630ebc39eb2a9843ef605d2bcd413b9c0",
+    "87207672b73ad3fc14e2c01e79520070f07687b7cccfa4e6ea2b67336d052695",
+    "2079c0a173f876a6ed3669c715d503730c1d6d48ab66763e708108c977c8a692",
+    "90e541b550e76271d3c07c027a8d353b185b955ce00421ebec723b0dbc562bb1",
+    "6a05bee645c52740cab776f1081cfa19891971d02f56d582569ce74b97038ddd",
+    "33de3caa2658cf792c01fcccd866aeb55e5930f5ba82eaf3969edc9d739ae5e1",
+    "18eb53b694599ed1c6412c3bbceb185c71599b9c95106a19e7149051c973f202",
+    "c8d4c3bc38cb14825396054e85037e944c34e84828ae0ea6a08d62df793bce81",
+    "8815333ca587a4d8d72e5f7a6ff362360e91ac2d3e83a300265cc89e9c4e796e",
+    "e408d22798aecd1bb0ba91a93d2b142005d401041869f615c13fa54407e1cc67",
+    "e9490a808d1e7fefe42d46bac03e8af50a0178a15f593638c5f9d48486311f3d",
+    "7b51c50d96e7b9be209ebbd3b9134ca755f07181da4bf4d6a42a6fcfa7e7087c",
+    "2131a72c59a18572a93bc8edca0e513c5818009e041b3ccc9e363870a29eb784"
   ],
   "title_hashes": [
-    "9e4e2b9c1f892b8a49abdb77c3d7de8caa66573ac98919045958a34d10c0d4f3",
-    "e1102979d763a86369749ad05d63fbdb1c55e3325781b595701282c3eb92b7c4",
-    "b68b0ae11d7fb2fd617a8d2fcecd70f2fb78830c53741a535aab51dfae7dd8c5",
-    "55c2255f96481b95095f974a8f0eef581db6ddc822648614413ad62b8eef1d82",
-    "f2bca0612566c8595eff7404693e7181587fdaa01992f238f5e1bbf6c25cd534",
-    "8e3f366606126e3c351dff6867d872b28591805fbca02d761cca1b3f7b96954c",
-    "a4f7a374dbc7b5cb73849e7df964614642b5eacc8cb193d1290c87f44d79ed93",
-    "80cbe17f9ebe1d13a4f9dff85118141595b5a61e65c9290c956fda12c4f2240f",
-    "8fcafb78f6ce3ba5329254b703889a1de25789650cac170a2a4f03990aefe75d",
-    "bbce2ba0ef326a2fce055464f584784bc79ffbfb7f28c261227944f6fd31eb41",
     "4fd83b927394b3f677f55357557bed610a83a5a6e95526445607da3d1b8e840a",
     "afb3fbabc4b77a30d0382bf0b6bd5a7448bfadac4f0959d064c676a0bf9d8974",
     "c8da28ab2b02c64a61e631f75b5a8af98ead5506ff7e7b38d67e9639b4ce896d",
@@ -8002,37 +7992,19 @@
     "ca5b1102c3c4649633b5ceb7d5446b7f17cc1b0102802f00d627ac6e0e92b41d",
     "045ae6c6ab5cdd6dce46c161c4333d8b1146cbdafc5aca04309d7efe37847437",
     "644e51676a9e66e04a3983a8d16a1e3b49cad07743bf6dc0514b36711dc38e6b",
-    "74cc4a0f024ddd91106969a70a1e2fd05e0c206980c3e09e77b32d343baebaf1"
+    "74cc4a0f024ddd91106969a70a1e2fd05e0c206980c3e09e77b32d343baebaf1",
+    "05bb210e4405d28511279ccc6e832ebd5d89f943c90d607734f4cbba4fae64e1",
+    "336cbc4cc2eaafdd23998ba576680628eec4ed9c53a844a9b3d3b577d4f20623",
+    "bf72e13834dc6907c6e5e3eb2f3c67a0ce9dfadb6a6683c05c14e48d0cb131de",
+    "4372afe310e0f7f6420f23e1f1f1f2c51fb82437e32ec4850a29963463428c93",
+    "a1b208f5648f4e1e608d1b1a42b8bfb54bf4615fbd1b37346edd9592fed3dd26",
+    "bf1cbefa511bf223def15908fb3f748b57b911fb03585b41d83da0700cc2950d",
+    "a1abc4c87a74e9aaf395bbd1eed82b759e9d6ebf3d20a4de0aec73c1cff32382",
+    "7079840172937a9072a7d9e2eb9bf364b80084b57d9c3bec42cd088797f42b1e",
+    "f34dbace7f903e63155f8e5c3c57cb4d1196ffe1993a66ed3fee56071e7df150",
+    "5b028e987643b7dbb855c57aa6e5071884cf16c5a995bb12993b6d498685875f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "두산밥캣, 美정부에 관세 환급 소송 제기…\"관세·이자 돌려달라\"",
-      "title_ko": "두산밥캣, 美정부에 관세 환급 소송 제기…\"관세·이자 돌려달라\"",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450158",
-      "ts": 1797496334
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "한국은행 “지방 이전 비용 최대 1조원… 조직 이기주의 아냐”",
-      "title_ko": "한국은행 “지방 이전 비용 최대 1조원… 조직 이기주의 아냐”",
-      "url": "https://biz.chosun.com/policy/policy_sub/2026/12/17/MTVKSCQ5LBFONIU6SQW3TPHPQM/",
-      "ts": 1797496336
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "在岸人民币兑美元北京时间16:30官方收报6.7123，较上一交易日官方收盘价涨26点，较上日夜盘收盘涨7点。",
-      "title_ko": "역외 위안화 대 달러 환율, 16:30 공식 마감가 6.7123 기록…전 거래일 대비 26포인트 상승",
-      "url": "https://wallstreetcn.com/livenews/3216720",
-      "ts": 1797496376
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ECB GIVES SANTANDER THE GO-AHEAD TO APPLY THE DANISH COMPROMISE",
-      "title_ko": "유럽중앙은행(ECB), 산탄데르은행에 '덴마크식 타협안' 적용 승인",
-      "url": "https://t.me/marketfeed/1098533",
-      "ts": 1797496437
-    },
     {
       "source": "뉴스1",
       "title_en": "외인 10일 순매도 '7월 급락장' 신호?…\"반도체 실적 확인돼야 귀환\"",
@@ -15004,6 +14976,34 @@
       "title_ko": "트럼프: 우리가 중국 무역 협정을 연장할 것이라고 생각합니다. 1월 10일 이후로 연장할 예정입니다",
       "url": "https://www.financialjuice.com/News/9899499/Trump-Think-well-extend-China-trade-pact-expecting-to-extend-it-beyond-January-10th.aspx?xy=rss",
       "ts": 1797537409
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump on China: Pact will be extended if we make the right deal.",
+      "title_ko": "트럼프: 중국과의 협상: 올바른 합의가 이루어지면 협정은 연장될 것입니다",
+      "url": "https://www.financialjuice.com/News/9899500/Trump-on-China-Pact-will-be-extended-if-we-make-the-right-deal.aspx?xy=rss",
+      "ts": 1797537432
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP DENIES BEING FRIENDS WITH JEFFREY EPSTEIN, SAYS HE WAS \"THE OPPOSITE\" AND CLAIMS THE ISSUE GAINED ATTENTION ONLY AFTER HIS ELECTION; ADDS THAT ALLEGED VICTIMS DECLINED AN OPPORTUNITY TO TESTIFY UNDER OATH BEFORE CONGRESS.",
+      "title_ko": "트럼프는 제프리 엡스타인과 친구 사이라는 사실을 부인하며 자신은 \"반대자\"였다고 말하며 이 문제는 당선된 후에야 주목을 받았다고 주장합니다. 피해자라고 주장하는 사람들이 의회에서 선서하에 증언할 기회를 거부했다는 내용이 추가되었습니다",
+      "url": "https://t.me/marketfeed/1099218",
+      "ts": 1797537498
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Nike Stock Nears Multi-Year Low Ahead of Earnings: What to Watch",
+      "title_ko": "나이키 주식은 수익을 앞두고 다년간 최저치에 근접했습니다: 주목해야 할 사항",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64271916/nike-stock-nears-multi-year-low-ahead-of-earnings-what-to-watch",
+      "ts": 1797537568
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国总统特朗普宣扬今日的股市涨幅。",
+      "title_ko": "트럼프 미국 대통령은 오늘 주식시장의 상승세를 칭찬",
+      "url": "https://wallstreetcn.com/livenews/3217090",
+      "ts": 1797537570
     }
   ]
 }
