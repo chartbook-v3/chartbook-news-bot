@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797474438,
+  "updated_at": 1797474621,
   "id_hashes": [
-    "800fba1adfb9058348095c07f55a34fd029ca1456aa3b6deab619ad5eb710a70",
-    "34f643fbf190fc385dbc40c709eb9579a941031c75e775d43ba79716528bf1cd",
-    "9bbf784b04f326ab7c0d74cbc964b754a250f38e99aee8eca4e645875f1e845e",
     "d9bad478acef26dc8aed26277f5b81a24cd14c8ff7e0a4467ae689aad9a2b583",
     "79ec52619f58e64d13a9e305201fabb78447768125e3a992bcfa4d393e1ac573",
     "f6e0bb906944ba43a331c8ddb7d80813aef22857b026ca90e2620f4a3d90d8cc",
@@ -4000,12 +3997,12 @@
     "d9508126a0b1c6a70cbcf86dd613bacea5d1ebdddcd6388e1eac72aed613a28c",
     "58b613b3a37a705bd0a6cd87141a45d8a4709a921a51145b5a80ad3da264186f",
     "13e1cfaf434bc9300a3524b2ad8c8ab9cf99705f7bafc054de43174d417f5a3a",
-    "acb8f34ade354ffe56e802e141769ce5fae4efdac1a1232b7a390c52e28cb14a"
+    "acb8f34ade354ffe56e802e141769ce5fae4efdac1a1232b7a390c52e28cb14a",
+    "16b03a42504bd4e75e17cd9a6d49ccc29c4b1c5c052d0b4c065a45007149a0c3",
+    "12f21f117bf538f7717b8e6ffb60ee6926f10c41a94abb41bda9467a26f944bb",
+    "92ef9e768071913fb4824679828aa200e5dff6cb5821f8fc8dee63e9e4a983b4"
   ],
   "title_hashes": [
-    "22cac8abf81c94db97e860342849c3a0915a83ca1659653c771e44dc8b3d68e1",
-    "df6418199e6a1b0559da38dbfeaaf39bef9878f00e41bef4d5d24a3ba164cdc2",
-    "bc5e605bc012a34d5308e0efbb4c88635c4bc0a5c834f0d49c562e20cd4f4577",
     "b480cb554cd9af03f8fdd4ab0e4a2a32e0237f3b0b5cf90e614a07044da3f876",
     "bf341ec34f2a96f80e847b3e868a33da00c19a7f9834a754768e410d3cb1135b",
     "9bd7fdf61fd7745594250d4f5e8311f21ad5604068ad46b21f9c1dc546a19cc3",
@@ -8002,16 +7999,12 @@
     "ac507f2068fbf201f005c741d31919385e00eda2de01a5601e936fe6499d48b0",
     "2a599166f0f9de55775d8d0a969f8da04531967ebee97532d9e5f5d3e06efc77",
     "758e1b66133083d86444cf478bc667540109aa52b371adf2bb01d4ee7e369574",
-    "e661300c8453af58b4c830c1082dd699ba4955c53f60015a193a871f6ba20d22"
+    "e661300c8453af58b4c830c1082dd699ba4955c53f60015a193a871f6ba20d22",
+    "0e304971d01b2b0438d173c55be01f67b6563bd1a89f16dcd23e66cfdc45f0f1",
+    "c173470a5823bdc3f2877b42d5659cff1d775e0beb6b1858df8d7d2e7a7b7d40",
+    "dbad01b24b8dd1743d0f04270bea27197d34ffca4d2e432d0711cb8191822f63"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "US Retail Sales MoM Actual 0% (Forecast 0%, Previous 0.2%)",
-      "title_ko": "미국 10월 소매판매 전월 대비 0%…예상치 0% 부합 (이전치 0.2%)",
-      "url": "https://www.financialjuice.com/News/9896819/US-Retail-Sales-MoM-Actual-0-Forecast-0-Previous-02.aspx?xy=rss",
-      "ts": 1797427826
-    },
     {
       "source": "NYT",
       "title_en": "Another Jensen Huang Bombshell",
@@ -15004,6 +14997,13 @@
       "title_ko": "유로화는 ECB 주요 금리 발표를 앞두고 1.0650 이상을 유지했습니다 - FX",
       "url": "https://t.me/marketfeed/1098430",
       "ts": 1797474309
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
+      "title_ko": "삼성, 한미정상회담 앞두고 미국 반도체에 130조 추가 투자",
+      "url": "https://www.yna.co.kr/view/AKR20261217086000003",
+      "ts": 1797474620
     }
   ]
 }
