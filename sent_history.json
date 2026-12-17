@@ -1,27 +1,6 @@
 {
-  "updated_at": 1797515173,
+  "updated_at": 1797515345,
   "id_hashes": [
-    "8d97dfcdcda30ad0d4b66d20b8076e512881d582cce54699ab18d6ba29bd72da",
-    "45be2b876a77e9f0cb415af621d5d3a6da517b7f1faaa4c74d19dd8245d3c373",
-    "a91d651b753e0f446037b0d6c613efa6f6a6bb284caab100370602eff9ce8ad5",
-    "8f11dd1db26fafb172b3dedb1f16ae02ffa32cf0f5445802aca7d8fb3138958f",
-    "c160b24e886d7ef4d53b27094dbdc7b18874c6bb9c6aece3094626630a20af33",
-    "4fa7280f09e240d02271f3873071da7254e20e89650a681bb468e2723d16005d",
-    "a162b7da8e9588ca24ca366115b5b49c5e1b225bf4e33fa03de64ce35cdb0b0c",
-    "1831c7bd62910146d62e6e8250fc729bb0cd6a783225509c79b3e826ff5f8563",
-    "05b02afb219f78ff16bc7da06103faaf3f6663b47a513be099dc5e9bdfef96b5",
-    "051eadfb97ac924f513d26c62e672529aa49cdc4ab7a9b6634f3be3889f8ca3a",
-    "0f750401ac0ba73fc480d92e14bfca0cb9f587cb22ef9bbe3e8537cd7bb2675f",
-    "09755d32c722e13f8dd6859055a11cba0a07519889b0b92e0d8219fac201ca7a",
-    "63750651b62bc89adadc1138cbd8e37f2f1bb0fad4caa530c175dc28e75d272b",
-    "e1a66d872a8e06239188f79a85c1ae809da76b34565b16b79f0f186f5794c31f",
-    "1bc1dc3a79715cc288d67c47a9c74c2f4f4a22bda603d13385d4731af90703a6",
-    "9ad5a77d5fbb068cc59999ecaf07215de70c0ea64f368b8aad792c58862aa033",
-    "da7b24445167df13e53421c15bc367e0044c3016bd9068613a4cca13489722f8",
-    "94631547c77eb36a06352a0050b1eb3cc2279176b70176fbdaa3a8b4d201ef4b",
-    "0adfba95d7e0ca4df5e1693d349750607b890e761685be431612552bf500c139",
-    "97ca543e319cb46701d885da6af3f627f12ddd2cf8ee4124e3d4f378aa48f76e",
-    "f49fdfadfa5ec512e3088fa8cd548aa2c7a54cab5ab0fa37ebbfd97466e0fd18",
     "eba1d7bc7704442f8138368b55c2e2b157d97d42e84b303b03acf33e3f0dfb84",
     "b8b0d2241961a18e9dd69390e1830a955b9ecb7dedefd98609fd0fbbedbf70dc",
     "02aba7d4e61b3bdc83d9a823dc5a75a9ee1efbd14032805045fb5ce3ce07c1b8",
@@ -4000,25 +3979,30 @@
     "3f81d6364b36ba85b0a4d17f7d334ccac1fedef9a85de4b3c599b1d607e44a19",
     "02a489c9322c6c1ac70ff307bb8be44203f96ddfb502f2f4cc6f5ee782367383",
     "31f32095b57b06facaff3bd86f78492a1238cc3873333fafecd0ba9884181104",
-    "556485ca098003bd758221b8f77f725d318268f31e1155f9048b78c21bbacb3f"
+    "556485ca098003bd758221b8f77f725d318268f31e1155f9048b78c21bbacb3f",
+    "8fea8117fa859cc7092f08d7108469842251ef9e04967d2532d47807fc91cb16",
+    "6a53c2ce5c308d08afb6b86564108d76b37d425baa83d13e4e0a5d69468318f3",
+    "4dc3e11f4c986f5389d5008aa9180ebec690998006b649c62693d5cb694c4222",
+    "020071df0354d4eb839b0fa43af6e7693854d40e87823781b12a070fe245054a",
+    "cc64d1855a9c8bd6a9ef66465be1eca0829d7cc8c37a9433bd2e898ecfa7b16a",
+    "47adfc0c28edf68c49a5f9e0b321188ac4ce6c82ac9586e6aa9c31d77c085a40",
+    "0770cc47d232ed9612ccd41c2d0e58322b94fa2d8d5b9e02a0e9479247850918",
+    "483f2a78874a5826753c012d18f211aee5eabc37ed81b421fa5267dd5bf95054",
+    "8f6a81b1fd07eab07ed68e103b5e4888e77e4b37283766be25a8fa168f705115",
+    "930916f4e51cee0a344f11bcc0f711acb09dcb0844fff7dd5daced6117484758",
+    "ff0e4a4f0080595edb2194845436e52f80133f109ed192fa81dac68bb649b34c",
+    "da5232c80bc174d2971b5f87d1e615eb86e0344d57f7c525d19467bb41984f64",
+    "18160b20293b40313d7ebbcaedc750939af588c06d0c7493c183faa36cb1e6a4",
+    "7e1f6c87261004e3d6a3a1308c1f842f6ee0a1129cd01537c14d86a1e3b403fb",
+    "1b998a5a03430d9a411109b68fd19b0939d3e0f833915cc3d686984d795878cb",
+    "42deedca5ad5b600e0a96c46b09e9a3e65e739492b4367aa1ff8345b853f00ce",
+    "a53b36f1b4c097227b0756576cc97c6a8dfaa8a4ff4e515a370a501ed5afcb91",
+    "d38c5147b0ff0396b80fbd18f51da4a34b250fc521242bb6f1b72152b5c15f31",
+    "f386848021ddd8af7ee5763a87d45f6142a2b88cfa142a646eb5f7abdfebced0",
+    "1f73b9dde7d3232e44636f1aea1bdde2fee6eed0fb0c5a19bfeffca2ddc2ca22",
+    "881fb1b1e9098d2c8f7e730d0608bd706cc4077c83931388690a1334ccf00d69"
   ],
   "title_hashes": [
-    "c141bf62aeba5644727c7fd1ee329412544ad2862123e58263cb080ae0b96f26",
-    "6240e0b233d69ca866bf54e38004ad1ad2252dab11f020a846b302fa7c3d4f3b",
-    "2b431ce6248f1a34c2d017a171e8e147313683d3be9ee4ad8441a2f712efcf2f",
-    "6c3d8d92354e378c791c30dbe3cb10f3d04958b0341ee284138ae357e4f5502a",
-    "5bfa4c42fe649fe157744d739e84ab68535e0bf83eea74001f657ab4cf5cf0d3",
-    "1b8150866abcd55423b28f3c074427f665c7717b0d3e36f2e89b99a48375a2a7",
-    "a6886c9d2f81ad862d4dc026a4215c8bfdfca512d45d5ab599b9b8aa9834d92a",
-    "09ae2ae1b1f6e132f362980801e5e45dbd47f4ca2ba56a4c689459fe2cfdc98f",
-    "886590a2cb168da3dadfd510c8acf6dab39634e92c65c5aa3c6be6024aa31f40",
-    "d33a91953b6f6f06dfba407606b1135cbc3a2a6a525a800b6f265e4a2bce3d70",
-    "8f681550f9fa19347ee90d00f3964b48f9a3381547f991d5ce54cc5c894b2e61",
-    "180a0ff9b5b9604400d429c07e2f1978c98df1231d6c9c4cca266ae4640a8757",
-    "d2ee082e3ff41d15887013913fc5e7f1b657d9acc034a6c8f850f665557840cf",
-    "be907a8353e9d228ee15b6e0b04bb2870bb7d3ffa447bb07051b4f7ba5e2d83c",
-    "5e5e0cd0cd56cc9b43f2f7641ec845ad3f08b993b404cc71235255056a4079b1",
-    "830900e720c5ea72a8d57ed9ebb1d6446b2c0fce22fc8d360ab4687d3ca0ad56",
     "6b0bb8c65e847f3bb7bdb89398ec4e871bbffc9071ba29e0f0720390f7f7be2f",
     "757786d576607cef3f388d89691c528f593a6614f42e8201c0927881802b386b",
     "87cccf54e9e646ac0cf89dfde3be568ead1bb540daaa1906cc0642f278837816",
@@ -8002,58 +7986,25 @@
     "8554b0348e21d68713bb5e451c6e923c515196205e3148d71975beef0a96a398",
     "b8dfb8a7aaddbc99bbc0e2069758e4c16e36143ce85ff724e8f2672dc5b129dd",
     "7462530d74e2a83905127503f8e786d9fd227815c2ad2a42f5a5fd68c9069aed",
-    "d8b03fcb7fff20648eaa221d30507013f0b382bfb26a100f6ba38acce2650faf"
+    "d8b03fcb7fff20648eaa221d30507013f0b382bfb26a100f6ba38acce2650faf",
+    "dea3c64fd77eef9a4b863d867627d5ebefbdff6ddc67827ce137989c3990b0f0",
+    "adc14a62b272d52a42bf7bf88d33bfb24909028433fa6b83c8a62b19130c2202",
+    "81bc39645a0e36c198fef020dbe69b5e6d2a06c7138c800f98fc99b13c7afbd2",
+    "ca60e6dd859db8c867e0d3a22523c47f37704a113d9f622697a86efb7f2076f9",
+    "f78d37d7d30f807b5e6a924b4afae858c6e0e5632f3fd66a0c8e0f489f04857d",
+    "c54d5d9d22f56fbc38094db52cb53d8d9ab1bb6efbc207a6ec37dea549518206",
+    "c5a2b74784de4071eeb77f2c2c60314aef5f23806a439d1ae6d7002469f06c97",
+    "904c841931f734f4d6f01dad00342680e3a870e6d5fd302eb2a2a4374fc10ac9",
+    "c3d5e372072b7101a65081c3721f6817009ee0cad1e41ecb5187e11decfd654d",
+    "d29d2a16b3d3b7c7e7330bc582ccc9eb2ea6a4d91421bbb44e4b182ebf13b8b6",
+    "d00824a4be56bacc957d73caaef307045af404ced383081b0788e969403e3a79",
+    "0429ecb882bba882ccefecb23f14f273cb822dc3064b12db93b9f8df147ff785",
+    "bf5400d92b1c74419190d2f066f5412ecb76a45ccb12e69ad1933f52ae1f8d6d",
+    "b3bea54441081f9d8fd6409b0dc9cc4fb600c06f680a7ba91d9a9bfbc13f3a18",
+    "7f9b391a363d8a45dfac9b5a1c060baa966cb270ae4138a9c4176b8051a550a3",
+    "6a68cab1228907d324c48cbebb15732b62073ce0902eca1d2178cd1a5b706f16"
   ],
   "recent_sent_articles": [
-    {
-      "source": "TechCrunch",
-      "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "title_ko": "전직 AI 연구자들은 OpenAI와 Anthropic의 구부러진 안전 표준이 경쟁력을 유지한다고 주장합니다",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "ts": 1797467178
-    },
-    {
-      "source": "글로벌이코노믹",
-      "title_en": "[특징주] 안랩 등 보안주 '급등'.. 코스닥 반등에 매수세 유입",
-      "title_ko": "[특징주] 안랩 등 보안주 '급등'.. 코스닥 반등에 매수세 유입",
-      "url": "https://www.g-enews.com/article/Economy/2026/12/20261217091812384744093b5d4e_1",
-      "ts": 1797467183
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "현대차 아이오닉3, 유럽 안전성 평가서 별 5개 최고 안전등급",
-      "title_ko": "현대차 아이오닉3, 유럽 안전성 평가서 별 5개 최고 안전등급",
-      "url": "https://www.yna.co.kr/view/AKR20261217039200003",
-      "ts": 1797467273
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ASIAN MARKETS OPEN FIRM AFTER US STOCKS RALLY, SUPPORTED BY TECH STRENGTH AND BULLISH CORPORATE NEWS",
-      "title_ko": "기술 강세와 기업 소식에 힘입어 미국 증시 랠리 이후 아시아 시장 개장",
-      "url": "https://t.me/marketfeed/1098375",
-      "ts": 1797467338
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "옥천로컬푸드직매장, 올해 매출액 80억원 돌파",
-      "title_ko": "옥천로컬푸드직매장, 올해 매출액 80억원 돌파",
-      "url": "https://www.news1.kr/local/sejong-chungbuk/6389762",
-      "ts": 1797467366
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "澳大利亚11月就业人口变动 1.79万人，预期 2万人，前值 -4.35万人。",
-      "title_ko": "호주의 11월 고용 인구는 예상 20,000명과 이전 수치인 -43,500명과 비교하여 17,900명만큼 변경되었습니다",
-      "url": "https://wallstreetcn.com/livenews/3216525",
-      "ts": 1797467436
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "澳大利亚11月就业参与率 66.5%，预期 66.7%，前值 66.6%。",
-      "title_ko": "호주의 11월 고용참여율은 66.5%로 예상 66.7%, 종전 수치는 66.6%였다",
-      "url": "https://wallstreetcn.com/livenews/3216523",
-      "ts": 1797467438
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Australian Unemployment Rate Actual 4.8% (Forecast 4.9%, Previous 4.9%)",
@@ -15004,6 +14955,55 @@
       "title_ko": "연준 굴스비 \"AI 관련 물가압력 과열 지켜봐야\"",
       "url": "https://www.financialjuice.com/News/9898861/Feds-Goolsbee-AI-related-price-pressure-overheating-must-be-watched.aspx",
       "ts": 1797515171
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Trump family crypto holdings lose nearly $4B in paper wealth, plunging 88% this year",
+      "title_ko": "트럼프 일가 보유 가상자산, 올해 88% 급락하며 평가액 40억 달러 증발",
+      "url": "https://seekingalpha.com/news/4683830-trump-family-crypto-holdings-lose-nearly-4b-in-paper-wealth-plunging-88-this-year?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797515208
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Goolsbee: Concerned inflation drivers are moving from supply shocks to demand overheating",
+      "title_ko": "연준의 굴스비: 우려되는 인플레이션 동인이 공급 충격에서 수요 과열로 이동하고 있어",
+      "url": "https://www.financialjuice.com/News/9898866/Feds-Goolsbee-Concerned-inflation-drivers-are-moving-from-supply-shocks-to-demand-overheating.aspx?xy=rss",
+      "ts": 1797515211
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "ECB Raises Interest Rates for Third Time This Year (Video)",
+      "title_ko": "ECB, 올해 세 번째 금리 인상(동영상)",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-17/ecb-raises-interest-rates-for-third-time-this-year-video",
+      "ts": 1797515271
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Goolsbee: Demand-driven inflation tends to be more persistent",
+      "title_ko": "연방준비은행의 Goolsbee: 수요 중심 인플레이션은 더욱 지속되는 경향이 있어",
+      "url": "https://www.financialjuice.com/News/9898867/Feds-Goolsbee-Demand-driven-inflation-tends-to-be-more-persistent.aspx?xy=rss",
+      "ts": 1797515274
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Goolsbee: Steepness of rate hike path will be driven by inflation factors",
+      "title_ko": "연준의 굴스비: 금리 인상 경로의 가파른 정도는 인플레이션 요인에 의해 결정될 것",
+      "url": "https://www.financialjuice.com/News/9898868/Feds-Goolsbee-Steepness-of-rate-hike-path-will-be-driven-by-inflation-factors.aspx?xy=rss",
+      "ts": 1797515277
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "This Micron Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Thursday",
+      "title_ko": "이 Micron 분석가는 더 이상 낙관적이지 않습니다. 목요일의 상위 5개 다운그레이드는 다음과 같습니다",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/downgrades/26/12/64242663/this-micron-analyst-is-no-longer-bullish-here-are-top-5-downgrades-for-thursday",
+      "ts": 1797515338
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Fed's Goolsbee: Fed should not be committing to a rate path, should be focused on data",
+      "title_ko": "연방준비은행의 Goolsbee: 연방준비은행은 금리 경로를 확정해서는 안 되며 데이터에 집중해야 합니다",
+      "url": "https://www.financialjuice.com/News/9898885/Feds-Goolsbee-Fed-should-not-be-committing-to-a-rate-path-should-be-focused-on-data.aspx?xy=rss",
+      "ts": 1797515341
     }
   ]
 }
