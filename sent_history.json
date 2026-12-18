@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797572955,
+  "updated_at": 1797573107,
   "id_hashes": [
-    "579650bb9305236eb271c3e1c17af9c560949507bb8508e1a1588363731fac12",
-    "6c45d9135a993db9eb17b580ca76cc749ee31dcd5ef048268ef1fdac683e3823",
-    "2bd2f01b9d617c6a954c674ceabcd22a19cacad3b95b623f7030e0ce1556b918",
-    "a2925f9e4494132b38a57ae675833f3cb32b20549f9b5903a77cb2939424649f",
-    "3f84b5fd39813525fbdb001fd45eaaf630ebc39eb2a9843ef605d2bcd413b9c0",
-    "87207672b73ad3fc14e2c01e79520070f07687b7cccfa4e6ea2b67336d052695",
     "2079c0a173f876a6ed3669c715d503730c1d6d48ab66763e708108c977c8a692",
     "90e541b550e76271d3c07c027a8d353b185b955ce00421ebec723b0dbc562bb1",
     "6a05bee645c52740cab776f1081cfa19891971d02f56d582569ce74b97038ddd",
@@ -4000,14 +3994,15 @@
     "20398321e596cf9d94da7cb8434cec6fc515837a7337d9fec67214cf8e5ae71e",
     "11aba973cb3db20f55789d10b52411e3121644cf13989a161bb044749424a1c1",
     "0eb2ce4dadbeeb1f836a73455f71c7e1654418bc79639394e5a1395b8a814819",
-    "11a33eadc93e7cb505c217ef79c848d7b4605ae70e39641871c13952613ed143"
+    "11a33eadc93e7cb505c217ef79c848d7b4605ae70e39641871c13952613ed143",
+    "ff3909dab04f37eeb92563db9a4b644f069d1f41df07fe228c9148c09691d67c",
+    "0bff6cac89535158de497882fe0fc1e8d87888494664dba5e0fbae46d382cf58",
+    "471acee65b0f5e4c3ebd23e607cc467345236ebf61665128e84d8cd6280ac6e0",
+    "85104f52573e44971eae46a99725f72f7e15f1bb94dc7dd695b9f8453f43c582",
+    "3fe9743ff3520b592c195f67fdff74ee9dfde88d682b344f52ffcc37d6752512",
+    "4b449d01865ca9d50b96dd9eeb78854e4faf6cce907f6b6324018ba0838a503d"
   ],
   "title_hashes": [
-    "879c5414e99127b3928cd6a9da904ca7f84cb870f993b6409ef6d40c2f2cdfe4",
-    "928c5c6c11c0e569b9cb1d0f979999b788bfe35a5e05635f180eb85217b7c6e9",
-    "9a59fe0bc54368449b9b20b34bd7f0e585d1d94a4ac104213880af72ce78b3fa",
-    "69bb45b9e25bc9b2b1e0d9adc8bfa0f4255e4c348dd5b508a3f1074e805bd4e7",
-    "08f6a187cbf699de9b45298ee837af6bdb5a7f44965bd308a836a6872e492ad3",
     "6bd5b124a368521a31d20ff59388cecf8939b4c6921e8d2574c1e3658557cbaa",
     "dc7675165c9005d8f9a5d17380bb5bce7be96c8d2e2767e0577a4ed208b4a6d5",
     "3c86c5d4f2a716aa23db6cb16b7acf647eb4f1db19471c2004440f9c89afbf77",
@@ -8002,16 +7997,14 @@
     "328c4fb80462fbc894dc05457187121a33c0195dcded565e69a44b1ad687e00a",
     "74b140d94b3a1df0a844f0ca8f1bcc1afb319a35a415434052f97043cace97f2",
     "07ee7eac41dedb57738b166e1bfda7a1128a4e19a9310b2145619e2f4ab595f2",
-    "07c1f59c7c5a3de5109ce3c26f929b119dcff59c37b9403cf774d8d163354b84"
+    "07c1f59c7c5a3de5109ce3c26f929b119dcff59c37b9403cf774d8d163354b84",
+    "48d415911cae28dd6b08786a9e2a8fd1da2db44e9fdee819be6d0235256e9529",
+    "1f817df4070e4139294536f673b6aa2cf775f1605cc59efbae11bb0c6512456f",
+    "7884ea36ede538d6376495cd5563cbb2263ce19a3e56883df5844f823f355db0",
+    "094db549acd4babaceeb1a8c901ef544357256c2a1746eb1384954b2545b3b5d",
+    "a530feaeb6b00c130d8af29b1b05b26bda0f2a3ba63f66c4dd8863de0d0d008d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Shipping Equities Fell 2.2% Vs. S&P 500's 3.2% Decline Last Week",
-      "title_ko": "해운 주가는 2.2% 하락했습니다. 지난주 S&P 500 3.2% 하락",
-      "url": "https://www.benzinga.com/opinion/26/12/64257522/shipping-equities-fall",
-      "ts": 1797525178
-    },
     {
       "source": "Benzinga",
       "title_en": "Zoetis Faces New EU Antitrust Fine That Could Bite",
@@ -15004,6 +14997,13 @@
       "title_ko": "메타바이오메드 주주협의회 대표 “지투지 편 아니다…현 경영진과도 연대 가능”",
       "url": "https://www.hankyung.com/article/202612188537i",
       "ts": 1797572833
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Micron Sheds $64 Billion in Value Overnight Despite Record Earnings, but Asian Stocks Shrug Off the Jitte",
+      "title_ko": "Micron은 기록적인 수익에도 불구하고 밤새 640억 달러의 가치를 잃었지만 아시아 주식은 Jitte를 무시",
+      "url": "https://www.benzinga.com/markets/futures/26/12/64281693/micron-sheds-64-billion-in-value-overnight-despite-record-earnings-but-asian-stocks-shrug-off-the-jitters-jim-cramer-says-mu-needed-a-much-bigger-number-and-buyback",
+      "ts": 1797572981
     }
   ]
 }
