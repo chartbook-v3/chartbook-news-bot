@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797616199,
+  "updated_at": 1797616355,
   "id_hashes": [
-    "b4dc41391ae82415944b5ceae5284353588a30eedb744eb3dcfa4a6ef01a689e",
-    "b054ce3a3e39581ecb4b0dc9f2898979c752dd60bfd270239c266f07765d3c60",
-    "164dda5b574e09c87e772f96edc7e497f5b1a5714bf083367e7df756e22513b0",
-    "a74e2f7155dc818837b5e5b4a348e46618314cbaee61ba319e822d8faa43f68a",
-    "8ee20424ea8e07ebca6e6a621c7c8ae9259399ee1870d0bbe19f2aaf14eb1396",
-    "ee51961e1097970187e3a58bc704963b78b01547ea6d2749363a483c73b5599a",
-    "937dcc1a625a24377f0bd4c027e9e86842a9ebe743c799542820048f07d7c255",
-    "b00a2e52e519f54f59af4a6bf2148ab3106c71b145fb7e836545397555ded984",
-    "1871fc7ba2741ea6a0d04a0aadc53157b76a12f43880fe2bfdbe042ae2013da4",
-    "42f78d866af137f734f7929659a573e994137a23cbd2bd365d3bd1a49d598c8d",
-    "37f6ae1fe3d384e62e2ecce62b729661fad0ddd058eeb4fb8538a6c585c4142b",
-    "8d2fbf28ae51cf19b87a8891bf7fd90c9129d1d27a3a5918be4128b1258d6176",
-    "ec4963776c4994174eccbf6077204fb7b498b5f0d1680bfe73c20912095c089d",
     "b834b5143bc534b70c3ae9b0a49f8925a59a34044e97d18b7d65a1b5b845ac05",
     "9feb47e6e81998b86f603615b871efa038d54f622b60a0d1ab12af642aae0aa6",
     "e4999516e441dc08144d66ac1234dc7db6538b774d7215a0498dc15428326bfb",
@@ -4000,23 +3987,22 @@
     "e808b4e916b38437c3bf873731ac3351b65b71a72211626ac83b47932e8989d7",
     "415938769457054af4da1484502a2be8c0d757ec1a59cc8a4764c857983e3b46",
     "764468a5d36c2ffa34344ab4bd6bafc3d4cdc4c29c51e8eed4872954b1ef71cb",
-    "386bf4bb79efde576bf9d5d19bb513b6deaa1532287fd34b909731d541af8b61"
+    "386bf4bb79efde576bf9d5d19bb513b6deaa1532287fd34b909731d541af8b61",
+    "f28c739d1642392b6aa766a5271fa6e11d2b811a7fc71cb8691dd08141233cda",
+    "16c638e3974225467bb9d8a23aa1c753759629709bcc900726700bb81f8482d6",
+    "989a3730dff257b5d7d3b95778776f9dd6a5c2508ad0de72b53106d88593e85e",
+    "dd1404d053c26555be420d6f285bb08ca4aee0556313c92fcd930569af89ba1e",
+    "0e18b13af4b4b036a197848072cf6f05120e4f3756f84329ee8bc7ba6f2abeca",
+    "2ee206e72e4e818d78ed562a8677f9e8f385144c14cbe0e412289deaba321f08",
+    "f08e68013a7a41ecbe390a93bbdfbd717a1383cda1da885bd18b5a30250f12f4",
+    "b0ec607441a943c7639c525e9f08efd947480355c6548b24406c907bb0b0dcd4",
+    "c0cfbf73d5bbd43e9052626d4fb4e495f25d75a80a391ad3aa574bc745c3e286",
+    "a13630aa38c9ccefdfdf9d188f412b27ffd31782d428af876dc67cd8c83f705d",
+    "ef9c4605ae5d146542f182e173c99a8f75ba882875c0960ae325b1259f37cbeb",
+    "326bbb98195c1089bc26bb0e5b41a355730be0eea4dfa7ab2d849e31e68065ad",
+    "d8a54b9a572f35601ebc5ac9ff90b116af66a5ad11f17dd050250939dc3bbf1e"
   ],
   "title_hashes": [
-    "4f7c8075e11ce91807dcc89006933f284b47a35c55fd356f6b43c4d5cd90f55e",
-    "9ccf65b5d12baff519f4ea5e9e4e69f01fc0f28388f42bfe057f6d03c38974d1",
-    "50d8e66b05b8eb84e15d6baffe731a8e6bdd6fc9117277b237174089ad28fd1f",
-    "0439b212b445cf4eaba3d46d5e8e7408cc0b12583505a5261a285b193cf5b34e",
-    "f859a4848d288ae94e5f8609f3dcde367ecfb3b1c845c2198346307b1a84c285",
-    "2902be1a806eb8c1a32ec4c8f87d12d6e19649f905d3ad6f7be75a35ebf5c4a3",
-    "d17cd88a479021b3b49cfb6c599086712759c3f43264c2425bca94cd670868a9",
-    "569daf8e840fff24eb89b543201f8f3e6a05749e042a8714e65380fc63be9dba",
-    "b4283de395be454407dfeba2da2a527b8ec4efd8b8d93748afe2699c90e0f529",
-    "04c6dd8fe138fbce04d165c90cdbd474967cb1aa4de4c1a81bbee021042501cf",
-    "226d653fea17ddeb3e841227a2eb0475b8984c8d74cac965ee7d9693c4a5c69d",
-    "f23c0dca5fa1acf772e29f64b3dabdf61581af5001ee8886e45fa38843a0196c",
-    "92281f38590dba2dd8ce70ee3f0f9f3424fb3d87e4f6fa2c4d18421e1a55cc3b",
-    "ca8219a556263468cef415d5a6564f3f2cae16205061e72b4201a0659f758b7f",
     "d7d50286c11295ce65514ce02f8815d276581384c731916d880a06b79316dea3",
     "076be15adbd0556d5b1063c2e49c259ba8c5b2f16c1ed7377eb4c20dc68eac77",
     "c6fd52993d92a806e50c91a10a8af4c9fadd5e249d443d726b37694a0cfa62d5",
@@ -8002,23 +7988,23 @@
     "7efec790c08b7f80325f77605cdd1ae77621c24db219fed58fea36446eb62521",
     "3609428af89b1419833c7be11d2919f4a82bdceaad176a864ea53d48eee969da",
     "4cc14db08cee68d733e9de6ab9aaab6f7169774d84d880629832d68a8ead444e",
-    "ebec626bc8e247ddccb0a7ce95099cb2a93f423c3f2ec49241785e2b9885714c"
+    "ebec626bc8e247ddccb0a7ce95099cb2a93f423c3f2ec49241785e2b9885714c",
+    "8d49e664ba118cd955cf657ba162d301433d3bbbdd70540f4ab3cf56fb1b6c8f",
+    "9cacb50c0ec84b9c65a80150704700c5d2decb09600a5376c1a5e811967995af",
+    "cf4bf90b2e10d7e67ed104126a81203788527d52f78dd984982472f156dd06be",
+    "d0a2404549a5ef58dc1e9b6e0ae379c61550ab2f1436b0a6865e206692830e2d",
+    "d61ff0c103b0309ac4033a1cc7b8584e87520ba261f2ddea6799163b783758a1",
+    "b1e1870e34877db2b1e68e48d443c33c820395cfaca09a4d142ca4982adaad9f",
+    "05c665b885bcaa2d326d2d225f71dd4f2012f1ba7b212b4bb46ebb56fc3b62f6",
+    "e7631d84d30832433e8406bba48390cab9a3e1506e0e8a6567ae57cd3faece4b",
+    "4ee0b3252d08f765b52acb7da09ff0ce0bcc0617bd7d3ce8132f62bff498f94b",
+    "bd9402b836d303f34844c34075b34ba57915f3ee6be0194aed017afb1f6149f8",
+    "64856fcd64f05622fa70fbe54b8bfa44c0a658abdff6462ed4131c6e31aaae89",
+    "61733c936c5563490a4bd3f796e69483a411190aecfaa9c2f21d5b4569ba3d34",
+    "51bb55392bbae3b074c002fa4c64a41ce0e234fe3fd93b20ef1875da592fae51",
+    "c101a27cbfcfbd7ac015d6c4ff678a9e5b2803d77bf224329fa3b3a1114511f4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "[오늘 외환딜러 환율 예상레인지]",
-      "title_ko": "[오늘 외환딜러 환율 예상레인지]",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450294",
-      "ts": 1797558117
-    },
-    {
-      "source": "이데일리",
-      "title_en": "‘특징주’ 선행매매로 6억 챙긴 前 경제지 기자 징역 2년",
-      "title_ko": "‘특징주’ 선행매매로 6억 챙긴 前 경제지 기자 징역 2년",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=02551846645679832&mediaCodeNo=257",
-      "ts": 1797558122
-    },
     {
       "source": "지디넷코리아",
       "title_en": "SGA브이이, iOS·안드로이드 모바일 앱 접근성 동시 인증",
@@ -15004,6 +14990,20 @@
       "title_ko": "미국은 Megaspeed International Indonesia를 법인 목록에 추가",
       "url": "https://www.financialjuice.com/News/9901111/The-US-adds-Megaspeed-International-Indonesia-to-the-entity-list.aspx?xy=rss",
       "ts": 1797616198
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Nvidia’s board may have considered reinstating Jensen Huang sooner than previously known.",
+      "title_ko": "엔비디아 이사회, 젠슨 황 조기 복귀 검토 가능성 제기",
+      "url": "https://www.theverge.com/tech/1059180/nvidias-board-may-have-considered-reinstating-jensen-huang-sooner-than-previously-known",
+      "ts": 1797616227
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SENATOR WARREN: WILL SEEK TO ABOLISH DEBT CEILING NEXT YEAR",
+      "title_ko": "워런 상원의원 \"내년 부채한도 폐지 추진\"",
+      "url": "https://t.me/marketfeed/1099955",
+      "ts": 1797616353
     }
   ]
 }
