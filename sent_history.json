@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797621032,
+  "updated_at": 1797621196,
   "id_hashes": [
-    "60e57e8901a1b4298a8599fd7937d8af4f4480697a2f6d27a991f0251dafe64e",
-    "acef5786a9bb6b65403169f1c386b283d607cb521771eae0bee0983b269669d7",
-    "35c3a68924ee5b56cca8df9ac57e5978629748696d2207d91a38967a0a817e86",
-    "2a450742d589e2f6e961dad96888d60f89eefe93de42f74137631c5343edd5a0",
-    "d1764306e1203ddf62c67d626863de7c5c3241965398cd3841580ea527eff2dc",
     "624faad57b49904398066ce060b2a06c58178c0170dd1aa52443de00c5a55108",
     "0a158b05d365c330ae5d63483e13b88be709012ebf74e05a9cb199264cd97368",
     "643945df43edd973a9526c908e78545b6bf8baadce4d6d5435c32408ee3f9a2c",
@@ -4000,13 +3995,14 @@
     "879bfcc10b5d31bd788a549ed349c832d892f75f83289cc3544de6606df4a241",
     "690fcb37648cc706bc2b95a1d7c8d182fce7ce32c2cc3161bc372207f98509be",
     "cee471a12093a4115627fd6892458043da09676fa8f33b362bf69706b3133e50",
-    "51db1204f0836712a8f6a0b55e2f60de7d7a61f4e3b4fb96b772ef8da8405d46"
+    "51db1204f0836712a8f6a0b55e2f60de7d7a61f4e3b4fb96b772ef8da8405d46",
+    "1ae2b6d4225e266274b2a9a8075cfd6850ab2a671159b1bc90c24340cc2df8e5",
+    "b71295c936855f8693660e2aa258880acd76eda92886358c70fc1a45dac88277",
+    "4e7b2f4cc7e6c4e24c58ef02745ea152ef6ae498621a4e540f13f9b061bc696d",
+    "8f043f6fb696efdcc8b7a71afc02a833a93deb3647978198f7cefe8db145ecc6",
+    "b507c2c5b61c24d9a1681601a8c8fefbd4099a972873b335ce369273b5a8904e"
   ],
   "title_hashes": [
-    "55ca3e280249f570950ab3660edd875318085ff844754ccf859322d55e2087d7",
-    "298f23d72d6e366d57443c8610de80ee197b6d9f9c115de213bf6dd9f99ca288",
-    "167b1ad3a648f950309c8da668ce9b56932bfa6b95baae04fcf2fffd45016922",
-    "9fb66a753e7ca131ece6678cc2200c3ef80139df1bcb017dbdda3b7d972ff45c",
     "d95cfef078da591108b3a349348c6102be751b9b8a4b7431a67856b4254ecd0d",
     "c326f50137ca0c6f493111070bee15c006b34b5f621f4060076cb2422ebc02d2",
     "a584ce089876857f9a42321a67f0a4e6e737592771e4da187c672c05af3dd877",
@@ -8002,16 +7998,13 @@
     "659f0180edef6b892a20974c5aa0479693a906a887dae4bbef03478b34fef808",
     "b84431a6cf5a0bac4aa6a8b2b92198078701740948f8c57ea2f42c9fe8ba21de",
     "951b1c618743784fdf3aaf5d6729df42ba66b7f135ec41b5eb8209a1b1aa1d9f",
-    "b219ab07e28e38ae8f291283b73568b9bf0c2941a7d4ac31795918f487b9ffcf"
+    "b219ab07e28e38ae8f291283b73568b9bf0c2941a7d4ac31795918f487b9ffcf",
+    "591bc1a0b9743bee304b3c077506be3691716f797e32ea83beb9ed455ae499fa",
+    "1dd97ada75fc544c736274a76d9ddc408810199c7a10ff63290bad920c9bbe94",
+    "1f9f1e37eb85eaa744c63c7a060d87331bf5ccf4c52982c778140d63bd2ebe32",
+    "c12343a7fe2258618a0797674c4b46aa6ce9fed6ce39bb15a5848c68d3eedc5e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "[대전소식] 하나銀 충청하나, 대전시에 보행재활로봇 기탁",
-      "title_ko": "[대전소식] 하나銀 충청하나, 대전시에 보행재활로봇 기탁",
-      "url": "https://www.yna.co.kr/view/AKR20261218077600063",
-      "ts": 1797560853
-    },
     {
       "source": "조선비즈",
       "title_en": "SNT에너지, 남동발전과 배열회수보일러 등 공급계약 체결…648억원 규모",
@@ -15004,6 +14997,13 @@
       "title_ko": "인기 국채 거래는 10년 만기 수익률이 4% 미만으로 떨어지는 것을 목표로 합니다",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/popular-treasuries-trade-targets-10-year-yields-falling-below-4",
       "ts": 1797620867
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GALA WAS REPORTEDLY EXPLOITED, WITH THE ATTACKER MINTING 1.4B $GALA (7.53% OF TOTAL SUPPLY) AND TRANSFERRING THE TOKENS TO A FRESH WALLET: ONCHAIN",
+      "title_ko": "갈라(GALA), 해킹으로 14억 개(전체 공급량의 7.53%) 무단 발행 및 신규 지갑 전송 확인",
+      "url": "https://t.me/marketfeed/1099982",
+      "ts": 1797621195
     }
   ]
 }
