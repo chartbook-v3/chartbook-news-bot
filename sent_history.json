@@ -1,29 +1,6 @@
 {
-  "updated_at": 1797595310,
+  "updated_at": 1797595487,
   "id_hashes": [
-    "a53a3ec0693d0152b43a5510463c8e28d82f8b7ce6e2c09add7a491f0a57c847",
-    "bedd70f59d1f384e8ecf9aa097979e62e2a38baaee24b2df47edc8442da04526",
-    "1f7f65108ad13fe41707747e39daa3208b286e12dcfcbeab5f7befb97c6777e5",
-    "31e8cdd6ca311122a70802de408a379ca68cda3044b71dffca2d9f6dac650885",
-    "a3410dfbeec09fdbf586615e0e22f2e15049ff9e0aed632ba069519794bd3023",
-    "9ec4ab9c3878ac6f7748bc6ddfe912f4579a64502eef1e75b40f28c764cbc0a7",
-    "21e79f28892704817e126c6a6effa9fcb52b311a69b00dcec33aa84217e95d3f",
-    "5c726245ebc767f84ddd3de6d9892c2e7a0dc31ee14301405d16a67c95ffae2c",
-    "d88049de5f84f3744183b7574b4beba0a40e3329155cad36f9b5a9c30ffd7d13",
-    "9736a549e13ae9eb6c10eaf924cde280b2cc4ceedb1d6c4fdd21bffeaaeddb3b",
-    "633b0ee01af8d8827f4139b37ed0d21f7b392670821af17cebdec43adf4f78ff",
-    "a914f6165ad1870cda263e6fbe8195e08be60daad18d217a634078ca4e6372eb",
-    "28c607061264dd67bd38f2d3a6f30608c40763e88d98d1553e7627edd0552a72",
-    "97a5c6d68dc7c51447654ae6f4fa9b0ff61b988d05bcbc497b07002f06bf333a",
-    "6283235f4c0c6860eaefe97ad668961abfa6d0724080fcc90018c50d1944a9e7",
-    "cc1cb6643300f09b97c50568def2965154dd8b372d15ca0202e3034c6ecade6e",
-    "6ac1f222b9ca99c48b2fc54157644758717366fb0cea801ba1c949e8f7e929ba",
-    "a2caf0bd3e5fb24c6964c80e35e86dab9e2120e53772a6831e90e4cd59585c7d",
-    "df74ad2e0936f0ca4bd5137e50539f1449d5fcdcfbb0e857542985dccb3b87b3",
-    "fb60fb9fa235b9ebb54eccd47095cfc838910e8350b990ec4f89160c7d7192b8",
-    "d70c11d8eeae2d2cf941961dfb3ccc23d085ce2f5bda6cb77b7f9853ab321ba0",
-    "fd13de47d0abb9bad1ff3287aea9d08f7a2ff5af4aaa1ff03cd2fe07a902212b",
-    "a801814f908736d639a75ccffb778618ff7eefce1a4193a109fa31f24e1d9100",
     "182dc4170f2186e72a645002637bfa2c1bb125b0be78a5b80c4167ed351d9cb3",
     "5a5667f4a66d2b6dc81a79343c57b55cf682438b48ab3fcbaa01c87a5224285a",
     "6d3d253767a02d41c5b6e5e43fae46a6940d7a223bb5cd45881ec4bc87daade6",
@@ -4000,26 +3977,32 @@
     "bfdce95ecc99f3cb8837517fab364af23f420404cdaed9c731f78a134314bb73",
     "545272a56ef1240d63bf0e60a764d93c7ddf927a36c19090dd8dae43143591fb",
     "82fd597acf71bfd000d53babcc19a2bbda2018d99c8515568999fa03bd398444",
-    "a5165bd40a5d65b23eb2e5e0f68fd0159139353961dcef6dc884585f8f76642d"
+    "a5165bd40a5d65b23eb2e5e0f68fd0159139353961dcef6dc884585f8f76642d",
+    "36bc05694ebfc8941c4df79911b659fd28f022d2a1de05e32bcaa53dfe2d78f1",
+    "ad6427a87b119594c7f38f6bc38624e28ef001425bdde519dea2e67927718c77",
+    "dc6a2b58dac3d57e749aeab52855bfbd5537464e579b395bf699abebd9f45b1a",
+    "2f4776554ca42fcbbbf94915aaa0083128122c7d52a1cf83ac7282365529bb85",
+    "eb73b5e867f38ad523618987051018852b9eeb757790e1d3674f755cef2974a0",
+    "6bb92b9b128429baa6dff7335066299d6f475c53872721ddd2006d71b0bab17d",
+    "63bbf9270da2d4a8b970aa9a770ef477d97869087a6d0eb2731f720f85232a4d",
+    "13409e5aeb260d926e658045dec5bbbd12d6da345e54eda86dd9b0430614fd9d",
+    "4058c331b767cfbe255953f51718dff103932725ad23d6208ceab47ba829b8fa",
+    "b194411b1bc2c5b40b78d5a6d0dc1c3f5c62428d3ac92715d55246ed4ff9be72",
+    "a9f14e1c264850b547fcb4884f79f2fd9f742d710b94e63bdfd63b7863bf50f3",
+    "fe34dd9a3c28e66cefdb414e3cbac0fcd37d395e225a3f747a56215486d9b4b9",
+    "e7a3cfa57484e1faede8f9baf137d4c33405ac36fdd28f945ae4070270bdeaf4",
+    "2023c4b54f99c1d2a0094a24b5a56d288530ed3d5c0f4ee420aee3c314d873df",
+    "6e1abdf495650fb29a2065489e887c60b00dfbac530d8e855eac9bcc5a2329ea",
+    "0ef53fcd6d8c10ea3d1b2c3a111e2111e27778f36e65f8db95468804d01cc977",
+    "38e49b5a39587055e441580e4728232dd4ebe5ea3da9324ee173e8670791be67",
+    "7437eb7ed0ec6a8af2167f87626405aad0f5450b52070658c0eb77f60528315e",
+    "ec212fa7248ab6ebf68260d24d1af53af2c7f4196c0d6a1f0382445cae97b90b",
+    "cf0b54e791df0cc2b6dea0fbd7eb62a391dff9a85db31069037b8a109af91a73",
+    "119f1fba12b110d040e55507b3f2fde4d4007e41a1fc92c9048003e3b903917b",
+    "3ac361d994db027bf645dd7ed300bbf180e7cf95eca4adde3e5bffc47556ace7",
+    "06a4f2ed6c97f4d4a78718ef80556f4e7309417d99d78dc40286210904ac34c2"
   ],
   "title_hashes": [
-    "2eeccac7affcd71093e3fe3abc36345a11c2ae45901fbdc11729b78dcb9f319d",
-    "7da878210924d49941b05f36508e5a2901bc36da23c42fa08f3766c4557ddd55",
-    "2b76972ab95a5f0e11c951cb895564ef97e2dec4f7569409fec840c16e0430ac",
-    "5b87197b41fdc27ebadb4a618916c9dda078cea9181bf47e9ee24d92b30e7054",
-    "0799cc5fcb074e0e28c376e3cb3cb10756ab4a33c98e81399b0a09d33b2f3489",
-    "ce1eb71998f7f45ac3c5ddfa94ea4235e77e84b937ab179f54444c2966ca6181",
-    "33c1697eddeaf6c6a203b36934d9f4e608f0191622201634699064400b602aa7",
-    "2ee0d098ff8128a328fb5286234a5eb2b996e7e6e4466de799a1f5fc7cf0f773",
-    "9108a2f13b9ef0330726da8a1a291f4f1cdb0188d924c66fb911c30ec6b9752a",
-    "d79e838d86d2bf43da179a7d3c49d6edfa71497478b11979d23e5940be34dd55",
-    "1346d2f018f2294accb6495da2f6f0337a4b7dce7f918d0a664694bec5f4061c",
-    "d469187d56a6e4646623dec607a6d8a29f6c16a1b9e01359f4db3c46c2e1a13b",
-    "8b2503192a36aa41996116a3012c9f14bccd8cfea8b443f27088c8b139adc66e",
-    "376f788a522c2f2a1b91f9618f4913fd8cc2caa50a90af5c67396108b2086951",
-    "258af9694faa4bd9d8288f93f280e26757dff0edd8817b18bfec6e62cd4c244c",
-    "2668cf372c6bdce44c30fc0766737d1315bd1e21d14e55e48672ce1968cba95a",
-    "1275db8b901fca0c3e1d54d142e001e8a7693cbfdeea69f8cfd6f9d61fc09974",
     "590214a1432d4ccd07e036e4e36c29a1e62ef511c526029d206e20cb24226ac8",
     "e61ded237362db4578ac61dfa8b6f008130063ed0d48a66bf748fb7c50794105",
     "f8f58c81cef6a31338ecc6f2b15cc316a5cea969c6976d691d3e6cb85128d807",
@@ -8002,65 +7985,26 @@
     "45550e40d37dbf9842718c1f7d085e17b73262f2cc7d051eed74f72b23271145",
     "4540ae5d9e00ee20a7c05ad91650343b9e09052efbb632d6a34832fe1333ca70",
     "9fc3efacc093b52209e1e3ad2bed1d92a2aeff71315e29a8df9fa7d4eaa87cf7",
-    "78851252b2121fe2b06d56031d8420f0cc19579854d42254e4861554d2cd4d50"
+    "78851252b2121fe2b06d56031d8420f0cc19579854d42254e4861554d2cd4d50",
+    "41d5e9dadb5d1b9dee540d207d6a955a9c35de0772b7046adecd9c2c1d9ed9f5",
+    "cb6ea5accf5431faded2329b18087ba2a80d19943ff37b16c6d8f2dec86459f6",
+    "79ad89354f53c710847c7f9ff77965f1acf12a12ba8e4c044f66b42fd75ba865",
+    "8db1642fdbbf75039dec4a93793dce511a62ba1470b88ab834a1d070b677620c",
+    "58fb7df04f38c94f5e2c5dbe0816a271c3be36db39e3087a0254c3903c7ccbf2",
+    "a720a21b61a88f6388a74b2c31dcf551b29efe0cf501fb76dbc72e1843dbbf36",
+    "0bd503f4055e391a4636303d2ff2e01b1d785658bfc65f8a6a450dccc3040370",
+    "087879ad255e0d13277d8e40e426aedd356c2c11e2df2a42b298ff19372eb59c",
+    "352800d95bdcb0df24d3a9d0a3d30fa3458d2c54c97ae56aa826e1c0dd8829f1",
+    "4c0124ca6f46f4aaea4ee6a6186b88b445e1918ccda77ce58dc432606e3cb60e",
+    "72c845af1373e2a34fd83a2bce845ef85007f4d77cf9c099f19f22f2e2050a3b",
+    "0b7998f1f04005442d769dbe7b3e23a37de14b64c1ca787d3a7f04682ee243b5",
+    "245d46619c1f39c78312d374d0fa951e5d6d2f6e842ec0f8627f376241cf5da8",
+    "b352f710ffc1124f47110622ff19073b146691ec71952b63303f1e8b1f2da470",
+    "533e22e61a1ff7c1f6f8196c0e8f690848522bfb5663076f9b626af4f21a69c6",
+    "1c0a2f3e248b894d159205a33a1730d9f35bf3607fe8192cbaa1284350f18ce1",
+    "9dd0676d1f47bd8cef6ba9cc096302f9e4ae7ac08bd37f8ce8cde25e67088bad"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Mission Produce stock drops on weak volume outlook",
-      "title_ko": "미션 생산 재고는 약한 물량 전망으로 하락",
-      "url": "https://www.streetinsider.com/Investing/Mission+Produce+stock+drops+on+weak+volume+outlook/27491644.html",
-      "ts": 1797544096
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NEW ZEALAND TRADE BALANCE (NZD) NOV: -1.34B (PREV -2.77B)",
-      "title_ko": "뉴질랜드 무역수지 (NZD) 11월: -1.34B (이전 -2.77B)",
-      "url": "https://t.me/marketfeed/1099305",
-      "ts": 1797544098
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NEW ZEALAND'S TRADE DEFICIT NARROWS TO NZ$1.34 BILLION FROM NZ$2.77 BILLION; EXPORTS RISE TO NZ$7.36 BILLION FROM NZ$6.95 BILLION, WHILE IMPORTS FALL TO NZ$8.70 BILLION FROM NZ$9.72 BILLION.",
-      "title_ko": "뉴질랜드의 무역 적자는 27억 7천만 뉴질랜드 달러에서 13억 4천만 뉴질랜드 달러로 축소되었습니다. 수출은 69억 5천만 달러에서 73억 6천만 달러로 증가한 반면, 수입은 97억 2천만 달러에서 87억 달러로 감소",
-      "url": "https://t.me/marketfeed/1099308",
-      "ts": 1797544193
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "NEW ZEALAND FOOD PRICE INDEX RISES 0.5%, FOLLOWING A 0.4% DECLINE IN THE PREVIOUS PERIOD.",
-      "title_ko": "뉴질랜드 식품 가격 지수는 이전 기간의 0.4% 하락에 이어 0.5% 상승",
-      "url": "https://t.me/marketfeed/1099309",
-      "ts": 1797544195
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Micron has made advanced payments to ASML for litho tools $MU",
-      "title_ko": "Micron은 리소그래피 도구 $MU에 대해 ASML에 선지급금을 지급",
-      "url": "https://www.financialjuice.com/News/9899647/Micron-has-made-advanced-payments-to-ASML-for-litho-tools-MU.aspx?xy=rss",
-      "ts": 1797544346
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "외국인 떠나고 개인도 지쳤다…증시 버팀목 사라진 코스피",
-      "title_ko": "외국인 떠나고 개인도 지쳤다…증시 버팀목 사라진 코스피",
-      "url": "https://www.news1.kr/finance/general-stock/6390861",
-      "ts": 1797544408
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "[뉴욕마감]나스닥 4% 급등…AI 반도체 주도 산타랠리 기대감",
-      "title_ko": "[뉴욕마감]나스닥 4% 급등…AI 반도체 주도 산타랠리 기대감",
-      "url": "https://www.news1.kr/world/international-economy/6390961",
-      "ts": 1797544410
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "DOJ Bid to Unmask Anonymous Critics Allowed by Judge for Now",
-      "title_ko": "법무부는 현재 판사가 허용한 익명의 비평가를 공개하기 위해 입찰",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/doj-bid-to-unmask-anonymous-critics-allowed-by-judge-for-now",
-      "ts": 1797544413
-    },
     {
       "source": "Bloomberg",
       "title_en": "‘Acquihire’ Deals Must Face Antitrust Scrutiny, US Agencies Say",
@@ -15004,6 +14948,62 @@
       "title_ko": "ECB 분슈 위원 \"물가 목표 2% 달성 위해 추가 긴축 필요할 수도\"",
       "url": "https://www.financialjuice.com/News/9900635/ECBs-Wunsch-More-tightening-may-be-needed-to-hit-2-goal.aspx?xy=rss",
       "ts": 1797595309
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "title_ko": "리비안, 테슬라 자율주행 격차 축소 자신… 구체적 전략 공개",
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "ts": 1797595340
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "title_ko": "마이크론, 연말 AI 인프라 투자 낙관론 제시…시장 회의론은 여전",
+      "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "ts": 1797595403
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Lutnick Shifts Blame on Nvidia Chip Smuggling",
+      "title_ko": "러트닉, 엔비디아 칩 밀수 책임 전가",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
+      "ts": 1797595405
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave of AI Selling",
+      "title_ko": "엔비디아 등 AI 매도세에도 생존 가능한 유망주로 마이크로소프트·팔로알토 등 지목",
+      "url": "https://www.barrons.com/articles/microsoft-stock-palo-alto-crowdstrike-ai-selling-7b9b92f7",
+      "ts": 1797595469
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Darden Restaurants reports mixed Q2 results; updates FY27 outlook",
+      "title_ko": "다든 레스토랑, 2분기 실적 혼조세…2027 회계연도 전망치 업데이트",
+      "url": "https://seekingalpha.com/news/4684342-darden-restaurants-reports-mixed-q2-results-updates-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797595472
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Ryman Hospitality keeps OEG, cuts entertainment outlook",
+      "title_ko": "라이먼 호스피탈리티, OEG 사업부 유지 및 엔터테인먼트 부문 실적 전망치 하향 조정",
+      "url": "https://www.streetinsider.com/Corporate+News/Ryman+Hospitality+keeps+OEG%2C+cuts+entertainment+outlook/27493469.html",
+      "ts": 1797595481
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Winnebago Non-GAAP EPS of $0.22 misses by $0.11, revenue of $633.1M misses by $10.34M",
+      "title_ko": "위네바고, 비일반회계기준(Non-GAAP) EPS $0.22로 예상치 $0.11 하회, 매출 $633.1M로 예상치 $10.34M 미달",
+      "url": "https://seekingalpha.com/news/4684343-winnebago-non-gaap-eps-of-0_22-misses-by-0_11-revenue-of-633_1m-misses-by-10_34m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797595483
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "2026年国内游戏市场实际销售收入3714.19亿元",
+      "title_ko": "2026년 중국 게임 시장 실제 매출 3714.19억 위안 전망",
+      "url": "https://wallstreetcn.com/livenews/3217635",
+      "ts": 1797595486
     }
   ]
 }
