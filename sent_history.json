@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797614554,
+  "updated_at": 1797614714,
   "id_hashes": [
-    "e49eec6d85f8bb6fc6e676d13493f95a02548364ba4dd493f27f26e51fd70f74",
-    "7d0e9c528c9bed02ba9b5cec60f91869f60969534aa705a9b6cbc4156905f272",
-    "7243a9f2337eb21ac071f5dbece438a28ada9ef4ae0622d3dc1d30df1a40f401",
-    "ed185b0784de8f7c3ebd47c64d27a6688810e1f37a5808f1c156e965d362e451",
-    "60c190dad1c39459c329bd78423432d54bbec860a55bfb7c53d482493b4f0d24",
-    "30ac6b7e632c11cd12ef86df2ecbd156088242ed2fae3960050cb6d274f5d478",
-    "8889dd61d30a6bf3fe08a0a84c6b6501819aebcbd6fabb7f91d2264f5420357a",
     "5a774c5e55ca804b6fe3494d20fb64e68d990a0c73076f5c852061d71d536d91",
     "4ecf4ddf107596336baa7de69d4d408227e0fbc4a340a39afb3ed03053710336",
     "ca0ac36b44b0c49a9aaaec9ba2bcbc50ffcc3ebf032948c32fc1781b9e77e3ec",
@@ -4000,15 +3993,16 @@
     "cfb164d243ce3b86408e205039a18d82bb6e3435932d4364491b572c7559a016",
     "a5e9ebd94835cd8615f657bdc0680fa4675a1b2f151d657a62793f17c4b23fde",
     "af5e6caa840063ad8d7a97be8656b7d45d7f6f7d058a1a4fe442890ea0b647dd",
-    "49f42c644bb06a6d5810b0bf04e0d128109234fe327be9c3f1c5e4b92e631346"
+    "49f42c644bb06a6d5810b0bf04e0d128109234fe327be9c3f1c5e4b92e631346",
+    "a05ca57c9926603ca8aa160045adb2059ebbfa03231c6894d931345d3e7ff3a4",
+    "fd042224fc9e552c1bad30cefa3e3cae09565ac8ac6054e9106aa2f6aa3ddcdc",
+    "76b2b31faa1fe748ef62a3ed4000cbff352b612a0a172e0868196d41adc8b656",
+    "fd2feaa0d21bfb1904c6dc05ab287111b259ff2139fad7599e44c4da70dc5e4d",
+    "609ae645d3bc5f11700b6e5cff8ca280136a1e0b9c5f7a9a6bff523f72f9d571",
+    "d0a55562235247819976f7c1b1cbabd713d8777e6a1a788348c23b7ce0b4dc1a",
+    "fff208b18c122fb0eebd3b21db716ff0ff26c1f53d32502f352cf2bb0ef56825"
   ],
   "title_hashes": [
-    "920315b6a22a41fecebd849d15ca96d5f21acca2bdbcf5ab8003a804e9a72f71",
-    "c8646fd1d33a3d5bc262f25cce8dd7a0dec206c91132d39c84771ec2ba21d697",
-    "3e90b0955386df48bdba6e140110ac16de915e63c4b0faa4ec4ee446f42a49d1",
-    "a1fb72af49d00e8585cf4d3319e1cf220bf56ba488a8f5b62cf78a95c457ab04",
-    "8b0b66af33a84990016a16b8e778dc10dc5003df405adaf42ec915997a3bd459",
-    "671e377bdd40efd07dd6e33c35643baa53c7f183b1c966f508a58404880d6c9a",
     "f76e8be0d7a62786859eecc491b13e3c96325d298b3bce501da85a329e81b541",
     "f93eebe544a68eed6a667300ab3d8912ff46ab6e417fcbfcca05c04f0b899d4f",
     "20a2666c9f7a861cdfb2891c1891fde26b1dc6d6168ba12a43282b4a0d3e059c",
@@ -8002,23 +7996,15 @@
     "6b599174cf576f089697492d4ee0e85970d3b69b53d97a75c9646bfebbee8eab",
     "cfffa04ebf59d412a036d07e83cc5401638ab8755f32b86d81f69f212d0df4b8",
     "bfefcfa303763a21afae03ac7ce1eeacdc1d0175067aabda893ef3f321f9d77b",
-    "162ffd9e4bc15c02fdd64c494a29baaeeeef198106077b03ae8216d6b605204a"
+    "162ffd9e4bc15c02fdd64c494a29baaeeeef198106077b03ae8216d6b605204a",
+    "8a3c4f3167c880aba4f4953e4719e11001d2dc3a6ac1b100edd4ef9dcf4ed3c7",
+    "7a3e6bbd6141f497d3aa9c08918c00bb97571b9e7ae968075a9471e1459e0a1b",
+    "a9865602cc0518923e39a994bb2b2aa99752b82c5bfe919e2fb1c70117e2c3b5",
+    "cc031c092b6a71b1d7bcb8364d1fa217e5535a17a243dfda50e084394cec2014",
+    "bb9238525c5833555139a9850942aea58da213f8a12b72c7b13f2ca289dd7259",
+    "971ffa8896033796104109ad6f7000b3a6f40e4c14c3643c0bb0ec745f6ee2ac"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Yen Consolidates Ahead of BOJ’s Rate Decision",
-      "title_ko": "엔화는 BOJ의 금리 결정을 앞두고 통합됩니다",
-      "url": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?mod=rss_markets_main",
-      "ts": 1797556790
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Gold Wavers as Markets Weigh Central Bank Decisions",
-      "title_ko": "시장이 중앙은행의 결정에 무게를 두면서 금이 흔들리고 있어",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-wavers-as-markets-weigh-central-bank-decisions-126126a9?mod=rss_markets_main",
-      "ts": 1797556792
-    },
     {
       "source": "매일경제",
       "title_en": "엔비디아 웃고 마이크론 울고 … 아직 환호도 실망도 이르다",
@@ -15004,6 +14990,20 @@
       "title_ko": "오픈AI 투자자들, 2조 달러 규모 IPO 추진… 예측 시장은 회의적 시각 제기",
       "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64304794/openai-ipo-two-trillion-valuation",
       "ts": 1797614429
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "美, 이란 관련 中·인도 등 7개국 기업 12곳 추가 제재…선박 9척은 제재 해제",
+      "title_ko": "美, 이란 관련 中·인도 등 7개국 기업 12곳 추가 제재…선박 9척은 제재 해제",
+      "url": "https://www.news1.kr/world/usa-canada/6392198",
+      "ts": 1797614584
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EDF AWARDS NEXEN-EPR2 CONSORTIUM THE CIVIL ENGINEERING CONTRACT FOR THE CONSTRUCTION OF SIX EPR2 REACTORS IN FRANCE",
+      "title_ko": "EDF, 프랑스 EPR2 원전 6기 건설 토목 공사 계약을 NEXEN-EPR2 컨소시엄에 낙찰",
+      "url": "https://t.me/marketfeed/1099931",
+      "ts": 1797614713
     }
   ]
 }
