@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797637998,
+  "updated_at": 1797638171,
   "id_hashes": [
-    "26174cca0e98d87adf945aa8cb36b59d43ed1759f7be005a979b7ec1b4f91eb5",
-    "6293815ce627b4d47f0e1411354c1a9641d93d3bf1210233a0c033e838bcb009",
-    "30fc04390d66610d6ce3816af691b93b7d43b5dd41fc901f8158f7041bdb9227",
     "04afebfddf74e9ee603990af2e0ee5379d97b34fc2af4b59b98fe150c6ac8b04",
     "dfb9190440fc419feddb9b33b8cd093d25910b86fd966f28f41d9c6de3bc685e",
     "d5715d34699a4d1c38bced8aa8a5c00130cbf50e2c4fe7dc9d2eebd7571eb841",
@@ -4000,11 +3997,12 @@
     "a707ac25449c620c0026374c9e8b69e22fc9fec4277ab83e9ab7f72b421e4f37",
     "3bbc299ffd245ee6eb1d17ffa55a6be57dcedc81e11738ef1451ecc7e96c5b24",
     "bc0e1858d7e0801a93e92a803f948449b97b14a5762b990b23662163cf108191",
-    "41f61205ef280fcb1dfdeda6ddebbfcfcd97bbfbd499bc3306db2c41f393ef97"
+    "41f61205ef280fcb1dfdeda6ddebbfcfcd97bbfbd499bc3306db2c41f393ef97",
+    "6c6e4fa8958eb8cd8a5a0bd78868723b0425f42aff04d4e04bb7209082a03f87",
+    "f6aa13e649e69f3a4ade2c3c3e4a9e1b4b116dff9f6627b77fc8c1b8e924e92b",
+    "f7defa367745823d4ed15df7e81346822a60640c84eaac6f6096211f78f629bf"
   ],
   "title_hashes": [
-    "51179ac9ba32307bababc570692c868627a14034bd089c9fb8032289ce1d42cf",
-    "7bdca7b426736841fd842dff19032b967d008dad013ec5c9bd5b108dc570d9e6",
     "dedc3cdf778e12b64efceefb367c942811f531a50acaf0218a0287fb05036601",
     "0e763b398c08cfc99bf690f776fe5a45d499e1a996bd6457f77ab4af10292a07",
     "239fce7085549f4cfb019ddbfa68931965790eee6207c3659a7ea9a67266b7b8",
@@ -8002,16 +8000,11 @@
     "b1b811e97b977475c2e379980cea802b8c1b04a2c443af606d5919bc9dff7878",
     "72f8020507375b2f1175a22c5b3c3722dd7a95c721bda36eed3b43172a726768",
     "9a65dae6354fcfe8780a400f21fc281d172d62af323b8ffad2cd0e52e69f0587",
-    "2f490fd7b031bb0f9faa4f6045c454e2ee6c96a807c8497aab354dc3f20bf6c2"
+    "2f490fd7b031bb0f9faa4f6045c454e2ee6c96a807c8497aab354dc3f20bf6c2",
+    "160da37896c0966c7792a24e2b6f083465cd2998e4e7b196a2608c0e1f1bce5b",
+    "33043d782cdbb3e6687eebc021d87286116da0d5d18c1b2b7aec53bbd21b9f10"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BOJ'S UEDA SAYS WILL DECIDE POLICY APPROPRIATELY AT EVERY MEETING",
-      "title_ko": "BOJ'S UEDA는 모든 회의에서 적절하게 정책을 결정할 것이라고 전해",
-      "url": "https://t.me/marketfeed/1099526",
-      "ts": 1797576257
-    },
     {
       "source": "연합뉴스",
       "title_en": "[특징주] 다비오, 코스닥 신규 상장일 180% 급등(종합)",
@@ -15004,6 +14997,13 @@
       "title_ko": "보고서: Nvidia Huang Minshan은 아버지의 지위를 재편하는 매력을 보여줍니다",
       "url": "https://wallstreetcn.com/livenews/3217889",
       "ts": 1797637997
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump’s Foreign Student Ban Sent Back to Judge for Fresh Review",
+      "title_ko": "트럼프의 유학생 금지, 새로운 검토를 위해 판사에게 회부",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-s-foreign-student-ban-sent-back-to-judge-for-fresh-review",
+      "ts": 1797638042
     }
   ]
 }
