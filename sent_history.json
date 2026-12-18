@@ -1,33 +1,6 @@
 {
-  "updated_at": 1797581116,
+  "updated_at": 1797581278,
   "id_hashes": [
-    "8c7e010f45a368237b3f6d4eb351286c7c4d3247bb661403778151b19ee3f8bc",
-    "789aaab3ae3122c38b3d0579cc6ffc7ad79e5cc9169640ec525f88c703096f22",
-    "87d8de2b893e8d45898a7929cc18f96f19dfadaef54067eba5f60e2038471ae5",
-    "c9a2c42efc63496ad506f47c98e4ce23ed8ed848485a4271076aca5b3f37fb67",
-    "d9611b624082e0fcaa871d50ede8c8345e7f7aab66ab5c555db088555e890c75",
-    "cde82b8337163fd1b22681450f03e974c3111a2ea969dbe5fee63dc980ef87bf",
-    "2e72f7275f80f6c6a43bde524f6a1350f1371e0d684d3b9567b9498c4bf93871",
-    "3e48f28363f382f69b3972ef7c95bb3ec1144d8cc7560d489493fc097a0fbc79",
-    "9d3bedb2781b347a49befb5837240eef5b880a8453b1fd1fdeddb8a81259799c",
-    "64e5d0ccee42011a9554a5e51e65e0b382b8ba99716700728e988bd8e0af3ffd",
-    "5b3708fa7171681561475b3ca80dca2a339dc784c27faf7ec5b10747b94e3f16",
-    "1723e4714de532196ba6d5e4c4e9541f6bc97d957479b295f674f4aa41892176",
-    "dda40d2775594fbe1901ccc20030aeb6d9fc280523ef90dfa7e904ee2bf42292",
-    "22a08acd7a10c3cf8b8ca13dc57cb13f56de57019e57ed217311ae6b7af3b2d8",
-    "b6fc9e51cffacd311f3bea5d10e56406b9d9bc5845962ca6d70edfceb709d01d",
-    "d063721c254c3a3fe9b46ce979c355bc08e4fe60a0676e6b5cd288398e6b540f",
-    "a758b057c12d3b01e393fc77900e9f048d58eb8a218dce49a74d2074943cac8b",
-    "2990377d6f7a5818593434528e4c841ededccfc8966ec055f51b6880d056ca42",
-    "0c4f53d7f6bc5e6b9fbe5a6cf027063f0b85bfa63e87a21e7e53e24d37f7236e",
-    "0d18f7b3b30a6d3a0b6b75ffe0a5ff53f3568971cb76f3422ba59b0d72565e4d",
-    "31c26632367ae5be417076506253d501f4a6e893b726f6ad46c2ea14115c31a6",
-    "537fc3a70d1ca3d502805c331386e6575e60ef27be42fa92a9f130e63aaf4302",
-    "9fee15076855e3fb34970cad46006730c151709978d395a2ece930a2fa939d56",
-    "a72f33f80d7c16900cccb6e7b0a7e50bbd084299dd48365527bf61d3a888b68e",
-    "0629907cdc8bb80f5d4d12cf8650b5b62a2d2bbaff8731b9e373be6c40623ff5",
-    "b31727ba120227cdf380935340c67c7d8bdc4469fa703216d5d8dcd9e890af7e",
-    "15a11281cdab421bd5f4bdb9adb8b200d603008ef0e4cf054804283a882ed5ce",
     "7f5f800be0ed508ac8bec9baf9920cbfec764590d8803c0ad5badcd5bdcdfce2",
     "d3ff8eeb3ad5c52ab7422b902ce97289a0a98c3f1190a79b21a67ac18590deb2",
     "9616865a8a10149af8eb9849dee57e7f44595f8987b70a010f7c266eb7bcbe2f",
@@ -4000,23 +3973,36 @@
     "36d491d3b074f8dc35e48bd5dc00466d28e2494888908356059ebcd220c113f0",
     "42507d4d5797a317b3df4fff776740c143897564a8ca166d6ee2d1550181df1f",
     "383d30c56efc407e9e4ebc87ee769da995e016a3bee283966873cc4c52e111a7",
-    "5d9831337608ef43294438e889641b64e5de7befb4600b5e22af226b46193c01"
+    "5d9831337608ef43294438e889641b64e5de7befb4600b5e22af226b46193c01",
+    "363e5ce8c67fd719729fc7e6bbb20e884883a7835e51130dc8fecdd55fdd3835",
+    "8b4d7e440f7164263700cd144a5e7b797edb4cb05f8933f00a9bf085335cd06e",
+    "be86ed55a8945bde2d8d70e41566cf5db112fb3577794c6074c6a876c09a2652",
+    "3d3dd53b0c5782c04f2cf9eacc8e012e87a6988d106e8a483c9233e21314d567",
+    "109eb6fadece30c5d31c853d1fa97a45f17413bb8f3e281366f95c2c6949d3d4",
+    "572468670ecdb5d1b078e95025567e46aaddf49e8cbc85870641bac79f666be9",
+    "664bb31058ea2069fe7776c631086177dbf70f1cbc2abe89ad4020fe74b14922",
+    "6ab5e0ddab055d55079053bfb4f914273a9515c2b91b85dd5cf290b6f7fa24eb",
+    "a18b3b652f43d92057d0f204399bc96325d80ac62e41647bcc07fb8dc20a22d3",
+    "1613aa7570d73b4a9b3e50c37305e407ad610bcabd1c590702b7ff2a4d4bb2a9",
+    "fcd1e976cf30d101144aa94bcad2654c7e9e80f8719e2b1d306624e9987b63ab",
+    "232e7f93af7fc698f5d888167e0106baa2b15ab5d350ed7f3b27cbfc96bb9c70",
+    "4e5911ddb019b94fad7443ebff3e0ae4a3636ecf5d385e3dacb1603fc375634a",
+    "b4b5457ff36725204a31375772575272b0eeb287efe42eb5a9593f86d2ea03fc",
+    "df9d04ccc73186cf7239677bc7c8efd703458555d6101b8a82d7f2288f52273f",
+    "57cc2c5f72b12e7c9c46482f3c8a91b4904da8a765cdd7b7fe449c775f29630b",
+    "08a306c70cc7921e77db3ad88a7b8595bc6a1577a958cf2e4c7d15c838cddb15",
+    "356139e3a78f236f4bd7027af687675d051f051e927f410ff7d57687a0a5e5de",
+    "35815a8b631f03c286aba1dff7a7ea2c2351b0f991695fbb07d2a189ac820682",
+    "a9dbc868f1e0c9815a832ea52d1b8716dcc3199f460c273ed5df2f07f29d977d",
+    "871f7822a296548d66450a75e7200492215cadcacada337bb8ac7437de659535",
+    "efa5803937460b110c12474d0dd9d066fb79819fa582e2093505e01b2182f80d",
+    "586ea1a8551b4266564abe6fb90dafbd499ebd5d13feb88a625be2773a80d75b",
+    "d06f50937430adef04e428bc155082234cb2d662eb84d065b83eda0558ac8d3f",
+    "4e7450cb3e44a26067548cd14c109ea7a02df3dcebb0e59d0f52ee28169bcd8c",
+    "2291564efecce2bc4a8734617c7e0a5186bf9ccd6459c2a2b8d928e6342fcaee",
+    "93568ad83fd215f2ccf0e7f5a33cade7a8b14bca0c17f45208d08aafdc0a1e59"
   ],
   "title_hashes": [
-    "c6a71226daadb13d8a909aca30b235da1c792f0b22783bce9f2fb3ea3d2e2822",
-    "3112d8359b089f1b1b8e401ef02d254565bd6cf958f9fbd7f8c1d7cfa955773a",
-    "070c3a5e69e82eb1f3812c5e953dfc33bcfe7fd13b64cb10caf84d2d455a09b4",
-    "03126337fffdf03220dbd6cac8f720450eb69737056182ace02ec32186d4d28f",
-    "2c417684bc0e884d74956213ba27cdfcc40439a49ee12b937b370d23e85f3caa",
-    "b585e275c3c5815e0e4142343b4500c64cf2d0a6de829d0a0d853de0dda77c11",
-    "bc6ea491778ba2dbc38324f7900d758af50a1d138b8775b5f8232a1f2b5eb08e",
-    "c09715733f6acf493aabea6ecacd8f33f32af6c59707b59ae5f5893800053a6f",
-    "77bb7508dfbf986915f786e59445f7518bea7b6c84b6339a17eeeefe14088573",
-    "cd343cafa6ec6137ae87355e9b032fccc3dc33c8b56e28fd9dfd9d648cc485d6",
-    "528e63447566e8a09dc70e363e08c66e561fae21336a85331653fabd86700553",
-    "0e60c5fcd804331ae85222e3ff439627e5c7e6ae86e862b0b6a3d56ba9109f4e",
-    "cfe008b36bae34c16a223fa1799ae58968fbe2374eda99245d2c2d01e19d2fab",
-    "539df023a6bf6cf8ac5d5dc23eb6fb7ee4d2f75130cf0588f22fadbad748c1a3",
     "33a3269dae9ad2ad771409f8d60d69a1457f9bc9379654bff8f9f06c9addcddb",
     "b7a123407c2808f1a8bf2d6290c843b6c2dd8a4030fd3879ff9962937b7c1fd4",
     "15212a0806a7450dafbb17694b6b20bc42666dbf47adfcee23a72de15ea6f2a4",
@@ -8002,44 +7988,23 @@
     "4379c6a34b36dcbc1a3a4dccfe3a1027e0b96868f43ab39a1fff905e4ceda41e",
     "8dc51316a90d0c746941e436c92ec591e67cdc0ade83f4f587671b28465110f2",
     "89564d3a10f0e08bcda7dfe8191588f8efeb0410f09ad22ce2da2e008e3a5d6c",
-    "97e3a85f38641f0125e97d6da4f514d2b952ad84d6cc310184e672a8c5410158"
+    "97e3a85f38641f0125e97d6da4f514d2b952ad84d6cc310184e672a8c5410158",
+    "912b38330bdf34438a40be88257b6c3ef3e53b799af69fd272dd1b7e11f148e3",
+    "ff6698205614256258cf93f453a98dc7423e1e0bbd5248d21aab48a660d847eb",
+    "abf7a3c3e7ffefb6ca0350bf87a0c2a3b2d6c1966322f3476b6602feeb71e22d",
+    "655ef32e97e46fd1e674642a47e004c3492b821d21adff536b13edadfb12ad53",
+    "0064d437fd99a16b4b65285d5c0e5f81f713070b4005b4daac79879186e68efd",
+    "a0a834eba3257a9ede8ad27eca8a2396c3e6cf1cbf3ad70ad740dd517185265f",
+    "c49a21f8a2560e552a39e3280ef9b78738578eab037cff1d59762953f0015479",
+    "539c23ddd9820817c1fa2615c4471baaac98ac604e8ee089dbc0a8412c8a128e",
+    "9755a190678be9d2a2a7dff0f3926387be4f0ff66b70a0aef950d62fe530b165",
+    "33a501a3cf09d5590a05d325d662128ced4d292f26197b5c9ccca0dcf4275d9a",
+    "34420369860105a40202f5838d57c7295797f0ce57012f767b7b9a3526e8f5ee",
+    "f6758f0307ec65f68f3486b06c3fe87cc49acba51549a4ab9fd2867545c94893",
+    "8319bcbc4e79c1f859ffbfc2adeaf5470f229140db11e3119a522b14b1861ba3",
+    "18e2b22d174a3fd3b77c7e1eae4d7ce13648176835aca96466837df6ebd1d20b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Lopez Marketing GmbH Issues Guidance on AI Search Spending",
-      "title_ko": "Lopez Marketing GmbH, AI 검색 지출에 대한 지침 발표",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Lopez+Marketing+GmbH+Issues+Guidance+on+AI+Search+Spending/27490198.html",
-      "ts": 1797534574
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "巴西央行将2027年GDP预期腰斩，因高利率抑制经济",
-      "title_ko": "브라질 중앙은행은 높은 금리로 인해 경기가 위축되면서 2027년 GDP 전망을 절반으로 줄였습니다",
-      "url": "https://wallstreetcn.com/livenews/3217085",
-      "ts": 1797534640
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Symmatrics Launches SymFabric™, Bringing Quantum-Secure, AI-Resistant Keys to Carrier and Data Center Networks Without a Hardware Refresh",
-      "title_ko": "Symmatrics, 하드웨어 교체 없이 캐리어 및 데이터 센터 네트워크에 양자 보안, AI 방지 키를 제공하는 SymFabric™ 출시",
-      "url": "https://www.streetinsider.com/PRNewswire/Symmatrics+Launches+SymFabric%E2%84%A2%2C+Bringing+Quantum-Secure%2C+AI-Resistant+Keys+to+Carrier+and+Data+Center+Networks+Without+a+Hardware+Refresh/27490204.html",
-      "ts": 1797534702
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "ARK’s $46T SpaceX Vision Puts AI Data Center ETFs In Focus - ARK Space & Defense Innovation ETF (BATS:ARK",
-      "title_ko": "ARK의 46조 달러 규모 SpaceX 비전으로 AI 데이터 센터 ETF에 초점을 맞췄습니다. - ARK Space & Defense Innovation ETF(BATS:ARK",
-      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64269074/ark-46-trillion-spacex-vision-ai-data-centers-etfs",
-      "ts": 1797534852
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Royal Standard Minerals Announces Letter of Intent for Proposed Reverse Takeover by ACX Gold",
-      "title_ko": "Royal Standard Minerals, ACX Gold의 역인수 제안 의향서 발표",
-      "url": "https://www.streetinsider.com/ACCESS+Newswire/Royal+Standard+Minerals+Announces+Letter+of+Intent+for+Proposed+Reverse+Takeover+by+ACX+Gold/27490215.html",
-      "ts": 1797534857
-    },
     {
       "source": "Barron's",
       "title_en": "Agility Stock Soars on a $9 Billion Case for Humanoid Robots",
@@ -15004,6 +14969,41 @@
       "title_ko": "독일 DAX 지수, 장중 0.04% 하락",
       "url": "https://t.me/marketfeed/1099607",
       "ts": 1797581080
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "US steps up auto protectionism as Congress approves 15-year ban that keeps Chinese cars out until 2042",
+      "title_ko": "미 의회, 중국산 자동차 2042년까지 금지하는 15년 제재안 통과…美 자동차 보호무역 강화",
+      "url": "https://www.digitimes.com/news/a20261218PD229/ban-automakers-market-2026-security.html",
+      "ts": 1797581151
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Apple tightens China account switching with 90-day wait, phone verification",
+      "title_ko": "애플, 중국 계정 전환 시 90일 대기 및 전화 인증 의무화 도입",
+      "url": "https://www.digitimes.com/news/a20261218PD223/apple-region-mobile-phone-apps-switch.html?chid=10",
+      "ts": 1797581155
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Samsung reportedly ends three-year freeze on NAND test equipment as V9 shift gathers pace",
+      "title_ko": "삼성전자, V9 전환 가속화에 3년 만에 낸드 테스트 장비 발주 재개",
+      "url": "https://www.digitimes.com/news/a20261218VL224/samsung-equipment-nand-nand-flash-plant.html",
+      "ts": 1797581159
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "토스, 자회사 토스플레이스 유상증자에 600억원 출자",
+      "title_ko": "토스, 자회사 토스플레이스 유상증자에 600억원 출자",
+      "url": "https://www.yna.co.kr/view/AKR20261218146700017",
+      "ts": 1797581215
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "현대로템 5541억 고속철 수주..코레일 신규노선 투입",
+      "title_ko": "현대로템 5541억 고속철 수주..코레일 신규노선 투입",
+      "url": "https://www.fnnews.com/news/202612181658122960",
+      "ts": 1797581218
     }
   ]
 }
