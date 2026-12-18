@@ -1,34 +1,6 @@
 {
-  "updated_at": 1797629799,
+  "updated_at": 1797629953,
   "id_hashes": [
-    "21171d7e2c29d47142e0fae595465ae5e4cd35c0860303a413cc351d4308b945",
-    "d73966eee029504959b95feb52e3e7996629d254371302aac8edbfcfdaa08850",
-    "55fbbf9fd61c94e23ec912c4228ccb47931b062fc969e92a7936289666069666",
-    "ca0732bb84f40c0d0e5b8fd1262e0dfa0e9aa1ad3f0baff8b2deb358cc8c9f93",
-    "47cf0ffe65f885a11be8b9811de25c537036fe9b8790f9a5ffe895f41ffee86b",
-    "c1570bf51333c6a3a456bd12f5cde988d1743c3b38d40af202c6c120b773b130",
-    "b154e2cc6793445c5e7c6a88cc3888d9b8ced318805f3659599d361039f904e0",
-    "60691ec397ff101a05cbd792f8b96f7f0a6b4a4b5808e2c5597ef1f633eff6ce",
-    "503e38999def72f505365212488ba9710596163502ad54a247b6da475f2a1290",
-    "abcc98fa9e653016c834eaaf25514b08a6a3e5f6f5d1f2d79b0a7de637279a80",
-    "0e83315512990c8a6ecdc198f9d8697a23bc370d10c125c17dd0df42073ec9db",
-    "6e529942518285fef1a2e32d384bcbb52348055374cf4147bdc8bb0e91391a5b",
-    "90126d253c145d8e4af21817894bf897d9ed53e69610e9de86e3eac8e8e75898",
-    "be6d48bd45ef748ed3c3c13fd741109f909ce3d9ed4deba67a56f9e2999d7415",
-    "ef041bd5598eff2e3f89e92e6e2a6a141079f4f69f15394f267de2a5253a0a6e",
-    "e27c6d39f949c2bc77f5240422c71055d5b202fc37426c11b0ac7f56618eec68",
-    "32d8a35acf9ea5d009f389b702149c2ab0485c57d38f1bd33d74a3b9def353e9",
-    "281459792b2231b6d9b0fb47f7986bfbd7e27d08339c4de4fc96a6d9bf824095",
-    "c2cdef263c400e58f5b7d3932bbe421e06ccad811fbfaef71ae128f0a602d065",
-    "a035476955bd207f8bb0163c19b8a68f3ede4f8a546684dd54a41de7fac0e0b7",
-    "e407aa2e1436174f72611a8ed2ff164a67d2705ea74f8de08d00241c1951464f",
-    "39f5e1725352a93fb61d23c4c3ab01adfb60b786891e7788b0d4bd8e9b23db37",
-    "2ebe5c14272005318ff225ef7d31bdf4b2ab2247e5c6a7d75c2770675cb6b64c",
-    "d7f5546f3b3e3acaaa32a54013111af8fc533eb60c8bee2dd9a15d25ec8b8091",
-    "f3ba04862a1209eac016194e20ff16aecbb814ef47069ae5e1cb5d9cd929a56c",
-    "ee2c8da5dfa2510fc4db4d81794656755cc35b2cbe307f40589379cba8748173",
-    "977f1f9654be1910c363e5f2770d4cf6a4ea4ebc1684832d12a8584e86cbf7c1",
-    "d655ec719a7536bc63f2b92ac7cf6901a4dfb8ed047b622424661a3567470a08",
     "9e48c1ed7f406fa07221f417237c1edeebde9040165a26551a57fd0264493fd5",
     "2975462b508def3d37b34a29248f800eda39e47dd6bdc2712ac693a4b7bb2d03",
     "55f0c0e0006bc3773e60c738e3aded2c66114bc0b4dc65895fa79693dd7c9ab8",
@@ -4000,18 +3972,37 @@
     "be15eb5ca327e22b378864a505f799a981704b15df643c27d46ff68d0922b63c",
     "c0b101e5a5b771bbfc606f57233c0fb286ea6e270676d8b6c639c4cb5b6aee7e",
     "a0b79372ff96807dd166088dacc37b5cef40f5d6b02cd8643e623a3c970149a2",
-    "874aad017151fbd5cdb5f4ffb6faedd7432ce34b9683ce8ff55779367d72300b"
+    "874aad017151fbd5cdb5f4ffb6faedd7432ce34b9683ce8ff55779367d72300b",
+    "3db64d64e974900ae48394c5a15576b53f74b26fc954d0addb9ec57bd2781da9",
+    "55e8d344debdf828905eb0820f26b87ab989fc4ebe1ab8901bdb3ab55d998c6c",
+    "f96399b9be5257bd122334faed3a37452822297cba1e30f18089188ceac39912",
+    "35cef2d83c7dda9ce97ea0c8c69fd673feea211e962ce8dbb644486d736188ba",
+    "7ffdde7206f18b4d7f3c9348fa64a15ca5dca71cbf335aced72b4cd3029b08fb",
+    "00dd9c6c09720d5df43dd583a053bb321ad460cdc8b5b0e9d9a7e81575424d23",
+    "51abde5ae5e01add89b6e5ff8688780ca05682012089c05c6727629337d68497",
+    "86dc9bf504a1804c07c6b5b6cea5898e8f0a80e4d3b2686c380b7ab88885b59e",
+    "0985e446796e6896070319cb45a4d074c78111d456180b1a1cdcdf9dc155ebec",
+    "88b8801e37a00666481800f7ec6a0371b4485ef5199527361b2f69e1ea0a29f4",
+    "32caf9925340dcb3b6636faec81c853559d00d74a32b71b2f5f9958aa8a55a78",
+    "25387c93a35dc3b62df81eead74831082a3cddcf336077b33c702a939e9853b3",
+    "41e953b72bd958a7fb8972c99d3f8ee191c2a8ff84d3333d575c083734de40ae",
+    "7115cafe1ef81d2703943fb704f89c7606a6384ae324fc64a116a30148534b0c",
+    "4a24494c08b8404a4da834c0143482490650c456b711826260ca3cd4d312db9d",
+    "b1a7984f786b4daf2d567082912e64121edb9649423819e0c5476f3c2b86f14e",
+    "45ba28fa28810e1bae53dabcc5d71646bced7aff9fbf5516d2c823d8426f79a1",
+    "9f506bbc161ec1c2d910212a759c6943963a13b6b37c981cb5deda7b5dd7edeb",
+    "2d0015dcba80152664d58a46b8b882596c756f9e1941cd7a343a72b59bc8c031",
+    "52c61492024be37a2fa6e5638a985733df737e7b71c9f2413cec803adeb53531",
+    "46b64ab34323e0aceab02a6a8f4bf57183816f0fdef180a1e46d6cf2bb755f5d",
+    "645740374277f2ae88f82a1140bae4b924f063baaa69885cd4c9d4f9ab2aa216",
+    "35c21224ce5f9979860e0005bf265c034a6f96d367370c9a256bad528814a0b2",
+    "e08c3e21b1caaa2ed902864f543f81ce46ad4486d0fe07ab898f4584a78370c7",
+    "758a2e3f11972f85452d05d57b0ea0c60725824d895d6e407e4107c788ead5bc",
+    "22eeb8db293c1d823080d9136d3df0221b76e3ad56752e1e4da295e6ec54834b",
+    "01f23de8948e65d06e8146b04f975b29a17186e515e1fd8357ad55196bd76992",
+    "c8817ef46ec84c79625981bc5d500db182c5e0976457b1ecca5b87e99bf766b6"
   ],
   "title_hashes": [
-    "8660c7ef325e74f82b92a2dc28ea2986bf1d1968b7c3f645b223a19542fb03e5",
-    "3a82cd04c83ab85bcad8e7949217f92f7b391806b11c0c24646e782f967f8850",
-    "1eb775860c6b397ea4df8b06284c902f7e18e08d09a280d76f5ba4ac46892552",
-    "6b6b81a580a0d4404bcb7ae0e4b1f31bd5c0baed6615a5ee2e94315f3c687263",
-    "5dbda8f280d18f6157f66f30c7222ccc5385d12c131846e221510952129020ed",
-    "b35ee8a6be424a988121cf7f3df324657ce836557742500c296893763b8ae62f",
-    "555b83c613b22034712e1922e0ceceea0cb59a2a8ceecc0da408d2091c6b07b8",
-    "61dfc76ca549bf41614fe50e1f64328c17808172c00c6097ea785b2ea24be199",
-    "edb3ff732c526b10a418cd0593e530031228e08c0df76bc106d881c6e54c8e6f",
     "8f086b956a05be42883ab12149e2f485bef0de8b92d05a08d36f350dd94be181",
     "d1b33f1c03d732236c1ad4c1489fa8b826f85988a99b08921641a3f0d8e1eda4",
     "8702be41a8806456c71bc2f51422cf8533a190a70eb928c350e89c0ff5ae3227",
@@ -8002,44 +7993,18 @@
     "551cd573506d775b68b8e4e1db153a27034294f021f2282d46fd72455c447064",
     "2637946a285ee99030c3bd1873b131d36972d3ef3ec36e4f3cca68a1b34a0244",
     "65110d5532d02f745495af692e4852732b571550a1c1939b090b3787e1228cf3",
-    "6f5077fed61abda738807e07dc00422371ede950ff817c85d7acefaa10e7325d"
+    "6f5077fed61abda738807e07dc00422371ede950ff817c85d7acefaa10e7325d",
+    "9a9517fe7b6795133809ec3a71bdc8f97fc37f864043fccce91cf81464fabd5b",
+    "a2a6170f485fb6bc23016c8552d09b9e4fcd0247d1d313ac5b33d20c4a6affa1",
+    "c92bed4f0532352e7949c0e1f1239dcdc8a2de03314c1fd1faef92963ec416b7",
+    "c2d5520311811f73c49a0855ac604d5dfb4c6f0b97a702a8851ea991b3d091b2",
+    "5f99b4cdfe768a5477b9b809e2d3cb717dc7c77e6c1e80de77d100b4cabb9765",
+    "4c32b8cb04955bfac8e4851e67dc75757e3b8b8fd70f63809a069dd19076cb18",
+    "d91fb5563b9dfd5ef06910b7b2fe6e00a30d8893475a526e7713aec6058e9a7f",
+    "99cc6cefb221ee2b610c59f131500d234243af20661a76905b4f85904b5fc548",
+    "77025aeae30486960065d74f3f65b85797ea605221a41cbddfd2a249b2122345"
   ],
   "recent_sent_articles": [
-    {
-      "source": "경상투데이",
-      "title_en": "초록우산 경북지역본부-한화시스템 구미사업장, 2026년 ‘온(溫)세상 김장나눔’ 후원금 1300만 원 전달",
-      "title_ko": "초록우산 경북지역본부-한화시스템 구미사업장, 2026년 ‘온(溫)세상 김장나눔’ 후원금 1300만 원 전달",
-      "url": "https://www.gyeongsangtoday.com/news/view.php?idx=278959",
-      "ts": 1797568732
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "Omdia：2026年第三季度全球LED视频显示屏出货量同比增长2%，收入增长4.4%",
-      "title_ko": "옴디아(Omdia): 2026년 3분기 글로벌 LED 비디오 디스플레이 출하량은 전년 동기 대비 2% 증가, 매출은 4.4% 증가",
-      "url": "https://wallstreetcn.com/livenews/3217282",
-      "ts": 1797568798
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Nvidia Options Traders Pile In During Lutnick Hearing: Report - NVIDIA (NASDAQ:NVDA)",
-      "title_ko": "Lutnick 청문회 중 Nvidia 옵션 거래자 증가: 보고서 - NVIDIA (NASDAQ:NVDA)",
-      "url": "https://www.benzinga.com/markets/options/26/12/64281500/nvidia-options-howard-lutnick-senate-hearing-jensen-huang-testimony",
-      "ts": 1797568866
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "长沙1宗宅地溢价11.99%成交",
-      "title_ko": "창사시 택지 1채가 11.99% 프리미엄으로 매각됐다",
-      "url": "https://wallstreetcn.com/livenews/3217284",
-      "ts": 1797568968
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "南昌1宗宅地2.41亿元溢价成交",
-      "title_ko": "난창(南昌) 주거용 토지가 프리미엄 2억4100만 위안에 매각됐다",
-      "url": "https://wallstreetcn.com/livenews/3217285",
-      "ts": 1797568971
-    },
     {
       "source": "Benzinga",
       "title_en": "Howard Lutnick to Leave Trump Administration? Crypto Punters Weigh Odds as Congressional Scrutiny Intensifies",
@@ -15004,6 +14969,41 @@
       "title_ko": "[속보]트럼프, 주한미군 유지 질문에 ″韓무역적자″ 거론...사실상 '압박'",
       "url": "https://www.fnnews.com/news/202612190631517863",
       "ts": 1797629798
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "국제유가, 이틀간 급등 뒤 혼조 마감…브렌트유 0.40%↑·WTI 0.32%↓",
+      "title_ko": "국제유가, 이틀간 급등 뒤 혼조 마감…브렌트유 0.40%↑·WTI 0.32%↓",
+      "url": "https://www.news1.kr/world/international-economy/6392230",
+      "ts": 1797629833
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: I speak with Nvidia's Huang through representatives. $NVDA",
+      "title_ko": "트럼프: 저는 대표자를 통해 Nvidia의 Huang과 이야기를 나누고 있습니다. 엔비디아",
+      "url": "https://www.financialjuice.com/News/9901327/Trump-I-speak-with-Nvidias-Huang-through-representatives-NVDA.aspx",
+      "ts": 1797629836
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国总统特朗普：我通过代表们与英伟达CEO黄仁勋对话。",
+      "title_ko": "트럼프 미국 대통령: 대표단을 통해 엔비디아 CEO 젠슨 황과 통화",
+      "url": "https://wallstreetcn.com/livenews/3217856",
+      "ts": 1797629840
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: Chips 'made in Taiwan, you know, they're made in China’",
+      "title_ko": "트럼프 \"칩은 대만산이고 중국산이다\"",
+      "url": "https://www.financialjuice.com/News/9901328/Trump-Chips-made-in-Taiwan-you-know-theyre-made-in-China.aspx?xy=rss",
+      "ts": 1797629891
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
+      "title_ko": "WhatsApp은 iOS에서 채팅 표시줄의 환영받는 재설계를 테스트하고 있어",
+      "url": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+      "ts": 1797629952
     }
   ]
 }
