@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797567747,
+  "updated_at": 1797567908,
   "id_hashes": [
-    "350a30b2cdac7b8abc15f5634e5bab2abce83bff403df29f5e31d9da9a0cd4bf",
-    "54bd3e0f7db49ccc61a8d25e882513f1ede5e506461674fe4b70ed5722298aa4",
-    "386d0011459f98c670085765d76dd1c782fcc5e1d4177ed81c05d748e1c9fc23",
-    "908b8e9a5a4fe3f62ac33e088e71e4509237e79c0b7d78cb52a0b22fd32eebc9",
-    "6a1d1533ae0730b7f305ff2f4a1cf36595e15c9fb2febd4000934eae12686a9f",
-    "1816fbc7b960c9ff75137101a18ae9aaafb7562913a52bdfda3e1fdc1ea36aed",
-    "4dc4b8bce2c91bbaf20134f0a955152d651701b921ab9b18fb798c35a10450c1",
     "3b5a5e8a56787b2211b3929e337ebed6637881c8d540ab4d4366adbfb9329e70",
     "a5d85c326aae88d4df739d072b5403b839feca6b92fac5987958f354b5e34832",
     "d96576a2716b67f63c7d259336c94285935b6c7e446790d92e89acae0e973640",
@@ -4000,16 +3993,16 @@
     "b797cfb0da9698d2e35226d104e2765b839766e718eceb9435ee88c1a25dc42d",
     "1e0bbf57e7516e0a0da6375726f08e481c8a7ccc139ca835744e8ff03032a455",
     "53ea6b49faa04b75f40ec30005fb9929060310e1c2fe7a32c3e60db67acfbb6a",
-    "be5ce17a1e34602ca6e3d5386a80c8c7328a09c0b91c24b906d63c385bc62c65"
+    "be5ce17a1e34602ca6e3d5386a80c8c7328a09c0b91c24b906d63c385bc62c65",
+    "8ff3cdc9f4fa78133ae534b626f5e5486d73cbf30e4983882a75e140074d0290",
+    "aeebf5ff04bf27c0048d50bbe160d3cf3adc517684e19a47ebf9c57b1d3fbd65",
+    "456044fd96d2651beb532950e68a6e6c3076641e378bda36e02733d3c6c33d77",
+    "9e7eed91d338c58e4637194e729de24483beb39590e45dd9452c858d0adebf93",
+    "b4f0e53966b4f0c20a85001cd7664ad89b9774c24ebb8482aeafedec01ab883c",
+    "a5213fa8d3d7658ea5694a79a90c2f248f3cac013471aeda98e600239d163864",
+    "42e8964824cb9410c69ead3bc76df87aa135757cfee63feeb61a97315fc71aca"
   ],
   "title_hashes": [
-    "c0c5908c8d137dea156a0972a4c1b690bf829c02a57ff70f9d131616c81793f6",
-    "d7725139b8ebab71b4e3fe91d4c6cecf1f6c90e0beca6b594d2e086067fa6c07",
-    "2fed6ea471ed6d03fbab4ba443ff34d9720b9e61062458d3a5f529e45539ce80",
-    "fca7451d014d4488949a988b9641600944fc87d5809a2a152f4c8e05c31e72a0",
-    "25dcde6d427a6bf8056825e5a8ecb7b98ab6fb0a51543adf2dc57223952bc788",
-    "91858fa1ea99beca22b1936896b6337cf1be5b188333af9fa1f460a6e7615127",
-    "3d51b5583a956c053e52f507596ca733f174b1dd283eedfe3823320f1cd08fca",
     "af1f122f1e85d537b0cc82125802a96313a53f22474702859ab25f20bef712cb",
     "fada28757af9e7336d43ad0aeac07233ca3fdc66584c89bb615a7049f4d230fa",
     "d6df7f41dfc0f0df4070e19f706bcc1509fb8b056f7fb9b151f14ef165310726",
@@ -8002,30 +7995,16 @@
     "037959ef1d4125a8757766eff277f556d8830b108b42f3dece44c49c8bd218f9",
     "645e442398c60dfbf09b6464413db00100f14de3a8c95e724c09f31cf8d4266c",
     "3c0068b3bdad5d56da9c70f4e4e9cb3e6e8e71818a57320ccbcbb6cfd67d8d58",
-    "47d6587c90a4158059ef49756d593a8671a1871b06871e7c4262566ca919486a"
+    "47d6587c90a4158059ef49756d593a8671a1871b06871e7c4262566ca919486a",
+    "bfde289b25fad7923cbef6d0a17adb67dbff019b8832414cc6b1e4ce62f618ab",
+    "00ef67b3e69239f0ae2aafdc2a7a1aabca2ba424d792f4f7774171c7ba3955ff",
+    "05b68d55a4d6b9740a157e572be2698f25fcb8aeb4cc0a5e52a98b52de6e93f0",
+    "50425217616b25e08135f2615f107b4ddedc92b908c66d6037a6a61696cbbcd3",
+    "a8caa7d17951c777bc71f8084880ae10472307cf9710c835b3a26220bd2768a6",
+    "e3614fa93ce9ce270549031b971f6857eb283e1f528f4895682181ed1d27546c",
+    "275ebed6790f23a0cdb2614b59697c4caeb187c182466b78e085f5e65d3b38f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "Back to that Nvidia ‘kickback’ deal.",
-      "title_ko": "Back to that Nvidia ‘kickback’ deal",
-      "url": "https://www.theverge.com/tech/1058189/back-to-that-nvidia-kickback-deal",
-      "ts": 1797522376
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "CoreWeave picks up 9% amid Baird’s lower price target, maintained Overweight rating",
-      "title_ko": "코어위브, 베어드 목표가 하향에도 투자의견 '비중확대' 유지 속 9% 급등",
-      "url": "https://seekingalpha.com/news/4683899-coreweave-picks-up-9-amid-bairds-lower-price-target-maintained-overweight-rating?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797522462
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump maintains complete confidence in Lutnick - US Official",
-      "title_ko": "트럼프는 Lutnick에 대해 완전한 신뢰를 유지합니다 - 미국 관리",
-      "url": "https://www.financialjuice.com/News/9899183/Trump-maintains-complete-confidence-in-Lutnick---US-Official.aspx?xy=rss",
-      "ts": 1797522466
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA",
@@ -15004,6 +14983,27 @@
       "title_ko": "BlackBerry는 QNX 모멘텀에 힘입어 2027 회계연도 전망을 매출 6억 3500만-6억 4300만 달러, 조정 EBITDA 1억 7100만-1억 7900만 달러로 상향 조정",
       "url": "https://seekingalpha.com/news/4684182-blackberry-raises-fiscal-2027-outlook-to-635m-643m-revenue-and-171m-179m-adjusted-ebitda?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1797567746
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "李대통령 다시 마이애미로…내일 트럼프와 4번째 한미 정상회담",
+      "title_ko": "李대통령 다시 마이애미로…내일 트럼프와 4번째 한미 정상회담",
+      "url": "https://www.news1.kr/politics/president/6390997",
+      "ts": 1797567902
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "산타 모자 쓴 로봇과 '찰칵'",
+      "title_ko": "산타 모자 쓴 로봇과 '찰칵'",
+      "url": "https://www.news1.kr/photos/8270686",
+      "ts": 1797567904
+    },
+    {
+      "source": "뉴스N제주",
+      "title_en": "제주, 우주산업 시대 제도적 기반 마련…임정은 의원 대표 발의 조례 본회의 통과",
+      "title_ko": "제주, 우주산업 시대 제도적 기반 마련…임정은 의원 대표 발의 조례 본회의 통과",
+      "url": "https://www.newsnjeju.com/news/articleView.html?idxno=307214",
+      "ts": 1797567907
     }
   ]
 }
