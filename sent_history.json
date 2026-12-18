@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797625686,
+  "updated_at": 1797625874,
   "id_hashes": [
-    "55cdf45541c8ed451c94e77129ed75789de2ed89f130c86d65056ad624af6cc8",
-    "c82d9d912c3a0f1e8037fce47763026b187ccbba3f09958391b20015a12f7951",
-    "621a457056a9dc86428369d9a409436c1ca25ab6aa5e87e4a19cf8f5b8e979a7",
     "efde86137d334d8611bfa827fa09dc951bf470a7b9751e6b55d365492cdcde17",
     "f582e65eef8faef64396ac38056c7942c0657565bcecc3d9b640a82de942525d",
     "fa9634b31b24bdfb8c4a9efd2a42e4a045e2d6d6f68434031ad15d4ff7d2a6cc",
@@ -4000,13 +3997,12 @@
     "eabc108bcccc44201ac6fd75ffc8f188d0d88bb92b452254b41df75504732d5e",
     "451fc3d978c62bae81a0b35988b661bfb4074bd8259d051a5915065780d335cc",
     "a2099bb703d145065f95f58cbddb327b94c71643be05b8c260fab06c1de6ae47",
-    "e50675bc075383155bbc86bbab3a74314370ba80b9484a4d7637204b9d890b32"
+    "e50675bc075383155bbc86bbab3a74314370ba80b9484a4d7637204b9d890b32",
+    "232add5a1bbc8006a7accf0788fea62e8351d85322c4f6e1c011b45395793cec",
+    "d17bc379d770a5c1d8f8d7e13d881255b87744384b4a0a71d27cc5c017e8795f",
+    "23835a608d617ba29942cb206f30dc43bc8bf9fbd505809b36420499614fa657"
   ],
   "title_hashes": [
-    "8c1bf7ff23bc99e186143481d1572a26255c1a5857c6aaf587c3d526eb3c86a5",
-    "e217c88bf2f48f4949a8f775bb4f08f7a5d8a5bdf9d57e5fadf2e7988838fa45",
-    "ac1792f44ce8a4d29393ac2468066c6cfada38ba73ddc43bffa67c4d6630182b",
-    "52958f453ac01d6a4a23aeedd6897084ad87912a902716a2c0538543a66bdd43",
     "afbad6ee7666d2052fe3a89ae548c054e5f0eff41dffb14ffeadc287a706b4ff",
     "07a1725da2064d80e42fe732d95dbf852d0ee20287784966b2438cd45818f2ce",
     "6f09af54e714200d05556ca2a7baabb790d62ed657c1a0e718b42711656ebe45",
@@ -8002,16 +7998,13 @@
     "1cff31b9bc7c525e076d0d387f6bc2f7875d72a661e4af04242104545202bffd",
     "9a8b9771699ccaceca408aabda3714fea1afc8d2f18bbcc01287e83b969f6776",
     "09bf69c0aeb3d64759b3c5cbaa181e02361ef5fa2c9305f76db0114f23dca797",
-    "ada2650cf0bf566187c10d3127c4fd9db09c1bc6ef578e45719fbfeab02a6d1f"
+    "ada2650cf0bf566187c10d3127c4fd9db09c1bc6ef578e45719fbfeab02a6d1f",
+    "f19c73f599f25d41e8cb3b755a1224e0adffa285d0093cb063adf75f668072b7",
+    "cfb2f0d73664e14f282a4697b6e3762a14f2489e1e1370801c6b75c8609b6d30",
+    "8a998658d3020c826253bc0914bc58de40954f827adedb8340d426e3033e0dbb",
+    "e9f80c7831ae0d2ba7f5215f913696e60bc0cb6c0cbe4d90aced4949e9abb5d0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "BOJ's Asada considered desirable to maintain guidance for money market operations",
-      "title_ko": "BOJ의 Asada는 단기 금융 시장 운영에 대한 지침을 유지하는 것이 바람직하다고 간주",
-      "url": "https://www.financialjuice.com/News/9900032/BOJs-Asada-considered-desirable-to-maintain-guidance-for-money-market-operations.aspx?xy=rss",
-      "ts": 1797562528
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "日本央行将基准利率上调25个基点至1.5%，符合预期。投票比例为7-2。",
@@ -15004,6 +14997,13 @@
       "title_ko": "웨스트 버지니아 지역은 FirstEnergy의 24억 8천만 달러 규모의 \"Vaporware\" 데이터 센터 발전소에 자금을 지원하기 위해 5억 1,500만 달러 이상의 추가 요금을 지불",
       "url": "https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant/",
       "ts": 1797625502
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "CFTC：截至12月16日当周，NYMEX和ICE四大市场的天然气投机者将净空头头寸增加493手，至272,244手。",
+      "title_ko": "CFTC: NYMEX와 ICE 등 4개 주요 시장의 천연가스 투기꾼들은 12월 16일로 끝난 주에 순매도 포지션을 493계약 증가한 272,244계약으로 늘렸습니다",
+      "url": "https://wallstreetcn.com/livenews/3217822",
+      "ts": 1797625873
     }
   ]
 }
