@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797633816,
+  "updated_at": 1797633992,
   "id_hashes": [
-    "a0e45f6329951f3bd919a0620ba09f7fc6f3a6c4f6172539b1fe0015ab67c133",
-    "13cdcd37ef53af5721696f1c257e2a5e67c6f9c96124971a6c71968067507086",
-    "03f06b42a973f59a333fb531c185a2de4f57c1e31ab4b86ce0b9182466292058",
     "6197140dad20fbebf4f4f346f34d3f2ac1d2740be744bd134993b7682a29363b",
     "0fb94c5d87be14a00cdbfec60299ab82e856deeac8a9211caf219e623855c17b",
     "f04b6367a67b705a4c3b867d7b6dced516784a35d8f13baca31fa7a23828350a",
@@ -4000,12 +3997,12 @@
     "b892b9a600617b600709674e3fffb104115ca790aeae5ff293357f8ef0d417b9",
     "894c90faa38bab1d3f020d74f438e1ec0aaa6906241717d5ca225f51294858f5",
     "7dc56a73c6411cb210f8ff850366b670281968ef45eef26e7d231d349b976154",
-    "fd24560fff7f6562770a0a501c729ce7deae99eb1cd1ea7ceae5ee53d3303dbc"
+    "fd24560fff7f6562770a0a501c729ce7deae99eb1cd1ea7ceae5ee53d3303dbc",
+    "e564a5a26c5cd79db10fe57de283e59f4477ab6115c6c80e54dffa83acff9884",
+    "823ff932fe56ca0c31e44c4b4958de64ae0fe67c13d759019b3eae7c4e9999cd",
+    "e8ff5e3f27001a03d6342137d39a3480398a785ce9071d33f492e2966caef892"
   ],
   "title_hashes": [
-    "828c63e06ab4848dc59ce2c53693335d8ff580da33c42d2d8eeea31e4ec3dc12",
-    "df0af86e59f41395a268a62f22033e4ea33ffabb496fc1e043d0ca0a887798f0",
-    "b3b0693c0ba5ba012ccfdf07beb8340377fdc6aaa3d836f589598d84cb380e61",
     "6ac5bb170dbbc0eaa191b35cafad0995450ce51108398d6c3bcb905f0c928912",
     "3b86d67a43210bb85f37532d1893529f611c919a3a2a0db88efafe5d751456ee",
     "7bd3bbd664a043017334977049aa6a880ff11b75c9ccae32cc583288a588167e",
@@ -8002,16 +7999,12 @@
     "50625addb6c5e4befc1ddfecfcc17e2c9e1077e7832f9308b8e8091ebbd77da5",
     "b6314236c74e4b0da0476002e6deaa598c030b1bd1fa9b6f590ca2e0fca64e58",
     "d2b4aa850a2fa71b3fa79c0c476f827f868bc76df1d5b2c45e11f4e32a9ed3f8",
-    "477d678c68f2cdf1708291b6e49843dda8a202104e652e0df17ded7cdb954f27"
+    "477d678c68f2cdf1708291b6e49843dda8a202104e652e0df17ded7cdb954f27",
+    "84047de3244924e5c2099adbef03db9bc02bc015854e7701930c7b8a2d044937",
+    "c02e4622c15dde78f1bf32ff4fb96b7ce8849de92ae071c2e909f1d0d2aa0b16",
+    "5532f6e7fa99e8d19ed52344577b25e8f858ecee8d2d8c5b774f883991b67f61"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "YOTTA ACQUISITION CP by Yotta Acquisition Corporation Stock Chart",
-      "title_ko": "Yotta Acquisition Corporation의 YOTTA ACQUISITION CP 주식 차트",
-      "url": "https://www.benzinga.com/quote/YOTA/charts",
-      "ts": 1797574067
-    },
     {
       "source": "조선비즈",
       "title_en": "[단독] 다우기술 ‘사방넷’서 개인정보 유출… API 인증키 탈취당해",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 \"적절한 시기에 핵잠수함 협상 계속할 것\"",
       "url": "https://en.sedaily.com/politics/2026/12/19/trump-says-nuclear-submarine-talks-to-continue-at-the-right",
       "ts": 1797633690
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple News+ puzzles are now available in more countries",
+      "title_ko": "Apple News+ puzzles are now available in more countries",
+      "url": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/?extended-comments=1",
+      "ts": 1797633930
     }
   ]
 }
