@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797633002,
+  "updated_at": 1797633159,
   "id_hashes": [
-    "2a3d7b53e915cd0105190e7929c9e287751a23111f8bc81cd336a13650d7bb69",
-    "a24f16e3a2c0a4478e7e75ae85d9583175ee8f0bd2419dd0166fcfeab42c0cc1",
-    "3072ba483ffc5f65f781ce0ac36ebee8a5db50be6b6e72a7f122a8e212a48bdc",
-    "a3a163eaf08d236f27008aee3c6a51674ad53b4c5d8781ee6f583ad8c148f0f1",
-    "08f2f3e488aea879e765e6ced46be6c8275cd9c6efc158c4580988f19398b7e5",
-    "986f282b9197e9c46d22d34d3677ed1dc0a848920834b67169687018c640e8ee",
-    "4ca34fa962ec3c35d40dd2b72a35f7c1f73f3fdd56535bac4fd21add066a2743",
-    "4d664872e44a13f75922c0299e93d5a5769b8f71309950fa6dfce42288fdd61b",
-    "a2b0f5f10695796dc37b536a84272fb84c7f5b054f27cb883270a9f6f9a9e6e8",
-    "7fd4de05532920e8d7ec4c39c2d3c936b0d5dce9e27aad423e21e0d1616fac15",
-    "69b9507668da00cad2300383f4ed5d42c9314527c5a00123c50b954d28f7e9a1",
-    "55b4f241cffa8218169b98441eccf16c497ad94f6c03a62e6a763d8f69a7464a",
-    "eeb13870910252013cefe81fa3c2d4bd1472c7c907526e1c86dbc9f69fbe8b92",
     "224a177b238663d1aed288d7c66da9feb3afb12f234137142748cc956cb499a0",
     "ecd5a48977efbc030255a4a9772647bc48041ef8748caf2c58d79a9de6d4d814",
     "1fc37ac2b3d33b977825b5331452f6d904b52f9711e2f6ecee8ed743b9f41047",
@@ -4000,21 +3987,22 @@
     "6591683411dad79f60acebb11e4a84bff8ae4590ffdb23c786c308b953e029dc",
     "1d84dc100a124d3dca7520daa5aea26e60bb27a5c29d3e4b1aa8658289841bfe",
     "8100891d195ea99fbc149f3b37d692dfcc395bf7b9dfecd2e69861389f2fc645",
-    "9f4e5d0280afdea738df615df6d7c39312453261e07881505b3d8f6347f8177d"
+    "9f4e5d0280afdea738df615df6d7c39312453261e07881505b3d8f6347f8177d",
+    "2f076f121622086366e8a40a7dc6812163dc398bbb4a2039a2bdfbf548abe2f1",
+    "063aa88302f21e243bc6db2c973df64ab3edcc488240a0e190b9108a8718645d",
+    "7414e45f71d02182468086769a6cd5bb4dc0fbedfaaa3363e4a22b3e15a69cac",
+    "50d65fa30b3de0b3b2255544fe5a5e46701016900fcbc869d19783dde1037ef6",
+    "646b951df5bebeb2f7b3115efdb14d78a10ea814f6323445223e8d0c49c0ffc5",
+    "7d84c9213541dcbe15d9ddeac1dde9df6f7dd072bce4bba58cd7cbb204e05412",
+    "b96828182eeb2c58dd2c532a6b323c64229438027efec80527edb9384c5d4c96",
+    "7602940df48a5457cac99d647c6534e7637b4ada5e6518daa1c2051c12634146",
+    "b1e4403c0a76897fd1fd4856ca715f2283f7716f609c74650aa2492b1626ff60",
+    "0356fef055ade45427319650a02d368493ffdf03d04d4d543c042e25400dbe26",
+    "0acfffb205563b480084132352e891b23f1fc440e5fb30f1d91f818a70aa6f77",
+    "112f3cfb78cec539e10bd48a028ace64381e6e83f0517a00190ce5aa5888d131",
+    "8e61d0fe47cb86cf4b3b64c865236573f4710eefc835225f6cadfe96029b3de7"
   ],
   "title_hashes": [
-    "d270b89cd11c1a1759107d574a8a4b2dba9fe9c1018629fddfe1a4211e45f998",
-    "9964178d8b7d5b3ce24ba84f3cc3493d7630b44e544069a3bb3337bf84e42e8c",
-    "2d894f30c4cde2c1f1565a8c4801453bd5cf52e8f0de724db2eaacd4623d5eb4",
-    "e1d4f29a7471bc520c4b7e6e5e0d0fc2824a79f744105947510c461d6b19462d",
-    "5dac218085c0d4777ce5ec11c91f77a3eaa566ae6434526e0ed365a6f6227f97",
-    "a2acbcc97d0145e4da203858a971b16ac7b5d9e0734707f83623a69a6b916dc1",
-    "f371a4bbe103509da6bf8dec3c321272b3f8f72eaffd11b8b0b692c4e73db9bc",
-    "f7c118968c22c265a9e83e958002eb610ee1d0d49bbe9d11aab42400afee38df",
-    "bce0ec59b81e40238d37531240cb32a9407f620cc98c46b8c6d6057eb54c6fb7",
-    "ef9fae0a70d1922743d438d87f76aa84181a71526bc112d3a8ff6b3d9c221ee0",
-    "c52306526aab12c9b62452fde6185491bfb9808e86e1c0158bf7728f20424502",
-    "0c05a1e91f3ee5abe905cd0f8469e1868d5e07da8c3a053eb60efb3a9eb32fb2",
     "9c46e29bf384972f87cff13beb23a5adf0dddabd8ed486eb12610a332becc38b",
     "688e33bd7b9d78775c44861d6c1ab598607f7ccef2f4e1711e1633a19b1bf22a",
     "46d9fb80423771b3eeeae01ff98e3e78673eb420d0eb92468c30ece1fe25447b",
@@ -8002,23 +7990,21 @@
     "56c532ec775efd2ab38a859b7e66baffd35ffea0700314895c0e028184e13b1c",
     "2396213f35b4bba0be0b0c124704da5df73384bb7b042528ab3dd47188337fd4",
     "64ee2249c3bf2aff3065a6d63cffeca45da1acac74e5d610ca1bd0a69a4d3ecc",
-    "6b0fb0917615906062b28a0d8711eec68715a82884c9db96e0868d653d444785"
+    "6b0fb0917615906062b28a0d8711eec68715a82884c9db96e0868d653d444785",
+    "ab6809a9765856eb20f3cf8408b5c61a8ee956cf1e0e3495edf8ec26babe4af7",
+    "1b5ed2cf1c3e6cb1b15a4f1e9ab6eed551e19c2c7cf6fe9dc487f93e8cf8d9e8",
+    "4a22a683a0bcb3adc41ab0edce1d84c1da7f6649aab1e22a1ed91e2acbc15a08",
+    "31577d3b02932756b0012867e802fa91bef575aa81d64a90194cc736ba7d30f9",
+    "220ff521c64a22638b2098f9e1092a3bf609efc29085f5595064ec18065f2805",
+    "9c5d449fff9f331e4e330a60f460cb8f1c5207c86eba7adc22f39c5cbaad5eb0",
+    "3833c8983109b842e0b6317278e9e1a750159e3324c6fe26444524d486bc5de0",
+    "2feb48efbee53e6e07fb51c5dc1eae9c5deb052be7dbc29ae0faf8a75b3dc6bf",
+    "0af47b4cbca046664a005f71b20cfcb76cb8eceff420191f2756a3edef85450b",
+    "3cb2e6c3fe6bb3921f845df987ae231c41f1b0c73a3e6af11f78c151105759e0",
+    "fb7cda89e6b68c00572cb1c7e454ea7f994f4cd57b47ce6226c87ed5756d2a4b",
+    "311348be8b0a6d8302efcaa53f7a0847175846cdca398e51cb88194afd951dfe"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "마이크론, 분기 매출 636억달러 사상 최대… 내년 HBM 완판·美 패키징 공장 신설",
-      "title_ko": "마이크론, 분기 매출 636억달러 사상 최대… 내년 HBM 완판·美 패키징 공장 신설",
-      "url": "https://www.ddaily.co.kr/page/view/2026121814284343556",
-      "ts": 1797572647
-    },
-    {
-      "source": "한국경제",
-      "title_en": "현대바이오, 전립선암 신약 치료목적 사용 최대 24명으로 확대 추진",
-      "title_ko": "현대바이오, 전립선암 신약 치료목적 사용 최대 24명으로 확대 추진",
-      "url": "https://www.hankyung.com/article/202612188889i",
-      "ts": 1797572675
-    },
     {
       "source": "한국경제",
       "title_en": "메타바이오메드 주주협의회 대표 “지투지 편 아니다…현 경영진과도 연대 가능”",
@@ -15004,6 +14990,20 @@
       "title_ko": "Cellebrite, Noble 및 기타 3개 주식 활동가 활동 참조",
       "url": "https://www.barrons.com/articles/cellebrite-noble-and-three-more-stocks-see-activist-action-d74d9fc4",
       "ts": 1797633001
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\"",
+      "title_ko": "트럼프, 연이틀 연준 압박…\"美 금리 세계서 가장 낮은 수준 돼야\"",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450435",
+      "ts": 1797633155
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 또 '안보 청구서'…\"30억 달러 방위비 합의 되살려야\"",
+      "title_ko": "트럼프 또 '안보 청구서'…\"30억 달러 방위비 합의 되살려야\"",
+      "url": "https://www.news1.kr/world/usa-canada/6392244",
+      "ts": 1797633158
     }
   ]
 }
