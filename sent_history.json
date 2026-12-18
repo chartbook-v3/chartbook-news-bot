@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797571362,
+  "updated_at": 1797571514,
   "id_hashes": [
-    "5fec10c6dc2634950e7b25972f803f6d3b529cc3edb90c45eeef3259bf23aaa9",
-    "45d251a7127c4ddf0daa23478e9b1a086428328967e31f9083f7ba3077ee4cf0",
-    "36c568d6041d3da0770e6b84e9da6ec472693254af78f97364b9facb288c438c",
-    "84bbfec69e546ba9b010cd3bd7ecf69cd88765517b6e6cfc16ef9c5aed08183b",
     "9a64d5f8aff95fd2dc82749a441423790d7aa30d38a46b641a2322a01cd01ca0",
     "6b2d75ef21a906757513f92aceef913d236ebb4448faa3218fa8505131ad9c1c",
     "5d4d6c1bdebef49925643e40b415c21a3b5c6f514524dd7edc99495db920ee95",
@@ -4000,12 +3996,13 @@
     "33d94dff791d7566d578222d2d6f65cceaf4f16d6cabdb928ed7844021c150df",
     "ad79ce2537567ca26a1509a52debeb95588860d37ae9eb3e6391978a0d1bbc75",
     "2ae97c5804dcaa68806822d48ad01e05162995e727fd1131818c68984e5ad19b",
-    "0c5e7adf7150cca22ec3d735edd3240ceb9843232c34fc199031234bcbfadac0"
+    "0c5e7adf7150cca22ec3d735edd3240ceb9843232c34fc199031234bcbfadac0",
+    "fd7ecf83bc5386b817427646a7cccb35ed1d0d430b020c9441e6fa621069b906",
+    "c581cfed375a3cfd1f8102ac80c86139f135a984aa3d0ae5c0cfadb3cd1259b8",
+    "3104bdd41e66a16822952bddbaaa4d3601e7066427deb246b385ee7aee2a73ed",
+    "e24ec3f4279cec1196ef2f29e7497ef830998cdbeb4c4a71e9a6e4c806fa98f6"
   ],
   "title_hashes": [
-    "39ca886a34cda63c2d84a0f93c4180645a85149aa1b8cb14e25506d73b36476c",
-    "8e0344dd0d8e3641751e444cc8a58395585b8c9d60754f3f074efe01a6e9512a",
-    "3017a7960644b457077a6a3cab5cee1139011a6d501be293e5a7f6d8314660a0",
     "06a9e3069f5dcf725090b10e03d945d63a2eb338179b6a053018b7da0c19d28b",
     "1f1fd5f7fc0bdad1997365cd879dc334b5e09d6d7d4143a5095536cc41863963",
     "5ec8634dc97e9d416be6ae91a74d9e72a0d081c71847aae24314ee50b0d02d68",
@@ -8002,16 +7999,12 @@
     "9260fd58d9f1babed76bbac7278d2f94a81f6ea78832d9c04475da537e4a967d",
     "7af35daaf6e4b87558738bb897b2d43066129fd42c6df94b0ac54ef8d50434ee",
     "6350d4694a86935558f3b4f43464ad6066851e4a499ee73af2fbe95715b6908a",
-    "85df008f70fee1a42077c54d95e5ec3c4de62592922c11f28a4dea7ed7b77c10"
+    "85df008f70fee1a42077c54d95e5ec3c4de62592922c11f28a4dea7ed7b77c10",
+    "ccd66d4b904a24af8e4a5e9cf7e3a7ffe4c5e633ac37a3dc56c280b2d044d507",
+    "f229c1ffaebc5fcfecdf37e01ed622b6347a600d955450902cd28bfc8a0cd7d2",
+    "5f56c924e0c704c78a14014a0169b6f37ca268cbf0e3b73bb92c4e2e919db7a4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Fed bids for 4-week bills total $8.2 bln",
-      "title_ko": "4주짜리 지폐에 대한 연준의 입찰액은 총 82억 달러",
-      "url": "https://www.financialjuice.com/News/9899234/Fed-bids-for-4-week-bills-total-82-bln.aspx?xy=rss",
-      "ts": 1797524189
-    },
     {
       "source": "Bloomberg",
       "title_en": "Danish Central Bank Matches ECB Rate Hike to Defend Krone Peg",
@@ -15004,6 +14997,13 @@
       "title_ko": "Trump 관리자, Howard Lutnick은 금융 Au를 면제한 SpaceX의 7억 3,800만 달러 규모의 광대역 거래에 대해 비난을 받고 있어",
       "url": "https://www.benzinga.com/news/politics/26/12/64281620/trump-admin-howard-lutnick-under-fire-over-spacexs-738-million-broadband-deal-that-waived-financial-audits-penalties",
       "ts": 1797571361
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "왕의 귀환 \"삼성전자 올해 글로벌 D램 1위 탈환\"…SK하이닉스 2위",
+      "title_ko": "왕의 귀환 \"삼성전자 올해 글로벌 D램 1위 탈환\"…SK하이닉스 2위",
+      "url": "https://www.news1.kr/industry/general-industry/6391617",
+      "ts": 1797571513
     }
   ]
 }
