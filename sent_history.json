@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797635955,
+  "updated_at": 1797636118,
   "id_hashes": [
-    "6a5ddd438af312ae8d2b5c8472bbd65b57487c702079a4e4d19851cfcb241918",
-    "9e5c7d2fc02d1cba71cdea98485c020bb0cbb3ec845fdbe390c704da1d80658d",
-    "5ce9ba8cf399b4eafc9568176b508bcaad506eb0e665c013f62bcbd9fa278bca",
-    "c329c3bbd23f8c73feb6818fccd9a6152d9f462490da94edab0e6c3484b877f6",
-    "2116db48762d7b1217c47ef151f947ab2b006cf7da30fce6b322739f35a1bf24",
-    "78045892022e221ecad2ad2746b35069c5904526ebb1658557fe6a424ad4e75e",
-    "3e564f5e3404f0028ddfa65177d2cfc4e8fdcf86d9aa44519a65e4d510609d31",
     "588ef9614c876a8ce2d80611b6b2fe051aba8f1b8d6adb9bd950b1eb7852ad98",
     "69f400947aa4e7491382770f42e413860dcc0cdf80018dc5c9fcd9676d96fe91",
     "31320040e8fdd6aafc1025ace6b47223f92b781aabe8ee33ad088ec4809f7017",
@@ -4000,15 +3993,16 @@
     "701f37d30801c799b830062bda0ff1878d7d97bb2b752f4ed30bb36cf94bc6d3",
     "df7414d9607cbe4f2cde49c11b2841def9c7e69aab56a2d5f054a87854dd6985",
     "e8bed78abed1484902be510565d5dd80a2e19fd9df1f7db44848b02e684af3f0",
-    "31c5ee89c61b7eb0e5e5f6d8f8533032099cca34cd40472ace4285c4cd11a2ab"
+    "31c5ee89c61b7eb0e5e5f6d8f8533032099cca34cd40472ace4285c4cd11a2ab",
+    "594c1ce4540b5cc26f87a0e331355c3b9a8d662f1f18446386147ce5e08369fe",
+    "f0cf3960b8fd644bc214ab77b7b5db8efae34db0c2bf6f4f2848f7858ac6e8ac",
+    "67a8cd7698444f4b40898a3e2c0b59cd2c35ed8173c97c28cb96c6319d60db9b",
+    "2b90d3bafb557b60b6f1a815d2fac4afb8d7b1826ca8eeea9fe6aaff7cb54659",
+    "4dfca28fd98665f05dd7e3d6502f526daa2ddb192ba9e24886f8ffac204c9168",
+    "a20f45fc53cf9fe1ad146de6743b0e5b94232aeff52b2a7bc7909c5cd3953b8b",
+    "ea3290ee3a0bda46db06302fedfad11fc5014837778cf0974cc599e1d54bb020"
   ],
   "title_hashes": [
-    "ebc3ce2de880fe600510ac803640f9509cf82ae3fd2480bd686db366d2a419b3",
-    "13b908c0bd9254bebe993597d8d369d2cf533ba867213718cbb3c21fa58f4e87",
-    "f216282fc837c8a7ec8377e7d72ea26831abf347f3f95d159e8586255403d125",
-    "3596e0ac39f6772ef42fcd3b3e99c9b9d5189b019417f627e3b28226f93d7ccb",
-    "6c589b2ae0057b6b9197d4041034635e033b108387d1070ef1cd2b36c4d17402",
-    "f19382d5fbcc6f8f8cef112ffc045e001894efac58558a1f64b8b9240d8fb273",
     "d34cc1956ecfa1aa826cd0eb116242d2f5a2fdbe35392dfae21fb44bf44d0180",
     "4b338e33386d24770014560b2ad6de035750c7c4cc952ba0f703f0b92df4df0c",
     "50d6a5d0b36c1d110a74ca2a724520df45c0729ef8f14c85d3e5663f8c14215e",
@@ -8002,23 +7996,15 @@
     "c908491bf2c835e313e6662e37c9ed266594250aa6481c3be65631941b916eec",
     "e28fe922d7a027de345508d50a0ffbad94ec45b4bae2a0a2af70c171175da731",
     "6868e36b7e0c2419652367c0f91058aaf20aa9ab547f3b12ebdb74f4f9f1791d",
-    "37d6a4a04a6d2bd30bf2d596db7007113e08007c3face531727da8f009c03fc7"
+    "37d6a4a04a6d2bd30bf2d596db7007113e08007c3face531727da8f009c03fc7",
+    "b2c4f5394d4daa1dafc4c156dc209e310d4ac629d40de0398e8eb619a3b738d8",
+    "8a61ce2478215a7e7bb86e5792808350f1bff0f5e7e3fa7370b89c87765b0726",
+    "5b00b82025c5b4d446235fbde2b554ff4b2e0f11f164c7edf9219f4c3a628adf",
+    "6d45ad682a50eb6aec51203c72ac29dcc307c376ab1f06b82135750c6ad9bcdd",
+    "e9844259ad1193ec1218fc0fd3878302dedb80e22178fd318efd582bcdacf3dd",
+    "09953cc4b085ec92e68a6084fa3861b326864bdc4565a000805ac2f8c76be5df"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "농협은행, 예·적금 금리 0.15%p 인상…은행권 수신 경쟁 본격화",
-      "title_ko": "농협은행, 예·적금 금리 0.15%p 인상…은행권 수신 경쟁 본격화",
-      "url": "https://m.ddaily.co.kr/page/view/2026121815261245919",
-      "ts": 1797575781
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "BOJ GOV UEDA SAYS JAPAN'S ECONOMY EXPECTED TO CONTINUE GROWING MODERATELY",
-      "title_ko": "우에다 BOJ 총재는 일본 경제가 계속해서 완만하게 성장할 것으로 예상한다고 전해",
-      "url": "https://t.me/marketfeed/1099509",
-      "ts": 1797575784
-    },
     {
       "source": "디지털데일리",
       "title_en": "“키움증권 고배당에”… 김익래 일가 460억대 배당 챙기나",
@@ -15004,6 +14990,20 @@
       "title_ko": "Canada, US ‘Almost There’ on Tariff Deal, Carney Tells CBC",
       "url": "https://www.bloomberg.com/news/articles/2026-12-18/canada-us-almost-there-on-tariff-deal-carney-tells-cbc",
       "ts": 1797635954
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)",
+      "title_ko": "트럼프 \"미군 떠날수도\" 李 \"한국 스스로 방어\"…한미회담 날선 신경전(종합)",
+      "url": "https://www.news1.kr/politics/president/6392251",
+      "ts": 1797636113
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Anthropic is in rarefied air as stock surge pushes valuation above $2 trillion",
+      "title_ko": "주식 급등으로 가치 평가가 2조 달러 이상으로 상승함에 따라 Anthropic은 희박해졌습니다",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a8e6b6ad-ca70-439d-87c1-e837aa998afe&mod=mw_rss_bulletins",
+      "ts": 1797636117
     }
   ]
 }
