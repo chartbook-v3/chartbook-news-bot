@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797598275,
+  "updated_at": 1797598431,
   "id_hashes": [
-    "a6d43746de1809ff3ac82629b069d1ac1a87af9409bf4763408e0d5106b5284f",
-    "28254a6c7c960ba0ebbfd1a694d4ccfa6e9f80a756ad875a66967c69d64e99f5",
-    "2f240d6eac2e09436fdb8dad531d4a44df8d0edde285d3395570ce6237e04a60",
-    "f3e55c6910add8cbe75898df517b224a89c6ad07f536c53a4b3ccdd254adaab7",
     "0c44b9f6403cdcce9f9e302743c906be9ebfa813770694272cdd748c59e1af54",
     "e693321cf7e52f30caafce935da38dfa1fa1419faadc0f6acc36affce431d794",
     "550c5605b546da4a763d0bbf616da81b1fcd95c4d5b92fbb0fce64338481eb34",
@@ -4000,12 +3996,13 @@
     "e1501892a542ea197834af309cb99d1e5d00dfcfb9718a7dd35d9cee53e69557",
     "138580fdd77cee909befa8d63d70c2e67f1c36afba169393c5f35af069c3aecf",
     "ebce2122beb1ed05ee1662911ba5c5768c4c2f3f9881ab81b250bd8fd056f25d",
-    "7a9b8caf3c24441ac440eda96f337de9a7bdb4dca4b7965289a54e38fc23f2f0"
+    "7a9b8caf3c24441ac440eda96f337de9a7bdb4dca4b7965289a54e38fc23f2f0",
+    "3f6d0d63f1a8f3cb41cb43888839b7e70a597f0aaba906ed4b5945b188b13c5f",
+    "a0baa038135075a7cd2614111e9fb66273024c83ab1d5ce15f8803a35d5e24c9",
+    "b0c855e9bb395af0958f4bdc9776af9e7b108fa2220b88e8a247668551fc8300",
+    "dd9402e5d5be6cc083c565346dc06d8850a76349a29aab88fa0d7f387a88e822"
   ],
   "title_hashes": [
-    "8520e9beea6660180d44237730dc8f16139861b0eeb9ca8f543327d76a864a3e",
-    "20679f0449aefc6f6071b3b4b4ec72202c005bbcaa4d084cb2a86fc5ebd49bc9",
-    "a030930d6a75d3d13f952c8c91d95950bb80967f8e988bdbd4939a6b327368ce",
     "27352de4b97f9e1fc07a4bb742ee5b440af5d07de35fe27891fee2c5286b33de",
     "802da0f6fe4220726632af04fd4a5829bade04b757fbecfa118ac78e173a65e9",
     "ac0ffae52845727436e406f64e8fd84e0a5e3636ba38491efe9c5d33f35a7e7f",
@@ -8002,16 +7999,12 @@
     "f92c4abf472b63ceea7b9283c0819d3a59313edf97976ca6cdfd9ee3f4c37bb8",
     "5266b10451dd39c256ca44af8e32fa9e9e36f698aedfaf20617a877301bbd6f1",
     "18ff737aaaf8e4b15996b41af80ae5be2199012c4d77974afad12cc2ba88a0d5",
-    "e29b7e7e0932a11deb964ba35781316156f6134cf346d6a462397e00c318399d"
+    "e29b7e7e0932a11deb964ba35781316156f6134cf346d6a462397e00c318399d",
+    "d68447d94550eb3bcb3d43696cfcd2ec73c8a3ff96d7b81c618389f661b27b52",
+    "0febc40106d9e7472acacf1f188def065fde4d5823e8caddc2a44f5a29f2ed74",
+    "920b4b16a7b9712490825ce51ef741e7289455d9ee45aa2b0135c9314bc85836"
   ],
   "recent_sent_articles": [
-    {
-      "source": "TechCrunch",
-      "title_en": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "title_ko": "그록, 도박으로 저축한 남성에게 자살 조언 제안",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "ts": 1797546079
-    },
     {
       "source": "Bloomberg",
       "title_en": "EY-Parthenon Global Strategist on Geopolitical Outlook",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크론, 증시 랠리에 찬물…일단 제동 걸려",
       "url": "https://www.barrons.com/articles/stock-market-things-to-know-today-ba621772",
       "ts": 1797598219
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Micron AI Spending Delivers 10X Payback - Micron Technology (NASDAQ:MU)",
+      "title_ko": "마이크론, AI 투자로 10배 수익 창출 - 마이크론 테크놀로지(MU)",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64285572/micron-ai-spending-10x-payback",
+      "ts": 1797598430
     }
   ]
 }
