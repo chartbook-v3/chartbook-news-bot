@@ -1,30 +1,6 @@
 {
-  "updated_at": 1797601415,
+  "updated_at": 1797601589,
   "id_hashes": [
-    "e7e9210c8db835ca1fa238382a2184f530e03f2a44b649e49c8e07a9c7e1c1b6",
-    "eb61bee3e6c7677aba9dcfe025e8eae6cdeb8bdeb276c97de10ca672b451d83a",
-    "f66f4a6d76ffca2f0589007c8171f95fc7260c3b10be7ba5664953d97688afc5",
-    "87a40a0f8f54dba9d34a7d64fbcbca946626e26320514ddedadf70341d394da5",
-    "cc1126ccce8842e0e31dd9edd2738517c0e561519d90fc49e5cc2d5c7a935155",
-    "5b79a0b1c31c91e5ef5f81f943a0071d05f0fbafd595a41a3e471e0b36999663",
-    "a37aeba297126480355dba51170616bd93f487a32999fcfea74d5d32427f33a3",
-    "db8300b3dff671984fd0d6eafe445cbacfb88aaca8057efcd6af936c4fa2af74",
-    "57100e13978aebda87c4b80a153e7157168b7f5421423b8ede6ee0568bf09d74",
-    "faad65cbeff664651ad85e6444dcfa55217f705ed6de7e95ed7b749ba8ddb753",
-    "fd65780828b52f1604cf2f4e71cafd886e5061ceedad7b806d2b08b20c7cd819",
-    "c2cd7d2b6502217274b1dafc7a5f96fbd57454dd08adcf9ac9b1c2892e228ffe",
-    "3128a0c90a634b12beadda467d9546fafe4608c0087af93cc94a3b8a3a64bff5",
-    "71b8ce887d92a4d4d9ee97c2a6d290b1a589edcc933d2dab7b0b2405406d76ab",
-    "6e9394638ffd4996498a51e97bc64e82fcdd6f47dde8d08dd7b7fc3135f8373a",
-    "721aa725a14147ab2886d9825d0c3f3c1d8ad03024d65c7b69391e39faf97f0a",
-    "fef93fb1271db51812f2e891e6af14f99880b0977d27884c53f3ee41cded948a",
-    "75fe5f0d815d3db02c5f5b9ceeeac0153da7099e571b37270c9a84642c0875d6",
-    "03ffdf3d9d1998d1b7d44ac24d3b9a9aebe6a6b9647f9763e22a20cf45d70aa9",
-    "419be6486e9a9e9bc331c65dee2a6d7b0a5c5efc841cd73ee349c6e7f2a15afd",
-    "e20a6d65589bf1f80140bd7d49d96e52d3c977682480fcaff8667fdf8be25eb6",
-    "cba642a3c70cb66e921057d2eea4c4952d02693b668aa0adb93101e3d098c5a0",
-    "14a567dc676a581fea07d2adaf4bce904fb9ce9888a433747a1a0a92f006f60f",
-    "ca7f2d96014eadd4f2cbc4ee8809b8e08415388095b8570bc51144d6e3304276",
     "68553bdd6e1c1c7f980ec7337bf9003105d19637f4bd9e5d731911b592e107bf",
     "514e934777b756b37c3b12a0af111deaa5a8be1596007ebf6c53be9b94cb6cd2",
     "f909a5106119720f99904f4317582cd29b150e748da3f1a0c06d263edd045aa5",
@@ -4000,26 +3976,33 @@
     "6c297657368ecca26ff723ea073967c95658df841d0d8b4043a5f62d73106f04",
     "4db2b52e1ddd506bb8e8f2ecb05081a049bf4073717fac3bdafdef066023e084",
     "55845a25cb9873d171047ac1c4ff228032ec39f52fe5bf2a07977b72727161af",
-    "120f5cf02508db51123ec683799313b7835a356693660e8e62e473912292c43f"
+    "120f5cf02508db51123ec683799313b7835a356693660e8e62e473912292c43f",
+    "bc07295a0c11cf7763d9181e5c6b708202ecbee203024bd012a6883c04e37a9a",
+    "a0388a97b2d1dd921072449d95f944113a8f60559794c49d739b2127fac13602",
+    "4a322040788276568622db42a2b9fbae1ecd63d5c1a2f9cf9918e474db5d4afb",
+    "b7654afcf460eb0e7849a190958b04550fbbda89f10613a2b684939ec458139e",
+    "1f323c49a253f3bc37ac1fb428461a7d253a74dc4274e47290d0ef39b849a6f3",
+    "46b32c73ec95397fd548db2b9de0f3b799c791559e7b26e1e228185f87183a46",
+    "7750af80f347758284be7d77475c67acebf77faefd6553c2e27fc933dc086419",
+    "62c4b55f0b9ec07c05428b2738a5ca08dfe3a7ef4608f3027aa1ac4b1f0ea630",
+    "fe425aff57698529f28d57b1a7d89eae7cd6d83391d31804d2daaa0bde9579d2",
+    "f8ba7147a86c70220e3d2afb0583ea757ae833d1d9113ffa17f66dcdd8d9c8ac",
+    "0e8276c310053e922408b701e29a7ed439fb0f89ef77965ec6c9de5ae07d751d",
+    "9a788eb75db7f6204a67d911261773d2dbd8e52586e1d4598f5f402f79250509",
+    "98699c73daefbbde909de693c70d1e6c715bb4434a096b9bf60311964f238e36",
+    "c4c5d7273ba67f188c4bf513e8ee91bae4122efc25c4ffb0773eaa848e8af1b1",
+    "24c1a4674a6a60c52d41c1a66c2d54e939527026e74534e93a07235ac521eade",
+    "7c246d84d2e3ea3104d8264a4c32960028e2ac53a4ff9bba405d85b2ea30ee7e",
+    "803157eeb79e84717978516003431f34d256b8cd3134cfb01b73c9caf4f8968a",
+    "dfa2870935e587e047adfc951d595ebc07ff8d417947da14ac2f5873dd3adbb7",
+    "ffbce8fc5ab3c64fc7821587bf37d7f467540b9a3bbb9d257dac6558df4ec84b",
+    "6f37034f1dab1158da36210432491e6b7281eab5af6f609fc88caef678242f33",
+    "f3d69dc140f853b75bd1e2a71c4942a88352f6217687667c02e8d8c753b82c66",
+    "f1b5ec844edd045f1f28a49495348283f6cf248fe2d596730016d4ac9173ce6a",
+    "c7245daef5f3b72803ff4f783c6317f9b59936c47e9f991f60c797edea6d3711",
+    "db51662547327924e2950abb597af95950262c25b1947b92b70e5a2fa293460b"
   ],
   "title_hashes": [
-    "be3657c2e1007bde955b07db0d283b1c16d4d77073eb8da87d45d4ae9d3e5fcd",
-    "0bdf8160f405753568f80ca328d0a6c59b31468d2feff6ae7103b2aafef247c3",
-    "3837eea38e6a29ccc128455af739f1336bbef6e8b874def3f35ffd7f5365f4cd",
-    "403aa683664e1620509add4e57782150d771367315a6d4cf9bb21d546efb0596",
-    "f47218ec162c39cfa0e7d65aa5661f76d85c2d67eafafc4576e1a6112a42ca4a",
-    "847201f5fb40267706d5a69c3e8f05265caf6275e6f79c4c5c2cc75946a6025a",
-    "17372e8824e263b50482b9adc3dfe4a032355202a41d5338bcc30fce7fca7a24",
-    "c6ab1d7c11d7b9796eeefd15c9c10d6fa2aa796093dfdac257f4a49c65730e1c",
-    "e41182df1cfaa28dfaa1c754289858a8717f6eb598e9ee773012bee4b61e902e",
-    "5454ea2adc74b2668012304c697de652da34ba26fa0754551407433b02b99cd9",
-    "2ceb206a255a62e42401082041735f424761b3d2c31dcfe01681416ae15f5c2d",
-    "b2593ef8f07245fed7a212df4409f48e989564fb73e3969b3b5e6120618221a6",
-    "5d4a38f66e4636583a315d435c653ee99ba45bda5910085e91cf065340d1c60a",
-    "91567e7c135c9213ba2ebc1fe585a3220ebd380c6ab4839a69f0aa2f05603f12",
-    "15c85f30d6816d4b5490a9297084572d95ddfbc145dfe043adbf56985bf179ff",
-    "dd68436316998ae51519608812877be22aa47dcda5f493cc6eb97b418d0d21d8",
-    "ac952546640d03011f5ddbe74f2b1cc08318c7f79435542d910f7193488ea60b",
     "c6d6e6dff3b76c961a57a94ac54fe7f88a11411e75b62210ca96ccb4e2e6c86f",
     "8eb4502d9826142507fd41aed9aff05f85751ae69f4e179f838f14b7ec66d93c",
     "d28965b4f19ca97b2b0c2929cff54066b2f9bd163548dc881187fd71b1226d77",
@@ -8002,44 +7985,26 @@
     "4ebb301f6c951108b92d589c0ec0bd1ce61cd71a68d85592873d334b4bfc6675",
     "1981495878a26c14bdf6d544ab451fced7c8a808a94cf3e400b4737816d25bd6",
     "76f3e899b5d67a5e2dbe7c6cccd511ade2378897a71f42dd9f53ba43a23df71f",
-    "9a9ea039e31d1aeb66fb29b3a84a42cad7497312b098fc134149ddd49b40611e"
+    "9a9ea039e31d1aeb66fb29b3a84a42cad7497312b098fc134149ddd49b40611e",
+    "0b82712fa5f5f508584fde427629b13bd15d9f6f3f306384038f96fbef919d9b",
+    "a78d31d07a37a6a9ce4db5e0619679637a76db2ac239f2f9774cdd0abce02c4a",
+    "09a77ed3663304b7a820b6d2d01e2942c47e7944ac06dc7232c7bc0b25eeda62",
+    "94fb1a1b3c03d2ebedbf4f307bd29d60b1d7791108882095ed2e91a357bbc35b",
+    "156fe204298f46c6a283c2b77ab28feb8d3a323b4facf822d59fdd9a2b55f2db",
+    "dafec9a0bcc2fb75a278e789f471cbe49b26c894f18a612ad8c4cacc77967821",
+    "4e63ce2056dae71b4a06d64d64666c21bab671105d08184814426a3bf922a2f9",
+    "5a5220d2f4edd98016f9133c3fae62f0ce9cba1e88ac5005961113d5182401b7",
+    "63408fb54a8dd0696071f74044a9df8ebd782c846203fe205e75d4fe50b8e7f4",
+    "0b6bb8cd101d46b84e079d6f0112d30890f18481af3b27716d51a65dd2f47588",
+    "866508a09243e19a723e7832cf6200f97c026762833519bdf05a1e5fc1898a4f",
+    "1089f35c5dca45ec7bf409952f5481f4a535b08084c9b80ff68440cac577fef8",
+    "054be9207ee89e86b0d788a7c63d069ae233f02201ca97b3d0fe4466b6846263",
+    "5bc71148409c493f296be638a861add324c9e93ca895bcab6059e884d37f4976",
+    "984d86bb4a8e0d2fef3b4e95c412318394c936700ccaa88ab970e5e391dae23a",
+    "4d5e662975fa6171fc72d2f6797776bfff31615e6ce0bedc0dce3ce25eec83cc",
+    "f7e03c649a483653ad42bdfb94bfba324288edae38b45bfcc923ad0f09a0f2fc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
-      "title_ko": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
-      "url": "https://zdnet.co.kr/view/?no=20261218074044",
-      "ts": 1797549566
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "6K Inc. to go public via SPAC merger at $550M enterprise value",
-      "title_ko": "6K Inc., SPAC 합병을 통해 기업 가치 5억 5천만 달러로 상장",
-      "url": "https://www.streetinsider.com/SPAC/6K+Inc.+to+go+public+via+SPAC+merger+at+%24550M+enterprise+value/27492281.html",
-      "ts": 1797549569
-    },
-    {
-      "source": "한국경제",
-      "title_en": "러트닉 미 상무, 엔비디아 스캔들 책임 베선트·그리어에 떠넘겨…트럼프 내각 파열음",
-      "title_ko": "러트닉 미 상무, 엔비디아 스캔들 책임 베선트·그리어에 떠넘겨…트럼프 내각 파열음",
-      "url": "https://www.hankyung.com/article/202612187703i",
-      "ts": 1797549664
-    },
-    {
-      "source": "WSJ",
-      "title_en": "Opinion | Sam Altman Can Save Us From Himself",
-      "title_ko": "[오피니언] 샘 올트먼, 스스로가 초래할 위기로부터 우리를 구할 수 있을 것",
-      "url": "https://www.wsj.com/opinion/sam-altman-can-save-us-from-himself-da47e97c?mod=rss_Technology",
-      "ts": 1797549667
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "South Bow to buy remaining 50% of Grand Rapids pipeline system in $640M deal",
-      "title_ko": "South Bow to buy remaining 50% of Grand Rapids pipeline system in $640M deal",
-      "url": "https://seekingalpha.com/news/4684172-south-bow-to-buy-remaining-50-percent-of-grand-rapids-pipeline-system-in-640m-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797549829
-    },
     {
       "source": "글로벌이코노믹",
       "title_en": "[김대호 인물] 마이크론 HBM 컨콜...메흐로트라",
@@ -15004,6 +14969,41 @@
       "title_ko": "연준 윌리엄스 총재 \"AI 관련 불확실성, 시장 변동성 유발\"",
       "url": "https://www.financialjuice.com/News/9900801/Feds-Williams-Uncertainty-around-AI-is-creating-market-volatility.aspx?xy=rss",
       "ts": 1797601414
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FED'S WILLIAMS: DOESN'T THINK MARKETS ARE SIGNALING RECESSION FEARS",
+      "title_ko": "연준 윌리엄스 총재 \"시장, 경기 침체 공포 시사하지 않아\"",
+      "url": "https://t.me/marketfeed/1099785",
+      "ts": 1797601456
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
+      "title_ko": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
+      "url": "https://www.yna.co.kr/view/AKR20261218177700003",
+      "ts": 1797601524
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
+      "title_ko": "에버코어 구하 \"일본은행, 연속 금리 인상 가능성 낮아\"",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
+      "ts": 1797601526
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "日本核电站抗震数据造假 民众要求“废炉”",
+      "title_ko": "일본 원전 내진 데이터 조작 파문, 시민들 '폐로' 요구 확산",
+      "url": "https://wallstreetcn.com/livenews/3217685",
+      "ts": 1797601529
+    },
+    {
+      "source": "매일경제",
+      "title_en": "옵티뭄뱅크, 플로리다 뱅크셰어스 인수 합의로 탬파베이 진출 기대감 부각",
+      "title_ko": "옵티뭄뱅크, 플로리다 뱅크셰어스 인수 합의로 탬파베이 진출 기대감 부각",
+      "url": "https://stock.mk.co.kr/news/view/1220355",
+      "ts": 1797601588
     }
   ]
 }
