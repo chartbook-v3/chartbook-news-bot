@@ -1,26 +1,6 @@
 {
-  "updated_at": 1797602082,
+  "updated_at": 1797602252,
   "id_hashes": [
-    "6adb5cf362ea562e31e7a31c1f49d706745a5ad9b891c99b3535082bdfbae5a3",
-    "3b4915c71f226b4eab626518adce2d27f246ced963182f2d051be5f2bafb7206",
-    "a422e72ed306e0df01be1354e502328f5dc7918446a7cbd16fac996fc160301f",
-    "15ba033bbce2a6163ca304c63c46b9479a2062280db6374925c069e3dbfe349a",
-    "4b617f5ecbb625e8e727c8e76d79e2a869cf1f5623ea9743014e37541b4c1120",
-    "b7a8795f2e10cede8e9839d71eca29dbe2e473195a3a91f2cdf1fd6456ac3cf9",
-    "85764c7e08663f0d2a5d72feb7505d86e724cd0fd79112e894e351475aaf8b6b",
-    "c6e42be6c7e0a755f2a26a3debcc48d28da29e2c128ce565167d3a178370225e",
-    "a81e72c233114cb5e782c3930bc57021c97baed178f8c489ea6cc1e5615ccbb4",
-    "72cfc73d45f7d4a0a1709a8ef5858d75942e15c30a158b41d7f51cac8b83e853",
-    "a8d504c91dbb85fbbb19a3f6659b01aba0b1031d531ea680e674c6147fd29737",
-    "ad3fa21270d666269151a01216f52c53e2b90139e2b39b9e67c8f82a5971093c",
-    "5e9def5ac83bae15b033492fd7bff23445f4a67e60416d4ba7fd4ac67a7da5d8",
-    "79922981c0fecf8f855e1b2c48b72b174080666cb980fb6f389b4599d22390c2",
-    "25ab98e60409a8dedec095aa7dbbccadf172cafa1c9e8d2370dd9fa7dedd97f5",
-    "c52aa844707c86f540991f945dabd6e27907c2b302cff8a876984f1ab6afbdf5",
-    "b460303c8ee5a0863f4a3e72b28789f87f769d0b07bf2c7c4e988d120932a463",
-    "d127b22e821792dc42f3eadd2424c81c6a3de856abc2423340c176ab001f6ca6",
-    "d75d16befaf1ed4e67e14ac127b41b63e9128313fd332b16439d0a8781a12b72",
-    "8b135f856774496e947bf26163e9dce9e2ac1bb33268801d818d46570a2a7979",
     "59ca80c31e5c48554ae4c31d8f2a51d50e893d204d1fb1a1a23e691c2717b69b",
     "6b01723352778375f2bacb57322a508763ba88ccdf44b2632905e226ebdedbcb",
     "a06ba33b8394c039656adf5362efa944714ecfb4e027082fac5206bad0d12f1c",
@@ -4000,27 +3980,29 @@
     "92ecae827946afe0f0a6ba031a5db5dd0239776cddb33843b6bc9dbe9297afb0",
     "8ab0f9cfa997eeb12d37a7d754519b17009d83fb083e067daaf9387ff886c67d",
     "7dab8c512c17d810c5def1d4f8df6158351b82fc01641b5acc819cb1e84205aa",
-    "81fc075613ebf17a3b5e0e0eeab05b7f99cdb977514692a05045d02aaa95647c"
+    "81fc075613ebf17a3b5e0e0eeab05b7f99cdb977514692a05045d02aaa95647c",
+    "37abdb5215eaa33a7e2b993f99933331418fb85b34aa8a6c60aa7e6222274578",
+    "882e2c368f421982c694fb22184873b2429c519250bbaf8c965763639c79f21e",
+    "53258172579d8f11c354c540199b454f1601ff63b368a6959c228fb3b6f7d85c",
+    "d64131c97eb29d5e12a81144b6e18c6f9a8310985363a85e04d036d233f35569",
+    "fbe7080e7669c3838d04d63046ef3ee23dd38d0c614a5795a9bff505244ac847",
+    "b9efe559eed13bf6c1289093d080bec6dec17a18bdb72a9971a16e6d7675016a",
+    "1574d30a8a53dfaf03fa37d3b78ae42dbcc1446617d7368797e851610743e470",
+    "c4edf9866094a124262d0956bd79dc607f4e39954af6442ed95edc39046ed323",
+    "7174ae5eff2e6f6023908cf8f87ee0b810150ec09043d3f4c8e70b202d6e99ac",
+    "9af1e93adc366274b4a05a6f0b0b9e0b879efb09c7c9b8592eaaf6ffb673d78c",
+    "a499af943d6fe89eb82dc5eab2e6752c7e389e3ad997fa4c16251d44d9bc73dc",
+    "c129ecca272afd78b10837e5531bea8b9d9697fccdf0efe6f1718df3b1dfd1cc",
+    "df0fd091df30e5bad7169ca39fdfbf93809ec5063fc1c77d4634fff960074f21",
+    "5644063fd35a4943497d4dc2b52c4ac949d80a8f00499def1f7d6aba8339ca65",
+    "a8e470fb7717123088f945bf64d509b550cccaf4c5c7987d8ab55bee4720b727",
+    "6dbc32f6f835039f7d2950e463e987aaca65e80e5d83bf2103795b1fd914d4bd",
+    "81957e2e2f04a65e71b261496895210ce03620a1c9ffb2ce666d3220cf2b75ed",
+    "50806f7677ba579fdd994ad0ba4f1d675bf8bc051d4df24629a7f7437af6eecb",
+    "fe8064947a20afbcbca55dcd5dd95f41e6f4784bbe5aa6403a0de454f8139a93",
+    "d2a811cb1c2be3f8e235cb106c3310f599a0d86b5aa90b8585547fff7e5308b5"
   ],
   "title_hashes": [
-    "3ee43606db89458c96d6315b331e6c102402e9515fe31e779e4db3e6bd3cb398",
-    "1f271828c0f9e9ca527742636990539afd64c5c42b6ce0c13b460ca9b0477a00",
-    "d83cecff85e8799ddd87c8a47399ef29a6c1c164de79fc3891ae7f8fe3d18e6e",
-    "e0be67bc10666b63f1cf1eb5cbe7cfd853a444d8bf21cb9681feec2f84258edc",
-    "0ec5a8c602409bed02896ae3111ffaa1276694afa07098aefc4ee11b1e8a809d",
-    "bbf63b847fb46d935f08b6bd06e314ac8ba3c9baa58dc7b635711decc2dc6858",
-    "f0bb55ed0ef134a93b27dd47b0042691c27419773be0f48e4a0c669b6af10f6b",
-    "101ccc4ace06a9f719e3ab7483f5f642aca7be29f0bf251ec7f81b6f2514f584",
-    "bf482e189ab98a46afbebff6f7aba0b30b6c34aec298381aa975a30388c567b0",
-    "a82eaa2dc8c0a9b244152ced73e876e5ff152f5f1b64529331b6f3904af523ac",
-    "c08b947fa1f7cda04acb00254454abe4670c9e21d0b33535853d690f230ba712",
-    "274bdf1fa1d3831cd2ff03b6c8a8e75ec588e64e3422acd335d0640fd1fcf2cc",
-    "eafd49a2aee822787a481d9b507f8c5489e0ea75e59445264a0bbc38c334d8ed",
-    "11486bb2abb4f638a85e6b8262c1e39fb3cbaa78daa0a832cb004b2f91cabb6c",
-    "1223f06e21fedbf52c903c175742ff39eac253c1e64fbcb5b29096c60d2f312f",
-    "c26d990efdd23306c47786e62b9831338e077a8e8016b1ba18865c1782d7c555",
-    "14fd9f79c5d30375c84fbf5719929c39385dc2cc50ada930ef7d03a1a030d9b6",
-    "359a8a97ce7b456b985f02eb087c2b515ff3d0feee33a660bcce5f8950bdc8e1",
     "9527f82ae55946804e6580dd4cd5fde47c99cf4d3d026888be1820683418486d",
     "848ecd1b139a1188c2a9e4ad91590e15aea590a164a7c5af7ed910a50dca3b35",
     "6fd6c3e14c82b392f24c629837b7931cc50f7a486464bff5cc1a70257f2b902e",
@@ -8002,44 +7984,27 @@
     "f59ec9652a53b83119be0724f63bf724a1601c2f457077d6ad56d7b8ec78f65c",
     "e9884b6e2e8b118021518caac18bf6d3526d1cca1dc4893575f65267336f12e3",
     "9c5e7bef56e9657eb51f0dae2409952914d524a37030beefb9ceb8f05f0ff656",
-    "4d29c565ee1618d2af6453e663611978bf9ab69c004de3b554c41d076a69d84a"
+    "4d29c565ee1618d2af6453e663611978bf9ab69c004de3b554c41d076a69d84a",
+    "ebd607fa1a15b2abe5421d98270ca4ef9c99d5534aa101014d76b42d8f8f85da",
+    "f5334455296c8356137ae554458fbf5562cff1f0df122c938b4e11dd1ddcc505",
+    "fc3faea00b9fabacf3f6fc90362ce24c085185b3243716433b2a3bb946cb529d",
+    "67aca6350823148d130920d5e5b57bd6b2bb4cf3890aa35ac2182efc1e77e04d",
+    "dd846c77ac7a55cb001240b0004f6b99aef654e33675d18542c881139c2b0ce7",
+    "1092d445d14a2d0520d446d02d846907a01b48e415917dabfbbe4bd48bb68572",
+    "5a4986d9b4c50bc8ab436f7c3207d5c6832cc71389dd2cae1a09e7632cb533fc",
+    "4efba1259b1cbcaf1bff771bbade4dd2355254e983a4f03dcbb34d8c7bc4c9b3",
+    "eff49f40fef59f82d4e58a9c9643a22a66cfad6c184ee15df26c4e9af2f3d33a",
+    "6d9217df826448d338d065edde0e024c129f8f7a0bb2bbb72a570ffa78a29be5",
+    "dbab90c9009ff0fcf8185e1f476fadb59b5bb8fe5be1d9a0d4b2454006f3290f",
+    "39a0e39dd656d0fd39759e777f1a558757fe230ab2581e8ffb77005aa1b5ae58",
+    "e481d6e958369947116f717771926ecfe0d86d41bab94c86467b4b95faeeb10b",
+    "233be7a5e5d2fe3a87c2d89f42259c7cdbfc056807bd26790ac327d76a7e8749",
+    "3ca40a7e4c55f94ccd0f4e0bdd2c231e4c9a2af4c34c4f90f6c125084ab2dd6a",
+    "9dca78736270117da5905f8658328663a30bbd5efd38adc7d1cf89572af63a27",
+    "4f5782c7cb60b87255ee00a8f72af04c4595cd98e671708fdd3a76c79a271e64",
+    "897112778a5fec74f9e9551bb2d8b0b8d0a7feac42cf1633166366a2ca23295a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia Scandal Consumes Washington in Lutnick Hearing, Signaling Rocky AI 2027",
-      "title_ko": "Nvidia 스캔들은 Lutnick 청문회에서 워싱턴을 소비하고 Rocky AI 2027을 알립니다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-scandal-consumes-washington-in-lutnick-hearing-signaling-rocky-ai-2027",
-      "ts": 1797550217
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "日本11月CPI(除生鲜食品)同比 2.6%，预期 2.6%，前值 2.2%。",
-      "title_ko": "일본 11월 CPI(신선식품 제외)는 전년동기대비 2.6%, 전망치 2.6%, 종전치 2.2%를 기록했다",
-      "url": "https://wallstreetcn.com/livenews/3217162",
-      "ts": 1797550220
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "\"자연을 보고싶을 뿐\"…美국립공원 입장권서 트럼프 얼굴 빠진다",
-      "title_ko": "\"자연을 보고싶을 뿐\"…美국립공원 입장권서 트럼프 얼굴 빠진다",
-      "url": "https://www.news1.kr/world/usa-canada/6390992",
-      "ts": 1797550278
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "KB증권, “2028년 반도체 공급 과잉 우려는 시기상조”",
-      "title_ko": "KB증권, “2028년 반도체 공급 과잉 우려는 시기상조”",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/18/GVQWIMRYGRTDOZBTGVSTGMRUME/",
-      "ts": 1797550280
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Japanese Core CPI Nationwide YoY Actual 2.6% (Forecast 2.6%, Previous 2.2%)",
-      "title_ko": "일본 핵심 CPI 전국 YoY 실제 2.6%(예측 2.6%, 이전 2.2%)",
-      "url": "https://www.financialjuice.com/News/9899748/Japanese-Core-CPI-Nationwide-YoY-Actual-26-Forecast-26-Previous-22.aspx?xy=rss",
-      "ts": 1797550283
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Japan Nov nationwide core CPI rises 2.6% yr/yr: govt (Poll: 2.6%)",
@@ -15004,6 +14969,41 @@
       "title_ko": "미국, 일부 우주 관련 품목 수출 통제 완화…임시 규정 발표",
       "url": "https://t.me/marketfeed/1099795",
       "ts": 1797602081
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia will charge $5 per GPU-hour to rent AI servers to its customers instead of selling them to curb smuggling to China — cloud providers will get a cut of $3 per hour and profit sharing above $8, but Nvidia reportedly retains hardware ownership",
+      "title_ko": "엔비디아, 대중국 밀수 방지 위해 AI 서버 직접 대여… GPU당 시간당 5달러 책정 및 하드웨어 소유권 유지",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-will-charge-usd5-per-gpu-hour-to-rent-ai-servers-to-its-customers-instead-of-selling-them-to-curb-smuggling-to-china-cloud-providers-will-get-a-cut-of-usd3-per-hour-and-profit-sharing-above-usd8-but-nvidia-reportedly-retains-hardware-ownership",
+      "ts": 1797602109
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Arqit Quantum Stock: AI Drives Six-Figure Contract Opportunity - Arqit Quantum (NASDAQ:ARQQ)",
+      "title_ko": "아키트 퀀텀(ARQQ), AI 기반 6자리 수 규모 계약 기회 확보 전망",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64287503/arqit-ai-encryption-contracts",
+      "ts": 1797602238
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "EVDANCE Launches Side-Exit NACS Wall Chargers as Christmas Approaches, Offering 25% Holiday Savings",
+      "title_ko": "EVDANCE, 크리스마스 시즌 맞아 NACS 사이드-엑시트 월 충전기 25% 할인 판매 개시",
+      "url": "http://www.streetinsider.com/Globe+Newswire/EVDANCE+Launches+Side-Exit+NACS+Wall+Chargers+as+Christmas+Approaches%2C+Offering+25%25+Holiday+Savings/27493643.html",
+      "ts": 1797602244
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇨🇳 CHINA-BASED RESEARCHER SAYS OPENAI'S GPT-6.3 ASTRA HELPED HIM DISCOVER A THEORETICAL WAY TO CRACK THE CRYPTOGRAPHY SECURING BITCOIN.",
+      "title_ko": "중국 연구원 \"오픈AI GPT-6.3 아스트라 활용해 비트코인 암호화 체계 해독 이론 발견\"",
+      "url": "https://t.me/marketfeed/1099797",
+      "ts": 1797602247
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Darden gains as Olive Garden sales growth supports higher FY27 outlook",
+      "title_ko": "다든 레스토랑, 올리브 가든 매출 성장세에 2027 회계연도 실적 전망 상향하며 주가 상승",
+      "url": "https://seekingalpha.com/news/4684365-darden-gains-as-olive-garden-sales-growth-supports-higher-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797602251
     }
   ]
 }
