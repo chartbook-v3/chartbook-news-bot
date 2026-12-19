@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797717420,
+  "updated_at": 1797717572,
   "id_hashes": [
-    "9992151960ca5862943eb553343a216548aa54aa2cd496752e6a6f1bdde735f9",
-    "40a24cee7f0ee2c2e8f4f2834c8caddd8b5cd501b4f59040453fd4a05f00c8e3",
-    "3bcf5e89bb17ad0a8d4f894a2a75a151ed6d8fc8cf52b6671dc449e64e5d693e",
-    "177d8e2b2db4c7214d26452a4311d893c25dbd6fd750c54d16a70abb36e56806",
-    "3846a8c5a294723cdfb8bfa548dacdf56c576d96fa9d3a582061426441dfc89a",
-    "eec730cd65727c4239049828ef344a72e4bf29b6ca3b697ec2807575e728e4d4",
-    "2afa3cc7dfddaf7863130c2de84b0c2350c99c7b1ab8b77645e54c7dd376f07b",
     "9477ede9c1b14ca5e27a2e452b35812db34d3cf7d319813f6a3d5d3d27abffb9",
     "851fb8edb5ffd0c9a0a1ba776f673e1b9ee7f60e1ae0f00b24614112c12c7096",
     "34c94fd2d2cfc57988294da3d55ebff32b6e3248badf5888de584150c44ad385",
@@ -4000,15 +3993,16 @@
     "c44eda95c988d0d73f622920e8d80840972e9f4b12725db66ed14bbfdf2b70db",
     "5c46fd75ba34e01cf470002152ff15c4b7d297f56546f9e0620a58542e7dd6b7",
     "346181f8cde3c560d0b89cd8cdf9bf7529402d1f56b1cfd5837d0f5ce76a1cc2",
-    "6d0e80b5be26bdb3cc371d660bfe7fd54691df7dec16568e2a4dc39b5450920c"
+    "6d0e80b5be26bdb3cc371d660bfe7fd54691df7dec16568e2a4dc39b5450920c",
+    "e4e005c309ce86bcce633a9df263ec32242b98053d3f55aa4564f8f28724b535",
+    "322ddd517151fc6ab32f391f450214abffa4a7318f99d193940ace84a750b1c2",
+    "ea788f7a878f68336a5097a576efd9a4b250344be06fa466de009de70c548cd6",
+    "e3d675b3c8a68fb1aa17da2cb72e2e2354c5a5e5837214e4f99c85577207b850",
+    "390e294338ba1ecedfb7d2a6b668a4ef9ab2585c363a5f9166f43222b510cb4e",
+    "cd8ec4365dee495a2fdf32f1644517efc8a33cf28aec814954c1eb408c6def5b",
+    "bc27586c6184638bb992c6b61e0ed56bc0eb11a11f17852e4d979f20f9813ea0"
   ],
   "title_hashes": [
-    "d68110ff9447a600cfeab22e4792ea8b75d366f3800fe9489b609fdec876091d",
-    "ae9a944ac4938573d86648abb678ff036a77576a7aa97e324249d02924259d6e",
-    "08920d6e1f32cbb73e2ecc670eda5ff8249b97dd4c4628c3531434d3dd80795b",
-    "f40c57d2550ba03651b70c5df36584405711f3c2619b56da5f8d08f3c04adfa6",
-    "b09ccc80962b6fc8e506d7665230d3ea7f2a8cf9a9cb4a7e8c932fb53f0e145f",
-    "29e338e389c74538f7b42983fe02ed8a8d9abc1d6fd1b8a98f59ef6021509656",
     "b961251ad8292187bdd3cf1d4948d77d681f75c60075417c9c088b5f32b4c2d7",
     "c52b8ce5d89f52062e714a5c7511b8d0f0e12c87c1de83473758ac11eb7a6da2",
     "8654e839f1c0210ccd9ef8735765c6c3a9628728b3522e89fdfa71983c85955a",
@@ -8002,16 +7996,15 @@
     "79ccb4b31dadc5c59e1bd056b916672490c2b3d295a598f02d61ab44b02a94a9",
     "41b0d77704aafb2cf557f803ceeb9178970b6e2040444e68d8ad9be0f06353c3",
     "c6eaecb68d8be8bcdba12ff61c795c942c984ee84529aaaf2b34f881605345dc",
-    "07648f2bd202770da0f608e328898039084b538cfc34bc36f43edaa2dabae067"
+    "07648f2bd202770da0f608e328898039084b538cfc34bc36f43edaa2dabae067",
+    "b8bb71c8540026a6fc8f33557ae1dfa6989dd7d318bafc385f5527c422990c91",
+    "12fd2975c608a05d1e426f0eb447bd447bef2c8f1d55285a8c53802a064203b4",
+    "b6bb994e9e917af366fe73495f5b32d8f901e7089dfc198176e09712b149a466",
+    "0de426ff3aac2a4e2fcd5385f1a1bf0b6cd5b90de38e50496cb815e10cb5a423",
+    "1d0e9ef5c2ce9399a4ca4e042e018e54b5b1557e2f84f18e97623ed32b24f79e",
+    "67a84429f27b5687aa0de9ad855420fa2c8121c1d4371273e3d1b3150443b066"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "스털링 컨스트럭션, 버드송 건설 4억500만 달러 인수..내년 1분기 완료",
-      "title_ko": "스털링 컨스트럭션, 버드송 건설 4억500만 달러 인수..내년 1분기 완료",
-      "url": "https://stock.mk.co.kr/news/view/1220346",
-      "ts": 1797599755
-    },
     {
       "source": "매일경제",
       "title_en": "아이푸, 이동식 충전로봇 업체 인수..1190만 달러 전액 주식 지급",
@@ -15004,6 +14997,13 @@
       "title_ko": "한국세라믹학회 엔지니어링세라믹부회(KECD)와 차세대결정공학부회가 공동 주최하고 경북·구미 반도체특화단지추진단 등이 공동 주관한 '2026 차세대 반도체용 웨이퍼 기술 포럼'이 지난 22일 구미시 금오산 호텔에서 개최됐다.",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTVpaWi83c0FOL3NKSTVITFl0VU41R0Qrdk9OQm15K1R0eGVnN08vbzNnT0pjUjV2R3hiWTdoenZ3T2taeGFmZkpBVE0xcXBLQ0dhYU1wNTJ0VnlPR0JSbm1nOHNLVVl4eDZ4bzNIaSt1WnRyeWRodUE4d1k4Wk9OSjl3WUtqKzlVeVR2cVFhL0hCb2Zxb09pcHV2dWxBQ0JjYzJobHJHSVhCbUpZNHBRYVZ4YTBCdkU3MTNwUmFPNlB2NXR3a0J0MjVXUFJkNVF4TVJQVmRGSFZLQTBweWJqVVNBNWNKTWd3TnZhQWlIYmFRU2NZWEY3RThFbDBFaHN1REU2b0htdjgvV2U3c2pXL25yL2pGVVJmNVp5NGRnUzlRQmtWVWhlckY4TjdUcnk0YjdrNVRCR3RPblJCVEJuNlFWOWQxVWtGRkFDT2RRTWFOczVRZnRxZ2ZrMVpnMkkwR2dPTzkxdEFpVVRBdEdLRDh4NzhXQ0U2UjhnY0U2TEo0QUhpTWxUMHVzcUF2VWZPRE9jcVpMQlY2elJsd0tjMWJ4Z3RRNlB1aFRWZG5VK1lqQlNhSzA1KytKQk9wdFRCc3pvQlpNWlhERkVkSVhhVTF5STQ3UFhuT0xIQ1BRMXBueFM2UUtxSzAzQWdpbmN4dkltRzBqQXcvN0oxMjBONXh3Q2MvODg0VW5PZTVOZHJJM1QrZS80bzQxSjkxbnQ2NEhSM2JuYW1tUVFBcWowb1RianU5dDU0MCtXOFhqRVVvbW41dXcwY0xzWnpsWTc5TmlKRUFDZjlvTE03MkV1S1NyaXRBYjVCemJDeUFzcHNUYjVGa09Gam44SFdRN3ducGlmaWFWYXJSckZQRHJkR09xSWZsODZwMUZwYjlUVWdTZUZmVGFYK3k1UHhrZjBFNWora2NuOTFHMUdGbUY4MDFQKzZhelpXWmhMSUFNK1ByZmZyWE4xbXdvbWtHOXNKN2xyWlN0cmt5YUpNS05pZUNYM0Z1QVl4YitSWjdqaGF5b3dUekE1dVV2OHg2amx1RmtWUTJTVlBQd1ROTFh4OWZuTVlUQUR5MTZ6SVZDd3dTNUp2eDA0c0RSWFZkSDFNaVdtN0ZSNTdRMHpQVTlmZmpYUFFFZ3czUlNvUEI3SGUxZEpjSTJWbDZZeFRsSDFndDZnPQ",
       "ts": 1797717419
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "골라 담는 마라탕부터 AI 구독료까지…정부는 물가를 어떻게 잴까",
+      "title_ko": "골라 담는 마라탕부터 AI 구독료까지…정부는 물가를 어떻게 잴까",
+      "url": "https://www.news1.kr/economy/trend/6392042",
+      "ts": 1797717571
     }
   ]
 }
