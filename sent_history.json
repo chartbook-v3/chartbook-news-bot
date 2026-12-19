@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797685610,
+  "updated_at": 1797685765,
   "id_hashes": [
-    "4a0326ac308b843169ea99853e801ff67577fa8bd4d20d564ba9c2ad2be84a41",
-    "91957e9af83bb4a92b42ea16cc075607d90402e32afc0adf5544f4bf332ca183",
-    "10b4c75d89d473a1ecf835cfb5d625386d3c193f06f259d7ee33fba4ce8e0f7d",
     "8a1b571823d5c28fcd97ccf009828ddca9ec0e0cb75fe7084530cf8f33935455",
     "8ab7adea6db1bfc2d47089a9496bc2be70205dc91a96e8ff78e156f50362326c",
     "069d87c58a8a97a965ac8e7b2ff3f3c197b3218ee6cdb771bd02367b93ae5622",
@@ -4000,12 +3997,12 @@
     "a57cf0c8b57a583dafed97e85a7c27f9af5963538caf927f9a5e8e15e0df2dda",
     "a6ace7936e6951cecb5a053282922affa858209cb1bbadb45d44180cb079ac91",
     "f36e4672b4b06016d37bd8dbda1116894d818bd547f0247a6c689a5672ca2764",
-    "70d1446e839e7fcaac972797b71c934e2d87390a35f717e1579e1cc68010e519"
+    "70d1446e839e7fcaac972797b71c934e2d87390a35f717e1579e1cc68010e519",
+    "d50d0e9f51ffbf1aa563b6e4d28363d3aac86b7ac4a9514f1cab51490880c590",
+    "63fd7c2462287990dbe02ae87a4bcd1a493aca0c36ef4a63205e24e8d911cc16",
+    "6a28903149649e28afa6422c65673628b074e115940d7b35a86da5d683ee0ae1"
   ],
   "title_hashes": [
-    "bd411299bc527db3b8507d1e57be4362f342a924bcb19cb3ab13577e61497ec2",
-    "a77c8b1bf2f8fadba3acfc0a129d77cff695bb93181181cdf5de3f6e200ed996",
-    "2262e8cf68a56ec65663536d82e7d2c02871a7c65a61bd84311cc40d13e8a6a8",
     "9f576e591d724a7bd29b4f253d9a845c6ebcc9f5df8c7b44ba5de7c0c6edcfc1",
     "e2dd08fde8a7f2f5b71ed9f593951c2d6031efe3d1cab542fae20f042bd50ac9",
     "ff11002add8063239da37684cd2bebf01b925ccf3c7d57178d2f06fa5e817785",
@@ -8002,16 +7999,12 @@
     "3824e3f8fa412ebb6c55150c273119c84f49ff51e51c27234501c9a5ca6cc0fa",
     "cdac6ea533a149ef0feef7fab0e2e75d8a573a78fab8ad47fee9a4e6e7878ed0",
     "691b478a79922b3f621b7629ab40941422a198393165deaf619291c2dd8c8e65",
-    "9f8cd733f619048a9f699ef7f402d630c565da8607293df3f9da6a7bb71c6a55"
+    "9f8cd733f619048a9f699ef7f402d630c565da8607293df3f9da6a7bb71c6a55",
+    "4e72bf982f95ad0fd4c9de20a4c0fb5f433246a9c3ff6439e31ddac435626c09",
+    "2892c7e74421117dcb4336d1eeea1f453dba439dafd44e0010a7500e3c29ab0c",
+    "cc5af3b7cc90a9167bec4bd7b8579da0b0f63449a67ddcbfc50f01e81bfb67df"
   ],
   "recent_sent_articles": [
-    {
-      "source": "딜사이트",
-      "title_en": "복덕방 1000곳 늘었는데…월평균 매출 503만원 그쳐",
-      "title_ko": "복덕방 1000곳 늘었는데…월평균 매출 503만원 그쳐",
-      "url": "https://dealsite.co.kr/articles/174940",
-      "ts": 1797587226
-    },
     {
       "source": "StreetInsider",
       "title_en": "Raymond James Reiterates Strong Buy Rating on NVIDIA (NVDA)",
@@ -15004,6 +14997,13 @@
       "title_ko": "벤징가 선정 이번 주의 강세·약세 종목: 마이크론, 나이키, 이리듐",
       "url": "https://www.benzinga.com/markets/market-summary/26/12/64325772/benzinga-bulls-and-bears-micron-nike-iridium",
       "ts": 1797685490
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Can Trump Sustain His Embrace of Xi?",
+      "title_ko": "트럼프, 시진핑과의 밀월 관계 유지할 수 있을까",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+      "ts": 1797685703
     }
   ]
 }
