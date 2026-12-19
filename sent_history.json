@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797699259,
+  "updated_at": 1797699419,
   "id_hashes": [
-    "812cbc352493fd01c84d60c96e3ccff6e310f19c18365ca9794531400e23c8e5",
-    "e5e4d398a2c71e260e85907bc3f037e453f1101d5de9282813c9af674b0b2e87",
-    "0ca4504040c69e4f6258653debbf8bf68149cc049ed60ed5e6b7f7362128864c",
-    "dd70b32b617c13e337e9735e64e63916cd2a32f31a297353e6197a4a2df74d29",
-    "8a87f7f0311e68c815d42953d7473fe832f9092afa60c3b2901be06d373632f9",
     "95c82e3edb4cffcaa0f7dcfa478563366b524be6d621d1a8501da65a80ae8597",
     "3cd702357ba912990a3c43f4135415e42ab1ecffaf0275e37fbaf876d89ce461",
     "c24f6d96e623e24ebad152a8e4709270d1031ebadc120e2481b62c222cc92e65",
@@ -4000,14 +3995,14 @@
     "90de090dd512517f5a6e2256a966838d7ca9bc98ac7285deac0d8e6156ca4b63",
     "575b4ff1cc289688ee05f723cdaabaf854ec412292243b4ea0cfdbcbaa4fbbf8",
     "318169be7c57b5d3727196a5fd61a53d3fadc46c7fe63b0b79d8bb90355830d9",
-    "5a7312e1094f3838831fa36c2dd7b773aef893babc465a7f9d8869e6ecb7275f"
+    "5a7312e1094f3838831fa36c2dd7b773aef893babc465a7f9d8869e6ecb7275f",
+    "4655272bd3112b41c2a859a405bbdca5fd7df1ebd8df9e1ea3b86aaa9c688450",
+    "3a2b36cb986b61e8bd1a503755ec7d09f18418815a746bf7f31903b01fadc06e",
+    "52b25af62f92d14eec13725a81cca29a78224c6fbb371ac3a08b58b75a666bfc",
+    "ef5f0ae57eb8e751fcc1f0194fdf5aa85ac7c0abed8bfcc1ab051a1934027b6e",
+    "f0e94468a1a46321c0b0d6927a125263bfa3b5a9b546d9ea4fc63fcaf3960cc9"
   ],
   "title_hashes": [
-    "00dc440fa2a5ce11e4193ef661b2ab7295b63bc581c66cabc39fdf5a89e03358",
-    "7c7d9bd834b73e06217fff9a242f2ce41313178b5614defa6c9312c540dc3e75",
-    "4c0daef1eb29638c1f2c96c6b258e6aed2f079e7a5161681dbfce0e661e7df3b",
-    "1cea4a0579b6e028da0179808499927ebc174f388c418a8c0d2a18262ca09aa1",
-    "b9c0744504a2ecdd230613901b6900f5eaafc4d0791023bc78b6b251205aa237",
     "d6d32071e5c9948eec92ce5a4c1f68448bfeaec39f2d618626b8526403ebe77f",
     "428e2b6214b2a3f676f39453c7235c9df9b745ac23aa9169a3edfe8081f82d0a",
     "b1b2e49173246c1c181ce702196851c9b3640606f25e5be4b2cc367d176cfd81",
@@ -8002,23 +7997,14 @@
     "619fbda2dfc1aa0da21751d90469cdf0aa51f10888cc9d05a2478bd4521f0851",
     "66bd4bf532c97148919d923b29470be6c8cd0029460ec66c58c3bb6db1c5ef0c",
     "d4c3a96f51173de1c2db9961ed9c083aa5b5ba45e5263298321bbe20ca9aea47",
-    "391c8f991a86d4024a60fa4427de6df48db08f4f7ddfa5d05233f9a910ff6ad7"
+    "391c8f991a86d4024a60fa4427de6df48db08f4f7ddfa5d05233f9a910ff6ad7",
+    "bcca94c6f410a437ec268a3ca77987a1b52a036e4ab48fb62dcde2b7144e1104",
+    "e770834007ac9d1267d819a5afea9812cbd166abd93a8dd991ae50b7aad9060e",
+    "05b538f5826e6a05cf0844997e8b8b1c53ed713b890f59723d9576a295e84ea7",
+    "adfc15f76253f81f653a1fbccf11523489fd78c0c22e12a9fe5bfba5a24c7cc0",
+    "189db2a8846c25f1ca6c88efc53bf7d3215d8d8341097d2216b988d27a7221f8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "China Has the U.S. Over a Barrel in the Fight Over AI Chip Exports",
-      "title_ko": "AI 반도체 수출 규제 갈등, 중국이 미국에 우위 점해",
-      "url": "https://www.wsj.com/tech/china-has-the-u-s-over-a-barrel-in-the-fight-over-ai-chip-exports-dc17028f?mod=rss_markets_main",
-      "ts": 1797592113
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "证监会：积极助力稳就业、稳企业、稳市场、稳预期",
-      "title_ko": "중국 증감회 \"고용·기업·시장·기대 안정 위해 적극 지원\"",
-      "url": "https://wallstreetcn.com/livenews/3217591",
-      "ts": 1797592116
-    },
     {
       "source": "Bloomberg",
       "title_en": "After Dropping Megaspeed, Bain-Owned Data Center Cuts Another Tenant",
@@ -15004,6 +14990,20 @@
       "title_ko": "블룸버그 TV 'New to The Street' 785회 오늘 방영…로드젠·메탈스컴퍼니 등 출연",
       "url": "https://www.streetinsider.com/ACCESS+Newswire/New+to+The+Street+Show+%23785+Premieres+Tonight+on+Bloomberg+Television+with+Roadzen%2C+The+Metals+Company%2C+T-REX+Acquisition+Corp.+and+SyncMeon/27497797.html",
       "ts": 1797699258
+    },
+    {
+      "source": "전자신문",
+      "title_en": "스타십이 발사대 로봇팔에 거치되고 있다. 사진=엑스(@SpaceX) 캡처",
+      "title_ko": "스타십이 발사대 로봇팔에 거치되고 있다. 사진=엑스(@SpaceX) 캡처",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUXJiSFVDcmt3N1hMcTgxazRVUHRSQnlmQjFzdXY1aUxvMW9KVm54YzcreDUyMkN0OEhqa2VaeXhzSlZyQWNOb2hHYzh2M3JidUUrbVhYY1dsb0YrT2F5aXJpekdwcDhoejc1K2p4WW9sNnlRb0V3YmQ2SHNiOVVnak4wNFE1WDVRRzI5VE55K2RnYUZWVmR1eGpKTHVzR0hKaXBxYllVSWR4SHpRNDNiMy9iMW1YeHgzK2wyaUs5NysrWEcwLzQ4aDl0VFpwdTAvTERvVjJ3cFBqYldnazg2R2J1bSt2bTFCbnBtVVVHcHhWZVlxRk1tMXlodkdhZ2U1WkpYQjZGZ0NlMy9TOTdwa1lXSVlGalRnd1NRaXYySVZXdnRwa1IwaGU3U1RWelYwTms4RHphTjlCNllvZHFoMzgxVlkyZ01QUT09",
+      "ts": 1797699415
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: ELON MUSK'S STARLINK TO BEGIN OFFERING INTERNET SPEEDS OF NEARLY 1,000 MBPS TO HOMES AND BUSINESSES IN 2027.",
+      "title_ko": "일론 머스크의 스타링크, 2027년부터 가정 및 기업 대상 1,000 Mbps급 초고속 인터넷 서비스 제공 전망",
+      "url": "https://t.me/marketfeed/1100210",
+      "ts": 1797699417
     }
   ]
 }
