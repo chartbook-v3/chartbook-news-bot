@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797662874,
+  "updated_at": 1797663036,
   "id_hashes": [
-    "09819348633753bc923a2724096603dd0ad9f85335dcf94ce245aac85a438d25",
-    "b7712431c14ea503fd69c4dfae198b3d4b0ff2eb1b8c5c5126a0c0ac26a9b80c",
-    "c1572cd89188d2a2e4d9b54137b8e4e35fe76d57ff2ceb79a7061e9fc11c91d2",
-    "6b11a5dd5c6ecb5eeaf838fa93d2e39e4a84d4971ef6679ac82f231d30b907f4",
-    "650d2626edbb75cc42d9ed2d046f091d73c22d4170b3640987f797105aba67b1",
     "14c13e47ff80f0f0c4256dfdbb271c6ebe8de492e8c7e0efd35f374c1f341bb9",
     "d071e5775a5481851b981830473c495975c50bd2a6017916f9ba6a5883432a4b",
     "f91f233862fee90565041fe01cc9d97eb61c1c1428b16f867ab8eb77f07e7e17",
@@ -4000,13 +3995,14 @@
     "8e7c470c749ac56e3dac910487576e82a9d41b273845297a4c6551df0a0da0d5",
     "b73c1b8840a8d52a8017028aa3115d69149d469a1964d8e949496b893435f913",
     "6fd8749a540675d6787b30e70c8c2f2a286d620ad5049d5cd3d58e3c2823ec88",
-    "cd3d6515800400223c338c1bb9809ff5100b6d2f4a52af1e051c23df3ed582f4"
+    "cd3d6515800400223c338c1bb9809ff5100b6d2f4a52af1e051c23df3ed582f4",
+    "b40ef7791853fc56ba9050bd6c9cb900ff3bcf610595ac01a2e959b91e55c5d8",
+    "05be57582a1de53338e1d0c23566a4a2f289af4efe2219a5081f810c0a421572",
+    "e62b320a7941c9e12eb11e5b0456ad27ea000c7d5fc511781dbc5299388ee302",
+    "1c5dbf575aa80392f5a6e2a10cc1c9ce9ff2162e3edbf2bdddcd16933ef4ab28",
+    "a0c20279ee3d0ed2481892b6399596e7e7adafdd17fd52d4c5dd187bf4f917a2"
   ],
   "title_hashes": [
-    "decf1792920ae0580c2c275d381688a8306439f2e06553b692f9a888ab4d89fd",
-    "ea9750c0d8d9980a360122aba99bec4f49ebca5538625d46252333b0601de834",
-    "7320b6058a4e341078b04b440fc5e2a2353528e084816759119fb405424acb99",
-    "5384247eab026b7bbb9e3f4ad3af92d9e1dfbf02860f8a483498eb60e11eeec8",
     "336dd100e58edd8fb37bef33cbf5c8c69219a0b21f50f3aec3ee3de1dd7edeed",
     "fe316f3ac73f502f7f8b8d5bf179a0477b4e76ef93f172352df3398fe9e971fa",
     "fab581382542206d249ad986aff8022de630753c89a72d4a1fffe4f4f8456064",
@@ -8002,16 +7998,13 @@
     "79053218400da885a8d985104fb8598a0f7d3e9e86de7d0effae7425b0abd702",
     "c27d0c7dcc53e2430212831eb686cb85a6091e026434007d44c3ba5118ba44d0",
     "bb4f4652887b0ff0e2c9a9b7f66348de75f3176464f64b42e59b236862e04c28",
-    "a12545b115b44443a844676b47c434f050087d3281f2a702626e6e6665c90864"
+    "a12545b115b44443a844676b47c434f050087d3281f2a702626e6e6665c90864",
+    "173788061e5c058063c1b96f4087880d8187b3b6f6280179cc3795c501c5e5a0",
+    "338f28ba8b49a1b34a767b17a335a2f2928acffd77ebc60be4e56617df9f8c78",
+    "3d185336b5c0bbad80a8266ac16c09122922f46a8075e5a73fc3d18130fdc6b2",
+    "a50f241d7d61890eb0b53be909b24e41417d56a3017f9a3beaab1ab9b0008f33"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "UK Gilts Get Little Relief From Surprise BOE Rate Hold",
-      "title_ko": "영국 Gilts는 BOE 금리 보류로 인해 약간의 안도감을 느꼈습니다",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/uk-gilts-get-little-relief-from-surprise-boe-rate-hold",
-      "ts": 1797580563
-    },
     {
       "source": "Benzinga",
       "title_en": "Nvidia Spent Millions on Lobbyists to Fight Chip Curbs: Report - NVIDIA (NASDAQ:NVDA)",
@@ -15004,6 +14997,13 @@
       "title_ko": "스페이스X, 스타십 1·2단 동시 회수 재도전",
       "url": "https://www.addnewsin.com/news/articleView.html?idxno=64877",
       "ts": 1797662873
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "누리호 타고 우주간 대전샛-1호, 발사 34일만에 '미션 클리어'",
+      "title_ko": "누리호 타고 우주간 대전샛-1호, 발사 34일만에 '미션 클리어'",
+      "url": "https://zdnet.co.kr/view/?no=20261219154750",
+      "ts": 1797663032
     }
   ]
 }
