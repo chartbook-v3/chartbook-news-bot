@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797665416,
+  "updated_at": 1797665576,
   "id_hashes": [
-    "f4f019cbcd1e00a98fe9ec7c894eb0567b03f37dcf27e90924e09cc891a0e635",
-    "8847617a40add17ccd5d22b7d5f76cd7f24283d17f8573ad839ca54ec322fd68",
-    "0123e68bf7955d245beaef4f68f642d7fa1541ebc1353d8a4cc1fbd529314b9c",
     "82cec487a2a97fee766e31edd247f846fd09fb2c608f064c6012ba4735f19277",
     "bf5aae1b08405538c18f5b903eaabfdbbf53de34ee326250b737097b75ca1c7c",
     "4a73aa32bfce3864bdd47edd2c701d099d159d66b75b1f508a4b5e822df54d38",
@@ -4000,12 +3997,12 @@
     "14f836468d414bfdddbdcc65e6ea3a9de36543bc07373e4c74a3febfc4c5427c",
     "d8f34f8c887f8bed3e7d91041b0dd3a8839fc3c35fb4ce4e8887aa04091711f1",
     "079078657b516affe794db1235b238fd4bd7af2ef44dcef1aba72da993c099ac",
-    "86a93c0a081130c34344511f5c252b95302c3ffd95909c686643d36d9e7697cd"
+    "86a93c0a081130c34344511f5c252b95302c3ffd95909c686643d36d9e7697cd",
+    "25981e644f2962ec6e561b1bb3b92f34706c61b56340873cd178ceb902819821",
+    "eb1142e8d3ce7f8eb2b2547d1fd3fbae8a73f2ef7a675b0332dc6aadb3b48e5b",
+    "ad43cc252f80d7430443ff63830781a64b385b962e970f1ac052bbf0276b0bfc"
   ],
   "title_hashes": [
-    "c05b05ae6543534f6c20653859eaccde58c4f4afdca49ead10206184ada1ee61",
-    "afd34cf68b6716f3b234fc8db1d59699dd981528915cda9f621235392950c25a",
-    "8b7bc6ba50cdc592b58413ae7bc90978f58a51462d7cd49503b48d277ab6505c",
     "ffcbe2a2d1119af1716bb10da5c2a9300552988054fa44f65638077f065514ea",
     "21640619b2dbac6ed1fe84e23ef34f3e9c5cb42d6727fcd20298b7b7755c8a7a",
     "7878e7b23312438853d5e9058297c3d148d2d00a21f61af8e515ca5d3bda0e55",
@@ -8002,16 +7999,12 @@
     "a3290ccb936c5fc63a904e247498b81e3c0292199e005909342a7473aa4b58ff",
     "d0207e55f96a1c57967b47f47b82b00b0a1555413340b0093bd75d053c3c3829",
     "e716f06c4981bce31278aea1b5330e524035f371f8c02c06a7710772ca8bfd12",
-    "409cf16af5254c4f883c5c42b5f02f86566364e02b9d58c295bfedeb127c82fd"
+    "409cf16af5254c4f883c5c42b5f02f86566364e02b9d58c295bfedeb127c82fd",
+    "97292488ca1dd99331cd9ede18d3c9b7dbb674c55e82d4074716467df27bf368",
+    "6f7f725481774dfd3693a81e5053d83beb793992a1a98e68e8bdefc48381d120",
+    "7e29069a43b4ed305794749a8cb655d2e02f382367ab8dee3dac782007aedd41"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Vietnam opens advanced chip packaging lab to move beyond basic assembly",
-      "title_ko": "베트남, 단순 조립 넘어 첨단 반도체 패키징 연구소 개소",
-      "url": "https://www.digitimes.com/news/a20261218VL204/packaging-production-fc-bga-chips-testing.html",
-      "ts": 1797581063
-    },
     {
       "source": "DigiTimes",
       "title_en": "Intel reportedly offers Korean chipmakers design services without a foundry switch",
@@ -15004,6 +14997,13 @@
       "title_ko": "Fu Peng: 내년 미국 시장의 최적 조합은 높은 성장, 높은 인플레이션, 높은 투자, 높은 이자율일 수 있어",
       "url": "https://wallstreetcn.com/livenews/3217948",
       "ts": 1797665106
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "商务部：对原产于美国、韩国和欧盟的进口三元乙丙橡胶继续征收反倾销税。（新华社）",
+      "title_ko": "상무부: 미국, 한국, 유럽연합에서 수입된 EPDM 고무에 대해 반덤핑 관세가 계속 부과될 예정입니다. (신화통신)",
+      "url": "https://wallstreetcn.com/livenews/3217950",
+      "ts": 1797665575
     }
   ]
 }
