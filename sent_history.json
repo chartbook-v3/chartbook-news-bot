@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797680723,
+  "updated_at": 1797680875,
   "id_hashes": [
-    "7686e82d95ea0b4c8ad82dc43a644ff0ad9687b6e9bc69584a4b169915442fd1",
-    "c264b503cb81802334d024e7f890540c7be43cbfddfc96355d69a5d5179b90ce",
     "3d45b09fb50aeaea4e41db7ae71a1de95974a84baa78ac43ea305d285af5eb7c",
     "a967e4df6a7fbbeee02838e51196fdf15a9674002340f1dfffe3235fb6303d45",
     "4375acabc563c1c11d9d9ea086748d0d08c7fc9be6fae5e9e7c461f32cf8407a",
@@ -4000,11 +3998,11 @@
     "64d43bc476a2c56c7b7997f8b032deef4062b5cb1e38a12d478225725e67baa3",
     "955ff1b824ee94542dbe7d4069355dfe3dbee3b37a567756d1e3afd09a731a9a",
     "08e0d8ce6955b5735ee68926ca2587983dc3680f810fdf9afd88cd04f269625c",
-    "36cecd4e89721ecca3ff782cb1d8069c796c026598db54aeacf57859cea57ad9"
+    "36cecd4e89721ecca3ff782cb1d8069c796c026598db54aeacf57859cea57ad9",
+    "350cce7480a9902df2ec0d4b6a0945ceb18f7b002d89015175324b498ecd19fe",
+    "7ca0d88560a6d2974cb0ab803896c00278277c79ad73a152df0d1a5bd86b5ca2"
   ],
   "title_hashes": [
-    "dfd8e11e1495650b8b9c4fd0df9ce000c28015102c1e6718122a5352d7761486",
-    "b4f0b79e440d2b8b32e1ebdf8b14c0b20d7b61a66795e98e8b04c25bbf601b57",
     "90c26993917bb0595e5b0c2f8abd9892c938397d2c21ba8c763c4ab6cfa244f4",
     "425b342c18259bb034f69773636afb0e7514505858694971a9e512aa2104d8a8",
     "5ba8813bd743e77019e9dfc833b0adb9f8f968e98f9e30c8db78d900a2a1f72c",
@@ -8002,16 +8000,11 @@
     "a031607bde3c25c2c8e4bef0876de1fe6b7698b81de5ae8ace79d3c72496560c",
     "d76963c63178b435bfbbfa84ec4be67051385a90d80984aafcfd3f777ab588c7",
     "ea73e7d4bc69497240dd7103aa893c2aaf9e77f6f74a43b1688afbcb77ff1bfe",
-    "6e7a14d0071b2b8d6227547998caeb28b993381184ec815b7ebca657123ab7f1"
+    "6e7a14d0071b2b8d6227547998caeb28b993381184ec815b7ebca657123ab7f1",
+    "af52dbdfb75096b8919eb3dbd35819f7005ab178a081e0f987d30097fb029c69",
+    "8ca9dd2d05f4c5255c30d5d8db047d45c0aaaa6849f0882a7d2946fdfa7d4c8d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "SK하이닉스 용인팹 … 방류수 개선 나선다",
-      "title_ko": "SK하이닉스 용인팹 … 방류수 개선 나선다",
-      "url": "https://www.mk.co.kr/news/business/12237946",
-      "ts": 1797585078
-    },
     {
       "source": "FinancialJuice",
       "title_en": "UBS global research expects BoE to hike rates by 25 bps in February 2027 vs prior forecast of rates on hold.",
@@ -15004,6 +14997,13 @@
       "title_ko": "하이난 자유무역항 무비자 입국 대상 확대, 출입국자 수 역대 최고치 경신",
       "url": "https://wallstreetcn.com/livenews/3217979",
       "ts": 1797680722
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump’s Jensen Huang China-Flip Scenario Has Precedent: New Economy",
+      "title_ko": "트럼프의 젠슨 황 중국 관련 입장 선회 시나리오, 과거 사례 존재 (블룸버그)",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-19/trump-s-jensen-huang-china-flip-scenario-has-precedent-new-economy",
+      "ts": 1797680874
     }
   ]
 }
