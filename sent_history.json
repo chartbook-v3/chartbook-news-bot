@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797695536,
+  "updated_at": 1797695696,
   "id_hashes": [
-    "9643dcb546b0bcb7130f5b4b94f52daefc752683d4d61fd12348d01af197058f",
-    "0fe3e9436a1d8cda0fd897cf37736308262a75cc1028c7f3b09add0f60b262c1",
-    "d62c4dc767c8eed2acd5edd6dd4502980420eebb65f5eee357d6609a6ff88b96",
-    "619bdc0932d80a546d68f2f18b0157aba253e82c8d18e339e335a5cb43abcf5b",
-    "f8d6c2177992a77e1a9b0d648dd2f219a5bd62233f81c39c95705fcc9ad899b3",
-    "e83dd29a40607ac1946e2fc890da7cbcadeda162cb9cb9672f557efd40f08b5a",
-    "46ca7c208efc1023b97f4e328cccf8a9011f6ffcc675cb98b6a95704158adf33",
     "8082d99e684eb7c7b1c6040b2ebc0de1bbb0d3d997a227a88a333d1d7bdc196b",
     "393e96ad7584804cdd42af158eb91974c7ba526d0b10094412eccd3e3277d9be",
     "60338efd2c83862cc422f8c564dd7c56273dbc5aa6118f17a58164a1e186ca42",
@@ -4000,15 +3993,16 @@
     "c853ba1fc95c532f31b4326180286310b577c3474ad7659da66e983fd0f83012",
     "0f070c9002ac4b88fc30bfa316af978e3b16c6de2273fc52a1e1daf0bd379fc2",
     "35331d362a196f74aebb35e38ff726b620a759b4d046ddded477b8bf80767a79",
-    "a87cc1158ea8045b36eb25646989f88967c42cc75767dd465faa63e190d50afd"
+    "a87cc1158ea8045b36eb25646989f88967c42cc75767dd465faa63e190d50afd",
+    "e9f249f9abc04d83370e779204d0c6c9b26675371b3c34eb08a556100577dfe6",
+    "5a3ac8c411d5dc61113bb4d015e7b078d580440856ceafa2e3b377b09b3c2b5c",
+    "5b880963560d97bfeb8abc06e7193b256f73a388f0814fc56492fe6f99235a7a",
+    "40e9f7872a2c4f672646534be2a51ba03983cf5e953be3de96b2614378865f41",
+    "9a0f8b2f9a03e8757f2c04cfd1293198e89071fc027dcf64c197af5f45e0fc4d",
+    "dc5b619f23e2e24335eb42eb4bb86d649ba244541b115eb8900f51b3c3cb99ab",
+    "f466a89e285b6a58ed6b38285fd6d2ed10ee6e00faea02def82caecf0701eb25"
   ],
   "title_hashes": [
-    "3884f4b94fa300402dd19c33f0b1cc8493480cb70185ff8e1edc48f4248cb184",
-    "e92e6b09086cf633c40f7772eebc050640c4ed475f3de3e974f840c6328a5970",
-    "3f1e4d54d042e44ca9ea0b0567d98c69733c8d7e4e7808698a57972f4d0ec07e",
-    "81f1ace2020bff25c6ee2d35b7199f007f064a36f8689774bcd0f90e237c902c",
-    "72201913171a871d530f036d5145b4e4fbdb7f378af8b6228285bc45db971279",
-    "5a60bdb80c4ec8b402d08718c748fc5e2d3693cec8b1725327217e69e78fcfae",
     "1a20f66eb6b1563cb7d73dcd8d0e564aba89456902ac624efc1edc2d28522870",
     "01890aa8335e18c8bceadf4ec6f5e4e2824c72bf5e37d372cb70a374c0ed5e0c",
     "1c2f3125b5132f87bc08d700746adc776505ba1034588f1787266a00c04d03ba",
@@ -8002,23 +7996,15 @@
     "ff1f2b2a98ebb6191e2c41b00003156b31c0c86bb2769a5cba2b1b4d56c83fb0",
     "7fa9532edc7f6f92cc69934c6f9d9c2b83e42273aa6b4aecb00a5fcd8cf64b9a",
     "cc6b9214cf922bbb84d8dc997acbe8caae2314c6cf8850a8c9783513ec09ba24",
-    "7c07552eb5f9b0fb12e08365351ef43d73927a4853bce518e0c6faff8cf91232"
+    "7c07552eb5f9b0fb12e08365351ef43d73927a4853bce518e0c6faff8cf91232",
+    "e415cd1d91219e18c46a516f87c502d783c4053209d6ae356e5409923cc2f0bf",
+    "dded86a1a80f3003c3e385da3e5b3e70d260806197b5e8b3747d5e7ce2350929",
+    "d6c100733d9f66509b4aaef53a8c4336a694877b2b790b1f093e8889ca3e7410",
+    "df8f2da2b3415c6c725b91258ca28de013781979c08178efa92c348158cca888",
+    "b7b7c89187c9cbb5f0fd6879ddf4c7b136069f8f541b205aa163af7233ff1297",
+    "8c87b579752d88d07f0202c56d3d4031d2bfe9538fedc225f406ffa7611e2287"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "AI boom fuels stronger Dutch economic growth, central bank says",
-      "title_ko": "네덜란드 중앙은행 \"AI 붐 영향, 네덜란드 경제 성장세 강화 전망\"",
-      "url": "https://www.reuters.com/business/finance/ai-boom-fuels-stronger-dutch-economic-growth-central-bank-says-2026-12-18/",
-      "ts": 1797590474
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ALIBABA’S ANNUALIZED REVENUE FROM AI PRODUCTS CROSSES $4.5B – INFORMATION",
-      "title_ko": "알리바바, AI 제품 연간 매출 45억 달러 돌파",
-      "url": "https://t.me/marketfeed/1099678",
-      "ts": 1797590524
-    },
     {
       "source": "MarketFeed",
       "title_en": "KREMLIN: ALTERNATIVE ROUTES FOR THE SUPPLY OF FUEL AND FOOD TO CRIMEA REMAIN IN OPERATION - TASS",
@@ -15004,6 +14990,20 @@
       "title_ko": "엔비디아 사태에 트럼프 경제팀 내홍…\"러트닉 책임 전가에 베선트 격분\"",
       "url": "https://www.news1.kr/world/usa-canada/6392559",
       "ts": 1797695382
+    },
+    {
+      "source": "전자신문",
+      "title_en": "IDC 기준 글로벌 로봇청소기 출하 점유율 흐름 - IDC 기준 글로벌 로봇청소기 출하 점유율 흐름",
+      "title_ko": "IDC 기준 글로벌 로봇청소기 출하 점유율 흐름 - IDC 기준 글로벌 로봇청소기 출하 점유율 흐름",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTmhmNnBqZ1VtdmdlQzE5Z09ydE85RmtsYmFqUzZ5ZUpLWXNUKythS2tNUVI5M0o1VjV2Smg1UlI4YWthSWFZYUlyRzFseHpVQjdqU3YwSnppU3R0M1h6R2s5L1YrNkg5b0RaZ1VtL0JySk1HcE9NUlpTUGMyRnpDYXlIRDVrYllHRUorRVBMTmJUUWswY1hZNGFtblpMMGQ1cnNuRW9FNUowMmRzbGx3RmFWYUwxYmxRK2FVd01OQTE1UDRRUjJJSWpsUjYxR3oyWlFMK0ZaeGVTUzlvTFJaWlhGN0lQSnNBNHNscS9LU1IzbDhaZHcyREpUNGhTb0Jaa0JIVHRVTGw2S0JoTVJlbTR6UTVhaUZFdmgxdUdQaUlCa1pnOUlFOEtiRm1zcFFkWm5DT2NZZFVOdThqMFRVbEc4SlJ1R2tDWWM2YkxuUEJwU3VXZ3FBRU9FaGorYkZ6REZLVVlieXZyT00xa2VpRUoxREU4dzc5c0FDaUlocmZaL3IwQ1V4TmtsVmNydU1FL0tPaDRSWkhBUzkvMGM9",
+      "ts": 1797695565
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia’s new rules force AI clouds to track who really rents their AI GPUs — move targets Chinese remote access, risks shipment delays",
+      "title_ko": "엔비디아, AI GPU 대여 고객 추적 의무화…중국 원격 접속 차단 및 출하 지연 우려",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
+      "ts": 1797695695
     }
   ]
 }
