@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797695696,
+  "updated_at": 1797695851,
   "id_hashes": [
-    "8082d99e684eb7c7b1c6040b2ebc0de1bbb0d3d997a227a88a333d1d7bdc196b",
-    "393e96ad7584804cdd42af158eb91974c7ba526d0b10094412eccd3e3277d9be",
-    "60338efd2c83862cc422f8c564dd7c56273dbc5aa6118f17a58164a1e186ca42",
-    "18ad4c462fe7a49bb604ad34380e88b9be7c1bd66c742b096ad6fd4561414d53",
     "df745cb8511e6111afadaf9f9543f36daec680d72f03995cb208a9f0cd5e20e4",
     "092e3bd80600b1f078dce669dd083411bb2668efd3d888913cf3899eb137915f",
     "91f9556c8ded9d54fd4a6a40a5992f20698f800ef2507149d3ba1d3bcd89a802",
@@ -4000,12 +3996,13 @@
     "40e9f7872a2c4f672646534be2a51ba03983cf5e953be3de96b2614378865f41",
     "9a0f8b2f9a03e8757f2c04cfd1293198e89071fc027dcf64c197af5f45e0fc4d",
     "dc5b619f23e2e24335eb42eb4bb86d649ba244541b115eb8900f51b3c3cb99ab",
-    "f466a89e285b6a58ed6b38285fd6d2ed10ee6e00faea02def82caecf0701eb25"
+    "f466a89e285b6a58ed6b38285fd6d2ed10ee6e00faea02def82caecf0701eb25",
+    "974b399704e9a813bf8a99d5d17fa30ca9afc56e68494c4820b960d4bc5f046b",
+    "b023b62c00928e7d765411e87e7c163c72ec7c764cece76834fb9e7e682c293e",
+    "4ef0ca17038286bef85a5235220f4af76b1d7f7479c3ac9c944cd88aeaed229e",
+    "c4893b772cfed30c9d76f189dbc77d1d6c6ff2db0e27c15d1514d02244640732"
   ],
   "title_hashes": [
-    "1a20f66eb6b1563cb7d73dcd8d0e564aba89456902ac624efc1edc2d28522870",
-    "01890aa8335e18c8bceadf4ec6f5e4e2824c72bf5e37d372cb70a374c0ed5e0c",
-    "1c2f3125b5132f87bc08d700746adc776505ba1034588f1787266a00c04d03ba",
     "e961edda061715bced74ecff3c7bad61c8cf174aab1de997bf4d36aaa39e7a74",
     "e4b268f520a9ae38b57dab13cd4455230843b32426d1fbc54fa08dc25c2752f3",
     "22aba46a9559430791857351357afadf24254a362da95d40f6a6f9bd10e98761",
@@ -8002,23 +7999,12 @@
     "d6c100733d9f66509b4aaef53a8c4336a694877b2b790b1f093e8889ca3e7410",
     "df8f2da2b3415c6c725b91258ca28de013781979c08178efa92c348158cca888",
     "b7b7c89187c9cbb5f0fd6879ddf4c7b136069f8f541b205aa163af7233ff1297",
-    "8c87b579752d88d07f0202c56d3d4031d2bfe9538fedc225f406ffa7611e2287"
+    "8c87b579752d88d07f0202c56d3d4031d2bfe9538fedc225f406ffa7611e2287",
+    "ed1a4cdae86e93d1d3ca9482ce2a4cee16ef8e69d8b78d42cfb2efb0a3bfcd18",
+    "1ce43bed830c5438e9c68142f6b59af7b88928f2269c9ea226ef3c2d0c585003",
+    "6494f93da8abd6d425e6172cad336cbb6d4b1712edc33814297d6ff404d0f080"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "KREMLIN: ALTERNATIVE ROUTES FOR THE SUPPLY OF FUEL AND FOOD TO CRIMEA REMAIN IN OPERATION - TASS",
-      "title_ko": "크렘린 \"크림반도 연료·식량 공급 대체 경로 정상 가동 중\" - 타스",
-      "url": "https://t.me/marketfeed/1099679",
-      "ts": 1797590655
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Yorkville Acquisition Sponsor Ii Llc Net Worth - Insider Trades and Bio as of Dec 18, 2026",
-      "title_ko": "요크빌 애퀴지션 스폰서 II, 2026년 12월 18일 기준 순자산 및 내부자 거래 현황 공개",
-      "url": "https://www.benzinga.com/sec/insider-trades/0002089425/yorkville-acquisition-sponsor-ii-llc",
-      "ts": 1797590809
-    },
     {
       "source": "Bloomberg",
       "title_en": "Russia Holds Key Rate as Wartime Inflation Proves Stubborn",
@@ -15004,6 +14990,20 @@
       "title_ko": "엔비디아, AI GPU 대여 고객 추적 의무화…중국 원격 접속 차단 및 출하 지연 우려",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidias-new-rules-force-ai-clouds-to-track-who-really-rents-their-ai-gpus-move-targets-chinese-remote-access-risks-shipment-delays",
       "ts": 1797695695
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
+      "title_ko": "AI 봇 대결: 스페이스X '그록', 메타 '뮤즈' 제치고 초기 AI 에이전트 순위 1위 차지",
+      "url": "https://seekingalpha.com/news/4684846-battle-of-the-bots-spacexs-grok-bot-wins-early-ai-agent-ranking-over-metas-muse?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797695725
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Anthropic boosting safeguards for using Claude in AI research",
+      "title_ko": "앤스로픽, AI 연구용 클로드(Claude) 안전장치 강화",
+      "url": "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797695727
     }
   ]
 }
