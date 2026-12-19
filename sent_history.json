@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797644408,
+  "updated_at": 1797644568,
   "id_hashes": [
-    "2c4d1d89eeb90cc87f4fdfd4c153defc2a44c9e5afcf9053de20c8d9a028a6bb",
-    "89e3b5d1e0cc63478a5ed85f1e4761a1d7bf82693ce59d3134abafa4cf58cfba",
-    "69a5cec77944d2b73b5926441b2741607ddb874a542d094c425a52f175d48a0c",
-    "2b53fcd6decad811950671c6d225033c3dd9b744b2106813b3c526d1f8645e00",
-    "60ac11db7e1dcd9d13fbdbf065271ad448642c8b8544348312f66bdeab0b5215",
-    "c76fe2b294003ef895475c6f72ea2e0f128b3b0878abb1b077943b8ccc1b18a9",
     "ced7812c4f4c2ca56a7a8d5708572043d05bd8c2cee49653b23a3f5536e9d463",
     "f58c09ee3596934e07d2683b2ba3b7d7e2651858010525ca4f0652f285706434",
     "add61f6be35e5dbe2be05325b912cf2da8dda8f115974fd931eb4ce3e59a3f37",
@@ -4000,15 +3994,15 @@
     "d8ef39fbe2b42ed3c80e6055f15f66a8b11c92e4d1224def90bcc0419ea4aee6",
     "3af63d8c470dcb54301c7849f9df650623c1dc2bab3d156a24322c9858b98f32",
     "c597325256949234441c1922aeaa4d95f7beed206ec0e95671cb0eb7ef194b0b",
-    "5d5a49f5e5f03484222b8cd746f93b60dc06ca28e99c59ef80f3dfd355db1d26"
+    "5d5a49f5e5f03484222b8cd746f93b60dc06ca28e99c59ef80f3dfd355db1d26",
+    "53f63ae8f251d816602b4f1ed279c675938a465aa197ec22bb5ef54a8b94d497",
+    "55de38ccaa743a11759652b0dda7be5ff342686e85affd6b88a006fc6a33f364",
+    "6715e4c77ec5ffe073dde212deb74ab995d952d022721fb6e264e86c4e64cdcf",
+    "aa209dcecc910e1c11f768f765b52ba01e1fd4051cbcb9a7420b4c55e1c5fcfd",
+    "936f13d3d4e7f766ef6ea9c1906939bda296ea5e5c472e993b4eed5dfd689fd3",
+    "0be59da97a18f4721fdfec03d57ff2e1a72affe8616bdb86a5a122b31324485e"
   ],
   "title_hashes": [
-    "244b60e5e27e9bf85e4a370700629327dcf01003cb6f7933d1cb38d9f362a1b5",
-    "95d602e025051e7cabf0691f3bdb6958820530c551f946a6f1fdfd72b7d91d79",
-    "0b4ea73be61d1f1c72651e9911a86dd3c4dacd11c4a97383918deee3e5f5e0e5",
-    "448ffb85fb8ace1fbe78a9d47408d5dd0551b55b77b68a931e4b1e15be778ee8",
-    "b4f61bc1a2e7154a05a84ed847c4a970877fa67dc879818a4fe5b4137650b0ce",
-    "579eb7eb4ef2afd2451eb98d6d243709d9729e925e1f8ca1fe58f0cbac84b2d6",
     "c8e823d43eecba10b10de5621810c2d6f2823d8f5d1ec42e5d3251fc66aaa5fd",
     "d93bfd78353b4395442c92142a19e412ca3093b754b3040359e8e8231de28eb9",
     "53bd81c200a43874d2691c048b6f3c7418419dc5abfec1d44810ddf4784c40ad",
@@ -8002,16 +7996,15 @@
     "f0f18ea8c33ee63a4bfa670cd46aceae4587713d6d9980985ef5b59aa110dcd1",
     "5a1414c691d1f8c05ed9af3ae072868c4b0605332d69468783ef30c4c0bffe95",
     "fd7dd68297eaa1c253d2d62c7d9b0c205cba4cc455c1eb2828096ef195005c35",
-    "ff793d8e67dcdc80dede50177fc271476f5579b453a1bc13df84743f6f2eeee1"
+    "ff793d8e67dcdc80dede50177fc271476f5579b453a1bc13df84743f6f2eeee1",
+    "74e7bd2f02a0102104f9f221de525c38547a905cb6a4a7d03d2af681d643da24",
+    "db46a273626b5ddeb3065a7c534abdc4f967287deadc02b06ca799dad91ec8a1",
+    "79ce9712346d6b0573572bcf522278b9a4b7e5974613049e4bf9ae75fdfd41a5",
+    "100019486697d289f2831118cf68334c2bb1b05c23dbe925a01076fba421e961",
+    "022d1c78ca5bf06a0e19a97e1017553207d7d1af9ad0897010bcecd1160d9aca",
+    "bfc1a47d41a6c6fc3ea0f7e6c14586480bc7281faec70b8c792dfa0cfc2f48ed"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Micron's memory paradox: Why more factories may not end the DRAM shortage",
-      "title_ko": "마이크론의 메모리 역설: 더 많은 공장이 DRAM 부족을 끝내지 못하는 이유",
-      "url": "https://www.digitimes.com/news/a20261218VL216/micron-dram-manufacturing-capacity-technology.html",
-      "ts": 1797577528
-    },
     {
       "source": "MarketFeed",
       "title_en": "GERMANY GFK CONSUMER CONFIDENCE JAN: -31.2 (EST -29.8; PREV -30.2)",
@@ -15004,6 +14997,13 @@
       "title_ko": "방금 진입: $47,000 비트코인",
       "url": "https://t.me/marketfeed/1100087",
       "ts": 1797644407
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "Anthropic：正在扩大Claude在人工智能研究方面的安全保障措施。",
+      "title_ko": "Anthropic: Claude는 인공 지능 연구에서 보안 조치를 확장하고 있어",
+      "url": "https://wallstreetcn.com/livenews/3217903",
+      "ts": 1797644567
     }
   ]
 }
