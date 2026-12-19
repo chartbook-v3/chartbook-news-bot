@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797676202,
+  "updated_at": 1797676361,
   "id_hashes": [
-    "a6f13786c33a8298b5a13c9eb03e0f7e242c4804db906d2eab13449ae242eb0a",
-    "03dab570c0d5d724f80fb579e1a474eb2437ae963ee75635ae8fdb327c6c11a7",
-    "d53b8922ca41fd319a4d57c53fdf737f040014e4a6bc9096947f7aa237f324fb",
     "1397f9733a1f6850c356d5ee760be7456303b886f2c32e8e8156fc08b71cbf60",
     "f6044be19b9132b410b5c769cc660c7afddc1d1315d911515457675a86ea7fb4",
     "a3bffd1c914a2f98f27a583c27cf94c6882dd4467169fbd58c415fd3de23379f",
@@ -4000,12 +3997,12 @@
     "e0219607b96cf4a94d07bedf8014664f6d213f2592beb69d9747714a49503b70",
     "a132a2bb78d1dfddb8b3c50f98bfc282e254da14da164709e0e76ee5916a1cb3",
     "e6c23705d3ace3d65f476271590cf67044ceb63686e78190e203a2f57d742e02",
-    "37579caa04fc67440b8ea1c84cb6b98256d705ae92b7d36d530c2c57c4d657bb"
+    "37579caa04fc67440b8ea1c84cb6b98256d705ae92b7d36d530c2c57c4d657bb",
+    "1737cfe888599516e0568aec8938170f06d57d5c36e09244a7af33264ef77e84",
+    "5595beed02ae5d514d18c18a3d254fdb89afda3e492a9145f16b11daa3b401c2",
+    "1cfa6780ce779f5b05e2ba6e4b70c9a1bd8b2bca3b11c171178208d6af062497"
   ],
   "title_hashes": [
-    "936a79e5088bdeeace04e80c887991825846f6586ebc792423b44ff6c385cf4f",
-    "6364b2a8729a8361abf987d8310bf60dabb48565e5d9d609536901079d65796d",
-    "a748d04364589512a464d28c4071f6bd70d9715af87e82dd531f4d8a95135065",
     "78dae2b0988e6076cb08c6d27889c1c126d781bf81c6fa90f41313ca845b58c9",
     "4a4e4ecf16c5312f14323383aa7ce5a2edb8e1157930347ee48ea2632a936878",
     "3c4ef619b20853eae63cbe77ce41195a5c7163323e385312806bb3d56c5733d8",
@@ -8002,23 +7999,12 @@
     "3711fe867ccfd97ba1ad6c25cfce9c85adb6181f9dbc63d7ade15a7d32fec427",
     "7e8e12d25776ca3904bc0a0fdead7b4ee6529e00f85922e595b4c5a5a14271fc",
     "2400c379484fa4047df6d020356f2e6c173f6863a37a7cd33981ad0eb7b3dd29",
-    "1fd3204a69035640c395ed7cf90ab4889c3051d08e134e84dc0c7bd60b9a9a88"
+    "1fd3204a69035640c395ed7cf90ab4889c3051d08e134e84dc0c7bd60b9a9a88",
+    "198b9135fe904323af76e2c07a894fe44f3733c3b37ffc6395a84ecefd705bb1",
+    "ee7149a9b7eb8ee6d3201240eadf7b916af33d07646cf28d7b032864c053f193",
+    "96922714947d442884d87dc426874b1eb65b88c46ef2ebb4f5580286fd56eb80"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "‘We’re Super Bullish’: Elon Musk’s SpaceX Wins Major Vote of Confidence From Apollo as $44 Billion AI Fin",
-      "title_ko": "아폴로, 일론 머스크의 스페이스X에 '초강세' 전망…440억 달러 규모 AI 펀딩 확보",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64282702/were-super-bullish-elon-musks-spacex-wins-major-vote-of-confidence-from-apollo-as-44-billion-ai-financing-deal-takes-shape",
-      "ts": 1797584536
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "ECB sees wage growth at 2.7% in 3q 2027, 2.5% in 4q 2027",
-      "title_ko": "유럽중앙은행(ECB), 2027년 3분기 임금 상승률 2.7%·4분기 2.5% 전망",
-      "url": "https://www.financialjuice.com/News/9900435/ECB-sees-wage-growth-at-27-in-3q-2027-25-in-4q-2027.aspx?xy=rss",
-      "ts": 1797584541
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美股盘前：存储芯片股、光通信股普跌，美光科技跌约6%",
@@ -15004,6 +14990,20 @@
       "title_ko": "대만, 중국 AI 칩 밀수 연루 美 블랙리스트 기업 조사 착수",
       "url": "https://t.me/marketfeed/1100148",
       "ts": 1797676201
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "World Economy Latest: ECB, BOJ Deliver Yearend Interest-Rate Hikes",
+      "title_ko": "글로벌 경제 속보: ECB·일본은행, 연말 금리 인상 단행",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/world-economy-latest-ecb-boj-deliver-yearend-interest-rate-hikes",
+      "ts": 1797676294
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Running x86 Windows Apps on Apple Silicon Mac (2026): What Mac Users Should Know About Compatibility, Setup and Limitations by Better Business Advice",
+      "title_ko": "2026년 애플 실리콘 맥에서 x86 윈도우 앱 구동: 호환성·설정·제한 사항 점검",
+      "url": "https://www.streetinsider.com/PRNewswire/Running+x86+Windows+Apps+on+Apple+Silicon+Mac+%282026%29%3A+What+Mac+Users+Should+Know+About+Compatibility%2C+Setup+and+Limitations+by+Better+Business+Advice/27497741.html",
+      "ts": 1797676360
     }
   ]
 }
