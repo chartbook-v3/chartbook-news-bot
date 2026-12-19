@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797689912,
+  "updated_at": 1797690061,
   "id_hashes": [
-    "3c195858849b92e1345f1164a416bd744db038380579b23e6569e375db3bd461",
-    "d3cbb680961af749e3b06d1d1159ac56e15c79428a9eca4737107270b3a237d1",
-    "3b43d5e215288f4ffdb7fa9764db76cf616649f0e85ced36f927cde902b2997c",
-    "4094166fa981aed0d98a852258ef628493c7be30ce587dc60bce08ddff0d2481",
     "4983971fb7cc760f3955b83fab10a6117638852d375e9e2108635f78ecf68c47",
     "e18074b1341dbbf83f94377d1f5480f0b1d469b17f512d4137502e5cc372ba2c",
     "58a64312f6497cf3bf91403746688712bc0b062fa21a25b5445911315fca1e6b",
@@ -4000,13 +3996,13 @@
     "57aba723c1f895884fb414f8fed85b2c473ca3eb2a452822d1fe23bca1451458",
     "ed6125e803ee3aeb1984ac2cfca5e71145e7019a8fd6d46aaddd8eef9b6b6c57",
     "8363631a51b43b8b7be45937cb85a3d0b210d5f2ef62e24dd74ac168e580b2ce",
-    "5eb0869fb58a9628dc326c576e0c5c98e60b3d0cb3c5263096df2a64ab8f47e2"
+    "5eb0869fb58a9628dc326c576e0c5c98e60b3d0cb3c5263096df2a64ab8f47e2",
+    "82bef5a7682549791f9e0d4329fa7b23e7fc30c874d83f01714e0936064e34f0",
+    "781218d103d1857eae0ba9ced12fdabe469271ce52ff5d85aeeedb007f6393f7",
+    "28c929f3a23ff245c46d32b1a59e16a06d7dc49ae172f6336c25695fe977677c",
+    "a3296138517de1ec3f3bbfb438e07ef41da98ad1629db115aa91f5e25ce42f30"
   ],
   "title_hashes": [
-    "fe5764314ad372390086699720115b82c0ef525603744a4cc94724616a75f418",
-    "7047a6e18a64932d57cf7f50ded6df6f65547109f17257268f6730ed4dd4afbf",
-    "119e0fedb5ff7aa633381c7f3158b585a003123de2df1799066bb6df281d2985",
-    "bd00787a2ca4f114bd39455203271654dba0caf402ab093ddccb3e619f79b5dd",
     "f243b524628619d124f5ee4de4d976c191cb233496ff26d7ebb50f3d9a8fc896",
     "d3f4e82e62ad9cfd670af6e23ac9b2a2367a9c11635f630e03d982d00d444631",
     "6cb8ceca48da230dc54386cd6b237a24dc437f7fc078c2e7aa7e6440f1a65fd1",
@@ -8002,16 +7998,13 @@
     "5fbdf3dcca0337b68ab66988c479d94974e589da3fc28cc576075198a650f87c",
     "1c8d45e64a757fcd794fdcc251717d26e30473bfb2a8051bbaa639bb267b49e0",
     "e7716c2da919fe12e526b95a2aee4f46704b808ce71c3dc42dbc50b7ee8e2619",
-    "3beb281d2907a9b329fe37a164f7e35548a214a25bdd85557d8a9dc536ca9680"
+    "3beb281d2907a9b329fe37a164f7e35548a214a25bdd85557d8a9dc536ca9680",
+    "9d4108032582203e8710ab988bd235d2862d6934ae2c419dc700252c970eca83",
+    "e842c452c49be7f7789ca1723b91702052bc1838875159c3d2fb717172732498",
+    "bbe97aeffe2f360baee3e5f7bf1dfb3dd31110486ada408baa56ce4345389d50",
+    "f93ae99dc20f8fecf03d26f6768becb8c39ed85bc4b1eca305ed828071b9501f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-      "title_ko": "AI 붐 지탱하는 코어위브, 붕괴 시 파장 우려",
-      "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "ts": 1797588282
-    },
     {
       "source": "뉴스1",
       "title_en": "러 국방 \"나토, 2030년 전후 러와 대규모 전쟁 준비\"…푸틴에 보고",
@@ -15004,6 +14997,13 @@
       "title_ko": "젤렌스키의 정적, 우크라이나 대선 출마 위해 사임",
       "url": "https://www.bloomberg.com/news/articles/2026-12-19/zelenskyy-rival-quits-with-eye-on-ukrainian-presidential-run",
       "ts": 1797689389
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU",
+      "title_ko": "메타, 신규 모델 '뮤즈 글리머 1.5' 공개…알리바바 '큐원 4' 제치고 동급 최강 오픈 웨이트 AI 등극 (게이밍 GPU 1대로 구동)",
+      "url": "https://wccftech.com/metas-new-muse-glimmer-1-5-dethrones-alibabas-qwen-4-as-the-most-intelligent-open-weight-ai-model-in-its-class-runs-on-a-single-gaming-gpu/",
+      "ts": 1797689936
     }
   ]
 }
