@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797664307,
+  "updated_at": 1797664465,
   "id_hashes": [
-    "f655ce5a30a7d6f3f067088a15bf0e6f3d801acbcb7f02ea4e445e03b5ff4efe",
-    "91f260c25d941775bfff1afa49788f1c41d33ef2a3f07333a05bec2ba5c32f37",
-    "f69a13b9f4de16dbaddeb21ae98802f49b4ec56cd0ce01f8ba874d78792da8af",
-    "d3d22ae9b4ed0a792c0652f61987e007a4e6ad2ea9c1ef171eb3fa6039e2b035",
     "eff2bf719aca691efeb137b67455bfaa56dac21b1c4bb875837e37a03b481d2e",
     "0f71f2da53a8f72f4a52a6bc829b7211cf74bdafc61fc04a65405f48831d9cb6",
     "29e3f056c48df625bc8a7b0930aeb089de5eebe7e9d54c48e5025aff27d4b2d4",
@@ -4000,11 +3996,13 @@
     "11a3138e0561d7ef46490d084816c34291bd91602eff5bcb7298e5623972eff2",
     "00aec0de4fc5a2cc20b5c85114a58c5e2a9ee8899329a614a7776a3d067665e8",
     "aab69af291b55aa22d58da936f078da044854c282420bdc1267c157e667d29ee",
-    "d374d71b0694056b6a5d25b119b54b7b9e6f288aac7742f55b20c1ba4404e74d"
+    "d374d71b0694056b6a5d25b119b54b7b9e6f288aac7742f55b20c1ba4404e74d",
+    "969cb5e560aeded0daeb21f632b299743cfbe0076ab62b88a0453a7deb3a0818",
+    "ae4000cef8b08c931ef768a24b689ea46c2a4283e41e8b8a1217c6d9fd3fd003",
+    "522335d88b7232e5602e817f7b22940f4895a0951f73fe6d641a11b2b9099c4a",
+    "54ac1afa6597f52d74b89446df1de43a52ada812afab1ef7f3241bab7cd6677f"
   ],
   "title_hashes": [
-    "d52a8aa87539d08c11a535cf47ada574c93f99f1c319d29187c0ad5c931645df",
-    "263c114b688d512b84554d11b95cc490c7f1f22b9fddfef3491a20d64bb4bc0d",
     "f4d1e394a5e6f9f412ac9cf2c4b2d67cb8d28d6029addbc703b9ee84363fcf35",
     "5e7b5af4f901f1d51075ac237863ef08d659558f60f75dcc2a6f64dfdc01925c",
     "2fcd090e9ce2dd52eb0ee483c1ee5a872593ef73da7c4f8c5d0648532e0a33d6",
@@ -8002,16 +8000,11 @@
     "2e0f41be423bc3b228ccd2d8b640ed9aac2003143367d926fc85fd53f6757f99",
     "6f7a192d962ea172549f312bdee52f2fe6f54ddd826890539dd45b3a885d5259",
     "05679ceb655e3229cdf5dba7e00437343cd0908a2e8d8ba9c954aa693054ab0a",
-    "a52e3e3b60d747679bfca13adc546a97a3b5f06f08fa59521d42b1416cc2aec3"
+    "a52e3e3b60d747679bfca13adc546a97a3b5f06f08fa59521d42b1416cc2aec3",
+    "8744ca12a5f83a741b7620a2ecdc294ce223fc4e145a667ed17b53e4e34973e7",
+    "eb63d12c8079051c5e0e909ecbbf38bb3fe218e22eedcd1d30501b823d7b88ca"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "새울원자력 노사, 전통시장 장보기 행사…중증장애센터 7곳에 전달",
-      "title_ko": "새울원자력 노사, 전통시장 장보기 행사…중증장애센터 7곳에 전달",
-      "url": "https://www.news1.kr/local/ulsan/6391942",
-      "ts": 1797580940
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡",
@@ -15004,6 +14997,13 @@
       "title_ko": "규제 당국의 성명에 따르면, 중국 당국은 불법 도축과 병들고 죽어가는 돼지 판매와 관련해 북동부 하얼빈 시 정부의 최고 지도부를 소환",
       "url": "https://t.me/marketfeed/1100121",
       "ts": 1797663221
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "트럼프 '900억 달러' 무역적자 압박에…韓, 삼성·SK '1770억 달러' 투자 부각",
+      "title_ko": "트럼프 '900억 달러' 무역적자 압박에…韓, 삼성·SK '1770억 달러' 투자 부각",
+      "url": "https://www.news1.kr/politics/president/6392432",
+      "ts": 1797664464
     }
   ]
 }
