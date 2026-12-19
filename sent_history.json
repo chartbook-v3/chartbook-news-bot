@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797679018,
+  "updated_at": 1797679176,
   "id_hashes": [
-    "dc51cb8dbdedc3af77309b352de4b0c537dbe026311d6e1d13432abc062aa2cd",
-    "0057263da06177c42c07deb82e4d4d6426a7d77bac5e2dab4796cb326a7d3669",
-    "5a0be938fca3a5c844b0a94a5b7b536b5ef9e93ee993a7eaa642f10a63da21a3",
-    "a495de1f217e0048a1c0d7f85505717b341a24c7bc886161d67cd8ba854e78b6",
-    "b0e588dc10087a85421d0a4b753f3f1a0198488893e1e33646a05ee2133632e9",
-    "c54ef0ee0d9af52ccd7327942292be41ae0b7fb0c47e771f109f5c4f13d5f524",
-    "5563056a1313f209b4641d17fac64b3190192d2304e48c68ab4fd3eab6fc3eea",
     "4c368d815bb607cc7567b7c8344f756e665495d09ec73b9486d854cadf59e387",
     "c98bdb1f32b7866944926f463191ac8d45d3949798dc8863f430c98f76ee7b22",
     "3c6393a359ce0cd5ddd75281f31900ce12234efbf72da7a7fa90554247838395",
@@ -4000,15 +3993,16 @@
     "8caa30ed64ef37fb2c2ae4e9af04ff5fa388eaa366d2941914f76061e06adf7c",
     "f823e5c914495b37339f37930770316a3ae9fdfb30a67303ae83866a37c54a0b",
     "50b4ecc757a27958302892b4a12bdbeb3b0b5a722034a2ddee790da7acfccb82",
-    "dd5162e151b00f68c771867e36bdd1754ceeceff86b85f8064045eead942316f"
+    "dd5162e151b00f68c771867e36bdd1754ceeceff86b85f8064045eead942316f",
+    "315597d5b03bc95c7a521af8c326975b044d3f53bf43472f0252cccb35fec9b8",
+    "59aff3fe4632db0dd9446013b114ed0999ec43a2cc443b8352aa0b8da307f670",
+    "e1f7d2e3af8e30ccbf959c5b521738b9f84ee87662074f38d7c8e07b8ed830d0",
+    "58b56148541bc0172bdee54368c97b91d2f2ecf227c98e292fe66facc4de1862",
+    "aadcd8c6a7c80ae46cc489cb07bbb1ff0e5a1380e61c0a131ac1fced6ff2e7da",
+    "ad0ba719e76bbef85d39ec1a7a23abe8f197fa5308389b23ca66c359e68c0361",
+    "cb8210ea80f6a59e2ccb01bdb09c935e3008b5596c88c595168c366c62cb381f"
   ],
   "title_hashes": [
-    "4f5782c7cb60b87255ee00a8f72af04c4595cd98e671708fdd3a76c79a271e64",
-    "897112778a5fec74f9e9551bb2d8b0b8d0a7feac42cf1633166366a2ca23295a",
-    "ce82d5f509c6ec8d410609a7b9dd63e06ddd54705fbb2ba7ec8005f81f52c724",
-    "6673a7bc414f0d2f58e285438905e2c101cbdbd12cdb72f9eb3b0eaf6ae239eb",
-    "8cf960606e8a7c331ee24cf00b293b1574ba9d86d6bbb697853027c8818d4460",
-    "87d90a4c8863646261643ae275875912d51da70d8f02b38822722bf0f7863ad3",
     "0b0b74363932849671afd98e0fb64be611e180c75c8d7f98781dce3b44474869",
     "93efbe7304bb2a44112c3f684e0c7b49fdd545e8d07ab35bbbfe01a557d32bd0",
     "c19acf8b42883b323c7a50ffc8f3f644587cb077719ee607a02c7b29aedc975b",
@@ -8002,16 +7996,15 @@
     "bb7aee1a7326fd5f383916f41283ba0d7bdb635a6cc2d002bd6785fcc1d1eb81",
     "d32c9c95036f6b49442ceab0520b7c45fb7463a140449aaa606a2032eace86e6",
     "396f8c67b5b46f5a37703aeb41df00ec84da72d6f4657c89fed5678996818d52",
-    "6af90986e82f4dadd30a3ab43cf8aec4b2733a6b847a62fcb2c28f5e1ee7ca60"
+    "6af90986e82f4dadd30a3ab43cf8aec4b2733a6b847a62fcb2c28f5e1ee7ca60",
+    "ee6c62cec4273835feb3115f7859579660bc8e4605ac0cd092ace5ee5a07fc95",
+    "6255bf8b134b70e1a5f04fafd1a1f3c19ad63b264dca997d541477fc3e9595bb",
+    "2a2c1f5729d3586f8467b2a86e73637c2fffe55300355984bd5a9bd75dc79e58",
+    "dc21d5b650269b3511b92d33ff9d584fc3c6b5dda86a03cbc790652b5b4552e3",
+    "4375c6787b488d7dd05cda86f3e3401578f9398babb091b4f99ae0dec70189c3",
+    "1942f9a8c17c5b7f71ff46effabcfe9c15504d2d74e9b4b621cc25e02873ff62"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ITALY INDUSTRIAL SALES (M/M) OCT: 0.5% (PREV 3.0%; PREV R 2.9%)",
-      "title_ko": "이탈리아 10월 산업 생산 판매(M/M) 0.5% (전월 3.0% → 2.9%로 하향 조정)",
-      "url": "https://t.me/marketfeed/1099628",
-      "ts": 1797584790
-    },
     {
       "source": "MarketFeed",
       "title_en": "SPOT GOLD DROPS MORE THAN 1% TO $3,659.61 AN OUNCE",
@@ -15004,6 +14997,13 @@
       "title_ko": "로보락 로봇청소기 'P30 프로'",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUXVJZGhycmh4bUlJUmllUzcvRFBXZzB4UFJRNmQwenNiSmlveXVvMlREdTJXSWlnZWJUN05jK3l6UHcrVXNDa2JlYytDeE5zQ01XL3lveWtJemdxaDBISTM5Ym1lc2gwUnNOa2tsaTNMajJocjFFMmlDaUtxSkgxUFNnQkZRdEk4LysvUDQrS1kyYmp6bDdyMFpva0VUd3d3clVyUTB5eGJtTTZuNXNNZ08rdjRsVXU4N3p6ZDdTRng5blZwYXNrZlE9PQ",
       "ts": 1797678409
+    },
+    {
+      "source": "전자신문",
+      "title_en": "외골격 로봇 워크온수트 (기계공학과 공경철 교수)",
+      "title_ko": "외골격 로봇 워크온수트 (기계공학과 공경철 교수)",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTVo5akNWcUdqU05yd3hYL0RTSzFmMm85RHBzOS9hd1dTRkUvM1YxeXA3cDJTMGoyTFFCY1JQV1NsTUpOR1h3YnF1WWJrV1RtdnpteVJlalRVb1Bpd296N3Z0RDVqUm1Zb21ONm5rUWhlaWVxdEJmVEMrTmV0K3BwbVF0eTV1ZENPeVpHdFV1alFmTWhocVVFalY0QmcwdzdDZ21PdkExT0xOUzRwdjByeXNpemp6QXc3eUdhQ0ZqLzlsYzRnajgzT0lSNmVhNzh6VHRESVBnWFR1SDdjSXI3T0Z1U0dmNEExTUpQWFlkdUcrOVZvNkFKeTdkTjVwSmhKRGVlemdpTkkvUGtvOTBuR3pKdCs4SXFldWdSWnNMcDZUbFAxSmpGR2VLUFdHdCs1ckY0PQ",
+      "ts": 1797679175
     }
   ]
 }
