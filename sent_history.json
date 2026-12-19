@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797687349,
+  "updated_at": 1797687531,
   "id_hashes": [
-    "6ae5cf50091ed708f55ac0099a89a2589992b654b0cbedd4a9a11097b3db8aba",
-    "ecba3c3752506406cd940d324a558f4ebc37ff64cf2168fa741a8af312c987f9",
-    "1b701913b94600b890f1d4c5279d3adad48b208e77a2149e7d7dd49fb8702336",
     "78871fa7dfdb925f65d97fae19f54bccf6f25a0ace768919bd7fd26c230de65a",
     "6cd39f39259b8835a77ccb19875e9f75746cb237f3e890bac1293a004eaefd0e",
     "f1901a0de5c09a8dcb80749022af52bb5897f844963925f17ebc0ccd74276dd7",
@@ -4000,12 +3997,12 @@
     "eec939913ff2722868a7b9a003fbca77885c774a415b4ac86376bd046d39fab6",
     "76fd314a5e127655f1878ea74d765375770fe262dfd826f8783b5de29b623159",
     "b94699ffcc87e70e493d280cc2bd98f2c53d41579a9d17f0f60af7b18b3722e6",
-    "304911a8692cd92800ad1f1d9b7d3ae50356638bd8c4c990dd905a5373779d1a"
+    "304911a8692cd92800ad1f1d9b7d3ae50356638bd8c4c990dd905a5373779d1a",
+    "b4b44cec5d07f8a6ab3e9c05ce4fa1b6fa2d3f9793c36a5d30a9db8b2245c7f7",
+    "2f24f24f8d0a78b001bb921b98761780c8a0c6f1318dc4a92836e82079ba88d6",
+    "6009c6cbd3727585751f92abc0207a269bc09ba2076509cd10c51825627c4643"
   ],
   "title_hashes": [
-    "acad4f3956ac9b45cb0780d6862ef394e78530fb04541af3a4f7edb416f9a6b0",
-    "548aa679332001c9d138b12a1ff22c7bc378c9cad111d1e15f4f7600d4164660",
-    "2e7dbf0b5cf05a8c0f1155ecd0ea6721ca2e2de76866c058c9303884f932e78e",
     "2596ae255283aab85945a10840dac0fcdc7369ff8d62e7ff2510254d6c8c1e1d",
     "a5aa7c0c817ac22c09389b7efac99950eb01e9992580cc1c7bbb63e2c37c48c3",
     "79dede89f9a944eb1dd733761ce15c28c319dd683886063e26123cd3155303bb",
@@ -8002,16 +7999,12 @@
     "90a99f1b58969a0d84690beac42a3e32c817e5fbdbd182447cb1aa2ae4732967",
     "bc82b12dc3dbe9233c10c5f275ec36de0f01ceba79cb347aab07cc79f2f7dfa2",
     "7291f05085def9c5027077c3a03242e49ed52d4edfb4f8534189ad32f9c9067d",
-    "9e43c52414e3c8988aed5ac7daea7342c214abe70656b37e8fb3ffaf1ae9e2ac"
+    "9e43c52414e3c8988aed5ac7daea7342c214abe70656b37e8fb3ffaf1ae9e2ac",
+    "9ff51d018ca44e1ac2d6cdc54ff82d9de1dc3d5dfd02f3a6abe24605f4f2a3a5",
+    "c8ed15ac371266edc02c71e97dc393cfca44a8e1faacaace892f6d90f0c6431f",
+    "321f61477eb320bb6b2de62bede1512b3d53486c916b22782c676d16d2fe6d5a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "PUTIN LIFTS BAN ON DEALS IN MERCEDES-BENZ BANK RUS",
-      "title_ko": "푸틴, 메르세데스-벤츠 뱅크 루스 지분 매각 승인",
-      "url": "https://t.me/marketfeed/1099646",
-      "ts": 1797587872
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "圆通速递：11月快递产品收入69.18亿元，同比增长6.86%",
@@ -15004,6 +14997,13 @@
       "title_ko": "이번 주 투자자 관심 집중된 5개 종목: 앤스로픽·마이크론·오라클 등",
       "url": "https://www.benzinga.com/markets/equities/26/12/64325795/anthropic-micron-oracle-and-more-5-stocks-investors-couldnt-stop-buzzing-about-this-week",
       "ts": 1797687221
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Open-Source Tool Claims To Reduce macOS Gaming Input Lag By 72%, Pushed Quake3e FPS From 120 To 2,094 On Older M4, Newer Titles Like Doom Also Tested",
+      "title_ko": "오픈소스 툴, macOS 게임 입력 지연 72% 개선…M4 칩서 Quake3e FPS 120→2,094 급증",
+      "url": "https://wccftech.com/hedgehogwsi-reduces-macos-gaming-input-lag-72-percent/",
+      "ts": 1797687530
     }
   ]
 }
