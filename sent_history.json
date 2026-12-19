@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797718352,
+  "updated_at": 1797718510,
   "id_hashes": [
-    "3d4be4be47f89092a48d6224b9d282ac6b10d0404a0028a63a3fe6d48ca52bf6",
-    "ac14e2686fd1f8060f36b98787df293fd7773f53c24cf43a2245eb90fa94ab1f",
     "fd2c41aa52ab355fe5a060b0c7be8d33fa241c5cc11ed730f0f98b2e233b3051",
     "242e9d417bc96d7ca20be9bf36ab765287d95dd5a9618a69e11538ff9827ca30",
     "59fe8cca50e4e1089b1ce67ffc0caded61adf0b3afff3049e33e94cf17ca480f",
@@ -4000,11 +3998,11 @@
     "39dbe653b359062e930046b53a8ca389349981fefc451cf7c4dca2312cb06607",
     "0199b8b7da55cef5e3b2294760479c505f3334b08db61224fa553618e3866f5c",
     "62572ed3aa33c4304d1d1280c94ee211d8fc3bf80c32fd45f74834a074a7c64c",
-    "be9cad57781d1eb2f1dbd22f2ef83798860e21b41058c11f208eb14f1822cba4"
+    "be9cad57781d1eb2f1dbd22f2ef83798860e21b41058c11f208eb14f1822cba4",
+    "20125e78ec1d3d822de451bff8b6488ec073d750d11ac320c646de3d3fce24d1",
+    "b3a470d1121f93ba444c2ab401ea8cec7df305ce2a2a5589bb06ac4768b456fc"
   ],
   "title_hashes": [
-    "83108ba6e10cc2059668fe77f6a1324ddd4958134173a9bf44a6a06e0cab0b2c",
-    "bc7333375ed47e41f206cfa88d7b6c9f55c3a31ed7d42d8d738fae3517b647a5",
     "d34f8eb2061bf6c5068e4d0ca60c1ac1a746f59e18d654c5e03e493721ee4061",
     "336dfabe866b473a530e5f29cd0322d9c68959c56b46d00d5f72bb3e9852a7cb",
     "9bf0de2ed01dc6630b869c09c757b8a6fec8e54fbcdb374489bff57d41a6d9ce",
@@ -8002,16 +8000,11 @@
     "bc69247f42e22548492be2cc43fe41f582698d437aa3c9953e5dc09c01b4ac4f",
     "f52c40976a0a2e8762181251c933686ae89373f18bb5a64140b8bbc71130ce1c",
     "5eed57724ac3978ec3704dcc2b9b4f68bef91b045854feec2a1ec45e59f1dbd4",
-    "7bb2895183003bfd73cf5e81af5c9ba5dd7e131ec0bad4892a5d1cc20ce17416"
+    "7bb2895183003bfd73cf5e81af5c9ba5dd7e131ec0bad4892a5d1cc20ce17416",
+    "85085707d5d03d01724a0f4756d9b8a2f0457d99cbb2ad80c21366d6640423d6",
+    "f3e22eafe0a67bc2861439c6c2417a6afc41b6eb9b9547ee073ba937986563e1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Wall Street Is Pricing in Nearly 45% Recession Risk, Far Above Economists’ 26% Forecast, JPMorgan Says",
-      "title_ko": "JP모건 \"월가, 경기침체 확률 45% 반영… 경제학자 전망치 26% 크게 상회\"",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64286541/wall-street-is-pricing-in-nearly-45-recession-risk-far-above-economists-26-forecast-jpmorgan-says-heres-what-bank-stocks-signal",
-      "ts": 1797600076
-    },
     {
       "source": "Benzinga",
       "title_en": "Micron, BlackBerry, Progress Software And Other Big Stocks Moving Lower In Friday’s Pre-Market Session",
@@ -15004,6 +14997,13 @@
       "title_ko": "헝가리 배터리 조사 14건·가동 중단 5건…한국 11조 투자 흔들",
       "url": "https://www.g-enews.com/article/World/2026/12/2026122006472635162bd56fbc3c_1",
       "ts": 1797718145
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple is building Siri AI agents to run on your device",
+      "title_ko": "애플, 기기 내 구동 가능한 '시리 AI 에이전트' 개발 착수",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "ts": 1797718509
     }
   ]
 }
