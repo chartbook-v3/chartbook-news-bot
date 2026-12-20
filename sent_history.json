@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797744993,
+  "updated_at": 1797745162,
   "id_hashes": [
-    "6b2462d7db9af2fdb60d9e05e0e539d10f10ce57807f86fc1fa0fe02fef790d5",
-    "04d04a729de88d2b94234ee73f2c56bfd77698a6bc0c6f5de6314a6f7033d484",
-    "7a0bc719476a6d2c559e5f22fb38cccfc717f7a2e0929661c04cf2b2a0b924b0",
     "aa6345ab1d73a030737eda24fa42398a478dd8a14cdf26faa2ad4b22dfbba1d3",
     "eac43b7b5c47a211b9a8b854d7a75b580785ee62260409ab1c59f959194217dd",
     "baabfe69e4058db12b1cf4b9248c50f505437c910fac219303189864dfb71d77",
@@ -4000,12 +3997,12 @@
     "567edfb8157722f1c1fb6bbe10c92ec120d4bd937d520f4937b8d419e61fa5b2",
     "893a4b8a33aa89ca56677c6e8bb49b61e7f94701326a203fdcddddd09ec9533d",
     "e967b04d003313c4f62f946d05fa424f145de1a8a3c47379d3a7d872380b6837",
-    "f38365a2515d917a6eca6d31ff9c5fb482b34c08961723fca1f216770d1b9f95"
+    "f38365a2515d917a6eca6d31ff9c5fb482b34c08961723fca1f216770d1b9f95",
+    "698a2d06035ca79f24d36b30e7aef06a1fa8f4dfca8a65a6ba55fce77ff76e61",
+    "6054ce4794e72a60e557b8395065e78ff91a99332aeddb12acbd088a3ad68da2",
+    "958d8f7757afc4180afbdc8eef0e99f046521dacf9dc3162ac5a3a2ee436cca8"
   ],
   "title_hashes": [
-    "837d9addf1f4df981d1f7319b77f1bb27a4263fa0e260764f539bb3e3cfa0589",
-    "de896a4738b3e07a0f76937cbec7f303fedecff06bf927eb0215f6945898aa1f",
-    "8aeaab56e2c87b769638032293f4ef3733ff04bb4f88f2773cc72cb6c7ce7dd9",
     "17241021d7c64481ff74198c93cca4be1babf30b005a767381f3ee03ca140882",
     "631351e27cb38d995a7f3f46e930f6c95f9cf835e44660c7c5dadc4ee0480b90",
     "46b7fca3c340fd32c8bf8a690e3d80df2f2ddfc5fccdeada187aa12d8adb950b",
@@ -8002,16 +7999,12 @@
     "929c5c4107d8196574db2c27d149e3f2c9acb4ea9281de290864f9b77bd12738",
     "9d0715aa4f86029acf7bda4a791aa612553a9c60cc1a594359d654a600acb898",
     "932666c6b0b2b84703ed32242aa2fb48ab0da3a74749a668e6e18c8f027e7604",
-    "bc19ca6a337f7f216ea717fb5e5430e8a216f375297c4e4405f00a03fa8c59a6"
+    "bc19ca6a337f7f216ea717fb5e5430e8a216f375297c4e4405f00a03fa8c59a6",
+    "9fb4d6d1146ebb195617182d625a50410a4df6967285e272982ee0ea717439ac",
+    "8b388e5ea4a5963c0cd5a5128f27360603aed6612fbc4d946d92d1f07018fbe0",
+    "227b4e4ad4711ea23698874c554b861b46d1fea8424fcf91070f2f4edec077fd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. STOCKS EXTEND GAINS, NASDAQ UP 1.00 PCT",
-      "title_ko": "미 증시 상승세 지속, 나스닥 1.00% 상승",
-      "url": "https://t.me/marketfeed/1099857",
-      "ts": 1797609063
-    },
     {
       "source": "이투데이",
       "title_en": "머큐리, 문경에 차세대 광케이블 생",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 공격 수위 높이자 선주들, 안전 확보 위해 인도 항구로 눈길",
       "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
       "ts": 1797744929
+    },
+    {
+      "source": "SemiAnalysis",
+      "title_en": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+      "title_ko": "중국판 텍사스 부상: 내몽골 34GW 데이터센터 시장 집중 조명",
+      "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+      "ts": 1797745034
     }
   ]
 }
