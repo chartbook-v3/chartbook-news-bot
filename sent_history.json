@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797765118,
+  "updated_at": 1797765276,
   "id_hashes": [
-    "1ed349a64c42739a0a56672cf69d2ce3fcd994b90de7c008992b0ff8214a1343",
-    "aea8dcf005cec7bb95e5dfa333a20779bfba42e7841c5327bfd291f0e602c8d0",
-    "174d14bcbf4d50140f885bb158628790f496799a8c662e25779348133af4dcb3",
-    "bef77aaa5e44f1be513794ef16f284030b65ca72009790d355997d8be8103e77",
-    "1a02d854c65405283919fabfb08d8e7c3c73d6b12176956b8b11d98ec95eafe3",
-    "f5fd3921cb6d27eea405880867fc716d164dd4e83403c26ac5348228830c1387",
-    "967ff87fdc41950a1bf308c2e2520991cb5fbd8a0ad82e4d95eef2a3be20096a",
     "9ad5c2f7eee084496c83de0120118e3c2ef855e8d298ca5a673dc40d13dc8ac5",
     "44f6ab11a17f4a8f2abca1cf36102f23420067946f8a426ea1e65a606473f9df",
     "4279b982419836df441c6d829fe9e887d6d214016de9b89daa2f4b4cfeee2c80",
@@ -4000,15 +3993,16 @@
     "64223932142df553d5968c488637ac49fdc9436e2d543ce07d4e0aea0d9f34aa",
     "b5039255e6131cd84cb8353efcd0d0fee0c170220cc8d7f68795fbe3cb0ad1c4",
     "3843fd5685fe2a2ed3a02d9ff90d24138e40753a8cc4eeaf5112c59055375906",
-    "24c2c11813663d29d17b73cd07fb15c2c5e7e9d5c5f5f320c9c11782672849c3"
+    "24c2c11813663d29d17b73cd07fb15c2c5e7e9d5c5f5f320c9c11782672849c3",
+    "bba1e2fa618767cc526782b4ad9d8cf6f3109c2d27d477d84e0f6bf83067dcd8",
+    "73534a1285538235e7358b74fed744dcafb8565709fdce20d2e5a5f43b31dbb1",
+    "3182d71f799131fc24fe1e61962bb5b3be8273dc6e8d9c4547649b7a16d897b6",
+    "d43c458158d32191fff39f55597f02322872f4011f725c8d227fdac9de3c5b25",
+    "ad76be95142d6fbb990c2a3fbd757169a55072376b665c2a4032683b6b89563d",
+    "99739651984b7d5e6cd1d0d14e70503d980acf0fed1b7bc61ed6e8b560f18941",
+    "530aae6daa1651c71e055c2998a9bfa09228556a3b2055b9ab5b5ed4853c8080"
   ],
   "title_hashes": [
-    "36412a5776474fd39742e47bf1e4ac0247e2e373abbd90a024168f64e038beca",
-    "9d0772a7ed9ce6cd3a0f5b004f5872caaf4b7c607840eaa0c521ce070f46fcc1",
-    "00f93a4fb67153c69b2e71d16d3c9cdb7bae9f35046b094a829c3911eb432874",
-    "338a0e71773f2983f2388a7d4a0b8ef50f979eda84950e08bda2ee65e8595973",
-    "73b18e7c56bbedfa7d2aa0eec2747bb86389044395874b1b61404d27c2e3c43e",
-    "c4da7ac866ba82356b7d6a9679559b0a190c32d973b258cae53cd8020bb52121",
     "df6c3cd47341de097cd16cbee3f0425abd68b2cfba3e33e1bcf39db241e11a5e",
     "cae65f6f1ad304fd33b47a0f95d50d54e83cf8a9147767c045a8969494e6b542",
     "4b01c906096280c1e54c0dd211a9cff20371b127678c4db8b2f754a703290a35",
@@ -8002,16 +7996,15 @@
     "88dcb857c88bfbb56e0bff43bc21158a7665a69d185c811da247cb3dd70252e7",
     "8dfa4b23292abb6fd3979e585b59001712e9f03b88dd43a111badae247e7e289",
     "339158ead305343307d0061f889a15ee6506e7f9bb565a5fd674170958b3e6be",
-    "11f8a70a85e1779b00c24a48e190ed6270086e4001f1764d978f922d50db3858"
+    "11f8a70a85e1779b00c24a48e190ed6270086e4001f1764d978f922d50db3858",
+    "3e4e39c28a5b6299883c4cb7635d5407742de84dddb0b7b4f29dd92666176342",
+    "7b58c232df16b2720baeb597f6712f3e735c871c6e04db025e4cff1139710b4d",
+    "d2a61b94f5f54272a1f22ac8d1ba9de99947cd59cd21a410f61288f8274cc51f",
+    "0dca2f7b1a37e20df3ae5cc8d0cf25fad60581dbe8c6253fd59c7c7e93f682b6",
+    "d0fa8e7736c94a6d989c2bd87ccb48d99b94d97c346b478cdc07b37e8522afe5",
+    "c4d88b251b959a044c77fdc67d316102cb4291ab21b11ef0a39fccc14d9f2ee2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "US Commerce Department to add 47 entities to trade blacklist Friday, including China's Alprotek Technology, UAE's Phoenix Aviation, and Japanese, South Korean, Taiwanese firms - Source.",
-      "title_ko": "미 상무부, 금요일 중국 알프로텍·UAE 피닉스 항공 등 47개 기업 무역 블랙리스트 추가 예정 (한·일·대만 기업 포함)",
-      "url": "https://www.financialjuice.com/News/9901089/US-Commerce-Department-to-add-47-entities-to-trade-blacklist-Friday-including-Chinas-Alprotek-Technology-UAEs-Phoenix-Aviation-and-Japanese-South-Korean-Taiwanese-firms---Source.aspx?xy=rss",
-      "ts": 1797615829
-    },
     {
       "source": "Benzinga",
       "title_en": "Micron Sinks 8% as Cyber Stocks Soar: Stock Market Today - Micron Technology (NASDAQ:MU), Vanguard S&P 50",
@@ -15004,6 +14997,13 @@
       "title_ko": "伊 '제너러티브 바이오닉스', 병원용 휴머노이드 공급 추진",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50182",
       "ts": 1797765117
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Iran's Mehr News Agency: Two cars explode in Safadasht west of Tehran, cause unclear",
+      "title_ko": "이란 메흐르 통신: 테헤란 서부 사파다슈트서 차량 2대 폭발, 원인 미상",
+      "url": "https://www.financialjuice.com/News/9902221/Irans-Mehr-News-Agency-Two-cars-explode-in-Safadasht-west-of-Tehran-cause-unclear.aspx?xy=rss",
+      "ts": 1797765142
     }
   ]
 }
