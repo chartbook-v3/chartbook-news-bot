@@ -1,8 +1,6 @@
 {
-  "updated_at": 1797780746,
+  "updated_at": 1797780919,
   "id_hashes": [
-    "45719a76c31d626d7f92b049fb7c03374cac4582276cb74dda504b722cb65f5f",
-    "37b2439d7d7318be29324ef16990d14322ea100df0893db0bf033f99f11be80e",
     "6b1eba7edc21b3b7dacaa5408ec73a7ff28632824f2e39a7f4a68cc37c3cc248",
     "1d4eec82964c1ec60b7ddc228b3b9dc8081681d25f4bf711ef1bcebbe70d04c3",
     "3cb84781a7932b0a2439d8a914aef1897321f58312e94ec78823483d1de21d55",
@@ -4000,11 +3998,11 @@
     "d4865c48c7f7775da22388102e0cb39a6d433fc3c35fcb69d5e47aad53dbf92a",
     "02ede72713cc2ce43fe775b7af0a1b3f0124ebc8ca11715d91e792b0611b54cb",
     "a7ae262a723fd0a70f65f69f24fa7a8293a8ee4e14854e25871c420acfff6e06",
-    "a6a591cdbebd8363819b0d72368237bf4c27b070253cd5351bc027a0c1ab4860"
+    "a6a591cdbebd8363819b0d72368237bf4c27b070253cd5351bc027a0c1ab4860",
+    "01965499b53ea022a155707cc11661a9fd5283a09203b6301ecc8d61208a5af6",
+    "73418f88ce7667949fcb52b87df9266b080efe4a18b91129540e263d4bb7ebc5"
   ],
   "title_hashes": [
-    "7fa9532edc7f6f92cc69934c6f9d9c2b83e42273aa6b4aecb00a5fcd8cf64b9a",
-    "cc6b9214cf922bbb84d8dc997acbe8caae2314c6cf8850a8c9783513ec09ba24",
     "7c07552eb5f9b0fb12e08365351ef43d73927a4853bce518e0c6faff8cf91232",
     "e415cd1d91219e18c46a516f87c502d783c4053209d6ae356e5409923cc2f0bf",
     "dded86a1a80f3003c3e385da3e5b3e70d260806197b5e8b3747d5e7ce2350929",
@@ -8002,16 +8000,11 @@
     "4be1326e6397f3d36991d8b07cd8f6b1096fddfab585d0c4f079d5a13e1da186",
     "9da083a9c077e9d9e90053dda4179c32cf2d0247fb6c866a2c7eed937c0fb9fa",
     "68447e3f9bbb856c995bcc8eb3593002d7620fc9c8f5923e4c4f3fc813d88293",
-    "e34bbd1ea0155cf4ee2f7fc4a5d5bd60f35cde4bd6bd292d78e650e618882089"
+    "e34bbd1ea0155cf4ee2f7fc4a5d5bd60f35cde4bd6bd292d78e650e618882089",
+    "ac4a68752df7586e4caf046e1a2f4bfd3d07c215ea7592d492ed63fd21505939",
+    "114fb647cf0321170276d97ba3da243cc6078f46f9dec8ec508b5b36189ae3cb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "WEEK AHEAD: ECONOMIC INDICATORS 21ST – 25TH DECEMBER (US)",
-      "title_ko": "WEEK AHEAD: ECONOMIC INDICATORS 21ST – 25TH DECEMBER (US)",
-      "url": "https://t.me/marketfeed/1099998",
-      "ts": 1797624459
-    },
     {
       "source": "Bloomberg",
       "title_en": "Lula to Tap Close Adviser as Foreign Minister Amid Trump Dispute",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 법무장관에 \"전 정권 수사 왜 지지부진하나\" 호통",
       "url": "https://www.news1.kr/world/usa-canada/6392993",
       "ts": 1797780745
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Intel-backed open-source AV2 encoder is now available for testing — AOMedia claims AV2 is typically 30% more efficient than AV1",
+      "title_ko": "인텔 지원 오픈소스 AV2 인코더 테스트 개시 — AOMedia \"AV2, 기존 AV1 대비 효율 30% 향상\"",
+      "url": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+      "ts": 1797780798
     }
   ]
 }
