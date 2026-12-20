@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797779346,
+  "updated_at": 1797779517,
   "id_hashes": [
-    "8031ff7c8c64752d013cacbbdea99ab8947a0d4f1568f3c0b4cfb955d23099cf",
-    "bd41d917754c60761b9de9650829d72cbef1e36ea30c5b350ef5c471e01a69b6",
-    "e078427bb447757619162d355e1bbdb0e66baa971639ebe13fd7ea206b008dea",
-    "b031e94c3683a643708cd2947f106f5277abb40fec868e6020419d24775f8132",
-    "aa592ddbf724f2ec42323e73f73c3d7abbc43e6030fef54f79b8f6604733810b",
     "5a32a8b2fda9a79dc3ed9c3bda1b42f8ea1eb08a3a3478cf3fe240c53b6a1cc5",
     "b8c342280edf03ccb298327d9a472447c0f82d7047ddd1359122ffd847b9c946",
     "2a2d9a496c215c128bb9295b06359aac11155c3fd85bf6150f4079d6a4e1f7f4",
@@ -4000,14 +3995,14 @@
     "5b0c0f44d5d134bf0cc1a0935d4d22a9f0f9b743632e83921e797403c74b471b",
     "e0cfd0571d42c52247f31d5859bc41350770c466b3da7a58bdff777188d74062",
     "84b3612cf1e5f828f2b7f82105afc4d3d7f3d5d2e773e7aa0a89f87b510a3ffc",
-    "b197fe0ab1951a93669975ffa2c57b7d2eb4ac42bea85fe09dde6008718a59d9"
+    "b197fe0ab1951a93669975ffa2c57b7d2eb4ac42bea85fe09dde6008718a59d9",
+    "bf51a2f0752d16661a880814fb5e71b9242746349f59c3343cdf8ca854c0ace6",
+    "9416bb01e40136b8b7770c4b02e577a2f9c7e76581f2e60ae1d5ab6c0e521864",
+    "851f9e068301533784f48712a6715b7c31d2e811b901aede6088f2eebe3d257d",
+    "17108edb0afc6d25c8d0f04248762b5e51a748f77a3b8e5ac28ed003e4a65456",
+    "d5cec846d37cd720de7400cf94f5f58e9719c4d42a3f2b3303148a1d6fcc9f7e"
   ],
   "title_hashes": [
-    "fbf340020ebc62ff249ac91466e9ef7f9e3d35d67d1480cdc72d86261ef68096",
-    "25e956648b51ab318081b47d077a462afe27da65a32768a7aa2ad09176a8bad4",
-    "ed2d9d3710a3d1beb46aa88be0d71e7ebcd4589ca5a4f983a815d6770be6417c",
-    "19ec1ba67f1ce051173ddd2070fd67d7283a555d0bc92bfa9b3aae43ca7758ed",
-    "c8b90e8385b362fd0daa81fc29fc09128e4a3de0da1ce20fcb7547bc9e0a8818",
     "be57926bd26cf4900f639c6e6eb948325c6507ffacdce23190342ef64824eabb",
     "0b23056f638acd3ee3e2e49532bafa169cbbba60cee8f2f428bdaf3daefae355",
     "fac5e2a04fea8a966cd6cef4f67448b8e9611d2d09450872af01a051b20be7e8",
@@ -8002,16 +7997,14 @@
     "47f35076149fa6c8f4fb5d85ef1b10275993b2e7d8776d7d1f54cfa642359f20",
     "78d660ef2100f922d96da390dc9d059aa50b5b8c7cc5ebff34edc7b4497ee5bc",
     "c7839f2c2339fc6b7e6281ddec3eb8a9906e820fbd0d4260c3e1e383e68d9de5",
-    "af4994366ff905957b3b4ea14797cb7c7ffd2d209bac1d062dd56b75e30b18c6"
+    "af4994366ff905957b3b4ea14797cb7c7ffd2d209bac1d062dd56b75e30b18c6",
+    "9001a408d0ef4eeeb2cd8f525b98ccef26fb864635e38fce020914ff3280f6ec",
+    "bc1ee52c85442f7127cee3d0192f7187cf4f73f32f3cadbdebd2385b8ea75cfe",
+    "eff5c685cce5a237ccf8019978f6c49b7161c3106433ac924bd4e8a60bbdf67d",
+    "04d6e81d15ed98f99a3588d10b3be659712cae0e835f9d638e6b3884ddc42b1b",
+    "709459a969fb5db79899a808ccfe291c3a4522d28a3f7a3dbe7c849095bb5794"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "iShares 1-10 Year Treasury Bond ETF declares $0.058 dividend",
-      "title_ko": "iShares 1-10년 국채 ETF, $0.058 배당금 선언",
-      "url": "https://seekingalpha.com/news/4684695-ishares-1minus-10-year-treasury-bond-etf-declares-0_058-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797623800
-    },
     {
       "source": "이데일리",
       "title_en": "[오후장특징주]마이크론, 카니발, 레딧",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 상원, 초당적 위원회 구성 위해 트럼프 측 FTC 위원 지명 부결",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/senate-blocks-trump-ftc-nominee-in-push-for-bipartisan-agency",
       "ts": 1797778561
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Researchers develop energy-efficient LLM that cuts energy use 96% and uses only 2.5 watts to produce 100 words per second — approach ditches matrix multiplication for simpler arithmetic without AI GPUs",
+      "title_ko": "연구진, 에너지 효율 96% 높인 LLM 개발… AI GPU 없이 2.5와트로 초당 100단어 생성",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus",
+      "ts": 1797779516
     }
   ]
 }
