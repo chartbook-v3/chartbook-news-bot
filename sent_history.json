@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797742607,
+  "updated_at": 1797742767,
   "id_hashes": [
-    "100049d1269c2445884a57b8ee2089e1fc23170fa8973052ff5b532ae09c1f0d",
-    "88d97266b3593d8b1066e6198b9dfa2b5f325bf02658825cc67fa865b1d243ce",
-    "511cf1aa2b8fa910c6c7540f49d2238232d62a065d06f2a18e769a64779e0323",
-    "932d0d6211341a1586a1979a0cf25fc860ee6528ff6b8dd3b17be2eb30651383",
-    "458742e42816867b31cdcd506338bbe99c9bf06fcbd28cb1317a0d738b5f3a67",
     "06bc3518456e7ae511fb7f41c7ad5aeb2e40606a3d9994c9cce44256247b62a4",
     "2585f1bcf016db42e4e237423bd9eba632a33de6d20abd6093b319d0a32b0be8",
     "42501fec91656d4d47efc11c8faa14935c3165cf80ba9747a54c7d748512a63b",
@@ -4000,13 +3995,14 @@
     "4496a75b6ad7730c4c4584f017f08b44631dc8f8ca7b6bac724916cd29aed624",
     "cf2417eafcc9bbaccd5a7c98352674b493ed2986d0765f4305d14fe32f98016b",
     "07b4a2d6d4693d12cc3aa39e6e59e3fc47bfc43c16dac1c5e3521d55965a7cfc",
-    "2e25a8b5156736349d25810b8384e63516c9d4a5bdc18e54624fd48215fd88ca"
+    "2e25a8b5156736349d25810b8384e63516c9d4a5bdc18e54624fd48215fd88ca",
+    "ff88a04eb84453d3589e0166d77798229aefed20b762d4d580744bad57f9dd8b",
+    "d9982e1a008cd5ac27f9eba97bc05672df53be9b4b7fa766839e3f709442e656",
+    "c416cc07ef1d98ba04dbd3e400414112e920399539ab07c096c5e8cc5b501705",
+    "ebc364e255629241520a1bccbdcfb308f43ff30df59fd0bd03a6f200e6837602",
+    "bdc4ecaf1d3937c8bde348ec704cb089323637e1b85d5f8acea667f75ee41212"
   ],
   "title_hashes": [
-    "ce15cb45a16fa0d35dc07db48a94396515b34e84cf19c68d45a74a68fa9cabdf",
-    "633d99c076f73f882df1be76cf667ee0585f090652b9932c6d19f28230bdc5f7",
-    "829af89ca848c435be2c688630275cd03102387cdc95532063917b4f69527d03",
-    "5c1ea7bd471ccb83fb5b6fd0d497830102ed11e629382f76a6f5ddfdd0a8078e",
     "59d6d4569d6d06e5d82b3662928d023656fd9a3c736c67a7ddb0d88f600d5f53",
     "25c2c99494512a326b175b4698b8a1d92cfb379cb82eefc78343983bebd597f0",
     "84777fe671f668a624e1107f3136cc08c4f5d5185062f428dfdf18eebf71358c",
@@ -8002,16 +7998,13 @@
     "5ae1ffc931ab8902753a01e0b49c9f1cdbcc3a873197c120c5041c23a37ea0a8",
     "91bcb6c2409f8dea26aa896669b55d8dc52c0a13cf141163ef03f13dd57883ec",
     "72628b57b9a81ef8a6f99a173b49b0aef70dd73d1606cddc919a88fb9e6378b8",
-    "920c3fac16400d123fd27991755c86fee927a5db17315f9ec10b318e292c8e85"
+    "920c3fac16400d123fd27991755c86fee927a5db17315f9ec10b318e292c8e85",
+    "b04e6d28aea5c487655dbfdde53dfde671feb015a5cb6a371adb2bf049d3e6ac",
+    "1067573272241a25ba9dbd5b7474afaba2318013c72d3c0d4277e66cfb48f370",
+    "811126a0cda72886a7bbe6dc7d367285b543a3e8c0a73274b1d8e85ac2ef0711",
+    "531002d35affa7d9da22933e112847642b445935526cb024f41cafdc8368fadf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "US TREASURY SECRETARY BESSENT SAYS HE'S UPSET THAT COMMERCE SECRETARY LUTNICK BLAMED HIM YESTERDAY",
-      "title_ko": "베센트 미 재무장관, 러트닉 상무장관의 어제 비난 발언에 불쾌감 표명",
-      "url": "https://t.me/marketfeed/1099851",
-      "ts": 1797608647
-    },
     {
       "source": "Bloomberg",
       "title_en": "Torpe, pero adorable: así es Sprout, el robot humanoide de Amazon",
@@ -15004,6 +14997,13 @@
       "title_ko": "외국인 230조 팔 때 기타법인 90조 샀다…삼성전자 추가 자사주 매입 주목",
       "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/BWC6ZMRPFVAV5GSPM52QOGVDX4/",
       "ts": 1797742478
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "루마니아 대통령 \"흑해 선박 공격은 러시아 소행…의심의 여지 없어\"",
+      "title_ko": "루마니아 대통령 \"흑해 선박 공격은 러시아 소행…의심의 여지 없어\"",
+      "url": "https://www.news1.kr/world/europe/6392754",
+      "ts": 1797742766
     }
   ]
 }
