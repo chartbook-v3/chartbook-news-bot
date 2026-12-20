@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797739916,
+  "updated_at": 1797740071,
   "id_hashes": [
-    "f380f8ec018885e404926785b6d25f2728a70d76096206ed44fb04b6cd5d55fd",
-    "40a557b6637444a4a07fc597c6af305a413803a3ac8daa3be3a1cc1ce54d8098",
-    "f663df7af74851ac90fb56a1a742ab64c6a73c0dd25be06e9e6f4ec40b97f0dd",
-    "0f3f61da849c36a68dfc5851aa324af6ca5b1c93200c8f8bb4d5ccc4488824ab",
-    "20ee44005b1dc3b13b03e6f272313cdb5f68aea62c5057f273172fec3f939a73",
     "28ccdb47d63ccb92d3773472ef5cc587c749a57e599060a1e9304c180a74837d",
     "6a40628cefa9ac064ad75b8c894fc75e9292db7f1472452e85a9ef51cfc68cec",
     "323d4b015a9a4a0fc3cd29c81cbe0f92b55260ca6b27a03cda69a9c9a6525093",
@@ -4000,14 +3995,14 @@
     "b8a0d3c9076bfc40ae7108ecc2f68b14be73e6ccf50a732a78d842383fed9de7",
     "c6495c61f009d4ce073111f06eb29ca4e96f9f7e60119d45d03762320909474f",
     "874fbfeb14284fad2e6fa1712523b51326defba72cf77070c432d9a6f8e321db",
-    "15b2ab0075eafc98cfdba870bffcd19c21c301db40290d7f28dbfaa61b02ca20"
+    "15b2ab0075eafc98cfdba870bffcd19c21c301db40290d7f28dbfaa61b02ca20",
+    "cd700e0504ac96997539de89f2ba8d51da5816e7ac54fa480cc08a2f855c60d2",
+    "9a748d442eddd2889762be7425518ac1f98aac1d574ebce66f265f5c39040743",
+    "2298fbffbf339de02243fc8fb41a69893301868e664f5be2c10f058170c1b6d9",
+    "5b24f094f7db452c2d2ea37a8edcf9f9d9b903fb497102d69da47ae6cad381bc",
+    "8388fa882a4030f120c43e98d600591627060e943aef76e75e05a98e77eb4f74"
   ],
   "title_hashes": [
-    "b9500d3022c906675b33d78e716f59b593df4f2e4f2b880b17027bc06d915d56",
-    "001038ee58e8192c7dab2d21ede9b9688df8429bc93c39ff89ad567adecb1a94",
-    "ecc30621aab74547ed5dcb56799b1894a317d96642df71784db8e443eb894803",
-    "caffb01ce15a96ac602f1692b273e8720ea23a0b0b7554d6beefd4c541448bda",
-    "b4c61284690426c562a7d84eca48d4d5121432a472df4d7edda78434eae7cea3",
     "d2f2244f7dd5af39a0a3b90a608216561ce0e1e306822792c3ddd51215fae967",
     "e3cd7aa995a51c90eb0c973359e785583afe6d6d07980cd2ac3d8a31ba342bc8",
     "0cee05669067da47c5f853cfdb05a8c9e43927f05a8b24452311e30d50bfb610",
@@ -8002,16 +7997,14 @@
     "0193f261171c656285f9dbc4f12fc9e00d23b830865aa93e56a3d43bad580695",
     "58514dd6ee85f49889230cd31198c55a711671d1eefb777089e327a111cdc3ae",
     "fd0d53459b3471502cc684cfb111c39ef2547b0de3a717ff3c110322b2308893",
-    "852912d0f0681f29f20b51569f11c58f98c75356089747b89d159c18e435ebd2"
+    "852912d0f0681f29f20b51569f11c58f98c75356089747b89d159c18e435ebd2",
+    "65fb460c8379d3a13e8a7c783c0010485e4d7421a14c3221c5469389903103af",
+    "b083420743ea020f5a2e2161adc01ab5d2b1954ee15023793d9aafc696758722",
+    "b62874e23a65178977cc0350620461f280511eadb3d7830f455ee754bedbf022",
+    "96d5ef3c023a8c204242f1317311f18d31ab64a8edac66f7f6859368ec070160",
+    "364b7ca88a94dda73733a6beb5f2942feb6e004cd3ef3315d3f61989b5afa361"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "THE GERMAN GOVERNMENT WILL BUY A 50% STAKE IN KNDS",
-      "title_ko": "독일 정부, KNDS 지분 50% 인수 결정",
-      "url": "https://t.me/marketfeed/1099844",
-      "ts": 1797607840
-    },
     {
       "source": "StreetInsider",
       "title_en": "Covia to Expand Air-Float Kaolin Offerings with Acquisition",
@@ -15004,6 +14997,13 @@
       "title_ko": "라이브와이어 그룹 워런트(01/01/9999) 실적 및 전망 발표",
       "url": "https://www.benzinga.com/quote/LVWWQ/earnings-forecasts",
       "ts": 1797739762
+    },
+    {
+      "source": "서울경제",
+      "title_en": "한은, 과거 3.5% 최종금리 효과 강조…긴축 길어지나",
+      "title_ko": "한은, 과거 3.5% 최종금리 효과 강조…긴축 길어지나",
+      "url": "https://www.sedaily.com/article/20128829",
+      "ts": 1797739945
     }
   ]
 }
