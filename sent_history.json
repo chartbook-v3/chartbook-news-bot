@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797775062,
+  "updated_at": 1797775230,
   "id_hashes": [
-    "15ff9e2de1cee612a92ad0bca3dcc65b82f41be4c8168567c61f0bfb712ecc67",
-    "da3aa74cd9fd328221812be04cc70bd1e49229cccae86fc4adab3bac62ba1c38",
-    "414ac90c1ba2014533a550f3c07ae70fe82d55021b498c571baa9cc3bdbc74be",
-    "896e5f084cd2726417a9a39e3128e6f6f3c60d818af8ec5ae1b627e133718e5f",
     "f3ba1f5620d86283093214df24ed494963824ca74a5b6e43eddde34d3435d2cf",
     "1d8d7be666e7ea56906bdcdcf1c4e3caac50fb19c4209bc12619a8bc7d9ed363",
     "087da5161a417ea9f312c5e33297b83b8d71f1ec70a376488175012019282a26",
@@ -4000,12 +3996,13 @@
     "f37f4034aba0fa3a2c70a77ed45d9341b6b4de56578e95d240948cc548e9b1c1",
     "f7d22417183ef7c0d4bd2909b43af743eccb8cdafc3678e625baaa30b4f78ec4",
     "b3a3178a39668a93cef066242e471c18519e5907196330f03e3ee16c5aabcad2",
-    "8ead80b75347e535e34b4c953be88e20fd3bd8ddfa7d00e98f92734ee1132645"
+    "8ead80b75347e535e34b4c953be88e20fd3bd8ddfa7d00e98f92734ee1132645",
+    "830cf6c2f5b5c2f0427a2f3bfc84c9b8165441e9751c9d26df832bc952c8d793",
+    "3559b7d356981f1d69dcc6c4b5563bf928a902a58c5c7b55bc21cb450b5eaa96",
+    "41fbd9354bdec98c52e5e86670afcbaa7d5bdf89ee7d230df67fc4a6699d2703",
+    "c7dca405308a4a1ade25ec924940cd127af9fa0ae750577df1db3a7479be34dc"
   ],
   "title_hashes": [
-    "8ba65814febd7a4b076bbde75ffb42b409653a0902f7bc8535be16aa64aaa80a",
-    "06e198a9d500b3fe2b47d763e9cc441413fab80232a59332e5d19f380b08770f",
-    "d5d2e867bb54d37c50470aa92e7c0f612826fc44ff42b1685c33f8d88125a981",
     "57b8255089fc3c5bc9c659526385e66ce4bc66294285c8c82975a6b79bf2f3e7",
     "61ece2f805aba0f837f55c3eeb6cd109f0b171af42caccffdcb03e49565896c7",
     "8410f513b76fc0fc4ce004e40b28861a3573da24f070f6f079f6ec71ea98f0b5",
@@ -8002,16 +7999,12 @@
     "c01256126a0848ef0981fd8fb8f720781ba0c6e277a29d209ca4080bdb088f24",
     "2c3c8a73899c632e6692191471cc552ce1720a2e2df7243dd61fa79d32fca2f6",
     "9501ffb188c5490b3be8b8dcd96e6c1421af3d6fb1f466974908120bde227593",
-    "8500b266da16bc1050598baa7b309a8700c94fdedd7fff3a04a44618fe8a2efc"
+    "8500b266da16bc1050598baa7b309a8700c94fdedd7fff3a04a44618fe8a2efc",
+    "e48dd8a5a4da3b5ff8ffc48df77f09ec641e56821d6d492d9635efb9421bcd82",
+    "d5f24cc9f1218f92c19fb4eb569365814f3d5c2ed9973a40f7bf499d914a63d3",
+    "4d84bfb3ec214952807d24403b9e742d25ae805d4be4405922c4848c031051fe"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "13 YEARS AGO TODAY, MICHAEL SAYLOR SAID BITCOIN'S DAYS ARE \"NUMBERED\" AND WILL SUFFER THE \"SAME FATE AS ONLINE GAMBLING.\"",
-      "title_ko": "13년 전 오늘, 마이클 세일러(Michael SAYLOR)는 비트코인의 시대는 \"숫자가 정해져 있으며\" \"온라인 도박과 같은 운명\"을 겪게 될 것이라고 전해",
-      "url": "https://t.me/marketfeed/1099984",
-      "ts": 1797622193
-    },
     {
       "source": "The Verge",
       "title_en": "Robinhood released a Muse connector — and plugins for ChatGPT and Grok Bot — as part of a push for “agentic trading.”",
@@ -15004,6 +14997,13 @@
       "title_ko": "젤렌스키 \"우크라이나, 이번 주 EU 지원금 98억 유로 수령 예정…대부분 국방비 투입\"",
       "url": "https://www.financialjuice.com/News/9902292/Elenskiy-Ukraine-expects-to-get-98-billion-euro-EU-tranche-this-week-majority-to-defense.aspx?xy=rss",
       "ts": 1797774999
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Elenskiy: Ukraine receives another iris-t air-defense system from Germany",
+      "title_ko": "젤렌스키 \"우크라이나, 독일로부터 IRIS-T 방공 시스템 추가 인도 완료\"",
+      "url": "https://www.financialjuice.com/News/9902293/Elenskiy-Ukraine-receives-another-iris-t-air-defense-system-from-Germany.aspx?xy=rss",
+      "ts": 1797775164
     }
   ]
 }
