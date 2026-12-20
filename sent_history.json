@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797795312,
+  "updated_at": 1797795464,
   "id_hashes": [
-    "51b4124613403f3bb88a13e79803c894ef07112fa3b58c203c143931480e344a",
-    "ee3f776a892f55d5c89b8b6680de12742aaabc4dcbcacc16e48c304d966f9f2e",
-    "d19d9ce8efcdd2b2b6a65d1ec2cb9499b14a233e2365b07279147381b358f037",
     "331fe04b35ff6b528899707797afd7ab52821a1b4b6c3eeb5d7261e9221227bf",
     "341f0933bd7831e890eac5bcb05b82344d6668d60589b028295ec7acdb034bdc",
     "c69a2f6a7f08fa513e79478df25d38f0649f53df5a2aeb95b577504e3f93b60c",
@@ -4000,12 +3997,12 @@
     "e7c9cba30ee13275126922a32cfcb536f35c82f1217c50bac68b9f204b6ad2ff",
     "f3e79161f20e5eb1b3407ce9e0bb086e3255d7245fc918fa7c00a9ae31c95717",
     "1c72941cfd5b6c18fae99f873236a431983e5c155a2d824149aa62ac5be19d4d",
-    "c6c5a41c6d843fb9841748de179d10aa56a21e0c6126a035122ca58358b55f8b"
+    "c6c5a41c6d843fb9841748de179d10aa56a21e0c6126a035122ca58358b55f8b",
+    "4618e677649cc129c263414a779f3fb1e90a87afc123baa7316c5a8014be0f79",
+    "c812171c56e63f7b545345a2ab7a7b35a8c32b307af4366f45e63dc0bdaed01e",
+    "4ed7ed6bf3da9605b10b5e7f2ef70216c7497d932e89e6f8a2590ed6b0e75b59"
   ],
   "title_hashes": [
-    "eabb8d7ae9a8fd18b3458f555aa0b15a6df3ead8162ed4712bcf95b67c1cc8b6",
-    "edc599d0b9a941e5d31cad7af90080320865aa376f942042134041d08ff9298a",
-    "176db6fc1fd1cf6e815e7552fe89e1600573f742bb4e6a7777d1d2906ef58bab",
     "f67817efbf336710dad1e210a0e864b39bb5d46e9ccf502b40856e3d77062200",
     "875d890c76b2dd5c820658bafcef3d41d80dc497f66665c825acf93d0a20112e",
     "f017dd0a72180e664eadf0f8e0e14d8c5ea098801f3d18fab8044b32f6edb280",
@@ -8002,16 +7999,12 @@
     "4114ef26b46bcbad5db3d326be4266902deb37ba6d7041b1fa04cafb950bd221",
     "9cccf2456e577dfbb901e73ccd96c2971e79349a9dd8018783af446fbf44c0f2",
     "91bcf40a17b8cddaacafc9f6fcb7394fea26bbcf99064e570d0d7f00e1c3e704",
-    "313849e3a30d0d6f4e0a058d3907f33692755b7a64a8116c7c68cd3460647610"
+    "313849e3a30d0d6f4e0a058d3907f33692755b7a64a8116c7c68cd3460647610",
+    "095c2c92319c1cce3e8e7a104bf50bc4a325d2d05474db6d059a33405a1b7d1e",
+    "0e96a20e86752bb9f8308555d15c0b078ad6e7413a2f8565d4befbba35f86e09",
+    "0f8136eb302bc3e84bf9c344cef9a004898c282744141af645be003281b7377b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "[속보]트럼프, 주한미군 유지 질문에 ″韓무역적자″ 거론...사실상 '압박'",
-      "title_ko": "[속보]트럼프, 주한미군 유지 질문에 ″韓무역적자″ 거론...사실상 '압박'",
-      "url": "https://www.fnnews.com/news/202612190631517863",
-      "ts": 1797629798
-    },
     {
       "source": "뉴스1",
       "title_en": "국제유가, 이틀간 급등 뒤 혼조 마감…브렌트유 0.40%↑·WTI 0.32%↓",
@@ -15004,6 +14997,13 @@
       "title_ko": "사티아 나델라 MS CEO \"사이버 보안 방어자 위한 저렴한 AI 접근성 보장해야\"",
       "url": "https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders",
       "ts": 1797795185
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA KILLS FOUR IN UKRAINE AS KYIV ATTACKS CRIMEA'S KERCH BRIDGE WITH 200 DRONES, MISSILES",
+      "title_ko": "러시아, 우크라이나 공격으로 4명 사망…우크라이나, 드론·미사일 200기로 크림반도 케르치 대교 타격",
+      "url": "https://t.me/marketfeed/1100418",
+      "ts": 1797795400
     }
   ]
 }
