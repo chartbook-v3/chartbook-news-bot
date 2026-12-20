@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797783030,
+  "updated_at": 1797783189,
   "id_hashes": [
-    "f08199740f19da914767251a1f2a6ad67f55cc6e9a29a68da94f06486b2891d3",
-    "c823a02c316264b00b29b2cb844d47cf148072aa60a58318b408320c9f43b307",
-    "c94a7d1e2fc25a9e4e6366247b53bf1c12beea7b62f5c5d62177ed7afbf6294c",
     "cf3e40ec03799635b40df796e0ec31b33df19412ed352698a036484546a38e44",
     "b18ffae8413258a15ea325b9df2da5ffbebe5224877d4d0470cf5c018d666b43",
     "868a4e86384a8a6fe779da39c3816319c09a2afc58a045a65262ef149306d47c",
@@ -4000,12 +3997,12 @@
     "a3ed4ceaca962d2b68963f54e891a29d0887c24d674a58e8b07bceb94a6721d8",
     "1fb86b4de3dfaa0d0998b4f31d764bbfcbe353292705e418f3d0e7d8a3addb90",
     "0ec2ed6093edc01dd7ce8046314afd28c5d4e8699eb4e07734b1b735fc0cdb1b",
-    "b846c19d4298897e85cc1dadc04d73240938950311bb9e288e00c7d371f6a4f2"
+    "b846c19d4298897e85cc1dadc04d73240938950311bb9e288e00c7d371f6a4f2",
+    "016c1a790a215a0198047dc60a517e6955e3ab35846e3ce3f59aa081f77d83a3",
+    "f065a976cc81689ae06883d480787de93a4ab3a5a25cedc3c8908326a012961c",
+    "520e58ae045c38faa6b89e36db85c22f36e63261f51f1f36a3e4b8042be63fef"
   ],
   "title_hashes": [
-    "7b744a3375bbfd0102960f78a1a86762d1718db4eeb81a173e1b29f5abe7a702",
-    "3218e23b79e1a49bddf29dc205eb33846515aed9e4128ddc1759090ad3df769c",
-    "49611a297a5ac96611f9c472a8fdfffddf56e98071ff61ce1a149aa63391c61b",
     "b3cc8a4afc036b2da445b19f8e20f26fc2d182e91bca7d977e9eec95486cc4a3",
     "0a91f0f508af7d8eabbb79fa17ccad9708130ba7d624915c3f3ff87319a99efe",
     "9440e99e297858c7429a275c47d25ee8ae85ef1d084c0f00ebe290bb4f39e363",
@@ -8002,16 +7999,12 @@
     "edf012dc75b248c0b8ad91e5dd179ca92c1b41b5fe87985911c57b4b296dc8bf",
     "0f3ca7d295ae72f1634872b1b95db020d9d7206fdf04eba8bdbe062c73c8c139",
     "26efdbf27c6daa947597e8d690dd86c3cd9302d461119c95fd007390e840cd10",
-    "816b27e28779081fd4e85979a5f04c30649f19811e5c44163e9c467ae16cbff3"
+    "816b27e28779081fd4e85979a5f04c30649f19811e5c44163e9c467ae16cbff3",
+    "6c2e1918393f76c4459a4c23c2723d8b03e7d5ec575fb37e53c6aafe5b9a30f8",
+    "53fa732e697371e9610d32a164ae6148e8bc534a332f42717d29237cac0c92ee",
+    "af52d55ec8937b73f482ecc646e93e302dc645edce217a31537bd6e60de76502"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Latest Meta Platforms Inc 6.50% PRF PERPETUAL USD 0.000006 - Ser A 1/20th Int Stock News | OTC:MTPDL | Be",
-      "title_ko": "최신 Meta Platforms Inc 6.50% PRF PERPETUAL USD 0.000006 - Ser A 1/20번째 Int 주식 뉴스 | 장외거래:MTPDL | BE",
-      "url": "https://www.benzinga.com/quote/MTPDL/news",
-      "ts": 1797626352
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "微软：Muse Wonder、Muse Spark 1.3和Muse Ember 1.1三款模型现已通过Microsoft Foundry提供公开预览。",
@@ -15004,6 +14997,13 @@
       "title_ko": "우크라이나, 드론으로 지상 폭발 로봇 투하해 러시아 진지 파괴… 10개월간 '고래 작전' 통해 45마일 전선 가로질러 300평방마일 이상 탈환",
       "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
       "ts": 1797783029
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: MICROSOFT $MSFT CEO SATYA NADELLA WARNS AI IS CREATING CYBERSECURITY THREATS FASTER THAN THEY CAN BE FIXED.",
+      "title_ko": "마이크로소프트 CEO 사티아 나델라 \"AI, 보안 위협 해결 속도보다 빠르게 확산\" 경고",
+      "url": "https://t.me/marketfeed/1100390",
+      "ts": 1797783188
     }
   ]
 }
