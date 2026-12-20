@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797733302,
+  "updated_at": 1797733462,
   "id_hashes": [
-    "04d1470eacdb8d1b6b5e4d104f942a3e03ce8bd41bd59caf4f6fd3fa418880a4",
-    "ceaf3b6064165736ada241bc916bbd25d2a287a7f66d50b8c76866a86abf7ef1",
-    "fcaa1972c01fa6e49df57556f8ab7d15641cea6d79ce2da22364571018d27a2c",
-    "2a91ada7a3bb3ca974eabbb1871a85b2de630ae3efbfc1d9fc039ca4c44d7116",
     "17b0be45bcd27210fa21a45cdf3a25ed587503470493361709895bbe03425b65",
     "3d04d4891e0c305975060dd5e329fd8a0e6703af8f0282445c45e30b1c3f36a1",
     "ee2be448cbfa2476efd586f26e2aa67fbdaef7effbea14ef2bc73857475ec514",
@@ -4000,13 +3996,13 @@
     "92b211735371dabdf42b558422cc3beec6f2d1a310f1effd546acd15af598834",
     "42b63fb9a29ad5666bb48c571b50d6264d725cf0c8f2d62707ab5213bf60c087",
     "11303c83fda64f21d1fd0785d6c09ca6d6c468a763494baf459f26b6377f0d85",
-    "c7b566469244425a836ef82ce4b9e0f7aa308d8e6edddae835a05ccacfc2dfb1"
+    "c7b566469244425a836ef82ce4b9e0f7aa308d8e6edddae835a05ccacfc2dfb1",
+    "38063fca84c56ad8b2d872b781806fa18e5390d6337c8d0b430a1ac76a92f155",
+    "5b939ae0fe8739e16d9e8b2653050d509faa28e5d9b21a8c5d5009435ad27145",
+    "f070943f62031b892475e11f0d48fb5590564fbcec9f4f17142671cb39a22d53",
+    "4997baf40efebae7e2557466f5960767ef3c7328bd425eb2a2e80ba03450402b"
   ],
   "title_hashes": [
-    "bc5b13a8cc37f4757c1f491acc6eda786475c7c073a2d58f2d74f413b8188d12",
-    "70c3fc0bfe334eb53b9e0b356aaf8d9bb62780079fe962de85cd6b3d96a04b90",
-    "0236920e1ab5ac0310f8b44baeed875d5ee3a6985dcababaac9d1f11f2e7d30b",
-    "a63eb29da7de41677841c52b2ead6816620253b4d1021d6ef608bd1e85cdbe71",
     "9fb9af813544a2940340cbf0c83a9beff4012168b59253deab8668cc6d04e2b2",
     "f8ea3df4299840872b7fb1238173da06be0ecc98ea3e70a04880a42908731dd5",
     "0d8f0f1e936d454c73030719cb227755bb3bd896807e82c3c555a846cb377716",
@@ -8002,16 +7998,13 @@
     "c4b5497d7e6c3216858d1a9653fdd0cc04689170445f51dc6b069984dcc98a50",
     "0f1689a619aae5c5aa42a29a3f70d16f47284e8a62edd2c77182bf3ffec07838",
     "4d21b1e522c2da99f3c3923672557cca9ac3e768d56b5dc69b5a5c73d530ee1e",
-    "309aeb67acd2e1fea2ef8b0e74ebfea6625548a637d6e098db9772792c52086b"
+    "309aeb67acd2e1fea2ef8b0e74ebfea6625548a637d6e098db9772792c52086b",
+    "7dd71d77b3786631d6a5f45591f19100cb86e08c5f648ef6bed3c69900187191",
+    "8dbf7295be92d735638f31f286efcb8db2ae3191ab2120e6f86962580215b633",
+    "7f1a456b849799e43d6b152a2b8dc17786abdcd103c3f6e55c4556feafe9e59c",
+    "82f1873de4ffb69482477fade82eb0a3e304bbe1832082e2135b472b087421f9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "半导体ETF美股盘初跌超1.9%，全球科技股指数ETF跌1%，科技行业ETF跌0.6%，银行业ETF、可选消费ETF、金融业ETF、网络股指数ETF、能源业ETF至多涨1%。",
-      "title_ko": "반도체 ETF 개장 초 1.9%대 하락, 글로벌 기술주·기술 섹터 ETF도 약세… 금융·에너지 등은 1% 이내 상승",
-      "url": "https://wallstreetcn.com/livenews/3217711",
-      "ts": 1797604591
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "Melrose Industries Plc.（MRO.LN）英国伦敦股价涨幅迅速扩大至3.3%。\n\n彭博援引知情人士报道称，德国上市的MTU Aero Engines AG（MTX.GR）考虑针对其提出收购意向。",
@@ -15004,6 +14997,13 @@
       "title_ko": "혼다 차기 CEO, '상사 책임·부하 공로' 강조하는 리더십 철학 제시",
       "url": "https://t.me/marketfeed/1100261",
       "ts": 1797733301
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPAN TO ESTABLISH A SPECIALIZED DRONE OPERATIONS UNIT WITHIN ITS MARITIME SELF-DEFENSE FORCE IN FISCAL 2027 - KYODO",
+      "title_ko": "일본 해상자위대, 2027 회계연도 내 드론 전문 부대 창설 예정 - 교도통신",
+      "url": "https://t.me/marketfeed/1100262",
+      "ts": 1797733461
     }
   ]
 }
