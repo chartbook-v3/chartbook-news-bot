@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797739608,
+  "updated_at": 1797739763,
   "id_hashes": [
-    "a455067d2cef5c35e450cbf1e9b48bef286aeb98acbfcdf1a9f08344b9eb9e59",
-    "f3a1df4fe837ba11b557d55693108a340e642da83a1951feab1b7eb2f84f273e",
-    "a12312d3496170e7b89b460e5318ca76ca2ab741069edb515805dc5426021d0f",
-    "f343552b0a58de7e23116b45fd9428e225fe920de026a3eab755ffcffae3ffa7",
-    "5c1e7aa67aa666efe65b5987cdc6fd7f529ad5cd965edda4be1af16cac405a3f",
     "dcc49ee35f62b690a2cc45e3044a16e3f3ef5316624fa9709c6bb18dd9e5092f",
     "b07240e043584781e8de04caf52393e425562c5cefe3d6e9fdcd89da9338e91a",
     "4ee298b97f2c2158d18101413ab1f8aedbcef5f36120a587b2ce8cb11d2ee441",
@@ -4000,13 +3995,14 @@
     "c3cd406f8e771f013f7113bc74cc1184b243298420381abdf5626ea382411df9",
     "dc906896b49c91a035493d7589a6981e462ca764cce7af875d168cf3ab02a492",
     "d1353511b13f46ddb21cf0e2e8e1a19350c102a19f8ef5ae50d3a2617b6d143a",
-    "1b03d43fb86c3f697b121341163e0afefebd1938ff310293d4d5f2f543be9329"
+    "1b03d43fb86c3f697b121341163e0afefebd1938ff310293d4d5f2f543be9329",
+    "b389b905cba8cf88724f42bb8dac806a929c5b00af3f7a7a1e4eb90357eb2c83",
+    "f30cb392542ff827da202a03d37312fd4459e6f25184883f2970176bd3206730",
+    "d6db61671dcf378450d958ce584eef23f8acafc607b3e1962f0bbb4acf43b7f4",
+    "5fa33e0179829390d4ec06c517ecba5c06d03c3deca5c4eb645e6fdc52e62ba7",
+    "fcac2386672f5c0e39c3808dc0c6806f9f1e3ae3942f1ff90f5bc261b1b91ad9"
   ],
   "title_hashes": [
-    "a277c1d6e31e347e8674995b934164053d53304a0efe237cdd36a74a7eb4daa4",
-    "56593efbaa0bf5cf0a8454c849b42ec7075d2fef5e4fc541aaa49a73cf1ed61b",
-    "c865b2722aeaced81ededa7de51a4800e850f5f0098ae8f725e9d8daa850068d",
-    "040ad03c059374e1fd74495341a7d5703b4d0967f130e9385309e171a5075e87",
     "b6850986ccded265a8710854f909c735723fdf102f090479e32357c300aaf916",
     "44eb1f5abc54687de4b15444e4ab7cd6ce813c228598c09517d18626307be079",
     "d4940a869c1194729dd6166ad5b1f3963694b29ec213fa91e794f83b965a2c4c",
@@ -8002,16 +7998,13 @@
     "fd13142dd4343a1856827b49b701a4508130847a39346e263407e3a3991a8c66",
     "2c181903ce69adaf83c126520a5765cc7de6a75ec2a9cbd8a1dc6e8478a3598b",
     "8582493b50f313cb8cf098b8494f154aaaf1f2c3553504a0e334701b7eb2eead",
-    "aaa93877fa2462a0ce620e97e4c81f7e5ba1b73091ed070b07daa800394998e2"
+    "aaa93877fa2462a0ce620e97e4c81f7e5ba1b73091ed070b07daa800394998e2",
+    "300d6b050d78b0a1a90ad1dfef09d97e99adfd9918617f6af7f221db4d990fd3",
+    "c3be630882a683392c93ac5df1a9665e1028f4eb8f39fc7dc3528fd48ca1b60a",
+    "3b6e227dd4b0aad90f1acdcd2ff24f8ca6c5c241f9f3fbe2ac519ba689407049",
+    "66b6fe6f00cd3c5247b4626db94b277afc06a759e77ed47505c5c8993be668a1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Anthropic: Investigating elevated errors on requests to Claude Fable 5.2 and Claude Mythos 5.2. $ANT",
-      "title_ko": "앤스로픽, Claude Fable 5.2 및 Claude Mythos 5.2 요청 오류 급증 조사 착수",
-      "url": "https://www.financialjuice.com/News/9900954/Anthropic-Investigating-elevated-errors-on-requests-to-Claude-Fable-52-and-Claude-Mythos-52-ANT.aspx?xy=rss",
-      "ts": 1797607837
-    },
     {
       "source": "MarketFeed",
       "title_en": "THE GERMAN GOVERNMENT WILL BUY A 50% STAKE IN KNDS",
@@ -15004,6 +14997,13 @@
       "title_ko": "니오 리빈 CEO \"배터리 교체 방식, 업계 공감대 형성돼 기뻐…더 이상 설명 필요 없어\"",
       "url": "https://wallstreetcn.com/livenews/3218048",
       "ts": 1797739607
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "LiveWire Group Inc Warrants (01/01/9999) Earnings & Forecasts",
+      "title_ko": "라이브와이어 그룹 워런트(01/01/9999) 실적 및 전망 발표",
+      "url": "https://www.benzinga.com/quote/LVWWQ/earnings-forecasts",
+      "ts": 1797739762
     }
   ]
 }
