@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797771265,
+  "updated_at": 1797771426,
   "id_hashes": [
-    "1f1450b39e173dd8a6ed2109430e8b8ee4145878591dda7efe89286a0b866475",
-    "fa29f631989ede8c72a7ab46d968b719f273e64d0436dbfaf0f24b0533863c88",
-    "173e86eee412512089f7155175f05dadd259f09cb8ccbfb9fa06be46d3549334",
-    "31e8ce51bfa14a5187a0346bb16be5d145ba50c69b58256656e596da2e437d5a",
     "e98a3992441b3fcf8d0e4016af58595f3e5b40ab4e3142d65e5f590c7704bd98",
     "b4b85965e0381d67467e3b10a07148aaae797354887bc85ebe219377b2ec809c",
     "4b6d4da5e4d66d6b20b50bef7cd26b70b89816e2eeb345bcd3dbba39e47c2e37",
@@ -4000,13 +3996,13 @@
     "88579b87a1f2bd12775e0bcfca686fec253736c3ca2427d9dc70524b847e83d9",
     "83ec333ed32313ce1ee411f536ef6c4ea7a1f7ab05659b375104e455334cdf21",
     "ca8f93abea28ea657a7862e8402b42576fa30f8fad4bf7f4d4b91a5e635d6458",
-    "8b7efb46f62d20b3cbfda3f9160fa4d58b6a55ed44eb0e1d1a07098ecc94d708"
+    "8b7efb46f62d20b3cbfda3f9160fa4d58b6a55ed44eb0e1d1a07098ecc94d708",
+    "0fb9e93dababe1761d34d3883ae885c832763f9adf2c735e5039083d9e79a42b",
+    "e006cbffab1fb9da3e37b4147fb855ac27a9b0ffa3c4b88b2ceaeeeb0be76a1f",
+    "266e341a14301b5f967447832e9938b351d304d61877db82f6ca2da3c3ead9c6",
+    "65dbcc7725dea09dab6966188397037506e6514cac7b4208b05eaaa50e6418e7"
   ],
   "title_hashes": [
-    "f92d2d31ce1a4869777eb7bf88675324d21bdad816eb6171bdde43c081778ef6",
-    "d0561533002163eb3660797899e745cedbd30549cf66e2a685f16843c8272a6a",
-    "79418e723cb4a476853e35269e4d587156b2b59bc6ca01393ce076282aaffbbc",
-    "12655c6488d6d4042bcfb8e7e043ceb7ff5dcbb412af72f9c9d1432ad3f111e0",
     "5cdf5ff03350b65f076021f3994f7f9c45e366012b8aee7a2ccbe08be59dbb0e",
     "3824e3f8fa412ebb6c55150c273119c84f49ff51e51c27234501c9a5ca6cc0fa",
     "cdac6ea533a149ef0feef7fab0e2e75d8a573a78fab8ad47fee9a4e6e7878ed0",
@@ -8002,16 +7998,13 @@
     "07020db081e6be55d06afa6303fbb43398cbfcc757c352e98f327015c4e5b103",
     "d01df2937eed5e1f3eca3eb2c28a6aeec40006658e85f9189aa885f25c20e6aa",
     "9d4b7022624b034c18407063ac7b6428b585cc02b7218481391de445838c563b",
-    "46f160210c77ffbf3cb002cf2295d74812ae36b4ef044c04935bac7e4c5839a5"
+    "46f160210c77ffbf3cb002cf2295d74812ae36b4ef044c04935bac7e4c5839a5",
+    "a2c86a26f007bbf14f3d1494db016dac6f3850a51093870d60232df1fbeab60d",
+    "e2d23d2a400dd8fade9b12ba13a05e5d218ef246e4043dc1590b204227995637",
+    "d4748cd7e969141762cd42dba0c68a98aeff2d9cd3fc03e9e2c22e1a5a5c0c04",
+    "242282c0c06935e4a26d9b7d73763bc7cbe3f2149707c78571db4c7c5618a1d1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks",
-      "title_ko": "새로운 미국 칩 제한으로 인해 카타르 기업의 데이터 센터 거래 협상이 지연된 방법",
-      "url": "https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks",
-      "ts": 1797619286
-    },
     {
       "source": "StreetInsider",
       "title_en": "New Jersey Unemployment Falls to 4.1%, but Continued Job Losses Raise Concerns About the State's Employment Market",
@@ -15004,6 +14997,13 @@
       "title_ko": "AMD, 192GB 라이젠 칩으로 7630억 파라미터 딥시크 모델 구동…초당 최대 32토큰 처리",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
       "ts": 1797771264
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "中, 로봇에도 ‘디지털 신분증’ 부여한다",
+      "title_ko": "中, 로봇에도 ‘디지털 신분증’ 부여한다",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50199",
+      "ts": 1797771425
     }
   ]
 }
