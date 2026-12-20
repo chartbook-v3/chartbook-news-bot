@@ -1,12 +1,6 @@
 {
-  "updated_at": 1797805182,
+  "updated_at": 1797805337,
   "id_hashes": [
-    "76be0c074f13c1dc188dfaca94671ab7f8e1074ebaf16d63fc9228a3bd84647c",
-    "a558e2e4275b52afd3220c9e1b3bee57d9eb47feab02a695f96143855af76834",
-    "c07a115ffd90452a19cc4d283e0446b4ce0e0da5097b315e2335b50140ba24e8",
-    "483a6e7fa2643c46aeec83214d77d6e9df3482f666bb84069293df9f53baab0b",
-    "61ed4764ec85a6c490c80a6af40e72fb7c12feecbe85f5448fec9b4e49ae2547",
-    "6611bc1c022788f9d8b4dd5de735cb76335ce67e4f6da3c9f9011acbb0334669",
     "043c6c64382dce31696b6db7c7b974d18e62c3dc01ff87a43129113afd86f168",
     "7348725f6696b70547b01ac40d08f5458c73f6562564a36efedcb214f6e0e7da",
     "bec23db031b5a00f5c3c5723718b83780406b4e4ee220ed7dca97c036d19d54b",
@@ -4000,15 +3994,15 @@
     "ba45ca8ebb5008db3a1755c7aaf9b65fd4cff7476a15884bf12f82537ff96baf",
     "613401f18d653ba507e656f84d81c4f737ce4887f739dcdf1ea7fce95da669a4",
     "05370d69f26621a3082889acb2d5b2f3d09a4dbd0f0303a7deb1ad804e2dde9f",
-    "8c9ce316b839f2a874197948226fe91dcc4fa52f570c6403acd59a28059e8586"
+    "8c9ce316b839f2a874197948226fe91dcc4fa52f570c6403acd59a28059e8586",
+    "01e69de39c77ebd1eb8782198c8f9db28bc5b90868b755ba97bbccb01a437867",
+    "cf392d02676d30bddb2bdc4e370d5bcbcea690f4d161054993c137f8a2c628d9",
+    "55b2b33b9fec31d6c0663873b715bdc97a52866f62ff937a29363d4e79e8c9f6",
+    "3bdc4c2d96a12266b5bedebbeabd87e7743d2c275837639939bfacbffb32f208",
+    "fedcf24069cf1b56bbbcde2ea85eec9cd20f5a0439cd6e848c5ae9c251f6b67b",
+    "4b360918ec2de00b43047e55c1da7e3dc3447c1aba6420aedb27040a793d0906"
   ],
   "title_hashes": [
-    "8f8bbb2850da53ba7080dc7a2452e390dc015b6b6aa7a3b8570535cf6b307a3c",
-    "6df48f55249eff82c6d95021b07938f608794d54ad083f699eb25026d75d6e5f",
-    "0f7771537cc180f2ff61ded3429603bab44071fad8978b46d2af719a95165489",
-    "9ff7a81ca6be0f90dac496fef30184a6a66f2566024b0279abe5a112aceec7c3",
-    "0080776cc419e50edefc6e27b9c08aeade196d790df169a7c1e98eb2f53fd30c",
-    "b0477a1ea0b998f705cf2b050ffa5fe03987d5ab41ac19c675838dacd528ab50",
     "8f1f4f2478fd69c9336fee793d3aac1694c0e678cfcab54057ff1b1c6841baaf",
     "19589e4a9ff443191ce79c126610b1f0bc15315b8838d40a9ba711ac86e866d2",
     "ccd5ef3833f5759495c207ed24e330a6c4febc075df79c5dd25512d6585bf795",
@@ -8002,16 +7996,15 @@
     "348b7c60dc32936e76028b2406e6aaa643b6860d3a7f5844ebebfb7252969c23",
     "9ddd282513ee7378b83095f38d6ef5cd76b5c7fab2aa466767ee86e9c9060f19",
     "1d3cb3a4ce6519fa5abad382e3948128534cff08d2ab708e64d0087074a1be9b",
-    "45a8ac42072ba64a8fb69d9ffd7462060b745661868be1a8d074d6e883c91cb1"
+    "45a8ac42072ba64a8fb69d9ffd7462060b745661868be1a8d074d6e883c91cb1",
+    "ce409a6688d9572926e25bd0d6c3b6ff8c13bbeda44423343f0007e8445310b7",
+    "4f975899a5c218bc7e97faac18aef5afaab7d91426f6b79ffb1e12f2d0afeff4",
+    "11db26830929c4fb83f4bc1138cebacef3cf8d76a3128e86d8c0e59795871d56",
+    "efb8f6f1d5782b0b014f67864fcb6272012adeeb9b9fecd4d9aad5cf869835e5",
+    "e7f3cdea9127a0343cef629a1dc90883c975bb614cb9ec51f53b6dc995200b67",
+    "0f489652ec6a64f80ee60bd834e918d9f3f1bea46bb55b324c87bb99906421ee"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "트럼프, 대만산 반도체에 \"메이드 인 차이나\"…'하나의 중국' 의식했나",
-      "title_ko": "트럼프, 대만산 반도체에 \"메이드 인 차이나\"…'하나의 중국' 의식했나",
-      "url": "https://www.news1.kr/world/usa-canada/6392246",
-      "ts": 1797634149
-    },
     {
       "source": "뉴스1",
       "title_en": "李대통령, 트럼프 \"김정은과 대화해 봤나\" 질문에 웃으며 \"전혀요\"(종합)",
@@ -15004,6 +14997,13 @@
       "title_ko": "구글, 유럽서 136조원 벌고 세금은 '찔끔'…EU 세무보고 첫 공개",
       "url": "https://www.yna.co.kr/view/AKR20261221007600075",
       "ts": 1797805118
+    },
+    {
+      "source": "전자신문",
+      "title_en": "삼성전자 젠틀몬스터 인텔리전트 아이웨어",
+      "title_ko": "삼성전자 젠틀몬스터 인텔리전트 아이웨어",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWlWcmswanZLc2NqN3FHVnJUdE9FVHUyeUppVENKQ0F5eDlpajM2UStwQmJZLzlyTU5ud0dydEp4blpPcTgrYXR2Q2JQNUI3YUJLMkp2Z3NjSHRQVDdrTSsxdEhBajlLWmI5UjZENWFyaTMxY1JFbzUvRnhNaWNTOWtNNVRudjB1dHBEZnAwa2hNNWZsWWhoR1JvYlpCWkRjZHpwcEltdVZKZ1g3L1NCTFgzanRsYlRjMlVaN2F4U3BZaUxvT2NDS0V5TFg3VWlKZW1ka1lsQmhSQjVyL3ZCY3RnakIzeExhU21weHFUN3NZblpxbzlDeUMzZHgxM1JWUVJwcTVNMFV3PT0",
+      "ts": 1797805214
     }
   ]
 }
