@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797741200,
+  "updated_at": 1797741363,
   "id_hashes": [
-    "67342921e21dc0b44d95429903c7caa19a8884b4f3a527ee8b0ff7675e3bc0a4",
-    "da7d2aaa7c3ecd1537b3df8f5e60e4be44509301d9c8e291ff5798fbe83eb8ef",
-    "296b715d364a6400e8571339d03959ee3ce7aa60825cf323eb54ceabf73d3710",
-    "6974a26e96ee8d1a086c3aa81e4cb03d1400df558e35e62b197585c31beff5cb",
-    "c4ba7efc035abb9e5df237d75e6ef2838b85a21a4dc2711a8437efa389a56398",
     "ac7f70e71badd2c17da3f86a82a02a03c0a8a63e9ebb4333205cfd7434f1304f",
     "43ef7808a418e4556276b2eabd8fa5bbc2464e1abc2795d9b3d170fffc70a441",
     "c8dcac7d7562461195ebbabc6c45210d55d133bc461f2d478f66c0128127ad39",
@@ -4000,13 +3995,14 @@
     "ec1d592e604ccd72a2d765c37d0883b7669b8c55f504016ad0482e542d03a256",
     "b074f6e3332e63d70e955fc45359b2866c4574c39287bee61fcd31fc79d5165c",
     "2bf31741a3930caf91be8daa1ac5a03c7bea4e27c54b11106003d981180617c0",
-    "362e53c42cf9a47ee702ca95682f3fb20925b88e9a5105aa211982f95033cca4"
+    "362e53c42cf9a47ee702ca95682f3fb20925b88e9a5105aa211982f95033cca4",
+    "290e71834345e58fb7eb687ba86652fb874cca93f674321eaeedba72ee180fe7",
+    "38ee44066661eb0464b37ed21a1deed6b7d4accbed1271e281928f1f24a8c06c",
+    "e733b02c763e93425404c6ed4d514974dd90e4d6f5404b9b746542aa815aa4c3",
+    "19b15458324d474906b86c1a0745e876b4ea5ab820dee1f2a6fa716f92e7b306",
+    "6115e4acf9dfd03200464e48928cd16853691c2535211108d608ca0e66cc3d23"
   ],
   "title_hashes": [
-    "41c63e6ae3a6d7422fd1498f5d9b30c98f4b6a45e584b3dbd1aa9c6f6afe5bc4",
-    "9747380386898813c285f1f96f07270c96e067e6288d61724c4b865d3828bd9a",
-    "60b16ecc49765c41a6ec68e4e9a7d0ff91c60bfd0f49291cb331228a204c6c46",
-    "ff81773f7ee8cef722b7ab168627c109fc3c67b018a9a21ca8f786b507be014a",
     "81b1b16a6c0add1c7ce3c03da9b1e048494b54f0ce296e428726d72749cc8dfa",
     "6808899595b0266042b133bf8af9eb8291f2ae5650ebbc26cd0097fd3b2de4a6",
     "9eb7a03127150ebc7e543ea9ea62608891f2f90eb85d2234d8c4f368b0794f6c",
@@ -8002,16 +7998,13 @@
     "9940b469e31801d9377029f5a0f750c044bd827c2047086111073cef78858834",
     "e2072d63632a343e54694519d30216c5f6e51860b1fc85f54e91e209b12b138f",
     "b7ab61701633b397e958554030da17d9d3110baf22f8dca044b871ea852adddc",
-    "94b249a85732db313175a03bc625d13f6881481fcb6c5a64c0d507b28e7a0b4a"
+    "94b249a85732db313175a03bc625d13f6881481fcb6c5a64c0d507b28e7a0b4a",
+    "72efc923ed6f8a563e74b34e790f8673f3565fe1a6c5c8b7a2d0a99e7fa23d34",
+    "62bdfa42360404331011cbb55577bcd4ff1a118f771fdc9154a0c78bda0f50cc",
+    "f5802e64460c361455f51e08b18ec32afa5b115fdabecbae7b60a169c23d65e9",
+    "0eac4c0137ef28e18ff5f1e4c987db8571f37602a53501a5ae096636f001dcc6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "젤렌스키 \"트럼프에 '내년 1월 8일 이후에도 휴전 연장' 제안\"",
-      "title_ko": "젤렌스키 \"트럼프에 '내년 1월 8일 이후에도 휴전 연장' 제안\"",
-      "url": "https://www.news1.kr/world/europe/6392189",
-      "ts": 1797608205
-    },
     {
       "source": "MarketFeed",
       "title_en": "THE FARM BILL HAS ENOUGH VOTES TO PASS THE US SENATE. VOTING CONTINUES",
@@ -15004,6 +14997,13 @@
       "title_ko": "AI 투자 심리 불안 속에서도...고액자산가 원픽은 '삼성전자'",
       "url": "https://www.hankyung.com/article/202612200998i",
       "ts": 1797740577
+    },
+    {
+      "source": "Reuters",
+      "title_en": "INDIA DEPLOYS ARMY DIVERS IN COAL MINE RESCUE EFFORT, WITH LITTLE HOPE OF SURVIVORS A WEEK AFTER THE INCIDENT",
+      "title_ko": "인도, 탄광 사고 일주일 만에 군 잠수부 투입…생존 가능성 희박",
+      "url": "https://t.me/marketfeed/1100274",
+      "ts": 1797741301
     }
   ]
 }
