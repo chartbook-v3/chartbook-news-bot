@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797771106,
+  "updated_at": 1797771265,
   "id_hashes": [
-    "3c05f7ecc13273b0a93098978105a7ca280f31b83732cd312811719554014b46",
-    "0d19d6f5602916dcf1764910f375203efaeaf723b9012c5f3e37294c96d2aa84",
-    "e7c68fe14e988a824ec7f3cc4f0f5af6654813f69d211534918c7eb497aab4f6",
     "1f1450b39e173dd8a6ed2109430e8b8ee4145878591dda7efe89286a0b866475",
     "fa29f631989ede8c72a7ab46d968b719f273e64d0436dbfaf0f24b0533863c88",
     "173e86eee412512089f7155175f05dadd259f09cb8ccbfb9fa06be46d3549334",
@@ -4000,12 +3997,12 @@
     "46060f813a8ba67db3e4a77053c9f5ac7aea5422cb555a774856c4c54ac2cdeb",
     "456ce0a06ffb313123e264ef6eeb546f42fc895e030363b82df457a5e14ce8ba",
     "6a7b0e5981ec5756307e93a53fa37290b9547f09980416f73d22ad9e8777e536",
-    "88579b87a1f2bd12775e0bcfca686fec253736c3ca2427d9dc70524b847e83d9"
+    "88579b87a1f2bd12775e0bcfca686fec253736c3ca2427d9dc70524b847e83d9",
+    "83ec333ed32313ce1ee411f536ef6c4ea7a1f7ab05659b375104e455334cdf21",
+    "ca8f93abea28ea657a7862e8402b42576fa30f8fad4bf7f4d4b91a5e635d6458",
+    "8b7efb46f62d20b3cbfda3f9160fa4d58b6a55ed44eb0e1d1a07098ecc94d708"
   ],
   "title_hashes": [
-    "ee49c26d79bf9fbfdd00fa2bd1dfefe8dba135f8d4299a8b1553d3a7a58cbb84",
-    "ea1978f49f77d9baa280f41cad05cd37a77e27c7aa1dab36896698e88df1e97e",
-    "c4807e85cfe554aef27a28e50d9733f397af0629a441ff168b0aac92ee07c004",
     "f92d2d31ce1a4869777eb7bf88675324d21bdad816eb6171bdde43c081778ef6",
     "d0561533002163eb3660797899e745cedbd30549cf66e2a685f16843c8272a6a",
     "79418e723cb4a476853e35269e4d587156b2b59bc6ca01393ce076282aaffbbc",
@@ -8002,16 +7999,12 @@
     "521e6bb373946ae863c1a2c640ebb8139206c66d2b5204afd37b27ff1acd14d4",
     "40c411aa6918d08ad3429f499f230bea66c18b52ab47126bc90a9b9877978ca7",
     "f9aa16678421086b6c9af603ee3dc78dc503e8e70b196e960e50b22b59f48e0d",
-    "07020db081e6be55d06afa6303fbb43398cbfcc757c352e98f327015c4e5b103"
+    "07020db081e6be55d06afa6303fbb43398cbfcc757c352e98f327015c4e5b103",
+    "d01df2937eed5e1f3eca3eb2c28a6aeec40006658e85f9189aa885f25c20e6aa",
+    "9d4b7022624b034c18407063ac7b6428b585cc02b7218481391de445838c563b",
+    "46f160210c77ffbf3cb002cf2295d74812ae36b4ef044c04935bac7e4c5839a5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Apple is showing early signs of a longer-term comeback. What the charts say",
-      "title_ko": "애플은 장기적인 회복의 초기 조짐을 보이고 있습니다. 차트가 말하는 것",
-      "url": "https://www.cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
-      "ts": 1797619283
-    },
     {
       "source": "The Information",
       "title_en": "How New U.S. Chip Restrictions Stalled a Qatari Firm’s Data Center Deal Talks",
@@ -15004,6 +14997,13 @@
       "title_ko": "헤즈볼라 사무총장 \"권력의 침략에 저항하기 위해 거리로 나선 것, 이는 방어적 조치이자 대응\"",
       "url": "https://t.me/marketfeed/1100346",
       "ts": 1797770741
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "AMD runs DeepSeek’s massive 763-billion-parameter Flash AI model on a single 192GB Ryzen chip by keeping a 135GB lookup table on the SSD — hits up to 32 tokens per second with a drafter",
+      "title_ko": "AMD, 192GB 라이젠 칩으로 7630억 파라미터 딥시크 모델 구동…초당 최대 32토큰 처리",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+      "ts": 1797771264
     }
   ]
 }
