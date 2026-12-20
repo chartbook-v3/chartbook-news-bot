@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797754599,
+  "updated_at": 1797754770,
   "id_hashes": [
-    "bc7d3018699d826607a1be985c96d2ea8ce52ad07a0db8bc4a062f6c2cdcff2c",
-    "786b46f3b2a4c4ece46edc60c994ba6b9f006cc5cc9f70976d2b193565a84475",
-    "889aee5461343aa1b68b04bea2372c90ba22f9dd2a533a1bd34e9d76f7dfea8d",
-    "82455785f94ebb95893b007ccd530fb8c841bfab0ef857d082aae83a85af2714",
-    "353aba6c3fdddb53eb4b3d699fb505515eb393e5ba48356ddff6bc5b2a57607d",
-    "bc03709fbc736de3fca4672f4028c6bf81ce65cb677f07c66b3754b54d8c2962",
-    "42e63804c3c5daf3bfc490f8f3d01c4061b3c1f5c9f4c1d86c1458c95f6144d9",
     "ea0bd3954c0d6ddc9a87feae3b5fa7eafbdb7c1b616739500f1494752d8c49ca",
     "87911e65565523fac8e434c9a357ce5fe0f773ac1559c2f5e5e2549b29d9c28b",
     "ae65a44842ac799750c7b45263310e0337c65e5bbb7bc9f92eaf748cbf321547",
@@ -4000,15 +3993,16 @@
     "6f06770ed361764dd1230f16276ee8a0e8e404c426717cf1d5c6c34013772f08",
     "282603e3b0482fdc202fc20314d21756ee5fa6464075d05a2b8316bd1f9eeac0",
     "e3f37af44a535b22e21820bfda529d65925e0fbc6a8fe9e643805fa8c3911ebf",
-    "42c2275360a0b11419cfa039cc435e2d9cdeffb3bd595c097125e55e493c0d67"
+    "42c2275360a0b11419cfa039cc435e2d9cdeffb3bd595c097125e55e493c0d67",
+    "6d8499be00dea81d61732838b7e4b90cefc46d92429f3e5012c432a2edaeab53",
+    "865ddaf8401498ddbeb3e2552908b4367bba387bdab3dca943faf237eaa3a1a3",
+    "2f5d136e02cc8242aec5d3a7101b50b83315cdb974a3960b859c7ec24e9dcdbd",
+    "6e221e0e63a5ea59818570a9cbd048e15108629acdd88345d8821eb222e6958e",
+    "b393fb4035be2efd6fd16d1608ea2c9fb807d9d4d984b5cb7348e352aff91703",
+    "6c6048e03f559b39a84b4e4e89639517b6f04d2d1b67b33475724c8f45ee80ea",
+    "50bc682c390c9ed905b14b7637d72154a6e8747f5ff2c9d311b4f9f737579c42"
   ],
   "title_hashes": [
-    "97f41257230512573294603e042a0b5dab9c3ed93c6d0c772f8c706d4ee6cdd2",
-    "ad9a18bef3058fd83354f7a928985b206a736460bb569b82ea207e612ad59297",
-    "f868a2d8de3d16cb227b8cf6d8a3cee4cc6c35adfeaa01e9cc038d3d1779141b",
-    "0e6662207d02fe7ad4e9655523d6e04f5fbb607947c6203fc821da581676c1b5",
-    "ba9546ba3fc306919b0b3b11ec66303997761ab5344188f7aea474bb7823f1c1",
-    "bd892ab8edbf29a1433e4d4e33a463d106b18b5e2347b07fcf436dba21ddd0e5",
     "d88183a581effd595ce01d72614c64c30bd178b276b96622eebf4ef8768a77af",
     "46cbf3ef77c4a22d91b8950d5e3c1e454685fc4e2c94ad04e66f8249a7889c0f",
     "f997c11fb9c497882cd1626aa844e3305e153f51f9b91f46155a4f626efb1293",
@@ -8002,16 +7996,15 @@
     "102b25728f4f821668cff6b9a72b1f8389611553c20a3fb6898d5db18fb957c4",
     "605a5f7066d9adde3eeb1e34f8aca829aecae19294344d1253fdb71d07b92f10",
     "91211e1cf00f9e851cd4b8d96a8aa03bf274ec7c7e9ad1605c385fe0d90f0722",
-    "13654ca8e25067618862ba6ba26d828e48034c30c927712afc4c1adab83f058e"
+    "13654ca8e25067618862ba6ba26d828e48034c30c927712afc4c1adab83f058e",
+    "68a48ce3693872a3351c065e04ff70d2f6501e722bf87eea7de3bdee1a992c40",
+    "86059befd09dddb8efc96dfb736ec7d555e5b66d90073e57a36495683b446ce9",
+    "a6d5499e14261bd3e54e64848322ca253078387ccd2fbc658779f76b6c0d284d",
+    "e1c50bc24897f7e33526e2ebaa859f8b7c02086e82ca1747ecb381e4f7725659",
+    "118fa2606604097e7c4ea7c83aff229bb50a84d1c7815b5897ec3d8f7b0148b2",
+    "4798f82de149cb27b4ab38e64ccf65a6aa089e0f563ad5dbfb2bdc887923a7ad"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CANADA TO IMPOSE 25% DUTY ON STEEL, ALUMINUM WITH RUSSIAN INPUT",
-      "title_ko": "캐나다, 러시아산이 투입된 철강, 알루미늄에 25% 관세 부과",
-      "url": "https://t.me/marketfeed/1099892",
-      "ts": 1797611911
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "明晟公司MSCI北欧国家指数涨1.2%，创11月26日（收涨1.9%）以来最佳单日表现，报400.11点。\n\n在十个板块中，北欧工业板块涨幅最大。\n\nVerisure Plc.涨4.8%，在一众北欧个股里领跑。",
@@ -15004,6 +14997,13 @@
       "title_ko": "뮤즈의 공식 마스코트 '졸리' 〈자료 메타〉",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qng3bUxBbVl5TmkxQzZWNVRjdUQ1SVNEWkNzWW91cm43Rld5dTUvYTZyd0lLWkZWYzRYb1NucENIYTFWc24xL0lBa1Q0eThiWGpQNmhaWkhid2FlN28vd28zMzJvUUtyR1YzdmhncStYSDZUTHJrMjdrTjVpUEhNUzZqa2JTb0FtNlFORU9oMHQ3VkRVWU9EWlRLdVEvcVZJSG9pS0p2ajhiWTZPamJld1R6L2JOdkV6M0NoT24xWmwrbStUdXRVZExOdnZCdzNJNy9GUkJ1NFVYMXZrRkpPSUh0UlZXOE5JSHNtL3NNL21hRFdUekNrZWpTWmJ0UHdudTdCbDhOeGlRPT0",
       "ts": 1797754471
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "삼성전자 7% 빠질 때 중소형주는 올랐다…AI 불안에 코스피 순환매",
+      "title_ko": "삼성전자 7% 빠질 때 중소형주는 올랐다…AI 불안에 코스피 순환매",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/QESMLBS6MJGERINSKOPMFXD7AM/",
+      "ts": 1797754644
     }
   ]
 }
