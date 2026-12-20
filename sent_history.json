@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797738632,
+  "updated_at": 1797738789,
   "id_hashes": [
-    "b5c10540ae58dabf5fb2a52dd10f0dfafec356384bbabc97808fef1e71b5ac9b",
-    "bcdb54254d2f9efc94cff7a76196cfe3ed59ac5ca3ddbf5c395136e870d2149f",
-    "637c29c79eda91591e7cb96f48bb99d53133a95884ddf1d1727924771375374e",
-    "9938954ba436a0c3222b08ce2b07e81c7c36e9b27b395fa724d8e916e7a538a3",
-    "917821ccd4ab55c24828fc8944b7536c5b175d67bca270a531f2f709d4ec08ea",
-    "683b5d1d8c104a0d4a81d56685b5ca0f4559add96641c06af3c8807c1f43ffe8",
-    "9b69253db9807b0148303f1fdc38ce693c2ef297c077c01abfeec230e690fa8e",
     "2c40b1352369e16ccfab7c002022c30be06c5b95f0a0a53648183d75f2d486b9",
     "c68a549cfa5f6ff9d120bc7520670975265c16bd18822212dc22247034f6692e",
     "fbfe24ce6850549302d81b8fd6c094abcb4ba615631d8dea2cd1cd81c5938ceb",
@@ -4000,16 +3993,16 @@
     "74741f5fcb019239d7c180a385e845c73709885462d083ee4af8574e92fcad51",
     "8215136f79ae3da2e28b86cded9014ac435b0efb4460e154ca0176f498400716",
     "a605503183734cb83c4bcff09413dc9dce4c4cd2a1a159bf7c822ab70dc36a64",
-    "27e14282efe3791a2d6390ce07108471bfb434bd1f871e0bbc96a22812d9d130"
+    "27e14282efe3791a2d6390ce07108471bfb434bd1f871e0bbc96a22812d9d130",
+    "3f0e9f5b68c0193bc3a3ef30873e9862eb7eb6699fb25c1e129af8f9e158990b",
+    "aa672ddf7fb1ef0371e55da37b81ba1d1ddee16249fb6aa2bfbc00e7f7f60d83",
+    "02fd1abf8d5c2b0caa4962e4a8e64419f300c0ac2e990c873979c3e370848f45",
+    "b1ede2e3492687699b40b82c309596fac059098e6ce1381015a9e998cbe14ec5",
+    "f77689abf230564df03ad08434dbd4513a46b61c8480e217cb5a5cd5de8e0019",
+    "541b484a6bc77e3bc880c7da015f5ffbd62d349a9a6614f1e489bd49c541b5d4",
+    "fa380f21182986e5a2d204b70c2f7f671deec023d4bfaf95a2c6f76ff7388aa3"
   ],
   "title_hashes": [
-    "b40072bdb937a9aec5f1b5d3016036826bff087491f2824f9ca99ce4cd5b9496",
-    "ebee82c1d9e6c3c26e9e2f799d151c08456ad8d1673b5a217ddff2b76dd18a3e",
-    "c713323dcf2c0015610f28bca5495b9ab6a5bc3b804287cb0ff3e6e88cc167dd",
-    "ec8103e781fa5a9e657f519c6c5f681843b94e9ca414010b0ef2745ac4164b45",
-    "ad9294ea9cc6a8ccbce508b7960156efbaac7399685873e33d983ccab9010410",
-    "dd1ac152f7f3cef39f8a43aa8d97198eeb24ed172fbc22aea1f5918d432b3bf2",
-    "2c84b421688b777b232cfe5c0b73a151b7008f8a03c167a57c5a348abd334c26",
     "6005f4a86cfb5735f5234d109387b90c9816b705aa66efd03a9ef9acfdfec442",
     "ac7a0b64a5c5fd80096535494617260ffbeb7543bd98e7efffab501798c3a239",
     "691bd4bb168233a46d4cf8c253a5f0f0b5cd0c126c3e61dab4804f9271b47fa6",
@@ -8002,16 +7995,16 @@
     "b8d72c4bec3c2acffebce95b12bf097319874ced1d5bec416f23e4fe9c114f87",
     "d8000ffdf44647789ef2a32492027eb6f3096a7400b2f980f0b6ccf8d65ecc2a",
     "a7b5e5771413ca46cb76deb498948e932aff320deacd5d9945aa915aafe991b6",
-    "c2dae0467cf481f0742e5fb404e00bff7c15123ca2164fc3ab33225d74f7b337"
+    "c2dae0467cf481f0742e5fb404e00bff7c15123ca2164fc3ab33225d74f7b337",
+    "22446441f47cb4b8eaf0ad87da986911254d511cb30230121e6a1505b9aef5de",
+    "59c4adc2c119b07cc151cb1692038727a6f75d34f888fe070e754104deee2b0e",
+    "e2b0a8d8cee6da8e01024a3549ea7b33903479076698353aa570d08c5c931f0a",
+    "09a25d75c8b8a05986aa0f4ce6303de226b139ce05dfd49384395235fb720620",
+    "b50ab45bfa382cdb0b1fe01b5ebc19ad3fd57fa9caec6acb7b721eed449063c8",
+    "b8c2b463cb69e166f56665945b4f0083edcd87b1233702d8b59619bc7e4b6d5e",
+    "44abe002e2737dde36681838fafe138f9639945477946f9a8d5f1b44116ba5ea"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap — Nvidia’s GB10 and Apple Silicon squeeze AMD’s UMA SoCs on performance despite early start",
-      "title_ko": "AMD, '스트릭스 헤일로' 설계 수주 지속에도 연산 격차 여전…엔비디아 GB10·애플 실리콘에 성능 압박 가중",
-      "url": "https://www.tomshardware.com/desktops/mini-pcs/strix-halo-and-gorgon-halo-are-still-scoring-new-design-wins-but-extra-ram-cant-fix-amds-compute-gap-nvidias-gb10-and-apple-silicon-squeeze-amds-uma-socs-on-performance-despite-early-start",
-      "ts": 1797607281
-    },
     {
       "source": "Barron's",
       "title_en": "What We Learned About Anthropic From Its 40 Buy Ratings",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프의 대쿠바 압박 재개에 쿠바 정부, 워싱턴에 강력 경고 메시지 발신",
       "url": "https://t.me/marketfeed/1100271",
       "ts": 1797738631
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "금융위, 4분기 혁신금융서비스 이달 31일까지 접수",
+      "title_ko": "금융위, 4분기 혁신금융서비스 이달 31일까지 접수",
+      "url": "https://biz.chosun.com/stock/finance/2026/12/20/Q66QK3M43ZDJBCCTROCWL2BVSU/",
+      "ts": 1797738666
     }
   ]
 }
