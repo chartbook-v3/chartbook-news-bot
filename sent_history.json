@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797757186,
+  "updated_at": 1797757364,
   "id_hashes": [
-    "a86abf7e37a37cb506e883b1049d9d44a09fcc8c278b3b851d8ea590c668c9fd",
-    "7dbaa4f4e974a922b978579a10aac7a3255fa224c8b136e537b841b682992ecb",
-    "29cd7a99716e5ca83f4aa55cd19c2e3ad993ff0524a6b4d0bc937ce3e165d2bc",
-    "1f658b5fcd47094a3806a813f57663ea14f6c0e460d8fd17905ae29f91a1516f",
-    "e5c9e130d7e827e89ce1040b1ffeeebc29ef06b214e4c84a0b93285158622cd1",
     "6610e9d5217b5417bd6d0eb270f37ac6bfd0b0fd9337d562a2239898378c28d5",
     "4419bb7f2d67594f2118402759cadfaa36c0f086192fd2d1736915666512134f",
     "f2b10998276b9c9fc36741bdccf76f7d40b27c3758400a0fd84af27a1ff6e669",
@@ -4000,13 +3995,14 @@
     "99ca752c1a388ca72314273bd1286a2504a37f1a74c6ffd17e35752e8ed5564e",
     "19790b9b22776393ac52c1c6a27934e221bae4d293706e345569602f48e28cf1",
     "22e2538e243afee267c87f63381ff91185a41b009d6066007db191c063a13b46",
-    "7113d3ec829ffd1a3da81e42da8d99e5e2c4d71e1a84c061333ae90626e5e264"
+    "7113d3ec829ffd1a3da81e42da8d99e5e2c4d71e1a84c061333ae90626e5e264",
+    "c8dbedc0948e0658193fd4af908273d5abbc6e528869245ecf27c83a176f7339",
+    "b61da0a4e6da88fe6d505f5e32ec97ccfa4c36161c174dcb78836b58438ca551",
+    "2be5831d0ab13f14c4478d15808b96e3e32fc65059fb36e25a42d1793637dc51",
+    "290b297b64a408905564b358dd05b9766f749a0e78d64fb068214a35daf87be7",
+    "abac26b3b6a4ae0f29ac38225fa72641e689038a605880ed726fab5b5e768cfb"
   ],
   "title_hashes": [
-    "ad0f81d85a60ca21ea915fe850c5585c83fe7f5d5a4c1478787d5dc1dd8968f7",
-    "c35c360f16f54f7170a6c46bcc625505c4aae98aedde0cb9c4399faa57a443ca",
-    "fa57d80a526b5592b02cc862821476804d88282b4065a4357496b344294280a9",
-    "3f6cec1ce1ce4222fbdc1475735036ce431760284babf2b941dd2ad26d1ac24c",
     "48db8718b38253170406137162bd2d0d92966437801c35905a7ebe25eb162469",
     "fdeb8195ec43b179ffef8dba29c64eea4c4892b89e4e01392e3f4c628fe70895",
     "96dc70549a9b68c10031d5d61a1169fdc93c80f61abe37132ca035b1e516051c",
@@ -8002,16 +7998,13 @@
     "c6b6d31cde15544f6dd10fc3d6dcde0f701490697c7b153c11371daa9391ff3e",
     "9a7cf118e635f9dfb110b22073bab41714177426b0aed0f46f6172720fa1f65e",
     "9a89d78ff5445af8fe8000126dafb7eef7dbc4d1203bad1d7230fb2ec9457be6",
-    "1c182b15b071078d7ac031b8987912899d7e6eec64d86b14c5365de4411298c4"
+    "1c182b15b071078d7ac031b8987912899d7e6eec64d86b14c5365de4411298c4",
+    "12722c47e9b93a7f9ee3d8c11bbcb9f47b999b0fdb2d57d3d802d68f9ef60294",
+    "d9bf854e498cd3c16ed03ff8f875b3eac070930415e8544bc74f6257129ff245",
+    "6fcf8edf90db51e778c6900c0fe6a9c5a599d599ffd92af332f41c57f76421ca",
+    "d0187ddebdcd5479f170a95920b88a4f20c5c76b0e94c87414df48a847e57af9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Nvidia’s board tells Congress it had to bring Huang back - NYT. $NVDA",
-      "title_ko": "Nvidia 이사회는 의회에 Huang을 다시 데려와야 한다고 말했습니다 - NYT. 엔비디아",
-      "url": "https://www.financialjuice.com/News/9901039/Nvidias-board-tells-Congress-it-had-to-bring-Huang-back---NYT-NVDA.aspx?xy=rss",
-      "ts": 1797612926
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Nvidia board told Congress that they were worried about a future without Huang. $NVDA",
@@ -15004,6 +14997,13 @@
       "title_ko": "마벨 테크놀로지(MRVL) 관련 최신 뉴스 및 주가 동향",
       "url": "https://www.benzinga.com/quote/MRVL/news",
       "ts": 1797757185
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’",
+      "title_ko": "[단독] 5년 고정금리 끝나자…이자 못 버티는 영끌족 ‘매도 러시’",
+      "url": "https://www.mk.co.kr/news/realestate/12238787",
+      "ts": 1797757235
     }
   ]
 }
