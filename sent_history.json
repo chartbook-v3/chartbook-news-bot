@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797738445,
+  "updated_at": 1797738632,
   "id_hashes": [
-    "a1322e7a71e9460991c10ba97bcd130b91b2a9fb66153cdd61f358decbdba5cc",
-    "325c6d92c7a8b323e838b00de1ef5ff8de91dc35b2dbba7fba810051c3f04ba1",
-    "9a4d3194bc7a882c1b8f135f0123efc71b545fb4069e4c5545d8c6c4083342d6",
     "b5c10540ae58dabf5fb2a52dd10f0dfafec356384bbabc97808fef1e71b5ac9b",
     "bcdb54254d2f9efc94cff7a76196cfe3ed59ac5ca3ddbf5c395136e870d2149f",
     "637c29c79eda91591e7cb96f48bb99d53133a95884ddf1d1727924771375374e",
@@ -4000,12 +3997,12 @@
     "eaecce2cb9a342208f451eeb04a69c65d3234d0ddda9292ca4a0801cf073fe19",
     "c999bcf2d804bdf1e4041957da526d621be141747f2bde4028eb4fc25500f70f",
     "83dccd3184d597f28aedadc5a6486335df943155bc9d4a9570a36e84c7f49b1b",
-    "74741f5fcb019239d7c180a385e845c73709885462d083ee4af8574e92fcad51"
+    "74741f5fcb019239d7c180a385e845c73709885462d083ee4af8574e92fcad51",
+    "8215136f79ae3da2e28b86cded9014ac435b0efb4460e154ca0176f498400716",
+    "a605503183734cb83c4bcff09413dc9dce4c4cd2a1a159bf7c822ab70dc36a64",
+    "27e14282efe3791a2d6390ce07108471bfb434bd1f871e0bbc96a22812d9d130"
   ],
   "title_hashes": [
-    "438f8465827506daae2368a975258d9b180ea0b29aa97eb5aac847a53fe64217",
-    "058668b46acdb836f1a9be5499665f06ea1728f372ddd19db7ea84429b456c35",
-    "c15ba614d294f058380821de6a3d5d4a55f4983e970f6b1281d8144e315f15af",
     "b40072bdb937a9aec5f1b5d3016036826bff087491f2824f9ca99ce4cd5b9496",
     "ebee82c1d9e6c3c26e9e2f799d151c08456ad8d1673b5a217ddff2b76dd18a3e",
     "c713323dcf2c0015610f28bca5495b9ab6a5bc3b804287cb0ff3e6e88cc167dd",
@@ -8002,23 +7999,12 @@
     "d63648d9423b8f1b20745464c246e6078d13ad70a890e39539715db216c07f62",
     "9b46e58660ebb495c873918e5a0872bf8e1a55f757f751fbcb3af25fdfb1e6ff",
     "5f796754e4e3fc0a0db18e69c94f7dc45a1bddefb32f0f88a0d0d8d0142d0886",
-    "b8d72c4bec3c2acffebce95b12bf097319874ced1d5bec416f23e4fe9c114f87"
+    "b8d72c4bec3c2acffebce95b12bf097319874ced1d5bec416f23e4fe9c114f87",
+    "d8000ffdf44647789ef2a32492027eb6f3096a7400b2f980f0b6ccf8d65ecc2a",
+    "a7b5e5771413ca46cb76deb498948e932aff320deacd5d9945aa915aafe991b6",
+    "c2dae0467cf481f0742e5fb404e00bff7c15123ca2164fc3ab33225d74f7b337"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "iOS 27.3 adds new features in six iPhone apps, details here",
-      "title_ko": "애플, iOS 17.3 업데이트 통해 아이폰 앱 6종 신규 기능 추가",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3-adds-new-features-in-six-iphone-apps-details-here/?extended-comments=1",
-      "ts": 1797607152
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "俄方批评日本新版安保文件，称将对其全面评估",
-      "title_ko": "러시아, 일본 신규 안보 문서 비판… \"전면적 평가 착수\"",
-      "url": "https://wallstreetcn.com/livenews/3217735",
-      "ts": 1797607217
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "Strix Halo and Gorgon Halo are still scoring new design wins, but extra RAM can’t fix AMD’s compute gap — Nvidia’s GB10 and Apple Silicon squeeze AMD’s UMA SoCs on performance despite early start",
@@ -15004,6 +14990,20 @@
       "title_ko": "카리브해 마약 밀수 의심 선박 미군 타격으로 4명 사망",
       "url": "https://t.me/marketfeed/1100270",
       "ts": 1797738131
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Jason Calacanis Says Amazon's Delivery Model Fuels Socialism - Amazon.com (NASDAQ:AMZN)",
+      "title_ko": "제이슨 칼라카니스 \"아마존 배송 모델, 사회주의 조장\" - 아마존(AMZN)",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64326464/jason-calacanis-amazon-delivery-model-socialism",
+      "ts": 1797738625
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CUBA ISSUES STARK WARNING TO WASHINGTON AS TRUMP RENEWS THREATS AGAINST ITS GOVERNMENT - SCMP",
+      "title_ko": "트럼프의 대쿠바 압박 재개에 쿠바 정부, 워싱턴에 강력 경고 메시지 발신",
+      "url": "https://t.me/marketfeed/1100271",
+      "ts": 1797738631
     }
   ]
 }
