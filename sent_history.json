@@ -1,13 +1,6 @@
 {
-  "updated_at": 1797758171,
+  "updated_at": 1797758323,
   "id_hashes": [
-    "13e76122f880ebc0594176b18df43bb72a44e0bdd24aa831996f133e17e3ee13",
-    "aac0d34db2ef5653d2ac1545bdf4b9dd9c5af834e7885d346d8549440586587d",
-    "94f30b716dc28322f1cd25a8ca15c60d8747838287708471ab2ee0f4b3f117d2",
-    "b8187afd6b463499038d9f4951d57f1be4e97b15a3fc7606ae14d9305112fb69",
-    "baddfcb2db4df031c9ec2404c312de03e8ff4badb053cdce853bfb8a11998fb4",
-    "2f16d4c42993334e6316d1ec6e4da7922306890063534579db9df60814218b85",
-    "bc45b06d60df31151b9c9075d579cb3c500fd837e830ac177af8e8800c65bbfe",
     "969dfec03fd2242fed9a22a16764e4e4b8bc88d35c91e29032099744cd64a2f6",
     "52025f703a5df89bf1bab890d215d14bed518fa2ff6b8e677bfdeed9692a6715",
     "349070a7a6f2d6a80ad51d39c204f2e1506096df41181853c4f1a609c1825613",
@@ -4000,16 +3993,16 @@
     "c330be6a1f6ca1f639ce0f384b5203587cb3cd21cd9d183c32dbce1ca3a2176c",
     "10727fedeaa24f057ddefe54265661a00e0995bfde729839a0867d4c835ad4de",
     "5fd80663bf5d8be47cff2aa346af78d4be91657cfad543270798796ea6d8742a",
-    "cabcefabe2748027c8f5024c80ab956d9001fc0244f235cf59fb998caee4a9f6"
+    "cabcefabe2748027c8f5024c80ab956d9001fc0244f235cf59fb998caee4a9f6",
+    "28a2e1784fc7becc77fe5810dfeb839fbe8f47e643baaabd8e84db6adb4b8188",
+    "97187f5f41a9cefec705b7404566856c08fd92a0a622e342436de8a75a4c2e95",
+    "19fd881ecfdd51b5dcded317f64b89ef3ab6b1fde26a3a9f21e2e307878c749a",
+    "1823051733b03f1a73f3c4d80715aa7d51242df170f01a1e683d14505ab48dc1",
+    "983387b039d2f6bc31518b3f21761a17c59539874549c4e4e19677794a2773da",
+    "84cf86b9ec4e2a5ab4557cd994f35e0c86fca9594abb59d9d73769dbab4cd8d2",
+    "ecb278d3262786222df55834e1133307ff8eda421c2ee0ff969f81fd5e6325c6"
   ],
   "title_hashes": [
-    "30dd04501ece5e4b5d9fab93f8985946d546def703d210c25b2064c2f6ec494b",
-    "13724fe543ccfc4e7c37c766db31e6445aceb5f02d4b5110b3fc732e82f66e17",
-    "b1c1797a579c45005a2488edae7ef8a9a2323d2fcf9432c28e703e93aaf0711b",
-    "ba6330a327c8511591c586ddba3fd8bc6f2ba468972264f4e31f1cde0bd7720c",
-    "be850a169c06e8e51f318c73da50598910af1e4b4bb129352361c5fea9fbe713",
-    "f37e2c022e316884cc4824b8082549e46e32f1c0fecf712540274ab02d331370",
-    "4d44a1ea583b4325c7b763c68a37660c595673e5d06f4b9462900eea2c611cda",
     "a603bb2f1016ce56a3e66ad9cf874ca2dc03ae6f947af6bdbdfc1264353ff061",
     "b35c5e5a94a3ad2096ed61dce46cad000b0eeace445529af82a66d62caf3ffe7",
     "dc01071a59e1778c4c9cb83ef95c9e55693c04d4bd044751dd46c4344e5a5e97",
@@ -8002,16 +7995,16 @@
     "78c1becba9dfef0ad10fd93192f113fdef752c1b09e5b4e9ccbb96f3c4438fb0",
     "f40f8bc0d356f272140d2efc6bd2099bb305d277423d8edf0433014670231699",
     "36109f83bb3e43806763646e5c6de2023b93883853c603737cc11ade334366c4",
-    "a356b396626fbd08be7ec40996d89eb83acb18f0348912c26d9eb315a4c0bc2e"
+    "a356b396626fbd08be7ec40996d89eb83acb18f0348912c26d9eb315a4c0bc2e",
+    "224beca9566fded73355e4a0c8d2df36d6ace3ed9df52e5b58c06402a099702f",
+    "5b355c4d2e1ee666269111aa730011868aa7663cab2a057a11968e85aaff49e7",
+    "7682a164f89b767432ad94ec72de1a8ebed722f4cabf22751e7964d816dd297b",
+    "90caf1f0979cc605a386dc0a732bb6ef951d98dc8d722b43b3baab77f98606c5",
+    "408987c9f84ecc3f1106639aa0a2a2b5584c346324bb5557971afadbd0dcaaab",
+    "01cf65f34db9184f11febc602ad436dcc4c1eae8103dfc7d9ef9a9f9deb40518",
+    "b8579d17ef97c345efa524c3d9e853cdab5f21fadc55dc02b0ce4e1990d14666"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Foxconn interview, part 1: why quantum computing's payoff lies in the supply chain",
-      "title_ko": "폭스콘 인터뷰 1편: 양자 컴퓨팅의 수익성, 공급망에서 찾는다",
-      "url": "https://www.digitimes.com/news/a20261214PD209/quantum-computing-google-foxconn-microsoft-quantum.html?chid=12",
-      "ts": 1797613425
-    },
     {
       "source": "이데일리",
       "title_en": "[美특징주]퀄컴, 반도체株 투자심리 위축 속 글로벌 인력 감축 발표…주가 약세",
@@ -15004,6 +14997,13 @@
       "title_ko": "캐나다, 중국과 관계 개선 모색에도 리튬은 예외…안보 우려로 아르헨티나 광산 인수 불허",
       "url": "https://t.me/marketfeed/1100310",
       "ts": 1797758170
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BRITAIN IS IN ACTIVE TALKS WITH EUROPEAN ALLIES INCLUDING GERMANY, ESTONIA, LITHUANIA AND DENMARK ABOUT POTENTIAL MEMBERSHIP OF ITS JOINT DEFENSE PROCUREMENT SCHEME - THE MULTILATERAL DEFENCE MECHANISM - SIX OFFICIALS HAVE CONFIRMED TO POLITICO.",
+      "title_ko": "영국, 독일·에스토니아 등 유럽 동맹국과 공동 방산 조달 체계 참여 논의 착수",
+      "url": "https://t.me/marketfeed/1100313",
+      "ts": 1797758259
     }
   ]
 }
