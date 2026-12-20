@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797783652,
+  "updated_at": 1797783827,
   "id_hashes": [
-    "6bce5c1c8a8371f09acd46894fe18657678cee83500a28a3ab3a4f03ce7cd657",
-    "102fe0ec80e92116ee00aca2527c825c4fcfdd4ed84c9c4d85d885ffa823473f",
-    "07ad44b63babf419257711af1cc0754614dbc6ffe4534238f2af559814c9306b",
-    "56880e5054229a1a48bf10f0b0577d2f878b66e2a452da14006d9f084a7bbf28",
     "a0eb64a270862579ff2ee298baa31a3eb19dca1a4bc877736cc9f8fa74498b41",
     "a8add4e2813aee72a919a2b9db9ef3630e6add9ea61395d7addfc8a3328f8045",
     "bc901e7ea0bfb8794e8621a20a3cf6e10b8e70e4ccdcf198d048c04cb24b1769",
@@ -4000,13 +3996,13 @@
     "bf43f8b32711297433fe6e4c9a8a505a50cc7d9defe1e2c7e4836f069ba11c50",
     "3646cf0f37f55f9128418a2a81e593fb218efc7781c21f2d3717b4a26bae0b5f",
     "afc99c1f009cb2809ee890f4369f50bfebd3dbd97adbbd6feb390e302e65937b",
-    "d83b00fa01938992ebc1c8f0972167a7e5a42613d7e8fd131ab852970563cb4e"
+    "d83b00fa01938992ebc1c8f0972167a7e5a42613d7e8fd131ab852970563cb4e",
+    "43ae200527369473df52e3b0095e786e64354c35cbe0095942077976d969fa83",
+    "93f9c43392e871a556892bd02b4d4e20421ae41641a7fb5b66186d7587cbaed3",
+    "e31dfa885f9d37c35d3463ad4629388effb73a4023c2245e71841783b001c2e8",
+    "fd36cc8503fa969cfaef9aaf3178956b2c4085ac213965954a680f8a0e56517c"
   ],
   "title_hashes": [
-    "ef7bfd6d8c8d007671d901294a4ace4fbf13a23b4abfc8c7d0d7ec7064aa9141",
-    "104367645244d02ef33d12252cc9b328a288180124f7bf1778a6a73747dd2413",
-    "3791866e1889e83f7946f31ff52565a1ca0a6645beef4e3303030e54a6fa10ed",
-    "22ff541c6e02c46648f717bca20f38bef9a5183bd76a25cbc70ce8a69d3d1a70",
     "bf0465825da8bd1e0684abf983b94b0eaae850bfef509c173787be25cb0579e7",
     "413ad9afd0cb02815afc24525b79a8bb34b6e0bd43a63cd2a91f5f2260906837",
     "bb70d32822a3a6ab1837bffdf3921b5f531a610ab43a7636074f4efc6999b637",
@@ -8002,16 +7998,13 @@
     "0d7df30e2a221f7d1407c11bf03d5bc9e89a12e1567302b750c24ef623d4ea1a",
     "6a84b39ca7ec94c6513d9b34d097ba58ddb3cbf1161be75dcc5696401d40ac40",
     "dd57f29c70b899a9d32a55dff16041f1937f9b5d854bf176218a110b6682ed18",
-    "54f7f34b705b02ccb58ac5419e55b7a7919a1dfa83ba77f13e97f8e5d33a7bfe"
+    "54f7f34b705b02ccb58ac5419e55b7a7919a1dfa83ba77f13e97f8e5d33a7bfe",
+    "b19a17ef875fc2c046b0d7cf80722e21a32cb428ec86f83f5ca499c3841aac19",
+    "0659af0c7d0b62af0621512e831621b1685cad4d34a9afa244f405d8dd3b757a",
+    "e105b8b63e4ee9b6a457df209914395496550612d1b33ff7e4257f865dc33c4c",
+    "c8bb52d2186a40cc65db968a826c8a231fa63f3f94f25b13454ad01191415b43"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Maryland Opts Out, Connecticut Joins Trump School Choice Program",
-      "title_ko": "메릴랜드는 탈퇴, 코네티컷은 트럼프 학교 선택 프로그램에 합류",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/maryland-opts-out-connecticut-joins-trump-school-choice-program",
-      "ts": 1797626508
-    },
     {
       "source": "Benzinga",
       "title_en": "Culper Highlighted China Problems for Nvidia in May, Here’s Why They’re Still Short After 38% Drop",
@@ -15004,6 +14997,13 @@
       "title_ko": "Meshy 7.5 70% 할인 프로모션 진행, GPU 부담 없는 고품질 3D 게임 모델 제작 지원",
       "url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
       "ts": 1797783498
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Iran Accelerates Energy Saving Actions as US Blockade Bites",
+      "title_ko": "이란, 미국 제재 여파에 에너지 절약 조치 가속화",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/iran-accelerates-energy-saving-actions-as-us-blockade-bites",
+      "ts": 1797783826
     }
   ]
 }
