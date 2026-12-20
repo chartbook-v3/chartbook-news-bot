@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797754448,
+  "updated_at": 1797754599,
   "id_hashes": [
-    "2412706600db6933d7ed06e29164b481d6fd348e2488aa73e94eb31cf22fee7b",
-    "fcd79a694a65ceb5e32b16d36f55a0e0367453078ede38aa243c8897d93356a7",
-    "66ecb0ab214ac7f04ac47835a091ec1a7a65fe3177cb84606c788adf29250903",
-    "c29a930a7320a57a5baac15d0fa3351d5755d279a5dc6b8b4c4a3573f4fc41f2",
-    "5394c7421551a54ae1e8d7c1c3c6acdf40945cada2d4b80a03308cb011fa2448",
     "bc7d3018699d826607a1be985c96d2ea8ce52ad07a0db8bc4a062f6c2cdcff2c",
     "786b46f3b2a4c4ece46edc60c994ba6b9f006cc5cc9f70976d2b193565a84475",
     "889aee5461343aa1b68b04bea2372c90ba22f9dd2a533a1bd34e9d76f7dfea8d",
@@ -4000,14 +3995,14 @@
     "91735f8fff69161f34b8efd31ba5ac35cdd9066bff7c389112e42b13a861ceb7",
     "fc3673448fc3d4beef10e3fc588e5b0ecfbb3953ce9b85611fa7433b556d519f",
     "960968485a3b2217902c1dc2349f2047ef414965774f3ab3dd4aaf3c6dd05287",
-    "a13e7bfed3ae56186041927f00dd5336a62275843eb2f2cee99fe266ff7223be"
+    "a13e7bfed3ae56186041927f00dd5336a62275843eb2f2cee99fe266ff7223be",
+    "b48191a7874ea2155788f85feae5f3411b5d0f520917c7734cf907bdf1840474",
+    "6f06770ed361764dd1230f16276ee8a0e8e404c426717cf1d5c6c34013772f08",
+    "282603e3b0482fdc202fc20314d21756ee5fa6464075d05a2b8316bd1f9eeac0",
+    "e3f37af44a535b22e21820bfda529d65925e0fbc6a8fe9e643805fa8c3911ebf",
+    "42c2275360a0b11419cfa039cc435e2d9cdeffb3bd595c097125e55e493c0d67"
   ],
   "title_hashes": [
-    "32b917818c73e7617d1aae3474b42dd4277d5c5a83d7f09d9046d35432179eb1",
-    "4e6efa65c959de466c6f18610dc5e9ee603a72aef7a2df1abb738b3062d09432",
-    "e811a6603a41b32bcb659bc83a07fb8b4ebe2d849eb424ec3cbb528fd0a407e9",
-    "c09ae3d993e861bc326f801f7c91a0b67a2a4e3a314f1ac939fb9fc4a51010f8",
-    "e0a121bd5aef9b508da1fe38ecc475030b91cee128ca5bcbedb0be31d608a041",
     "97f41257230512573294603e042a0b5dab9c3ed93c6d0c772f8c706d4ee6cdd2",
     "ad9a18bef3058fd83354f7a928985b206a736460bb569b82ea207e612ad59297",
     "f868a2d8de3d16cb227b8cf6d8a3cee4cc6c35adfeaa01e9cc038d3d1779141b",
@@ -8002,16 +7997,14 @@
     "f9f6df161a64c2f3ef4d6ebc6dafab8e716d7e167a4d0c6f34ed4d9a61027906",
     "4ad7edc3a798bfd0c214d3748a53357e471c5afe9cb2969b2c3edeebbcbe0aa6",
     "8f794e5c5f433891a1a57216e643b7ed9d5334e70a32b14ddf50c02272f6f533",
-    "85f77f5195bcc0e092496d49e62ee582a010f8d3a0fa5650d87a63e8b1069be6"
+    "85f77f5195bcc0e092496d49e62ee582a010f8d3a0fa5650d87a63e8b1069be6",
+    "46d8c5269f2807a75e0e444dc27116ed10a85e1a0edd0e444414a6c7b524b72a",
+    "102b25728f4f821668cff6b9a72b1f8389611553c20a3fb6898d5db18fb957c4",
+    "605a5f7066d9adde3eeb1e34f8aca829aecae19294344d1253fdb71d07b92f10",
+    "91211e1cf00f9e851cd4b8d96a8aa03bf274ec7c7e9ad1605c385fe0d90f0722",
+    "13654ca8e25067618862ba6ba26d828e48034c30c927712afc4c1adab83f058e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Thai refiner Tipco seeks supply deal to import Venezuelan crude, sources say",
-      "title_ko": "태국 정유사 Tipco, 베네수엘라 원유 수입 공급 계약 모색",
-      "url": "https://www.reuters.com/business/energy/thai-refiner-tipco-seeks-supply-deal-import-venezuelan-crude-sources-say-2026-12-18/",
-      "ts": 1797611907
-    },
     {
       "source": "MarketFeed",
       "title_en": "CANADA TO IMPOSE 25% DUTY ON STEEL, ALUMINUM WITH RUSSIAN INPUT",
@@ -15004,6 +14997,13 @@
       "title_ko": "반도체 일색이던 ETF 시장…하반기 해외·채권 혼합형 늘었다",
       "url": "https://biz.chosun.com/stock/stock_general/2026/12/20/Y7LT7MAWTVGZNHWI672IR5TO2Y/",
       "ts": 1797754288
+    },
+    {
+      "source": "전자신문",
+      "title_en": "뮤즈의 공식 마스코트 '졸리' 〈자료 메타〉",
+      "title_ko": "뮤즈의 공식 마스코트 '졸리' 〈자료 메타〉",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qng3bUxBbVl5TmkxQzZWNVRjdUQ1SVNEWkNzWW91cm43Rld5dTUvYTZyd0lLWkZWYzRYb1NucENIYTFWc24xL0lBa1Q0eThiWGpQNmhaWkhid2FlN28vd28zMzJvUUtyR1YzdmhncStYSDZUTHJrMjdrTjVpUEhNUzZqa2JTb0FtNlFORU9oMHQ3VkRVWU9EWlRLdVEvcVZJSG9pS0p2ajhiWTZPamJld1R6L2JOdkV6M0NoT24xWmwrbStUdXRVZExOdnZCdzNJNy9GUkJ1NFVYMXZrRkpPSUh0UlZXOE5JSHNtL3NNL21hRFdUekNrZWpTWmJ0UHdudTdCbDhOeGlRPT0",
+      "ts": 1797754471
     }
   ]
 }
