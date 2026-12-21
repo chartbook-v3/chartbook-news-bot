@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797884472,
+  "updated_at": 1797884626,
   "id_hashes": [
-    "03d7365d06bba1c0e603e9bedd4c6918f6d43102ccb372b8981c7ef97d2dd73e",
-    "3297d2121d08fdbac85fd881c857da59528d014566bb17fa5a10dda193f707ef",
-    "69ee005fccdb66821c82404c6c74d8f3b18a58ea6b99c9d73ff138658d10a771",
-    "14da686a0439e454792b46f87a1ea8eb4bcb12823db58e28270fb02de5f57d47",
-    "c6c961bca8360f5d959ccdf4f079cc6868bd441352b813b52a9b592b55dd6244",
-    "d845fdac1b178c2afc3d6a59a10833be6b6e34d124cfd7055478a40382cdc765",
-    "31c3a52676f9acc33f33faab4fdb687f226b2abd20dfd5e3b71e7464ff4a5c4d",
-    "9b4a18ef596f48fe50718310fa437657074fa4e832d5e8ab6dc3cabea5dbdbb9",
-    "fa0d5749961af43792133fcdcae5e3090393296b56eeffb473c51ac16e6687ce",
-    "356c90c1131e68b67119af28fcca43a8c9b3eba0428d6543995d7bcf68069fa8",
-    "c9438923ad13df125259fb332036017f9e6733589d53ddbd728a1d7b45db9870",
-    "dc4fac2e7ceb8a3ec8931af8769e8b0f05399ff31311c4d6b0c3bf68a032fa9f",
-    "57874203e131e83f619790e50dde9d1bdd502528d253356e963cd2e5048336aa",
     "7986aa4a57e6fa759b7b0124c529ef92591e98bb2f2d8328c9faadc9d668e01f",
     "da861cb73b64085fae20048855a5cae1a3f4b0e1b9ea97642c2647c788fc9a91",
     "68c697f6be9e491e3db04e6cbb155421e4195e25962a3147bb1643027fdefcea",
@@ -4000,23 +3987,22 @@
     "a305043a5b3b8aac5c3e60b38ab104f91e63cfdc57aa049b13255fee9165cac0",
     "3efce87919ce5541fee96b05efcd8ecb2750652d46af8c7265ba136a3e65786c",
     "12ff5e253702996e0d3868ef63ab0e33de129ddb8ebcca238556e583707546bb",
-    "538f9cb3734127781fe1db447fc45813a18d9630b3840122aca50a8b114132b0"
+    "538f9cb3734127781fe1db447fc45813a18d9630b3840122aca50a8b114132b0",
+    "3f5a0858171370fe17b1bae1b077983e6a062be8a74080ebe17e7e836eea1c90",
+    "697bc7bb112656f30535c25f5c5efbe6bf15d0ab60411c5987c4d24c656008ab",
+    "1b412b8b02307595e6b000d307196507379b6dd7edcaad8df0fe693e9b6dfdb0",
+    "f693fd5f86b86fb5438fcc4c11ad75e1ee2e3422946af3737c32f404bb1981db",
+    "007bbd5691880cd311ba1d166ad890c7bd8a4674d4a1fa0e72492f0dd3ab3162",
+    "3da8d25c8eaab988be5d5913631a87cf6c954113577b10b690b23ab3045fadec",
+    "4435ccbd0531720163f7cbd03c70b4829b89a4032f6040e73f4f03233d39ba12",
+    "72a6cd7741e2745836b1979e9d2298434baf4adf16977a75de79e499cdf99591",
+    "44863d1d87c86249d66aaa1ac0ff7c60efa4101530b9ee24d9d0f8fa3402c0c4",
+    "c6fd24ac4b611e63a04edd6a7a20e30a848f57b7fd78717623a12849fd150b8e",
+    "92c7f13896f48d7bcffb89a1f214affd0e719bc183575d7dd7bd59c54007ba1c",
+    "03acf70df11ac4bf097e073a484dbc3ca563a4dd8a92b7507db6d5a0315e6b27",
+    "42eb6fcd150281756373376ab2c169a1b6878be556ed450d610fa55fa66fdd32"
   ],
   "title_hashes": [
-    "cabeb253444dc607923909c33ed5952c0fe757720d3c0e3ea05356a9e6e9995b",
-    "b5c18d629cceafbcbb043add4fd2546058d36c0f2b26bc9844399f62c094eaa4",
-    "7802d29222357142e2110525226fbabb4bf530c9dfd5d86190183cda734b3f8a",
-    "b8a04b632b35ffb2451b57c51ddcfe47c8374ca2e7f46b94e7a4caa35e8627b5",
-    "968893df14dc62b9b78b13e834b5b2e5c93ad87a339224114555e4003b0fa402",
-    "b157f676fd42b4f8fed06387649fa6786df437b74c045df56f8accf402f71f36",
-    "9cf38216d69a22621464d4841d9a93530d4d2ce4ebbe2087c0e0c94199d0bb50",
-    "d07178ad1891d6a5b551ab8f40c8747a1a495fba9357765326293073194e5e75",
-    "139ce6ea30fa67e4c1d75ad1e2072cf9ed3e46b5c8c7617db65c4c6f6ed9e0ae",
-    "0f31a9c5790fc02b8d6e6b0169b6b57a43536021c0c03a0bdef2dfefa89e6401",
-    "44c0a73282b6fcf213a042768320db6b55cb2a8cec9188a2a9e19b1dcca1f8e0",
-    "626590c48677c60e0b7bb82799c8b0a64aa95c335d0622765b10710ee5a4059d",
-    "9b33a1c2470f4cbfcf22571bbedb51fee41568298ded14dd4f7a70c51b370f1b",
-    "2088c210ec359d9d87def9f9f92ec0848f70abe43cb73fec51fa2bed8593c9de",
     "77c2c81900e2a23b126d87e6b221d6972fd7aa74598dae3110cb1e4acb503f63",
     "9c2f33c9e99532dbd988a1f5982a8c9d63acbe75c32d0a83500cd47bab9d6f53",
     "6364247cd9082ed36ca4fa29e3091108bddee3cdbe907a6145ab6e097399a004",
@@ -8002,30 +7988,23 @@
     "689d7ef14d16beee7f3aab8b56fe821a272a75097ff25dd75100df8e471d4eea",
     "3ee413ec6df9a8eaee5c9d013f439c1e8006889babd917276b2aa1c6de1940e1",
     "59495c804e84352db8119186cd60762f976004179c0517b73a95276387dfb861",
-    "29bca1b378c7c53af40cf96d1ab336ed38d7c75733528a1c05fcd3a7ef2bd89f"
+    "29bca1b378c7c53af40cf96d1ab336ed38d7c75733528a1c05fcd3a7ef2bd89f",
+    "0aef2099c62c0a28a61083ed5b7e7d4bb40b246f743344800e62889fbb187d93",
+    "5984f1d96b5ccdde43f90154a80bcae6dc2e4fd867a5799eba50a5205e6e2a9e",
+    "91c1d9c07b8e97759bd3b02ba8b0c7433d397111edaba4d5f36fec6715193085",
+    "bdcbaf8c9f324f925484133b87311798187620529346d0e88b634adaee3acca6",
+    "f8ab0d0e68776a78eb4e9e9a7fd18aaefd3271e6e83396c75c01454bce3f585c",
+    "6a21e676afe81f9cbe29bdae4621263e9cf7a5daf5d4ca4410789bc5ebdc562c",
+    "fd8167cc9b494f7cdcd377a90bc6a7fccd4505174cbf8dfa8ca19763543b07bc",
+    "be9dae30d7576ff8f216a1f82caa6f6bff0adf466a7f6270a37e4e3d62d98328",
+    "4d54b035b9932cb3c41f073909684a0cfde5cd560c1603bd92bbb0551411e9ef",
+    "55344d672330a109c09b9e0802a631253e883e8ddb06018a77d92c216a33511f",
+    "5383dd8af6d95c512d8823b0c67ead4be1337e0b7f21e863134d51b4e89b803d",
+    "4989e4edb543072b60c30db3477ad68628e567145c9566295faedede6393a216",
+    "b2743c91bddc01187c5720ef7e5fdfdfa5e83432dadaac1b7c49d1bb854777fc",
+    "44013e3e53abebb04ec9d7db27b1db895faf4c8629a1449d171fdf2c3b1cd868"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "서울 삼성전자 서초사옥. 연합뉴스",
-      "title_ko": "서울 삼성전자 서초사옥. 연합뉴스",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUpVMk56UE1PZzZUaUR3Rkg1anNQWnZRbGtvOUlJVkhqQUx0VTJZR05wV0NLc2QyNzhqaS9GaXNRSDhYbDJxRXU0RVM3elBoaVhROFk3OUhIaG5sMUROcU1nNkhGc0xzZWkvUmhXWWZleko4TzJ0VHFaOElHZUJvdGpKUENmY3F2VFRqQzRpcVhsOS9JSlhFUGpIdmo0M3Z3U3hFUXhnT1FlOHVUbjVJRk5McGo4T0tZb0d3bWRvYTd5YVZNMDE4Mzk1dWFQZWxoSGtlK3BUdUhXRkptNjUzaU0yQU5BaWtSSmJlRGlIN0hIalU",
-      "ts": 1797821638
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "기아 초록여행, 설 연휴 차량 대여 장애인 가정 30곳 모집",
-      "title_ko": "기아 초록여행, 설 연휴 차량 대여 장애인 가정 30곳 모집",
-      "url": "https://www.news1.kr/industry/auto-industry/6393610",
-      "ts": 1797821665
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Metals Acquisition Corp. II Units, each consisting of one Class A ordinary share and one-third of one red",
-      "title_ko": "메탈스 애퀴지션 코퍼레이션 II, 클래스 A 보통주 1주와 신주인수권 3분의 1로 구성된 유닛 발행 착수",
-      "url": "https://www.benzinga.com/quote/MTAL-U/sentiment",
-      "ts": 1797821975
-    },
     {
       "source": "FinancialJuice",
       "title_en": "South Korea presidential office: no connection between central bank move and nation's credit rating",
@@ -15004,6 +14983,27 @@
       "title_ko": "이라크 총리: 공격은 국제법에 대한 '명백한 위반'입니다 – RTRS 인용 성명",
       "url": "https://t.me/marketfeed/1100739",
       "ts": 1797884471
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Meta launches Muse Network for agent-to-agent collaboration. $META",
+      "title_ko": "메타, AI 에이전트 간 협업 위한 '뮤즈 네트워크' 출시 $META",
+      "url": "https://www.financialjuice.com/News/9903614/Meta-launches-Muse-Network-for-agent-to-agent-collaboration-META.aspx?xy=rss",
+      "ts": 1797884562
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FRENCH PRESIDENT MACRON SAYS UNIFIL WILL BEGIN ITS GRADUAL WITHDRAWAL ON DECEMBER 31; FRANCE WILL CONTINUE SUPPORTING LEBANON WHILE RESPECTING ITS SOVEREIGNTY.",
+      "title_ko": "마크롱 프랑스 대통령은 UNIFIL이 12월 31일부터 점진적인 철수를 시작할 것이라고 밝혔습니다. 프랑스는 레바논의 주권을 존중하면서 계속해서 레바논을 지원할 것입니다",
+      "url": "https://t.me/marketfeed/1100740",
+      "ts": 1797884565
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FRENCH PRESIDENT MACRON SAYS MORE THAN 150 FRENCH MILITARY PERSONNEL HAVE DIED IN OPERATIONS IN LEBANON SINCE 1978, REAFFIRMING FRANCE'S LONG-STANDING COMMITMENT TO THE COUNTRY.",
+      "title_ko": "마크롱 프랑스 대통령은 1978년 이후 레바논에서 작전 중 150명 이상의 프랑스군 병사가 사망했다고 밝혔으며, 이는 프랑스의 국가에 대한 오랜 헌신을 재확인하는 것입니다",
+      "url": "https://t.me/marketfeed/1100741",
+      "ts": 1797884568
     }
   ]
 }
