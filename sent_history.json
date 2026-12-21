@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797849727,
+  "updated_at": 1797849883,
   "id_hashes": [
-    "90da5e045a9cea0dc8f93ed1aa8469623ffbea4c8211c268eabd0c203cc0e191",
-    "93cace02d6b861fd69d57b5800c1dc2de66b7dac52bc9784645ae2b3675e3ad7",
-    "52b73920ea574241a272a6882e7a4aaa56345c9a7636681a5266712bb7550145",
-    "fd117938198de76295a6161e03c9e9c53b04a6fae046f2f895fdf210acc2a2ad",
     "35d825b8d7c6d3a462aac85b37ab16af6c5c2ecf25b46ab414691250176e27f0",
     "b9be41520c2ed0ab688af02689496c7b7286ee4790b8ed346decdde562b57a98",
     "eb4183f74f49367d4c8c3310a04f5e9c2a32c8f433a7eb616fdcee7a73e4c77f",
@@ -4000,13 +3996,13 @@
     "831d5d30290724b1517ddcf3190598d611285911887d9e37e2431b1d00d9fa8e",
     "a3a7422bb0bf84c5d6ba88b78f239ae162ad1f71cd14e576cf5729131e7ee13b",
     "9cce87b72afdac4c95ee99b08882114bb35b7a1d33be48b9b213489e22f255bd",
-    "02fc085b07ece1c23d10ac0120785e4879053a5847349b64f47e0f07aca91c4e"
+    "02fc085b07ece1c23d10ac0120785e4879053a5847349b64f47e0f07aca91c4e",
+    "6ecab458f3d2ea68daf3f6e8c5e6c5058c637c9bc40d2b70c7dda9406b27d73a",
+    "735de4aaae87712d283ef47e07e1e1ba7406b92465715bbf2a18dad009f3ea6a",
+    "4ab5e20c45e225f14800b9233688aa78a64501fd817f30055d1dfa79322998f7",
+    "1c0caed3b336d624eda3dfbd3a22a3f8404d1c588b2ee61a9da8a873214d9f23"
   ],
   "title_hashes": [
-    "5b4263bf4bc71fb4f4aea01a36488145d6f8229466e5ef830d0942b6ce2f779e",
-    "1761220ae3ecce3f3071c506613410fbd7de802f2ab7b522448221f4ef7fd08b",
-    "d3601102b371631b3d4649adc755a5b74294bddcd1a6706921755641ca455cfb",
-    "e827c0892689b8db469e7bcb3b2fe1dbbbd4bf28a850bfa2abcfebd7f7320230",
     "a26a6ea58212f9c3837a19f60326a853a244bd2b2578c7c7841051c09ed91bbe",
     "0830062dc863b1db047cbffca719253b5c334f91630a6055cb2cfe5cd065fc9c",
     "2f89392129297678a799f06b246d4275b4db9f9a4f8d635adef7f7efe60cc323",
@@ -8002,23 +7998,13 @@
     "89d31c86bc33d100ea1c54e199529a6e0da7bbfa9612e3f193d20c8ec977385c",
     "e2a890ff405ce72be1ce6e4d68f1555d260a9198a8d9ef01eb610b0e2f1bcc21",
     "c6a7bf1ab388a9b4698061d6c810d87a4f0572fd01b6d3bd145ca1df9d25777f",
-    "99a80d011766edefc2b6ab70e9d636a2480f5fa18ed3cb510bdcd2dfd6da65e1"
+    "99a80d011766edefc2b6ab70e9d636a2480f5fa18ed3cb510bdcd2dfd6da65e1",
+    "34ffffa5ede8024b3d4af1c341767fb32433d01fadfb958cdbcb6188d74a0744",
+    "543027d84f98c5cfcb5bd1fb09252ae5efbd119dc0bedc4bf31d14d1bfab0998",
+    "4030dea066f0325ed664fa13225fd0fb6bc793acbcb50f242311daa33affb893",
+    "743693dfcab4de5b840805014d98875c79f111b46d9d755edfbfce52b098620e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ELECTRICITY CONSUMPTION BY CHINA'S EV CHARGING AND INTERNET DATA SERVICE SECTORS SURGED IN NOVEMBER, REFLECTING GROWING DEMAND FROM THE COUNTRY'S NEV AND DIGITAL INDUSTRIES, OFFICIAL DATA SHOWED SATURDAY.",
-      "title_ko": "중국 11월 전기차 충전 및 데이터센터 전력 소비 급증…신에너지차·디지털 산업 수요 확대 영향",
-      "url": "https://t.me/marketfeed/1100289",
-      "ts": 1797749643
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "WHY BYD CHOSE A HYBRID PICKUP FOR ITS 1ST MALAYSIA-ASSEMBLED VEHICLE",
-      "title_ko": "BYD, 말레이시아 첫 현지 조립 차량으로 하이브리드 픽업트럭 낙점한 배경은",
-      "url": "https://t.me/marketfeed/1100290",
-      "ts": 1797749646
-    },
     {
       "source": "Benzinga",
       "title_en": "MOUNTAIN CREST ACQ V UTS by Mountain Crest Acquisition Corp. V Stock Chart",
@@ -15004,6 +14990,20 @@
       "title_ko": "\"전기차 생산라인이 ESS로…\" 엠플러스, 100억 규모 설비 전환 수주",
       "url": "https://www.fnnews.com/news/202612211935315185",
       "ts": 1797849726
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ANTHROPIC SHARES DOWN 2% PREMARKET; CO SET TO BEGIN TRADING AS PART OF THE NASDAQ 100 INDEX",
+      "title_ko": "앤스로픽 프리마켓서 2% 하락, 나스닥 100 지수 편입에 따른 거래 개시 예정",
+      "url": "https://t.me/marketfeed/1100544",
+      "ts": 1797849755
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Bill Ackman Wants Fannie Mae, Freddie Mac Shares Put Into Trump Accounts: ‘A Head Start’ for First-Time H",
+      "title_ko": "빌 애크먼 \"패니메이·프레디맥 주식, 트럼프 계좌로 이전해야…생애 첫 주택 구매자 지원\"",
+      "url": "https://www.benzinga.com/personal-finance/management/26/12/64329887/bill-ackman-wants-fannie-mae-freddie-mac-shares-put-into-trump-accounts-a-head-start-for-first-time-homebuyers",
+      "ts": 1797849882
     }
   ]
 }
