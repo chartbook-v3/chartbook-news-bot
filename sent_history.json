@@ -1,18 +1,6 @@
 {
-  "updated_at": 1797855133,
+  "updated_at": 1797855288,
   "id_hashes": [
-    "7f9a396ae4e5251559278d81f9e5c41a15ba89e51906e52071355a02529f7fc5",
-    "19d57f4dce0630bbc0ea6431622156f04d016b1f17dfdf5c350adb51db1c488c",
-    "9ca63de9ad810579c8483eaec57c6e0b6f0296fa4b1a3e421ba0cb9296211131",
-    "dd01884fa5d52d47c802d74562f4a628286530671eb401833c0741add31e11d7",
-    "8fd4e38fe0ce33f44908f19d2aa34cabcd3f721951c97b622528f6333082efb2",
-    "88a86b62134961dd036cc3bac04ed0841d547b26722d03e548b21530c16583b9",
-    "9ee0d03ca685865a73d33bc00dae3e5df4b0843df8e3424bd8591d807c5346e3",
-    "39db6f0ced6b15ac538bbbb9cfbac3779f7b93d6e78e2d65541c3abfbe9a31d5",
-    "4044f2ec4093bc6788bc66fc95ed6bf9a204ad596f0a4c9d655490e323962bd5",
-    "3e84b6956bcbb1239bc6e141525dc2a961f4e6e5fe985503fb3b95543cd7e458",
-    "3d1cc517f37903b9211238b1991126f9972cf4a7d9a0e5501b8be9a968fe7d92",
-    "f7fa6f5df69bd8a51d47c9bec2a2eb2014ed80f8f2cecf3b09a46b86edc1fe09",
     "7748e3c74cdd9751286c62d56af6f35917a0c2a04aa931497d1703e8a8dcc5f2",
     "f8b7a4caa964e861125a6c813c30cae9ee125880479e9df78974b8318ab76a03",
     "d61bc3a113718052be175f9c629846a1c8dce4efd44a1f7f1ae0ea5913ab0713",
@@ -4000,20 +3988,21 @@
     "9f88f2a766ad9e5dbcbde8abbfb3cdf02998ccb0a309f11e9a0fef822e983987",
     "00778431fcda724e88edaebaafeff17cb9f7a41c880c9c8924c745965f686577",
     "8ec3f93df35fcce3b527bf669728817313dabe954a020ad9c10522fe6fb6617d",
-    "8e282d0f1f92719b15cd7d03f8ef7baaa218f33b0a4dbc5af71f0e78ad2200db"
+    "8e282d0f1f92719b15cd7d03f8ef7baaa218f33b0a4dbc5af71f0e78ad2200db",
+    "ad6f2eebdd33ca304aea3bd8017df05b37862a60cee41d10bc13509b7f236914",
+    "c5b432093783049838490ecc5087ca3e7c8f97595bfd0ce0c926f01795137260",
+    "c809d7e2286eb8833245b27b765f7da1608cb2252ce0086fc6df0883953f3b4e",
+    "1d6b1d6972b85cac7b6fe2c5d754fa6c0d1663aa428d45e1a7fde5936301065e",
+    "7f9a396ae4e5251559278d81f9e5c41a15ba89e51906e52071355a02529f7fc5",
+    "745561cb8c8afd2a0939a2370e4d069c6fe3af02c47d40920f79d1394945dc22",
+    "3070ff8a02471c4104ca908f05ea98443817169a063a5d51da3e4a488290d9a6",
+    "5e44326eff2424e92dff9334b79000df0b2c2466ff9ad9f38cb9fff0122248ee",
+    "b47e2bce4f1c9858b54502d63833ce3e30649aa49a0ceb81f8899838b1a49af7",
+    "4fa17a608b11c3401687f80810bcd81db678aff83ed35e3e15bea44b09a6efe2",
+    "361d456f1020a9416e3a77fd41b13e8324c1e34d0c4a75634218bbe4c0be6ee3",
+    "d500e7b5da0dc06eb35e5767f8c02bf7e748b4d12a4f99f3aa40978a525e6957"
   ],
   "title_hashes": [
-    "5e2e12530781dec95068c59ca1d7f125d12a48580ac458c6439145c48612be29",
-    "6ae27b343438ed14b2f75e4ea02e5e1c12e8bbf0479b96b8b0d9ec2afce7c7cf",
-    "0962c0f19fbcf1a870c5b22152b16ddce34a275cec878ff43085539f5fd390b5",
-    "95f538d4d5b26356a60229d1ebb37991474599a6d1b81873e3a4a56e21e89abd",
-    "0fa7ba21b78dd291d92981ee22a42876e7994918b9261f63abce2c98cddecbb2",
-    "dccd81eec4ca86903e6d40f1a9d5723052bea5defa2db16042bd0da3a0470167",
-    "f46fe3bd93f5291cf37cacdb498a41f25d8e757c6d2722ff046ed266530879f4",
-    "edac11d45f85fb80553930ccc8ac41ebc0c6bd84d475c420eecc75a2d85c0a0f",
-    "b690c42a37509b56bc632e291c9c84caf73bc5f56ac3fca70515aa6bb46ce73f",
-    "dfea54e49ce9d04914a286480f4cbd3c87927c6e2494fec0d499cb2652a108b7",
-    "319360b85cb2ed4bf7472c5ce3136dccdfb760d39d317c0fd41b129702bc1a39",
     "fbb2f2f005b1ef0a008ec983e6c1433faa6bc69c2111eaa49025b9722a7c9ecf",
     "72f4cc2bbfa42682b74de72a74d8d65e4fad0a1595fce1a0765c45b29636e3aa",
     "91acef1cc65b2c106f2506403591e03f438afc5122c0c92a2df0e133853cc8e8",
@@ -8002,30 +7991,20 @@
     "4c450c753d3a63d4c3e5f0ec5e566be147b821780085c97930838aada476ae46",
     "66606e03982d0c8c387f9243c90c4a795daa4e4ea2a298fa38f955c343a54a2f",
     "a7db1ede04e2faab0af934bc834ce9554c0ed5dfe795b37d83decea0be788d34",
-    "74c1cc88046478cb4058f76cc73118459c23e02185764619eea1c71f2c7732d3"
+    "74c1cc88046478cb4058f76cc73118459c23e02185764619eea1c71f2c7732d3",
+    "18158b655d7c4cbcab66af80aae4470454cdc58a8bb5e28885be29babb1da29d",
+    "cd9ec2a89a6c0582c2041f4f35b90c6432e9a22974501881bc0ec10db2a4fc38",
+    "02a6bdcc3285dfeda6aad216016d5bc56f964a2d19c61154b8ae8a92e633398a",
+    "b99103a1beed7c666e031ab758560b34fa9eb9d5d551fe0cad1263450b47ae69",
+    "0787c352408085d2d67290cb5ee5fb59ab8d9fdac56708859ccdd61e7e9870ca",
+    "3816ce914c40bfae2afc190b6389511e5ffe8f1e4485de8cfe1eaef7f3b0b117",
+    "51c6cb3ce9360d4296e107a404b83bdcde8fc459a6c559def9def3b90b8613b9",
+    "03f52762d6baabc819a5cf8678e2544ad9db46546b0449288462fc54b8d3c8b9",
+    "37f109c74d4a3b460ee27ce64d53f946d2c57589f9e37fd8eae47f8482227ec8",
+    "34b626a7833e6ecda652d54657deff4843762c98a9b4fda4aad90bd44ff82c76",
+    "f84458e6e9cb971d20b8bb144761b23aece6c3c4b5806701e249c279296897f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Miluna Acquisition Corporate Event Calendar | NASDAQ:MMTXW",
-      "title_ko": "밀루나 애퀴지션(MMTXW), 기업 이벤트 캘린더 발표",
-      "url": "https://www.benzinga.com/quote/MMTXW/events",
-      "ts": 1797763106
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "AFP QUOTING A HUMAN RIGHTS ORGANIZATION: 13 PEOPLE, INCLUDING CHILDREN, KILLED IN A SUDANESE ARMY DRONE STRIKE ON A DISPLACED PERSONS CAMP NEAR NYALA",
-      "title_ko": "AFP: 수단군 드론, 니알라 인근 피란민 캠프 공습…어린이 포함 13명 사망",
-      "url": "https://t.me/marketfeed/1100318",
-      "ts": 1797763108
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ISRAELI PRIME MINISTER AFTER FAR-RIGHT RIOTS: \"WE WILL NOT SURRENDER TO VIOLENCE\"",
-      "title_ko": "이스라엘 총리, 극우 폭동 사태에 \"폭력에 굴복하지 않을 것\" 밝혀",
-      "url": "https://t.me/marketfeed/1100319",
-      "ts": 1797763111
-    },
     {
       "source": "MarketFeed",
       "title_en": "ISRAELI PRIME MINISTER CALLS ON THE OPPOSITION TO \"ACT RESPONSIBLY\"",
@@ -15004,6 +14983,27 @@
       "title_ko": "683 캐피털, KNOP 주주총회 이사 후보 지명 철회 및 크누센 NYK에 보통주 매각 합의…크누센 NYK, KNOP에 인수 제안",
       "url": "https://www.streetinsider.com/Business+Wire/683+Capital+Investor+Group+Agrees+to+Withdraw+Director+Nominations+for+KNOP+Annual+Meeting+and+to+Sell+Common+Units+to+Knutsen+NYK%3B+Knutsen+NYK+Makes+Buyout+Offer+to+KNOP/27498927.html",
       "ts": 1797855130
+    },
+    {
+      "source": "전자신문",
+      "title_en": "성층권 태양광 무인기 'EAV-4'가 이륙하는 모습(사진=우주항공청)",
+      "title_ko": "성층권 태양광 무인기 'EAV-4'가 이륙하는 모습(사진=우주항공청)",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWwzL0FnMG5NMnk1NEdQUVNTTC8zWVRkdkZJQ0NMM09lWlpPclRkZS82RkRMV0dndHRxcStuNTJMMTkrQUxSRDdMVDVKRkkxaGhrR1V5UXlYdHhoMjM5QThRZmtldi8za2JieEdSS3VUY2hRaEpiSFBMUXFhRmxUVWlCRUtFeEQxNzMyVmhWeVJHd2dXZHg5TGRHVmxTZTBMaGwxR09lemJXVDFrTExuNVg0VmRiVnhzUGF4NGUxYVY4TWNvOHlmbTk2bS9BYjJBcURSSFplRGFkTUZTZW95WW5kbGkxQmtoV0d5MkFGeUJobGkzUkd3Z05JeFE4NDNPM0FlVTlUTTNWcmp1WnBxNHVEb0xKUGJaazJCbFF2UU11aHNiV1ZKVmNJKzRKYVl5a3pnMDdIWGZhRXljNC9BRmExV3NnOFQ1UT09",
+      "ts": 1797855160
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$ORCL | 100-HOUR WORKWEEKS AND A $263B GAMBLE. INSIDE ORACLE'S AI BLITZ – BIZ INSIDER",
+      "title_ko": "오라클, 주 100시간 근무와 2630억 달러 AI 승부수 던져",
+      "url": "https://t.me/marketfeed/1100568",
+      "ts": 1797855163
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Cathie Wood's Ark Invest weekly update: loads up Absci, cuts Nvidia stake",
+      "title_ko": "아크 인베스트 주간 포트폴리오: 앱시(Absci) 대량 매수, 엔비디아 지분 축소",
+      "url": "https://seekingalpha.com/news/4684903-cathie-woods-ark-invest-weekly-update-loads-up-absci-cuts-nvidia-stake?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797855222
     }
   ]
 }
