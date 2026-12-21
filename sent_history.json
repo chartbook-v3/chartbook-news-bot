@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797827121,
+  "updated_at": 1797827295,
   "id_hashes": [
-    "3dc272eca6d75ddf6c8a02a5a13baec6fe2f7f59fb3cfba02f6a69187f794ce8",
-    "0367fbded5170b8de89360db878bb8c4b9d8ae3be5dd2099bdf7c08426e0d6c5",
-    "77535cb9b76bc902e559a7bea5aaba5fd42a2e2186520e988cf16fd781d5049e",
-    "b562b350b2c7692ca4dc6f86d3cdd4a7562a567b1fbadeaf477801331470c4dd",
-    "88a7439abd9befd375b86584a0dec88535c125a9f723bc5efc9682f5f4d5b0e6",
-    "3e4d57f286d2f302b1c2dff3c8c6e2eb31b8952ad9adf76f312241bd51b65798",
-    "831ff5627a6e8549f53b66582ab6da5ffc979148595c0a58dd60d1a73584a2b1",
-    "032182d1e772a4ef6b75c03f74a8e2643c655584b07dc54a047d324905329843",
-    "411b5eec50ba680de69de78f0c20f2d7ec7ebebb135328486bde48a657b478f7",
-    "ccd74fb882c361fce1f4f7f11d0ad909203e44edfe8e3f7ec3943bebbaa6cc62",
-    "ab1516c628cfb31537a8123df3dda5e281ba73dfe311a5b75853524d280e2835",
-    "f7cfa1d3ef204d0265669189e3dcd3a1936caa009dbbda346271ae88a016662e",
-    "39f3b7c1d436935809918a1653cc834c80873522cdf0c5e88de83eb6fc387385",
     "68bb70e86d9f13cc9e3f46d9b8c90b8a658316628556c88999762e0f1fa8b238",
     "091a8da169bbd0f705564583b6a13741784ebf59d9b82293fb154d4f5021de8c",
     "ac37737c09bcb3134f71c1d89cb4ca878321493397a23c3e9931fab469934969",
@@ -4000,22 +3987,22 @@
     "da35445520a93351cf4f7ab2e6b570a8cfbf98d2da356227d0dabdda52f9580c",
     "cf654abd25b7a9fe6431e14662d65f260e322fa323bade6e7c6b852c0f146fa8",
     "aaba99493840accf7eb1ceb0f61e1d49bf43d639ab6befeb2634ea5a0c941b9d",
-    "665e7d65e0fdc5e70be03592ee72469899ea0e8333873e2602e3ce446a7ac6ac"
+    "665e7d65e0fdc5e70be03592ee72469899ea0e8333873e2602e3ce446a7ac6ac",
+    "5a325b79228e61964950d3437d4b2d3e399890c5e7acf57e54feb52eaf6ef7bb",
+    "1c5ef6799d7d13a1a6d4a574b0cd02d8888421f2c2558a276c26990057572d53",
+    "d3682fa65ff747e5523e56d70d68b490be7a6501a918d6e6b10f9ce066f4266d",
+    "cd6c222a2b804fb3b4be2085ea4c88aabf33b4281180e2f4707961699d3087b4",
+    "8e638b3a81888aaca2e24674e38de6d7c6c7ee22abd24c60eb31955283c98b7d",
+    "ea6bb9e251dff0f468f1e7d8e194d05a5eb76c38d1c64eeb8e34e6a2fa2dc167",
+    "42cb16460a236caa2a39c69f1144409a0a7743bc19c2daf4b2ff7f69631bd185",
+    "90ba11141cbbf0bca857a1844dd3749853af09292d4a3004a5124f16643bb275",
+    "13cfc7af58697655628f6262bb3da63a249f72154f4552221158b45fe01963b7",
+    "04b27087c049fa1ece552120d1d7c034f94f6077dac93b0ed9e46ac882ecc7f6",
+    "f973e3c817073b02e28493fad9ec099eaa4c16849d814bd99d2b480a7bfc7dd0",
+    "ca800c459add48e242b2498786b30f882a5d57f7703ac663cc8a3d2515b4162f",
+    "6c11ba9714dc58befebb5a51b8e9053ab442c3b94d3792a3faf221ddf9e2688d"
   ],
   "title_hashes": [
-    "4ad7edc3a798bfd0c214d3748a53357e471c5afe9cb2969b2c3edeebbcbe0aa6",
-    "8f794e5c5f433891a1a57216e643b7ed9d5334e70a32b14ddf50c02272f6f533",
-    "85f77f5195bcc0e092496d49e62ee582a010f8d3a0fa5650d87a63e8b1069be6",
-    "46d8c5269f2807a75e0e444dc27116ed10a85e1a0edd0e444414a6c7b524b72a",
-    "102b25728f4f821668cff6b9a72b1f8389611553c20a3fb6898d5db18fb957c4",
-    "605a5f7066d9adde3eeb1e34f8aca829aecae19294344d1253fdb71d07b92f10",
-    "91211e1cf00f9e851cd4b8d96a8aa03bf274ec7c7e9ad1605c385fe0d90f0722",
-    "13654ca8e25067618862ba6ba26d828e48034c30c927712afc4c1adab83f058e",
-    "68a48ce3693872a3351c065e04ff70d2f6501e722bf87eea7de3bdee1a992c40",
-    "86059befd09dddb8efc96dfb736ec7d555e5b66d90073e57a36495683b446ce9",
-    "a6d5499e14261bd3e54e64848322ca253078387ccd2fbc658779f76b6c0d284d",
-    "e1c50bc24897f7e33526e2ebaa859f8b7c02086e82ca1747ecb381e4f7725659",
-    "118fa2606604097e7c4ea7c83aff229bb50a84d1c7815b5897ec3d8f7b0148b2",
     "4798f82de149cb27b4ab38e64ccf65a6aa089e0f563ad5dbfb2bdc887923a7ad",
     "8ba08778c1dcd59ec81eade54064d5cbdbd3aedc4c3871fa03210ee58ec0b94a",
     "a7ea3b27ead07f79bc4d2017953775e9150563f78ef576474cda3a03224ae9c2",
@@ -8002,23 +7989,22 @@
     "ffcde8e0a8c9c9db71308324f61ed304f945dc6d5271a27720104be65e1fa1b9",
     "0cf61954f233a54b47607c1487dc56796169fd1ca129396220f947012e287cc3",
     "5b59cafd0347a80916c35149fcfd2e6ffeaf8cc23414d9d6dc40db08897eccf0",
-    "f743a1df3655b8bcedd3ea5f688a14b18d8362f6d5c350afb9d123c18020bd58"
+    "f743a1df3655b8bcedd3ea5f688a14b18d8362f6d5c350afb9d123c18020bd58",
+    "dcd7ce64a784396cb31583924a9352820c4593c49a70261fad5e8b335198aa1c",
+    "a6149f2e81d0b6a626471ce9fd4630d45fc340e346a91bf67b43301bf335723b",
+    "851dc5f8972ae0294842487c98718f6da81c155c54b73473bdaa61e8521dfc6e",
+    "e1052652c9e2307383725017352a1cf98c405f764d8c441afa836ada1812f56c",
+    "7540e564dbdade4e1a9a6f3e5283294a8139bab22da4075ed4d75fabdd67274f",
+    "578568389715b26116b96a1ee8e46ce9de0872b9874eb9da3d1670c1b11e568f",
+    "97baa9222791faeac896f656d741977fc0d3d0ece87e264c04038b0174f12ff3",
+    "01c91dbe5cab6a248f742cfc7fabc63a7bda35ec22b0efb11ce113f50bef5a1b",
+    "652daf49f8058b1c866de7110441b8031c5e9bd5bb5e30b221968c22033d59da",
+    "7ce1abc52a393f5004eafe120745024484516d84da3b69260561ab6f79728e33",
+    "2bd123c118f3a7bc4b2d28771b2117e58ebf2cd1d1147f0bb58b3ada5b577e97",
+    "ad3662c410c7418f0ec236c92be48a72c8d57d10885c1193fbeb5307c9de787d",
+    "11fb55b5bf2b6ffd284d9b0b0b2fcf626733f61336207585e4c38640e1e189fa"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JD VANCE TESTS HIS 2028 PRESIDENTIAL MESSAGE AMONG YOUNG CONSERVATIVES AFTER REPUBLICAN MIDTERM LOSSES",
-      "title_ko": "JD 밴스, 공화당 중간선거 패배 이후 청년 보수층 대상 2028년 대선 메시지 시험대 올라",
-      "url": "https://t.me/marketfeed/1100185",
-      "ts": 1797689101
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ROMANIAN PRESIDENT BLAMES RUSSIA FOR DRONE STRIKES ON BLACK SEA MERCHANT SHIPS",
-      "title_ko": "루마니아 대통령 \"흑해 상선 드론 공격 배후는 러시아\" 비난",
-      "url": "https://t.me/marketfeed/1100187",
-      "ts": 1797689166
-    },
     {
       "source": "MarketFeed",
       "title_en": "US TREASURY LIFTS SANCTIONS ON SIX COMPANIES AND NINE TANKERS LINKED TO IRANIAN OIL NETWORK",
@@ -15004,6 +14990,20 @@
       "title_ko": "일본, 2027년 원유 비축 수요 1억 7,700만 배럴 전망",
       "url": "https://t.me/marketfeed/1100468",
       "ts": 1797827120
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "COPPER EXTENDS REBOUND AS WEAKER DOLLAR AND SUPPLY DISRUPTIONS SUPPORT PRICES",
+      "title_ko": "달러 약세 및 공급 차질에 구리 가격 반등세 지속",
+      "url": "https://t.me/marketfeed/1100469",
+      "ts": 1797827167
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SINGAPORE TIGHTENS SCRUTINY OF MEGASPEED OVER ALLEGED NVIDIA CHIP DIVERSION TO CHINA",
+      "title_ko": "싱가포르, 엔비디아 칩 중국 우회 수출 의혹 메가스피드 조사 착수",
+      "url": "https://t.me/marketfeed/1100470",
+      "ts": 1797827232
     }
   ]
 }
