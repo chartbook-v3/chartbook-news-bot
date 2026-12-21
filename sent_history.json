@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797831209,
+  "updated_at": 1797831374,
   "id_hashes": [
-    "0663c1eb6bac4e068fdd6669b7f98bdb84900bb74303a5092296b46c23272d45",
-    "355d0706bde735c6deba49b26200fbc1a05cd01d179c4b61e2551b21da600ad7",
-    "d35bcb645e2e51bfe56166cac8dc90afc9a80e4dcaa7588028126eb7d311c4b0",
-    "313688d5939741a3c7998d1a62b1189cc2e365f5d018eae65c7369789d1829b0",
-    "6a2dd750f38425ef8b5bf3bcf80014a92035c7e18fcdd4ec066298f00c121175",
-    "cd067764a7bd8af0c2b06b246fa2b4ce35ae7ced038e09340d3551f9f77c4ec0",
-    "01e0dfd0f4ec75bb800e6619be0a4cf60ee669c264abae314a65746b6fb74f7d",
-    "1c851d6ee235abb0c482a1da391c47e3fee43b138e9c6144164901fe4b64e307",
-    "69f7d9972a573defe171e1cc2376e49b5aa12424449bb4037c71f50f7d8e484a",
-    "430a5f369305a3844bb9b588158838aafe1727d793dc52621bcb8f41cec70510",
-    "e449f340984f2a33c758fa88bdb2c4e77275bbf54c2943008c621dcbe6f0e4ee",
-    "a7e0d4782f0fe34777feac8c4d488bb3c2b4190c83de8b487efa2f6783be9c80",
-    "38617b197ca3ba0badc8d136069974917abb84460d507a1c9973ec2f1bffb0f1",
-    "010135096ed4205c3ef83ece5e706d743243f8886d2448b6a71ae4cfed124a1a",
     "8099f526e410d40eb99b8397085a1a0342c921642cdc53d16a695f76b4ecc872",
     "63dd4b13ad45496f7ce67dcec1c340c05cc358cc8d6e48528560202cc8b7ebcf",
     "7aa22da38724d2beecd0ee3416c690cac43c113b8a37b5f78a4d728a2b13a169",
@@ -4000,22 +3986,23 @@
     "59ab5cb540029c0618b4f881fe31cecd1e318dca7b0fb8ea20389206cbaa9ef7",
     "6decdaae7d9a0277181915baa1a5e3c00879d481725e09e89d3d530cee57e0b6",
     "42784400cf853ab54aad2a81a7e9a1bea162b021e4a8fe06424ee235a680d033",
-    "bc0ce7805909a547b9320e55b5eadaec9752c67a6491725af9c22fa7f04edea1"
+    "bc0ce7805909a547b9320e55b5eadaec9752c67a6491725af9c22fa7f04edea1",
+    "4f9458803bfc462ae1e39589b7822393a7588f1c33ece879eb06aa588ea36db9",
+    "639b26cb0c2934f52a7fa240f82c89b96dff27d1fb3a5d5e608f31c6e7e68c52",
+    "da9d8e2cfeaf52764db568d56bf0576c8cf2f83a74ccb58d85306f2bcdc49ffb",
+    "e68a8ed09b91a403463b2c888d3c8e4da2723d26f6c30209045c4187db1507ed",
+    "ee7e567cbe5e24a4c86af6b1c8e8a8427ea49befd8e544da7fa09624b2afdbea",
+    "1a4722cb5be3bcee401f0be6f05d0f4a45d8e6e7a88ac19b9866b75c4de9e2cb",
+    "862cadfd6973e22d0e184435bfaa3fefed58a8fe63becaacc87f583fd5dd22dc",
+    "c4bfb9f5335ca6825adae68c13a0363159538750be9b4f4e625ec0fd500e3231",
+    "25cb9099a792de83cd462731287e35a2f2dae679a9064f161c7b18d82eb753f6",
+    "bceeb28192ea410dda96f2e4b133a1b95155c7382ce39179e90ffb0f35db39e1",
+    "48bdbb77bdd107def80bd2acda3d97ce19f9d25604a7fd7ed000ee57a2241b1c",
+    "d6b1c4b50350281f18002267af563d7d76fb220bba2a3228b84440382a7185c5",
+    "c2cff3502301254c821e10e29e5dbfd79cae4413a344bc8a9fbaf2805979ff8a",
+    "70b6c970e7f3411532401832514f5a79a5a20dcce1201f520754e11dfe44bdb9"
   ],
   "title_hashes": [
-    "e8d2c71db187179d6718f5f624563ba2ec0a5e646a85eb9873e329686ab9a422",
-    "6b0578b75b1e56de53151c270e3a437198e8694eef61c7829116b6fefb77b088",
-    "625c8a93cd3b086a5374dfbfb9e5c5ba88fe01bc05751121f62b6f99ad80802b",
-    "1179420135f8c40c8062b2875d5e0b704be97b58e6fdd8c5ebec3e0bffc41e15",
-    "b28d7f3f4b2a5eceb2eb4566ee5946081eff888378cbc77750fcd2504258b5e0",
-    "fd9922fd54886d4613f079e17983d2ca87bddbfb62d031e031febb497cef0958",
-    "a09956eaa67b25e81c11d0b2b8737cd0f2040c08d54a1729c92c99722fe98674",
-    "c1e1a64d97c5f81d8069a7ef2b7da6c23bcd19b07bb0cc831ab0ba54129a533b",
-    "980960c3bdd708bf7f7e637099e7fd92835297a729541680fbd5b3ad1b18043b",
-    "92142d66b9994ce46670035796dd8432c97148c68c5aaa299c44e4adc1763f7d",
-    "de2cc49e5e915a9c93aa71ce099e0a5b20166a5a94271db1c7780d9e8dfca046",
-    "50d84dd336eccc1176463dc3bd81cd7d171d47a24456f195ba334f62e48234ff",
-    "8a0f279f38d229d3d5903820691cdef9a00228101f6ed13f3c5251d07a190301",
     "ca51f0c00ce1aebcaaa9d2447a3258a63977c6625f72787698a7f7d672295cc3",
     "ed928b8671e58dd1f6e450116e04f0865ea976dc32e5465a99485977a432dfe0",
     "4261de2ee47b56574021623d73494dc18d56c2cd0be53602be92da2b298abead",
@@ -8002,23 +7989,22 @@
     "efc512f9c488d63718df3b937f168977b7ccebeb475824761782130275cb8ec2",
     "14a9701a8cb464c74e87e7d1de31b0c17d1067511bc85eef9779d4445497fca1",
     "7a0c081a86a01474a9b3506154df54b9194b59fdeb7a8a97ae05738e0977de95",
-    "7d68bbcceb67258bfc3ad0a0d0ceb5c5a5828a77b4598f388dc0f5e74f7d946b"
+    "7d68bbcceb67258bfc3ad0a0d0ceb5c5a5828a77b4598f388dc0f5e74f7d946b",
+    "57e7e3ac646f961ac5653381b143b9501fa8759068fa6204c17cd204c23279ac",
+    "9245fa8a48d6235dadf9bb36d4d64f6849e0056e94ca9bb85448eab61c084d3e",
+    "48b8e95cfa5930d496e63055470919a5a467582304350c24cda44e13d4bf7736",
+    "5f6be535c27699e88ae51c5b6ab14df15a004a05183a2c06acbe0f9f5c14bc8b",
+    "c146204adbcc6a1cc78ce33f9f08acfe944862f0f8246a2d8dc6671fd4e9dd34",
+    "4f8658ca51f8488aa3d6ab3f5e31eb12a150b010dba0e414dfa67668aa9c860f",
+    "bc80eae36fece357ee506712087e88b74f62fb9f99905d1b841301b3a5ab4782",
+    "31ba5262d4ce763faf26434c8d153b22c98a8c6d39c5a6759312af7259b2e898",
+    "399bbe7f515be06c2573197b99868c871ba17826326524281a585da7af52b878",
+    "f25ce4f20d89e5228f116ff2f79b0d9006114bd1b684aec7944e29f51ce2717e",
+    "344c4a1ab8a000bcd7be230099cc7c96fcdf0f514dc68a1401323e3e76fb6c12",
+    "f02eabe2fe8b4608246a028001b2bd8bba732cc900daa16efd59f4ab0d94abbc",
+    "bdd5bee2d7a48210cd783efdab639bd3764bddffcd4dfdb6a9189665945f7e71"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "인터엑스, '공모 한파' 속 12월 21일 코스닥 상장…“제조 AI 성장으로 주주가치 높일 것”",
-      "title_ko": "인터엑스, '공모 한파' 속 12월 21일 코스닥 상장…“제조 AI 성장으로 주주가치 높일 것”",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUEzc3E3R3ZBQkUxZWUyVWdHZWJDbS9BbDIwdEl1VjRNczg3VmZDa01zMVk1bW0zSlpnKzB1dzZlNElpdUM1MkE3cWFSS25XbWcxbHg5MUFZUzBFY05kelc4WG1FWjNRc0VjaEJ5blRwQ2lFdW1WYmVWZ1QrZkRiSHQvdnZMNnJ2Rmh2eHF5U0VmeVQyOWdXM3grY3FKZjF0VzhQak9zdmxRMzhDQ2s5L0p2aTZtQUFRRTIvV2JPalAwQ3hwK0J5OVVSZHUzVlZHYkVkWlNSYXJhK1RIcllVMTJ5SGg2RitzMGdNZS9GZHh1akNDSjFXTTFTd0pOZVdudWVCWitEZUVYWDhhWFhRd3ozbDdyZVVuWTF0azg5elAzN3I1VzdKYm55dUdHcENkR3QyMlEwUGdsL2ZyeGtOeGVGUldtbFdTYUEwRVBKRmtRSEhLUjFYRVBBNkRmWWI1RFo1R04vd0N0bEY2VStBTjdISHlCMkFabTd5bThSazd3dlgwZmFDRnc9PQ",
-      "ts": 1797696310
-    },
-    {
-      "source": "전자신문",
-      "title_en": "[ET특징주]대한항공, 국제유가 급락에 상승세",
-      "title_ko": "[ET특징주]대한항공, 국제유가 급락에 상승세",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWhQbWdVcFVFelh4SGY0VnJKaU9oVEIzdVhibE5XUlVWdm9XNi9VVkRZdEZZTzRRLytXd2VsTHc0Mk9oUEdtckhRb1gvd2V0eWM1UDV3N1hTWldHWi9QRzBmeSs4aHlXaVI4SDE5UEMyeDR0NGFiWnBYQzFjN2FTSnowUy9zYnljOVByUjU1eEt4QVRGM1h0Tko1L203c05GMlhBYXk2R2JPbi94R0krSVdxOG9qb3ozOWZHVEN6Y1FmeHUzRzN5UGM0dGczWXNjRFJoMzFmTXI5bkYwWFRhVVVXZnBQSDJvTHBoOEhYcEN4d3dpVHhQbXZGa05mTmQxMmRrcCtSM3lBPT0",
-      "ts": 1797696339
-    },
     {
       "source": "전자신문",
       "title_en": "파수 AI, '랩소디 에코'에 CMVP 검증 암호 모듈 적용... 방산 북미시장 공략 지원",
@@ -15004,6 +14990,20 @@
       "title_ko": "우크라이나 철강업계, 러시아의 표적 공격에 따른 피해 규모 집계 착수",
       "url": "https://www.bloomberg.com/news/articles/2026-12-21/ukraine-steel-industry-counts-cost-of-russia-s-targeted-attacks",
       "ts": 1797831208
+    },
+    {
+      "source": "한국경제",
+      "title_en": "'D-7' 남았다…삼성전자 '알짜 결산배당' 받으려면? [분석+]",
+      "title_ko": "'D-7' 남았다…삼성전자 '알짜 결산배당' 받으려면? [분석+]",
+      "url": "https://www.hankyung.com/article/2026122127806",
+      "ts": 1797831236
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+      "title_ko": "모닝 비드: 엔비디아, 연말 시즌 '깜짝 흥행' 노린다",
+      "url": "https://www.streetinsider.com/Reuters/Morning+Bid%3A+Nvidia+aims+for+sleeper+hit+of+the+holidays/27497978.html",
+      "ts": 1797831373
     }
   ]
 }
