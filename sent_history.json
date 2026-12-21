@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797854797,
+  "updated_at": 1797854962,
   "id_hashes": [
-    "4146632663eb12b1b4872517dc1ec91c1a6a714b869bd19235bd8a9d326af368",
-    "c561aff5fbfd9970bc1844fb8ac5eb407f66839b4a7fba9d612e03b97d958f6c",
-    "822d2a4e4d6cd008789c1aeab3ae6d1641b9fd35bb173a42e4a5a4bb34229bb4",
-    "6daf7811e37560fcce8548a6f4116a3492330034aacd39066fe2d58a2e78cf8d",
-    "c81a86b203b07eeead9c1b095b74a6f28587c7be254f29eee2dfa659a799798b",
-    "1bec5e3660062d86b3937c90957e42561b2512e70992db0b7d6424356608ff2e",
-    "e0e151943c6b751c5156b2768f78572cef9bcc838352039642fc102869a5dfa5",
-    "0c79f250b1b05d8a1028d4a06520ca27323094a78675456eec4f04cbde096f96",
-    "e8690b437c5c1169dcd06350658efadef34bc24bb566d48e6a4a24552336a3c8",
-    "e7f10a2e48021b65569e9eddecfa2dbb9af4f35376ee19ab51ecd901c138a787",
-    "5a54dce8909a1efeb8d742796075991fcc903db7986ec76f0424579ad631be7a",
-    "51dc5b2238ce573d1498444530be9b3f53504e7ec0808badcffad1bb92170755",
-    "2a59f28e7feb2861da6414df61ecf560e1d9c3dbab3e1364ee921e17614b5594",
     "dedd5d1d6aa37b4cbc415512399112d3cda9ee821c81b9feffb794762356cebc",
     "9126492a53906b59515abded24bd674016bfce2875432d72706ef12294e48460",
     "397432d15a379179c3ecc5ef083a87150b2329b6f0632fb0ee87e1b420723d93",
@@ -4000,22 +3987,22 @@
     "d35370601252848bec619880245a07596e9863cafa64a5465fe378920f8d4446",
     "5d158dc98e6a804aa6727f32ca872860131960b71701a87cf7d000905187b039",
     "5a0df262c770af0f79c12dd8d93ea08b97bc42de8bd37dc5438aa70d1365958a",
-    "d0614bae117232755c23e0923142017cb44e7bcf0332e650cf34678a72356e8e"
+    "d0614bae117232755c23e0923142017cb44e7bcf0332e650cf34678a72356e8e",
+    "091d645bacf513fa86a59647e9a7a28721eda5ee43f982ce5c999e323130deab",
+    "3a7f502ef65923963b600d6889cea56d02bb61ad6600dccd5199d427ffd5518a",
+    "a2effec24ca51fb7e4d0b9e6fbd42794d0c7f4a84b401bdf9d5e98b8cbd3f8ad",
+    "1fed2a1bd35bdc8eb54152c3a052c3d3b3873ff473e5a9673b3bf2c931ef2e19",
+    "dd686b925bf03c49acc3ff7df9cc97082867dd6139b419a95bb2b0cfcc80dd03",
+    "742a1d1b9374c6a012efbfac1fe0a4c2e7e7a3ce110014143e1d188225325a55",
+    "6d10583491d1aaf06a8a01b2169635b03a6c4fb3b2499d213c1b14f73ddc3d32",
+    "5783a52eb2d39b584fe740d4eb2bc15932160e4b54e8e29e8e6a334a01c91e39",
+    "c9543daa5b855288f28b686cc9236743c4b45ac2713f2bfdd5a0b963309f2cb3",
+    "05d740b8ec223542237de9a7cd6b4c767596d65badfe94079f6f635de8b43348",
+    "7e38e020037a1861c3d1a2c7a6cd127eb44deb8a24f23605d70148070df75496",
+    "acf236d65adceb1c6940678ba59ca56319e5688f47d5c460a892139800fcd8b0",
+    "7c92f3d7a2fd15fbdd98b0c90c5626c439d2055320b8434beb4f51599a0bcc31"
   ],
   "title_hashes": [
-    "deecf80cca77589ef142c4aaf82669c2998db00cb9133b4daf119b69ea70f66e",
-    "cfc1244eb02785118f79e2c4bf8208bcd26d03f38216bd35fd4446bedc6f3201",
-    "7473aba59c413f6ff1a436b123a722abdba5ac3133e6f67595b4b75126d9e54a",
-    "58a8d1986106c2867ae1dbca002346c4fea7f743a84e4e7fcedde2a418ef6757",
-    "d536a6a819a5fa1c700944ae0604590b58a82724ac87b2f46560c7ab02980102",
-    "c2c980f6eef521aaabfc2279daf4340c5b3c9cba6207b2b51db45b0a0696103f",
-    "57d85560b88370d028c6846f12256c676351ab545dfc846a0b591343bb5bf2d6",
-    "eec42c41f183a7d58a0fcfa9ba3735e68ef2cc3e02aecc880714b354ffeeca97",
-    "77e4df60fc4b27597aeeca2e11468474aa44820cd4c1929ccbcedf9fa0cb40f7",
-    "62e844ff8ade1ab2ee1f7ac9dbc8cee9b3578725354766bebe31afb4920c3029",
-    "ac3380c0be04a4c53f1f7b71c65ff7d36a5b4fa7bacaa6ef92080d8e03d1ff5e",
-    "be3b284796efe1013bb695548e058436b7f6e00cea2afb2aaf9e5035fa3a14c0",
-    "c3ab65f238bdc1910b4291f4a62abb96d2aca08d8a0634757995b0416efcc62b",
     "bc87eb56b83d39d0ec213abfe6da4d26335c225c83dd96abf31b787d242e0189",
     "1869d85353841c44ee756f3c9045b987f7dcacbb5ede5ac37888d5e00da92179",
     "0c651dc116d2d5de2829adc1690b5eacb4c571634449b880a805a839fb9ffe87",
@@ -8002,30 +7989,22 @@
     "1ea1e121b8d1b8a403f9b888ab4c8b2da0fe187abd70a43ee2c0c7747a05facb",
     "40c3988956d77875bb84eef2dc0a11e41d3dc231313a153af4e069a863d00eb6",
     "600a10b12d0837d3d1b2aec5fc88b6fd17183a82aff20743b6dae28d56de0b2f",
-    "6e67000bf1c75e93b3018592b14b26400194f5752eedc938561ebe5f1152ff82"
+    "6e67000bf1c75e93b3018592b14b26400194f5752eedc938561ebe5f1152ff82",
+    "81c9604bfe06e7b17644131c7e6f8277f57f5bc79682fc4509169f465c419820",
+    "42376bee67c46f760c59d37e4d7f8491b45c8f1823f018308d0c05b3f927bb1d",
+    "e9102788ff1bcf93774ae2ecd4dc7dd7cdb12882e2533ce9ea6836c918d0bb8a",
+    "ffeb10b62d5ae0479e061f2817c874f8396fef8e4bed728a1dc4181b853fbb61",
+    "d510671d88aff44c5867a423e92d51b03712d9c44fe8986ec97eab272209e16d",
+    "90d75ddde914348905ceb9ae71b77070faccd040ddb6f2afba10bc1df055db9e",
+    "a930ee8a7d3b79e64117adb83cd617d10b484b404b25b5f6431b6c5e13b4896d",
+    "f885e29742054a9d1d5420ae9c35277233c737e76ae461bdbccb498090745b9e",
+    "ec1c8e98134c0c62754d3333180db03805ef609d7a48056ee398326308290a98",
+    "ba5d10236bbc9cbc9240df7c2223045ac68437179e24028a2df1f9b937a6ae9f",
+    "9ca2ddc467edbec121e8dbfe8502c814115d7af3c31d22bc49342b85234d655f",
+    "16784e49cca2417f56e9a4b93f91e4a31462977738d8edd94dd71a95d18cf822",
+    "60c8f3f989f4805d74cb8796078de7b7852628da06d149c8c46f8c4fea898891"
   ],
   "recent_sent_articles": [
-    {
-      "source": "머니투데이",
-      "title_en": "[속보]당정, 정년연장 '청년·고령층 상생 고용 지원' 방향 마련키로",
-      "title_ko": "[속보]당정, 정년연장 '청년·고령층 상생 고용 지원' 방향 마련키로",
-      "url": "https://www.mt.co.kr/politics/2026/12/20/2026122019054632433",
-      "ts": 1797761542
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "[속보] 정부, '상생고용추진단' 구성해 정년연장 논의..'상생지원대책' 마련",
-      "title_ko": "[속보] 정부, '상생고용추진단' 구성해 정년연장 논의..'상생지원대책' 마련",
-      "url": "https://www.fnnews.com/news/202612201854096064",
-      "ts": 1797761567
-    },
-    {
-      "source": "머니투데이",
-      "title_en": "[속보]정부,'정년연장 상생고용추진단' 출범키로...이형일 부총리가 단장",
-      "title_ko": "[속보]정부,'정년연장 상생고용추진단' 출범키로...이형일 부총리가 단장",
-      "url": "https://www.mt.co.kr/politics/2026/12/20/2026122019073652263",
-      "ts": 1797761849
-    },
     {
       "source": "Benzinga",
       "title_en": "Wc Sacd One Merger Sub Inc Net Worth - Insider Trades and Bio as of Dec 20, 2026",
@@ -15004,6 +14983,27 @@
       "title_ko": "CNS 파마슈티컬스, 폴드로직 자산 인수 및 신임 CEO 선임",
       "url": "https://www.streetinsider.com/Hot+Mgmt+Changes/CNS+Pharmaceuticals+acquires+FoldLogic+assets%2C+names+new+CEO/27498890.html",
       "ts": 1797854736
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Japanese retailer slashes AMD Radeon RX 9000 prices up to 29% ahead of rumored January hikes — two of three RX 9000 deals sold out, leaving a $929 RX 9070 XT OC",
+      "title_ko": "일본 소매업체, 1월 가격 인상 앞두고 AMD 라데온 RX 9000 시리즈 최대 29% 할인 판매",
+      "url": "https://www.tomshardware.com/pc-components/gpus/japanese-retailer-slashes-amd-radeon-rx-9000-prices-up-to-29-percent-ahead-of-rumored-january-hikes-two-of-three-rx-9000-deals-sold-out-leaving-a-usd929-rx-9070-xt-oc",
+      "ts": 1797854956
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Daily Briefing: Wall Street’s Appetite for Life Insurers in Question After Failed Deal",
+      "title_ko": "데일리 브리핑: 생명보험사 인수 무산에 월가 투자 심리 위축 우려",
+      "url": "https://www.wsj.com/finance/daily-briefing-wall-streets-appetite-for-life-insurers-in-question-after-failed-deal-2bd4dbad?mod=rss_markets_main",
+      "ts": 1797854958
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "IM Cannabis Completes Acquisition of 51% of Space Defense Innovations for Approximately US$3.27 Million, Based on US$6.4 Million Valuation; SDI Operates in the European Tactical UAS Market",
+      "title_ko": "IM Cannabis, 스페이스 디펜스 이노베이션 지분 51% 인수 완료…약 327만 달러 규모",
+      "url": "https://www.streetinsider.com/PRNewswire/IM+Cannabis+Completes+Acquisition+of+51%25+of+Space+Defense+Innovations+for+Approximately+US%243.27+Million%2C+Based+on+US%246.4+Million+Valuation%3B+SDI+Operates+in+the+European+Tactical+UAS+Market/27498911.html",
+      "ts": 1797854961
     }
   ]
 }
