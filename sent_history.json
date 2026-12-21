@@ -1,28 +1,6 @@
 {
-  "updated_at": 1797847610,
+  "updated_at": 1797847766,
   "id_hashes": [
-    "139836456ffa163c15abd83317eb623d8e8091e79160605ce66396edd1b76727",
-    "4fffcdaefefb2eecef2521d67b6960e376fa9f4a5b23ce2a38fffa7c2c1589ac",
-    "e77b3e82eed1181019b513b2c2cfe04b4fc27f94fcfed073bedc4f13e27cd1b8",
-    "a6127e22c0d5a4088a69f7243e49524bb3cea5136dc8f6eef0c7decb9c4295fb",
-    "46938ee02cc870a38a78d6815fa816bd1eec2a2c1db3904c901538142ea42a7b",
-    "b83477d0c5d93666cef45132e010c58b5e02d17346122fc7ada2f6afed031c8c",
-    "98806b7ad68c982c65f5ac3915ab9b37f6cbddb98454523ccc61cb4114a9131f",
-    "776f83eab0ccd121cb20185a13496f42b8579285e99edf95536e1555e33ecabe",
-    "48673f0527aa584342c08942ee938990469731818aa5283db6b1245ea277ef86",
-    "525a65328a840f9f6fb40a29fea612ecbee6803c70e46f16b1a85fd7197dd86a",
-    "e87e31fb708b95e48d0df446e0c739a7c79116d369ea7fb637343b20c5cf8618",
-    "959eb009de406d0cf2530162903ddebe1a61ce4f281776bede691397cba77c5f",
-    "70c59c000d2976b8eb0afab7fa1b57876e2be156fa597349a5dd0b9a8c711810",
-    "0d0dff0dcd48e8369069221e525b3500294a2e2f1d4f93745845323b2e4f664f",
-    "85e63d9573c004f7feb3988cea7fe1fd26719d6fc3dc501857fd03d8c4827a9f",
-    "d0b7c63482ac3e6c916db2c2504a194c24edd8ffb752991b9543d02b33c039a8",
-    "a8cb85e878bda78383a989881b36c2fe507c51011cb34ff725dd75d629befd99",
-    "ccec16fcbf8c3fee6725d196784475213e2d8e08c3e1ed58a06deca6d9427da2",
-    "8d0979f3088b1d216604521c9f204b740d7986b87dcac89741ef4662f62540f9",
-    "9ea05fe78be9ffb23dc6d502f4a4736cddee3231e24445306f001b81e9e96745",
-    "fbc1a1c96bd8797d46c6d0a3822bb18ab68f69efd3b7a1842f591df602c9c039",
-    "53557866709f2f3be8d25b5ddc80d03e289272fe1241baf3cc1a9e93a4ff1a77",
     "2944ca03df15ba1ca10700b621e35fa15662a223199d1cab9b68ccb32182a468",
     "a3e9a4dc8ffbc315a5b8281c799996263fcd653ea162db20ba741a9faea09e57",
     "3d8e9be70c9e2a3fe906dd084d7a9448fad0b9cb059a2a65b4c29f189a0c8276",
@@ -4000,17 +3978,31 @@
     "e7f38e621773635b4755f062f21d69515764378062ca425a6f8cab89fc3dbeb7",
     "ca28e5c94373c6170cb91c6a761db1ee5c6f34e5c67c0fbb4794544b33218c9f",
     "8384d7a6d16ebadb45b28f493e5fcf9a8eac65099fdd40428712bbed9e0c7da7",
-    "097e86a02a437f81f082354eeac1a27b9f46fc8f06f6717149d17009fe68d10a"
+    "097e86a02a437f81f082354eeac1a27b9f46fc8f06f6717149d17009fe68d10a",
+    "21d39a1d00a0369c807b1e02471e2041a060d32a5e937089bd6ee8b3edf3704b",
+    "32033857f8475319e5a911ded1819a071325325d693aada352e79af6e765f711",
+    "e6013f91ca9631c3e1de4546743f3fb1af5663f671cf70b813cf6d625a49129b",
+    "49263e34f0fd02edf292a504b4970e55d884465fdac71f1f83204c581d0c736b",
+    "7261aad7f1e87f1900610ae693135c51c4196c359267a40f631b2e3dff4a9fb7",
+    "537779fd28ce6e84e159d741b1e88c829569f321df11ec1d0ac4307b0d947dbb",
+    "bea08a3750e53d17b3ae6b5b5902b933130b39859cc8bf77d7a8e9957f35620b",
+    "b087c695e9b281dcdaf528f398b8790aaba189483c21ba1209f46b6a937289a7",
+    "a68d4b122c803d018f6e912a51081bc73b51ac9bb79e21772f270a225653e5fd",
+    "0c2febf803e49439b42b07d2beee92026b6a248015fa17450ee0e2b2a5f51cd2",
+    "8727d4561c7e28f0a3cb2556db47e64f8303c33738341cba239b915bda62586c",
+    "34bd913fc3b09ba41764706fc59f4682dadf3b78a6aa8baf0a3128846c384dd1",
+    "9cb819fe3da093487922fffe094274b6eaef756c8dd5c00e9c853b039191f836",
+    "f622cd870a523eb93ad5ae14ab0793d6b100457f30be9e817ae9f47ace3c268f",
+    "57c4432e53267aba13adba2a88568c81ecdd8497a059077eff7a15de8c718a5a",
+    "ee0ea88e40046eee54f4c5353d2024b225a8c1cc05e20dbc6c757d98b4acda5c",
+    "93e5712240b2a86efaab7b5796b21e6c74f3675cf60cae5a0920703991eecd38",
+    "8dc2f8d079756d2525dc547d45d6d43229c44608721b064018b86c21af2eff86",
+    "b8be86ceff1b9bba06ade345c11791b01e67ef6438a8e9ea34e1217ade14b9b9",
+    "36868b0c2ebc2b07e19cb75a77c11c87e36ddfc4884e1036de1b180ee6de3c6f",
+    "2abd3b9e98344545775d29a19d3b790da8b9ae9ca0b92eee69038bd6816a4597",
+    "21385de1a463e388b52fe4bae3f95d922736c68eb7a85c73d0b0a242c6559680"
   ],
   "title_hashes": [
-    "edd44ea6f91b3e44c9673ec45359d5aa18390978b5e96f2bfec2f11fbcb49f61",
-    "a98c84d52630e223ec0061c957543e5646c727a36be78b7263b80c00e9c2f11e",
-    "b2cb1c508ef9f6250a2d588532751193e10f215038d3f4737f57001f5b80e71e",
-    "ba0c99875cbda4bb412cb738852e3b9a465fbc475e03ce09ff97bef1a1eff7a2",
-    "a0061df3fd3e203d46b464f77ddca21891238f03ec15dc172e04845353f516e7",
-    "2bb80ac22c6f2165fe55732284fe1657144ba4a5cedd44d52934c8f9a23cfe5e",
-    "afd94cd9edd3cb6f717400e847d92b2175f997281a9e6792a40be39fa4c7b0d0",
-    "534620f450805541be11ea5cd5855ff6def75b52e8bde85034a093ac76e3f260",
     "ae40b558cf7ced49ffd15ae27f56be4155bd3095df6823f08551d3deee32fa24",
     "5f0d070d63f9b1b3050bc5aa50a1d955e8cfe2b12fb6382009eba2f6a39364d2",
     "b6be20b171e404f1f9eae4c5081992da49e99fb3ec1ec2291db7a08520f18d6d",
@@ -8002,23 +7994,17 @@
     "01d9ba4d0fec453e851f60ce7026e91fda48e2057383a7d4d83748074026cf70",
     "d89fa2ed3056c76c0cc8a38398be82b1a651ec0dd9c8e911137b6cd93bb34203",
     "670b93808f3166b9458db8ee7515d3d309b85aed64e8367298a85bb49d804984",
-    "8029788eba3541438079c6f597587421f6ad8497f2ba9d4babaf95f320d6e47f"
+    "8029788eba3541438079c6f597587421f6ad8497f2ba9d4babaf95f320d6e47f",
+    "c428e2d655e03af2cecc38896f183887bbb6b4b0eb7fc55a583eba71d5cc3828",
+    "86d55c6618e64603d4cbefb98ccf38807a4239eced3877d5a9a0c4f09882a91a",
+    "7f72cd40198843b4e4cc4a0da9578cbdf48b00770b788278f5756e4e2c91e91b",
+    "2d9efc268e411cf5c647ebf6fead92b2bbec48812c8902f1cfbeaa3436cabdda",
+    "4c3fff8c32fd6288b0a29e5f85cc59165fb3867b7120555a61ca6327af21814d",
+    "7a5e1b2ca933b7926568b6b3d5262eb52100fe3cbe354a562728c951b17c403d",
+    "a42aa9fb3a50387d5d441c11a260fb4ef8b1155b6da07923b861a2e74c2a93e0",
+    "301c9009648f3f9b9f35d5e3c4cbe58c7f632cf6346b785abd62ce7a73e9e8b8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "HS화성, 경기 안산 아파트 사업 수주…지분 65% 확보",
-      "title_ko": "HS화성, 경기 안산 아파트 사업 수주…지분 65% 확보",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6392773",
-      "ts": 1797744516
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "경북도, 반도체·이차전지·로봇 국비사업 발굴…내년 정부 건의",
-      "title_ko": "경북도, 반도체·이차전지·로봇 국비사업 발굴…내년 정부 건의",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6392779",
-      "ts": 1797744680
-    },
     {
       "source": "FT",
       "title_en": "How Iran fought back",
@@ -15004,6 +14990,20 @@
       "title_ko": "AngioDynamics는 2분기 인쇄 준비를 완료했습니다. 월스트리트의 가장 정확한 최근 예측 변화는 다음과 같습니다",
       "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64329483/angiodynamics-gears-up-for-q2-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts",
       "ts": 1797847609
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, AN",
+      "title_ko": "뉴욕증시 선물 상승, 트럼프 '연준 3%포인트 금리 인하' 요구에 다우·S&P 500 강세 — 엔비디아(NVDA), 오토네이션(AN) 주목",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus",
+      "ts": 1797847708
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "Vistra：与亚马逊和X-Energy达成合作，共同推进PJM电网1吉瓦（1GW）先进核电项目的开发。\n\n合作各方计划通过建设包含12台Xe-100机组的小型模块化反应堆（SMR）设施，提供960兆瓦新增无碳发电容量。...",
+      "title_ko": "비스트라, 아마존·X-에너지와 PJM 전력망 1GW급 소형모듈원전(SMR) 개발 협력…960MW 규모 무탄소 전력 공급 추진",
+      "url": "https://wallstreetcn.com/livenews/3218397",
+      "ts": 1797847713
     }
   ]
 }
