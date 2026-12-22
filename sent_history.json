@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797955456,
+  "updated_at": 1797955611,
   "id_hashes": [
-    "d7d2ba68614558cd6facaec4f18b4a9e65904bf6202b2127cad559ab4e5ebab9",
-    "55b2c1f494d0fb3dc1759add1343e8ad9317f19eb2668a446277a8aab5bc42e3",
-    "7ecde8a71a39d7d62463e09557fe53a3cb746cb62489393c6b276b47aa2d6592",
-    "dbbc1786133e7e5c593b110ac7732437cc6662393b79b7ca58a5d4fd588dca8d",
-    "91f0824323e75a5454ef9b1b6d410890e6816fe7f7a52a597e6fcf1067e090df",
-    "3d3685b82c91e738a05f94e4035f63bcbf4925a22061c279b621eacebeb26e13",
-    "40ae03fe6a4a495598f889009d1c15933705eb731c74e0844afb035039615818",
-    "7edc94ee7be5dbec3a714c288488fd46ad5a26348c8ca37b10edec0950466300",
-    "25d8bc78680aa0bf61b5b92e384909d7d8218cb094fbb221ef0910a4cf52b5c6",
-    "deb8cc2be3c3c7300d488af1123e9e133d9940baf310cea455a2929353623aa1",
-    "43289f411521681668d80651a1d5df2c61ead008a0eee7e69d78c28c2779879a",
-    "227d595766b74c3bb5fbbb140e397b2c1d8b8ecfe959e8e91cef48af98a9d22f",
-    "301d3427a9db0acfafbe6023d9bac7084e03ee4439e132a565a788cfb747772d",
     "6fa6050fa45504de0607505f440da85ab79857f8712a73792a1e83de5efc38d2",
     "8f8278aa54e88f9cbe4074a825436a7cd3accc7a99da581c8c6374d89bcc2b29",
     "802083148b6566ed0437f0e11b1b4e7e856548e4589170cba3a31209ea864853",
@@ -4000,22 +3987,22 @@
     "6e6ba94bfbf8ee4827e3fcbf7795a07edd6dffe7a3d7348fa94c5214105d425c",
     "fa7fa2d267c5ab60e7fc6c8da1cc696e98d682f283171ca25bc303c00b36b700",
     "199105e14d6181f1005a054cbc39d42e458d6c5e32e7adb1fd8c9bd08e037d3c",
-    "1dd6fc09ea444b23dc7ccea85e6dfb9e6231ffb1952c29dcecea0f9cb7be6c02"
+    "1dd6fc09ea444b23dc7ccea85e6dfb9e6231ffb1952c29dcecea0f9cb7be6c02",
+    "3f4c8589ae45c2d26680dcfc78bdecdf6de140a69a505d2e8137d5ea07996dfe",
+    "cc42a079e7073e618cab7fb73d347d7b8d7fec8c0110ea74e562f2ee0dcc7df5",
+    "c0de19adb723214d30fd480194629e369841a8d2b084309824a010f9cffca716",
+    "48bf58f0ab18f3c633f25fc101e43312960ff59fcc65ab61b64ada8afd64e587",
+    "f6909a7df7133298035935c9827cf46c825df2725ee32cf4b2087c5ca6da2172",
+    "a52df27c6e746c642734ddcbf4d0dc0fa6b9ff08125b6fb82701f266db8191de",
+    "4c75dfd763a7b26d8594660b551247010049b499262f191d8019679fbb935395",
+    "5b7b009c97d7eb2e7a2329bdbf5497514bf9bad4a6d5f5e8753aa6753db4127e",
+    "f8ada4c1b6667ad59a2548e9ebcb13d874148a6eea401b97254fb7e274033887",
+    "27d7df422393de4827481fae29ff98eca085847c57b4cb64d8780aebf8e390fe",
+    "6b1cd7d4ea810f580dac99193cc0d07aed8fe5ae65c4790f6c7a0010c927cfaa",
+    "19fa4d9ba5469bf3b818f75dd3cf162a064f5ef40fb52fe244874687fa661b2f",
+    "55ee8338ea8fc724f720a0aa6419b9400b3ae849572603712fd8095b00f820f5"
   ],
   "title_hashes": [
-    "beb197193d581b643b2bd499bc6760e87ca1ffe8ff97e864face1b25ceb2522f",
-    "f33df0845765e0dcdbf8ddd3b4ae6fd726f753d02b566a54166608985712bd1d",
-    "038093b74bd36f71568286e97ba1e34ae7848dafc58976a1c1091efd989630ac",
-    "2a3f0cc6e451d7189b88410e823830533b27f91ac31ac8ec3e6e5ad8821aa686",
-    "5f7f49348e6a6545a3cfe54a499063c417f25119372584496703be3bf9c1d053",
-    "5e433db783b974caceff763416cdbaeeb46565a5075fd2bfa707a02cb485a5ce",
-    "89754fea7082e2f89e8c7216acd2d3f2e4289c6b665591e3e533369c73dc1f87",
-    "cc04eff7cb149533229868f8467b6d250a1991b63aeead5fd546307ddc62949c",
-    "ba565e801c3c50382747f5a9591f99248839987c1d96bfdf9d1eb4aa688ee55d",
-    "be64f7963ad4feacb89d4604115370cb449a2164b3996e87bc567f145ff0f1c4",
-    "27ef9f1c9ae7b3d17dab4ad2dadfadc85fc2b9ea536f21b6142850f88f5ea26e",
-    "db75271c4cd265efa4a5420eb07a237711e42ce5f68742f090b224958e0ac996",
-    "39864b43eaba835df1a5dd7f5546e040f4f9a67805ad30fca35b79892e30df9d",
     "b93beb52d09d0007f876fcdbbe843341c55b48454e77b208f828c56ac8a063c5",
     "17fdd5cf83e30d16f6f3d31b4af46b5827548a005c318573dada695b9b0912b6",
     "a5c548e43a79b6cb923e8bcf12f3a1f7a475611bd81dd4bc29eb5c144e93a549",
@@ -8002,23 +7989,22 @@
     "7e8f6988120495cea750d4487d2514269c4c85737f19e782caa639e121afee33",
     "d72790fa6bb2fa2ca4633c99618a9b52c90951aaa3df86b3049cb1226e938358",
     "921046e46a357f8a33306670e7b0853f3118bea4cc674992d677f478afe0aae6",
-    "b98d8ddd91c414f317dbb772990229e7d3549b91ab51d4ae44f1084156bef2d9"
+    "b98d8ddd91c414f317dbb772990229e7d3549b91ab51d4ae44f1084156bef2d9",
+    "5dde82b3e86fcecdf4023d2ab95d42813418f8bf82b4565fcd86cfe794e57c9f",
+    "a1ad28b0d25adc0b3c2ec4333739dd9c2064914168fc5e31bf216ab13157bfc8",
+    "1faad9679b471642ba5008ea37699cf54170ddb414914d37b145c82245591095",
+    "e6b99200074594b2b7220b7a03c8d585e44c91e5967d0f1ec9990354b6c36aa5",
+    "d0f341d971d72c82dd8567fb97ed2764886f32b9ce52b09ff1cd1b40d5fb1838",
+    "d39c34803c677e16556f2ba1f64c24c75ac76ea3cf90aa9bffcec2a47bd22da2",
+    "9b9507faaea4fa66391721f341c2fc4543bd9a54f0b7fb6727d775f97ec6a318",
+    "0bf226d842db9115249d7d8558c4af57800392663a238e36009a56c3d389e4f6",
+    "612de168ca90e112bd6875db1059999284981a6110ae64167a298dedb80bb845",
+    "5a9726e134f6731041f0b7fdcd1ce6fa681f3321b0c8114d19b6a959c92dac5e",
+    "f2b0bdcab381ef64d92ee0f7c6802f5f33d8b17e94a5563229e54197b1e9cf9b",
+    "46a5baa783b86f1dbd4f8c8629761fd1835952d6be89d2701188a282e0e05ce7",
+    "aded312c007056fc04c0a9879074c01b6db7ea32eb4d322c82eb666fb289f83b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Anthropic: hope experience aids other AI developers weighing similar delays and policymakers debating legislation",
-      "title_ko": "인류애: 희망 경험은 비슷한 지연을 고려하는 다른 AI 개발자와 법안에 대해 토론하는 정책 입안자에게 도움이 됩니다",
-      "url": "https://www.financialjuice.com/News/9903830/Anthropic-hope-experience-aids-other-AI-developers-weighing-similar-delays-and-policymakers-debating-legislation.aspx?xy=rss",
-      "ts": 1797897821
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Trump Tariffs Look ‘Self-Defeating’ to Leaders in Developing Countries as 84% Say the Levies Made Them Th",
-      "title_ko": "트럼프 관세는 개발도상국의 지도자들에게 84%가 부과금으로 인해 관세가 부과되었다고 말하면서 '자멸적'으로 보입니다",
-      "url": "https://www.benzinga.com/news/politics/26/12/64363695/trump-tariffs-look-self-defeating-to-leaders-in-developing-countries-as-84-say-the-levies-made-them-think-worse-of-the-u-s-as-an-economic-partner",
-      "ts": 1797897855
-    },
     {
       "source": "MarketFeed",
       "title_en": "COPPER ROSE 0.4% TO $12,002 A TON AS A WEAKER US DOLLAR, STRONGER EQUITY MARKETS AND A 10-DAY SHUTDOWN AT ANGLO AMERICAN’S LOS BRONCES MINE IN CHILE BOOSTED SENTIMENT, WITH SUPPLY DISRUPTIONS AND SHORT-COVERING SUPPORTING PRICES AMID ONGOING DEMAND CONCERNS.",
@@ -15004,6 +14990,20 @@
       "title_ko": "러시아 가스프롬, 2027년 EBITDA 최소 3.5조 루블 및 투자 계획 1.1조 루블 전망",
       "url": "https://wallstreetcn.com/livenews/3219260",
       "ts": 1797955455
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Things 3.26 adds ChatGPT and Claude support via MCP",
+      "title_ko": "Things 3.26은 MCP를 통해 ChatGPT 및 Claude 지원을 추가합니다",
+      "url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
+      "ts": 1797955490
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Coherent slides 14% amid sector retreat",
+      "title_ko": "코히런트, 섹터 전반 약세 속 14% 급락",
+      "url": "https://seekingalpha.com/news/4685825-coherent-slides-14-amid-sector-retreat?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797955549
     }
   ]
 }
