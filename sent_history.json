@@ -1,18 +1,6 @@
 {
-  "updated_at": 1797908332,
+  "updated_at": 1797908492,
   "id_hashes": [
-    "a199fb934e7f83cd0a99719cb3c1df8b8628eca89779982385cbb44352c3a6b4",
-    "01aeac64646bfbf2a877b94311cb885bea3de281e347784f64f41bedb117c297",
-    "a8cdc0991f3a50249c8b528feac7bd4d8af142e0bdf2e6d98b3328e5221ee6ad",
-    "ed1caa492419166bb2cb41b8bbabc06b1ea5feb85ec87570adc78d8c97e0ddbd",
-    "0ca1664ee6e813fa1bb9308219dfeaa026556d7ba331f451b6c730ef309239c5",
-    "873d89398aae129d4537a6286d10cd40e24dc3d7e56d041f5951ad65c479e7ca",
-    "dbfc544922efb62402096e077f3e5c063256ca8e05de06b27766798747181278",
-    "59f4827cdd2fb2d60d154cd672af345a44fc86e1ccbf1651f219ee98e1d0bce3",
-    "25f90bc8275f905536ff2ae28cf178ae33942bbfb9cc502a64e3b2d74f5d6658",
-    "9eeffe31167fec74b0e1a7f13d7b99e9bcf6c0e736481e456c8ca59a5816d8f1",
-    "c72f5ea9f7d41002f4d66576968ed99d5a7fbc40a9af9e0aaa736cbc1a046b6d",
-    "cd27af461f74352f9c77445706dca01cd5454a9d73b9b839db5a74ac3a798c64",
     "30f5a245b4da86af0c4008cbb755b9171df7ab2d0f8e2d1d0ac3b5316e6c7946",
     "619f59fc9ef99bd81f99bbcd7b92c23c6c0a1da93f19f87ae065f7e1b8f8fceb",
     "bab3fe743b1151f48b0c09ca68b771674d88c83a1d8ac31ba7877c1cc6891bc4",
@@ -4000,20 +3988,21 @@
     "5b11ecc4a976c92311161796e0886376d4216b6bc232d429de5c7b4268b167db",
     "bcb40dd740397dcef7d3037d5af3735745148a9852d67b463903d7dcf28dbf23",
     "01a8762424efcc3b4a467a3058d724c72752bf12131495a4ca7328a06bd2c466",
-    "2883f0693c876043bb034da545063ff27cc2847bbefc8790977b87e642e82457"
+    "2883f0693c876043bb034da545063ff27cc2847bbefc8790977b87e642e82457",
+    "2b884ed8a9e245d1258adea1fd64f0962ed9d84f56077116be9b19413d94b32e",
+    "bbc7701cb8e120183b800a4cd833e780ca6a3c152251f32299964f4e4d8308ab",
+    "5fd4214bb7ce5702d79fa43dc5e1c636108e32b21cf55e9d1855f0e9df5d4e31",
+    "d94065fabfa466400861428f4094a6b6ea7bcac7b5cc0e700be0f8222cd85c08",
+    "c6c468c27c253faccc8f823088a221b7d7870cfa8ebef290e71cd4fdce94c0d0",
+    "cfd56816adaaef1469a694c20575add5b0209ccfe8fec802b73d1c1b9d8ce26c",
+    "87c7c47842982eb4e06da3f5c1d8b3da6475580c9b6a38425b7f6576900690ca",
+    "8dd18b2b5cb23b925ca65306f2a9600c9be23568d59a02c05afec5fb703e9558",
+    "554e4d5603e0494d225e149d800eed3fe21732983c288d302129a0c26caa8dc0",
+    "89905fb496733f8cd24e8527fe136c4b7ded3de79012e92f62a2b036c7e9c19c",
+    "5a4cb08429f1ca8bd37e42dbcf02ac995abc70267c48888db5650a1ba7facf0d",
+    "4e6649a36bdd3ffee5771711193c783fb9d408079b40be3f41d0d0757d11e5b1"
   ],
   "title_hashes": [
-    "5a4001f3731139d762d64b4bd9e34899cb34b324824f1bee6f722a5c3434df2b",
-    "5e65411e4bf884824cdd16c544d7b18c21a84c59c88874f12ebe2e4fd2030bdd",
-    "27fc1907f6a3ed8dd259fb79b3615fbc06f6b0930cd8cd3396d5e212b3a6ef21",
-    "48a4bdafc0b1feaf6d9fbd77c510943e53935887221d5d22c323d7ae9bdc03f3",
-    "5fc19612b09d7b047215e659310c8fd5ecee4a8f2e906b379388440ec85ca6d6",
-    "9b243dfb6ab0498b7e267ccb75dae95225f2e9d4426980c5e5c60d30f1298845",
-    "2be37b58c2867c2e77e08f4caae2f7dd89ef018faa74b862a1fb2fbf8044a09a",
-    "69b8d268b2ad71a55757628419d0efd64f0a0af15ee34fda993c5469443434e4",
-    "895d1ab805b1fbb304e2013a02d94ed7782252c97d0b91802bb38ca18c37a5a6",
-    "031413cca6741406d67c4ce48b34398c392b14ebf95e438be28dc5cf6d839f54",
-    "63faa42ac4798c1b6cef2cd328e1c2348f35247f721a9af998c62eb2e206575d",
     "221e89ef0a65ca247eabcd6277f72ca6605cbc3fc698c23ab763f6579cfdf0fb",
     "8eab501747f97c9d294dc911b94e0c427a77af0f8506e7ddc0e29ae2592b6d47",
     "04ee97e69e71b2697fca16c7564b5c02b4a1f96b9d362e559cc8af71c2a603d7",
@@ -8002,23 +7991,20 @@
     "e7447de95f5d61a2fd1f9e4c0473a07031e4633f2ca6c4e8b940d649b7ca4737",
     "f30962968f57e1774cd96231c89cb20b517f741214f83eb931c2575ed916cdac",
     "374c346224ff5a39325ccc7a92f37e5a619e451739975b4e887885cd038bf48c",
-    "07f5227486ab138ac96614d817f6b716d3e2d25b60e42addd3e49f095233d825"
+    "07f5227486ab138ac96614d817f6b716d3e2d25b60e42addd3e49f095233d825",
+    "b0bfb97ad3e590b21facc7f90e94fe1fe9fda11e4d660b31bac1e8b1823f356d",
+    "081ab4fe414f706d161e0cabe0983d675999fa21939b27707b6c821082ff714f",
+    "9dd37385bccc9cb097473ec13defaf14030c7ae8d1fb46727da3e89fe20750e3",
+    "60dba518dc0b9c1e5f36915867e7b997cdaa68e7763763a4d492480b653b66fd",
+    "6c9ebc61158279c4cdcfafaf352a3b486c8e27dadf0d17948cb4cef72bd340ad",
+    "88444574d91d16a599fddd2bfe67b857cecd0fceac32e9ffe88e9023f7b6b4c5",
+    "55b1dd8f58e36ac587da009b522e2fe6e557ffb41020e0ba715357f5e63feffe",
+    "e79805e81ead065916799742779b540c45c50763da29021c1ae955934b5b114d",
+    "5852bd46890d43ccc9994032aa2f6eb5a5567777805227aabd53effbb01da5ca",
+    "ff37aee0deb972d7ea2406cfc818815cab93b1287328ad44e1d9e13f8c1c35c0",
+    "6376481eddbe812ad8beb0dc40ac634ab0d40571a8eaf770a7d172b78f252fc7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
-      "title_ko": "나스닥 100 지수 편입 첫날 앤스로픽 하락 전망, 지수 추종 자금 유입 여부 시험대",
-      "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
-      "ts": 1797851515
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Meta's $16.8 billion settlement spurs scramble to ensure money helps teens",
-      "title_ko": "메타, 168억 달러 합의금 지급 결정… 청소년 보호 대책 마련 분주",
-      "url": "https://www.reuters.com/markets/wealth/metas-168-billion-settlement-spurs-scramble-ensure-money-helps-teens-2026-12-21/",
-      "ts": 1797851519
-    },
     {
       "source": "MarketFeed",
       "title_en": "DUPONT WILL BE BUYING NELIPAK HEALTHCARE PACKAGING FOR $1.625 BILLION",
@@ -15004,6 +14990,20 @@
       "title_ko": "월가 전문가 \"물가 상승 품목 많다고 추가 금리 인상?…역사적 경험은 정반대\"",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450801",
       "ts": 1797908168
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "'364일 꼼수' 고용계약…李 \"명색이 대통령 지시인데 아직도 그러냐\"",
+      "title_ko": "'364일 꼼수' 고용계약…李 \"명색이 대통령 지시인데 아직도 그러냐\"",
+      "url": "https://www.news1.kr/politics/president/6395046",
+      "ts": 1797908488
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MEXICO REPORTEDLY APPROVES VIVA-VOLARIS MERGER, SUBJECT TO CONDITIONS",
+      "title_ko": "멕시코 당국, 비바-볼라리스 합병 조건부 승인",
+      "url": "https://t.me/marketfeed/1100821",
+      "ts": 1797908491
     }
   ]
 }
