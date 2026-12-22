@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797958427,
+  "updated_at": 1797958586,
   "id_hashes": [
-    "d3a5fa651130e9081c0052d71efbf8277d3d55e0d191ec716ce6f121eab07a49",
-    "0f4259b26bf3c3e0678a96c108e037b0e1c6b6ff5a116584d3cefa3b99c64f14",
-    "16c46408322ffe817093c8648d90c00e7e5ab9269c34a96c2d14da4ad0882d75",
-    "cb4003b361a1d6c687c10157ffc7067ac151d96c4696238c6fc3e8c4d3fa917e",
-    "a6664168794634dc835add82d0f4f1326179d8dce67ec0e4632bc1b354ac0260",
-    "11b1bdaa564e5e7eb567abfacef1b1541a129f566aa5719ea3aa7ddaf32c46f4",
-    "785656ec9d297a2a866ba995b6464118557c854f40bf272176a3ba6100cc3633",
-    "5c9c3ecbb44662f2b68345a033eb21909ea0a25f77a0faba7faa1b12692789e0",
-    "321d424ae614a0d68a4ceece2688a614e3b0298c80b3187a16b4040df23daa73",
-    "df1c266059d7a770cd69ede57deb26a10c12b2cf0e8fb0e199c1bc9273271765",
-    "a40cdf4cd9ca223fa63ccb71b80dc92c2926ea4384dcbf1283fc563b8f73a3a4",
-    "cf2973695956fec110484ece0b68cd33402223fbc876f1b6a6f24f7e98ebc7b8",
-    "5a1bde7ed7f30f3c7ec00d6136fd90ab677c6ee8d4c223a72bac9c440ef0e5b7",
     "721ebee0b5dcfd4a98e63ed6f7283a7ffc1549fbbf113785830c812e47407e75",
     "92bd31767f41fe51560f29d82c93aa29c18e449d3ebae138ff79f3501be0987e",
     "cfb6a51bc1c209c01d3cd6f15869c16ffb7aae2d914ac97f812f2b527c0fe8a1",
@@ -4000,21 +3987,22 @@
     "89212d963dcd04e55ade8dae50a057bf94833e288fe04518119bb21be600228c",
     "e7ab878f3416af04a65717443fac6ff5358304d9fff8a46fcc510fe33e00b5ad",
     "76bd163d1b4b537f16d4150cf46c96f782534e6b4c5cdcb5ff2652e3bad34e0f",
-    "1bcb796b84b5073048f4bf04c533e5a0eaf7c8e0e43c2aff24ae5757af404a70"
+    "1bcb796b84b5073048f4bf04c533e5a0eaf7c8e0e43c2aff24ae5757af404a70",
+    "632c6c02f605e2b9769cdec19cf38a34cc09ab516f9b1bd6a4d108b8a19f2335",
+    "4ab0239d160d1dd526f6673a53483998c89efafc191a5bdbe5d29a0e7b8a5d07",
+    "f0abc3c5c78ffc75e90bfb6d70ebacb46ec07eeb576c061087ea00bc0d5dbc3b",
+    "0b73184b551f0f76b6adbeb1e4428f497e74d798d8ccca1fe763cc96bfbe3b2d",
+    "3c31dff187bdc3644aa31242e949f7c1a947176b05028a85db6353c066247564",
+    "e1ad66ad68ff535ac414df5859100af6137587aaada61bd54ba4ab2118ac8c25",
+    "8f8e54c479e682fef0cb931ccc527cfa79e3a82f3bc4ea3f663b8b9fd34eb93c",
+    "4913729b44b9a426d113eb8c8c88135a3d0ebde5cf64688db284b8c204d14c30",
+    "0f742c7dd47f7eb09d22319c570e941000e57cfe444dff72a8f71ac8b571e605",
+    "812c2ea021771ff98c35cd36a5f965338b462c07c18fb9d394dcd13684e2cb87",
+    "0143442d7f6f810db1752440d32d4ca1f5139a1ac212412a1ee3378165fdafe3",
+    "73b47f52fd996fd86f0b1dad630eff368eaf21024141f59d54c679faa5e0a369",
+    "7a77f67cbddcc375276c394bbd06ccc2dcb198882a7223b9032b1203e69788c9"
   ],
   "title_hashes": [
-    "46f8a4f5c2804b9955d35a2ee1f5b6973d57c63d3dbc4d6c30e705fb9f922d58",
-    "d08cc596cb38fa831f4a2eee48a12279efdb676f014854afdf1ae695fb7e98fd",
-    "e6fd0abdf4138d9809cd48da8e19cd4982a219cbc616d37b42b2af7cc5684537",
-    "dddc7c3b0e23df4c1e3264e351f7b4a82798551313367a1c4fd15ccde6569dde",
-    "303a5d476dda104491358beeac6ae7993f60b6886f9f8d1e4343fe7934386fa0",
-    "c22eaed349300ad076ec5c7a4e7b1d71c1bf2020110427ad3297589a53f30665",
-    "2e31b55da77ca0c8f87197e0b29c4d432ec812c6cf62a198b0878604a8997207",
-    "9ee3f7a1e9c9155a60e03593a9b1289b7a984beac1e9d9d953b4aad62690353e",
-    "abaf65acd4b668701bda2bf6f9b4bf902f98ac986382d3d3f09bb997bf2f67bc",
-    "5052900e3c446b894b9841dbdda59e6dafc7ae3cd416915b2e22f33e01cc17ca",
-    "e7e3390370d94af71e3e6e497f04e3c23fc2ead93e7e2fe8f82fb106319e4c6d",
-    "33fc42488027eeb302506a3e676a094c79dbaed3431e97c9c6aade613a4e0a85",
     "ea27e64227b6cabcaeb74b8b63423ad48182df5af2dfd2a826a1e7366a6abfcd",
     "877baa27da9878e071bdd9c7583e84f94d7e7756c9fd845fff708ee188419861",
     "7ea3f6704e5b767320dc2208df6e2aeb8ad79e312476bdd93305e4e9c3c7afed",
@@ -8002,23 +7990,21 @@
     "6c8c87f536a04545e749b357b9b133d2c0a87aba0a0bf5c7c8767eca035118b4",
     "abe0b778e334f6093b705190efa2af6b98a23656f5f36aecaa0166c27866617d",
     "f7d032f49a51dcf58b4a88cf42ae35a1124ba0705744765b71604bb1b6f5161c",
-    "7aca521031ed395ce97f879686189fe55a903b8572ae41bb547a872294778d6c"
+    "7aca521031ed395ce97f879686189fe55a903b8572ae41bb547a872294778d6c",
+    "2fe653882c49e1a41ec4f1a7eeda484d8d92cf1452d52e67a9ad705eda600b6b",
+    "1ccc4ef0ec7c431ec21d1661194a5b97fb68a394b1018ff95f4d0701c55453fe",
+    "d15eb07dbbe54d6ebba52d82b0f89dda8ca289a4a2425e0bcd638c633dbc2064",
+    "9d43c1b40d6dda43cda4d2ef17c93464a41786a96f55589e8fdffcda4955d208",
+    "45dba7c9c1b9a2aeecd81da1b3a9a03fc2a9582580f8c78b2d3047ce48a2ae69",
+    "1be9fedcd74af89f80941cb073d1f2a72b33e5dc4c5abd86c76037289a321753",
+    "c15bf5ad6a18a7cf4e020723d8b49971bd9fa5838b73cb5b5c295d77f12470c6",
+    "01f28ed20a49711523d280d2c93da2306fd24d5cf10323e4abefbc18dcf6f393",
+    "5f994746845acff4d82cc809b498ee9817420f745cf48285fcc302f4382b98be",
+    "0bd470b64dcadd851d03fb46f3450efec20b8ecf8c7ec40e081715f3d61c5dbb",
+    "225840e486d5fd3aef9a1a87ecae2340b409a4b29ee7a201418576c170980ce5",
+    "bea63d74c622c458ee828e704bfe2d028573f90f41b13b3981a59664ead670fd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US COMMERCE DEPARTMENT PREPARES RULE TO BLOCK CHINESE FIRMS FROM ACCESSING US CLOUD SERVICES; MOVE SEEKS TO FURTHER RESTRICT CHINA'S AI DEVELOPMENT.",
-      "title_ko": "미국 상무부는 중국 기업이 미국 클라우드 서비스에 액세스하는 것을 차단하는 규정을 준비하고 있습니다. MOVE는 중국의 AI 개발을 더욱 제한하려고 합니다",
-      "url": "https://t.me/marketfeed/1100788",
-      "ts": 1797899295
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "EU REGRETS US CONGRESS'S ADOPTION OF THE MATCH ACT, VOWS TO OPPOSE IMPLEMENTATION THAT HARMS EU INTERESTS; CALLS FOR MULTILATERAL COOPERATION ON EXPORT CONTROLS.",
-      "title_ko": "EU는 미국 의회의 일치법 채택을 유감스럽게 생각하며 EU의 이익을 해치는 시행에 반대하겠다고 다짐합니다. 수출 통제에 대한 다자간 협력을 요청합니다",
-      "url": "https://t.me/marketfeed/1100789",
-      "ts": 1797899383
-    },
     {
       "source": "MarketFeed",
       "title_en": "EU COMMISSION PRESIDENT VON DER LEYEN SAYS THERE IS STILL TIME FOR THE EU AND US TO REACH COMMON GROUND ON THE MATCH ACT; URGES WASHINGTON TO ENGAGE BEFORE IMPLEMENTATION, REAFFIRMING EU OPPOSITION.",
@@ -15004,6 +14990,20 @@
       "title_ko": "베어드, 2027년 유망주로 2배 이상 상승 기대되는 반도체·데이터센터 관련주 선정",
       "url": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
       "ts": 1797958426
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Ming-Chi Kuo flags stock market risk as chip export bill heads to Trump",
+      "title_ko": "Ming-Chi Kuo는 칩 수출 법안이 트럼프로 향함에 따라 주식 시장 위험을 지적합니다",
+      "url": "https://seekingalpha.com/news/4685871-ming-chi-kuo-flags-stock-market-risk-as-chip-export-bill-heads-to-trump?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797958526
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Jim Cramer Says Semiconductor ETFs 'Crush Everything.' AMD Stands Out - Advanced Micro Devices (NASDAQ:AM",
+      "title_ko": "짐 크레이머 \"반도체 ETF, 모든 종목 압도…AMD 특히 주목\"",
+      "url": "https://www.benzinga.com/etfs/sector-etfs/26/12/64381856/jim-cramer-says-semiconductor-etfs-crush-everything-this-amd-etf-tells-a-different-story",
+      "ts": 1797958585
     }
   ]
 }
