@@ -1,9 +1,6 @@
 {
-  "updated_at": 1797901672,
+  "updated_at": 1797901872,
   "id_hashes": [
-    "1dbccce6184ee9c69259fa6d309bf92341b20f9d9dc8a67b55b831e4ef794735",
-    "d98bf44862e055ea4dec9af6b40cefc3fc98e076ae01d4d198a13eee99ecd173",
-    "49e672ebdf727160df2e9f383450a972ebfe0acc6e73facd48d93a18c55d82f7",
     "ee15a8e9f1efa2245955869a39f5af6d35d6716f975118c6b764c414b5983bd3",
     "cdbd2c512fdd29f3f229692c54c8cdf125b999c915d3f108eb1c07c1d81e529c",
     "062a7d6e672234a26cd9dd41e671059d3240900ffadc779fb68a2d75acba64c0",
@@ -4000,12 +3997,12 @@
     "bdae5566f4ee08bf224d8c0768cb3a78e26b24a9b6a4482eca244fa344301c4e",
     "8694bf08df03e82c3c28baa811e737bf150dd35915f291b68a1f991a5a8cd525",
     "91fbb0f5d5ed732e43f9a6e0f9beac07560956df8a2b54e15638cc5cd4acd806",
-    "8efabc504643a2f768a271cce0af7b828cd93d93a1d75edd3fa94deb3114e058"
+    "8efabc504643a2f768a271cce0af7b828cd93d93a1d75edd3fa94deb3114e058",
+    "602196e325c9f75ed97ca3aef41a9d26e517775d4d37a9aa1618c5a1f8750b57",
+    "2e64078fc23b31c99c19a90c2061cfdc2ad64b9c225041e62ea29b9055fcef3c",
+    "0533f865f38f80fe612365882ba2f20448863bc282c7b6e67e4b7cf06c8ca365"
   ],
   "title_hashes": [
-    "45263998a416fd2109c4df710b9fe0767cc344aab13b83105a41d4213a97ba82",
-    "b899d5b1eadf31274df10ad6c4ce06aa6a4c1731d34f0883e4778c331b30744d",
-    "fe66d921f061622baddebc062a2de8c40b3d2c8e010f3a388b8a8d76e0afc382",
     "9a309e34221433ed856c6ef7bd50da792a98b841c92adee01df7ab84e1736381",
     "0bf401f480849b974a7115300c66cf5cba2ef352d48eff4ee22d011a384819c5",
     "c8d48e1d8565b9be1b0c274028380abe160b97b4cd2339a1987f9724ca15ee33",
@@ -8002,16 +7999,12 @@
     "a4491f84fedcfba69af46c0c02ce16508172819d25bcbb47d2e30f0a8846413d",
     "ebce510c999a265a65f00a6f8709fa6bad355f2e6109b1c0a54845dcf851f438",
     "87cfb1363d934a34a1aeed6aad427b9e7cefbb5cbb089b5fbf5a800f5bd000eb",
-    "684c0fda5f7f5fae851f1a529381bd7632a1ea945fbcbe73c8b8313bc98c1185"
+    "684c0fda5f7f5fae851f1a529381bd7632a1ea945fbcbe73c8b8313bc98c1185",
+    "5c874b101e3103070a6168ebb2b9d0c0213f8ae540019a5dc1f73cb7edaeb12c",
+    "fb4bd6cf07b518389caa29f0f427c1435dbd2392babbed6449c737b4a0641160",
+    "ed33bd0774de10cc046886bff64a5ab903e4b320453698b2173024c0582306db"
   ],
   "recent_sent_articles": [
-    {
-      "source": "서울경제",
-      "title_en": "[단독]원전·공항에 ‘드론 방패’ 세운다",
-      "title_ko": "[단독]원전·공항에 ‘드론 방패’ 세운다",
-      "url": "https://www.sedaily.com/article/20129368",
-      "ts": 1797844292
-    },
     {
       "source": "뉴스1",
       "title_en": "용인 반도체 국가산단 주민들 \"이주 끝날 때까지 공사 멈춰라\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "넥사다이내믹스, 대만 인벤텍과 AI 서버 국산화 추진…GPU·HBM 조달도 협력",
       "url": "https://www.fnnews.com/news/202612220958392976",
       "ts": 1797901671
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "HS화성, 1천172억원 규모 안산 공공아파트 건설공사 수주",
+      "title_ko": "HS화성, 1천172억원 규모 안산 공공아파트 건설공사 수주",
+      "url": "https://www.yna.co.kr/view/AKR20261222059900053",
+      "ts": 1797901871
     }
   ]
 }
