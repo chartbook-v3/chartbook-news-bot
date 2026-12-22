@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797934259,
+  "updated_at": 1797934417,
   "id_hashes": [
-    "55fe9703cae8d7f48552077ee9c16a21e06d9fad51cf8546bc5a1db30f4996f8",
-    "e2eefe7f1c9f6c655db27d5524ba01c9fdc410eaf439a48e535feee0a1b2e3be",
-    "7a556425782564076f9cb5a40dfd56b891e348edee07825cc0e1a37f35fa347b",
-    "67304861a73455c450657ce8add2cc47a7e620f688f90c0d7e18ede69829057b",
-    "78fe75f53119579ad4c17536a943a9fbdc6e7b8f5483cae683674b0edde1f814",
-    "b00569cb6d97c1def0a51a6c5338110d77208cab5c79788a32d29860312c80ac",
-    "e97bdca7d711ddd6a39421c52846aed3e28345e8b7b55be28e392a7f1fd0ece2",
-    "32ce5ca8ec734291e206474122f51c52b205ba37cb299af00aa471ec88348ee8",
-    "d21c37c73dc6baafb7675d4c99c5d32051996dad5b5bbb26f03d59352f047a3e",
-    "4ac186d66599240580803c70314b80eac44368b5adb00cd21ed5072aa8ce9985",
-    "c996dab76c30315d27540f751530db8d48eea722abec493b5ed3cbb0c20f247f",
-    "a780234992ff5c61a2dcc3f697ba0ea5e0d6c689eda097e69cbe1dc1e2b1746f",
-    "169bd97f2ce2251f7fd3f57cc0f1ede94d891a0e2777994d62e1393fee138f20",
-    "5ef071448da305bfa4e01d8e84e2b754a9b34e5ca0271e8b5ea2aaa8cf7e325b",
     "3db6af7b72c9a5537981f2143c8fb2b12ad715e3eba77b675a0925b12a9ff45b",
     "4feb74f4fb2b1f3a5daedf03fb629ffef2da799c5aac63578d3557cb9a7fb8f9",
     "fb40bd17f5e0ac8e045a7b27ea1f23cf0bbfd38635efd32e00fd33b7b47f6df4",
@@ -4000,21 +3986,23 @@
     "8dac4399f3a6716d8fa6552fc8fe1c3d6215b892c8802d92c8e556a18e486b08",
     "f4022f41d18bffa3ab105dcce7fd3636bd14e4a73e22da060bb4d363554af91c",
     "338a992241d6b3a67a4583248196fb6ffa5c2e2b62ce0ab77a8a68c35866bb4f",
-    "625fbd1d7a241a0789827800f2d15cd916c13645a1b67457cd3adef97e134749"
+    "625fbd1d7a241a0789827800f2d15cd916c13645a1b67457cd3adef97e134749",
+    "399e03d7e788c0bd9e87cbd420b725239f0ed9fa6f3f9dacf3223ecc4c249cea",
+    "d0b1bd6318f84ac38f64fa481978f42e5ba9d17acb056daff577bc53a42e5da0",
+    "2f65d8a3fdf51f8504129529bc1ede1261c24614dfe0503e9a6d06dd683c08a3",
+    "bba2a1eb2ab1fa772639b3fdae9aa5ba80154ca5027365e7d504d6bd24ff185b",
+    "45cf5996e8589d985523b09d2a48a8bedd89cf7910a0a1ae9e4dc701c93245fa",
+    "66ce3643a641e4614c4690366a59a84aa8390b639b36ef22440e11845d67cef8",
+    "7bf197834661f8069b3c7489b32bb5a38dd5be09f5eeff54e224771ef1f311d7",
+    "dff5623e4b006950b16e328750ddfa0cff566f91a5d3d8df10f845fea385bea9",
+    "f71b083f2667d631b748f208e328a07c39d1a641d2f9ef06ac3f67b46295998c",
+    "6237117b79cbb991fab1481b3cd05330d6c82559d1f769e92ec9ca12ab097cb8",
+    "669499e35ad48f8a626f50b6310c0703ef78044d92870a48f7041e1bac376fd5",
+    "a2f9792f7b14ead8bcff5d3895194767cbf7056ac5b81706ebb3f5edb479a39c",
+    "deef8b129f1db340584ff6348f38f03838d91bd938031478cb1173c546127729",
+    "641f812188fe88733b383fae910735f2ed7247b04fbec1bc5ecb31fe31741159"
   ],
   "title_hashes": [
-    "b6a76cc8e27d49c8deb17837801c5d65047876b8105a6053c8a035d4cc3c3c4a",
-    "c683b8c9e149c8bcca16ef4423eae191f3bea592cc6f565e2c7e9aaacb5cc580",
-    "fb44f6af0410f1e0ec13e8c66d9f55a4360e73f20223e52f1dd5fb050e08c0fd",
-    "806c6f452909af3a3510ed71f5c37d92e0fe07b5041c3e25a6b5839025414c62",
-    "87d16b7fe9d330f03ac2f65a0a96bdf303d08c54e6aeeb22fa9ab2c7296d12a5",
-    "2d45d3702f088964d2694d9d2b74e965310f4997d7b1177dca58ef6a6a560e4b",
-    "1f6ddfab2f583e99783bae6a9b29960f3032e719e9c252859bc2205472e44162",
-    "c4b6e684c0539673134cad096cc6207394d56e66770e7e1e54b901068bf31c70",
-    "963978f728a7c72a46ad57556af8ffd4b676ccd4042e932483075e1ade6be0a1",
-    "5166b0a73f144349884e7f6af7e1b27ba390f88401bd9e7a0dd4e42b9ea43f9e",
-    "2463b30942897587913eff067c8b419822e00e0d03da2b5079b68cba56a674a3",
-    "ef82d3641f6c429ad3c168390e4a1ea5bb68a9cbe55407e88bcd25533ff02884",
     "60b539b3b9e1a1da686c6b46b6046df19304f4cf53bcc3e44a396781be300522",
     "9d9b6b28cc903f648083a183258f5cfd29a16ba1af4696d4ed27ddf499f7881d",
     "459df2cc6762e7b3095f4c60d6c8028f76c6c9e31b058b7e668fa6a6170dfa11",
@@ -8002,23 +7990,21 @@
     "8dd721d7b1a11630c5ef217b9048cc528e92384523564f665224411e0078d365",
     "7559f0c24b863602388342b6c199065932e58bb8eb9e7350dd52b86c5019a1ef",
     "73a84947d343a68698fc0777f5ce88b63b880a4763b3bb2f5fee219dd694e223",
-    "a1a0bc5809f37113bd86c6907ca5e35cc376acfb583dcfa9c20480212b90fa00"
+    "a1a0bc5809f37113bd86c6907ca5e35cc376acfb583dcfa9c20480212b90fa00",
+    "bc8b698a004457016eed84fa982298c05a5ec34dcae7c2da2fe5797547f166e1",
+    "09c12bd6f6643b6f72e5f94c26771307be880a14df15781e2928a5c3a0cc3d2a",
+    "dfc2bb94efc8e606683f9da20328a29428171fbee69118d9cdb74faf8c02192b",
+    "444b776a7735367613101efbab463f17090be6d166a7e813f6c124b3b083edf0",
+    "c896d15855c4ad762ab7e47c3e47013fafe13b5d0bfdcb4ef3d46f1a6ffaf820",
+    "dc03a341475b96fe5e4ef8d77e6ebff8f05eba5069c1f4af8c9013a016ba307e",
+    "674f51ff45fc737199c2161b0fdfc524b0c1428aecffea76cbe92d9175d54c5c",
+    "2b6c8940d54c3fbd42534784b100d09cbf4dd738c8114ed4eb46d8199321bfe9",
+    "b6ba0937b465d38ea785d159a2394f62f6c2739cf7556f69a4c9a2a4717aa34b",
+    "89cb6419c80d3ffd9b4e1c0dff680133c307438661f72d4d18b7db2572e6a156",
+    "888d9cb57d4b3181c836ef5e6fcc9f077888563bb02e2f93069ca565b48fdb78",
+    "2074ac170fc32b843858c18144212b76e255066f2bb3411690378d364b0768b8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "General Mills’ Earnings Beat Masks Cost Pressure As Progress Stalls, Analyst Says",
-      "title_ko": "애널리스트는 General Mills의 수익이 진전이 정체됨에 따라 마스크 비용 부담을 극복했다고 말합니다",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/12/64352424/general-mills-earnings-beat-masks-cost-pressure-as-progress-stalls-analyst-says",
-      "ts": 1797876470
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Why Jupiter Neurosciences Is Sliding Toward 52-Week Low - Jupiter Neurosciences (NASDAQ:JUNS)",
-      "title_ko": "Jupiter Neurosciences가 52주 최저치를 향해 하락하는 이유 - Jupiter Neurosciences (NASDAQ:JUNS)",
-      "url": "https://www.benzinga.com/news/health-care/26/12/64352499/jupiter-neurosciences-slides-toward-52-week-low-as-psychiatric-drug-deal-unwinds",
-      "ts": 1797876473
-    },
     {
       "source": "Barron's",
       "title_en": "Atlanta Fed Sees Weak Year-End GDP Growth. Why It Isn’t Time to Worry Just Yet.",
@@ -15004,6 +14990,20 @@
       "title_ko": "이탈리아, 스포티파이·틱톡·구글 대상 부가가치세 단속 확대",
       "url": "https://www.streetinsider.com/Reuters/Exclusive-Italy+widens+VAT+crackdown+to+Spotify%2C+TikTok+and+Google/27503839.html",
       "ts": 1797934258
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Trump Announces 100% Tariff on Anthracit",
+      "title_ko": "뉴욕 증시 선물 혼조세, 트럼프 무연탄 100% 관세 부과 발표 여파",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus",
+      "ts": 1797934413
+    },
+    {
+      "source": "Reuters",
+      "title_en": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+      "title_ko": "스페이스X, 스타십 비행서 사상 첫 로켓 회수 시도",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/",
+      "ts": 1797934416
     }
   ]
 }
