@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797906896,
+  "updated_at": 1797907077,
   "id_hashes": [
-    "9c1b354d05e8fc03c4fd679dccb52cff74def0fc43e4c0024cb766cefb32eb07",
-    "a0bfd4b6aeda48bbe657e9304a229efb22e35d1d28360b0038fb84b4d7d1d3f2",
-    "e0343223346f9355f2a2c35730d4f042838fad532501c1cbc728d7c4a3a5a670",
-    "3f1836cdec1d905c96d8724a8225c8baab31edbf8ae07e64a4b2273404e6dd4d",
-    "c10ae49e4c5613451d2550a72c0f3e60cbae184cdace1291fc4c9e86d2e646c5",
-    "f39ee244c8b4074453c57f67b027272d39fd66c3ee50466a592b50bf08f6369a",
-    "b861dcb4f0dc20a2bfa0169f1ed8ef8c166e0a02be1e21d1d360861cfeed2b2c",
-    "2f30eee3b37b6deed180721e8c559bf46468f4c79fd869ba56c0735b9bda97b2",
-    "79d6acfe0f4814cb1a74ce87083757cb3359bfbab3d88c7b6b3a4b28a7263916",
-    "932548609a8aa9132b02df2bb48cf2666c2af31e6e5254d3679ef67b22fcd3b8",
-    "1afd72633b3ecbb608f5c99a422aa172c3c0b632390097e599867c006e7028b7",
-    "7d327965d09eabebb5d14eddcd3e1149e386a4c0f6c0f09943169d3a9bff2f83",
-    "d09fbc56891db6ca9e4b0b3bba0e6fed2417cf18f2ba0fccf364e09d206e689f",
     "dc963e13cefc2a6022d7a0d55e4b3f976c782c3376d791812fdd8954e5400717",
     "30b578bc9d6c20131b3ea8a2fcf8559ab071acf2e6db248e774777828ed35a42",
     "606b01a909f0c9d9e3479e4c9683f93c86e438ceeecf972164701e7e71fb522b",
@@ -4000,22 +3987,22 @@
     "fb7b344ba4fe2388766476fe6fe9daeeab6669d81ceeac0045963cf2b18d0156",
     "91c46e93bb006752ef1ff28ce797b5099906abcfaa3cb5c983d88a9508d7f1ad",
     "bdd2d9186bd6851a594f34dc0486efddac5c12ff784f7ca14e495233573fe7a3",
-    "9d9e5542bb3c86669a7e11269f13dac8b2ee0f18e1a821927a75b8630f3489e5"
+    "9d9e5542bb3c86669a7e11269f13dac8b2ee0f18e1a821927a75b8630f3489e5",
+    "869977dba5dedc06c97df2139874c68d275a81116209a798b7ff15d73060760c",
+    "d911c3145990676f9114bca63f263c5598b6ccadd7367033815a4015e6942bc3",
+    "6f6743314e371aff4f9b0d286c40dcd9442dea49ca3cfe270134499f4c66edc8",
+    "25ec8eddb7d980605082861cbac8799133afb24ba449c3b138c986f4d7e27ef8",
+    "62f5267016b7a4c080d698357057bd3ea47c2fc295d76183e2d23eac055c0add",
+    "19132c297c9dc5e4cb4ac778e93e16b97143fabe1521ff7f6af019331f821407",
+    "10648530a47d72514ba134adf510007268afac1950893cfa029f370a3f53c7a3",
+    "daa731bd7b8a7736c09fb15171a96a787ce30cb7ca502dcad19e7911c4d1f498",
+    "6a6439dabd0cbea1eadf16d2ba0854d0f2c7e3d0e44bc9cd61bb48ccc5fed4b2",
+    "bb2c7d5f18eaa6eb816443e123a10e0ec65bd36cf2bfc32feb7ed90ac3993b3c",
+    "a4d797f088bf376855fc56141daea2925adce00baed36bdc949cfa3964a87a12",
+    "02a06f364e54c2ca9facffccdd86a3c9e68f2fb22ffcdff0a89549779f1debdf",
+    "8ff189077f89a910fbb0105c353eb924bb924825f51da29519b5f94f00111240"
   ],
   "title_hashes": [
-    "c2e21bc5a99ee4cce6b8a948179eda7dbfc7fd2a3447e12b84b6692bb37358d1",
-    "ee571f2927ba2eee844c0b41deeb6e6f8bc1efb18648a8ae3bed746c2294f2de",
-    "05c511424a45cd383febe39145dd50c621826882801f10e9e2a1f79f88a14d62",
-    "24a3051978b3456143d82720ca8ff0ea71475648b71b6403576a947b43800af5",
-    "e6f0705c536f4bd7c45966745ca7bca2be87885dcb85bbe4e366303a58544c2d",
-    "7b2b2a91e0afc312c306f650040d7f306e71cfb22ac148da97f9b3729a518d06",
-    "8011329a2f9005e0d7ac99aa9ee7eeaec990ac2bf632fa488d9a02e66cda70b5",
-    "38d3e73cdee8010cb622d41ef7fb2a77eedc7dd3c72cc9d1bbf0a4b6eeeec065",
-    "a29d0935244cc836ef775c71b997d12c9275147baaab433c773846acc59b11fa",
-    "93bf1e20a7ebd51ed784f9f9da144b6c9209baf5120266030c925096be8075b5",
-    "90647f7f9c399c836a573974119869d1bbdfec1898475f3339ef4ad76b9fde6c",
-    "0648714ca52b1e5d054db732c6bc3ece453b0f413b0c2decf24d4268c764ee54",
-    "df2fc5c3688322fa8e10276ccd46dcd476587c7fcd61d8905f50227288842bd0",
     "bb6cd153327f5efeed5c3c04481f804a9c42e28dc122377f7e8c3a28f3d09f61",
     "b83f6e6630b14b61dc60ea8365285cac6c56ec963865bdcfd1f237e4df54bf6a",
     "ff83e807677c2c6a275ddfc8c0e6e3227c542fb4362c0512b0281c748041ba77",
@@ -8002,23 +7989,22 @@
     "8dceaf4e5b9cb1d56a4830b938a2c76cca88e627403305491e6b953d3d8421ff",
     "824682274abb53d75b27d022952bbce9c8d120255768ea5612516a8066a55641",
     "8a2a84ceb98edfc72ae90b6b315307f75ecfc88aba1d4a9cb6d02414b29ee10a",
-    "b554d8a07f0d5cfbd63ec33879791b70d465bd6a2f3c66fae969ee0da5e42b04"
+    "b554d8a07f0d5cfbd63ec33879791b70d465bd6a2f3c66fae969ee0da5e42b04",
+    "672bc4c5864f7f8971620a802afe2bb9650a75b2546c006b36f6ff66c4f03172",
+    "75ef869698fa90caa6bf8d173bf4187b8e34cee72f816078fcdd6c034625c863",
+    "c4a55acc643f4e132d7dd3f3c7280b78dd58d26746bcfebc1a1d7bdb0d7cf792",
+    "6c54d6dde89065668603718605c4b16e3bb650928aacde1248df93d00b7386c1",
+    "6b0334b2bc248e26e117d8b5cc5fdcdf4b7c3f530db114d8c34bcbf1dbd58970",
+    "250f74b1f08bf5cee818ac78f68616a11708b53c92f2d16620061a78333d3628",
+    "f0ebe2ac1dbeabd33ca2af61d048e7348333f39495aede0b5ca6c3ae4abfa177",
+    "0eda4577ee3a55e3ab2531fc1be679d5f6de726faf51051b8cc6020068f324fe",
+    "45df72788a99937f4d3dbc6f86e45596a0c37760700eeeb695cd859a7de5d091",
+    "260e4c279c12c00984d724d7d9aaf25c418c7c40bb0dc9d1c043e60f0d0962f3",
+    "33fe7f6836fabc53ddff29afbc0743c3fc06a8e649b230d8cd85f247e5d3d877",
+    "a9fb25ad2f559ecf79266faff0347b8136638ac368b285070972e07ed604fd41",
+    "07efb140f2b4ee75f3a126571158028a91686307f78ab079278079886767fda4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "高盛策略师建议投资者押注英国央行加息周期接近尾声",
-      "title_ko": "골드만삭스, 영국 중앙은행 금리 인상 사이클 종료 임박 전망",
-      "url": "https://wallstreetcn.com/livenews/3218437",
-      "ts": 1797850823
-    },
-    {
-      "source": "전자신문",
-      "title_en": "SK하이닉스 이천 본사 전경. 사진=SK하이닉스",
-      "title_ko": "SK하이닉스 이천 본사 전경. 사진=SK하이닉스",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qng3bUxBbVl5TmkxQzZWNVRjdUQ1SVRMM0FlL25zaUZ6dUJ5OFJsL1l0ZloxK1JubGFTNEJvREFvNHg3MlhXOTRocS9zRW9aTStYallOQWNDNldCVlZQK09JTE9pd0NiSUxaVThWYmd5RCtnZEVwVWpTWkxFbUtWQVovK0o0WFpFRlh2T1NmM2FBYVM1UWJvMnF1bkVETk1makpBSWI0cTZGL0lqcE1uUEh2UW5CL2tBVzJaWmdVcjFqaU9zUlZyb3NIcXZmT1ZhNnQxLzBGRjE3ZzNxWEM0NGlUeW92Wk1nSy9JdzNWb2dwVy9RaDNYTEN3bmIyUzN2N01SemNqUkF3PT0",
-      "ts": 1797850852
-    },
     {
       "source": "Bloomberg",
       "title_en": "Israel’s Gadi Eisenkot’s Next Challenge Is to Win Over Trump",
@@ -15004,6 +14990,20 @@
       "title_ko": "코스피, 장중 1%대 약세…삼전닉스, 2-4%대로 낙폭 확대",
       "url": "https://www.yna.co.kr/view/AKR20261222086800008",
       "ts": 1797906894
+    },
+    {
+      "source": "뉴시스",
+      "title_en": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려에 반락…창업판 0.28%↓",
+      "title_ko": "[올댓차이나] 中 증시, 미중 반도체 갈등 우려에 반락…창업판 0.28%↓",
+      "url": "https://www.newsis.com/view/NISX20261222_0003919187",
+      "ts": 1797906920
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "Asian tech stocks slump as US passes AI chip export control bill",
+      "title_ko": "미국이 AI 칩 수출통제 법안을 통과시키면서 아시아 기술주 급락",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMnFmVlR2UkR2VmlKRWtreWd6ZC15QllHLTRwaDVSTlJkcGtvT0Q4bEtwVWZhc2JVOG53blZ4Y0dtRTVDdkozN1I4YnJqNFVEOFNuWUdNdS0yWEFOakJNVEFkaVhrUmtmRmxYWWlVX0RVbHh2SEs3cnFXWGxLeVdmZG5Yd1dyOHdhbnNxOTJaMlFvT1hQOHl4WDBNUmlMTGpselB1Rlp0Q1k?oc=5",
+      "ts": 1797907076
     }
   ]
 }
