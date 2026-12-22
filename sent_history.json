@@ -1,18 +1,6 @@
 {
-  "updated_at": 1797951386,
+  "updated_at": 1797951558,
   "id_hashes": [
-    "6caf9882ee2ad1da0b9137e9975e9b2ad8a284871e5a70fb1307e8fa7e4703cf",
-    "c2f3b83e97f6bcb830f8d3030c95147870e2beafd958c23cbc076eae6f720fa7",
-    "98f666b29a513f32cbbaf0a64cd60170b410c206ad5719024dad2f241c1d557a",
-    "642bcfc38f8ae64e0eb3e4c8e0a58f42feca59506a8f7f1253b27860c7548ec4",
-    "975e522ce2d3f20f9b3871abc44763e0e1d3d36e7e9624ebceef0ed506f90491",
-    "af7ffaeae736b34ac6925ffe50bbf4baac4028da6bde8679268f6f79f22d8cf4",
-    "93ebce59a397881edb089b3ca8d98f05895b06b3f5fc4260c437476c4bd73ec3",
-    "08e5151cec0fb0830731de5bf1635aa086d84ee698dab3b4752b655f297293fb",
-    "396a68ee66b9872390bab62b88199d47451435602b4a919aecd383af87b50848",
-    "5d55bf081f1f3a4f14fb49f5670c329be64a28eb5c86e16c055d62c009e8f46a",
-    "3c9670f7ac92f3d0c773d4f5e03ff43824e96593a71491f52346e1f9dc5e2ba9",
-    "265de60991aaa342491a235ac43a8233f1715e780a91a5961d120b11fc56b26e",
     "0dbdef2907783d79ddb9e6262b5c2b16a240c1901d765e7fc999a932d687f6cc",
     "ac732be6d375d3d83f72007df67c7e4ab32f4962ab9251c02dce5310b5a184a3",
     "4a6d8b0078242bc45a56e0d8197f63b0be1c7622d2a160743eb0048496d53071",
@@ -4000,20 +3988,21 @@
     "eedebcdeb6c34583b93bb99894cd68b70649f44a70a0de2c737ec6b78f86d7dc",
     "c058ad49134fad56161b446a935dad6de4117f32ceb5afdc22141342d69956cd",
     "d3fc4a891f6021cf72c7cb54388ac74ab223e933f17dca44481207eb5a2ce74f",
-    "b52683d4be00e2a993986b494f8dd5b273e8784cbca9189f975cf7fa6ed0cb6f"
+    "b52683d4be00e2a993986b494f8dd5b273e8784cbca9189f975cf7fa6ed0cb6f",
+    "ea13c7b5529b86f51c341638fd9dd7715a0b08d2b38598ee2185bda88a0941a6",
+    "20d8976e1a356506763c08d63863f18a77649ddd72fed16e5a05fb30dcd0e51a",
+    "d46e759f36735fcc6674f530a227eda6be84a2f945b5d9d204958e71632c00df",
+    "aefe793e0e0da124d632c39540df6fcf86c77c970d188a4cb6c4bf55fc202676",
+    "292f88e430a02568d49cbb46c5fc2a173635b4f1a1b024056eeca3a0674c39e4",
+    "8100891d195ea99fbc149f3b37d692dfcc395bf7b9dfecd2e69861389f2fc645",
+    "3d02a7806d3f4ca053155e5e10130a92bf8fe35132f1f44393c2d6dfcd8daeb3",
+    "5e57062af9f3b91049e2adc4b0fe8b9329c91e83c0f759b0c87974932336fa9a",
+    "1e1c184882546268f24f33ced7993333a0dc86878ca23bf0e89c32d48eac0643",
+    "bbfb441c63443b8dea9347f76ec6a3141b229965313efc60be72484cb9d25a8e",
+    "d6e0c4418e2f0c9ccc0e6d35ab8997f8156e9db3fd13332bfe4fce47ed71eec3",
+    "a36a68c936d5694913d03dd4e6fe10ce233d11a6b16ecd60b1d6dcda003911a9"
   ],
   "title_hashes": [
-    "57fd5b5e12e5f9cac2844b9c90f24f7b3f343cc52d3f9983fd1d77db4987d894",
-    "58acad1be9c98da7fa5fc1f6f801fac9e75e99db10de84a734b6306f16268cee",
-    "69456c6ffb0addfe972cac4f54c5b18e0535e02bfdd50624d93cb0539e6fef47",
-    "49fd9e1eac743c436c1b857013e39f466a3e358bfb85fbbc98a692e127ce16b1",
-    "f3e30b720cb5e111cf9e91ab1d192489841b76a9b13e3fea6d015f7cb0ce7afb",
-    "0f23d1a0107af7954c08778accff47c7f00b9892a9eb5a74c69e0710dbe67600",
-    "8fafee336ce1453f5013768de69aa0cea344e64c380159b5c2163cd579565c49",
-    "9b8cccfcbfdae9dac4a5d05aa61b84d456211598e0c5954928fde1ed991a76d4",
-    "f7c59bc536d9f6f3c0df78b62be3b23bfcbfa845db50aa1afa86a7f74b5b2331",
-    "97bc11c812aff864c940aed2deb46f2d7bafefb02a6a69863b6e3046fb2c37e7",
-    "eb4159187bc019be2ca935c439e67652a0b0cdb7741cb2825f226bb7af8edb51",
     "9d1a4d7b41174245b523d077d8b5bc760c2ff57570399f992afb1df3ab6b225c",
     "389f289d4f8719ad8e39ed6959ca2aa084429eea0691d2e9148dbd0d090b7013",
     "b4822f9fdcd222e73b01bab6205ccaeff2116a1b02a4bb527d7c4f9b89661893",
@@ -8002,30 +7991,20 @@
     "b8876709ea25b5a02aa52a0195177b872b6c92e96b9cd70b3184a4ff51791a70",
     "32fc5f5724f3fc8e634a8935c246be1c9ba246f91c7b0c777bb69e94605d829a",
     "3b77f0e9f8645e5b02773664d75002e24c40a130f3f301fd0a550cc8e6d163e1",
-    "e97e45e7c3f3f9259ca8d753526162e1cc6b3725fcb8ab27ee0856db439909d2"
+    "e97e45e7c3f3f9259ca8d753526162e1cc6b3725fcb8ab27ee0856db439909d2",
+    "488cb94dbbcad382dd70fbb5247838d22bd1134c9bf9bcf16ca2c81fb113c1bb",
+    "c009161e3de45641f59976379646ad7d1fead701c614dadb4aed2d136b4e58d3",
+    "7d89a7c60158afd6348c473c0f89c463cf8fd801eb95d9b42b8d8db3fc6fada0",
+    "c164ac13935fcebef9d9b298e1eef51b7537b600266a0eecbc449c2f71ab5bea",
+    "5777552233ecb878a6b5ec60a351ced36ae5c1531561e1011afa4c5a0a0c7837",
+    "8d602b32a4a78e079aa4419299bee40a342fd6c45d107cbd98c361c2d9318ae9",
+    "83d480216f7ef7da19461a0a9484b9775b11d8cdda4f9e5d3f4b6a630931e274",
+    "46c6b928063d90f85893bfcc600ca32c0496975a024d7659f0bb812a281c4bbe",
+    "a6530fa60afbb1be0223f28e293079604f8cab906bfd76d235e2ad034ef7f432",
+    "2941900667befa681e48a52bd1ba9bee017618f5e10e7dda3b10b7d2efba61fa",
+    "2046b96a08cb8bbd2c1ff0767587a20066a26ab74ca0e3fe4956252fd2455719"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "\"LX인터내셔널, 좋은 시황에 덜 좋은 실적…목표가↓\"-하나",
-      "title_ko": "\"LX인터내셔널, 좋은 시황에 덜 좋은 실적…목표가↓\"-하나",
-      "url": "https://www.hankyung.com/article/2026122241746",
-      "ts": 1797893264
-    },
-    {
-      "source": "한국경제",
-      "title_en": "\"NC, 대형 기대작은 내후년 출시 전망…목표가↓\"-IBK",
-      "title_ko": "\"NC, 대형 기대작은 내후년 출시 전망…목표가↓\"-IBK",
-      "url": "https://www.hankyung.com/article/2026122241876",
-      "ts": 1797893266
-    },
-    {
-      "source": "The Information",
-      "title_en": "on… When Tech Workers Sit as Far as the Eye Can See - TheInformation.com",
-      "title_ko": "... 기술 작업자가 눈으로 볼 수 있는 한 멀리 앉아 있을 때 - TheInformation.com",
-      "url": "https://www.theinformation.com/articles/when-tech-workers-sit-as-far-as-the-eye-can-see?commentId=3391",
-      "ts": 1797893514
-    },
     {
       "source": "머니앤로",
       "title_en": "AI로 게임 제작 문턱 낮아져…전 로블록스 CPO, 창작이 놀이 될 수 있다",
@@ -15004,6 +14983,27 @@
       "title_ko": "젤렌스키: 트럼프 대통령과의 연설",
       "url": "https://t.me/marketfeed/1101003",
       "ts": 1797951385
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ZELENSKYY: IT'S IMPORTANT THAT CHRISTMAS CEASEFIRE WORKS OUT",
+      "title_ko": "젤렌스키 \"크리스마스 휴전 성사 중요\"",
+      "url": "https://t.me/marketfeed/1101004",
+      "ts": 1797951483
+    },
+    {
+      "source": "The Verge",
+      "title_en": "This fatal Tesla crash sounds eerily familiar.",
+      "title_ko": "테슬라 치명적 충돌 사고, 과거 사례와 유사성 논란",
+      "url": "https://www.theverge.com/transportation/1060964/this-fatal-tesla-crash-sounds-eerily-familiar",
+      "ts": 1797951547
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Wendy's wins bid for 163 Meritage restaurants",
+      "title_ko": "웬디스, 메리티지 레스토랑 163곳 인수 입찰 성공",
+      "url": "https://seekingalpha.com/news/4685726-wendys-wins-bid-for-163-meritage-restaurants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797951550
     }
   ]
 }
