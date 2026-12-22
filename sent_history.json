@@ -1,11 +1,6 @@
 {
-  "updated_at": 1797937931,
+  "updated_at": 1797938086,
   "id_hashes": [
-    "315b150030bee863f73f689a49967939fe8076bab07a9a8728fabf49558bf887",
-    "05f417fb5ede53a7dc0b9ba499d0f6a3cc0c27506af6e38349d29b29249a86a1",
-    "d8e8260cc7241afd2088f55ae3e861641c04c71013c7894cdb5e3031e052bd96",
-    "17ff9c039018b8c22860f80234e22047f759c832fe1a3097f480f7f60c59b72b",
-    "3c868f621feeeae20a99e7a741782b8989296416d5e9de0390e855cef94b3ca3",
     "cf72356ad8d2a9ddca9d7d9bf633c170c8fe92d1c28741df3df9c3649127ed1a",
     "e91e57e5d90adc87606c2912f368a2800fd9990bd8e75eb4477c812c3e933271",
     "ef989de2f189b4075a53a2e47fced4d90fc5eb69c25ddd24e6db63f8a776ff58",
@@ -4000,14 +3995,14 @@
     "4634eae29e80cd1bbf2be184d68dc8b3aa4c90153a446f80af3e55c91ea304ba",
     "218d8dba84b23cfe6a1695e60d1e6e6e87de6bf8c19b2991a327d93d65244235",
     "e35e9453cc23117ff9967477b705c8ce03e5b22ab30cf39614f2f238fa8636df",
-    "3b0f3a1c6508bfae41347195c82cea95e4253da8e2afee777a1798181a4c99ef"
+    "3b0f3a1c6508bfae41347195c82cea95e4253da8e2afee777a1798181a4c99ef",
+    "420ff8d0382dfab69a786bb996222fc07e83ec7f59aed9501daa705c0fb1d53d",
+    "2fc265459ebc5e23cd17527cdc43dd3fcbda4d3039196ac5cce83058a1c431a2",
+    "47dab143c145a425f7f3d177a87d39a91555bcb23794568bef0c50334a9e8cf9",
+    "fb9e1baa6fad7ed337202a224ae0bbc08d75444d0b7289bf6ff0c706eb3e418d",
+    "cf901d65cdad38ce000845abe91eab31cf45100be2c583b1ce7934239e79ed78"
   ],
   "title_hashes": [
-    "c7f28ca135686697977d18465699a3dc9db3bc5936e3cab380ff3f4c683cd7d8",
-    "2c9d82d351f7f17962b3808b5d3658304fd7c3d5da1a7540c0d47b9e7b98fa97",
-    "cb2b5ca56e71e56296a0a32f3be3814eba8d1a14acdc6a195c8cbf17b2a5e4ad",
-    "68676ea8bcc6547a768d4daa5edef80bb2709a82713762a1c3f81d423a1398c5",
-    "803c2c1c9acf756b8f5ba1182335ff2271dcc6eb21540a58e70855e14dd7a950",
     "5c1fdfbc1ca8906c2bcdfe16391cf70e2c6c0420f6409cceab11ee6bf19787c7",
     "1405f48ccf48b215e75085c22bf150d0ee5bd2c0dd4c66ec64fcd6e74a957f6f",
     "d1a16bce4e20fab348e628981d216a3c36e97f37ada998275acc2aae8e6e916f",
@@ -8002,16 +7997,14 @@
     "4ef1801de2555e73a9255ee225cb06f80950911aff7bd4a8469c04580f84a09a",
     "775c0cceb442148b5c5dae550705edceb6d62b006dd9a0f35564553830b970e4",
     "1be7e7871609ae150128f462aacb59fbdb98e20324a58880884f92f04fa11d45",
-    "3b0e17f99354d4dae71a1eb25460641124976f47374c8cfe8a0436cd31e4405c"
+    "3b0e17f99354d4dae71a1eb25460641124976f47374c8cfe8a0436cd31e4405c",
+    "d0ab6588432898b8c96564391ce03e93b4053afb02b550be0327f18f2bdcbf6d",
+    "2807f928f4654e4d307e4a61eaabf46fe7db5931841a63652f5e77aedfe63a73",
+    "fbdbe7b898674800ce1bc0ace96cc6606707a55bde11baf7e2c30156d6796fc4",
+    "7b4f4c30df0dd10ec01addd824d5abe976ed7bd22b8425132864b3d8982f3453",
+    "ba6cf1b0fe04f6991f504abaa72c79ef04944584df170771829ff5ede54a468c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "SpaceX distributes one Class A share to each of 9.2 mln Trump Accounts for American children as of Dec 17 - Website. $SPCX",
-      "title_ko": "SpaceX는 12월 17일 현재 미국 어린이를 위한 920만 개의 트럼프 계정 각각에 클래스 A 주식 1주를 배포합니다. - 웹사이트. $SPCX",
-      "url": "https://www.financialjuice.com/News/9903535/SpaceX-distributes-one-Class-A-share-to-each-of-92-mln-Trump-Accounts-for-American-children-as-of-Dec-17---Website-SPCX.aspx?xy=rss",
-      "ts": 1797878757
-    },
     {
       "source": "StreetInsider",
       "title_en": "Nvidia's Huang apologizes to staff after intelligence scandal",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 \"우크라이나의 크림대교 공격에도 휴전 조건 변경 없어\"",
       "url": "https://wallstreetcn.com/livenews/3219122",
       "ts": 1797937930
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Iran Will Be Main Topic of Meeting with Trump, Says Israeli PM Eisenkot",
+      "title_ko": "이스라엘 아이젠코트 의원 \"트럼프 회담 핵심 의제는 이란 문제\"",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/iran-center-of-talks-with-trump-israeli-pm-eisenkot-video",
+      "ts": 1797938085
     }
   ]
 }
