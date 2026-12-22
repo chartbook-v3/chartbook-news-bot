@@ -1,20 +1,6 @@
 {
-  "updated_at": 1797944920,
+  "updated_at": 1797945081,
   "id_hashes": [
-    "d21bd0ff2df42ada79efd2911092417fd20a8ae6832a9d38bfa0eec989ed6c3e",
-    "c3d9c38510580861bfd761161754e47fc4e58377fdc5cc2e83995360b3f8bcc0",
-    "e85413cd560e87d9fc10a39f4d3dbbf90552fa643d8aca8e176adbc3ec6bc8a8",
-    "b978753bfd79a086d82eef39f0ae2419175c4f01569c82d8255d89b2c62beaf5",
-    "e00255631038149e8d16efd647ffbf32e5e81d863d5dad4fdca1824bddecca1b",
-    "d9a25092d3ced5b0b8fa10f9c3ecc14f7f216114c58b7ed718ba23c165f9e4b1",
-    "a774701bb7c9fad90db3723b80c6e39f68910f83c35cb4cf06b9dabab9d13146",
-    "561896b3b101fb49ede89dcca9f41ec85f4bc5997df24173053d9d227d3dd1cb",
-    "c1cf2fa87515dff81553b330aab93721cf1dceda5a264a552722c0e845173d74",
-    "a634f43d49e489e91441b1c3bbebedbf731177cd2dc4680b4f4b32fe7b41ce40",
-    "d8f2ea6b4db7fa14df23cd38a5ed1e36ae807cb591c51d4b49be1d9a4e82d49f",
-    "fcbc02fce5582a9cc24bf6bc12e27e75a2c8c40929a7bccb2747bc324535d6ad",
-    "73e9ce172bb0cc588b15b2dadbd31d2410ae97d28aae7b54bef33cdbf82ec38d",
-    "fd60e1a7d0dccd66c74a7a7660335a165b1cacee3c8441cff195d93fa6bbc30e",
     "ba532612cf861d6c21e284393ef748166fb86e97bb5446a6aa4c1bf62875e982",
     "b1edd12a23a9b4988e1daac0e06f815b954e613794ba346e0cb9e6a2fa955124",
     "a723a965937787ad1cad5a5b7e4bb2b0bd33b6b0450f8f1ce2b14ad54c47a9c8",
@@ -4000,22 +3986,23 @@
     "6bb34d0e5bfe22de87eb2e22cbb1fb3342aaad220db26130b608d6c42a5466cc",
     "cadab2214930a9a37948c44c764d59c15e0b4751a04c225aa81d2929a73c080c",
     "3cf014c33b1f2b2963a3da7820ad68c4be420196de22f658f6e2256cd2a2e648",
-    "2bc433d756cd4749139316dee36aee80c3517776d22393443b05d2d5fbe90ab0"
+    "2bc433d756cd4749139316dee36aee80c3517776d22393443b05d2d5fbe90ab0",
+    "dc30094be3df9757dd27e03ff27d0fc9cf3b58d67329c2ce8624834dc38c4aa5",
+    "4ad47b9c398442f9a68662725360e99ac14e760543967484e27dfca819060080",
+    "8ea4e14dd0bb5b71f96ff9ab54b9e9495f285f79ea19dd8c4631e9f23556f9f0",
+    "de840071d1f8c592f7da86760b390d64e9ab44e76d18345d8e502f8bf5696c47",
+    "90c8af5da8a63d540fa1459d86065a75d031871e5eef1eacdbd66cd323e27ea8",
+    "eb3b4d9f29fa716c6548ffa9894e0f179280a41cc396c3bfb405afc0cfea3276",
+    "09e8939349960a3b2be13af6e2b5f8f5313f81aa0723fe408454e85a2cb2b79d",
+    "2fb4ca26e0e6981ff7be7084cd268d4bce65f5cbadc82196c5cbf16367ddfa35",
+    "e20eb22adeff96924929d63a85684c7af01c965e93870fd7581dc32303c6cba9",
+    "935cfa44f8b19b070596782dc662cd844eff340ac2ccc5c31b2b0d3a04de510b",
+    "b75e231aa52bf23ec55b68d32c0dfd7de0f3bb7b6198bffa0e76d68ca4c81763",
+    "fc07991cc79b0e024b02437729779eb9bf61c2d6b2c77171c7f9c613222008e5",
+    "e9eb120307eefad9bbd6f858794136eb151cd6cd1b1ecc97485cf70d6adc1b60",
+    "4dc12a7302c6cad8f9865e013597a4f274a8f42ac61cac935132527069c23f90"
   ],
   "title_hashes": [
-    "c4a55acc643f4e132d7dd3f3c7280b78dd58d26746bcfebc1a1d7bdb0d7cf792",
-    "6c54d6dde89065668603718605c4b16e3bb650928aacde1248df93d00b7386c1",
-    "6b0334b2bc248e26e117d8b5cc5fdcdf4b7c3f530db114d8c34bcbf1dbd58970",
-    "250f74b1f08bf5cee818ac78f68616a11708b53c92f2d16620061a78333d3628",
-    "f0ebe2ac1dbeabd33ca2af61d048e7348333f39495aede0b5ca6c3ae4abfa177",
-    "0eda4577ee3a55e3ab2531fc1be679d5f6de726faf51051b8cc6020068f324fe",
-    "45df72788a99937f4d3dbc6f86e45596a0c37760700eeeb695cd859a7de5d091",
-    "260e4c279c12c00984d724d7d9aaf25c418c7c40bb0dc9d1c043e60f0d0962f3",
-    "33fe7f6836fabc53ddff29afbc0743c3fc06a8e649b230d8cd85f247e5d3d877",
-    "a9fb25ad2f559ecf79266faff0347b8136638ac368b285070972e07ed604fd41",
-    "07efb140f2b4ee75f3a126571158028a91686307f78ab079278079886767fda4",
-    "ce51950029db88ef9eb23581463c70a7515728700cc886d7dc0d4db598530624",
-    "f26831da1a313e0ff431ed3efd6f5b552e3f4ca03c7aecf30bf7b6afb8b6e2b5",
     "bf6469c420c19ce17a81a70fdfbc775447296d5234e78e8e413e2fcf5eed0794",
     "35be727bb25cc80b12ae24be93f176ea4057eff6447f170009c44e9f214f4d75",
     "d63b775bc82a4eff178f655322a71c720d93ea3d38907149ae036e1ee298d106",
@@ -8002,51 +7989,22 @@
     "4babe83f0ce712f7204834057451e45f26fbf667a7d97071258fe2531e31e275",
     "b215e45e67db82462145584b8bf3f9740efb54b0fa5a0b9f25cbe0be6ca65e0c",
     "2b6eb772a9824c405ddbf6331ad72146fcd0d7815ae75d8fffe7c7c17ab5bed2",
-    "98dcca5c73616d0e6725ab70d8e18042fe210c1ec680f3c9671f254e97e921b8"
+    "98dcca5c73616d0e6725ab70d8e18042fe210c1ec680f3c9671f254e97e921b8",
+    "97faadaae2ab58bcea67d1871d45053337e2fa493861ddde24960809644e2529",
+    "8b662b2a0104e1ac1ef6b0276b1c773a5bd318aacead207a5b281c97c02b2f81",
+    "9c95ac3dfd78bbfc975327908fe119ec64edb98631293b46156e4341cc3b8215",
+    "86fc9173611def75f4acb89eba8edcd245cc3343e339f60d545b93ac3d1c17f8",
+    "23acf42bafdd177caaf1626a4fa9fac9554a679b11feef248bd166c4e83d5709",
+    "3abb129091d91b5aedce566055d8b1bc4ca0b4610131f7d16016f58dc1a3a39c",
+    "b00e922d1b6d25fdc7c1c2b4c069f9f60b64c8c3d7d53b300dc8adc1a1ec1240",
+    "5ee21445f42a47f3d5e1b40f2b838bb2c63e9a5ea762d14b72842ded57b0b537",
+    "0b3e386ae7db9552947559480df04cd76fbbfa2fcf15c554950fc24a02225177",
+    "3650426f1d9a947533c4863b9af92ab476c2a5f3dbe7aaaddc17df7ab70c2bbe",
+    "a96cc81f906334656187bafd472a5ba2ad7b338640a2fadaabcc67caa67b329c",
+    "3de433c04a3c86dd591bbd5335d803d8f1b81e4357fa8aa1936e8a5773169e14",
+    "995f3bb70734f5b11415d43f865b5bf070cdae805cb92b7659cf960b2184e44c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "OPENAI SAYS IT IS INTRODUCING TWO MODELS IN DAYBREAK: GPT-6.2 CYBER AND CYBER-CRITICAL",
-      "title_ko": "OPENAI는 DAYbreak에 두 가지 모델, 즉 GPT-6.2 사이버 및 사이버 중요 모델을 도입한다고 밝혀",
-      "url": "https://t.me/marketfeed/1100742",
-      "ts": 1797885342
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "국제유가 1% 가까이 상승…중동 유조선·정유시설 공격에 공급 불안",
-      "title_ko": "국제유가 1% 가까이 상승…중동 유조선·정유시설 공격에 공급 불안",
-      "url": "https://www.news1.kr/world/international-economy/6394445",
-      "ts": 1797885579
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump and Eisenkot are going to talk about Iran and Gaza - White House Official.",
-      "title_ko": "트럼프와 아이젠코트는 이란과 가자지구에 관해 이야기할 예정이다 - 백악관 관리",
-      "url": "https://www.financialjuice.com/News/9903623/Trump-and-Eisenkot-are-going-to-talk-about-Iran-and-Gaza---White-House-Official.aspx?xy=rss",
-      "ts": 1797885742
-    },
-    {
-      "source": "전자신문",
-      "title_en": "4일 서울 강남구 코엑스에서 열린 제63회 무역의 날 기념식에서 이정수 플리토 대표가 천만불 수출의 탑을 수상하고 사진촬영하고 있다. 플리토 제공",
-      "title_ko": "4일 서울 강남구 코엑스에서 열린 제63회 무역의 날 기념식에서 이정수 플리토 대표가 천만불 수출의 탑을 수상하고 사진촬영하고 있다. 플리토 제공",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUpVMk56UE1PZzZUaUR3Rkg1anNQWnVENUtyMElhcGpJYzFSUVAxTlB6MkdJUzd6QjNNSm81KzduakxjVXNKR1pYMVFWNUlaS3Qzc3RQNHRsTEg5MEtyUmd4VU1pRC9YQ3V2RDA2VUxXZTNmR1BpRU56eWRsZk5DSjd1bllabmUrbmRkZ2RzdGZBQitWMFJQOXdKVnl3YTU0Sm1TL24ycE1RRmxGV3NHMHV6b0Jla3NXV3g5NUdwQ0dsbTN3cUZsTy9ZMzhFdHFWL1JZOTc5UXpQaGRwZGcxYmZtKy9wc2pHZlNKRE1jakhxUlVwNWVmZlU5d3dRQTdUMTlSS1UxbTdicE4zd0dhT1BSSy81cWtoSjFabFZvbHpiUzEwNkhibXM1djNmWVlKOTQ3ZkJmMElaRG1nbmNMeVhuS2E4ZWdUQVpENlRZL3M3bU1MN2FSTVdiTmV1NzArNjNFOER0SGRSN0J6WmxWdzBZLzBpQXVWMXVWejFtdENLTFR3aW0vZG1ZWkRmbGFOMVpWanpCalJNOTk4dVJEUWNlckRtbXkwdFk2MXRaMjcvRUNUVy9IQU1iQ05GanZ5RDYvc2dMUUt4RlVLazI0ZUF5RHVVc1JjSXBsRDZ2YVJrSVN6WU9ST0puRzdJRVhoN3l0dkxLQzIwWU1jQVJJSitmcSs5MG5Oa3NxcXd0QlhMNnE4aFQzVldiT291cXNrSDIyZDE2VVpaSHBQNkgxZXR6NnBab2FrOFcvSjFlZG0wekVtQTF6MGk1Wm1GbXYwaUlJdVdTdzl1cHQ3dWc9",
-      "ts": 1797885774
-    },
-    {
-      "source": "전자신문",
-      "title_en": "한미약품·MPO, 장애 청소년 음악 인재 발굴…연 500만원 장학금 지원",
-      "title_ko": "한미약품·MPO, 장애 청소년 음악 인재 발굴…연 500만원 장학금 지원",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXRhcE9WVExnNkI4Y2RVNkprRFI2eUIyZmxGdEF3RHFxVmNpU1JOKzZ3a2tJdDlObDFiczNZR2FzZXo0aGpQcFFQWXRJOEFtcDh5K2NUZXROc0ticHZuTGtGSCs3Y3NEYTNJSG0zRzFsY0RJZGlOUWg5aFZZdi9abUdyM0RkYW9WTkd2cnB3NW93QURmRGZ4Zk52SGI3MzJvUkFDV09SY3g5ZTBoZ0xmcEp0K2IrWElOMGN3L0E0aEJDUXVBdWFVd3VFV01YN3ZEcExLT3dYYUpib0FWZzQyQ0lrOTJtZCszNTRDQUdkY0d5VmRBemJUaVFEaXJsQ3BqYXRqY1RwTEN4aVRIajl4aTcxdWh5NXhmMEE1MjB3alJ1WUNGWFdjR0NaNHk4MTBxUHhxOU1YOUZLVVZkYU1ydzlSZDBpUldzSmhlNmQ0WWJpVmFCY1ZscUQySnB2UT09",
-      "ts": 1797885903
-    },
-    {
-      "source": "전자신문",
-      "title_en": "6일 서울 중구 하나은행 딜링룸 본점 스크린에 코스피 등이 표시돼 있다. 이날 코스피는 장 초반 8% 이상 하락해 서킷 브레이커가 발동됐다. (사진=연합뉴스)",
-      "title_ko": "6일 서울 중구 하나은행 딜링룸 본점 스크린에 코스피 등이 표시돼 있다. 이날 코스피는 장 초반 8% 이상 하락해 서킷 브레이커가 발동됐다. (사진=연합뉴스)",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWZlNTVpUjhTVjIrRnJoZ0pLMzBTTnF1QVBpL1lVZWYxSllnOU1qTWw0b1ZLek91Y3RSUjVOOGZBQ09ES1phdVlXNnN6eTlVbFhJUHFPMzJqNmIvZ1ZwVkJEUm9kZEFITm1HSElncmRxczR5TStJWmZlZEt6VDF0SXlESklEY2VOYnl2ckJLSFh4NFhTdld5UkJ6RTUzeWQ0NEJubFpoYmRSWVNXZW01dU94RWJjdWF3YUVmakI4VDh3S01XN1o4dW1ieTdSMTEwUFpTU2NIRGRaWkt3S0ZXTDg3MWtNNU9UMDI1bGp1eGdiM2VuUGdobzRYY21xUGtxa1lYbTVIOU5VQVdQUC9jK25LajdPNy9OSnV2Y1B3MzhETWtLVWUxRzNYU2dZL3A3ckxmRCs5NkN0bkJnRWMzVjJPd0owOEJzd3NhQ3VHcFVQZGdsRGZvdHNjYy9TclBlRW9iTHN5b1hFdUhwei8ycklKZldVVnNDUTFFcWpVeEZ6aVlZYVljZGF1NXRnbXZPYTlrajQrcW54cWlFMWR5VEJXUVVXN2ROMm5LUUl6dm5qT3l4WGlVN01oZWM2bTA1VExOM2lBRldGaU5KK0JtNVhQR2ZOV2xNcmxPYkJ3b1Z3KzFkWTZUMkhIdTJSUHM2eUd2MVRub3dENEtPcmhmN0tUQklwcktGNDVpRnBwcm1oZ0hkd05BTjJLQ1FjWW9NamduWE5tNWlVNWZOczZPWG5sbG14VVZJVzhHdnhrelBIL3lCdlNqazd4cCt3Rmx1RnUxQ2plbEwxUERZSDRUQnRsdUVNZXA2cnk4amdvU1NRdEU9",
-      "ts": 1797885938
-    },
     {
       "source": "전자신문",
       "title_en": "포항 영일만 4산단에 위치한 포스코퓨처엠 포항 양극재 공장",
@@ -15004,6 +14962,48 @@
       "title_ko": "24 Seven, 인력 채용 기업 Ursus 인수",
       "url": "https://www.streetinsider.com/PRNewswire/24+Seven+Acquires+Staffing+Firm+Ursus/27504620.html",
       "ts": 1797944919
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EURCV, THE EURO STABLECOIN OF SOCIÉTÉ GÉNÉRALE, JUMPED FROM €170M TO €668M AFTER 500M TOKENS WERE MINTED ON 16 DEC, OVERTAKING CIRCLE'S EURC (€484M) FOR THE FIRST TIME.",
+      "title_ko": "소시에테 제네랄 유로 스테이블코인 'EURCV', 12월 16일 5억 토큰 발행으로 시총 6억 6,800만 유로 기록…서클 'EURC'(4억 8,400만 유로) 제치고 1위 등극",
+      "url": "https://t.me/marketfeed/1100956",
+      "ts": 1797944946
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CIRCLE COMMITS $300M TO VARIATIONAL PARTNERSHIP, BRINGING OMNI DERIVATIVES TRADING PLATFORM TO ARC BLOCKCHAIN",
+      "title_ko": "서클, 베리에이셔널과 3억 달러 규모 파트너십 체결…ARC 블록체인에 옴니 파생상품 거래 플랫폼 도입",
+      "url": "https://t.me/marketfeed/1100957",
+      "ts": 1797944949
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Chip Selloff Stalls Year-End Rally; Congress Passes China Chip Curbs; Trump to Meet Eisenkot",
+      "title_ko": "반도체 매도세에 연말 랠리 주춤… 미 의회, 대중국 반도체 규제안 통과… 트럼프, 아이젠콧과 회동 예정",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-22/bloomberg-brief-12-22-2026-video",
+      "ts": 1797945009
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Anthropic tests a two-week ‘speed limit’ on building smarter AI",
+      "title_ko": "앤스로픽, 더 똑똑한 AI 개발 위한 2주간의 ‘속도 제한’ 테스트 착수",
+      "url": "https://seekingalpha.com/news/4685640-anthropic-tests-a-two-week-speed-limit-on-building-smarter-ai?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797945012
+    },
+    {
+      "source": "매일경제",
+      "title_en": "시프코 인더스트리, 아크라인에 피인수..주당 32.34달러 현금",
+      "title_ko": "시프코 인더스트리, 아크라인에 피인수..주당 32.34달러 현금",
+      "url": "https://stock.mk.co.kr/news/view/1222176",
+      "ts": 1797945077
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: VANECK LAUNCHES TOKENIZED MONEY MARKET FUND ALLOWING STABLECOIN ISSUERS TO EARN DAILY YIELD ON IDLE CASH.",
+      "title_ko": "반에크, 스테이블코인 발행사 대상 유휴 자금 일일 수익 창출 토큰화 머니마켓펀드(MMF) 출시",
+      "url": "https://t.me/marketfeed/1100958",
+      "ts": 1797945080
     }
   ]
 }
