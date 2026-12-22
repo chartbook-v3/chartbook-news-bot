@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797948585,
+  "updated_at": 1797948751,
   "id_hashes": [
-    "ce5811264d30036b336132d2f6fddaf01ca3e23f30b30c1fe868aefdb93b357c",
-    "1f86c91603e3a1aea117f42a6c8bdbba6abf8b6ec8665373c6439e277cfb46b9",
-    "34798cf61e8396e57c1d2d23e8158f6397c6886d10738b03f752492f40acfbf0",
-    "e866ec94d42330f6858acf6f629e26689916410157b2aa7061d3dac49dc12b3d",
-    "bb5a4c8824226133e49a4d411b090be89ae50764bbff17ccf321afb78ecbac6d",
-    "0b7df63c311aaef77951e7b4a45c5519fbd207e6d2a08b6e8e40508a0f0596ea",
-    "073a5da207049ed1c8a7ad7a7cfce687e38e57dda3cbbe16d69a0d73ae36cc2f",
-    "2e13d8a1f05129616ef2518981e9eb5cb7d0e87e366e1ad0b4b9bcd3860d22f6",
-    "f56e4dec92f196b93d0b8af3b075d8ef71a04dd6805ee4dbb53457f1bf57c357",
-    "553f9adb413c50f386503abd1a65c258f7ce22baf702ab0a3b91073c79f93bc3",
-    "48c1df4d5bf64a709815c9a9fe81d646059271eba5495992c0a2ec20f3c72729",
-    "39b2c502de6a48d16bf720107741eebc604bab4dabfae3e1e78dc041e0fd42f2",
-    "b26e74189cebf3e9ec2b83d005b69ba385da8a21aa1cdddd94b24b993070dccc",
     "f5d2d1c8d249e7e8d2f466cb30aee220bab72b2762b091562ccc682f38e173c9",
     "dc01fde526440a10a8081ec3870163a15417ff0effa8dbbc038820e89fe1a825",
     "f41a6ae13515816e6cabc317f1ed29794deba0fdce9c92988d0c8fc1a26ce588",
@@ -4000,21 +3987,22 @@
     "a73c096ec9fc4e10f528cde5f15bf775d3c4c3d8b86fd6de534dab7c786cf32a",
     "3838ac1cd6b8c7a51f185047630377514360f6abd0dea1135032ff5fc8fcd3a6",
     "64d71bdc75a7cab6b42118d2e7489c96d6ea8eb904a6d142a7262b41a04eb0a8",
-    "584697e26d6aa3c85048d35940c01ab1496f01db20e23ee9ba366f6bf2110d11"
+    "584697e26d6aa3c85048d35940c01ab1496f01db20e23ee9ba366f6bf2110d11",
+    "571be7ae293e5dc9890c973164af0129e12fdc5ee46299c612a15d450b5e00b6",
+    "a090b2b570512dc77a22915bf0c14cca0176521037c67766b024dee09957560c",
+    "c1ba1242572d76fb83c43c9606a2a8765177dbad97d4b59d3bcbed67fa46d709",
+    "ca6e1679ad0ebc19d756a2e24e509cb16f5a9300956998ef82d57311b1f4db3b",
+    "3ac771437ab320409eeaa30507b3f845983b9b95b854bcc2179a5726be21be13",
+    "6f7f308da598261b5a77ad686cce2eb9c0db6067e6021c37ce1d418589b6f539",
+    "012a284a86ffab5cf066968892c0b33bc1bf823c1fac697d329c3ca9113a287a",
+    "6ca202341224bdf993e1c184c1a0579860a9568a26734e846708ff5af802d5c7",
+    "876981b39ba2af89fbd938268f7bf77fc0c8899cf7813ec12d43cfe2b9688577",
+    "3fcd5142af256c7449f850f4e0dcbeba747e8af76b4eb2ac99eb79170ecd2e40",
+    "a17cc77e6e10f382dab732e8e95d27f28d284dda39b03aa1b73a5501a8c74e28",
+    "db71f365fa288637c068aa39da5383ae80570887c275dd35f4b83c7d2d1396d0",
+    "aeb4b99d489d097f529b827baad3f6dd55e53e62ac4a540c16c0d3c2263d7ca9"
   ],
   "title_hashes": [
-    "e12822aa6175803c0094f47ec497b27d5d9caed72bbb35744aa1772f59c3efc8",
-    "7d6f9b205499686c00487f47c2ba0c618f2cbc7adea8eda68ec4bc0feb5c495a",
-    "3eee8eddf9a3f73ce9b4a5c96fd41b271df4e51d837d9c1aaeaffe35633051cc",
-    "24ac2d78149174f286954613b5087c1211c7c37ca950a00a2fd87e3a25f4e57c",
-    "8424562db60a32e0fdea515ec79cc49a16be199eac37fb69ec44664bf86d2a34",
-    "16abadd1bfec77d4b5c6283e140b3d59357cee9dd88e9e16664695c9849eb587",
-    "b31b068879b1abda6ae78cc310f64aa5c3d54dc4c0967a73086de4572a037195",
-    "286cfc01263ed43bb6d5ac743b86d0128a97d2dc0768840b8e0fd9c086b44bd9",
-    "c0d78736fcfd1a3322317b03d7e8c3af7973cff3fd0cbaf601cf826682877472",
-    "ddf6bab3c07c15f0addb82b0e19ebcd8eac328acc0ee3d198f8b854c9c40c263",
-    "8aebd44d1e021df4893d5876dda020f72258e08f8a52a06f52f2fbbb339d0a56",
-    "8fd21eb1d6e6f3359e142cea6032c4bd2a1d5e8674c196483ae503ce16702ebc",
     "9b87612843bf45c81edc7bae10544a69119a39dc42d45dbd7e63273110345324",
     "551e70bcb2e4f5445f60e163fa94a0ab079006b0a4898a8c8dc22cde210b5c94",
     "211ff10432a77ca686fdd0e3b83d0af1cf77e6f62fd6ed914f8ce9f2b4198e01",
@@ -8002,30 +7990,21 @@
     "e1ecb2f40de4572586c604c41b9e077dfa89cfd74af91299b1a1342ca3b465c3",
     "0cd207ae3ec2e04fe139843e0da4106ff9959a0e1716cb820fa65f2eab64ac8a",
     "cb31135f0bd9b27c4c36e5371eea780b6c1511ab508da1534c8c5af79d92af32",
-    "d0d13889d72048b73d1e77cd2478bf1b13e735b3c8562a07126f32aa39d7c637"
+    "d0d13889d72048b73d1e77cd2478bf1b13e735b3c8562a07126f32aa39d7c637",
+    "f05f955182ef501f488ca99015bbf55d19ac4efd1fc95f934061b7bf0057b488",
+    "51ec2857a0b37aa253cb4e892e64f354234fa8bdd512a0b38f0a9d30fed193dc",
+    "51a919a67cb54ece6d0766f50dcf106f92fdaa3af22f998cedf7ec2340b19292",
+    "0755d884ffe88b242fa1e7e7f3d4d7b306b492fd939c7c05615d5b967e1f866c",
+    "680b7101066df9794633834f8651084a20d15db3d9e3268351b466f365362efe",
+    "af2f650a787888321d6674ee7fd20d0814478f6b1c3062346a4f4f79a615eecb",
+    "4895ac9a1dc98ac89d8294af6da1976eeeb583589011a8a0b598fdb5e0eb023a",
+    "140bd1141abbedad30e4cc4179b53f123c8c9888ab76788c040bf3eac2d9cd3c",
+    "e8eb1b2b6fb50d8d4448e21922d676d36ebc3533e26b88fc4e8e1652b4ebc0e8",
+    "cad24946a83bf1ac455ae1fa1ea99c5933667b782fcf50e2912b3579d716137f",
+    "c0177a7f224b12917e18d695145d5bec084e91e4825e469abf6d708dcad51d93",
+    "611cc62e32d578557cd81b115cb7771e43ab989af9c5a12a859afbbe38a39771"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "title_ko": "Linux 7.4, AMD 그래픽 카드에 대한 HDMI 2.1 지원 출시",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "ts": 1797889490
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "[속보] 美하원, 반도체 수출통제 법안 가결…트럼프 대통령에 송부",
-      "title_ko": "[속보] 美하원, 반도체 수출통제 법안 가결…트럼프 대통령에 송부",
-      "url": "https://www.news1.kr/world/usa-canada/6394458",
-      "ts": 1797889518
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "First Half of SpaceX Double Catch Is Complete",
-      "title_ko": "SpaceX Double Catch의 전반전이 완료되었습니다",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/first-half-of-spacex-double-catch-is-complete-video",
-      "ts": 1797889647
-    },
     {
       "source": "Barron's",
       "title_en": "GM Stock Surges, Anthropic Falls After Nasdaq-100 Inclusion",
@@ -15004,6 +14983,27 @@
       "title_ko": "캐나다에 OPENAI 사무소 개설 - OPENAI",
       "url": "https://t.me/marketfeed/1100989",
       "ts": 1797948584
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Caterpillar’s AI-driven rally nearly evaporates as data center spending concerns mount",
+      "title_ko": "캐터필러, 데이터센터 투자 우려 부각에 AI 랠리 대부분 반납",
+      "url": "https://seekingalpha.com/news/4685699-caterpillar-s-ai-driven-rally-nearly-evaporates-as-data-center-spending-concerns-mount?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1797948677
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Disney Stock Is One of Wall Street’s Rare ‘AI-Safe’ Bets",
+      "title_ko": "디즈니, 월가에서 보기 드문 'AI 안전지대' 종목으로 부상",
+      "url": "https://www.barrons.com/articles/disney-stock-ai-safe-bet-7bea9f8d",
+      "ts": 1797948744
+    },
+    {
+      "source": "TIKR",
+      "title_en": "Opinion: AI’s Build-Out Is “Very Reminiscent” of Early-2000s Fiber. Nvidia and Its Biggest Buyers Should Remember How That Ended",
+      "title_ko": "칼럼: AI 인프라 구축, 2000년대 초반 광케이블 거품과 유사…엔비디아와 주요 고객사, 당시 결말 유의해야",
+      "url": "https://www.tikr.com/ko/blog/opinion-ais-build-out-is-very-reminiscent-of-early-2000s-fiber-nvidia-and-its-biggest-buyers-should-remember-how-that-ended",
+      "ts": 1797948750
     }
   ]
 }
