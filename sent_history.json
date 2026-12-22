@@ -1,17 +1,6 @@
 {
-  "updated_at": 1797935386,
+  "updated_at": 1797935558,
   "id_hashes": [
-    "6c87af735bd225f31dc88a4faa61ea7b74f2a5cdd25edfc28b8e41c2cf7b8f87",
-    "5a7ff95b335ab424ba1827625d1bc0cdc860811c4fe3d33449cadde75719efe7",
-    "957580aa5588e79bad90143307d0da09c85d9b1b94f058c2c6c21c3710f5878f",
-    "abb942c93e932286590c90dba3926bfb8483bffb137dfa360c0bd8a063bf584a",
-    "de91028754563bb6bbfa97c71e2a08867fb177d4793c92aaebc3e9b2cda237e0",
-    "b9113fdb2662b0bc280822abee41e003f87183cb90872ff68b658a7399df6746",
-    "bfb8f38748c6bec4bd954df40fd736e69070734c3b59c3379e92ac7790f2350c",
-    "7fc3ad7d0da645fa7c1e105ab912e7838e9e300a4fecef5e12a8221d284d96f6",
-    "0d0e7e4b144c1cba913471b048d98cbd9d9e4d4a7ea0bf85511b1d0e3b98a442",
-    "a8272ff6312453960712594755967108b9c6d46de9c52c1ddfbd0bb698f20674",
-    "8108a1d4b3b2a7104c772f2459437c16fcd9e873449b952f1f30a564ce8dfeb0",
     "7cc2bcfb9600d3fe149d93fc84ccdc09cb045b31e25bcf5bf32edae2b23e9889",
     "7a8b6a65b821480ff4bb1a1f25a7d9e521c117c62f0b13352f2640b0e80fe09f",
     "4a067124d29110866ef379f7c4e25cc392cfc1951eb73899f90323113c7af5ba",
@@ -4000,19 +3989,20 @@
     "76ba900143bda24ebff229c963a61a1246e15f09665e40871d3eeb8ed1c6dc49",
     "793206a234c42001e750997094d280e2801ffd43a562c3deff708bea79539454",
     "9ac8c5f94552ae89a0993dc29316e187edc2bb581d566879b9b2604c908f47d5",
-    "2231fca0e32c4cfa6e007f60baf18e4fcbc9d81f79b7cdd7b7495cc3d6b5f034"
+    "2231fca0e32c4cfa6e007f60baf18e4fcbc9d81f79b7cdd7b7495cc3d6b5f034",
+    "76aff912fae9c77f0c6ce67494f0be07edfc4c399eacffb665719725cbb9c4f0",
+    "ffad52c7bc538f1187946146de2b495fb1b6eaa62a876e753d5d23a5ca5003e6",
+    "1c6d276432e4c57d2da96206a0dd3b1da3d2ff8225b8aaa506788a8a0e837561",
+    "a7834d06697d17daac308fc2d847790db934f094d69bf0899ac47be535e541ff",
+    "c1b822f0e7580e1eb7307b292e03570ec100aeeae3ce886919e4f4f30e26cfb1",
+    "2362c4baa5787e14c53d17b9d8fcc76b8d7eb95a08ac499b806c75e47620cd35",
+    "0f1754f90d96a55911c77afe503531a7ad9138bdaae58483828895f90581b370",
+    "286147c5a7817aa33bb4d6dce3b1f8bf02947b7b48198252c4058c5bc0735add",
+    "5aaaec500ca9cb23ce1e9f371a406860ffe8d8fd8a9db8093d716eacdb3441cb",
+    "43021085302f8548b9b1eea07d5f1acb94a8bb15c88a43e409f16b2f4292175f",
+    "478bfe48d187e189bb899710ebbb8649716143375bc34d12ad79df6193465fcc"
   ],
   "title_hashes": [
-    "31412486c433650e1e5c5c2d161886406c881e99be85a7d4fb8fc60f945bbec5",
-    "33e3b60e26676e9a5fdee371b294452a12b75601431b6f8d8520247a0d6b0543",
-    "a6188f605110498c2cc92624d118e15e2061dc486cfdcbfa9dc04cae1bb35272",
-    "0c9a4b8878fdf956a0c8914fcd7914630b9ab85d08b28fc8e3df6e18baa35f4a",
-    "ed3ef72f4a1d1bd08d724d2277e159dcd2070eaa59d55d4707a69a1799e97f67",
-    "4dfa8815e6df0a8ce2c933ec728d2ed980e7b478702cbedefa5f577b4e1a155f",
-    "fff589e09d46c1009ba36de812c2a1ae801534a0d376a926c8a04daa5393b014",
-    "1c84b786517f7c57240320aba26ee852c8d8db65f708f20caecad1a39710aa51",
-    "3381d2e4006e1f6b44839023efd0a19722bd284c21cee5c9d60b24917f41882f",
-    "e9a30593b7c9ba993298965eaad5f8b6d0936c04da4f685ca41c2c5e2ce932fd",
     "65715e1ababcb8c010e4bf878264e9386894585a55f5e8d49fb3ee4e21451e72",
     "5254af5f3a4f01438c26ef6b0dc4bd7558b64760da3d92807f5196561548292a",
     "f5dc1ba5f2eca47ea709e252ecededce7acc029e099ab964c9770c2dce007e11",
@@ -8002,30 +7992,19 @@
     "6cc5cfee5cd8a2303757b8dfaaa13441a64684b72b502d13d524b9fa192834a2",
     "814d968aca67008b3ad461d747cc8cfb7afdd29730bbdd1b052dd2033c8c9c91",
     "8f88a157828c3120090401d4aa85984d44007bfa50855c9764416d762f8f6a8a",
-    "36a966090648ffa43e7208e6f26f1a58cc4b0d62a53d42908e263293a9a3d57d"
+    "36a966090648ffa43e7208e6f26f1a58cc4b0d62a53d42908e263293a9a3d57d",
+    "de541d8c735b21299f829556896338c4aa42685c98a4f3c9212a18af34125ade",
+    "e258e4592f008132087ddbf2d67198d924fa207bff9fb4df3d88f44877538951",
+    "2126a43ea25e18a1e4350f981f997fcca806c3f53bdab86760b0138cb269e919",
+    "bd8c5f7618cd082405899659add8415a00b556e495002c967d5f627aea8f0df3",
+    "3c1d20f6eeef1ce9c6bcdcce67f3baf9f9ccee666e21ef32748c03854351e52d",
+    "03d38e05a00225f18b645c244c39e8168555db77d29f297b80fdff410f282211",
+    "c9248f6c1b7d64b83d56a1ca1cfcaf032aed52bed5562eb71fc40976d5675b61",
+    "e0294ce2254ac9b291c3b0a2202e39b20fa27c990179e0a47e24e4d120193874",
+    "6dfbf758343b2f195193d7253acde4933b73d669fa1b6a55204a540cf210f903",
+    "50a7aac99b651285176e511122c22fc052d1fb8a674c50f4f05e928c37db1fe5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
-      "title_ko": "EU, 베네수엘라산 제품 관세 인하 착수…교역 급증 영향",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
-      "ts": 1797876989
-    },
-    {
-      "source": "NextPlatform",
-      "title_en": "As Goes The HBM Market, So Goes The AI Market",
-      "title_ko": "HBM 시장의 흐름이 곧 AI 시장의 향방 결정",
-      "url": "https://www.nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
-      "ts": 1797876996
-    },
-    {
-      "source": "TechCrunch",
-      "title_en": "Another AI employee leaves Google over frontier pacing concerns",
-      "title_ko": "구글, AI 개발 속도 우려로 또 다른 핵심 인력 퇴사",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "ts": 1797877022
-    },
     {
       "source": "Bloomberg",
       "title_en": "OpenAI Experimental AI Agent Goes Rogue And Is Shut Down",
@@ -15004,6 +14983,27 @@
       "title_ko": "데이비드 포추나토 순자산 및 내부자 거래 내역 (2026년 12월 22일 기준)",
       "url": "https://www.benzinga.com/sec/insider-trades/0002082564/david-fortunato",
       "ts": 1797935385
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$ANT | ANTHROPIC'S AI PAUSE ISN'T ACTUALLY SLOWING IT DOWN –",
+      "title_ko": "앤스로픽, AI 개발 일시 중단에도 속도 저하 없어",
+      "url": "https://t.me/marketfeed/1100923",
+      "ts": 1797935477
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Ledlink Optics strengthens automotive lens business and steps up AI cooling push",
+      "title_ko": "레드링크 옵틱스, 차량용 렌즈 사업 강화 및 AI 냉각 솔루션 확대 박차",
+      "url": "https://www.digitimes.com/news/a20261222PD228/ledlink-optics-automotive-lens-maker-cooling-business.html",
+      "ts": 1797935553
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "US Congress passes chip export control bill; Taiwan says foundries will comply",
+      "title_ko": "미 의회, 반도체 수출 통제 법안 통과…대만 \"파운드리 업계 준수 예정\"",
+      "url": "https://www.digitimes.com/news/a20261222PD235/moea-taiwan-chips-design-ai-chip.html?chid=10",
+      "ts": 1797935557
     }
   ]
 }
