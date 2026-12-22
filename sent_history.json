@@ -1,19 +1,6 @@
 {
-  "updated_at": 1797925208,
+  "updated_at": 1797925369,
   "id_hashes": [
-    "92e204e4e24c2590dfe4a0e49fbfcfb41bed21ca24c3d54f0ab4894e39491832",
-    "c0657f271d9c5acbe65114f7470f1cfd72ae44fdeeaa65c93442cd4270ee3fa4",
-    "5d947c4c789bc065d24ed5ca5fdbb4ec7280f88d78afb11d08a6926c07f3cded",
-    "f4ed4fa766cd57b7ab2237e53ef0078341f156982ec9a0fa54513154f2d341ae",
-    "a82d3dec7d2b262a2027294621e550b2f055bc7377fa62b46999e9dc9bd749c4",
-    "dc294693711fc8bbdd67606a43b17e7310ce4957e72e7fa2426ddf2f23d9fccb",
-    "bf89dc183890059ca813dc4fa51e9db7e2ee286cb67d67c6512046c510cea4dd",
-    "b5274cc7c606e3559c987bb8316879f9e833eccd47de34acd0ec0db96c91aba6",
-    "a29854f30ce8504643db0ca9bd33dc20218e9b87e1d7e626c76b7924977eb10f",
-    "b654145e2daa35d6419ff22309304410368a8f5de1334ab0849a2fa8c279bf7c",
-    "b8a731330b990a473d234d0d0421a7e52d7b218b0a7bc0fbdef95dd92c34b5b2",
-    "8a7ee1cb812bfbc300526a1ada0651e7d521f0bf5a3b27f4b3a435e9084bbcfc",
-    "9dafb940c3f254cb15a7482163baa12195cdcb439c0919cfe9a59d4de467507b",
     "5d01bfadcb8ee96bc24ef8d6a13b1ef01d507884bafe700435cafac0b1fc9ef6",
     "460730a499c4659facca1a46d3b329af8b3cf993d937532b97729a11c6353954",
     "1440b48744f68255cc3ec011f084e70542152474afb29901fe98d7491021e2ba",
@@ -4000,23 +3987,22 @@
     "d7952dd5450bbd67dff4a3629fd1dda80d865e83f9a5adbb897880868ad13c92",
     "d743a876c464652ec018120f1b9dc6390474704ad2bc365bb0f0b748248ffad9",
     "802f962c5c8ffadb6ef567665f3479a340f974e4d52e435399810a72c6f5d47e",
-    "f918f00598f4c3d4dd6fc102daeec8497af67ce8866e78ea8f9c45d3ac3905fd"
+    "f918f00598f4c3d4dd6fc102daeec8497af67ce8866e78ea8f9c45d3ac3905fd",
+    "5e3c5a795b4acf2beef90420150633d8edfa2b054a2f1ba05e3cb09f27e7e04c",
+    "8d4bd17a2efc8716d7ca438d61f686f9da2871feea0d3ff0e5504182edf8a775",
+    "6c9decb855aae8380d06989980f7672270c33f2fb3961c2b1d8dc7fb2b809551",
+    "e487ca03d65f98eedfda8aad0bf3981972f4d6e6197beb62d039e40203b22a06",
+    "b600cecedbb8e8573dfc7f6c550b8dd9f5350398e4f1a8b7f60b644f5c2a0843",
+    "1e0f57f5ec5cdc6d9032b3c04bd24d9e32693a767b96dc3e3fce77bbc27a9223",
+    "87b07b34094bfcfff8c32a29e0b6433053f101bd9d894832e4ad33e538e6a984",
+    "b8d58797350e1f42d5c5918fb16271d16e6cdefef5347ad5be51d84d3bdbdb3c",
+    "6651a826ca25b6ee965aa0e6f2bdbef232d36d7187ad5a1f5cf5c30d1d1293da",
+    "fd9ce51d09b534a36f984620b39d784185079b4cd027c7e0970d44210ca6022b",
+    "3cf0402f54513fe49cc9fbaf0d7757ee12805ba041a5e1f8eb21781788327839",
+    "9bdb7f48502faa74ab29ee4bacbb650efec9537fad6da91f84963663f492a867",
+    "95c24f2e8b1b5cf4ce118ab5876a7a3cb7b10e2b0271b0813f05ce4ec67c1802"
   ],
   "title_hashes": [
-    "5010f872b02bfa73bcde40523a91f9a3f4e5e760bc87abe4653044ff384b6d3d",
-    "101ead425c789b67ddb542b63268d5fae9dd4203b67c5c791a98e52d6e87f503",
-    "b43b5ac47f1757964f90ae979857c924c2541d359ad2a650ff61b7a1837f608f",
-    "2fd3daae5af91e04baaeccbc5b8df86557b4a7c4cc3abdac52c9383df93e31cf",
-    "ea7a4d98e336139c9e5b2c54ca7a330305ea27da91a7c0780257243c6ee8e302",
-    "d2b4d53938bcd22e82cc17dd36c315f9e937104d0a8b848f4b9015bb1fe6217d",
-    "a6a9b1441c9acc72f7d8a0d79e10fc5a4d411815549247c6ab5254f2574e918a",
-    "1232931a14a374d6e7e25e237796aab2be10499b6c9dc2453369a371671f54f5",
-    "95cec895b919e54b551b48eaa80f48bcc156d08a5b4c9942ad359a7c91737445",
-    "8a25a053d8a02cbe8fbe5448db7ecf307563ca4e60e6f8bedba09501ae981b9c",
-    "34c6268edb7bf4dcf846bc30d34c3af3d0c9bde962b5a09e907ea75400d629e8",
-    "0af1b9dee9f42dd6c5cab26c226ea55c8fb8800aec170e3bd47a19db602bd561",
-    "9fa35ff86013079c3a5b0914709447baee5b94a181e012effb63467b767fa85e",
-    "7feee8eb6007f9ca8e5cb1792b2bc70afeb8dc406b27ddd95b6144f3f5572889",
     "599ce9eda065c1884f324abc5c5a5162008073b2fb4222df807b6bcb2b1ce09e",
     "632d99a68085266d8524df349e683066b7ea0ae9a9f021168605761bcff6ca69",
     "f753e4a276387828a4405bb63dae45716b1ac2cf348e5eb542fc14e24638c994",
@@ -8002,30 +7988,23 @@
     "4dc6982e6b275cf37aae5b3f9f2d3ad993c83ca69b560122ae7495a8f54c705b",
     "d479324bf003c4f77946a9bc89eb6993e6e67d6ef43c09fc7d8fc2f26fb51743",
     "15e0118f121ded3155c73e26cbfe9ecf551555a262281ce4b88ba605405a9f8e",
-    "753473ce934f54391c8c736f364dd90d4b95603eb9573221f2f1d4cc37212fa9"
+    "753473ce934f54391c8c736f364dd90d4b95603eb9573221f2f1d4cc37212fa9",
+    "ea05db3fa5802f11be6da1e1bfc1bfac3dfc7cc146a5fad55bec43e7403092ed",
+    "d56670787c20ea716803e62ab01a110f5140c1d4413544c1c749b4c710f522c2",
+    "ff821f36fde9781444fdd985bf06d2b3daf3bc1880dba6874fb75fbe028093fe",
+    "b979716ca0dcee5ea6de0ccf9368a096e2b52f1e62bb0ba0d6c3dfa9a8a3617d",
+    "4ff74696413fb0b8be56f40b5825a6bbc19f2aa34da1b42914e247915b46ac05",
+    "6ab01ba7467d96c4a2a04cd6c025649e3335379c75b9732f107d1e036cc46e4e",
+    "8b7713961e0506c7f288719674f58ec0995a4011e78b0cd56b319f933cee63c7",
+    "ff3af7b7463940e48380af4438672788573f7f67debda6746fafebb5476e771b",
+    "7682d2f6afa7b6818c37e9bfe00c1673c7782b5c951bd25c2b9f02a93b00a4f8",
+    "d9387de6aaba76430a4c8bbf390b724ea780960b62f06a2ecf8db9e35f3c15f7",
+    "07647c87b05d6d64b06463c7f4030e147b1ac9e513095bfa0d8e31b333f6db9c",
+    "1b53a68856c5a7548b5d432f6aae0d19007b68fb330a8cc2d999c714319f3c0f",
+    "176fdf9f8b916645699da1da1daeb05f6a3f04413f451224e928a8d0ecdf39ad",
+    "d668a85853ecc8d32c32f43865f4b7cd51e99a9b2d155914db9ed1e6495dbcc8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Important Notice to Long-Term Shareholders of Erasca, Inc. (NASDAQ: ERAS); Lincoln Educational Services Corporation (NASDAQ: LINC); Millrose Properties, Inc. (NYSE: MRP); and Unicycive Therapeutics, I",
-      "title_ko": "Erasca, Inc.(NASDAQ: ERAS)의 장기 주주를 위한 중요 공지; 링컨 교육 서비스 공사(NASDAQ: LINC); Millrose Properties, Inc.(NYSE: MRP); 및 단발성 치료제, I",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Important+Notice+to+Long-Term+Shareholders+of+Erasca%2C+Inc.+%28NASDAQ%3A+ERAS%29%3B+Lincoln+Educational+Services+Corporation+%28NASDAQ%3A+LINC%29%3B+Millrose+Properties%2C+Inc.+%28NYSE%3A+MRP%29%3B+and+Unicycive+Therapeutics%2C+I/27500331.html",
-      "ts": 1797866943
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "The hardware and software reasons for photographers to choose iPhone over Android",
-      "title_ko": "사진작가가 Android 대신 iPhone을 선택하는 하드웨어 및 소프트웨어 이유",
-      "url": "https://9to5mac.com/2026/12/21/the-hardware-and-software-reasons-for-photographers-to-choose-iphone-over-android/",
-      "ts": 1797866950
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 AMERICAN WORKERS NOW EARN LESS THAN HALF OF US GDP FOR THE FIRST TIME SINCE THE GREAT DEPRESSION.",
-      "title_ko": "JUST IN: 🇺🇸 미국 근로자의 소득은 대공황 이후 처음으로 미국 GDP의 절반 미만입니다",
-      "url": "https://t.me/marketfeed/1100647",
-      "ts": 1797867004
-    },
     {
       "source": "매일경제",
       "title_en": "망고슈티컬스, 그랜드애셋 인수 의향서 체결 후 지분 희석 우려에 투자자 관심 집중",
@@ -15004,6 +14983,27 @@
       "title_ko": "중수청 압수수색받은 한화오션 “삼성重 기술 자료 받지 않았다”",
       "url": "https://biz.chosun.com/industry/company/2026/12/22/W7U3JLZLHZBV5PACXNFZ6WYDV4/",
       "ts": 1797925207
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "[게시판] 개인정보위, 주요 기업·기관 CPO와 정책간담회",
+      "title_ko": "[게시판] 개인정보위, 주요 기업·기관 CPO와 정책간담회",
+      "url": "https://www.yna.co.kr/view/AKR20261222138100530",
+      "ts": 1797925361
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "비민주당 계열 공동대표단 \"호남 반도체 환영, 원주민 대책 필요\"",
+      "title_ko": "비민주당 계열 공동대표단 \"호남 반도체 환영, 원주민 대책 필요\"",
+      "url": "https://www.news1.kr/local/gwangju-jeonnam/6395490",
+      "ts": 1797925364
+    },
+    {
+      "source": "데일리안",
+      "title_en": "민간 우주산업 키우려면…STEPI, 정부 역할 4단계 전환 제안",
+      "title_ko": "민간 우주산업 키우려면…STEPI, 정부 역할 4단계 전환 제안",
+      "url": "https://www.dailian.co.kr/news/view/1730685/%EB%AF%BC%EA%B0%84-%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85-%ED%82%A4%EC%9A%B0%EB%A0%A4%EB%A9%B4STEPI-%EC%A0%95%EB%B6%80-2026",
+      "ts": 1797925368
     }
   ]
 }
