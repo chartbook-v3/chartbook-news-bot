@@ -1,10 +1,6 @@
 {
-  "updated_at": 1797997999,
+  "updated_at": 1797998154,
   "id_hashes": [
-    "60eae80f53f08f7f7a4e493fabef386fa1adf5d4f749f103855ba44ca9fe6a5b",
-    "b51cb2c76c4ba9b2c3d2ba38191c43519b4f9ec4661d9b45d77da4b6900d3309",
-    "69bcd39434e4b8946d9f23c7b3e212254156b30bcf89c7e8d1bc1626affd6081",
-    "04656720b2fd831bc9432c7925bed441adb71f9a89eb81961f7f577652184fa3",
     "bcd30861edc86807fb33e35392262b4768c25ecb9f4249a8b25fdfef695e60be",
     "82d38de5bc19fd4a8c6a34433c938706512c3e375fa61688cf386a779feb1b4a",
     "6126e8a8b2b356516a72b8db78bfe76c19708ab81149ff4474f1328367e96cd0",
@@ -4000,12 +3996,13 @@
     "5eb1b29c1aa6b092de7f7d3c5c871a6bdb51f94355504323bad32a99a6ea4018",
     "ed5a8165014bd6b8baa54b8ccc432fb0c7b26caf025e0e97b20d2f54b0398510",
     "28fca49d9107e71e36a5c0720aefe712deaa9721464f9c91ac6d861945b4d4b7",
-    "a4e7a8eff8357c3f13c243a9817daf5d80a79e5000da3db32db9e91a291a5c2f"
+    "a4e7a8eff8357c3f13c243a9817daf5d80a79e5000da3db32db9e91a291a5c2f",
+    "a17c70ab94463aba75a42155b1bf0165aa79029fc6bd62e13ea198139ffeab14",
+    "69c804b7e6fcec0fed866783a7848eec06e92906111a82405187208e5e1f191e",
+    "3799cee08fda926e827d108288d8758654f4026c508ca1b844ed3aab3f1c4bf2",
+    "d15ac01fb88bdab04f2e51f6d8ea4ea7e58d0165a84fd6a13c88ed0d621ee839"
   ],
   "title_hashes": [
-    "ee285b74164cacd1663554726ace5baba628725d5b4f79e046e3ea7aae3f3ce9",
-    "179d1e0e4398815b08db8ad61cf3aa61607c80351c7e830046f3e3b2a7fba58a",
-    "de064f229adfa3c908660113125e379e7a60d15acf317da1c7544a168de1d2ef",
     "55c22723e4e00c9e4fdaf12d166b46f2b3c558ebfeda22d41d280b1ffc74c439",
     "ad9f5c640936585a560e10ee37ae65f4a1e3247048a2066b5ad649282a1c0977",
     "c5d797f7eec65cb8c9142897163aacc6f808c3d201a2a91135edd78de5969821",
@@ -8002,16 +7999,12 @@
     "76e7fc8cebc682647e8ea7702ca15a94302baf87a52dfaf1921f525eabf12522",
     "9f820623e495870ff00b75548e16c5b22cc974690fdb2182d6004461600bc588",
     "5acde3cf685b3967e92b70a167bbb9f0545151a3a29df18aad5498a8d414340f",
-    "032276b63bb271115cc511130db5030a4e72de60d87b814081cdd8908409363e"
+    "032276b63bb271115cc511130db5030a4e72de60d87b814081cdd8908409363e",
+    "af8d7cceddf45d261abfa55f8f35f7ba9127497f141d2c119fab449b454a7db5",
+    "7f2d251ba75e06bbec45f25cde66695284890e4975e71b78cad10d964d5cd24e",
+    "5fc1beac96bf47befd516cd5d3cd911d6664dd5cf396fc94f45fe42050d1ca65"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-      "title_ko": "스페이스X, 스타십 비행서 사상 첫 로켓 회수 시도",
-      "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/",
-      "ts": 1797934416
-    },
     {
       "source": "서울경제",
       "title_en": "또 갈린 삼성전자 하반기 성과급…메모리 100%·가전 12.5%",
@@ -15004,6 +14997,13 @@
       "title_ko": "데이터센터 광통신 수요 늘지만…중소형주 매도 압력",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517155",
       "ts": 1797997998
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Thai Startup’s IPO Defies Worst Listing Slump in 24 Years",
+      "title_ko": "태국 스타트업 IPO, 24년 만에 최악의 상장 부진 극복",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+      "ts": 1797998153
     }
   ]
 }
