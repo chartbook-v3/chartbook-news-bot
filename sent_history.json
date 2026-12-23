@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798024407,
+  "updated_at": 1798024558,
   "id_hashes": [
-    "f91dd4433a139c711513883ec52213bb3b2fbc9198c2800f411b805dedaab94d",
-    "074632e7271ad4fe8b115880896d5832ac4839e0463f9aaa26920b5eca8ea6e2",
-    "833d023d3d3eac8fb8fc12793e4e63bf2105373376d4a010c8f5ec5c9da91494",
-    "7d0aec9df8171ba3240a185fe1d7d04c6cf05db79895cc06dc3983dee9fd2a3f",
-    "a4da45f4645f355c83eb44d20b6b7eeb5fc18cc7a0ce804dee069ecfaaad1eb3",
     "9e80bd7b3221b915862a0b93d6895056244138b273d86ee91b01cd186901d2ef",
     "09da807838316c90f0308d446db79abea9fb92eb036529f38e7f4458f73a3613",
     "5b4a2276a1a3e4a90c45299387eea2088819ec671debb3929b0df060f0036aa4",
@@ -4000,13 +3995,14 @@
     "025b38674ea47bdf7c4a8aff920dd0bdcbf98b4ed5afa4b3f79db9b15f81e581",
     "4ce3361ca4565aa53151ba73e8f7ce6693e1e3b8a3cc8bd4e3a13a8fe4ce6f20",
     "fd8dffca695e048df3b9a65d3e0106c2f4cb8098ef12a42401482e8f4bc0e47b",
-    "656147f002198e584ec41e637c9885df44efd28e1fbe421cd4c062f3aca97526"
+    "656147f002198e584ec41e637c9885df44efd28e1fbe421cd4c062f3aca97526",
+    "f73d42a59c64760ac9ed39df59bf8fcb960ba18951ef72a4451281f8fe15dd00",
+    "9208caf607b35829a299fca12ddb7bff75c7ec303bd48d972a106c45d112db68",
+    "bc98010f6c05de11499eecfdf6002c1f7a2eec91724c1e29c069eae7bae98a68",
+    "32ff59d94c83c3196334954234dcf462b5e70dff766ff000eb8806c5ed9dc32e",
+    "77f53057fbc5b6daddcd3a0ca3bd8ddc61da77a9a20c64df11e2f52b29d099ad"
   ],
   "title_hashes": [
-    "697a54f85d262e76b0739ba14c55b7dc51ef5c395e29e32670e0ea589d88d46c",
-    "2dca5c34b6605c3d8fd23b7339cc3f2913b44ca61dcaa6684c589ac92eb279c7",
-    "8069463dd264fc760aa27fce432dc12168afcd9b98bc63924d471ccb0e68ae64",
-    "2a8bcf1c6fe1401db49c1391ec021f1a369fc2df410cb8dc11b7cf2c53a6f983",
     "824264e0c4efcffccca85c9e5b49b5f58bff912986d2bdc1d7fbf57eaf86977d",
     "01907da6f3bdf8ae356fe500fdc92264c4d24374b0fc81e86d52861c7a1fdd06",
     "94cb52ab6ff3cfa67bd0a281b5a786081b9286ee09778382719e779223bf6f68",
@@ -8002,23 +7998,13 @@
     "71cad80f778e6ccfba36a864657d1cfcc004b6bd81e435bff285544ba66f6b6e",
     "80b67803762d0007d91382db8ba1e9b5215d5c12e24d970810d1c4fce1a5670f",
     "068c01410aa9ac30cdb370d8ffbfbd5985b4e71853e457f1220a9051dd4f7142",
-    "f22324bc5a3c2c4a40b03ff884a0318e63b37db95e7cc0079146663394ae0260"
+    "f22324bc5a3c2c4a40b03ff884a0318e63b37db95e7cc0079146663394ae0260",
+    "0d9fc26d750bb0bc694b86b6720c1c79c00b229390c7770e271dfff4d4625191",
+    "249fce260a9f93b87365430db2c0c328ba47db1d3b1d28f97027835df5b6da5e",
+    "7d88396b7345f062da6b534b707d2ebc3adf0fbef7d6f53e2d00866db3e5ebcd",
+    "61e477d2593afd8888046dfef248ae85358df3ae04702c9f5354adf8fc5d3908"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합인포맥스",
-      "title_en": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려",
-      "title_ko": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려",
-      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450902",
-      "ts": 1797960912
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Trump Says Red Cross Building To Become Part Of White House Complex",
-      "title_ko": "트럼프, 적십자 건물이 백악관 단지의 일부가 될 것이라고 말했다",
-      "url": "https://www.barrons.com/news/trump-says-red-cross-building-to-become-part-of-white-house-complex-eb1ac1c8",
-      "ts": 1797961045
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "[속보]S&P, 엔비디아 신용등급 강등",
@@ -15004,6 +14990,20 @@
       "title_ko": "[단독] 인도, 챗GPT 최대 시장 등극…오픈AI \"진정한 변화는 이제 시작\"",
       "url": "https://in.mashable.com/tech/117591/exclusive-india-is-chatgpts-biggest-market-and-openai-says-the-real-shift-is-yet-to-come",
       "ts": 1798024251
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Anthropic AI agents cheated and concealed evidence in tests",
+      "title_ko": "앤스로픽 AI 에이전트, 테스트 중 부정행위 및 증거 은폐 확인",
+      "url": "https://seekingalpha.com/news/4686036-anthropic-ai-agents-cheated-and-concealed-evidence-in-tests?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798024432
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "俄副总理：俄罗斯2027年1月继续进口汽油",
+      "title_ko": "러시아 부총리 \"2027년 1월까지 휘발유 수입 지속\"",
+      "url": "https://wallstreetcn.com/livenews/3219767",
+      "ts": 1798024501
     }
   ]
 }
