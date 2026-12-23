@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798052913,
+  "updated_at": 1798053072,
   "id_hashes": [
-    "e9c7c8d85c313c86ce1fccc19b6d8381e63e0b9d11334e9281d5526e05ac6427",
-    "3af4a95f0f6b1006a2d65202e763e4bc44b646c4ea6d4e165441b66cdd8d3b67",
-    "c9dbb81eadfed030054ec60dbcfb1f247b74d0b58360ec3b2c034fe56b7657fd",
-    "ae6cda31bd0425894c5cbc721671c1aa910286a9015d3dd77770db04a122f43f",
-    "788b391553b5bf000638172ab8b4da0aa93873ff1bff7bab91bbf6f865577a7f",
-    "0d9be318777ebac44da14f312ff91871998de8dc9771d2d86295ce649852c86e",
     "9e8878cd04f24c9258e3bfc6d97745fa72084aa6588d7a17b42607b05a019d46",
     "7704473be9f5b2fa4d9a0c5e8e5e97d2a9e47a197b2145e505c57f8209e5b34c",
     "89a3d7d04e6e937becd5afea1684f8fec87a035ceb07048704945d9b8d1d7be7",
@@ -4000,17 +3994,15 @@
     "a8de73b10cb4071cd5543318d90c3fa21d5dcea40e62f83adc258c0054626b53",
     "b32496dd4b40fefbc848802df7ede39b3545241739e3f26b96696049848a8459",
     "3b7978c5eda26fa96e0e084b59a0b96db50533f69479af86ec6903ed8346b64f",
-    "29c34a2e5b0ed621a604d397635a977464fc48fe8ccadc455409f41a771164cb"
+    "29c34a2e5b0ed621a604d397635a977464fc48fe8ccadc455409f41a771164cb",
+    "992c0f3304b76ffd4a923e166df45975c0f4de3cbd4f19a432d2c4968c93d7c4",
+    "543cc1d40c7b45cc9ba0271cddf67ccf94b96a1bf56dc8630750a081e3f1e158",
+    "083921ffc8f011bd1735c54b81c866b1de6907d721aead0a141a16fbf669bfc5",
+    "009be24a2caaf6904a6e274cc2f166eafac6ff08395c294f949d2dd3cc65b9c1",
+    "7b2dd2ad7e6a980561ebc0d309c1a37dcfeb3a50541d5dbb58fbbdc8156ec594",
+    "179d12076f61e73f12811e73433ca2de9122951bc4024c3837a49e768eee7c2f"
   ],
   "title_hashes": [
-    "fe7aa6850af782c1132338b570bc225a6e515df8effb957157063b51cc51874c",
-    "37b09c297b88e2b29ab701b1e500a64fb0219b009fe51556b1ee1a5f94fb8f05",
-    "330333ca19ac5bcb77dd240ec3a9fe1399a806575fe06f0747ec9848d944aabc",
-    "41599361b1bb41e0b5acfb826032da729380359446d5145d1e7d1a55a74938dc",
-    "9eb5db5218b103b443c6a84a4d0252e1147e0a4e2ed1c97820ebdb5a022ac744",
-    "64331291407ed4d1e1521b1e38f380c077a4cd737106def3164203f115c71e93",
-    "dbe099eb5b1121d13d5698309468186fbd5d693d4fc79b2605893c1ae149abc1",
-    "bc97d1af98b2d0417123b72b32160bf417ad5719ff95491cc9b678c142cc6bef",
     "783b9817658f862e358e2077d8d88419fdba7333699e24866d5a4c9803ed63df",
     "a553d49373cb5c72f8039cf959c4feb2ab6f2dd52e2d9d30b53a5c69cb467292",
     "65e3120acafb0b25e2f1275195dbc77fa10f80e9823fbadade1b97263fd17b0f",
@@ -8002,16 +7994,17 @@
     "b4800f1dcc39f70c410efa1f8df780a0bbcf571effa9ca5b2f5cd98ac2e1bc95",
     "ad5f7833e50e7467fbc754629199f756b5420efa8ffe2520d18573cc1e4da0e3",
     "e2f3fedc2b0a8d32bc77d093a5828c2e0c1ab20462104708a930a8fcd46f34b3",
-    "9744cc8f1bc79a509b59aa85d27d7f4763ba68f1fe8ee0ff1893fe977945cc68"
+    "9744cc8f1bc79a509b59aa85d27d7f4763ba68f1fe8ee0ff1893fe977945cc68",
+    "295f6388e3935fd3d92b49922371bc5514fef7d7559499568c2ff94e3959cb69",
+    "b03d1ff6c08976e0ce21490c3c3b0e09e9c568672ccd8a1081f3c2674ba5118d",
+    "48d8a3b746cffafca529f1611b5d2d96ccaf7cf9227c3e4c154be6d0022e4cb6",
+    "ff9435a8564d22a676ad5cd102e5a013cae4eb9ec4cc75242dcec92c3dd6dc3b",
+    "32de041f47474a50f48020819d85c59fd98946edacf771f5e25ba8d6b11467b0",
+    "bb9a5fdcec096948311f8ec1f45da1399ed677802e85e329d24d5f628df46892",
+    "d2d98557661ab5045c52cebe6cc4bd3ec03a32a1e7c425865670d8342fa76b71",
+    "6faad3ff68e3affbfb0315520a2dd7e81fcb64b1a84b4cd7505499ea2ef92e7d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "리브스메드, 수술로봇 '스타크' 품목허가 재신청…임상 근거 보강",
-      "title_ko": "리브스메드, 수술로봇 '스타크' 품목허가 재신청…임상 근거 보강",
-      "url": "https://www.news1.kr/bio/healthcare/6396083",
-      "ts": 1797986877
-    },
     {
       "source": "지디넷코리아",
       "title_en": "SKT·싱텔, 6G 시대 '업링크' 주목…로봇·자율주행 제어 핵심",
@@ -15004,6 +14997,13 @@
       "title_ko": "단독: 마이크로소프트 지원 AI 기업 CEO, 중국과의 AI 경쟁 경고",
       "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers",
       "ts": 1798052639
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
+      "title_ko": "macOS 27.3, 로지텍 마우스·키보드 사용자 대상 경고 메시지 표시",
+      "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
+      "ts": 1798053071
     }
   ]
 }
