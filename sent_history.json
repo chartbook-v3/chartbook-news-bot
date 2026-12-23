@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798018701,
+  "updated_at": 1798018868,
   "id_hashes": [
-    "3f3f2d06a23bd7f8b6979e116319f5b6d6ac88ad425d11412ceeb630312de313",
-    "d4972e6de4e5f72dcb67367f0eb1fdd793ad9c66fe317b41eff345bda6fd8c05",
-    "290c9a075a50c2d7bd03fda10b8bc5cd673d87ce2b9917da5d236ba2de9d5f26",
-    "941cde12e553fbcb12b56886c866a490ceaddb893a7d593a42edd211a39ea06b",
-    "1d3b476077254327076765a7c6a398bb40ecc8607e128ca94b768c9205e1d5de",
-    "d7d198c189b4aebb7b9eb2d1d7d77b4eeac6a191b905f6b929c8bde54431ec7b",
     "b7657ce4cadb32b82677dc9b927daa50a758b0c8adc459b943a36b126475ad79",
     "a74e78c06ade407954a006d34a9c1dbc31e056ecab31fad7b0d46fdf4521fc94",
     "48a6d6104fbe155f5eee8053b0c651ce80ac4870c5f2f995527ad9b271bd9b2d",
@@ -4000,15 +3994,15 @@
     "64a3c612170e586f48b374f519f5c8a9cfb595eb96cea2b55e36c89a64316584",
     "332dcb2e7483aed4f46fc64bb98cb25f3c578d2fef44dd8b1666bd27205c11e4",
     "d82b590077bfbfb607c832c8b76767e11b60333e87d509a95af6f8e604cb5d8a",
-    "92c143af73907d474e7181dd3b02d8bbc2ddedcfd9debf6d56d8ffd517a11071"
+    "92c143af73907d474e7181dd3b02d8bbc2ddedcfd9debf6d56d8ffd517a11071",
+    "fcf3dc3fcd92b272c2740d37ea8ab680108d7cc39aa15b57e33d2ec0396aeab7",
+    "db7bfe54d90c8449465a86d281040f5e70d7628b831067ea28a6a5e28cfbb875",
+    "d2e44752cc4b4ca120e25bbe67f87d6c374f957ccea24426a3afde296a8c4e94",
+    "a9dd5bac44748e929ec42a703c4883e0bb2483032e3cfec2f63ff8fc9149743f",
+    "7bb66638c982fa2c660db3359f8e9012b23ee9a8064ffb72259677c40b84b5a2",
+    "0f6f2b3804094eea6235a218358495bce45235d6be6bb71f553e66188dccc15d"
   ],
   "title_hashes": [
-    "62a1f49599ba5752e906308db2c159cb4a976f56de5ad45e2f356f8344b12ef2",
-    "56442b2378867753118ad4fc02b13547a27825e11cd3a587c5ea4d330df71899",
-    "212251b87a5616402b9ba598a0f7ad677db34af31dd7f98376679cf1f54405b4",
-    "ff3fc4e0793e849a7105651510710034750f3289126b167582a252378cfcb077",
-    "db8539db4c943eb4cbe03dff6fe2aef1d181b924a1cf73ed9b6fd691ddffb317",
-    "73f2d3819bc130fa318ff3a314fecabeaac60e4fe707433d03df02a22fd5de1f",
     "6c0a1c3c8a41a8b146d36d665b02010e30e31dc4a8e89dc8ce91288f641208a7",
     "ec6a6f1ce1a675ea915d4acfa30759e949190ac8d63be444dda9d760fcf55930",
     "27e95333cf657377a9c4b3efc0f528e92b9c4218415a59ea41fb4092d3817653",
@@ -8002,30 +7996,15 @@
     "c63b1d57f9737d957b09a7f2e5d0bc18f97b6e7f64f91b2ac64ec48932ea1dae",
     "fd9311331ab3b130701f2aa3b2efecfbf4ab520d00f8e685bf72ab09305d6b4f",
     "7d6e8ed81a16ead5ec9d0db0470d6a4fad556dcf6495b511f820077d7f77b571",
-    "478ca2696d89f2d4c5cf3214fd502fc5f4b11acf554d0c0d7c3d600e90ca16d7"
+    "478ca2696d89f2d4c5cf3214fd502fc5f4b11acf554d0c0d7c3d600e90ca16d7",
+    "19d1414fa510b115dc563c938aab6c8868934137f63d422cb823678990a87007",
+    "66476c219b976b70bd94bc00e0842b3242ffe688ed424d5ffc7ecac952c173ef",
+    "62b84b678e8c50833e119b6fbc657409a2c5ddb8d986fadfa068f0e425056bd1",
+    "aac5f4e73cbe13aa1d8dc1072b6996cbac625ae4ce8abbd8369f724948b2fe68",
+    "4d121376f4d45018df21b63fab626b143fc76aaef5dcdb88cf3719b43a44f0a6",
+    "fc7d1062f04cad83e034157450931ee4b10c5c32afc2927845bd188e7082fdbc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇬🇧 UK ADMITS HACKERS COULD SELL TAXPAYERS' PERSONAL INFORMATION ON THE DARK WEB FOLLOWING CYBERATTACK.",
-      "title_ko": "영국 정부, 사이버 공격으로 납세자 개인정보 다크웹 유출 가능성 인정",
-      "url": "https://t.me/marketfeed/1101028",
-      "ts": 1797955768
-    },
-    {
-      "source": "The Information",
-      "title_en": "Anthropic Pilots “Speed Limit” On Self-Improving AI",
-      "title_ko": "앤스로픽, 자가 학습 AI 대상 '속도 제한' 파일럿 도입",
-      "url": "https://www.theinformation.com/briefings/anthropic-pilots-speed-limit-self-improving-ai",
-      "ts": 1797955926
-    },
-    {
-      "source": "The Verge",
-      "title_en": "Google DeepMind says its new AI security system blocks agentic attacks before they happen.",
-      "title_ko": "구글 딥마인드, 신규 AI 보안 시스템으로 에이전트 공격 사전 차단 성공",
-      "url": "https://www.theverge.com/tech/1061014/google-deepmind-says-its-new-ai-security-system-blocks-agentic-attacks-before-they-happen",
-      "ts": 1797955930
-    },
     {
       "source": "CNBC",
       "title_en": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
@@ -15004,6 +14983,27 @@
       "title_ko": "IMF \"우크라이나 부채 지속 불가능\"...러시아와 휴전 앞두고 경고",
       "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
       "ts": 1798018700
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Japan Moves to Curb Shareholder Rights Amid Activist Concerns",
+      "title_ko": "일본, 행동주의 투자자 우려에 주주 권리 제한 움직임",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
+      "ts": 1798018861
+    },
+    {
+      "source": "디일렉",
+      "title_en": "공장 로봇도 챗GPT가 더 잘 움직였다…로봇 특화 AI의 8배 성능",
+      "title_ko": "공장 로봇도 챗GPT가 더 잘 움직였다…로봇 특화 AI의 8배 성능",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67349",
+      "ts": 1798018864
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TOYOTA SAYS NO SPECIFIC COLLABORATION DECISIONS MADE AND IT IS NOT CURRENTLY WEIGHING A CAPITAL TIE-UP, RESPONDING TO NIKKEI REPORT ON POSSIBLE NISSAN ENGINE SUPPLY AND CAPITAL DEAL",
+      "title_ko": "도요타 \"닛산 엔진 공급 및 자본 제휴 논의 사실무근\" 공식 입장 발표",
+      "url": "https://t.me/marketfeed/1101286",
+      "ts": 1798018867
     }
   ]
 }
