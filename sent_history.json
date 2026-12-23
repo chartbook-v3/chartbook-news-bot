@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798028759,
+  "updated_at": 1798028913,
   "id_hashes": [
-    "0093052aaf1f7d95f38e659883f478283542748443321830bc47f0e67c44fefb",
-    "045f4459320059d2f47f2a8c8a74655dbe22c90a0312925dceeb4ce44b5205e9",
-    "c174ab0ff44e10e08666fc50917779a7169b1a5068e40dac771d1a80acc3726c",
-    "c4892614d8a61a8525b52269ea660faca4010fae5ea492b9256e4f1a0d709e93",
     "7c3f8a603f4b3ce23e77493610f85db0202662efa7607352a8e51380112e5f0d",
     "3a05c5442662a8717899ac8c9d1fd325ce2d67414e21d6ecba531d20457b787e",
     "0c51511a2a39bec1822248c5aa9b43d097f11916a04df829ce84426e17780f66",
@@ -4000,13 +3996,13 @@
     "3d95370144ec26a899d17298872df2d3f7ac92b01fc2efe08c345fa18393c32e",
     "0b91078d924a4ae53660ca202a1b36eb309fd73b27856cbb3fee43f88fd9230a",
     "b205cf9ae7e8a438fba973d6c211f7b39102712eb00227aa8126dfad05772cb3",
-    "648becce51c5ebc26ad0ec0f7f81fdcc5ed48de04e97cc676814ade243cc240e"
+    "648becce51c5ebc26ad0ec0f7f81fdcc5ed48de04e97cc676814ade243cc240e",
+    "2e3e1a91709533433726c5e8ce992543933a5f0c2843f7a1f135dff5e58a5cc5",
+    "fad34e8082b1c3c34edc622f5f22a92449fe6b0ada6683103e628b5d57dee8a8",
+    "d638b38a38d2c06b10172fa88e376a95a0f21213a975fa2abe0e7b1fd49d5c19",
+    "79e0f705cc9832948cc36d676b3f4f440d94d052730c5664b0fb308542da85d2"
   ],
   "title_hashes": [
-    "52dcf60d82941cfd4c34e1fb165d7ada5225c70f22bdb1ca4b60d4295d3b3eff",
-    "a1ccf5232d10a19aa043b50d964b6f51ff399383a818ce5aa871f20f2a9ca709",
-    "50372e8179f25152fc3a86aee017d60343bf9606a8766698d2b94746b7c8e2a5",
-    "881ce8e9845c3b8e643b5e61b97334114077b0f082fac0550777f3c2fc8bc832",
     "61566abf3a731a298b0a249fbd09c4f2391b7b056f37cd00dddabc46ea3f91b1",
     "c9ff8f5875c3c4361057f1b801fb5ce3a9ad3a15cb5c127edf5a257765174038",
     "f8fc7abc1ae4c94b043db96a4080a38a82ac31d850ce0d84687929652360bc0e",
@@ -8002,16 +7998,13 @@
     "438bb2579ec18365064ae926df3fd1b803368ac9818760a3689b8b8c12fd8475",
     "44bbf16be007317fac8ac7c2c99addf39f310f5f319f75eb065efdad2558e9d8",
     "11beb996a0482d3d6ef84f95c993d25dac80fe86d514bc967c007d439d581b48",
-    "28dfda1b76ca39ed6ff9e4124fbb5742a861108071db373608f81e3ed7ec57c3"
+    "28dfda1b76ca39ed6ff9e4124fbb5742a861108071db373608f81e3ed7ec57c3",
+    "3d5eba5f45d8f0f9ccd93884f4e4672330ba0d0a0b2ade6815ff12e4b3c3fc34",
+    "39959dae17c1b9faa84d490ec9a39d7ee77ec7862d940ecccc1ea0e7f2fd8d69",
+    "0cab92ecc9e0c0a9a4164d1c262cb55c48680a166741ab18f50f939037e809e4",
+    "b0722ab13ca3afb421fc9f319b9883192841eb3d335cb7fec6009ff59e82b4e1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-      "title_ko": "인피니티, 모든 AI 모델을 모든 칩에서 구동하는 최초의 범용 모델 컴파일러 '이그니션' 공개",
-      "url": "https://www.streetinsider.com/Business+Wire/Infinity+Unveils+Ignition%2C+the+First+Universal+Model+Compiler%2C+Bringing+Any+AI+Model+to+Any+AI+Chip+from+Day+Zero/27506620.html",
-      "ts": 1797966827
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "BlackBerry rallies 15% in six sessions, yet Wall Street sticks to hold",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아, 황인성 CEO 비상 계획 발표 속 신용등급 강등",
       "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64399188/nvidia-credit-rating-succession-plan",
       "ts": 1798028758
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
+      "title_ko": "미 FTC, 아동 보호 실패에 따른 '치명적 결과' 책임 물어 로블록스 제소",
+      "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
+      "ts": 1798028793
     }
   ]
 }
