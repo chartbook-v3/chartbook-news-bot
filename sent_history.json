@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798059000,
+  "updated_at": 1798059172,
   "id_hashes": [
-    "e381c9f9f26913019b1f67bd3733c40855698b19617bf780fea59729fd5cfbda",
-    "085c1b1663398d93df80e7d9803ce910dfe156c00880559bfa34ca770d50a854",
-    "7cea198a2d458649338b9096587da873f7349c14448a76bed4560be3a39fc6ef",
-    "ea5397d98a6373159dd32cd176c77a604b160f67e4a11ad182a5486de6882501",
-    "aa79bd8bdb0bc740e3c84fba401a89aad2c44c021eff4ade7da7f2ed911c009f",
-    "50f0d1ee62b1cef13ff405694566ff35a671a45655e5932ca425186742969424",
-    "074abc1d7dc2767e4af546c9e30dad2c663ecf51286cf0a45a02cbc718bf3774",
     "5641b17d57fb64636c5390a996b8e34deb29d677e8785b1a76eca0e9379d690b",
     "91286bb8ee00a1ba8b004bbc86a6dc4a9eb8381fa8c08bae3de7f55509bacf77",
     "08f2be92e79b72acbee692f539982812cefe8bfdc34dc743f55fcfac5548fc92",
@@ -4000,15 +3993,16 @@
     "f77063bddd3b9e36799078ff960a749d02187f417d242caab2831bfcad16b739",
     "9bce5d2ccaa1e4f9da4d724ade2f23f1bcc0a7ca61caf8d250e8b9f89b77275c",
     "463956d3c8f2de3b5b32d4a01a349dfb2021012ae008bcb0cdda125ad59b9b74",
-    "988f2aa2684a941ed296b7442f53ab7c90106e7bf30f9d5d41c46cbbe3ad6af6"
+    "988f2aa2684a941ed296b7442f53ab7c90106e7bf30f9d5d41c46cbbe3ad6af6",
+    "4c363110f46009531e9a2e0616ad017f6e6dbc93f996748c6de5b3624bc36e98",
+    "5ea32b0fead2a5489a7b25ce811991e6f522398b17da034b55c81e8846a63162",
+    "84b59d6977f3dbd728594e6354175f379361dfd35a84c4ddd03c493d023a11bb",
+    "a6eb8779d1b021564d763afa7a2e2dc7c6ef2874feff580c9093dced7de35627",
+    "95d50a5ec6669c4553a49e853001081b2529be467f1ca3a2ee43f1a97c98b3b5",
+    "ee70636b2292d4eb5eb9e5908d5fc739a9f86f26748e08f952b7d24f8cdc9ae5",
+    "9bf2dbbd53fc5f4ba91710e53ede29e7e5c9a82b35ab8c53b7bad47ece3a7752"
   ],
   "title_hashes": [
-    "6d326d7115399e873be08c9a5bd7e2f14cd6f6fa719f9d07f4de85397d696f76",
-    "c8ba7053b712ba7699979e80991747d969e4e1f80db7e5e2463d5cb06fe7e313",
-    "d634d79ec1a9922d755283ebc8de25319b490cf90f0688be9fee95d6057730f6",
-    "9369495ae399650b0cf46d5d19c6db4128e833d2b035e4e312ba16ddafabb846",
-    "52a3cf7a1682f7baa042e589b05e9042c1a4367f7d3759772d7306582d4d7dfb",
-    "cfd63b7203668eeaced89e8fa3cd3ce181f9a3ddb59e1951b25d9beb64af8184",
     "0cb61eb7b11d9150af983a85b4cfe60c653994938ae0ad780972374926e42fd7",
     "71b2653c2a675c1e028d423cafce2415a054c6ec4611d4f03498ef234bc2c8b4",
     "2141fdc7cb17a46fad02721a993d4c7acdc40bd804afd524a3a4d4a25312d031",
@@ -8002,30 +7996,15 @@
     "bd1474a98eccb51479d04115b15c2c0ff73e662ad868984d5d30ff290cbace19",
     "1e3ab6980b214f4d27f10fe80370c16761dbe0e55dd55c027b6b7f8658098114",
     "574fbd90a9c8e2d5a531759acee3c9f736415cce32bc576f44ac0530596f791a",
-    "3b5bf8716ee9cd922deb3278b816b1b5d55b29726af74ae4e1a7ea66467d3aba"
+    "3b5bf8716ee9cd922deb3278b816b1b5d55b29726af74ae4e1a7ea66467d3aba",
+    "c113c454a4ae62f741c58475f6880ff0647e2fe02d3933a693a10cfec220ec6c",
+    "16e17810e3303a27d7f82a7741c3cad723265292070c7c0e59f6f46c6a754e79",
+    "5826991df1c3c56cd8e4fc5521b4991702af25702c07f57dd0d668a874a25c1e",
+    "9724cd468f0b4eb65c7330cf72d261d366937af2c7e8fd1a9aebfeb31a8e8cea",
+    "81442b8036ab1196c97096b9afd16bb5c3f015da7d37160ae1c8c186f0460050",
+    "a4b9eb43522dc6d2408dcd24cb2a3cdef0287e62587d8d46acf474b213e20038"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "PBOC CONDUCTS 117 BILLION YUAN OVERNIGHT REVERSE REPOS AT 1.25%",
-      "title_ko": "PBOC, 1.25% 금리로 1,170억 위안의 익일 역RP 거래 실시",
-      "url": "https://t.me/marketfeed/1101187",
-      "ts": 1797989253
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "PBOC CONDUCTS OPEN MARKET OPERATIONS TO DRAIN 130 BILLION YUAN NET",
-      "title_ko": "PBOC, 공개시장 운영으로 1300억 위안 순 유출",
-      "url": "https://t.me/marketfeed/1101188",
-      "ts": 1797989256
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "현대차그룹, 개발자 콘퍼런스 '플레오스 27' 참가자 모집",
-      "title_ko": "현대차그룹, 개발자 콘퍼런스 '플레오스 27' 참가자 모집",
-      "url": "https://www.news1.kr/industry/auto-industry/6396175",
-      "ts": 1797989313
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "稀土永磁板块高开，英洛华涨停，九菱科技、中科磁业、天和磁材、金力永磁、英思特跟涨。",
@@ -15004,6 +14983,27 @@
       "title_ko": "유가 하락으로 인플레이션 3년래 최고치. 에너지 ETF의 의미",
       "url": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64420732/inflation-hits-3-year-high-as-oil-prices-slide-what-it-means-for-energy-etfs",
       "ts": 1798058845
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MOC IMBALANCE: S&P 500: +153 MLN",
+      "title_ko": "대차대조표 규모: S&P 500: +1억 5300만",
+      "url": "https://t.me/marketfeed/1101510",
+      "ts": 1798059105
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Uruguay Hikes Key Rate to 6.25% Amid Above Target Inflation",
+      "title_ko": "우루과이, 목표 인플레이션 속에서 주요 금리를 6.25%로 인상",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/uruguay-hikes-key-rate-to-6-25-amid-above-target-inflation",
+      "ts": 1798059169
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Treasury's Bessent: US and China have agreed to a six-month extension of the Busan agreement to July 10th, 2027.",
+      "title_ko": "미국 재무부: 미국과 중국이 부산협정을 2027년 7월 10일까지 6개월 연장하기로 합의",
+      "url": "https://www.financialjuice.com/News/9906586/US-Treasurys-Bessent-US-and-China-have-agreed-to-a-six-month-extension-of-the-Busan-agreement-to-July-10th-2027.aspx?xy=rss",
+      "ts": 1798059171
     }
   ]
 }
