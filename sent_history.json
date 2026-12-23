@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798043010,
+  "updated_at": 1798043182,
   "id_hashes": [
-    "58d8e67b248caf8847a2fe503223a81ce7c4d1445ce423b3fc7b0db290992f12",
-    "3324da53348de41d07d0cd08125afd2618606b6951d4e81d983a2cd3f7ca7269",
-    "d911ac1c2f9d6e7df87e5abc5c025a74345d67e144185b37b21fbe32974776a1",
-    "5c238e8324578ae21e7f55123eb3f7b9e09df93ad737b52e9d9c56706bc2b7ef",
     "a11604826e3c029ceff639eada7bc64bb1e9dd2c1c0590ca2d6a4dc45be77b96",
     "bf29dbd1e1566ad1645e0297e2855eac116eb8ccac45a0e7d50b2a3664b770a9",
     "78f80ea862f258f5be9a507502fb3efd2481eabdc8147bfeb142bfb7fc94cf3f",
@@ -4000,13 +3996,13 @@
     "4b7dcb1cab61409a9279c104a6cd34e5b314032fad21fb3293a67bd01acb4ef0",
     "d01c467b931fddafb4366810bc82723a7e9526cd58dce55f052c6382d88e91c8",
     "175d824426e0d856d4e727e890e759a64cc587b1ec3240434683ffa073e916bf",
-    "e9614db9aea2f13c65796a054a9313d5ad6f53790c0af315e3399b343a406e61"
+    "e9614db9aea2f13c65796a054a9313d5ad6f53790c0af315e3399b343a406e61",
+    "b72bf520178f6e57ed5fa7c956914d71cf9b380dc9630fa9c23b128f1a7dc920",
+    "5a634d786b133d597f26ceb92de50793d27fbee14ef4524143abadd49b6be8e7",
+    "1074c8e470e496efc524c5bc10e7bed4771e2a7631170f35ec9ed2a19d3419c7",
+    "a3b0b7206524f3396c452b0018bc07f934cc94210bb71693a1e8f665d6f6688e"
   ],
   "title_hashes": [
-    "5d0dcdbc833d1d7253f478f2b1144ed7fb194ed4925f1513dddc593c42668d31",
-    "9c5086f7bbbeda86ff741293fa41b061a71609b5f60aeec6dabdb9af2664997a",
-    "19140ba6189064586e0633c87b8183d531162dbfa37f0f4a2898ba111f81dc62",
-    "d81bad86a2141785921acd2932b635fcda7c4b1dfd9cf6ed012173eab927caf1",
     "6d48d4660c7e06d4d5d6274db3d97d3163893359ca47de44ef3d11bd7409ca25",
     "963280d97959751434b1db418024230611d6b6a218385f1323359b2fcf72649b",
     "7ab6bf1dc8d297f70d2207b38e94cd38f63f971c05b1b524a1ef6c7da67725cd",
@@ -8002,23 +7998,13 @@
     "9b993be66c3cbdc12f7fbeba031feac47e4e3cfddd2d0c41e54eb570e8ec0358",
     "11d36b7c5536912c6a6a8aa3811477c9eb1c3892dda7553e3e082f0e2fcc54d6",
     "d6b1c2fe7d2be7cbe62d921285e9f1aec9b034da95daa2e51fa5c6edb800999f",
-    "31fdff5ea27b073037f37c99740450fcc371fb62630130be03deccd628a94194"
+    "31fdff5ea27b073037f37c99740450fcc371fb62630130be03deccd628a94194",
+    "51eb354f76499a6fdb30e51af137b795ec3ef04a2f43b8ffaa7297cb21799967",
+    "69fa3bed338cb7f5ca7717afaceca8715a2e336dfe6e8ad8eefbd7e99ad0d74e",
+    "730c0307dd9917f04327606e90a37de4699a84c9b6f356fd5765812799947e7c",
+    "a2731bb4c3962c1fbdb71e489f401f7f041b678551f78859f8f14cdbd733f848"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "삼성바이오에피스, 삼중타깃 비만 유전자치료 기술 연구",
-      "title_ko": "삼성바이오에피스, 삼중타깃 비만 유전자치료 기술 연구",
-      "url": "https://www.yna.co.kr/view/AKR20261222037000017",
-      "ts": 1797980687
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Dynamic Aerospace plans reverse split to pursue Nasdaq listing",
-      "title_ko": "Dynamic Aerospace plans reverse split to pursue Nasdaq listing",
-      "url": "https://seekingalpha.com/news/4685983-dynamic-aerospace-plans-reverse-split-to-pursue-nasdaq-listing?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797980691
-    },
     {
       "source": "한국정경신문",
       "title_en": "한화시스템, 군 전술통신 후속 연구 돌입..2030년까지 핵심기술 3종 개발",
@@ -15004,6 +14990,20 @@
       "title_ko": "ECB 슈나벨 위원 \"ECB, 인플레이션 압력 너무 늦게 인식\" - FAZ",
       "url": "https://t.me/marketfeed/1101407",
       "ts": 1798042883
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia — substation lags threaten goals despite 300 gigawatts of power capacity",
+      "title_ko": "중국 내몽골 34GW 규모 AI 데이터센터 구축, 전력망 병목 현상으로 지연…300GW 전력 용량에도 변전소 부족 발목",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
+      "ts": 1798043047
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Third oil tanker attacked off Iraq's Basra port - Security and port sources",
+      "title_ko": "이라크 바스라항 인근서 세 번째 유조선 피격 - 보안 및 항만 소식통",
+      "url": "https://www.financialjuice.com/News/9906336/Third-oil-tanker-attacked-off-Iraqs-Basra-port---Security-and-port-sources.aspx?xy=rss",
+      "ts": 1798043181
     }
   ]
 }
