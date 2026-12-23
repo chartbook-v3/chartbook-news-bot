@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798058535,
+  "updated_at": 1798058690,
   "id_hashes": [
-    "946fcdcbcba4e4c9b480f7e4958d1d610e07a79449e4376fbaffcdc80c57d509",
-    "69cc2d1828e7f28f3973f83b9360d90a3e148a59096650b95c06053f58536792",
-    "4c95326c4db67ce9c0e8df14f5b7a42b0e9e4253ce0349a997a1b0de1413aeef",
     "c23132618a3839b196e00f75c9c1d80f3bb4b3be9d2172bf138310ea5deb904c",
     "330a5f974001e3351b375420419b685aa6533a605bad22ae83f834d462267c5c",
     "b0ee0a4caad951be8c73bdff4bb45e42c663ecd3f0b510eb503d1c9b9bd6962d",
@@ -4000,12 +3997,12 @@
     "ca8333c4bba98bce388e19b3c9bdb08cdbc480455832f460a0a250e9441cf803",
     "110f6c00b8bcec934f4f697118c0d9a892415cbca7f5cab613a6958050d1b3f3",
     "77753bc21ffb6f78a7ab7638caffe7eb0311649c5846523d56fbf7ec43cabbdf",
-    "0d171348247c1ea48bbd3267955f66684a6cf7a135952839d763ea6b9dda8c76"
+    "0d171348247c1ea48bbd3267955f66684a6cf7a135952839d763ea6b9dda8c76",
+    "5436aaae791be0198f157129179eaab2713f908b2f6ea93ee6e50f0bf2287c77",
+    "02bbd47d20009366575d0cdb1c133f0252acac37cd8de34cf46457ddec6b5f34",
+    "93c6d09c3079cdea22abcc900a451542b43ef1f046d5b3d28f96acda2b2d9e43"
   ],
   "title_hashes": [
-    "c4493f14651d7c5a7fc8b86ec0e91d72583c81b6e7112cd83137c44524ee7dd9",
-    "2fdd9a259d95e04c4e579c3b560dd195d11a333576366859294325eb1d312812",
-    "7b51723e01ebca1e63139d8c6f76de4da79a42f00665eb7db846b61691227704",
     "282907e0d68bed366c3bc210623abe91e54df314c11b13bb2ee78b3f2703f8a1",
     "4dea5e680c086708b87dbecadd4eec7fd7ba72cb7756f3166c0d7f17c08f54c8",
     "64e2070889664c834121ba957217873831af5551aaff43c23367fd5fa173a493",
@@ -8002,16 +7999,12 @@
     "533acc79bbb8b01e4d5f21a9b39453a8848956baf1e6d957e0dc080788fa6322",
     "4b2b8fb8653fcdaf6f547573d4b8074e3216bc330b4701e7def4e16732597bb7",
     "e3bb376746b7bfc2560813b619276c87b8fb4c77dc1b1353ad794f4be6b4576e",
-    "4da9262d2a99f9d1e40bf16a94c1a37053087e3bc9b98dfee5e5db799d4299e1"
+    "4da9262d2a99f9d1e40bf16a94c1a37053087e3bc9b98dfee5e5db799d4299e1",
+    "d37dfaeb9c9323b8dffcfe5993ce2e7ec2c33146beaa77f617ef33824484f885",
+    "7e2fb700aa84f95b5052108c8c6547221f045bb6060bba9a9d0bc16e78d95304",
+    "08837ed4c4167329a7dfa3477655d342fae161f4ff89e78a5fd3154aea039be1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SURVEY ESTIMATES THE CHINESE YUAN FIXING AT 6.7065",
-      "title_ko": "설문조사에서는 중국 위안화 환율이 6.7065로 추정됩니다",
-      "url": "https://t.me/marketfeed/1101183",
-      "ts": 1797989246
-    },
     {
       "source": "MarketFeed",
       "title_en": "YUAN FIXING SURVEY SHOWS RANGE BETWEEN 6.7051 AND 6.7072",
@@ -15004,6 +14997,13 @@
       "title_ko": "테슬라, 운전대 없는 ‘사이버캡’ 첫 고객 인도…구매자 집까지 자율주행",
       "url": "https://www.ddaily.co.kr/page/view/2026122405340249382",
       "ts": 1798058226
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "周三（12月23日）纽约尾盘，美元兑日元涨0.1%，报161.84日元，日内交投区间为161.51-161.95日元，亚太早盘微跌刷新日低，随后持续上扬，美国PCE通胀数据出炉后延续平缓上涨的走势、00:17刷新日高，之...",
+      "title_ko": "수요일(12월 23일) 뉴욕 장 후반 거래에서 미국 달러화는 일본 엔화 대비 0.1% 상승한 161.84엔을 기록했으며 장중 거래 범위는 161.51-161.95엔입니다. 아시아태평양 지역은 거래 초반 소폭 하락해 일일 최저치를 기록한 뒤 계속 상승했다. 미국 PCE 인플레이션 데이터 발표 이후 완만한 상승세를 이어가며 00:17에 일일 최고치를 경신한 후..",
+      "url": "https://wallstreetcn.com/livenews/3219986",
+      "ts": 1798058626
     }
   ]
 }
