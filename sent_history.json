@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798068183,
+  "updated_at": 1798068338,
   "id_hashes": [
-    "29d67ddc4142d09f5ee42a31695bf0667a53da0a14313424fd3a1a4829e481cd",
-    "ff0cd30b1584e34f8420a757ae48fdd2c889b914515324a7bac9a93a504b9fd2",
-    "32123e5810460e7b6e7acf6e4ea932dc7208ec8cca7d067926366a02e15ab9c6",
-    "5f2fe5b623757e02dc11d081efa1ce98e2596ad33130be94d921901ef71bd375",
-    "a855230966d5c7dcc6fe02c15b86e4c48346b76010c63202f62ec563cb4ec858",
-    "d36bcc03a88110716acb0f116a19a72095e5cd015283f17b9499fc78407d3401",
-    "5201c1f85e9e27240164690ada53910807e854ab49afb4d8060d51b4f549f891",
     "f9ee9f3800e34bd5b9712a3cf484905a85b6cb22cd7dcde54ad1f38d16404ce7",
     "d8b2400503e1e0e2315e7d0ced7a1fec1464511ea687466b8718d107178811f5",
     "fdaaf1d110d39b5bb84a7dbf6a20a20e964d177acb255cae55ce479fd3164438",
@@ -4000,16 +3993,16 @@
     "45f55d37882e219e708f002789f17105e0ce718d67df572b8b64c74a6e484b0c",
     "4fad08529903283b5eef5fd62a0230cec6df1f1981e536587ac89bf17c6df64d",
     "f2a618107fa3b81eae6f6c80825e56baa625a028c6071cdf6d4e97ebe6e04ae4",
-    "8747836ecb7125c0c5c14f49509d79354a3ead1bf09b621635cb45b5044b8e3c"
+    "8747836ecb7125c0c5c14f49509d79354a3ead1bf09b621635cb45b5044b8e3c",
+    "620357691ac53dd34c00c1b9d9c472a4cb18d7234644f12d408ff6353d8a1711",
+    "e66af1b2e5c9a3093267bb184f3d710ce0b33b88e53369e74da89541aad54d84",
+    "177858e605f4fe89db237ad5d33a216f816d155cd12555bcc893a3badbf101b6",
+    "c628860de880bffa9a02307ed0e333d98a4e4843d338b1bed144a8b2144b7187",
+    "e1bdc6970317bad3e0499189f1ded8e3c1b36542ffe7ce1ab606d1aa8886d3eb",
+    "514cfd0af83abae6177ff7a00e2affc95ae0a007394bd50fa092aeee7da0eaca",
+    "a30a5c97e720f7b15426fbb597b8d86fca3a708bac648acf36efb3b4cd5abf88"
   ],
   "title_hashes": [
-    "1415b5d725d2ddfc7a20eb4c09cf7d89188b2a8539090d99905b03929516a2b4",
-    "0c55bf1e35154118d755c90fb286709e12aaf61a5f8ff7cbb7f2893b64d01366",
-    "63025b157fa9d39f60871647370e8103da8d83bc7b4d84047a4b7c011e855f5a",
-    "fd316d7c4e2d676670af776d6971ea8b08451a9cf4de8351b7a5aa6e71f8a8db",
-    "b660b5f6d19de4c558e143d04645ada6c5c3cfebb6d48b1c74313706f4e7a792",
-    "d351558486c272161cb432d6b750276125c3a207b5085e6fda684ca2509197a7",
-    "aedfa5cb9b21dd0aa3ca07fba7ef9526d63115ae9a8956f0cce053edd2ca4caa",
     "747ca22f287e32db3c942900466574b66c62dc06fe953beb9d0bd57ede581380",
     "a7517aed7c36214e43748454a0c7395b4b5af902602bf782e2b8a33c12f8d3fb",
     "863ebaded23cd5d875cb7c7db662647e632507da928af4db937deed13902267f",
@@ -8002,23 +7995,16 @@
     "9a059623813ce1e4fd2a21e290c6caa0e88a8fdd833428d98d629ffcbed4098f",
     "fc3a5ffaaf0080636ed9fb991c8f58cd08ce65b285bca073862620e2a25ea251",
     "e216a2bc68a400acf0b7e88a3046e5010cde5ab909d2885efdd5683e63a45bd4",
-    "178520f7cc7c144db453923adaf1c90f99085e18769dc9d3c0d3f3627a0a2bdf"
+    "178520f7cc7c144db453923adaf1c90f99085e18769dc9d3c0d3f3627a0a2bdf",
+    "619920a2acb07c1858705ad776ff0edaa1be2586ce031e3a75652b304a639c16",
+    "4b1cba1dc77ce317073d6535b59d8e5e5c85b8b09c9774ff0e0adc08215b546b",
+    "c06c44c0aea164f1f7086e3baa0e72c99c9f3eca4ca3437740c65d31d8261bcf",
+    "2a2692dd68e4dc373e284621767c27fcdba866646d30630d3d3c291b3a778d40",
+    "253b4841ec4f1fd3fe55027a9a2e759c95359e955a8454d03f730ac1c192db2d",
+    "98f7deac49c5e6c9a95c998d3ade13504042784af45a25b9d1eb8a6194f378f6",
+    "4bb6aa225438f9640d8d6221bbe83a3a528aa4e06361d99403fdec49a7add83c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "전직 금통위원 70명 \"한은 이전, 외환정책 등 효율성 훼손 우려\"",
-      "title_ko": "전직 금통위원 70명 \"한은 이전, 외환정책 등 효율성 훼손 우려\"",
-      "url": "https://www.news1.kr/economy/trend/6396601",
-      "ts": 1798003721
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "A股机器人概念震荡走低，锋龙股份逼近跌停，上纬新材、宁波东力、福莱新材、大业股份、索辰科技跌超6%。",
-      "title_ko": "A-주 로봇의 개념은 변동하고 하락했으며 Fenglong 주가는 하한선에 접근했습니다. Shangwei New Materials, Ningbo Dongli, Fulai New Materials, Daye Shares 및 Suochen Technology는 6% 이상 하락",
-      "url": "https://wallstreetcn.com/livenews/3219507",
-      "ts": 1798003726
-    },
     {
       "source": "조선비즈",
       "title_en": "전직 한은 금통위원 70여명 “중앙은행은 금융·경제 중심지에 위치해야”",
@@ -15004,6 +14990,20 @@
       "title_ko": "FINANCIALJUICE 우르두어 및 기타 18개 언어가 이제 지원됩니다",
       "url": "https://t.me/marketfeed/1101552",
       "ts": 1798068119
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "美 물가지수 상승에 가상자산 내림세… 비트코인 2.8% 하락",
+      "title_ko": "美 물가지수 상승에 가상자산 내림세… 비트코인 2.8% 하락",
+      "url": "https://biz.chosun.com/stock/finance/2026/12/24/SQXAXTTQUBBOJIWZFGZBSCNOYE/",
+      "ts": 1798068271
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "'회생 신청' 대동, 매출 절반인 북미 거래처 이탈 막기 안간힘",
+      "title_ko": "'회생 신청' 대동, 매출 절반인 북미 거래처 이탈 막기 안간힘",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6397335",
+      "ts": 1798068337
     }
   ]
 }
