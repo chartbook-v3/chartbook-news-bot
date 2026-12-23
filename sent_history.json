@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798066596,
+  "updated_at": 1798066754,
   "id_hashes": [
-    "5460ded8c7586453f3428719118a918ae6b693da09e1ec1d9d522f978653e7cf",
-    "903d9ff1f26d87c4b3512303078f0fb1df372ad1aa10dee3af30c7100bf75cc8",
-    "d40e5423ce0d489745eda8948d62b76dd0a012ebaf8dd4414f4a1c8fb729198f",
-    "bcfc4f068d6e02df6e28390baaa8f743843097334f66aa30cf9ea9b972f81ddf",
     "ff5b6012cc7a7fabbace9328db43294155ac3f17e0742940d6976e749844d568",
     "a10c978c39b5516881212dc0cfae82a916e8dbd2e58100f732053290cae4f602",
     "ac597a33e03ac1d7ad2bcbd9c7d231302286dbf509e40fe664035b71cc2ec602",
@@ -4000,12 +3996,13 @@
     "90fe9957d8049877961cd6a9d12057104779aa4f1636618f37eaaa06a1571fed",
     "b9132c77d799c31e808362d9a7a8549c0619241f6c480abe1c7547d12d947565",
     "21baa123e6199ea09eef987eb48951fd80d98f1792b959c48c74560787b37eec",
-    "8d00c3ba6855fc784bb621b1fdd7212b6deee17f716a746179d5c8858d0ff1df"
+    "8d00c3ba6855fc784bb621b1fdd7212b6deee17f716a746179d5c8858d0ff1df",
+    "19f067f74dcf94cef7aed46b7c27e75d1bd2defab482a8f8de8634bb06e5ac99",
+    "f6652f0b7f699b21bce6f37a1197202b08fefc2a7a592e8838a955c4bd8e509f",
+    "d6edc8a681c1ec813b12e7d71a706b011ea6f41502d1a4086f8c80eb2c57e711",
+    "8220b4730d4a3755f626a08ee4a9ef3b1345804ed1ed15c31f8168a0ab8a5c6e"
   ],
   "title_hashes": [
-    "b408891898cb280773b498404692a3127a8b2b88b6f95230177952c8259b9433",
-    "c4071f5930f9a32cac2712ca84879dc54f9642a04970248d301d2480470b36be",
-    "be061008649a9acd200bab9223715b18801d0c22a36c6b58225cdddbae3eb9c8",
     "1ad2a8e5b385fe46cf3518bf3fae36d62c6261d5862840553d10ec5298e93dfc",
     "d1730d072ff527878782c02066a47d43f710d08d78a1e1bd57a2150e6cb4937a",
     "1d9bb590670b90ddfa2697c4b440fad2da5cf24dfc77c25f1931d7934deba4d4",
@@ -8002,16 +7999,12 @@
     "f34ca257a47bae13340edc27c2f80d4eeed204ac15ff2eccdc6826e5a1a861cd",
     "33ee46c1443ae939127d711644eb3876f4229bfc5d629f255f097ee2f1bb8940",
     "47fe89616d35dffbc802a487331b4ecc155b84e45e66d93e9f932a96b63315d6",
-    "4d865fea98de8489fc30b43fae6e11d4175fcdc861abede41a10f198b7cc4411"
+    "4d865fea98de8489fc30b43fae6e11d4175fcdc861abede41a10f198b7cc4411",
+    "be7d10ce251617adea9cd2c27609455eae5156d7356545c244f8e94993198be5",
+    "333f423589a7b211fb436e884a976b0a5d0fadb7ee252d10321ac050e7dc64b8",
+    "6f039c332ede89d7dd33044dfba8b035bbb93efe6f86e391277316254554e7ec"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "HCL테크, AMD AI 팩토리 허브 개소",
-      "title_ko": "HCL테크, AMD AI 팩토리 허브 개소",
-      "url": "https://zdnet.co.kr/view/?no=20261223141004",
-      "ts": 1798002763
-    },
     {
       "source": "지디넷코리아",
       "title_en": "에스팀, 패션 넘어 AI·로봇으로 무대 확장",
@@ -15004,6 +14997,13 @@
       "title_ko": "[1224개장체크] 美 증시, 반도체 규제 제동 및 거부권 행사 시사에 상승",
       "url": "http://www.infostockdaily.co.kr/news/articleView.html?idxno=219615",
       "ts": 1798066595
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Elon Musk's Neuralink completes first brain implant in pivotal trial",
+      "title_ko": "Elon Musk의 Neuralink, 중추적 시험에서 최초의 뇌 이식 완료",
+      "url": "https://seekingalpha.com/news/4686507-elon-musk-neuralink-completes-first-brain-implant-pivotal-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798066753
     }
   ]
 }
