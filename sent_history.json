@@ -1,29 +1,6 @@
 {
-  "updated_at": 1798013555,
+  "updated_at": 1798013747,
   "id_hashes": [
-    "c07472ce5917bbf4458f08f48b287497e8760e63dd105f26b48e12c17eb78ed6",
-    "b2bcc6b602f9042fae7ce6cf85f303e17aaf0e1c3eeac42a8a2ba734e7eff1d2",
-    "37ad4e70c759f58b05ddcb718dabdf8afde8802638adccb568e1ec9ed0d2f67e",
-    "8accb5ce5747d30149f1cb5796c78069cdc2a467c02da1a5b8f47bcb6561bab2",
-    "f354c5550e7cf4902e42e0c06ca72c7508203f5f551e6d71cf0432e51a6393c7",
-    "df9de158f70e3e4a28d039e21c62790c84d5b3dcb6d9cec88124d601725c1f7b",
-    "bcb00b9f8e898e7b882d49eb4e1111ba9638969eac43cf6e731fe8ddd436e332",
-    "e9c4f0de7b8ad08e0092afb9cda76fdc3bbd703aaaee586c009617f6237dc6ca",
-    "149562e82ded4850e14cdcb27c2ae618e1a6efe16166ddab23d3146180ee2a03",
-    "7ee2119f3c4c5345bfb87a736adb03a13ef4e2c6b5baeca6f51e30a12ed47c0b",
-    "3e65da44406415cef8cce5e1886302bd25c2ef104287b7c767c4f1557e762597",
-    "b926285b35a7ef755313eff5245a51d4e4d88bad3f4ac91b1518b5117c30df16",
-    "fbaa9744ca918f20a77cca3ad4b6ee43096c89db1b855befa1eeacdf3c0b0cc6",
-    "9c455b465c65f66f16e5c66892cc1e60fdb488b397a98032cab97ca6901d6c97",
-    "0ff610884ce747d2a0aa79ec1159e9ced82577a7e93e99aca0c804d4501d1594",
-    "9797de764ccf9a5bff85f929388d863c97205ae1687f4084431e014553e7457e",
-    "0cb31b4eaaa452e1e966b8bfcbe0d4acbe535b4df4b3b687e0aa223cd6ce1065",
-    "a070aabed3369dc0ad45cdc1a4190006f98f708acd8a18f328222972c5bbeedd",
-    "085170511feb46348faabb2c28b12d5b4dd5a9a919b720ccb5ab62846b61325e",
-    "16ae56c88f72b9e57174c537bd3669fe99ab35cd9b4a17e5f370d1fa32db9959",
-    "1d7a7caac627bf1746adf223cac2187ca1ba153c5a547c1b7432ad4a740152cb",
-    "4849d35ae2f79bac90afaf65a811cdfaa2c53fbd63a13b040b65135df6da293d",
-    "ff2ae2674f676f0476f2482bba42334a65fcedfa0ef3473cfc749d2ba66023a9",
     "dee156845febd737147cdb5ea6785cdb605759daf08a22d97141462685481e43",
     "0acc26c103f879b61020f7bc71996bb2c0f096cc7ee7ca6e032e35f271099b5c",
     "fba76acb1784e19843904e08b09581167ae5d0541423b3c209bd23af5ad328c2",
@@ -4000,34 +3977,32 @@
     "4b8d8f22aa4b6bb76b12db2c3b6eb87c54b6d8a9850d03f30a05e0cab42c1305",
     "f919f48b2516d8b34998f539a226b3196dd3f73d1b3be80eb4b093c0977282ac",
     "2692b619d3ea109f4cce145edb11b61415e38fc68309d5d355074f83fb27e6f6",
-    "4e59f38abcfb9c50fc5d5c5a31da66142069bf623303fa658f5d310abd6e475c"
+    "4e59f38abcfb9c50fc5d5c5a31da66142069bf623303fa658f5d310abd6e475c",
+    "573896ddd098da6a6f80d458ae4c3cbd6abcc0de971b501e33b21611745ea404",
+    "d9e8290204a0230b401efacf6d12ac2f384b578827fd19b71dd1825736dac531",
+    "88800d27d5cb2c96692b5ae7cd8524794e59fdbadc7cb2d88b6d0b3e5587cae8",
+    "8b8d4ab2ebff717e88c3059a3304c1959391a4e0a8a837b7b35a50ebee3f180d",
+    "a48886a1cc8608a9d5be1d23c44ed62a062c53af00e9645cf61f70ec6a7b29bd",
+    "1ede6b6b011592651cf4a8b8edb76e38e33b39fddb761b1a1a2135508507cdc1",
+    "faea352bb456ada0511c92f09141df272e3754f65edc21edf5f1cf0543c885e7",
+    "711d3f4f60caad2e535adf5c5b6dea918063a986dcd13d2b7e5e60a063ebc3b5",
+    "6de41a805c71afd5d96120b088c177b7e3f049c9e3c99b4bd919ff181d6a2607",
+    "812c91ac52caacbf1a519d4763ffeb54b65570d20e61d938ce2621f1f11bc07b",
+    "f51b4de23f8e011f5c4b77d40d9f51af7f8dec7bb06364d4156775bfba96722c",
+    "f9dde237f1b7d355734221f72cecba4ee8475808a972e7e66ad0b9b33b8d47b0",
+    "4ea89b7b3a6bc546ea9653d417bcd1a58c8032afeb919338d303eb2134a34baf",
+    "63adfd88cae4287faa1652cbc019ba23792f725d5ab676f4751cb6bed27b9dc0",
+    "a9bc68dcec7a9b44f007da56128ba82833cc68c125720bdb02d828d150a0c0fc",
+    "29c5e213ab98b27ea069355b5f71d6cc1e1dd2c016c7d3e5b179d96f5542546a",
+    "dba2980954c9814490f1b7270995a10ad48b324ed9381a2b9bd10e84897be0d2",
+    "3fcd50b79f6bd417382a6acecfdbd2e084bf59f29bf26f3aae2542dbbc8ce189",
+    "9e30c907e8b8d519e4111e58362b09af6f8262875ccae758999202b6f6978e13",
+    "fedeadc1212702ce0d57d25d66a8decf149f94e490174481c817f74c9c0b6398",
+    "8e2f00314a7b3de703cc3da722d4d517b611fb946570217a211a54d7657574bd",
+    "18e7ea51436a4a2f679687ceabd4200336f5ebacfdfa0aaa622070d940400458",
+    "2c91113674df0c2f7cd2021f4fb4e5b1e9badcb8b60d73f4202a74044e648cd8"
   ],
   "title_hashes": [
-    "6b69515115ea6bcbbec2c819d66c381a324adc0fdcb02d3ab8154b286e7411f0",
-    "0f9f2b8063e8ade65a2336e3da4eadda0c0d2a4511c6c7f0aadc078a082431ed",
-    "5f3dc6bf42adffbd7a093622e200a26c7ac0caa8ac893f0cee24f023ec3de0f7",
-    "125feabef53d8953600ce451bcfbba69aa6d212cf8df190bd08b34e366c9bdd2",
-    "dd80cbd848ede4e2cba3cb1e91123f45d6b640488b4f1ce38a52420680832996",
-    "2139166fd1a0657e45f3045b1c292f48038d79f68047096c3c410b8b54007b1a",
-    "d82a960119b7affa450c3fec392f2e20ec869dec36e785baf5dbdcbb4f623a49",
-    "89dd43b865dd2f3774be6426589a7be613a27163199bcb3087b3ce235967f8f3",
-    "77620b1e25b0f19afe814b77090e131f0d321fffb6e0c01d7a90a26bece5caa5",
-    "d127e2fcb53e3b29f8bb22624463f2514221ddd378108e9982694f201f5119f9",
-    "078ca2097ec0daf1f788d840b92e8ea21facf3351f0965877bc9fec28d2f9c95",
-    "3d24eacfbc2e4018f7e2e43ebd73135688aef6696a07f2ed57c8f252bcacc3ad",
-    "f16af0745ac3d4789786077a5ba735ab4dcb6a43299e15da9b9c63a10d8c1edf",
-    "d3252a8508406c882bb918d1437e2c89d8dc8a1cab3946874dee8cd937a48b3d",
-    "badd3a23f77c3a817cf76767b2d80ccca7549e5482d96589642329881fc694ce",
-    "28a8d69ae09b4d405c63cdf36099a9ab10d203d68e831fda387860bdc1f931de",
-    "cb346d9a235ec59b673f045bd92463b9962b8a7094293c56b95229484969ce87",
-    "f846f6b4fe660d981be550258d0245edeb48366a5580700826c37634e3854dc3",
-    "9b7dd487a1eb864dc6049c919f2597faa55bafa65566185b3b1503b427f2485e",
-    "f6cf4a153451bec6600c2ed67e1d4b43e958f601bf9a50cc60c7826e97a5693d",
-    "6f2465449db68b8a5d43c2fc3ebe57cc5cc58c3a53d9c5242e6257e7d272f8f6",
-    "3dc26b0fad050a9606dc4b2afadcffc0a537601deb7b0d50efe9657074279481",
-    "d9190f6b73414f3ffc67fafbd9623576caec8706a26dbc5ef00a1bbbbc67185f",
-    "566cc2b28bf97ce9fc99a006fdc9feee9fa20c3d8e7688956c296fddc34bee95",
-    "a69d77d319d6f5edbd4dba9454f8cd621fe6ae373c8855bd5b4a0e9a89ca78cf",
     "7ed4f8ecd26441ef93de08b7354af6138eb144130e7abf2ce00aacf238bd7a27",
     "98f583dd8e2cc61b13181f48b29d2b0901a16b4475a37fb5f37f22a953912f4e",
     "c7964668c87d868b967d5e01595e77fe86492cdc9c144d4f7a2cadecd0027037",
@@ -8002,65 +7977,34 @@
     "7d6aa018e01bc3c6a759a177e689ef472306d8e4109de9bc7945f69315bd104e",
     "e9ae1f533b78fe09de68a597f7fc659dc1b9cef65101ebc442515b3a7f4df164",
     "4f2e3a090ef1347d7159a5eae0f859fd5c04af00c31b2ab9ae736a8df89d3c00",
-    "b6dc657ad5540b8f1ab2a5259f79e4d5de811614596902fcf290bfdaad554333"
+    "b6dc657ad5540b8f1ab2a5259f79e4d5de811614596902fcf290bfdaad554333",
+    "de12c914272b2a722f513a104eca611d69d1ad64f9caccf5481cff1541f33fe7",
+    "2db643ba7be02e7cbc9d34e7d7bd5bba13a971bde7770ff71bfad23fbb1b6c40",
+    "e73ce3d103ac095fdd6da19422fa020f6fbb5fb4f0fbba3200670f99fe3e0fc0",
+    "6f9bf03d8e75c2acd440269a188134641c511dd51dc6b241fa10bb9a2cac131e",
+    "5c7f9fc940a9d38c113a59827f5e0e1f8f590155814576d0530133638a27ffb1",
+    "24533d862915f784165a235e6299587595a85b7daf2c537088e6d59e10d80c69",
+    "e9c44c1378caf780185dc349353d83f2a2a8a7a707964210dd432bb0c43d8ba1",
+    "ea1818c25a866abdeb227f1c0d23e6c2800eb60d1b44228a2decdb26551e8684",
+    "2a1e36bdc965bfe0326e52d3e4ee1ca6466b366ed83d40d4edd4137af97f7ecc",
+    "86f511311da4b979e7dcbaa4121a7fdd7dd787db45b82a02ba58888a37348325",
+    "335175a817a47bf7b2bc467584dd72af8e1d330a43be8dd2eb26747bc0392c20",
+    "d058b5ee29ee7185d9d36ffe9632904f0920ba5d675ae35b5f40a99233ca5849",
+    "26d5b3a05ae6f6c0221faf296917384b58750d3e17bd9c39e3056c8321b15078",
+    "3f4f331f784972ecddc5cf3551e8a486fe143e4e7294413f429cefc55e56e074",
+    "09b1e2128f71255a216699a80ac1ef3f9eb99bd2b1eae2e5141bf2fe5ef8a2f0",
+    "9da2b02e83d74c862bc13f1147de8337d4486382e2fe0cbc904a9fd5659f5f68",
+    "85e3ab4719d13c1130fa913cd452b8dc8484f8053869abbca4b2d4ff45abb8e5",
+    "0b058c6bea4174d86995139f84fc40b878aaa7935adf8d810c80c8136fdfe614",
+    "d6b0b818d9aa6075321aadc5954eeb15e6d828f04fbd6e9131e703ff282aae58",
+    "2ea863710056f923e096be3cc84079be74267f442652274cd85918ae0e534562",
+    "dc1d9c1f39622b7c38a177d779f572a344298aaf2adebc030f488d87acc47567",
+    "398d976dbe7f41024a8cc8b1545d7e2bab4d8ad452245071150b9fe4f8193776",
+    "18d3289c34639a4e7519a8f0d242d96432bdb5448e1704c65efa8e8db24ff392",
+    "c33a69d869af9ad7d155dc2c628f738211e453502cf1533c7af6e3372289cca5",
+    "fe52e2e9ac8dafc2f018db4d65a3dcce56f9765d12a1475e0a22c1fd1879d0b9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ZELENSKYY: SPOKE WITH PRESIDENT TRUMP",
-      "title_ko": "젤렌스키: 트럼프 대통령과의 연설",
-      "url": "https://t.me/marketfeed/1101003",
-      "ts": 1797951385
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "ZELENSKYY: IT'S IMPORTANT THAT CHRISTMAS CEASEFIRE WORKS OUT",
-      "title_ko": "젤렌스키 \"크리스마스 휴전 성사 중요\"",
-      "url": "https://t.me/marketfeed/1101004",
-      "ts": 1797951483
-    },
-    {
-      "source": "The Verge",
-      "title_en": "This fatal Tesla crash sounds eerily familiar.",
-      "title_ko": "테슬라 치명적 충돌 사고, 과거 사례와 유사성 논란",
-      "url": "https://www.theverge.com/transportation/1060964/this-fatal-tesla-crash-sounds-eerily-familiar",
-      "ts": 1797951547
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Wendy's wins bid for 163 Meritage restaurants",
-      "title_ko": "웬디스, 메리티지 레스토랑 163곳 인수 입찰 성공",
-      "url": "https://seekingalpha.com/news/4685726-wendys-wins-bid-for-163-meritage-restaurants?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797951550
-    },
-    {
-      "source": "CNBC",
-      "title_en": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "title_ko": "트럼프 \"상원 국방수권법안 통과, 민주당이 이란에 '희망 증명서' 준 꼴\"",
-      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "ts": 1797951631
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "US DEC. CONSUMER CONFIDENCE 92.2; EST. 101.8",
-      "title_ko": "미국 12월 소비자 신뢰도 92.2; EST. 101.8",
-      "url": "https://t.me/marketfeed/1101007",
-      "ts": 1797951691
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Here are the major earnings after the close Tuesday",
-      "title_ko": "화요일 장 마감 후 주요 기업 실적 발표 현황",
-      "url": "https://seekingalpha.com/news/4685039-here-are-the-major-earnings-after-the-close-tuesday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1797951758
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 OVER $500,000,000,000 ERASED FROM THE US STOCK MARKET IN THE FIRST 30 MINUTES OF TRADING TODAY.",
-      "title_ko": "미 증시, 개장 30분 만에 시가총액 5,000억 달러 증발",
-      "url": "https://t.me/marketfeed/1101008",
-      "ts": 1797951760
-    },
     {
       "source": "Bloomberg",
       "title_en": "Billionaire Len Blavatnik Acquires Stake in CNBC Parent Versant",
@@ -15004,6 +14948,62 @@
       "title_ko": "한화시스템, 제주서 우주사업 키운다…1조원대 투자협약 체결",
       "url": "https://www.etoday.co.kr/news/view/2664763?trc=right_categori_news",
       "ts": 1798013553
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "외인 매도 멈춤, 비반도체 온기 확산…연말 코스피 반등 '탐색중'",
+      "title_ko": "외인 매도 멈춤, 비반도체 온기 확산…연말 코스피 반등 '탐색중'",
+      "url": "https://www.news1.kr/finance/general-stock/6396953",
+      "ts": 1798013715
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Costco Shares Gain in Overnight Trading After Insider Sale Filing - Costco Wholesale (NASDAQ:COST)",
+      "title_ko": "코스트코, 내부자 매도 공시에도 시간외 거래서 주가 상승",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64396837/costco-shares-gain-overnight-trading-insider-sale-filing",
+      "ts": 1798013719
+    },
+    {
+      "source": "제주매일",
+      "title_en": "제주도-한화시스템, 1조원대 투자협약…우주경제 거점 육성",
+      "title_ko": "제주도-한화시스템, 1조원대 투자협약…우주경제 거점 육성",
+      "url": "https://www.jejumaeil.net/news/articleView.html?idxno=408079",
+      "ts": 1798013722
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "'Saudi Arabia Is Close': Trump Signals Major Abraham Accords Breakthrough Even as Nuclear Deal Remains on",
+      "title_ko": "트럼프 \"사우디아라비아와 아브라함 협정 돌파구 임박\"…핵 합의는 여전한 변수",
+      "url": "https://www.benzinga.com/news/politics/26/12/64396848/saudi-arabia-is-close-trump-signals-major-abraham-accords-breakthrough-even-as-nuclear-deal-remains-on-hold",
+      "ts": 1798013725
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Nasdaq Snaps Four-Session Rally as Chip Stocks Fall: Greed Index Remains in ‘Fear’ Zone",
+      "title_ko": "나스닥, 반도체주 약세에 4거래일 만에 하락 전환… 공포·탐욕 지수 '공포' 구간 지속",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/64396859/nasdaq-snaps-four-session-rally-as-chip-stocks-fall-greed-index-remains-in-fear-zone",
+      "ts": 1798013730
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Trump to Veto Chip Export Restrictions Bill? President Warns Curbs Could Hurt Semiconductor Stocks 'Very",
+      "title_ko": "트럼프, 칩 수출 제한 법안 거부권 행사 시사… \"반도체주에 매우 큰 타격 줄 것\" 경고",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64396871/trump-to-veto-chip-export-restrictions-bill-president-warns-curbs-could-hurt-semiconductor-stocks-very-substantially",
+      "ts": 1798013740
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "국내 테슬라 77%가 중국산인데…\"FSD 특례, 특혜 돼선 안돼\"",
+      "title_ko": "국내 테슬라 77%가 중국산인데…\"FSD 특례, 특혜 돼선 안돼\"",
+      "url": "https://www.fnnews.com/news/202612231700004756",
+      "ts": 1798013742
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Latest Ondas Stock News | NASDAQ:ONDS",
+      "title_ko": "온다스(ONDS), 최신 주가 및 기업 뉴스 업데이트",
+      "url": "https://www.benzinga.com/quote/ONDS/news",
+      "ts": 1798013746
     }
   ]
 }
