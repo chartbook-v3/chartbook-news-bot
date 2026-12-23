@@ -1,25 +1,6 @@
 {
-  "updated_at": 1798043841,
+  "updated_at": 1798044001,
   "id_hashes": [
-    "60744ae9476888652a29884980cfa6d4bd6892f1c43c55f0e12473c441b9b557",
-    "147bde8cdbd193e781b51259bc63b7c2eda89d682047cee6e1bf737641bf9618",
-    "de392976b6d18bbb57808a74de97467517c3c8abab6a509536e5e6ba0eca5f6d",
-    "51f6c71e1e5db0ab9929a54d52f49e6819f244af8444838782b0f16846413239",
-    "318b186b6d9911a74be49fbb1d9899a0d8123368369c9c2f4b778a3b41612721",
-    "1983fd42790ae2b62b052f6c3a1f6c73c7b8eeb8c127b8a293be3d746d43538f",
-    "123d4534ac843faf04221c32708bc97a881f9d36035be5e0c264837ddeff4a89",
-    "98e9d1b01a6058e491c3f92e7e84ed651fc2c3da13953e1fd69a2fa2829d638a",
-    "217aaafc5eb4a57c721c1e8fdd67c3eb431983d1e29589a76a48a38af09e1f39",
-    "028dce30a66b9191a3f8f481123ffc1a7e0fcbc3566551ebbaed52d69e2b0095",
-    "dd88e54c56bbcfe0d6c43d0630d1ef216802e1f35b1a1becfa8118b1c5c51b9e",
-    "0f714e6c1e72af27a763ee0c606e72524551aba2932cad726f13d9686d771dad",
-    "58cfb76e4d61679ecc2933cc0189585630b8ed04b6315284249e76739d9810cd",
-    "9f1b54873eb7567b9463f948b2b0eb168477f913176c4fbb7244ddb104b18add",
-    "b8d42a8c9e0a684844dfde421c89cd8c4bfa14a37405600c1d0137eb2025b5dd",
-    "b994d7258ead48af746e3d3a16909d058996f897a60c159cc358d5a9ef40fbd8",
-    "906bfae32bdb62897fd58fec71a54fe37f48ea926bf3b5204283f9f6482b4f8c",
-    "26b8aebdd2b2f315e55de84db26b0b7d6fe871cb6eec681d47d67ca6b8f9e21f",
-    "f1990230b91372d2c20e2ba703fb63a0e8f968773282a24aa1dfbde3829574cb",
     "2d0ce906b2ba4080c9494515051e9c4e14383783656cf22ff50a979c246230d7",
     "b8db31f1553a73c90d18b0d07d4d9eb3aa7d7ca984fe828d77173f908ecd3cd4",
     "bec86abf0cb1958366f25253dc9ff7e3a16de25f74e3936150c8710884fc0393",
@@ -4000,23 +3981,28 @@
     "9096c5150cd28b9d45674a89d6bc443605c6321634030061265d391a59d8340f",
     "5203f601148c4eb598a5675349e6e448426cbe677f508e3903d9a3f7d2d7a208",
     "71012bedec44acb46f6e0f27df39f843210df8df6ddadd37d0d9434e046a5216",
-    "e4430717a61b9a939866da73847c625d90a1fe6ece33212ea0b0c27b775c7834"
+    "e4430717a61b9a939866da73847c625d90a1fe6ece33212ea0b0c27b775c7834",
+    "1e97e0140de3d382931756f30bae0c68071539e33a2dffd3f699b2d7f3090e04",
+    "11ef4b20061cbb41b3ca7fe5ac257680cc2e7c77e8e383e736b29c5d3604ac0b",
+    "459e9f39e2995eec7fc0e5503c5ef3f3bb40d6b5f0e5efabdff5fb003c646c69",
+    "7181b8dc5ce1ec6a80d7309c4894e8366502d19036e7ef7e85de30a477adad45",
+    "2e7177674eae311757c4dc02d0d02ac715787ecbfaf3123cbcf2d6c1f33fc315",
+    "9df74c6f3ae37f473b2f7f47f60fbab7802d7e07f75f9706df87a53e33b7dd14",
+    "9a726b3451b11ea9e29b998b0998182245acab3897c9cbeee9999b893ad96433",
+    "ad155a924e5f3ab9de86940f06cd48a7d5ad47867b2921aafd3f2af9fa0603bc",
+    "39cdd6f6db04ad750e31954f14bb39cb7f35d3a010e83c429b54015d6bbb75c0",
+    "00a3dfaaf151f5c79e7be6772281a8679a407f404598cabf35102a6a9d9f1cc9",
+    "37a7772cb2ad1b80075c3a8ff7c23a32cb50c56ddd44a5eda9a1351ed66f1464",
+    "890f7c0e1b2079914f5f9aef6c2e8e8a00d9d66fa231e03e31663ae2e5de3fc0",
+    "54f94439fc9ee1e5632fe7f2029c55b89d5b09fa3798c3be984398004fd08166",
+    "620088d7cdd78e62281691e4ea2435683a5e382bf750315f91a2ef3186dfa2f8",
+    "aded6ec364e2f92babac30ba2504dc0fd7675bb91d16a9b613c547a66f59caf3",
+    "a22907a2ffef1fea54cbc040ced13e29fc61cebdcec5c31b3f36fe3d6ccdb83a",
+    "6eef9a6551193ad7107e270adb981161b7eb65ba59e691ff7e228c5475602076",
+    "df4a24c7e8c9fd645c52fe61337270807f90b5d72ecffb934551bc1798957f93",
+    "5440b2588a2eb8dabc71743de4d5d7103a8fc93165b5793851f3454bf73b615a"
   ],
   "title_hashes": [
-    "b2947ad46f42b5c4f84e4d366ea427512d206bd229d1e1d699eb1433b6df1fdf",
-    "bc8ff92d40e786adeabb3cc94289d0b50dfbe2eb1c922dc67b6b3d36a98e3b87",
-    "8a3e82c7826752002ca48d2b99615c1bcfa62402167d3b6add58b3eb9a78a5dc",
-    "0886dc4efb0c49436775dda76aab50bf3488dbdef73f2e7d39bfec8c28463389",
-    "f4c12e103f95616afd2955b44e661a9a9bef6ce58d77d1f6a58d74c5a840dac6",
-    "5e8cd139ab7bf66fb25439ab03aad3b8d999dd0661a19a397fbcd711da8dcce7",
-    "4d9a88e2088eb7a26f54a6d2d3b03dce0b553c3d18547a68015d1ebef1ed58c7",
-    "1c00abc7ac8b8e9e477a94f302e44c17c13cc884cfeaf3f1ef458effbca3be3a",
-    "bc082c54d69dbbbf836c3ec3b155e42007ba622a6a310c7d448cdd54ebbda1f0",
-    "6e818fde663cbd2aac3fc30f04e50eebb4b20fd220d178ac37099ee0c7f04037",
-    "6195b4f3b6091ce4f31abe948031dd6f40f671cc9d0ae832afe91646de30a049",
-    "58a3eeada3ad60f418060fcfe155ee03375ed7405eedb668c554c4ff891abcde",
-    "07a6fab235d46ea6ac464951ce90a042b6e8e03fe974184d348c1caa98a9cef5",
-    "48f645d6b9d2c5aab8bd7957c2b065ecdd55f08d6e54aef9d39d04b3106ded4d",
     "98a0af7968aa160499fc4412d798e9d9a8f544ee59fcfcffd0bee61172632e5a",
     "d49cfc25dd6359a9d9c77a94033874b65e42eae7ddd9b8f0c664b93a424a8485",
     "6b0eefada04c3b090417aa1de342bc2318f07743e01b0d53dc1afabf763d2e35",
@@ -8002,30 +7988,23 @@
     "10746403731ba2afd007f28eaee6c0f2b66fb73963ce0b8443f286afe230a910",
     "53aa2782115f5fb38f49516a355a4e9c89daf38300d6a301d2e4bcf7348445c2",
     "fa238926d5a32a7f0f2622a682836c3a1e4c1a6cd7861c89044aa3028fdd88b7",
-    "2629acceb7ec4d664557f544a868b0b5c3e361b055d09b270190a8738c53ab1f"
+    "2629acceb7ec4d664557f544a868b0b5c3e361b055d09b270190a8738c53ab1f",
+    "e6f04a676383971a8b7bc03763f1a6052f63540d86fe5d672c49b8daf999919c",
+    "3b9a59dc3ef3866604a655c2d4eef5cb32eeef2a12de82de53d5dc58fb63bfed",
+    "427f2e73d1e0ad6bf732717e75f58a7662487155efb42ae67a2b230ce84ceff2",
+    "e0971cb31639486870bd6adb4fa8d95ed52af9a394d3cf958f28f84d6296da72",
+    "06b1348c0ce4cf9eb7f34bc61bd2f6fd3f002fa5db96fcba4587938f83b64e5c",
+    "5584c57f05fb858c99f9fa29e29b30f4abcc338384f5f6ba5a466e2ab529018f",
+    "61de9456b93dd763e8619e66b1663bfafdb60a39105626b349c1d702b95146a6",
+    "a6b5a956a38b3d06d52ed294ddfe89291a66df22478ad9127138128548627f90",
+    "a78dce7373bc1775ac203b0bfde0882dc53de64e7cc4e9369a71c498ea57e35a",
+    "44fe7b0c4fc9c282cc743ea35d44195fb8b62848f25ec14bc798d8c59f7e2c3b",
+    "86a2681d9dd7ec390efc6215665eec0ef50355d786233808d62b7c0c36e1dc2d",
+    "b32568eb813d16b7ab67521e54c990eae02f94a9bd08cc7e5cdebfb5d11175f5",
+    "bb02a547f73af14a98ebdd71f077d0e94eb1d43e34c09d8f706b0730ad95e836",
+    "e02f9395b0c4e41229cfec73363941b4b9b1ce6347bcf9c5b2bf4bfd2299be65"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "연말 주식 매매 전략… 배당·대주주 마감은 28일, 해외주식은 손익 합산 과세",
-      "title_ko": "연말 주식 매매 전략… 배당·대주주 마감은 28일, 해외주식은 손익 합산 과세",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/23/MQ3TGMRUMI3TANZQMNSWCMZRGM/",
-      "ts": 1797982013
-    },
-    {
-      "source": "매일경제",
-      "title_en": "“우주서 첫 촬영 성공했다”…누리호 5차 발사체서 찍은 아름다운 지구",
-      "title_ko": "“우주서 첫 촬영 성공했다”…누리호 5차 발사체서 찍은 아름다운 지구",
-      "url": "https://stock.mk.co.kr/news/view/1222360",
-      "ts": 1797982079
-    },
-    {
-      "source": "이투데이",
-      "title_en": "LG이노텍 카메라, 우주서 첫 지구 촬영 성공…우주산업으로 영역 확장",
-      "title_ko": "LG이노텍 카메라, 우주서 첫 지구 촬영 성공…우주산업으로 영역 확장",
-      "url": "https://www.etoday.co.kr/news/view/2664299",
-      "ts": 1797982082
-    },
     {
       "source": "매일경제",
       "title_en": "오리온, K푸드 열풍에도 환율·유가에 발목…주가 전망은?",
@@ -15004,6 +14983,27 @@
       "title_ko": "게임스탑의 인수 추진, 이베이에 '진퇴양난' 상황 초래",
       "url": "https://www.barrons.com/articles/gamestop-ebay-stock-takeover-retail-4c285ff4",
       "ts": 1798043840
+    },
+    {
+      "source": "The Information",
+      "title_en": "Ai Safetyists News & Analysis",
+      "title_ko": "AI 안전성 관련 뉴스 및 분석",
+      "url": "https://www.theinformation.com/topics/ai+safetyists",
+      "ts": 1798043876
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Specific change ASML is seeking concerns the company's ability to service its hundred-million-dollar machines - CNBC. $ASML $NVDA",
+      "title_ko": "ASML, 수억 달러 규모 장비 유지보수 관련 규제 변경 요구 - CNBC",
+      "url": "https://www.financialjuice.com/News/9906354/Specific-change-ASML-is-seeking-concerns-the-companys-ability-to-service-its-hundred-million-dollar-machines---CNBC-ASML-NVDA.aspx?xy=rss",
+      "ts": 1798043879
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "MissionIRNewsBreaks – ClearOne, Inc. (NASDAQ: CLRO) and Vivani Medical (NASDAQ: VANI) Announce New Cortigent Neurostimulation Patent",
+      "title_ko": "클리어원(CLRO)·비바니 메디컬(VANI), 코티젠트 신경자극 신규 특허 취득",
+      "url": "https://www.streetinsider.com/Investor+Brand+Network/MissionIRNewsBreaks+%E2%80%93+ClearOne%2C+Inc.+%28NASDAQ%3A+CLRO%29+and+Vivani+Medical+%28NASDAQ%3A+VANI%29+Announce+New+Cortigent+Neurostimulation+Patent%C2%A0/27510632.html",
+      "ts": 1798044000
     }
   ]
 }
