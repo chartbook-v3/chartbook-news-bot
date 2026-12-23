@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798027033,
+  "updated_at": 1798027186,
   "id_hashes": [
-    "c10c8ea5260368bbc27667904cda8d1b860b90cd292f1e13fe40a5f80c7f8f3e",
-    "d9d0733947c79c1191f0b0217bfc6b5547a612192d7afd4fee805181d417d59f",
-    "2b15cc6eb743b89422e759a98fdebfe2d43d81664b514465c438bf09845ffa34",
-    "ee79e1e06c4157050ae51d763a75522e2fffa59f5fed0d130bb0dc65b8a92ca9",
-    "4ddf27206a20458e19e4bdd4a5d8a8c7553a41fb2221cee8cb73e3f05fd7ad49",
     "5993801d25691291be5424fa05d9e405807dd7fded6bd164cef0283f117aa4b5",
     "52fb847dfd6a6fb22d3ede713a93350428489c5d42a6a8892ecadbdae4701b32",
     "bd1184153b0272e7cd0fc8491e45f4136a4ae4f2e588b478580c52683470d3db",
@@ -4000,14 +3995,14 @@
     "9bf1ae2b2a260ede2fed360fe32c3829527d96bda3d10b6b457d769a5110e05f",
     "8e175f81ff05919d8c49d21753dc0f815c089eeaa61c2af2fed83fb37cc23f33",
     "fad987cdce63812e45c51b3cabd414886b580ef60a234e8e88186e3924e2009f",
-    "54185b4b21fbfbe75afb59b67fba2d97b1901dac52630e65872a41ae24f7947f"
+    "54185b4b21fbfbe75afb59b67fba2d97b1901dac52630e65872a41ae24f7947f",
+    "a9f9b7e538ad06ac85c7857a225daa86d9e6fb0f0c462cde2a5b4f01bc0b8808",
+    "39721de9e91744d1a759e3c6b796f650103ca89b087515ac261dcc629ccf35f2",
+    "0979a0f26468009083c23f0a6faf1b9955423a13664ab164b519b482dbc0a064",
+    "92e3869a0cd83ab131992c3c0a2db95a6a7bc5ddd38e7d86fc20e1b3429026b8",
+    "9f5acae4b685aaead7397e5f3c7a36eafd6129c027557e7e47710047ffc385f1"
   ],
   "title_hashes": [
-    "d9afe60dd3724dad01e0e20ac48a4e5c10d2145d92cad41ac8a747b907c3d62c",
-    "068bb9b3f8164dfbb193ea8513ed04dadbbb4177b1c669546eb59106f5a09640",
-    "aa364741fc58865458e417a7fe428829453cb1d2aa20101cf6cb900951cb6bc3",
-    "c20d779157840ebef069e26569bae918005ae44a03845470652b3f762d1ce886",
-    "663843e7bcce63b55787f56cc2e127c12ce4ab6216b58abaa97d06af80084739",
     "33548c6a2e086f71f7f22582be8edfa7cf53d77c60f6d2071638b2abbf65f5f7",
     "31b7ed889f366b6e33e420651a7e768166debc23b6cd091266357f49f641faff",
     "4c596ae9c0cbd5cd17558dd69970586c9db52391f48905e738fe5027a6d796f0",
@@ -8002,16 +7997,14 @@
     "d8ba69d9d011c5ba3af76a4be5b7fc210d1a9c3536e3fd754334b326847019ac",
     "91cf757c010a5a33a72fcd72536fb5ecb1247e07e04df8a69bede2369a97d374",
     "1ef2eb34a3cecefb5e1bc8bec5e2852f6b79d7aa2dee67aefdec5e9113cc3af3",
-    "e5c534818be72ed0a3ed8a1892049938bd074bdbe8ee9f55fa3eb140f24c5f4b"
+    "e5c534818be72ed0a3ed8a1892049938bd074bdbe8ee9f55fa3eb140f24c5f4b",
+    "19e9a011f7850c911849667d5f84ed4a43869a8c9e759e828ec35abaa7c8a1d2",
+    "0d648931a40b84d413a019227ad69d276c19bbf40acc461c818f4dec72db18a6",
+    "e1e39b3aa174bbf6ac3c8c4c385062249e364dea93b0069ab3e953a6a2c2b566",
+    "a7fef7a8c84f55d979417220004e702657118fc8ff60b765d53f849d7dbe6c3f",
+    "ea6effe0eab93d48535b2fb305e7583c900387dd3ba2bf426749f58f6c240e73"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nebius Wins $780M Israel Deal Amid Data Center Delays - Microsoft (NASDAQ:MSFT), NVIDIA (NASDAQ:NVDA)",
-      "title_ko": "네비우스, 데이터센터 지연 속 이스라엘서 7억 8,000만 달러 규모 계약 체결 (MSFT, NVDA)",
-      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64385980/nebius-israel-ai-deal",
-      "ts": 1797963333
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프 \"그린란드 0달러에 샀다\"…두 달 지나도 중간선거 미련",
@@ -15004,6 +14997,13 @@
       "title_ko": "스웨덴, 독일과 차세대 타우러스 네오 순항미사일 개발 및 도입 위한 양해각서 체결",
       "url": "https://t.me/marketfeed/1101323",
       "ts": 1798027032
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump Risks Global Blowback from Chip Curbs, Massive Attack on Kyiv",
+      "title_ko": "트럼프, 반도체 규제로 글로벌 반발 직면 및 키이우 대규모 공습 감행",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-opening-trade-12-23-2026-video",
+      "ts": 1798027185
     }
   ]
 }
