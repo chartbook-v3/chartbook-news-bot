@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798055796,
+  "updated_at": 1798055949,
   "id_hashes": [
-    "48579065c32efe1b5e3a3cbbf13fc6f7449297ab98546d37d15e4fc77fe5ce60",
-    "41291bcb90ec8b842cc863cceb38e9c27159e9bdf9f03ffc92c447761857933f",
-    "f406afa186effb080925700d3a739ccf1d9eebe63b8eec4a96462cad628b5676",
     "73be55e964c7ae61521ffe29611708482329bfff6701a420da92674d968c9e5b",
     "f6184fd8aaaebeb88c5e0de5fa77f765ceb067e2ed24972551ae45505d77bda4",
     "c2fd68ed5fa848081aa80dd13d26003d40698336df3066be27765ef25676c5c2",
@@ -4000,11 +3997,12 @@
     "f1c1a303f8f74bf1fce83554c978524136698568f4a80228e6bb1d6899dc429f",
     "19624c5788c1c177ac1dbddbf4fd9b1d4cd4a75a12f8d09196a21e2329a37215",
     "223e475db379a53fee08811bb39f17397e70a3a55bbaaa1c6e2889b5e27434a2",
-    "f6497bd47674192aec2ec05bc760c85a14e2998cf8eb0afe1c99139c5270491f"
+    "f6497bd47674192aec2ec05bc760c85a14e2998cf8eb0afe1c99139c5270491f",
+    "e78ece86608ba764c1f466470e7913efd6875e0c8010cfa170a7c4452571f0e0",
+    "6791853805d5ae305bba7102f79e060da7fca513ecb9d223f95156d9e2b0e0a3",
+    "ade4a50fc2e09e9eacc25bded64c88fa4c0c951ff03f00ea0eeaa30bf670f846"
   ],
   "title_hashes": [
-    "f5e6bcce3527fa6089dc24f08217aa740b979ae97461e9aafb00370662efb585",
-    "66d9b1423b39477e65c9e09deccb6ebac50277fc2210f63a227c901bf67ff533",
     "536dfc522c03a40be6705fef465c61a6eeb4c54d791e894a1b18b47e64993e04",
     "459c882802fef6ff2d9551d65c8d59760e16f3a6810c8a0a8ff03af27d764134",
     "4d19777c71d85f185374a79d461923c15e36a461087febaec72a30114d96bf9d",
@@ -8002,16 +8000,11 @@
     "78b917d76ef7375905babc6646a6a1e3956b0d55ae8196a4343e15d623727dc6",
     "a930f9652f24ff0bbac4cb7477ef0bfaf4f3732556349dfbc9ca7a9651a67dab",
     "33858eb70e76eadc7a06f3b80e84e1fe7680bc2f256d1fab9547314c823a03e8",
-    "ff6f2b2ac72d4a2d3f96fbcf32a44fc213a323750da28f8a0d5f012ac84db25f"
+    "ff6f2b2ac72d4a2d3f96fbcf32a44fc213a323750da28f8a0d5f012ac84db25f",
+    "cf25728e43f9767881455a3742da88336e9b44381de6f5c602be089bcdfe230f",
+    "409559f29489c91f86c6f414411f365888014400965afceecc2738364684c5ad"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SOUTH KOREA TO CONSULT CENTRAL BANK ON AMENDING THE BOK ACT",
-      "title_ko": "한국, 한국은행법 개정에 대해 중앙은행과 협의",
-      "url": "https://t.me/marketfeed/1101180",
-      "ts": 1797987952
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "蔚来公司与宁德时代全面深化战略合作，将大圆柱电池作为下一阶段重点合作方向",
@@ -15004,6 +14997,13 @@
       "title_ko": "그는 트럼프의 암호화폐 벤처에 5억 달러를 투자했습니다. 이 Emirati Royal이 이제 떠나는 이유",
       "url": "https://www.barrons.com/articles/trump-crypto-uae-tahnoon-40863873",
       "ts": 1798055644
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "KKR’s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny",
+      "title_ko": "KKR, 2억 5,000만 달러 규모 미 법무부 반독점 합의안에 판사 제동",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
+      "ts": 1798055948
     }
   ]
 }
