@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798065148,
+  "updated_at": 1798065296,
   "id_hashes": [
-    "d1924af91000d5f6630055b4981ba529acc4fb012ede0a24bad8fc9e7327d275",
-    "8f2b4dc6e6d695f87090cba549a8e1562ead03ef9a14bdcacf52421e63c556c3",
-    "6854bf102f34c47f5b705ad99d52a7cb19aac597d72c1d4dad64a954e8cf2f2f",
-    "73e21f35ca591262a11f08c3f14ff7c20847c5f9153c00512ea6ee1b795d6e92",
     "36de7edc2a403fd527ac7afe0bdc52cf17ffab21110153e571dd325cea52cfbe",
     "82973ddc2d77089ff9fde5629ae501565180e09d81c1f6fa527e7c723b6ac472",
     "43391090a01de0d1f038d6854cf466068aa7389bd4497439ecee0a17bac437a9",
@@ -4000,13 +3996,13 @@
     "80a0597c36269b7259f4ee63061502318121c5ae13045635f83368bb3d8ff45d",
     "6390b31bbd7d76d351b6ed207c907a42fa9f958ddaf638bea23064183a7e661d",
     "69e92fbcdf1b52cd4d62e744452c6ec2ba245a280ebe073aa4c4d4d04c841e9d",
-    "2b451a18978b4b0e27dfcdf6243152224d42458eb26f8aaa79e0d35e76907857"
+    "2b451a18978b4b0e27dfcdf6243152224d42458eb26f8aaa79e0d35e76907857",
+    "554383daab5c91dba9b7d801ffe2f1fc037c81f36309fed180b6142acf1ecbcc",
+    "78277cb6f21391672dd75ba4953f1e85110c538fd0979224fc6d7fd01c5826f8",
+    "6d2450a78bc756fe331526795a1482b8912a614bba6b4c024cb910b13ad0a7e1",
+    "fc5acf87105d6b42eb1aed860fcd99ca80135564050f1aa5d8f48d2b241fb029"
   ],
   "title_hashes": [
-    "c794602b513f89dae92a52d95fdc0d7ba905fe097534598f994567d60e556ad8",
-    "a9d17b181ce4635f7ea1e3ae80c1c1baabfa1372999eeea1dea0e43ead362981",
-    "29d132ee28e54d70e1bd76720e91fc187f9663eb019ca271f43b56d75a3cfdb3",
-    "29913d99dd5ae792d83119c53c67665822956cc73a73f7082b58010f6811435d",
     "6397c3ab8033ad5947409cf69f9318264a3974dff20241b4b296cc3269c7c3c7",
     "7a45319a92465fc6786c660b00e6a8b6c31330c6992f47af7fe7cb55bea0be71",
     "be00171acaee7131158a64edc9ec8e1ebd096732cd1cf335bb2c080efd6ff20d",
@@ -8002,16 +7998,13 @@
     "bd47a5c05380cade682392e59d40b2f6304df64dbcdfe9a5f2319f72f7e63be9",
     "d781db0ad14d67c400fb668c03bf3e0bd8b2b27123551800712872f0861c8eaf",
     "7874a4653b3e4651e39dc0feb3df3ec1a8b16dca49a4e1d1b28252ef8f074218",
-    "99df869784120e37573e39caaa7ba0f1a99727e912d578525c57600466fbf6dc"
+    "99df869784120e37573e39caaa7ba0f1a99727e912d578525c57600466fbf6dc",
+    "361c8004aefffbd1bbacd46a1be3a709b7f8a8348f623cf426f3769c5506faf5",
+    "03ec96077869881f4cb99fc79146e8e0c16d46e89f9ef1c7007e5e3f1d85f09b",
+    "37b695d566645e8cc76af40ebd4a32069911aa366944693545288b3951e9072e",
+    "078ca2097ec0daf1f788d840b92e8ea21facf3351f0965877bc9fec28d2f9c95"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "US export control bill raises liability risks for chip designers",
-      "title_ko": "US export control bill raises liability risks for chip designers",
-      "url": "https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html",
-      "ts": 1798002115
-    },
     {
       "source": "DigiTimes",
       "title_en": "Japan moves to bring overseas cloud access to AI computing under export controls",
@@ -15004,6 +14997,13 @@
       "title_ko": "한화시스템, 대드론 방어체계 사업 확대..레이저대공무기 추가 양산",
       "url": "https://kpenews.com/View.aspx?No=4372639",
       "ts": 1798065147
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
+      "title_ko": "엔비디아, 트럼프 관련 정보 공개 소송서 승소 (블룸버그 법률)",
+      "url": "https://wallstreetcn.com/livenews/3220036",
+      "ts": 1798065171
     }
   ]
 }
