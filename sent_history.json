@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798143267,
+  "updated_at": 1798143420,
   "id_hashes": [
-    "a0d67301b055db47a7d9e7be33adc8927c66b03930aa16b4da47d1fb2041e3da",
-    "f6dc5e82343eac2d013804bd4073b963d33fa963d168d905ed35b7193c184107",
-    "8e371104c3d05bac4edbe3b3651cc7666d9379a9c734283d074b5e8b6dd2af67",
-    "2534e140a2573354de7f46b5f659ebd05e4aa15e8c9b75abe53cbd088fc70d95",
     "5d1dc40784a240cfa5ac2b2c52468f45d68113288ef1257f986daac88f03ab26",
     "c73d98821cc5a6e42f1f1975d9c6dbda51e373129eb85e0e98ddcc7ff6d113a5",
     "841664beb43595f0a0b48564cc39f01f78596a1e7119914cc6f3166cb9913e90",
@@ -4000,13 +3996,13 @@
     "c3a32ec49e4657f874c27a6030589fb09c6566df17758e062e49509f30ae8ef0",
     "4c0f8c780c3aed590e1d0b8394093a30d5ee7d0ea8b683d623f4cb3e979145b9",
     "6bb0f921d30d2455dacc2db77ff3b3d45a0e574d939bff5d90e07b9fd0403f0e",
-    "9c13c51090d124dc6459dfbd014210eba137bace694016dec12cf19614297966"
+    "9c13c51090d124dc6459dfbd014210eba137bace694016dec12cf19614297966",
+    "d5a8e37a7a44c4a647b8fe5b7d9fecec18e6169052b28face6ea6179e2dd2b34",
+    "9e3e1aa4323793df3a8ba71e8ca175b64d25a48f43381fa160f031b3c19593fc",
+    "de7bcf81709eac3809c024b5a67a0f8c06aae5466810d45f68a3aa37969b818d",
+    "12d96afcb76f391822d3f3549df7441babc673338f9c2e1fba5294eff89dc593"
   ],
   "title_hashes": [
-    "4724286367ec810dc931b809616548a6627a614c144b6bda82211cd419cc1ad6",
-    "c0055e571cbc726777a0def4141fce7ad1f29601d0a8970619519f7956de516c",
-    "b26d5c1d755b74246cbe53171fddacf00a88557465593f7399c4d2b1f3bcd07a",
-    "d90fc930c81b4cb42179747176eb225ac677342e831bef429b980dd0e4702dce",
     "1549fbcd9895ccb045f628da860850cd7cbba9262a30f01e135e350ff66a851b",
     "62a4e766cd2145959768d461b32132a4ddcf7b3eaa13de8f4a84bc3f5f5a164e",
     "43117e364da773d3117103d5fd954559eb385a78ab47ea29b1870bb3927b25e2",
@@ -8002,16 +7998,13 @@
     "3b08562e7b92a823202653eabca602985410886020832cf472f03473ea75f0da",
     "7f31c654edb39b3993dd18fbf570b1c698e5056ca118108507062cdc848214d1",
     "a732e55c614d8e7e8f291a9cdb3620ad51a450c78487b6b36be4d93076933e9c",
-    "99f3374970ca6e75d6506ce6d016f14d3c88f0a975d34d7b90b5bf6af6dbc0b8"
+    "99f3374970ca6e75d6506ce6d016f14d3c88f0a975d34d7b90b5bf6af6dbc0b8",
+    "4fe517f50af1eabde1b6f1d94e5121d0d90aaf54f73334310881d5417ac824ac",
+    "f9fb2d227482f3dd51d6aeb3d21af84de876374d2eda052be11aa8f36d90b504",
+    "cec7bb1316e0ad10ab7b279d36b278b03090150867da980e7f08bb3e246ea03e",
+    "85a2034232d4895cf25734b9e43966d4942c94a511101744829760343a380ca0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Wall Street Is Open All Night. Financial Advisors Aren’t Staying Up.",
-      "title_ko": "월스트리트는 밤새 열려있습니다. 재정 고문은 계속 머물지 않습니다",
-      "url": "https://www.barrons.com/advisor/articles/all-night-trading-financial-advisors-440b44c1",
-      "ts": 1798056108
-    },
     {
       "source": "MarketFeed",
       "title_en": "USDA NOVEMBER LIVESTOCK DATA – KEY POINTS",
@@ -15004,6 +14997,13 @@
       "title_ko": "[단독]공공기관 지역인재 권역 더 넓힌다…의무비율 상향도 검토",
       "url": "https://www.news1.kr/realestate/general/6398131",
       "ts": 1798143266
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Next Technology Holding Corporate Event Calendar | NASDAQ:NXTT",
+      "title_ko": "넥스트 테크놀로지 홀딩(NASDAQ: NXTT) 기업 이벤트 일정 발표",
+      "url": "https://www.benzinga.com/quote/NXTT/events",
+      "ts": 1798143293
     }
   ]
 }
