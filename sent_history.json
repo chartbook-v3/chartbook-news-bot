@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798130430,
+  "updated_at": 1798130584,
   "id_hashes": [
-    "f54c092eec1c1b1fb4e1b9f08961d3b3cbd39e062d8d8e21fb91d0cd39ea0634",
-    "360c27ea576c6244307999926a29dafe481a9e7720aef56c58caa81399269dc0",
     "64cad194f173cbc6bafb25968b77d909fa8a4511e268419b47bfd1688df966f2",
     "0a536e48dfeed57857e4e889278e9f5e8f73e415d2cb51cfdff426ff27aa8888",
     "ef4b95b3213a6728ce8e6de98845970fc316b461d14e98194533d14457ac931a",
@@ -4000,11 +3998,11 @@
     "728fc5b8aa63d37aa515856c491f14f7be722e43bba5da6a8f5fe794d80bc78e",
     "1a2fd6458fa5b80c8268d40a84823e1c42a592cbe4ae7d65ec39de65577b1695",
     "743bbbdf163c8186d1460c5ea442817c1c148ebcf3644013bbd2abc6d0f51413",
-    "a644c347ce19dcc2463814ed6b22c966c6431579a3f181e58efb583c831a27e5"
+    "a644c347ce19dcc2463814ed6b22c966c6431579a3f181e58efb583c831a27e5",
+    "b76dffb838bcfb905c1ac73809ecda849ae0f30df478dddd34b75501996eb049",
+    "2ea6a4ad1bd8e63867b1e9450e887c1dc5832df593939a63acf15e91c8b98d38"
   ],
   "title_hashes": [
-    "d61768c38d4cab54d96bae1feb64c4babce0bdfae03416217cba43f6d7cef6f9",
-    "b13e9583e2131bdc0c0fdaef25301e2b75a74f0e5d7ab2b4462902d93dcf2379",
     "50de8f204040fc563deaf837109ac832c21cfe6c05a334119ed8dd02ebc44781",
     "77e8f90cd0cc984f19dccc8344f762213949a00c83c3bcdb8b77d37b1f5730fe",
     "83d95b3623ee1880dbcd984ab7adceb48ec87c956d31f84d7447754a8ea1e93a",
@@ -8002,16 +8000,11 @@
     "f4a3332d9772c797a925e706784092e02dea8b0668b1a337ab66bed01154f3f9",
     "13afdf03aa03315664bf6408ec86160f25b533348e26ff87d03358a5ce0bfd00",
     "1f6abe676e3a56e770cf1281f07ccdd8fa7e61a6a0efd59736f9e06393b07064",
-    "d116ef4aac53975341993b75002bbbcf2dc0f199d51733c36ec1d428b1482581"
+    "d116ef4aac53975341993b75002bbbcf2dc0f199d51733c36ec1d428b1482581",
+    "ec084b339ef6a33eb8ef43fe48ee994ab30e0544d405df37b1ed647c5ae7d2ed",
+    "e00f2a6d44ec6da6c259102745f914dd13e2242f3cff0bb7016b88603ced5c15"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Fed bids for 5-year TIPS total $2.4 bln.",
-      "title_ko": "연준, 5년물 물가연동국채(TIPS) 입찰 24억 달러 규모 진행",
-      "url": "https://www.financialjuice.com/News/9906422/Fed-bids-for-5-year-TIPS-total-24-bln.aspx?xy=rss",
-      "ts": 1798047972
-    },
     {
       "source": "The Verge",
       "title_en": "Trump’s crypto slush fund has been revealed.",
@@ -15004,6 +14997,13 @@
       "title_ko": "웨드부시 \"브로드컴, 삼성전자 차세대 패키징 검증 시 협상력 강화 전망\"",
       "url": "https://seekingalpha.com/news/4686658-broadcom-validating-samsungs-next-gen-packaging-could-create-leverage-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1798130429
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns",
+      "title_ko": "개인 정보 보호 문제로 네덜란드에서 메타 스마트 안경 금지",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+      "ts": 1798130466
     }
   ]
 }
