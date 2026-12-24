@@ -1,28 +1,6 @@
 {
-  "updated_at": 1798075753,
+  "updated_at": 1798075973,
   "id_hashes": [
-    "12b77ef7f83e0f9341537c94fd510a79f639858fe678f126333c3feee2bf0896",
-    "940efc8f88a02c7e67a00221fc84a528b79980d47cb3f22563037d2f045fb579",
-    "0fd207f95f252cee6587122c8dcc843e9cae0cac66fa02ad3806ac6da13af0f9",
-    "b93a02511fff63370b455f92a971599aeced3252b83a4e41107b4d0fe491a8e0",
-    "f740e9546a971aee04352ec09895cbb067ccbd6fbe6d309150e8c4bb9936596f",
-    "fa2c5d0119fe86668c71bf4446e7e2b8ec47143d270bdad65e7135b4e2011e44",
-    "f9a6f1709cc6da3d324b6832827213ef00c06f2a7dcbbb4eb29263062818f6ec",
-    "b6a4cd2487ddc9b5de97eb96c7afd438ba39e1e6e857b4d4c8a5fcf352c36df4",
-    "5d9a0a53a8ccabe00de03340bcbaa3665918f86016acd63c62ebaa374a921b8b",
-    "583e7f4f7ebca13a515a45c3ae1d41f13b0a7319dbc987d3c2697fbfe1e5609d",
-    "1f8af41deb59aa6a0c6dbe165ae021cb1c24a2f180e8a4499b864d02893dc999",
-    "9a95b983948dec1a59cb67cc50f9c1b9eb84f02a2b834a2f9457771fd5245df3",
-    "cf55c02f7b7b209cff0a78863c7cd9939f2e9a7f349db352962126bbeb98bf9f",
-    "720d12f10b1525ab792cc4331941e5fe876008e5f5a2587d40ed8f1a8a325684",
-    "a2afae46ec720a69fec27afc2b8ea14f6787b32cce1d045aaca77dfd9276514a",
-    "10124436d9329182008e595a3fd963b421fe49cc8df6c9b853cc8ed4c0d27ce1",
-    "5d725e676b0640170b267b46d7be36eb1deb4d312963255d817ac6bf7a582576",
-    "1e063fbc6cbd90516ae06758796c071dc1c9ecc9dda7790ba561458fbcf79a33",
-    "e27a1b0e9501547670d4679ed81063b4d2a66350067d16d45389b7bcb28d6e41",
-    "70d99f0e0d3f5f766c064291cc2c024fb4ae0b992fd5b6aa923f508f97cce8b5",
-    "a91eddc59bc22442afc0510c2bdaceb905761d4e25976915e86cfaa94a5db6ca",
-    "83167e821d30a981e4c6feff49405b8adf5643c6b015e90bc388e66d8fee696a",
     "05d72bd669d53e66e6c038b909249638c1edc3d0252b709150ac55fd76c49350",
     "02a03cc9e597f2d5f121842c86b44ec3322219e01dd59906228791e31723eb20",
     "c6d6701599326fb18e253867675a34e75ac126b803a6c678efcfdeee7c8e8bf8",
@@ -4000,30 +3978,31 @@
     "3ed177f3fc67c169240f5d78bb2c037096a7783882a46d3bbeefec2036f3bced",
     "e94d4c1a97df7dd25205c41374a2ae0d417e173041304203745f598cd46e5bb1",
     "384d4e4b9a62c70e669dd6d94431103f42fa8138f73b0f73b1fc989b61467ba7",
-    "bc569e3a477741fdd9ff5032a100babb89125460dd0b6549640c1b783f5bba02"
+    "bc569e3a477741fdd9ff5032a100babb89125460dd0b6549640c1b783f5bba02",
+    "469a94a28af80cbf14f90577c2165cb24bf7de9ccc0c4897889fdf2d17cc6803",
+    "6926614bfe6d9db916e9336d5bf81f73679188321588baabcc8f25bdd6d39428",
+    "53c9ad77f65e710d3de787eff8436848b31f4799b60f2da530bb2e2a6c3515eb",
+    "0fe3febd9105071eb018804e4afe275f9588acb4d9e9f277d9f44926fa0c1e32",
+    "aac517266c01c7004bfe54fc53c8fd5bcb45b6d9a9b90791f08c06ba9ea7ca5a",
+    "eff7965033647e83282687b056ba461c3e7366fc60b016d1a2cd47e06c4929c4",
+    "1cc0fd3dfe23b50d4631dbe7eef0ee1ae69fe92f316c719803ef0a80b6b865ad",
+    "7eaf40452accd1174a0cd4ed42e18ec710a627eff44e5fc4605d5749eaaae198",
+    "6723b7b4a0f042f888d5821154c271e52628f1df85f38d635611b82dda66c71c",
+    "b9e7b155cc28b12bed9286eb05bedc32d67808ff90b48f755cb9b982510515b1",
+    "ad862ffe0df4fcfb3a0c3034ffb806c92edfc93666487215e788dad76d9dfb19",
+    "067274cf0f2ad151df2189783d29b689d9e0f1fdfc0f0d49aec33c281c475bb6",
+    "74a1d72fcf62706a5dc41a440fed57ceacc48e078cd82f38e1061b6cf9949c3e",
+    "a77642d8c25448e8c144f6c680b4344de07220de308aab7342f415e5016d7b3f",
+    "de29e44e9e8a3bcf341c2bad30a7a9d6cd556118508324cc2ba7f1bba8062576",
+    "27567b5fe4af11e013bb56b982decb2393898e3ffa0c2efd9587f99b72efc148",
+    "7fc535fdb7957fea728d1c5e9672ed24cd45c368f485ec32d9cf46ab89d4385c",
+    "3b217e6a1faa8ade8e0fa044c30b97d1203c2c5e7be269ed348dcefccbdec583",
+    "f314d892f4f76e45928653738acbce66b6361224b907ab17705520ca2063e686",
+    "4f18d6f257944dc371828905560351f5fdea3dc9470686a9da7396f40db03a9e",
+    "2d33f9111ec355b08a33dd218195fdc682c2e04eb3739f4d364cd7635f0e9359",
+    "faf3833ec78f23a63ba601b38676c3d5da043faba701a7983810d2b07d73bfa8"
   ],
   "title_hashes": [
-    "51fd2bd78ce7c6a793c0daeec853b5bce8e26013a9b8f8cf5acb16bff3e7bad0",
-    "717618b5b2887e0ad4204cb12405ce52aa5c0df83a0f3e569eec12866bc252d9",
-    "0cb619eda930d12522ee9e71d1035bb0205aec35dd54e8bd12ce175a8044528b",
-    "ac87b7860b245a828cf03aa66eed8bd8d8606dd4dac0dc0d8df95a591b3f09d4",
-    "812277553bfea977f47953b96f8c2f767d04a54c310bb1ddc54d0af44a90a80a",
-    "6844d655b6804e0a94b511e38e23bd8ca57ff7c08ed81153fb9245bc7c26a5d6",
-    "0f692fbe38f326c7adfa85c51fd773d4a80f2810ab8d55686d845f307a7f5094",
-    "14b4ddff44ff17484cd49d289844655ccfd2088adaea8d0871d002a4fe4faecc",
-    "b2b96754497be4d562373f4345bd72012696971657de7b5b2b8c1a348608a33b",
-    "a40a74b9ae02e7d03c8dfd939322ac803304b53df4d3673c77a7d00a67cc73a9",
-    "754e390c2b03934f08126f6764a58fb04d2818797acddfd3b5bfcc05e6cec4a8",
-    "1be1ef9059672a80a8f88ced4f666714c426c77e1aca3bc8fd77b7f04f8c6a30",
-    "1278fb05fc6223e1fcdfa06d944d3cd0a10d7a815c84958c8fd0ecb1c4423954",
-    "3681798aef5dc253d4e7c217ab4785f95e3e8b06171619f1f8de5415ad55f33b",
-    "a0a1672dad8957898da0e5459d77130ee75702fd5ccae65f4a2023014767707e",
-    "69e24dd921dc130a2b9586bdddf89cd0da06b9a1f8dd4b1b7fc5462c8f475e38",
-    "0ea751a44f4cf8fa395895831ed0f3660d29d4e06180836c2a0310793b9ba66b",
-    "443b3da355ff8e6f1a27f2d018bedef63a86ea2af69dcf6976644f6eaf80cd18",
-    "d0f6a3154dbe4766c4b926d1ac8cd641685aa011460011da20116e1170a8200e",
-    "3bfba28b2df04190203862b7b8921ade6b00cfff2e1cab3b0b001de46df5b0c3",
-    "1fbc117746b51921179cdfc371d4aec4b707c76075293e3e228289b2b6666158",
     "73d0af1a89bcb2f5d711eb4fb54c2cdea6f3dd32635a983c7d3602b5e012ab9a",
     "27a68a9088850c1641eb43f79995113e3e334f3c73898a7319f1aed03c2ce334",
     "af9cf5c6deef2cae435cbfe2331ce2deba6c12c702c1f1ef8883616b346b17ed",
@@ -8002,72 +7981,30 @@
     "b963477a06970e5a0939d9bad00be9136ce6817ecd45616ae841b76308dfd217",
     "16ceab72af0b9d08120f82d73625238455a05116ca54a5b980d6b3ed6ace2512",
     "a035792b24a2c8fe6344423025b7a7ab56b8fb1c19d2736bb82de0ac739a614c",
-    "ff44b78388b20100660f49c6bd9e52142dadf451edc1bd9d440b76b338b1b301"
+    "ff44b78388b20100660f49c6bd9e52142dadf451edc1bd9d440b76b338b1b301",
+    "4f05e53e4f01a33bed2d2844661b565e99bfc98647b8d638f643f94807f5b751",
+    "7bc9e349110ab3f63278fc9dca1721c7d7b833c27986838fded2ae55fff132a5",
+    "ffa9a304e635130ae4b0e9ddb376488ad86cb97fb8180bd1c129e3d9827ab43e",
+    "b1bb53523716d329812f3a9355b14dc011b000df634e532d8d97b554cc6d3455",
+    "adb51fe373c39c7d3b3b0c2d3511a0c5e786e5eeac4fdca55bfe52b7b4ec0a84",
+    "cbd8016cceca90854936ab151bf7f4b92b66e8d4034d36842375331e74890bcb",
+    "be16a9cfab00317e02fbc6846e79244242bbfdc2f90d826340225731f64ebe91",
+    "c8b9e1bb2488d1507a203b2c4851de37fe57bfa6280e9c2b12a4d76dbd4e1771",
+    "09cd77b86899f8d13823f47c0e6d3a36ee02dd4c9364c9f70fd3f859524a4051",
+    "f6f4bbfd32ecea5ec4a0f69d47eaef6ab777f52a39a5aebb6e1cd256e5b756ba",
+    "4bcaa068d1b4594781c5729d43efe632a68e34a0653bda5d49cc89b6b9b80e06",
+    "2de40965c48885afc1f3557b2f5974153588833cdb0684457e72fa8b16464c9b",
+    "28210309c0e4cb513853a33d2734e0569865b7bbb011b000fe364cbf808ae843",
+    "2d37466a5fe9d3574d13e15c88ea736150561edbb69891e65ed5e09ec5710056",
+    "8745fa5137ebdc16f240ac22e79a2296691ac817faa30faad4d633128067d95d",
+    "319af8570525186964fb119c935dddd2fe92a2d057d781e8ea117682ba6d1a9b",
+    "6e139fea72b3ffaf0a1f3b80b2b1374ae72cf3f0e94dcbffdcfbaa39b47b65ec",
+    "4c4d44aa4156b9e1dc0b4c6913bad24900ad10a90cce0a87f6f252a638041b78",
+    "b1e8addec0573a4ce7dd4b100f946648c8e5c8e35819601e6e52eb460199778b",
+    "0c77bfe41dfefd199ad12bdca1ba85c1925128b6d33519f518f72154ee3ff068",
+    "bb184b2749cd52f54dcb04c466310a42aaa31dd952d9850fadf0fc4f5bb0b78e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Chamath Palihapitiya Says Washington’s ‘Flurry of Bills’ on AI and Chips Risks Trade War With China: Inve",
-      "title_ko": "Chamath Palihapitiya는 AI와 칩에 대한 워싱턴의 '청구서 난리'가 중국과의 무역 전쟁을 위험에 빠뜨린다고 말했습니다: Inve",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64396715/chamath-palihapitiya-says-washingtons-flurry-of-bills-on-ai-and-chips-risks-trade-war-with-china-investor-bill-gurley-warns-of-a-real-one",
-      "ts": 1798012084
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "WTI原油跌破83美元/桶，日内跌超1.6%。",
-      "title_ko": "WTI 원유는 하루 동안 1.6% 이상 하락해 배럴당 83달러 아래로 떨어졌습니다",
-      "url": "https://wallstreetcn.com/livenews/3219578",
-      "ts": 1798012087
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "EU, 체코원전 2기 보조금 승인…원전 건설비용 전액 저금리 대출",
-      "title_ko": "EU, 체코원전 2기 보조금 승인…원전 건설비용 전액 저금리 대출",
-      "url": "https://www.yna.co.kr/view/AKR20261223147400003",
-      "ts": 1798012176
-    },
-    {
-      "source": "한국경제",
-      "title_en": "힐스테이트 고덕엘리스트, 삼성전자 평택캠퍼스 가까운 33층 대단지",
-      "title_ko": "힐스테이트 고덕엘리스트, 삼성전자 평택캠퍼스 가까운 33층 대단지",
-      "url": "https://www.hankyung.com/article/2026122370791",
-      "ts": 1798012267
-    },
-    {
-      "source": "www.fetv.co.kr",
-      "title_en": "[단독] 마이크로컨텍솔루션, AMD AI 가속기용 소켓 양산 '무산'",
-      "title_ko": "[단독] 마이크로컨텍솔루션, AMD AI 가속기용 소켓 양산 '무산'",
-      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315868",
-      "ts": 1798012270
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "稀土永磁板块活跃，英洛华2连板，多家产业链上市公司回应",
-      "title_ko": "희토류 영구자석 부문이 활성화되고 Yingluohua는 2개의 연속 보드를 보유하고 있으며 업계 체인의 많은 상장 기업이 이에 대응",
-      "url": "https://wallstreetcn.com/livenews/3219582",
-      "ts": 1798012397
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "EISENKOT URGES RESET IN TURKEY RELATIONS, ACCORDING TO TIMES OF ISRAEL",
-      "title_ko": "EISENKOT, 이스라엘 시대에 따라 터키 관계 재설정 촉구",
-      "url": "https://t.me/marketfeed/1101253",
-      "ts": 1798012400
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Signals Reservation on China Chip Curbs",
-      "title_ko": "트럼프, 중국 칩 규제에 대한 예약 신호",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-china-show-12-23-2026-video",
-      "ts": 1798012554
-    },
-    {
-      "source": "서울경제",
-      "title_en": "엔비디아 신용등급 강등…젠슨 황 “CEO 공백 대비 비상경영팀 구성”",
-      "title_ko": "엔비디아 신용등급 강등…젠슨 황 “CEO 공백 대비 비상경영팀 구성”",
-      "url": "https://www.sedaily.com/article/20130348",
-      "ts": 1798012557
-    },
     {
       "source": "이데일리",
       "title_en": "[단독]IMM크레딧·KB인베, 5000억 스케일업 펀드 조성 추진",
@@ -15004,6 +14941,69 @@
       "title_ko": "제논, 코스닥 데뷔 제안가 두 배, 2026년 마지막 IPO",
       "url": "https://en.sedaily.com/market/2026/12/24/xenon-doubles-offer-price-on-kosdaq-debut-last-ipo-of-2026",
       "ts": 1798075751
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "South Korea's US$600 billion chip hub faces memory cycle risks",
+      "title_ko": "South Korea's US$600 billion chip hub faces memory cycle risks",
+      "url": "https://www.digitimes.com/news/a20261223VL219/expansion-production-2027-manufacturing-sk-hynix.html",
+      "ts": 1798075934
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Samsung Display wins US appeal over OLED patent, strengthening its case against TCL CSOT",
+      "title_ko": "Samsung Display wins US appeal over OLED patent, strengthening its case against TCL CSOT",
+      "url": "https://www.digitimes.com/news/a20261224PD206/sdc-patent-tcl-csot-patent-infringement.html",
+      "ts": 1798075939
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Etron chairman sees short-term pain, long-term gain from US AI curbs",
+      "title_ko": "Etron chairman sees short-term pain, long-term gain from US AI curbs",
+      "url": "https://www.digitimes.com/news/a20261223PD232/etron-chips-dram-demand-market.html",
+      "ts": 1798075944
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Samsung, LG race for AI data center cooling orders",
+      "title_ko": "Samsung, LG race for AI data center cooling orders",
+      "url": "https://www.digitimes.com/news/a20261223VL218/samsung-cooling-data-center-lg-lg-electronics.html?chid=10",
+      "ts": 1798075948
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma",
+      "title_ko": "SpaceX's Starship breakthrough rewrites the economics of space access, but its rivals face a growing infrastructure dilemma",
+      "url": "https://www.digitimes.com/news/a20261223VL213/spacex-infrastructure-launch-capacity-industrial.html",
+      "ts": 1798075954
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "AI attacks drive enterprise cybersecurity upgrades, CHT says",
+      "title_ko": "AI attacks drive enterprise cybersecurity upgrades, CHT says",
+      "url": "https://www.digitimes.com/news/a20261223PD226/cht-cybersecurity-automation-equipment-5g.html",
+      "ts": 1798075960
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Commentary: China can hit back at US chip export controls by letting its rare earth truce lapse",
+      "title_ko": "Commentary: China can hit back at US chip export controls by letting its rare earth truce lapse",
+      "url": "https://www.digitimes.com/news/a20261224PD212/beijing-equipment-materials-policy-2026.html?chid=10",
+      "ts": 1798075965
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Samsung holds off on India export expansion despite trade deals",
+      "title_ko": "Samsung holds off on India export expansion despite trade deals",
+      "url": "https://www.digitimes.com/news/a20261224VL203/samsung-expansion-exports-manufacturing-asia.html",
+      "ts": 1798075969
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Musk's solar ambitions suspected behind 140-fold surge in China furnace exports to US",
+      "title_ko": "Musk's solar ambitions suspected behind 140-fold surge in China furnace exports to US",
+      "url": "https://www.digitimes.com/news/a20261224PD213/exports-solar-spacex-tesla-equipment.html",
+      "ts": 1798075972
     }
   ]
 }
