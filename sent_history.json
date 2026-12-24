@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798146764,
+  "updated_at": 1798146921,
   "id_hashes": [
-    "e02cb016f8332cf2acff92dd3d9101b941148df3308c9b6c069be39041350210",
-    "40ce40b8c006c3029c8d46ceb112a7f279d153b49cb911c36b8abf8e9c3dc211",
-    "ca3793d292fc4b9ef0f0993765ba78450886dff9a6e952016ce79f6f335b0b6c",
     "01b924f16e73cd9b2eb36a1e9df76ffe62730563020a7cf023e67b67fcbaad0c",
     "be0e586d33e8c8aecbc7ece3d92022171c34bb465216b34e45c90671a6e81153",
     "13e2524bfff446b2def6dbad132a8014488e799cce88e6b5cda98eb7b2795260",
@@ -4000,12 +3997,12 @@
     "2cb7f6081aeec09fd6fb504a85709d34b2ab89906553d2fe5e6eaf794218a63a",
     "95fa50ae844be6991cbbaf1b8e44b7a846bcafc923a286110c131fa0707f94d6",
     "75d6b686c98d34797d65e0f44713c60d6b3591c8fc438738b442dd39cacc76ce",
-    "0bc2e7a6c7d710b96f423e83c96a09b7592d2b7f7c7f42c2aeb23af1ee5fb5d9"
+    "0bc2e7a6c7d710b96f423e83c96a09b7592d2b7f7c7f42c2aeb23af1ee5fb5d9",
+    "6e5668d167fedad4bad397cc544d6006c01f4c2e41844b999c5aab4f83fb9297",
+    "60f8bba4b130494a49299f00a0adca1237347aa6d8bcbe3c470f1b2f51918259",
+    "c1858e0f5bb80ae60c00537e5d479d4d772764ae2816e6849f09e9201def1fb3"
   ],
   "title_hashes": [
-    "c7185253fe4e729bdd9766ce861379ef36454fea4c1b9fa3bd6eda0f14295aa1",
-    "e6e24dde6c91f781a89cfd9e89d74deda471c2398091a2171ae092e4dd13f21c",
-    "221111dcae57244f21ae1587a23facd75dd725fcd39f0f7f7486fb75fb67e3e8",
     "3c6aec159f56ba690600763b1a6321269186c353d23de35f3a330a612a411b97",
     "4024be3074b5ce7335b133fcd61d53e4ab4d6c53715029b5888330534de4e60a",
     "5f751447b4153844678257a1b472d4db06ab0367f286af8f5f604899f904372c",
@@ -8002,16 +7999,12 @@
     "a4f103064a2de29826909de8335f60784fba1d96cb51a746b132cdf863fd9232",
     "725a33e5ca9eea9a1801793b0c3e63e123adc3bfc05efe0ccef0a62d8cbe88ef",
     "63baa9a527948fa3cfaec8eb20fe745ab936af0236d3e9f9986149665960bf24",
-    "176186f9f704736b6ccc335b647a48867da95ee58dcdedf911dfad218eb1f74c"
+    "176186f9f704736b6ccc335b647a48867da95ee58dcdedf911dfad218eb1f74c",
+    "968978435eeda32279032327334d3a86644ac39ecf40762022d8d5933e30aec6",
+    "5f1040b6d6445a6e3193f08078725358f3303ea34e440d9544e7feac97cdca41",
+    "239c9f3508c845f78065c12fab43d2146c4b017f346803ec813e7f9b4d2385f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "NVIDIA stock rebounds on Trump's export bill hesitation",
-      "title_ko": "엔비디아 주가, 트럼프의 수출 법안 보류로 반등",
-      "url": "https://www.streetinsider.com/Investing/NVIDIA+stock+rebounds+on+Trumps+export+bill+hesitation/27512516.html",
-      "ts": 1798057934
-    },
     {
       "source": "StreetInsider",
       "title_en": "SUNation Energy Closes Registered Direct Offering With Institutional Investment From Key Pending Merger Partner Stockholder Lion Point Capital",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 약해진 줄 알았는데…내년 한미 관계 곳곳 암초",
       "url": "https://www.news1.kr/diplomacy/defense-diplomacy/6398555",
       "ts": 1798146605
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Taiwan Semiconductor Ownership & Insider Activity",
+      "title_ko": "대만 TSMC 지분 구조 및 내부자 거래 현황",
+      "url": "https://www.benzinga.com/quote/TSM/ownership",
+      "ts": 1798146793
     }
   ]
 }
