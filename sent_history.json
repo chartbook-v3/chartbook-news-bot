@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798133247,
+  "updated_at": 1798133409,
   "id_hashes": [
-    "828f3279de4579e75bbb5bef8aa188c16fed9cae33b8dd1589dea5c4ed74ad96",
-    "2959ee185d0795ae4c610c94e72ff60ad2d2ebb92ae8004d84be1691df06501d",
-    "6c73ed8b5eb55303a209e978a690ffee56645e60f5a9d9786d7ad8419b49e73e",
-    "16b60dc51b2253d4de0d44cfc7d3ef85fd2aa7285d0d42641bfc1c437ba03889",
-    "bbd5fb62058151d14af3b2347ab58d50a2a0f172572cce7cd244ce1edcc85ddb",
-    "206045460cd11c6310cf4bee135faa14463e72890792ac7f275990b1053da589",
-    "d04c09af17aea928cb179e992395ec345b5fa126425393be8e42a2ba41c5baa1",
     "548859eea88c639c0649a0542f528a4f6b3e6b45b90730e626c3003c15b7ce6d",
     "8fa30d224e1c441263173b2611ff70ea368799272f0b932cd0fd0df4ab98611d",
     "4c4f06b64f19822ee420aab2ffb167aa48e22a0ee13ef25e66a557b1a5c8a77c",
@@ -4000,15 +3993,16 @@
     "40d11420d9db6b4189f4237e27a9df4813b10feef7634214f6e93259874dc6ef",
     "2942e6f8ccd77a5e739b818000c49be80a759f8e4e4c35451af9aad80584294c",
     "2398273b659b7771334c8df68f563e6adf7b6e9972e75414084cd730668977b9",
-    "a8942ef62bf4b86c45640e675affeb178a0103e753d368174bcdcef84f106721"
+    "a8942ef62bf4b86c45640e675affeb178a0103e753d368174bcdcef84f106721",
+    "301a502cfef6bbd3993e9be579b0b0f484bb18efa6da4f11621636eee829bec4",
+    "152d005047b95fb1de9a09cd7fc40e069e9f2ffd49677385acc7a08e4a71c37b",
+    "aa98e688169455f95ea8549664008c50ed8d9b185f1ef20c986ec869a5a8670d",
+    "215c47c9f521b4cb31059e374bcd24a3ab2891170e96dd7af7e93ec3278ff78f",
+    "9fb13caac69a8d940ebad427af57d39aa995640ace3a6ed2292074129a20bb65",
+    "7c2de52a037094d51289fb7029650d88abd4658ae1498b0e0ae847cc3eefabd1",
+    "f4c8185321fcc5c25ab4030134d0a070fda8caa97b923bddf19ea85081d43138"
   ],
   "title_hashes": [
-    "b510a58e7e8be63657e563133a53eeb24f727395f87a0278754e001ab1a41a17",
-    "530757a9cf45389787c0e7f200c2c795f8fe4d52cde327e2709179d2910b76b4",
-    "5429889111de784837d58d746101abd9c098d39d05021fb11be28768269c5749",
-    "b5730fdf7e94f17ead90c27030bd60cbffbda36a8c08ee94c64558fa45f7bbbf",
-    "0555f38b8fecfa98704d8b4cbb24e686313443c6283f2103d525cb233903c9e8",
-    "3910a42b4015a2ab391ee54da0525a26ca1a642a678b1c23501921ef59be5cd0",
     "178c1794c02d3edbb37de62b406694572086722d29b9509f345f8460446fca9a",
     "120db291d76f13c20e088a9b8ccf83462a56e86c375a0a4db84aa10ecd23cc85",
     "4e798b72ed8dbd1b87676dde8ef6f4b827a1c2c5118c48124942d159eae3d12e",
@@ -8002,23 +7996,15 @@
     "bbc6db6ce92c2d896a162336061a55e520cc04c77ea94083312d0661e5a2aa06",
     "59164b81bb80faae76a5441da5ea50f4c6d86da2e52184d063d52cd4c3be7537",
     "60de6988b9194311bc2a0fdc2286b3b5e45a2e94af1b1ac7eabaa4f98023a7f1",
-    "b7d99911186050a7fa18ca7b5c569278bfbde45759630f46bb92cabda0fbae4c"
+    "b7d99911186050a7fa18ca7b5c569278bfbde45759630f46bb92cabda0fbae4c",
+    "05f8d757f1d56cb9e26ea5db3d9f99782fa384c5d03600616a4351b749483a42",
+    "08312cb223ffbd291f2ecb628ab7afca31b92ff82f51e4a72b666bdfe6688b59",
+    "e755f3b87afc898902a162fcb0dc264617ca97a540650a6569d95a31b7900cf0",
+    "7806b5c9e4dfece432777bd4b9316899c18c31804dbd2c85bd19a20a2eef94d1",
+    "b2c1281d911a9e80fd06cc0ebbaf3b9824ff01d85df3fd46c10514c3a81dfaa9",
+    "2fbae0c263e40a66f3607f596f63ae15b9a71f522e9aa8e92b70f880e2b335ac"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "ASML pushes back against bundled US chip export bill: report",
-      "title_ko": "ASML, 번들로 묶인 미국 칩 수출 법안에 대해 반발: 보고서",
-      "url": "https://seekingalpha.com/news/4686379-asml-pushes-back-against-bundled-us-chip-export-bill-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798049598
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "SENIOR US MILITARY COMMANDER BRAD COOPER SAYS WASHINGTON IS 'ROLLING UP FORCES IN THE MIDDLE EAST,' ISRAELI TELEVISION REPORTS.",
-      "title_ko": "브래드 쿠퍼 미 육군 고위 사령관은 워싱턴이 '중동에서 군대를 모으고 있다'고 이스라엘 TV가 보도",
-      "url": "https://t.me/marketfeed/1101452",
-      "ts": 1798049661
-    },
     {
       "source": "The Information",
       "title_en": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
@@ -15004,6 +14990,20 @@
       "title_ko": "메타, 네덜란드 스마트 글라스 규제에도 주가 상승세 지속",
       "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64436877/meta-stock-continues-to-climb-despite-dutch-smart-glasses-ruling",
       "ts": 1798133090
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "S&P 500 Eyes Back-to-Back Weekly Gains After China Truce Extends",
+      "title_ko": "S&P 500, 중국과의 휴전 연장에 2주 연속 상승세 전망",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/s-p-500-eyes-back-to-back-weekly-gains-after-china-truce-extends",
+      "ts": 1798133405
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "WhiteFiber shares slide 10% after warning on cloud services outlook",
+      "title_ko": "화이트파이버, 클라우드 서비스 전망 하향에 10% 급락",
+      "url": "https://www.streetinsider.com/Investing/WhiteFiber+shares+slide+10%25+after+warning+on+cloud+services+outlook/27514573.html",
+      "ts": 1798133408
     }
   ]
 }
