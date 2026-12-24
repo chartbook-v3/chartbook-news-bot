@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798130120,
+  "updated_at": 1798130271,
   "id_hashes": [
-    "408e58da860fc1c0224db65ed50651845b7597abb84f385e64d0432d88b978a4",
-    "8989315eeae051efed0944688fd68b76c29294621dcd063a9d4312abcd203a01",
-    "c11a111eec5eca7936d64a88c0fd301df1d822d28f8a9bc4a7cd9e753f678903",
-    "5a007f05b23e6abdeae7f7c11923ef0b6d401672aeb1473ec853abe85040e062",
-    "867125a48a16000fa65fa46288c800b0ecda35022a7ac0bf0ed47e0b5cfcd44c",
     "de4262531d89e4beb3b275bd132bfbb2635c92eac7374c98037e0bdc903bd210",
     "ce2da6bda5e5760dbf100a933367788b480a9f680a73df01b9417ffd06cd3981",
     "73d64e325dc4ae28af4c1e50e00868bf5afe6d6877a0c5950ac2f49b7b191550",
@@ -4000,12 +3995,14 @@
     "3b866a9667befa2d81773d2a72ad7313ac5b05cf908be8d3e3b5ec18f9c8f2c9",
     "15dfdc52c6a049f42ed1c765404cd4139e7a5292ff3db7f0e4e055f78c6e6133",
     "77ac80f2100f6fa5d59a63a0aa9f02934c0bd61434d630880a4850e9177a426a",
-    "f0600edb438ac6954cedd06517ec282fa766724c97f2ae485029e61fc0e0aaed"
+    "f0600edb438ac6954cedd06517ec282fa766724c97f2ae485029e61fc0e0aaed",
+    "238a3d0ab28ec3f1849ffc1970cedf6d8e2d079f71d7146d2df14f281ecd6c19",
+    "7c36b104bceccd74aad8e77e9cd3172e397b03585c03f5ea59a47cc5ad7ea482",
+    "22f7694efa8b28c3cea84accc926ced90af66752f14f7b0a14cef2c72e958792",
+    "d5a0df2f85871ccadb6dddcd5bc70ba08d44b263aa9a896f87f15b53ef207b4b",
+    "e48a476724b205666a4385c1f6f02e7b93efedf3d925346215d35c1c00b5e726"
   ],
   "title_hashes": [
-    "83ab4e9bf1e4cb135381a309bf4ebb7c0c42d7d67464f0c4d23585beaca2f251",
-    "af376a03fa5b82f657614de74642668c270038596a5e1744688fa8687f3f9b1d",
-    "01dcadc834322d04933b2dc6003c2724dfd58658622a3346f356408beb02d161",
     "18eb65d1bc3bcc5d572f647265c1025ef11ef54a530dc4309a9db8bf36739bb7",
     "29329b1a6fe8f382fd66cafd3ddf447d3914ca0df393f506524f8756f5680885",
     "953d2bc2b932c53d4ddc7a2c0072249d312c25458db76056c6633e360d3ff72f",
@@ -8002,23 +7999,12 @@
     "34acf032d8e8bd0caa592e32dfc17e3e804dc196ba499896e55c95db8ce95af3",
     "e4d0f6fc694e4765aa16d72836e1e28d4f0b4fa6519438d21fe1b54209c3d966",
     "29458caf36ed73040b1edacae3e565c7927174b06be344646eec3427a7a84e29",
-    "834e77d7a2baaad49fee997a7f764c6cdae72976169cb9eb9c4690caa331d3ac"
+    "834e77d7a2baaad49fee997a7f764c6cdae72976169cb9eb9c4690caa331d3ac",
+    "07d7536d50a1061484b50b50dccce80740d51daa48d36be523bcd92b0cb3dbd7",
+    "349171d113bf0ed53dd8a8b4f4a9b90b99f90cc3171245365d14dd9a7cf3451a",
+    "33e538fd84b72f63ed34df7d63dd180019c0f5e0999693ae248352b4864a2543"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "The Fed Is Poised for Its First January Rate Hike in 21 Years",
-      "title_ko": "연준, 21년 만에 첫 1월 금리 인상 단행 가능성 시사",
-      "url": "https://www.barrons.com/articles/federal-reserve-interest-rate-hike-january-43e55430",
-      "ts": 1798047881
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Could Altria, Japan Tobacco's $40B Bid For Imperial Brands Go Up In Smoke? - Altria Group (NYSE:MO), JAPA",
-      "title_ko": "알트리아·재팬타바코의 임페리얼 브랜즈 400억 달러 인수설, 무산 가능성 제기",
-      "url": "https://www.benzinga.com/m-a/26/12/64412489/altria-japan-tobaccos-40-billion-tobacco-bet-comes-down-to-christmas-eve-heres-whats-at-stake",
-      "ts": 1798047907
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Fitch Ratings: Benign 2027 global credit outlook belies deep uncertainties.",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프, 글리포세이트 검토를 촉진하기 위해 농장 법안 무시",
       "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-overrides-farm-bill-to-expedite-glyphosate-review",
       "ts": 1798129963
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "马斯克：Cybercab的燃油经济性可能达到每加仑等效200英里。",
+      "title_ko": "머스크 \"사이버캡, 연비 효율 갤런당 200마일 달성 가능\"",
+      "url": "https://wallstreetcn.com/livenews/3220520",
+      "ts": 1798130207
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Why Meta’s Smart Glasses Sales Ban Is a Warning Shot for the Stock",
+      "title_ko": "메타 스마트 글라스 판매 금지, 주가에 경고등 켜졌다",
+      "url": "https://www.barrons.com/articles/meta-stock-smart-glasses-ban-3c58d326",
+      "ts": 1798130270
     }
   ]
 }
