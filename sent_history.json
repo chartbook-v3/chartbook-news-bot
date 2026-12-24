@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798144047,
+  "updated_at": 1798144218,
   "id_hashes": [
-    "51bd6e2b23f5bf68f410d53a335a7fb1995800469577647117d8b73bb661215c",
-    "32c8fb5971889e08becbe9e913c6b9251fe530ec0d1d1643e7c0155a77ced5a3",
     "2f7266386d2a3c88bd95e047487b31cc1f36f28e99503c4630a3ec2c6e476e15",
     "8ac95f1e43e6b8b347c594d1487ff887299b67d4333b85c93696ee770acfe21f",
     "d6054a643d38eabc654f028472dc0a7de24d3f4bdac9b8e1e5d89664f9e93a36",
@@ -4000,11 +3998,11 @@
     "ebc5bf694792493cfec381d85e8a7b46584a624c85d8deb96e6d750596f21b33",
     "96d0b3fba9c5d112cee3a2d1eb81a68126f20884aacfa55ae1863a9291ea7206",
     "d3bb70140260fb2a7d2b9cf47c6b26abefba0d5f010d768eccdd14bccad63140",
-    "7c68d19118f24e1ddccfbabd25dc61ed9b89f36070d5807920f335465b3aefa6"
+    "7c68d19118f24e1ddccfbabd25dc61ed9b89f36070d5807920f335465b3aefa6",
+    "5c15c060bb525d8d6352063a30f78505ca677f573566dc127da9d86092bfa98b",
+    "d307bb6ed32ae00af2e6d726239458b93b79a49ee8fcd5736ef24284687762e7"
   ],
   "title_hashes": [
-    "97dedd8dc9d810ffd12c08fad1ae72645933793a55eb64e1f285c314995341a2",
-    "67e39d1ac136683d78b0a8ebc858938e114eceb65c7d582820328faeea8ee8f7",
     "24d089217348dfb0d1c31310c452859e1f78df05965199c3ef63753b9e354030",
     "7d6d2c6ede1c7b9b695c319c18ebfb167b5f168d9ded940f1629950dabd85024",
     "8c2a41082a7a0d09fad8cc7a2fd13aed09899369cfa5c8b29fba7c1d4969fb53",
@@ -8002,16 +8000,11 @@
     "cdc2fa4d25cfbfab57cf8022bd451551a878ae3b7d14e10e67de9b05c71b3c33",
     "838b273c45626cd1660e51f9dd7a6d165a6bb93ebfe41c51a84353a8fb694aa5",
     "f33b99cafafd6602d44554c6d37a20077c2e53e05d4158ca108301d4bdd35349",
-    "9ac95ed120524ad484602238995273fd65b96f679fcd53bc7343602b2b92f7db"
+    "9ac95ed120524ad484602238995273fd65b96f679fcd53bc7343602b2b92f7db",
+    "9a844a627b01b1b098b30a93267d1edbad831487927446db360259cbcc9f6937",
+    "68041e0cd9bd1cbb5fe383d682a27791e78c4a181af5f405d230284eafc61c7f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "GM Stock Closes In on Its Record High After Nasdaq-100 Debut",
-      "title_ko": "GM, 나스닥 100 지수 편입 후 사상 최고가 경신 임박",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64419058/gm-stock-closes-in-on-its-record-high-after-nasdaq-100-debut",
-      "ts": 1798056357
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国两年期实际收益率在PCE通胀指标发布后一度涨向2.89%",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 정부 \"최근 잇따른 유조선 피격 사건, 이라크 피해액 7억 달러 상회\"",
       "url": "https://wallstreetcn.com/livenews/3220576",
       "ts": 1798143984
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Oil steady as Iran fears ease; crude set for 40% annual gain",
+      "title_ko": "이란발 지정학적 리스크 완화에 국제유가 보합세, 연간 40% 상승 전망",
+      "url": "https://www.reuters.com/business/energy/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-2026-12-24/",
+      "ts": 1798144091
     }
   ]
 }
