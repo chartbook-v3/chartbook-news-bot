@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798131067,
+  "updated_at": 1798131221,
   "id_hashes": [
-    "92498eae77a8f2a859e967c74ff6874860fafeb468a1d29aa13e601782da36f6",
-    "3ed177f3fc67c169240f5d78bb2c037096a7783882a46d3bbeefec2036f3bced",
-    "e94d4c1a97df7dd25205c41374a2ae0d417e173041304203745f598cd46e5bb1",
-    "384d4e4b9a62c70e669dd6d94431103f42fa8138f73b0f73b1fc989b61467ba7",
-    "bc569e3a477741fdd9ff5032a100babb89125460dd0b6549640c1b783f5bba02",
-    "469a94a28af80cbf14f90577c2165cb24bf7de9ccc0c4897889fdf2d17cc6803",
     "6926614bfe6d9db916e9336d5bf81f73679188321588baabcc8f25bdd6d39428",
     "53c9ad77f65e710d3de787eff8436848b31f4799b60f2da530bb2e2a6c3515eb",
     "0fe3febd9105071eb018804e4afe275f9588acb4d9e9f277d9f44926fa0c1e32",
@@ -4000,15 +3994,15 @@
     "f321bc879603cd8cba9aa6fafbb5e71495d985ad26076a4ab416b7d25c997acd",
     "11e1ef58a53547b181d32e89546820db7b5a989c985612f41f4e9cf1a28c1cfb",
     "9133d2c680b07b2624cfea8452496b2ce452bda50e3564657d3ea99c0557d4e2",
-    "3e08abe21529dd254b6397514b34c83a3e77d1c1c40ed3d17ca1641172b11b4f"
+    "3e08abe21529dd254b6397514b34c83a3e77d1c1c40ed3d17ca1641172b11b4f",
+    "8fc2a3622653e65621b538fb42b4633175dd97911560ff77dffd042413b116f8",
+    "017bd29338f49b76727f195ec33ec23b9571bff2a01cd7b29b54570637a7f259",
+    "0807bb5a8aa6281f4376026cd20e0dabdc6e601715df248ad91f23865e5d382e",
+    "aeafa914c6a1ffc3b1b7526eededdd8831296039fcfcd1eb4e4d22f4811449ab",
+    "7f9f65a0f490207f6e2af5992daaf47a9095566219b6d661780375ba997a1d5c",
+    "56d0ff54641e6fa8a319ccbc3e770b6a89605d8b4224fc6ffa8ac2bd1274a96b"
   ],
   "title_hashes": [
-    "9f4cfe33dde7903c099b6d96c9a8a487e8d7aeaf5ba8b743c6c401e1b3261d61",
-    "44747c6ce6d024316d8042ef794faca3b81fe32df9d93d40f9208829cbae0ebf",
-    "a7a3fdec77429f04487c05836b341082ec67a75d400ce12715ec86f890bc497f",
-    "e5a1be81872df2ddd694acb333588b221c58243c768c1f2bc69c6b44bf4b20fd",
-    "9798cdbf78f0154cee8f31daa3c7d3ed1854e9e9497c9be15e183fe6ca816ec6",
-    "df310c6b0e491f5e93bb06f02e8c562dc7fdd03acb311bf6a394b97066a3e584",
     "3cdad94e41e3122afb638ef744d68ce80c16b7820fdb9a87fe4d978a4f0da84c",
     "58fbf82ac7a79b26278e0e084779bcca17c2239a9563178359acbf8d6f52923f",
     "0167b8cd1ddbd30133b1b74d906e20617c91b7f08c6563e036cb537fd5a74bf8",
@@ -8002,16 +7996,15 @@
     "f14da22141b45b0eabd9af9e1dad73e34778483e7c8d1243801c9e5d1e198f09",
     "f87202e8419244c6e375d4f0d6054f52678e7496641ac53efa60d7cd2829cf6e",
     "bf9d69b14d49b2a6f35be05bfda981defe611af4e290dd06d4b010a7ad42fce1",
-    "3c6714baf21a2aeca77620b7d4b327e0f0a0e806660262fb448c34a65a50603c"
+    "3c6714baf21a2aeca77620b7d4b327e0f0a0e806660262fb448c34a65a50603c",
+    "fb8382c51474856f57999650a2b0298cc3932459ef6fabfcca12d34cabb41e16",
+    "360501b1204859b228d9d8f0d530a2fc163430d951c056cc936edef54a2e7ca1",
+    "35b9e06dd19e45d6caee726da3b2818e5240e2c841a3f3333611aa2491173d92",
+    "97621bb9e09c13871994e30a64fa113ed2dabbe26eee34d2da69c4331e460812",
+    "4bfec9192b76391f75fdb32ca5d37d288ba94c6c3d05ca698f4bedc3f42c1487",
+    "f953e8c11e2bcafe93cba001a653612a8f00c7542778d0b0e9b893feb692e7ae"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Lula Taps Ally as Energy Minister Amid Rare Earth Ambitions",
-      "title_ko": "룰라, 희토류 야망 속에 동맹국을 에너지 장관으로 임명",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/lula-taps-ally-as-energy-minister-amid-rare-earth-ambitions",
-      "ts": 1798048256
-    },
     {
       "source": "Barron's",
       "title_en": "’Tis the Season for Outrageous Predictions on Wall Street. The Trouble Is, Some Come True.",
@@ -15004,6 +14997,13 @@
       "title_ko": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders",
       "url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
       "ts": 1798130911
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SPACEX IS TARGETING SUNDAY, DECEMBER 27 FOR A FALCON 9 LAUNCH OF THE USSF-494 MISSION FROM SPACE LAUNCH COMPLEX 4E (SLC-4E) AT VANDENBERG SPACE FORCE BASE IN CALIFORNIA.",
+      "title_ko": "스페이스X, 12월 27일 일요일 캘리포니아 반덴버그 기지서 USSF-494 미션 팔콘9 발사 예정",
+      "url": "https://t.me/marketfeed/1101774",
+      "ts": 1798131220
     }
   ]
 }
