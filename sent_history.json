@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798132161,
+  "updated_at": 1798132318,
   "id_hashes": [
-    "5c451d172d6548c3889f569f065b13f5e7206c7467df127fcd7efbe62315fd31",
-    "0fa753cc5b381232ce041cca1ffb2f2b307e51e4dfdc28539dc6318776342fab",
-    "11a5e12b023275778b56f1fb050d006b309708192afda3042031b7a3e77bb984",
-    "ba2ffc3260ff58460f16bf64aaadac52ced8e17a597322610d28c14c489ad02c",
-    "a9ef04bbb1ff6273b5db820f788ca3ecea29e61df378846a064559c6c539cf67",
     "9990693a741ea9d368c1cdff2cd0b6cda946d4ddcfecb2c86882e4dc4353011f",
     "3bad07bf51ca7a85551a77353636f10328e759917a22a4db5d51d97e1f2a1720",
     "9d13540d12d7d15f2b6a134b436e204a7675800c214dccb51d4b12a600b8862b",
@@ -4000,14 +3995,14 @@
     "e775a73d82c77804ec97abf638d2ae91eb79771f3d69f187a4279cd03acbfdb4",
     "8a074c40ccb09255ab28dd3a1f740d0b489e6e9752a39dd895a7e7f75ef93d15",
     "807bfd93a594814513dc3b75b7b95736c6dbb0835f6360bfee88099861aedf2b",
-    "95cbc31384000e175a43b898b1e0a59db4c9bbfb330ddab83d1467f04525e263"
+    "95cbc31384000e175a43b898b1e0a59db4c9bbfb330ddab83d1467f04525e263",
+    "df376ae0db91e0f170340c6d57b7f67511f3460d8cba406d10b9e8ed1cedeb02",
+    "93394c5b5e3c7c5a7fb03b5b70880f8ab02cee837488dbc091f0e59591a2dcce",
+    "1441e9d8d89e740058d0a315745c03622fc46c35786afb64f5f9a86c8d0666d4",
+    "33715fddd096c99dfeb624bda4c598d987a6d89742f414f659845185669567a8",
+    "e6b9d6101850d3bf13b4a5a652dd27fd075181dc9728da391906e3052d6c1cf0"
   ],
   "title_hashes": [
-    "3b5658ecf341c661bc0c956d632bbd84eb0bed30fd23884aae169b9d90da80d9",
-    "c814ea54c94c67486d2dcb4f1f274ce537e78d1910e227fd26794261f27ac26c",
-    "45f36f375b9ae802b9152691682463a20fe1647edec108bea5bb0b6a187253a4",
-    "246c755d9054e399d046f0a39905ef93f0a75dbe48f8c2912f686446fab8ccd9",
-    "cfd14f921870c9636982dc4bc6dc09f5099378d77e5b98d591fcf61d11e0cc48",
     "f8dc25554da8b38c6e681ee45cfcd4b5dd68240f3fb91cbb0416980f18afa917",
     "39c00f7735b52a693dee8802d6a8c94b61e6d11f414f3295987a16cc6ae93c14",
     "e182acdf0fa5a05a8927f8f5d5059a6ac465c88a622c80046604b2b57264f022",
@@ -8002,16 +7997,14 @@
     "f5bfcd35b2237d98d78d2e42378d5313927da5c13d26683bbc20a7334c2b5cec",
     "a097dd2e9a690b0b50534faf9afc2115cda7be2437d6cdff1113bd6586d78e8f",
     "df0e43dc242801f48d8c05835f78482cd1a9690e7bdd9b47f35fa3a20942b8a9",
-    "973b06821eb8228c585a59ae780467bb16dc3301049c5e6f119beca000d3da35"
+    "973b06821eb8228c585a59ae780467bb16dc3301049c5e6f119beca000d3da35",
+    "aa6735b56447bee783c5d39396d64043555054e0049455ebdf415654195e9979",
+    "503f8ec4a209d0979a7ad1330b0042890410c7f7fd59fd360bf596a4e1d719d8",
+    "8be34f21187050bca489b67c6c4ebb7153faf2ee5f9b2c528331b48833d8d032",
+    "6852f5d24ff38ab6bc82f8ab54037cc6db8c15ffe797bcd11f446c1d1e1b7bea",
+    "136844c323c2e8bfde61d0c9467faa6c897d6104c4ecc43aba29260113e9687b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US 5YR NOTE AUCTION: HIGH YIELD 2.712%",
-      "title_ko": "미국 5년물 국채 입찰 결과, 최고 낙찰 금리 2.712% 기록",
-      "url": "https://t.me/marketfeed/1101447",
-      "ts": 1798049170
-    },
     {
       "source": "9to5Mac",
       "title_en": "Apple Home has two new products launching next year, here’s what’s coming",
@@ -15004,6 +14997,13 @@
       "title_ko": "쿠웨이트군, 적대적 드론 공격에 대응 중이라고 밝혀",
       "url": "https://t.me/marketfeed/1101779",
       "ts": 1798132103
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition",
+      "title_ko": "오로라 캐나비스, 오가니그램 인수안 주주 승인에 8% 급등",
+      "url": "https://seekingalpha.com/news/4686666-aurora-cannabis-climbs-8-percent-as-shareholders-approve-organigram-acquisition?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798132256
     }
   ]
 }
