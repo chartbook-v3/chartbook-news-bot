@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798103366,
+  "updated_at": 1798103554,
   "id_hashes": [
-    "6b12db3a74429fa75dd9cc0fd0766ad5e233270e664ec6fa6fc9c77469398088",
     "1e0611f70d23e009ea383c0230fae34ccd993eed39a6d20d9fca8e63e7cfc308",
     "1ece2062dcec1062fcd11364d774067f836a85dc2f47eb21c1b86a13b244ccdc",
     "b8ee8a55cc7ab70e8231e421de632d65ac9837ab6a7440e40c693fa8f476e00c",
@@ -4000,11 +3999,10 @@
     "9fd1609541763558b75b3498108d387968a6e12c0a37188436697c4296bb86e6",
     "bfba264aa5306a54dabaa50771d0e4db4cbca01cda36e37b3c70abe0720c0d58",
     "39581b96135e123a82bc21f218d52a2f748c1ae6215f46a964b003b1a1a1a10b",
-    "971c9beed0a8f38d07f3a212e50cf9f2012f0768397ca23b69b759ac324ce8a9"
+    "971c9beed0a8f38d07f3a212e50cf9f2012f0768397ca23b69b759ac324ce8a9",
+    "73d391669f7ba7a85e3a009d7c65629682f81410ea2776d763548857c0b80964"
   ],
   "title_hashes": [
-    "c97ebfc5f01b1622a35abcfa2626368f964e46582c22c258e54ee61aca08db3e",
-    "de8fef415c4c3fc37cd87bdde7e9261f26ca90fb018b795cf577242208fe2b56",
     "93c22a1fc819d2b4e54a7ef734d949879ef19a615b4b1c3c3b81ac646699df43",
     "5f6215c37166fd5fb7783dead2f71184fc09577066f38cae885c05a177f33716",
     "0bd2fb82a2496f63fc4ccfc405d444ad1155bd2271fc12150046101ecbf46ee0",
@@ -8002,16 +8000,11 @@
     "b402db484d37959a818b0ed0a601936e22e94579ced813a1b2c92cbd13c8abbe",
     "3a25074ec71571d9f68d63f3df6dca394a1139878943addc9e1998b7632c77ba",
     "590d758c0366ced93e6510896a3384ef5a47b086c12c0dbb27113fed93f89aa3",
-    "c2404a5729bc2fa1b2a25f00b9cd215fa85cb309ab6201eff0ddf54e44aad619"
+    "c2404a5729bc2fa1b2a25f00b9cd215fa85cb309ab6201eff0ddf54e44aad619",
+    "3c57f5b814d482dc587c2d4e2e4f4bea08380e256f2fa1dc796553ed6b142a2b",
+    "bae720f9bd90022f3353b6260ef8baea34c99ef148923f41ca69aab732abab6f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Stocks Steady Ahead of PCE; Trump Says No Immediate Plans to Strike Iran",
-      "title_ko": "PCE 발표 앞두고 증시 보합세…트럼프 \"이란 즉각 타격 계획 없어\"",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-23/bloomberg-brief-12-23-2026-video",
-      "ts": 1798035493
-    },
     {
       "source": "Nikkei Asia",
       "title_en": "Nissan reportedly looking to Toyota for a lifeline -",
@@ -15004,6 +14997,13 @@
       "title_ko": "LME 아연 재고 1,425톤 감소한 139,225톤 기록",
       "url": "https://t.me/marketfeed/1101672",
       "ts": 1798103211
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "PREMARKET TRADING SEES US-LISTED RARE EARTH MINERS' SHARES FALL A DAY AFTER US AND CHINA AGREE TO EXTEND TRADE TRUCE",
+      "title_ko": "미·중 무역 휴전 합의 하루 만에 미국 상장 희토류 채굴 기업 주가 프리마켓서 하락",
+      "url": "https://t.me/marketfeed/1101675",
+      "ts": 1798103430
     }
   ]
 }
