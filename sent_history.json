@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798139793,
+  "updated_at": 1798139973,
   "id_hashes": [
-    "6d0286ce3c64bdb74043cf382a61d306d8840ffbace99a53351e572ebc3fe581",
-    "80413ecfbb18037d54b5e9569947d4134cd4d8b16bd220fb753c8d504886add0",
-    "2d6b9bd08186879fe243304b8d6c40ae2d54d41cc1d10e899632cacbd9765eb0",
-    "2e65a16ffc015d07cf4c62d38280035eb7cbef92711cbb80fda32552c67a16e1",
     "89fcc46bee7713f0101fdb6e564e73b33fbfe82e6275d062dceb45161c7b791c",
     "45106d67c18100d5068dc2e519647c99c5165e9c36345c7a7c35a15b71755367",
     "15ebe610a2253d9d4ebe61c4cf5e0692c80deb3c406e74b25da807d42a4059ae",
@@ -4000,14 +3996,13 @@
     "d5f4c6772df7cdc5f8aa582f71de9de5b981a209e4e2442681ef4691ef054dfe",
     "19fa4d9ba5469bf3b818f75dd3cf162a064f5ef40fb52fe244874687fa661b2f",
     "b9cb4ca1a53bd7e0e97e9ea404cdcaf8fdf2e57de8a7ad1a89866465df2abc20",
-    "e72f571147709b81e1a7f7df74c01985bae65028d5742371c57566283bc5ea26"
+    "e72f571147709b81e1a7f7df74c01985bae65028d5742371c57566283bc5ea26",
+    "f721f970903f9a6dc6fd4d422431f9f6f9a29fd1398a087933fc27ac466975de",
+    "9a7554e30b119c60b98f10e58bd3e2005ef644e1c239c8e355e9a9f5e492ab24",
+    "37b60590499a4760c58d3b83e3512c9f3efafb374672760895354a3efc469e9f",
+    "cbe1e297bdfdd4232b9e29989f91c34a6c28a8794737f7deb8a811eae3b7e557"
   ],
   "title_hashes": [
-    "09e49473c6c7eacec59c4ee1e58eacf7c7625b1d363cae06aa22feda73fe532d",
-    "8dfd3e746b91e39b5fca225936b154cb03f5da7852abde137b874a06f2b59b99",
-    "365f1ebbc1d63700448ec227dcb9c9b22510cc6917b6043b89e8361833f4e876",
-    "e8da604484b0e709724216d5f89ddeb54a4c56299293d1c144a3caf91e4e0ea3",
-    "5d4f4432e6ec3ad4d9017d9e24b15858bb0058307b23a4839052348650bced37",
     "b963477a06970e5a0939d9bad00be9136ce6817ecd45616ae841b76308dfd217",
     "16ceab72af0b9d08120f82d73625238455a05116ca54a5b980d6b3ed6ace2512",
     "a035792b24a2c8fe6344423025b7a7ab56b8fb1c19d2736bb82de0ac739a614c",
@@ -8002,23 +7997,14 @@
     "fd1265f436e0240a551529e12c66bcb070f145b89f049822299b636f8c96b4ee",
     "46a5baa783b86f1dbd4f8c8629761fd1835952d6be89d2701188a282e0e05ce7",
     "9905785a21e970bdfc092ec3d591d28a488800718b78694e2fb1159d2ce48a35",
-    "5559fb1f44292c9bc72664adc48f559f8445597f88b399090adc1df8e4a9a1a0"
+    "5559fb1f44292c9bc72664adc48f559f8445597f88b399090adc1df8e4a9a1a0",
+    "c532cb9619eb2df9259c7a2a60f792cad2879c02d272a4407d25d55c745ff92b",
+    "24690b070ac57629d721463d0581442dded65f6174d5ed5b39fd44a88ad414a6",
+    "c114dacf2731c7fb215a3b6e68971379ca4d84e42553d07258f0d29792ff1348",
+    "0236920e1ab5ac0310f8b44baeed875d5ee3a6985dcababaac9d1f11f2e7d30b",
+    "cef208eaab29b9f81fedaf5bf3c94fd05de1a7340629ecb3acb2bb8bf496ec9d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "ZELENSKY TELLS HE WARNED TRUMP HOURS BEFORE MASSIVE RUSSIAN ATTACK",
-      "title_ko": "젤렌스키 \"러시아 대규모 공습 수시간 전 트럼프에 경고\"",
-      "url": "https://t.me/marketfeed/1101488",
-      "ts": 1798053993
-    },
-    {
-      "source": "Axios",
-      "title_en": "Trump: Asked Russia not to attack Ukraine; asked Russians not to escalate before Christmas",
-      "title_ko": "트럼프: 러시아에 우크라이나를 공격하지 말라고 요청했다. 러시아인들에게 크리스마스 전에는 에스컬레이션하지 말라고 요청",
-      "url": "https://www.financialjuice.com/News/9906522/Trump-Asked-Russia-not-to-attack-Ukraine-asked-Russians-not-to-escalate-before-Christmas---Axios.aspx?xy=rss",
-      "ts": 1798053995
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国总统特朗普：我已经要求俄罗斯不要打击乌克兰。（Axios）",
@@ -15004,6 +14990,20 @@
       "title_ko": "미 국방부, 외국 적대국 해킹 위한 민간 기업 고용 착수",
       "url": "https://www.theinformation.com/briefings/pentagon-says-will-hire-companies-hack-foreign-adversaries",
       "ts": 1798139485
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP SAYS CUBA LACKS THE OIL-RELATED ECONOMIC INCENTIVES THAT VENEZUELA OFFERED FOR US MILITARY INTERVENTION, TELLING WSJ THAT ITS COASTLINE IS LESS VALUABLE THAN OIL.",
+      "title_ko": "트럼프 \"쿠바는 베네수엘라와 달리 미군 개입 유인책인 석유 자원 부족, 해안선 가치 낮아\"",
+      "url": "https://t.me/marketfeed/1101818",
+      "ts": 1798139905
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BENJAMIN NETANYAHU SAYS IRAN IS SEEKING TO RESTORE ITS NUCLEAR CAPABILITIES AND DEVELOP OTHER THREATS TO ISRAEL; SAYS A JOINT OPERATION WAS DECIDED BUT REPEATEDLY POSTPONED.",
+      "title_ko": "네타냐후 \"이란, 핵 능력 복구 및 이스라엘 위협 개발 시도…공동 작전 수차례 연기\"",
+      "url": "https://t.me/marketfeed/1101819",
+      "ts": 1798139972
     }
   ]
 }
