@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798084433,
+  "updated_at": 1798084590,
   "id_hashes": [
-    "31a7321a298f109268cc07aaa0c768799bfdea0295ef6854ce6393daf74eb014",
-    "64bc12b302edab7c1afa6473f0b59bd987affcae44053412d54ab576e391dda7",
-    "23b3ec089e24a8895f4a19964a25029ed4a45a0283da95e09c827a2a3b5dc05b",
-    "89498a078c7671d07579c4b61b5d2829f4f29116c8fa3769d2fd952cfc603ee6",
     "5c433f7a252ffbe1f1fa0dd2ad0156652fd47018d0af4e086aa570b2331c03f3",
     "c2f61782313f8b94e060ed4a2d299296a31756b641d61b866fd3e3155413414a",
     "7df1f76b7897a6dfd138ca00774b8b0d966d9306d201d5f924c81d49cbbc24f5",
@@ -4000,12 +3996,13 @@
     "e9d7ecd389a52156a39d96bb9b2c9291fe823a025ea5ed9750face06bbb8fd55",
     "a98968fb7a3c18919a4b24275ae83143d1f3bafb8f55bd6e333bf948732e2762",
     "b5545e2d0a38284e6664ba7b7c8ded3fddc57c34a42805f37ae49bb9f09db3f0",
-    "c85249cfe61a75daa3104082c339fa3beaf4a6e029bb14cfbd55a1f2a0914836"
+    "c85249cfe61a75daa3104082c339fa3beaf4a6e029bb14cfbd55a1f2a0914836",
+    "f16ba1a96bf5e74fa10e3b0a4a627792e19a43e84a6c20d42a57dd71f9fa74cf",
+    "ec7b4aca5168965ec49d15402076ae492325aa20cfba523d562b549181d09676",
+    "abcdb9a3b1784201a7c0d9f04e01f60a006792398d2b0edb8c0919c70a362622",
+    "dc6181203463f563ced058430c09661deb1834ce49f054df2bfa23cba4c09e80"
   ],
   "title_hashes": [
-    "ab787f2d7c1d82bbc3c8e65ffbebd83ac158b8e86c5c6a01687ef68bd1002385",
-    "894d8fe26992871775e77710d4449d26111604d0719476a10006359238a7b2c1",
-    "a78dc5a529d5cd4bc98a20933084d129ee998e89a3ef4ad09c0cbfb955b3a919",
     "806d3a121c99e8fde3d5c1c937d8cdc683c2342f9f1562ade39d23a8f3688a88",
     "dfcbc1a400bc9df05d3332731fe91e039756cfd594b463a0135e830f2cb96758",
     "488a3ff34613d000ad0101a60c60dcbe588c38d248d80eff6ceb6f3eacfc67bd",
@@ -8002,16 +7999,12 @@
     "001044b0f40deab90c09347371fa997c9a394d3cbec5db77a0198a288ce5daf7",
     "1fb41c39fc2569f151409c3920811a91247dabbce976e286a56c120299b8cab9",
     "b2c79e2fc3cd6bdadfa3470b2930f5752229cec65a4b3bcf7d0bd0ca312eabff",
-    "78b2269b04a3d810759b3baf4ad38dded618e7e4a842f0637a62be807d8cc3c4"
+    "78b2269b04a3d810759b3baf4ad38dded618e7e4a842f0637a62be807d8cc3c4",
+    "062a515bab7e8a24544ff6157fe638974464619fae2bc9a5b7caae20d50fc22c",
+    "b22096108a7e1d9cc5b61f24ec5a429bc27a9faf043b94e58f8e80522048f825",
+    "a18c7773263301a0bd516108b50f1cada9c504d0091c101056f24c4bf306002e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "TOYOTA SAYS NO SPECIFIC COLLABORATION DECISIONS MADE AND IT IS NOT CURRENTLY WEIGHING A CAPITAL TIE-UP, RESPONDING TO NIKKEI REPORT ON POSSIBLE NISSAN ENGINE SUPPLY AND CAPITAL DEAL",
-      "title_ko": "도요타 \"닛산 엔진 공급 및 자본 제휴 논의 사실무근\" 공식 입장 발표",
-      "url": "https://t.me/marketfeed/1101286",
-      "ts": 1798018867
-    },
     {
       "source": "지디넷코리아",
       "title_en": "대구 산단, 로봇 등 첨단산업 거점 육성…정부·5개 기업 1조2000억원 투자",
@@ -15004,6 +14997,13 @@
       "title_ko": "삼성전기 반도체 유리기판 브로드컴 신뢰성 평가 통과",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67378",
       "ts": 1798084432
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "GoPro Shares Slip Overnight After 56% Rally - Garmin (NYSE:GRMN), GoPro (NASDAQ:GPRO)",
+      "title_ko": "GoPro 주가는 56% 상승 후 밤새 하락했습니다 - Garmin(NYSE:GRMN), GoPro(NASDAQ:GPRO)",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64425089/gopro-shares-slip-overnight-after-sharp-rally",
+      "ts": 1798084589
     }
   ]
 }
