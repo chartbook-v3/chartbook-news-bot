@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798129490,
+  "updated_at": 1798129650,
   "id_hashes": [
-    "4dc61eaa7f25f7ed8a145546cf48414e69d91cba0c3fcb83a7032eac5d230755",
-    "3115a186ed539b60c1c69d007fa73ac63c55e2479ece7c5eeeb708b242db909a",
-    "d40f5fda048dd0b7c504c30e6728f189d2a06e5bff6d44bbf252fe28def51a1f",
-    "ce45fe9065e2028564240cae0d09357ebc986a94468fdc21e9ecbe420bacef43",
-    "28e56838915c6cb4c5763fc2e74d1c8dea132e1e81291b70f6688383bb3a1d2e",
-    "5ec78d8d55777c3560e8607c7a2c875c0b6fbdece8b3ac002ab8f664ecbbe502",
     "1dd55e987fb2745dc5f2ea2785227d5d924477a73dbf5fe541e1eaf4c790fc50",
     "21c1e708fc5384254b2b67af07f3259226cd2f3a032aec7431031c0c7d2c293e",
     "38a3fe265746542554ea063c6ae04a256d5b33225c992bd6b127b10aacdf87b2",
@@ -4000,13 +3994,15 @@
     "969a83318136f4fcb1da9d2c7227b37295f2cccb214e73cb935d1282919d7171",
     "ece1e354706d734f74f8d869587ec86da22c940f46a76ae2dcf37d4ca9d4a6a7",
     "f66df081c6f3b1f363f366af6bc101d30f2479f96d2f9d339b4f37ec14b7801e",
-    "cb1b899397e26c6fdf9a779bc80f92730ece878ebb85320c2469169596c970fd"
+    "cb1b899397e26c6fdf9a779bc80f92730ece878ebb85320c2469169596c970fd",
+    "23e80de24f880cd0950bdd029ad99805b826c6c4f95ea4cc7c6a7c6a4ebe84a6",
+    "9e5b24b83afa873af845a55481d5b1392d6ec7bae1f93ac17ada9b346420eafa",
+    "0b61bb24c08d15be614199347d369808a606f10f7ccaf960ea8a058cd9c6d7fb",
+    "9c8827299bc79de6c4fb7513e1f014b0120e6949ad62274a11cdc49d93ceaa6d",
+    "8c4c22b3500d5dd29259dc7718ce4f3fe60e7384e76fcbdf176e6ad2ba7c85e8",
+    "f98bcaf862a05fb4a1f5d558def4e87a1ef86486d0592acdf1ee038dcbdd1779"
   ],
   "title_hashes": [
-    "4eb93fe323817202387d141fef7ae55e4648b5a059f6f2cb9c7801765545b76d",
-    "ad8ca153875898b471b112f128eb9c3da3a6da90e0edf538f182caa3f9f8312e",
-    "78f703c401c9c6fc5063ce6f4f89fc4c2169c472660824abb9d3f098a568bbeb",
-    "fe40e722ee431bc8da4dd9a53899a1902a2f1f1b294c74f5f9810197aa416cf4",
     "1319895bcda1613e86f8091d65c3059a564fb7c991844a9a3857b09353ec55ef",
     "9f7a7f3166695234a49f7624a2708b13f1a68a10f0921f5b45e90d89cfdce21d",
     "dfae70b5d699e577ab0c02ba6583d525fdb6071b39cd3a65bd28abe1094401f9",
@@ -8002,16 +7998,13 @@
     "004f3e86ed1c79d011b77d472cb8992481a9822fb1babbe9a1a280e00a207cba",
     "41ff882c7a0fed531adc64c504e0001107e87a8fffc70d0814c98eec4b122fa7",
     "00289caa987429545542df631db706f905f064536eaea40abbabd65f34bd0a28",
-    "691cc33301d37aad1e656d984384d6ef5a0b3724f4a0466fd7560489b31bad4b"
+    "691cc33301d37aad1e656d984384d6ef5a0b3724f4a0466fd7560489b31bad4b",
+    "c422d96d04175586dad9f63f5eee1a1199a8814223704e17f4a2c92a8724ef7a",
+    "1f99fd16817953620fc3563d68ce64f9729d6f6a5707336246b658a811cd4634",
+    "ca014358f1322e7ff3ae3bf72a443b7ea6a8928767f26ffc70842f842c8c85a3",
+    "b98745f50bb778895e8078df73b62c6158e533a4075168d1ccb7bbe7f0bf5eaf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "利比亚国家石油公司总裁：Az Zawiyah-Hamada输油管道已重新开放，运营已经恢复。",
-      "title_ko": "리비아 국영석유공사: 아즈 자위야-하마다 송유관 재가동 및 운영 정상화",
-      "url": "https://wallstreetcn.com/livenews/3219939",
-      "ts": 1798047411
-    },
     {
       "source": "CNBC",
       "title_en": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국, 러시아의 목표 비트코인 ​​채굴: 글로벌 해시레이트의 30%가 위험에 처해 있나요?",
       "url": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64434216/china-russia-target-bitcoin-mining-is-30-of-global-hashrate-at-risk",
       "ts": 1798129333
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "힐러리 \"트럼프, 앞으로 2~4주 내 쿠바 공격할 수도\" 경고",
+      "title_ko": "힐러리 \"트럼프, 앞으로 2-4주 내 쿠바 공격할 수도\" 경고",
+      "url": "https://www.news1.kr/world/usa-canada/6398613",
+      "ts": 1798129649
     }
   ]
 }
