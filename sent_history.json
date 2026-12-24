@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798153572,
+  "updated_at": 1798153731,
   "id_hashes": [
-    "eb3deefd3b505d68d6ceba70c86183972f94b8984d349fa12a4ea64007646ba5",
-    "80824621b6c9ac11faf4f0b0ad0ea3a4f088bfc24b1c7c9b76d3c9a7cef90327",
-    "3e89369ea0b2299001aad97e8aa4c087e2e095a44b37368992068ded9d6a9844",
     "b0ef11d83558a22fd8773a8e5a2de7b2ec3011aa921165d86727dfd02a2b3d25",
     "649146c24e3a7e9bb6a24cfec7f91a9f59137617a4e0700ede9f0284b002e448",
     "42ff4033c678628f8ebf1297b4b8ad99757e8c01116b0054b4a9acbabca20565",
@@ -4000,12 +3997,12 @@
     "f52021accd3900bc03a9fd7ad757f13502cdb412d7bb03af0788789ebd87f02e",
     "317faaed511853e34118a452b528c4478ab80eef3884b362c13da8579b223055",
     "4464786ba61b3b0a6031d555e75187aafb4a4c4dff3566e9c91ed6bd06256251",
-    "a34ba942a2c5a1cc4fd11d2fcbc34ac300bbbd3da8c535b557158c2ca2d0ac42"
+    "a34ba942a2c5a1cc4fd11d2fcbc34ac300bbbd3da8c535b557158c2ca2d0ac42",
+    "453d8390a7b232de70dbed678972e24147a4cd341e6ee1c5d22ea997a215cde0",
+    "6bbea1667cac688f7bdb35ff6ffcc85ea2d4ac338672b7a2b60a51bb6114acc5",
+    "047672c258a1cb03e8f885355dad5a5918a0a5b4f0baab83dfde220f4c1d2261"
   ],
   "title_hashes": [
-    "47b1663c0d1e26e42e0ec85be5d29141bd9c8b18c8eb7d9468bf71c74131eb56",
-    "d3f6ab31d6e790db81b76fe91d296fca7abdb8a92bf07119f6dd4017ada857d0",
-    "aee0007501d1590f4a645039f1ee29d1fcdee12748726617385e2921eab0f309",
     "32686d3d4bc12d5e008cad22848e83b755f71614e592bd7eaafd56773e279daf",
     "1e1a90a0ca3f0834ae2605eb1b2e73d576f9e62ee8bb57e49db5f104535fbd75",
     "6b5a9858552ca0b57f255c9399407694e061a276f44ea229966821ca49cb6457",
@@ -8002,16 +7999,12 @@
     "3eb8a259e450dbcf629ad6fc8cd644af03be80acbcc907e0e683382a555197b2",
     "eb6f93a4e61124a7326b98a69480348a2c6ad679c6ce482bd9e5749830974045",
     "bb3023f2c9588d8ccd0a7fe2ca59cc1fe7a8d27c3411806cb90680947911be1c",
-    "899fe3fb05508639c2a33c0f202b171c832e247fcc675f4636020a2e51224142"
+    "899fe3fb05508639c2a33c0f202b171c832e247fcc675f4636020a2e51224142",
+    "aab01f8ac541c616d9ff433206cc31f20fb000353563e39f9143766b456cbc9e",
+    "665e09ecf9d01218d181aebaf029c40e0dc24ae1ff6b930842fc9a66cebda257",
+    "2bbd67ebe222e8c704178e424cd18dac15d9f4e5fb2292c651584097d2e67db7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[단독] 119가 물어도 답 없는 응급실…전담인력 업무에 '회신' 넣는다",
-      "title_ko": "[단독] 119가 물어도 답 없는 응급실…전담인력 업무에 '회신' 넣는다",
-      "url": "https://www.news1.kr/local/moi/6396769",
-      "ts": 1798060229
-    },
     {
       "source": "뉴스1",
       "title_en": "[속보] 뉴욕증시, 고물가에도 연말 랠리 재개…나스닥 1.14% 상승",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국 본토 48개 주 천연가스 생산량 113.7 BCF/D로 전년 대비 1.6% 상회, 수요는 99.8 BCF/D로 공급 과잉 지속 및 애팔래치아 가격 약세 심화",
       "url": "https://t.me/marketfeed/1101847",
       "ts": 1798153368
+    },
+    {
+      "source": "헤럴드경제",
+      "title_en": "[단독] 휴전선 ‘드론 방어망’ 한화시스템이 맡는다…北 무인기 전파로 무력화",
+      "title_ko": "[단독] 휴전선 ‘드론 방어망’ 한화시스템이 맡는다…北 무인기 전파로 무력화",
+      "url": "https://biz.heraldcorp.com/article/10980039",
+      "ts": 1798153730
     }
   ]
 }
