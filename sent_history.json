@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798154348,
+  "updated_at": 1798154497,
   "id_hashes": [
-    "c1bc6b4e4cd3740d986181a166ecb31a0439f3bc74c3b72e9964dfd30c8a3e3a",
-    "cfd016ab30e6785031e3cd370105c1c50742b3b4635539158a09ba31ed276c11",
     "5a87ce7ed628332b475e99063156010e1c1d330b6e41bdb54a4435809da8ed70",
     "8a1ceef80a2a7bb0ca2f5bf022a1b5bd7ee7206cf0969cf4d5c420a6c67ddd04",
     "0f2b9bae606032116207f0b8fa3cb2c2cb160a44a6bda14183cb418f2dfa42aa",
@@ -4000,11 +3998,11 @@
     "76ba28cfe9a79a75fd156bc4f4f0223bd7f4d47d47cb12f38ace76c894bc3483",
     "91a2e6a6d307686a55a52a3d470115938e990d28b444b977fdb964cf03759fcd",
     "7dd7b4031605d5aaa8283a0fcecce6e7fd127fd87e6ee0344fdb6a880361d595",
-    "84dd0953b6b0719ef601fcd4b4be73727ff34db434f48d1f60167a07a4fadd12"
+    "84dd0953b6b0719ef601fcd4b4be73727ff34db434f48d1f60167a07a4fadd12",
+    "ee1ca2120421e5ee6ce8a73c04e44020bf1cd9fd71833b2564f99900d174d6e4",
+    "2c3eeab12ad6bb452d27f070d1cb600dfbc420d67affd39efbb36b705731b90f"
   ],
   "title_hashes": [
-    "e2d8097d7d83a9a46aafcdbc2126fe4542b3c4adec6fc2122b3fa6663dcdd6c5",
-    "ef7c786b7eeb711ce3828b1b7eca85cd07b8a9d8c9974153e2e4edc011451cb3",
     "4c477c5b61b5b3ab542d922f60eb73d0c39710191ebce418d55fd39526e74537",
     "712d2827f499d2667b3006119f21aeccf5d136804248d3b7c456aeb95af53b13",
     "fa15a18965f8fb44340e94809f7f407e3cd7c70814b5d08009135d7b05ad0962",
@@ -8002,16 +8000,11 @@
     "750bd578a8e6d74d6fdd66cf4f3e0c9e8cb280723e5d75014bec929be697183e",
     "447d0607af5ad150c6323fd2612b952126e029f193bf08a71cd8c728a5691f78",
     "95de2a90ff1d38d8a25942825016330c8cc8dd9343fe9230f441f8654cf48bf0",
-    "ecab37cc8edaf829af9d19c84eaef00847f3fcc9f848959f78a03eadc37da061"
+    "ecab37cc8edaf829af9d19c84eaef00847f3fcc9f848959f78a03eadc37da061",
+    "fa8e556dffd3d275859c135a79bd81c856d69be610c224e1407930e6248e4d12",
+    "898e70f7a40010290ee999d2712bed430208f4120ec91217dc9e4b8f589971d6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0....",
-      "title_ko": "수요일(12월 23일)에는 반도체 ETF가 1.76% 상승하며 미국 주식산업 ETF를 주도했고, 글로벌 항공산업 ETF는 1.41% 상승, 산업지수 ETF, 기술산업 ETF, 글로벌 기술주 지수 ETF는 1.16% 이상 상승, 인터넷 주가지수 ETF는 0.48%, 선택적 소비 ETF는 0% 상승했다",
-      "url": "https://wallstreetcn.com/livenews/3220007",
-      "ts": 1798060334
-    },
     {
       "source": "뉴스1",
       "title_en": "[속보] 베선트 美재무 \"미중 무역 휴전 6개월 연장…7월 10일까지\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "[SK의 에코플랜트 셈법] 우선주에 889억 배당…3년 기다린 소액주주 퇴장 '눈물'",
       "url": "https://dealsite.co.kr/articles/175315",
       "ts": 1798154285
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
+      "title_ko": "브로드컴·시스코·마이크로소프트, AI 분석가 최선호주 선정",
+      "url": "https://www.barrons.com/articles/broadcom-cisco-microsoft-ai-chip-stock-picks-bc5415e9",
+      "ts": 1798154371
     }
   ]
 }
