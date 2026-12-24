@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798141059,
+  "updated_at": 1798141213,
   "id_hashes": [
-    "f44976e81634ba6a34dea7f32bd41b5e25199bd585e24f6a1c31205073913224",
-    "4e20cd3e725c9f380ce73c545fc0c510a49324c7237090c10ca3e78f9578a95a",
     "13be59930b7ed2221f67f714605b72d00d0f83e04ba1ee0a3a2b02a9d35e51c1",
     "b016b5be6d59fd2c0b460a0ba5e2f989dcbc6072bef7adaf62be8d7f96755dbb",
     "4795691484eda8700ef18aafbb8f8fe0683dbb616f3b2e557fb9f5bd4d556338",
@@ -4000,11 +3998,11 @@
     "1f92dba11b002bf6b12a9258c5f1f133e861bb98fd62da4278e37f1ad4958cbf",
     "cdaeaf553dae692ca8b7e67d697dd863fce23291667bd6dfc5a82972ea0187ad",
     "6733ae1ce928accaed3fa07a2fc1627ae81dba6dc467cfc3e8a4fc9e018db7c1",
-    "94b83a3bd43ded5df28453a9d0fd504309a0cd82c9d5bc18557cbd46140a36c0"
+    "94b83a3bd43ded5df28453a9d0fd504309a0cd82c9d5bc18557cbd46140a36c0",
+    "878a3f8bba90c36602dbddf85711ddaafffa6edcb59367b95b07d8ca8cf910f7",
+    "cfc8a37645846924b17cccc9665a14da867c34087954cc5fb653c110f8aa139d"
   ],
   "title_hashes": [
-    "29750cb171282cdfa94e4171c4dc208bd6384e24a663ae38b2dc41109b0397be",
-    "6c7572c86955bbc7e70f6d34374fdb3a2e093f8899f9d881951c397b20657e4b",
     "16190d758f548c7927cedf3f2cc3622f84282a5c9166086d31a1786f527b68b7",
     "c26630b3af2532b86a69d689f70e6d2e1366fa9f47e8229d1be8a715b2fa6379",
     "18a4a5b98683e6dcda8c5f183a59199aece0d3736bbd4ed4292244f0382db933",
@@ -8002,16 +8000,11 @@
     "88b7ba074342bf3aeb48b277b0fa9fc86f4a1d4f236aeb7c4ae090b133982201",
     "4b8a9c61d6c1fc10d779df56209e63d6dc684dab7a00595bebd1d5f88d8ee52b",
     "0862835465fcd5370b4bd4490aa1e8d7fb2fc15c5f596b7b3dabd405f328ea1c",
-    "4b8530daa783fbaf57943bf9407b7dde7d3cc263cd9a38175df342287679eefb"
+    "4b8530daa783fbaf57943bf9407b7dde7d3cc263cd9a38175df342287679eefb",
+    "66793f256b7fe21e3c5e3b5371822ff2ec74501d0c4af6edf213941f129e8f92",
+    "0f5f5651af2aacd4d0379ae67532828be19573533f0908bcb78130ed57aa9c0e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "NYMEX WTI crude futures settle at $81.29 a barrel, down $3.05, 3.62%",
-      "title_ko": "NYMEX WTI 원유 선물은 $3.05, 3.62% 하락한 배럴당 $81.29에 결제됩니다",
-      "url": "https://www.financialjuice.com/News/9906523/NYMEX-WTI-crude-futures-settle-at-8129-a-barrel-down-305-362.aspx?xy=rss",
-      "ts": 1798054311
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Lilly, Pfizer, and Amgen eyeing GLP-1 headliners in 2027",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플TV+, '다크 매터'·'루트' 등 주요 시리즈 제작 취소",
       "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/?extended-comments=1",
       "ts": 1798140778
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
+      "title_ko": "미국 디젤 가격, 7월 이후 처음으로 갤런당 5달러 하회…인플레이션 우려 완화",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&mod=mw_rss_bulletins",
+      "ts": 1798141212
     }
   ]
 }
