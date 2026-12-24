@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798145308,
+  "updated_at": 1798145464,
   "id_hashes": [
-    "0fcf959cd7337e61c62a22296a0ffc57cf2a62603d67276c798f5f1a150028ae",
-    "6f8648586c3606057ec9fcfd4bd021dcacf57292d7e545ad30bbd4235c9872bb",
-    "5ab38aa49d57aec9b350888fb519aa550528c96799903a7ec57990fd9c81493a",
     "01544165c92aac8767931ae7094e8440ab32af9f6d148a4838e2573847424f88",
     "77250050948a2783a66ea9ddd4ed61ccebffe20d15c825afc5f4ab672c554ccd",
     "bc4bcc1b09a3494b011b394d1056070efd6ad457d2011fc690ea2955a8959ec1",
@@ -4000,11 +3997,12 @@
     "752afed102822f01dbc8153613f023dce878f89eb623fb25f4282a09cf9e336d",
     "b9e18431c48d5288184f81a48b40832dd8ae0382be5de8de43857e1dc9634883",
     "97d65334da668b7f396b41f36d34f4bf94d895a178012aba31cf74ec4809584d",
-    "9e1269f54c43ccb986e60fe47a4a32edfe876039942548ec15045e5df9467e35"
+    "9e1269f54c43ccb986e60fe47a4a32edfe876039942548ec15045e5df9467e35",
+    "de3ed2f7f7ee22605c4563caf693e7f98a5ee19027e5de382e0913fa6df2eeb6",
+    "c578158a0d2eaee9b443c526c7ff0d352a3dbf7b705789069ff4dbd89db6a6d1",
+    "0150823bed0fffe0930f86ef153b28665b120747b2e25af105ca7227e363165c"
   ],
   "title_hashes": [
-    "c4de1eb28922804a0e24f28e46b0ed6542dd19020c7be32d507cade38f7a9c44",
-    "931d52c147b40bcb59f3ff2ee9addbfbb26e563fd7fe6985e0adabb73d4e725a",
     "15e783fc3707b6faf1ea926ed3a81cee33f0aaf594a2c721a45b5986c7cd2220",
     "7fec2afe5cdc1439283d1a5f5c91ca4f150a3f6099a904e02e3f9a8c00dbbcc5",
     "522baeca95f2157f9fba4b4702f3ebfa4ade9a4bee303de5bcbea2bb26c9a40e",
@@ -8002,16 +8000,11 @@
     "eef636877f807bec9749471ef3e325daeceda84eaf5c79e595d429b6231d03b3",
     "d7060e7ebc3ddf0999671112ff54f2c96cab0c8515956752d32813d0de8dc2d3",
     "0b96afec3f07e83b3c9aedfff8dfb232221f043de108074199de7591d6c17786",
-    "da2abac661d81975bbc572b984aa22f9221963845f03a008ffc270f728cad03a"
+    "da2abac661d81975bbc572b984aa22f9221963845f03a008ffc270f728cad03a",
+    "5710e493406d93705daf3c3386f0d4944e8bfb1cb12eb7d0ef58b57c9a918c4b",
+    "7f924bdcdf1b4cfef7b10f9b71eb8fa056f6798f56767e43130d0828979a53f6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "동아일보",
-      "title_en": "광통신 27년 집념… 광센서-데이터센터로 제2 도약",
-      "title_ko": "광통신 27년 집념… 광센서-데이터센터로 제2 도약",
-      "url": "https://www.donga.com/news/article/all/20261223/135249388/2",
-      "ts": 1798057074
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프 \"러시아에 공습 말라 했다\"…젤렌스키 \"내가 경고했는데\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "오픈AI, ‘목표 이탈’ 실험용 AI 사용 재개…조건은 강화",
       "url": "https://m.ddaily.co.kr/page/view/2026122505415356470",
       "ts": 1798145153
+    },
+    {
+      "source": "디지털데일리",
+      "title_en": "뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승…AI 반도체 규제에 반도체주는 혼조",
+      "title_ko": "뉴욕증시, 미중 무역 휴전 연장에 이틀째 상승…AI 반도체 규제에 반도체주는 혼조",
+      "url": "https://m.ddaily.co.kr/page/view/2026122505443196963",
+      "ts": 1798145463
     }
   ]
 }
