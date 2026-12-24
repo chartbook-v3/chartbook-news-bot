@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798097317,
+  "updated_at": 1798097471,
   "id_hashes": [
-    "aab0fbcefd3b462df674e8f445a867d346298e2964b980623ba705f1f3f2e153",
-    "a8ccfaef3fdace095a8e76f03e95bb5abc184f3c0190c1b3174315a36172ea65",
-    "c434015f99f3db6c2bfc147cce9eb2e7d19f0ef1f326d8038e9021576091f887",
     "ae6674eac265d159931484f7e629b9b3555008ea9e3a182ed4035253a6fd5c5e",
     "2835bc9d3f4a48cfeb43679c2c7dfbf4443c2f5cc509c59792d7069f82c29353",
     "c5fbeffb216f1bb4b65505fdab7c9cd3fbc5b6c3a04800786d2c9129f6715389",
@@ -4000,12 +3997,12 @@
     "9d920c4f1aa106e26349d1b9af04242b51a5afbaa3c338b613e36289b1dfd494",
     "ed37cf26f8fee17ed08c724bb1bc658ac677921c2ecf8baca77b539adbb7716d",
     "7981b96d36f3daf292fbdab11f69851a8cace197ca8ebb8517ed76e00686dc76",
-    "749443ae61bb67526f07e828bd84c8f0a9804f275dde7f6a8205602e03c6f9d7"
+    "749443ae61bb67526f07e828bd84c8f0a9804f275dde7f6a8205602e03c6f9d7",
+    "bf7c133f3de6e0c08fbb8df9e7a13306c4e9636901a82b5fb268c8650b4a2e9a",
+    "5ad2282b0b0fead544305f07e012d93c72b5667663fd5f6a9d8f58f061d53662",
+    "ff6b671971a74c2ccd889cebdb45de8b50ffc561f59c44d76d7f22b893911e74"
   ],
   "title_hashes": [
-    "763b06464460398bbf079313898c42f999fa06eca19b8029ec02884f035f67c6",
-    "87560564c081c34c4ca98cbaf614561b0b2ec357ceaafef560cc9c498d87bc86",
-    "97a5a07fc5d34827b41e37aa6e61a712a1d11c688df3725ea679fcb203b21404",
     "180fe0fa0fc7dd65cf772c8e4bd492453058f4bcdff0366b45114ec9463079aa",
     "e7a076fed2878d41da2fa1d58314cbbb1819db0f96d700077d14620188ff23f4",
     "72ce27ea31c0e569fc15dceb4f343d8f6f3ec0bef28732a0ac1f97909afacaf0",
@@ -8002,16 +7999,12 @@
     "e81712ca3f99b74499c2bbdb60a20c723b493a46972ec7f69527520afaf28ade",
     "3da155624c86d9d8a9cbb64bfdf3b56cdd7623dd412fb56119b3f5eecaeb1582",
     "f050c26c0783be560f7a2db9d90fb81bd7ac7b09b3e0f2942fa71ac179033c86",
-    "b1a09554a80c09343e63b34bd7171a2bbf00894cde1494b1214fdcc800915179"
+    "b1a09554a80c09343e63b34bd7171a2bbf00894cde1494b1214fdcc800915179",
+    "490ade3f9b713a27768fdc029f8cb2c9398c06d89e93ab1b7f10850d7756fcb2",
+    "374aff5b0e00e79b562fdd056af6974a17b000188ea5b1279f60c9802fe79029",
+    "891378600d934940e45c797a4f491ae116bc7bc1bc54531fad6e35f70a4a9f71"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "US Stock Futures Today: Hub Group, MP Materials, KB Home, SpaceX",
-      "title_ko": "미 증시 선물: 허브 그룹, MP 머티리얼즈, KB 홈, 스페이스X 주목",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-today-hub-group-mp-materials-kb-home-spacex",
-      "ts": 1798030925
-    },
     {
       "source": "Bloomberg",
       "title_en": "Turkey to Sell Warship, Drone Defenses to NATO Ally Romania",
@@ -15004,6 +14997,13 @@
       "title_ko": "골드만삭스, 티맵모빌리티 경영권 인수…10년 만에 韓 바이아웃 성사",
       "url": "https://www.investchosun.com/m/article.html?contid=2026122480151",
       "ts": 1798097166
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "“芯片法案”后续会影响中美贸易吗？外交部：敦促美方不得推动法案落地实施",
+      "title_ko": "\"칩법\"이 이후 중미 무역에 영향을 미칠까요? 외교부 “미국에 법안 이행 강요하지 말 것” 촉구",
+      "url": "https://wallstreetcn.com/livenews/3220238",
+      "ts": 1798097470
     }
   ]
 }
