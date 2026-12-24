@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798132782,
+  "updated_at": 1798132934,
   "id_hashes": [
-    "3ce41fe89993c452121f7c00ef1c7d4a6097243e38cbdee8c58ea951a7fb2668",
-    "2e59bf61c0731ee1aa99de6de033940fae92713bd8dec82dea71dbae1ba6e78d",
-    "6dda8c6d316c94c65a2281626d32ca945325ed22bb4bb61c2487c099abd08664",
-    "a2c620d7cbccf1661a5bee905cbc5bf086d323664b69fe8b82c934cfeebc9d37",
     "061605115a3f4ae5b93c9562d37e82906b5286fac08f7404cc5e45bcaec297a5",
     "83415a57ef197f4b43b1ca3de33b34f8e457d61055b8d3a28a928c22912cf750",
     "76212034d0756c458145ccc38f43f8e6e425e3d809e09e0bd937f6643762fa68",
@@ -4000,13 +3996,13 @@
     "8e3ede3bde4007f2f3fb3011eba97c75587c1bc8cd309d1e7a689885331df5b4",
     "f3c74c57c4b8c0b95ce15c98e1e10404e228a622d209ccbe7cfc5aa803608f4c",
     "844006df2cad3f88ef498b33a8734ea17fea4db34c45f2452148474155011134",
-    "9c66cd162257afab9b20d8441571b26fd759979f8786976e062245b076fe75bd"
+    "9c66cd162257afab9b20d8441571b26fd759979f8786976e062245b076fe75bd",
+    "200f93ff6b19d1cb17f468fa8fb65251b846d3781154e35f231d3ccac5e09249",
+    "6081eb41491c2a6a1dd5f80e14e9b5f68be447bf54151d9b7531d84e35454b59",
+    "72cbf524672369922316e3a74d5cf15b20ab10d9d90be9beaa89eb74f856ead8",
+    "904f1cb8646954f7236d8529d625e96cc0ff59fee8e4ee1007db8c62b9c9992d"
   ],
   "title_hashes": [
-    "f33bede44f56bb56868972b62793f0d86606bc63d532e07de368bc3e486edf72",
-    "31503fe647fcd151048039f9479ae474f6fd737170c791c36b1bb11581684711",
-    "86db7c8a6160c9df7316d72d436010af559004f317282034d41d5f17cac71d22",
-    "7e7926a53850b0b9f5f117960eff423b63fc4a7b88a3ede36eb4e5d032213209",
     "cdd36af10293493ddd75d96bb28205abbe89331ed1d0982925b87260c18e63c1",
     "25b654ce103becae43fc9a2100520fd4c9525976497356b50e036c8e794e8960",
     "cabf7f00449de0620d8b50b9c329e269b8f3f91b5b576ad05a6099c189669210",
@@ -8002,16 +7998,13 @@
     "abc09ca276c61dba2d34b02bacd014272c36d395c02ca17e710656a2b1045705",
     "9679fd9e8d7e014ae6dd56f829f6a3bd059f69b731b75985842950026c05d2a0",
     "027ea67e29aa8e5e0db3bb0aa72e35dfc679952faf285d5b87e5526697526f00",
-    "5255fba6510a020dba449920727e95bbcb013973535d84928b888d36fb14d041"
+    "5255fba6510a020dba449920727e95bbcb013973535d84928b888d36fb14d041",
+    "d85eb92813b98da5e490f4fe34063d3d12fdbd40c782e604e8b98da93eb74f0d",
+    "36b2d2facb54bc83902c1335f986ae4eef3bd5e1623f1d1d70fea915cdaf1ed5",
+    "32538bf7dace771ab098f94a59a61024585d24f52e73cbafca7181d5282296da",
+    "c695c6d4320718101036e47a5ee05653ddade96745f239066f987cee28184899"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Canadian dollar weakens as GDP data supports bets on rate-hike pause",
-      "title_ko": "캐나다 달러, GDP 지표 부진에 금리 인상 중단 전망 확산하며 약세",
-      "url": "https://www.reuters.com/markets/us/canadian-dollar-weakens-gdp-data-supports-bets-rate-hike-pause-2026-12-23/",
-      "ts": 1798049374
-    },
     {
       "source": "StreetInsider",
       "title_en": "Tesla delivers first Cybercab to private customer amid US scrutiny",
@@ -15004,6 +14997,13 @@
       "title_ko": "양자컴퓨팅 관련주, 2027년 본격 개화할까",
       "url": "https://www.benzinga.com/opinion/26/12/64436545/is-2027-the-year-for-quantum-computing-stocks",
       "ts": 1798132657
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TÜRKIYE'S KAAN FIFTH-GENERATION FIGHTER JET COMPLETES FIRST FLIGHT OF NEW P1 PROTOTYPE; AIRCRAFT IS BEING DEVELOPED TO REPLACE THE TURKISH AIR FORCE'S F-16 FLEET. - SOURCES",
+      "title_ko": "튀르키예 5세대 전투기 'KAAN' 신규 P1 시제품 첫 비행 성공…F-16 대체 목적 개발 중",
+      "url": "https://t.me/marketfeed/1101780",
+      "ts": 1798132872
     }
   ]
 }
