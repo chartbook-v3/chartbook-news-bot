@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798141371,
+  "updated_at": 1798141534,
   "id_hashes": [
-    "9c6fb11e840c0e3009a7439ac8ab9b34e5505f6c096c4069d6222dca0de638e2",
-    "9e97c656adaf710d52a8a7dc43bc6cea159a6f5335cd70fb13c733a2bb85a5e6",
     "5c0e9451970af8eef76d4a15da5534b724ecab7837cdbd9bfc62388baaf022bb",
     "552f5ccb8c21bc2f525ffec7d5f92a478126b0af0e1d4750ce1d79a1048d0944",
     "aeef208f2a65c5e25295cb2bd96652751db766f0cf24f35e1b298a3398b1deaf",
@@ -4000,12 +3998,11 @@
     "cfc8a37645846924b17cccc9665a14da867c34087954cc5fb653c110f8aa139d",
     "99fa9dbfe61bb9a81e44f8aa2fe8128f5d717ecaea20b8b797a49e7a4544e8ac",
     "9cb4be62b17ebbfd4054a370c2d91c8e211bc842f5cca153e5af8559920f23dc",
-    "06949ad09e6fd63ce28dcec3f1795c0c1e19f050354a1961d1f25b66828c0b16"
+    "06949ad09e6fd63ce28dcec3f1795c0c1e19f050354a1961d1f25b66828c0b16",
+    "8efa66155cd2f346ec7437133e33aa187915a60e62c014f34b8774d9bd5d512b",
+    "987bfd0b2125dc5130b641824611482432be4317e1fb07f10f1e3c5c2b66dfe1"
   ],
   "title_hashes": [
-    "92ecd07f9ff67a67948c195e54a7ef98133c72638fb40c4d09a313a1afd696f6",
-    "28c85d3d9a764aca691bdd65cdce06900dccc8fa828168a86504a4e43110a395",
-    "adc1282d3de48b37508ee233c6f17f7de983df8686adec5055d168e4e3364293",
     "b22e5187fe48939a2a128dc2997954fefffeff79402952615bdbd3a32dc7c4fb",
     "97e926005dc754f452f3ec857ed160f0fcd81e7fb1460909b0be9e3fb675070d",
     "4acfb54d3a5c0e8024cddaaaba07f5da76196cf7e882dd6e52a1d2fd5690c8f5",
@@ -8002,16 +7999,12 @@
     "0f5f5651af2aacd4d0379ae67532828be19573533f0908bcb78130ed57aa9c0e",
     "d8fbd9ecea58acf72156c783cea05a63a93e341d36a0c0134faa7a4d69a84875",
     "d306042da31336546abcaf400c7253f08629da86ca21b5015ebe1c58c57d9264",
-    "01320f88c5d3adee03077e5739c7257ce265db4038b41f88e98c208a4a8a0fb9"
+    "01320f88c5d3adee03077e5739c7257ce265db4038b41f88e98c208a4a8a0fb9",
+    "c0fd34de6f732ab3643afa3f52993b44af2da411232128bdb193d7c008997e12",
+    "9d43c1b40d6dda43cda4d2ef17c93464a41786a96f55589e8fdffcda4955d208",
+    "e2932cfdadeb0d3d6fbee4461b3f53169c94ad91409637fd89f95b5cfe851a68"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Lilly, Pfizer, and Amgen eyeing GLP-1 headliners in 2027",
-      "title_ko": "릴리, 화이자, 암젠은 2027년 GLP-1 헤드라이너를 노린다",
-      "url": "https://seekingalpha.com/news/4686467-lilly-pfizer-amgen-eyeing-glp-1-headliners-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798054531
-    },
     {
       "source": "Nikkei Asia",
       "title_en": "Southeast Asians lured into Russia's Ukraine war by fake job offers",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국 디젤 가격, 7월 이후 처음으로 갤런당 5달러 하회…인플레이션 우려 완화",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&mod=mw_rss_bulletins",
       "ts": 1798141212
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "COPPER ROSE 1.4% TO $12,061/TON ON THE LME AS TIGHT SUPPLIES IN CHINA OFFSET DEMAND CONCERNS, WITH SHANGHAI INVENTORIES NEAR RECORD LOWS AND DOMESTIC SPOT PREMIUMS RISING TO A MORE-THAN-ONE-MONTH HIGH; DISRUPTIONS AT CHILE’S LOS BRONCES MINE ADDED TO SUPPLY CONCERNS.",
+      "title_ko": "LME 구리 가격 1.4% 급등한 톤당 12,061달러…중국 공급 부족 및 칠레 광산 차질 영향",
+      "url": "https://t.me/marketfeed/1101823",
+      "ts": 1798141409
     }
   ]
 }
