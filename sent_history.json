@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798143115,
+  "updated_at": 1798143267,
   "id_hashes": [
-    "6986eea6ea852c7cdd4c4b64496058ae908ea9fe5b7b5ca7d96c16816e5b6541",
-    "f732db1b5351f0aa2d059fcab853fdcfbdab0c1241154ca41d6b732618092f09",
-    "9bf55feca6be132224c7fb3682781dcb584a6cc45bb5134ed65bc639df7f5377",
     "a0d67301b055db47a7d9e7be33adc8927c66b03930aa16b4da47d1fb2041e3da",
     "f6dc5e82343eac2d013804bd4073b963d33fa963d168d905ed35b7193c184107",
     "8e371104c3d05bac4edbe3b3651cc7666d9379a9c734283d074b5e8b6dd2af67",
@@ -4000,12 +3997,12 @@
     "592fdfc4bc476b92b09d946144f4b2020a374220a9dba30930bd6aa3762d67cd",
     "2b66041db2c164c74c4d63aa3b41a55133f728528855e371e98de9918d899896",
     "e7aa5fb83cba4b2df5928ed5043dc9e108e3d1e4838ce5199922401afa43b4cf",
-    "c3a32ec49e4657f874c27a6030589fb09c6566df17758e062e49509f30ae8ef0"
+    "c3a32ec49e4657f874c27a6030589fb09c6566df17758e062e49509f30ae8ef0",
+    "4c0f8c780c3aed590e1d0b8394093a30d5ee7d0ea8b683d623f4cb3e979145b9",
+    "6bb0f921d30d2455dacc2db77ff3b3d45a0e574d939bff5d90e07b9fd0403f0e",
+    "9c13c51090d124dc6459dfbd014210eba137bace694016dec12cf19614297966"
   ],
   "title_hashes": [
-    "bd036d372636d8319c1e648ee086cc2b77cc7e0e41cc281ec61a6447f2b1ec0f",
-    "739f7e086b62cf21b4daa42e7c1b21d47f83876d8180f3884f6dae0b184ad922",
-    "55a8d40c7656b6f7fe59ab228f99b44328369af83472529539af364cf942baba",
     "4724286367ec810dc931b809616548a6627a614c144b6bda82211cd419cc1ad6",
     "c0055e571cbc726777a0def4141fce7ad1f29601d0a8970619519f7956de516c",
     "b26d5c1d755b74246cbe53171fddacf00a88557465593f7399c4d2b1f3bcd07a",
@@ -8002,23 +7999,12 @@
     "d1e3628a544b2270dfa722594ae22467bb1a3feaf495a1b6af61649f390a469c",
     "947d70d15dcf82411166b715b4ae1244952e4ad0c23176daad97f667db855a9b",
     "eb5d8840cc59fe1bcf6f938d429569f11a28cbbf4289b57e2ad7cbcdc35c4041",
-    "3b08562e7b92a823202653eabca602985410886020832cf472f03473ea75f0da"
+    "3b08562e7b92a823202653eabca602985410886020832cf472f03473ea75f0da",
+    "7f31c654edb39b3993dd18fbf570b1c698e5056ca118108507062cdc848214d1",
+    "a732e55c614d8e7e8f291a9cdb3620ad51a450c78487b6b36be4d93076933e9c",
+    "99f3374970ca6e75d6506ce6d016f14d3c88f0a975d34d7b90b5bf6af6dbc0b8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "KKR’s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny",
-      "title_ko": "KKR, 2억 5,000만 달러 규모 미 법무부 반독점 합의안에 판사 제동",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/kkr-s-250-million-doj-antitrust-settlement-draws-judge-scrutiny",
-      "ts": 1798055948
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Freedom Holding Corp. Details Planned $400 Million NVIDIA Equipment Order and AI Infrastructure in Kazakh",
-      "title_ko": "프리덤 홀딩, 4억 달러 규모 엔비디아 장비 도입 및 카자흐스탄 AI 인프라 구축 계획 발표",
-      "url": "https://www.benzinga.com/content/64418857/freedom-holding-corp-details-planned-400-million-nvidia-equipment-order-and-ai-infrastructure-kazakh",
-      "ts": 1798056104
-    },
     {
       "source": "Barron's",
       "title_en": "Wall Street Is Open All Night. Financial Advisors Aren’t Staying Up.",
@@ -15004,6 +14990,20 @@
       "title_ko": "아내 몰래 전세 재계약금 투자…반도체 '3배 레버리지' 넣었다 반토막",
       "url": "https://www.news1.kr/society/general-society/6398329",
       "ts": 1798142898
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Why Alphabet Stock Is Rallying Off a 52-Week Low Today",
+      "title_ko": "알파벳, 52주 신저가 찍고 반등세 전환",
+      "url": "https://www.barrons.com/articles/alphabet-stock-google-rally-98fc8f55",
+      "ts": 1798143139
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "[단독]공공기관 지역인재 권역 더 넓힌다…의무비율 상향도 검토",
+      "title_ko": "[단독]공공기관 지역인재 권역 더 넓힌다…의무비율 상향도 검토",
+      "url": "https://www.news1.kr/realestate/general/6398131",
+      "ts": 1798143266
     }
   ]
 }
