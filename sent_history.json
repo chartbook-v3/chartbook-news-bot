@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798135136,
+  "updated_at": 1798135291,
   "id_hashes": [
-    "c5527862084959bb076118cb5366a59a71623b51d78b72e3c089947b9233c659",
-    "e9fb75b94743d4dc58002838e76821ec2412c648941565b9dd34404bca68d401",
-    "dbd33727e77db1aa6d2d8d356f49e44998cd03c519138abe54aab8581299fd05",
-    "5c3321c38c4a539f252ea454e7845bf2b9188720b50cdba06029a8e2c182951b",
     "c23952f76c896edae131f61bc9ac827c327ac5d105308c2b895181d7b721a1a6",
     "fa9313e6ff636424ce9d867174e19e65b6638ce9d5a7235f2c80fd80b144e63d",
     "4d07dfc7a124761e7b0864fc16a87fd81ba00b87fe22b95d1f874422ad3359bc",
@@ -4000,13 +3996,13 @@
     "dee2c3bd7bfc5004f2d011ed8d2618b5dc94792ef15d3cef581ce80c28d7e11e",
     "42e6c63c34b2b412c24ca38143471328af48e089a341642bf28f1b25a1384ea3",
     "0b9cea2975058d46d02cfc4563a4909ce7ceaf4e813ad8e22e8bd627e28f378c",
-    "184d8732b9210823f57031ed156f0e7c2311b7f11ed59df7211faa5bc9c06d42"
+    "184d8732b9210823f57031ed156f0e7c2311b7f11ed59df7211faa5bc9c06d42",
+    "f012558d123f7d875006ba410345b2d42f1986a4b1818f2e34abf8d120411a83",
+    "d554f4aa1488e065b68338f75528798d3a9b51cae385ce25426eda250be03854",
+    "ff74195ad3d8338b011f39dd6a8188fda71af6df6afa4ab2ece4cb38be2a311b",
+    "dd68a41838e69c0edcedafb9e269cbff00bf818237e4b5332625f542c3b1664f"
   ],
   "title_hashes": [
-    "319b9bc0d8c1df74d790bde5d27f9b8018d3b27c7654c2dda1dd91555c3e5a77",
-    "063451996052862d79a56f997a20fcdc3c1030c7432e52dd8579a07e72cf2507",
-    "8441a9c06116e09d7b5fc932ccdc36c20ca30574b7aa76bed762ec1784d512c8",
-    "5af5ba231aec121c8cf4b0d8426c92e08e593296974a7ffeda8a6170daf33c82",
     "611972fab289c73a60f82bf7e431ab1fc600a3b3e2599d341d042870ffb75eff",
     "df279700db3936752bc27355b6c704b1bebb52c8ee5e2fd0de709efcdae8eb4a",
     "9a54aeb872c8668b7a38fac1a8bc0866b835df8315396351262d7324db85a50f",
@@ -8002,16 +7998,13 @@
     "417aaad69b9848c16fa0c1795ebb5ef9a87510ea3b768cc9c10843551e63588d",
     "74ecb2b6d00292a005b7982600041f3e77fb18adc0ff5c3a4990ec4ba265bf8d",
     "2371da674452646daa487addfa81530edbd2ca6d6511a0d737a035cc6d7474e4",
-    "78ad88caf6857c5c2551ba90439921973737076e88b0a4be57edf2a0f928a6f4"
+    "78ad88caf6857c5c2551ba90439921973737076e88b0a4be57edf2a0f928a6f4",
+    "965c1931fef14a74195d433fbaa840dd3415d8ba905ec3feaa80dff011d17c13",
+    "237654f028d5b757eefaae333c2b0dc270ca3f7197b2a9096e1b7628773f55f0",
+    "0f78f664f4289c48a3a0415bb53324ee47cc7d802c70fa277809a119fabf6b7d",
+    "6ecfb0615efdcd4b6e9b1978e1b3c81924c0d69cbd64c91d2cbb237e30cad09d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Exclusive-Sports streamer DAZN explores sale, other options, sources say",
-      "title_ko": "독점 스포츠 스트리머 DAZN이 판매 및 기타 옵션을 모색하고 있다고 소식통은 말합니다",
-      "url": "https://www.streetinsider.com/Reuters/Exclusive-Sports+streamer+DAZN+explores+sale%2C+other+options%2C+sources+say/27511461.html",
-      "ts": 1798050621
-    },
     {
       "source": "FinancialJuice",
       "title_en": "US Treasury issues final rule on state stablecoin regimes",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, \"잠재적 문제에도 불구하고 해당 법안 서명할 것\" - NBC",
       "url": "https://t.me/marketfeed/1101793",
       "ts": 1798135072
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "本周，标普累涨1.7%，道指涨1.8%，纳斯达克100指数涨0.6%。美股费城半导体指数累跌4.3%，存储芯片指数跌5.2%，光通信网络指数跌5.7%，半导体设备指数跌1.8%，科技股七巨头指数涨2.3%、超大市值科技股...",
+      "title_ko": "이번 주 뉴욕증시 S&P500 1.7%·다우 1.8%·나스닥100 0.6% 상승, 필라델피아 반도체지수 4.3% 하락",
+      "url": "https://wallstreetcn.com/livenews/3220540",
+      "ts": 1798135231
     }
   ]
 }
