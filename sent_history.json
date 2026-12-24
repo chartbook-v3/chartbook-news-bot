@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798140585,
+  "updated_at": 1798140748,
   "id_hashes": [
-    "5b569c1a4be6dc39e089822c36634cbedb81e9d2ad4bf7d426874407fdaf3bf5",
-    "fc3aac2bd6e5711c8c046e585b0fdbe21d42c2cc0054d08f0061d7448a5d9f6c",
-    "6430fa921ef2b01da51b7e941a8ce47a239984b3838b5441d60155b651aff2f8",
     "01feedcb82f71c6c7cc454d4bfa3473f5fa0e631bbbb0854dc3e405faf7ed485",
     "8683fbe7761020000797fef6bc5b30697dddcc2c64596585daff2295c60f1826",
     "59e1965db8587b363f337595d64f045c5cfe861a3d862006159b7e29047181fd",
@@ -4000,12 +3997,12 @@
     "78accb56ad4094be3282d9de6820d80d568528039be32de3794b14bda999c0a0",
     "51f73f173b98c93fa987887b8b9e00d0280c954c855e0fe9ab9c34f9a0680443",
     "67f337dfebaa162ad0a518e9910aaca0cf4b7f09dfa4c7937104a4016cf318e1",
-    "37db829435e6b8c8ede1c4e3ea6ce472a1bd918c2b9362d4b4c35623893b2620"
+    "37db829435e6b8c8ede1c4e3ea6ce472a1bd918c2b9362d4b4c35623893b2620",
+    "95c602c21008d24b733c33786708f1482c9feca661bd81731b85d26eda39ee4d",
+    "059002dc9c6f30c687a34f7555927c0bfc6c5713af3e20cc32dfac01c94ca91f",
+    "989f2079bd50f5b7dccec36995252041668165d90cf5fd4f69604541a1611355"
   ],
   "title_hashes": [
-    "c8b9e1bb2488d1507a203b2c4851de37fe57bfa6280e9c2b12a4d76dbd4e1771",
-    "09cd77b86899f8d13823f47c0e6d3a36ee02dd4c9364c9f70fd3f859524a4051",
-    "f6f4bbfd32ecea5ec4a0f69d47eaef6ab777f52a39a5aebb6e1cd256e5b756ba",
     "4bcaa068d1b4594781c5729d43efe632a68e34a0653bda5d49cc89b6b9b80e06",
     "2de40965c48885afc1f3557b2f5974153588833cdb0684457e72fa8b16464c9b",
     "28210309c0e4cb513853a33d2734e0569865b7bbb011b000fe364cbf808ae843",
@@ -8002,23 +7999,12 @@
     "2f7c971e771566616e3ad7a44583ae29edace2e38432ebe4b6a42a540811eb37",
     "ef05112cf9ae3c52e504fe4708df7c6b710003de8b66c25e0d42fe3919c5b180",
     "16d9af0502950ffb52622ea6d6e32ff1ad89ae20e495c9734ed9b05820a8a4d9",
-    "23f23323af52823ef38b24690bb33cee8624a319bae7ee5d5898812e9d6831eb"
+    "23f23323af52823ef38b24690bb33cee8624a319bae7ee5d5898812e9d6831eb",
+    "3caf1f043cb2d3cd9a432a595498cd226cc33109edca7bd172292856c362ead4",
+    "c7a6850022d7db387bcb06162ee11d075cabe1678235ff8d438d9ef0eb19bf77",
+    "d9d1c9e4995a9ed6bf50635289e833e12045edc350d985b55468f12c4e39ba7b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "블루밍비트",
-      "title_en": "스페이스X, 우크라이나 스타링크 사용 제한 인정…드론 군사작전 차질",
-      "title_ko": "스페이스X, 우크라이나 스타링크 사용 제한 인정…드론 군사작전 차질",
-      "url": "https://bloomingbit.io/feed/news/127233",
-      "ts": 1798054218
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Is Now a Lame Duck President. Will He Act Like One?",
-      "title_ko": "트럼프는 이제 레임덕 대통령이 됐다. 그는 그런 사람처럼 행동할 것인가?",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-enters-his-lame-duck-era-big-take-podcast",
-      "ts": 1798054221
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇨🇳🇺🇸 CHINA CONSIDERS COMPLETE BAN ON RARE EARTH EXPORTS TO THE US AFTER CONGRESS PASSED A BILL RESTRICTING CHINA'S ACCESS TO ADVANCED AI CHIPS.",
@@ -15004,6 +14990,20 @@
       "title_ko": "[속보] 트럼프 \"쿠바에 대한 군사행동 여부 몇 주 내 결정\"",
       "url": "https://www.news1.kr/world/usa-canada/6398621",
       "ts": 1798140129
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "US Treasury Secretary Bessent: Iran is lying about tankers hitting mines in Hormuz",
+      "title_ko": "베센트 미 재무장관 \"이란, 호르무즈 해협 유조선 기뢰 피격설은 거짓\"",
+      "url": "https://www.financialjuice.com/News/9907681/US-Treasury-Secretary-Bessent-Iran-is-lying-about-tankers-hitting-mines-in-Hormuz.aspx?xy=rss",
+      "ts": 1798140617
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
+      "title_ko": "브라질 아마존 호수, 엘니뇨발 가뭄으로 바닥 드러내",
+      "url": "https://www.reuters.com/business/environment/brazil-amazon-lakes-are-drying-amid-el-nio-fueled-drought-researchers-say-2026-12-24/",
+      "ts": 1798140747
     }
   ]
 }
