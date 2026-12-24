@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798133409,
+  "updated_at": 1798133570,
   "id_hashes": [
-    "548859eea88c639c0649a0542f528a4f6b3e6b45b90730e626c3003c15b7ce6d",
-    "8fa30d224e1c441263173b2611ff70ea368799272f0b932cd0fd0df4ab98611d",
-    "4c4f06b64f19822ee420aab2ffb167aa48e22a0ee13ef25e66a557b1a5c8a77c",
-    "657c69a4b63276add82d3e4f22596f4363cb8d5e33ea0ddb8988cb61b0442e1d",
-    "46148d206d0d270b7a08f043777b7f9a779fb63836470cc9fff446092510ded7",
-    "34c01ae4e7712c6835e6c64de3812f8d8d0b4a0913a1935d2aeeabc7cecccc4d",
-    "913abd7c89cf4c28b5d709a1e795822f1c7c73d0876e2deeff3a1aa53019505d",
     "e2f5cb27774999a7b56f8d7e45ef36c0b64788380eea3fc085c3a9572d56de96",
     "38475d2cd3788fc4d7b58cfcc8d0be76ab795864c4fde9cb4aeddc276520dd9c",
     "a89c5a5b324bcb5a44407b3e7d98ef3f755855c137112546bca7e21d8a32324b",
@@ -4000,15 +3993,16 @@
     "215c47c9f521b4cb31059e374bcd24a3ab2891170e96dd7af7e93ec3278ff78f",
     "9fb13caac69a8d940ebad427af57d39aa995640ace3a6ed2292074129a20bb65",
     "7c2de52a037094d51289fb7029650d88abd4658ae1498b0e0ae847cc3eefabd1",
-    "f4c8185321fcc5c25ab4030134d0a070fda8caa97b923bddf19ea85081d43138"
+    "f4c8185321fcc5c25ab4030134d0a070fda8caa97b923bddf19ea85081d43138",
+    "4e1125d85aba5a6d26e9ccf72c67d6bfc5b50b0b1588f62d4d27652715efd2b1",
+    "2852a9216b4011ccb1484a6452924562021fd637d9adc025dbfd146cbc8fff9c",
+    "deead1f5a247eefdf6d179c1784ffc20c222fe0e237d79f199250e2bcdd42c3a",
+    "fc43d87e8d049f0d63163521ecb5dd136463084073e0bd74fa0f311c5709309f",
+    "dbdf4e6900cd743c89e9066c3de38c937469184381b102abad90931e166ff932",
+    "9a20b7d01e684991b277f90966e60bbbc2ad6ceb09e7582cfb1c8d02d47ff5d5",
+    "359b48dc5c78223af15cb41d588fd97345404d4e287205a0b3c4990811f57e31"
   ],
   "title_hashes": [
-    "178c1794c02d3edbb37de62b406694572086722d29b9509f345f8460446fca9a",
-    "120db291d76f13c20e088a9b8ccf83462a56e86c375a0a4db84aa10ecd23cc85",
-    "4e798b72ed8dbd1b87676dde8ef6f4b827a1c2c5118c48124942d159eae3d12e",
-    "5b437a111aa5ef6b5099138b9b2e3330c4eb189f7234d5a47bcc4936ac4e4788",
-    "897ccaf262339bb01b14e90c64731e22f9d9a7035a98f9a03e0786bab6a125c9",
-    "d4abf96ab99a34b849e6bf212c1fde632cdc2ba3b59ebbeb1c9fe787c19c367b",
     "5fc8245e41df1d484d54e58638107c07717051cf13338ae2e9585dd712f3bf71",
     "ceb8104fef080479e98f1756dc7dddb4ba9d674d85998e1042b9be4bd5058ed3",
     "8330f5daddbefee517fc8d272fc45b74d84af852213f5d0fbf1cf35f1884c5ec",
@@ -8002,23 +7996,15 @@
     "e755f3b87afc898902a162fcb0dc264617ca97a540650a6569d95a31b7900cf0",
     "7806b5c9e4dfece432777bd4b9316899c18c31804dbd2c85bd19a20a2eef94d1",
     "b2c1281d911a9e80fd06cc0ebbaf3b9824ff01d85df3fd46c10514c3a81dfaa9",
-    "2fbae0c263e40a66f3607f596f63ae15b9a71f522e9aa8e92b70f880e2b335ac"
+    "2fbae0c263e40a66f3607f596f63ae15b9a71f522e9aa8e92b70f880e2b335ac",
+    "4ebbf3b66525d48e5b4399e4572c02164d15bb4ce6c8071889a6ce660c9d003e",
+    "df7618bba55c7c137b1125ec00cd0c2d26e5e4b0573f2716d6c196298f20b569",
+    "9b8cf979dd84f23dd99487cee8012a2eb69a2f6a2f13f75840a35c64d60ac709",
+    "474bfcb466c0d5857f7a5d6fa4a4357d35393d7b5278973e1f09b219dd830178",
+    "237cd86e2c0482e4a3b4dd01906d6ad2601c07545ccee8a66f05f38626bbbd55",
+    "f85725cebf2ad1b7f6f9b2824ae0697803294846355df4c94daf30d0c585eb55"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "OpenAI Wants to Go Public. Its $90 Billion Compute Bill May Force Its Hand",
-      "title_ko": "OpenAI는 공개를 원합니다. 900억 달러 규모의 컴퓨팅 비용이 강제될 수 있음",
-      "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
-      "ts": 1798049820
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "周三（12月23日），美联储隔夜逆回购协议（RRP）使用规模为14.15亿美元（交易对手2家），上个交易日报2.62亿美元。",
-      "title_ko": "수요일(12월 23일) 미 연준의 익일 역환매조건부매매계약(RRP) 규모는 14억 1500만 달러(2개 거래 상대)로 전 거래일의 2억 6200만 달러와 비교된다",
-      "url": "https://wallstreetcn.com/livenews/3219952",
-      "ts": 1798049823
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "SA Asks: Is Micron a buy, sell or hold right now?",
@@ -15004,6 +14990,20 @@
       "title_ko": "화이트파이버, 클라우드 서비스 전망 하향에 10% 급락",
       "url": "https://www.streetinsider.com/Investing/WhiteFiber+shares+slide+10%25+after+warning+on+cloud+services+outlook/27514573.html",
       "ts": 1798133408
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "How far can the Trump Accounts momentum carry?",
+      "title_ko": "트럼프 트레이드 모멘텀, 어디까지 이어질까",
+      "url": "https://seekingalpha.com/news/4686663-how-far-can-the-trump-accounts-momentum-carry?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798133498
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "White House: Trump signed a presidential memorandum directing his administration to identify presidential authorities available to defend American white-collar jobs from offshoring",
+      "title_ko": "백악관: 트럼프는 미국 사무직 일자리를 해외로 이전하는 것으로부터 보호할 수 있는 대통령 당국을 식별하라고 행정부에 지시하는 대통령 각서에 서명",
+      "url": "https://www.financialjuice.com/News/9907596/White-House-Trump-signed-a-presidential-memorandum-directing-his-administration-to-identify-presidential-authorities-available-to-defend-American-white-collar-jobs-from-offshoring.aspx?xy=rss",
+      "ts": 1798133569
     }
   ]
 }
