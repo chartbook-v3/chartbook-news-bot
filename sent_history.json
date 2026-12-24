@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798129804,
+  "updated_at": 1798129964,
   "id_hashes": [
-    "38a3fe265746542554ea063c6ae04a256d5b33225c992bd6b127b10aacdf87b2",
-    "267116e698ee99e29aac4a25be3588485eb4d7faf9413950fd5993c964733ab2",
-    "ca792730a73d1b9d5af0af566424293784e26eb4ba94d06299a57a39b45cc3f5",
     "6872771071806a83bf03080fd1faf3d7d3c0d83139bb0908ee1367ec6a134372",
     "586f49e7546183d16565d1d104cb96d07d5292fe579b8e60025c6e264f166c4e",
     "9b033458441ea55307390b1170ec491b834fbcafcae6a383df7579e36c30cbce",
@@ -4000,12 +3997,12 @@
     "8c4c22b3500d5dd29259dc7718ce4f3fe60e7384e76fcbdf176e6ad2ba7c85e8",
     "f98bcaf862a05fb4a1f5d558def4e87a1ef86486d0592acdf1ee038dcbdd1779",
     "e2945414dc2ea8ac14834ec4f1d4dd53cbe7a440b29520a1e993e0d59827ac81",
-    "4b97dd9fd5c8e8d77629f8150ae836e3b2901d6d975caea130e1f46d9e2cbc01"
+    "4b97dd9fd5c8e8d77629f8150ae836e3b2901d6d975caea130e1f46d9e2cbc01",
+    "eb71f86b2fc068a0a9eeb0dcc5777bc0e500041b5cf49d6aca6b6f82a69f3d8b",
+    "20b9b83bda74dd662b8104a2b95f89b724c94cce9525e3fed3e89107e557d0a6",
+    "dd2bd90f04947aef7bcf0a376a97406596f51eee1e7965e80bfd76112a97a5fa"
   ],
   "title_hashes": [
-    "d2045b5b0a2cb47aae2c3a1f6aafed1730eeab088efe74dd9eb632f78f382dcf",
-    "40ea227727d2c923871e2fde91bebca4685b52598c520a4fe64e3b2091f361d9",
-    "d61ae0f0bf30ccfb9c2ee31b84097ea5a0c0dd6b63e4a4e744df6207689c27fb",
     "545657c3be2068d77b482b2d541c172a2aaa9b193f17839c9aecddfa0f76cab3",
     "5135e5af59caae013071a22b51e4b819581cc7d5b2f27d36b19995e4c2bd5e37",
     "6f3644fed25eed5cf0fc4bcd94e2785f064df71069df1857ad7c5e969ebca551",
@@ -8002,23 +7999,12 @@
     "b98745f50bb778895e8078df73b62c6158e533a4075168d1ccb7bbe7f0bf5eaf",
     "3ec79a0d9221b8c600ef91b61c6308b18e536901dd4c0e8127fcfcfa45c550a7",
     "4ae73c6182aaf6464e8b50846509a922675309a14e1fe6b4427d7328ff5fbac5",
-    "f494243abf248751af330af24e8215ac6d82dcca13e57b95f81bee080823b0fe"
+    "f494243abf248751af330af24e8215ac6d82dcca13e57b95f81bee080823b0fe",
+    "b4ccc52978b896456d1b884b71aa15bb6b1bd06bcb6dec2326de8f2ea0107f90",
+    "92d6b1bd377dc0eb3408fae24f02c8eea85657c7af4bf4a8c6fbc2d2a40cc4b4",
+    "d40faa2ee3e156aedd17a1fb5db2da9c56f9a6172fde5d46e1357d1b6f4b188e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-      "title_ko": "트럼프, 농업법안 서명 임박…농가 안전망 강화 및 SNAP 삭감 유예",
-      "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-      "ts": 1798047568
-    },
-    {
-      "source": "Barron's",
-      "title_en": "Trump Blasts Export Bill’s Impact on Chip Stocks. Why His Options Are Limited.",
-      "title_ko": "트럼프, 반도체주 타격 주는 수출법 비판…실제 정책 수정은 제한적 전망",
-      "url": "https://www.barrons.com/articles/trump-chip-export-bill-semiconductor-stocks-11c05696",
-      "ts": 1798047744
-    },
     {
       "source": "Barron's",
       "title_en": "The Fed Is Poised for Its First January Rate Hike in 21 Years",
@@ -15004,6 +14990,20 @@
       "title_ko": "힐러리 \"트럼프, 앞으로 2-4주 내 쿠바 공격할 수도\" 경고",
       "url": "https://www.news1.kr/world/usa-canada/6398613",
       "ts": 1798129649
+    },
+    {
+      "source": "FT",
+      "title_en": "FORMER BP BOSS LINED UP AS CHAIR OF TRADING HOUSE MERCURIA",
+      "title_ko": "전 BP CEO, 원자재 트레이딩 기업 머큐리아 회장 내정",
+      "url": "https://t.me/marketfeed/1101770",
+      "ts": 1798129891
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump Overrides Farm Bill to Expedite Glyphosate Review",
+      "title_ko": "트럼프, 글리포세이트 검토를 촉진하기 위해 농장 법안 무시",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-24/trump-overrides-farm-bill-to-expedite-glyphosate-review",
+      "ts": 1798129963
     }
   ]
 }
