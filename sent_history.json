@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798143890,
+  "updated_at": 1798144047,
   "id_hashes": [
-    "a50511563720336530ed85c205b911eed48887cd3361d26e69f29215b1b6db14",
-    "a06912166554d47e9a46d9e668ed490db0afbb39ce0e326bff0f4a7a094450f9",
-    "8d6e1f5e78a3d585bf50e02f2dcc8389798aa6a242bb1e9e9d11cc1eac48d843",
-    "6098af94c324d57cea938913d8a90f9a07a79d073255593d8f09e735a4fef86e",
-    "efcb2265291bd238271dd01968a52af16e10122253dcbd3c87097f39b29f186a",
     "51bd6e2b23f5bf68f410d53a335a7fb1995800469577647117d8b73bb661215c",
     "32c8fb5971889e08becbe9e913c6b9251fe530ec0d1d1643e7c0155a77ced5a3",
     "2f7266386d2a3c88bd95e047487b31cc1f36f28e99503c4630a3ec2c6e476e15",
@@ -4000,14 +3995,14 @@
     "7135284bab3efa6af9a5f1fe97419962a11d224749dd302bb1e34b391f0cac42",
     "2d77db401b75c24dc7a375a6f403e51b1311314825ff2e46c3e5480ef35ce56e",
     "847f2b9e013ee3a60fff6d91aaa52dcb4a1f61c839fda130f9ff32b9cd96f556",
-    "30b67cfe2d2c477ca4f4549cac99062459f36ed43fcd879217147e9caef7a5d1"
+    "30b67cfe2d2c477ca4f4549cac99062459f36ed43fcd879217147e9caef7a5d1",
+    "202d799e68dab6a28e2e45422c70b2c755f39730997b4b00dbc97ecc9d2643d8",
+    "ebc5bf694792493cfec381d85e8a7b46584a624c85d8deb96e6d750596f21b33",
+    "96d0b3fba9c5d112cee3a2d1eb81a68126f20884aacfa55ae1863a9291ea7206",
+    "d3bb70140260fb2a7d2b9cf47c6b26abefba0d5f010d768eccdd14bccad63140",
+    "7c68d19118f24e1ddccfbabd25dc61ed9b89f36070d5807920f335465b3aefa6"
   ],
   "title_hashes": [
-    "87740642e1eeaad589a2ecf1794bca2ec1e9666abcebc4eaa76fccb16420bb5a",
-    "b538a1eb8b6626b88e6b7e5b0a722939c79195b93af56e34982e996f4a235d57",
-    "38af3ec20437ddbe242c67e6668449beb8cdab9cf405e6e377185fc9bb563dc5",
-    "b93b492cb5d3eda10641db8db52cd30f33dee1ef20f01617990dc2ba40abd097",
-    "acb7f53736dc0e43dc84ed37536da78df2837bb67fa993dc467c802f9dbc3006",
     "97dedd8dc9d810ffd12c08fad1ae72645933793a55eb64e1f285c314995341a2",
     "67e39d1ac136683d78b0a8ebc858938e114eceb65c7d582820328faeea8ee8f7",
     "24d089217348dfb0d1c31310c452859e1f78df05965199c3ef63753b9e354030",
@@ -8002,16 +7997,14 @@
     "b8d601bc747cf13ec8386e0fc60eeb9e95b56708d49c5b1cd42d57b4dc3df967",
     "16f8e4cbb736740541c5b2b57e88fb69d6c5822ca24bc576ebeae7f45fcd2dea",
     "4665e98f47dddb3a58c4e82fd1d98c9bf4c338bec80dacd17be12bd6ff736828",
-    "7a8cc113ce6ced570d0117da05b0878cbc88416c560df38741cc7ffd60b037cd"
+    "7a8cc113ce6ced570d0117da05b0878cbc88416c560df38741cc7ffd60b037cd",
+    "2af5538446d861ce746ddc9592e70067271f8a6229b43281f1f453033660f553",
+    "cdc2fa4d25cfbfab57cf8022bd451551a878ae3b7d14e10e67de9b05c71b3c33",
+    "838b273c45626cd1660e51f9dd7a6d165a6bb93ebfe41c51a84353a8fb694aa5",
+    "f33b99cafafd6602d44554c6d37a20077c2e53e05d4158ca108301d4bdd35349",
+    "9ac95ed120524ad484602238995273fd65b96f679fcd53bc7343602b2b92f7db"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "USDA NOVEMBER LIVESTOCK DATA – KEY POINTS",
-      "title_ko": "미국 농무부(USDA) 11월 가축 데이터 주요 내용 발표",
-      "url": "https://t.me/marketfeed/1101505",
-      "ts": 1798056297
-    },
     {
       "source": "Benzinga",
       "title_en": "GM Stock Closes In on Its Record High After Nasdaq-100 Debut",
@@ -15004,6 +14997,13 @@
       "title_ko": "넥스트 테크놀로지 홀딩(NASDAQ: NXTT) 기업 이벤트 일정 발표",
       "url": "https://www.benzinga.com/quote/NXTT/events",
       "ts": 1798143293
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊拉克政府发言人：近期多次发生的油轮袭击事件对伊拉克造成的损失已超过7亿美元。",
+      "title_ko": "이라크 정부 \"최근 잇따른 유조선 피격 사건, 이라크 피해액 7억 달러 상회\"",
+      "url": "https://wallstreetcn.com/livenews/3220576",
+      "ts": 1798143984
     }
   ]
 }
