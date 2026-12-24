@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798105910,
+  "updated_at": 1798106074,
   "id_hashes": [
-    "729da76fcd36ae6dd500d549923f5241b313c5a5ee9a458e9e6ca895f644e74f",
-    "d6a939d9aece5c32f972bd7938b2b310e172ce1c1640d6d3aa542f3269dbd53c",
-    "1ce7bc39a40f44a0389def1190f81b4f74a3e6acd44d41f736f678321c6849c4",
-    "3323a649699c54ac0387556510f6dd327244a4f4dc0cbe5a1b154a7a42f55fb4",
     "c8205dd5cccd4d67b3c6361210a826aa3b5976b12bf79dea670a1e5de52a4e77",
     "07dec30961f4d32431476eb125150cd5950f9dc765ec761bc5b065bf6d92dc89",
     "29776b7f0a84fb7080a2fd7bf771e8a7a76a8e4853bb675c92c8a86de7bb9633",
@@ -4000,13 +3996,13 @@
     "eb01515292212a85655c81f73d6d57f2a1340330f2cce3d7200bdf844756731f",
     "bb6e022d3339cfb612c1f5becdac88abdba13a378061fbdfb150c7c9040ca944",
     "dd0ca395bdd03de68b705ce87350a6f19d498f2377f2e9ee5bc941d2dab1b7ed",
-    "e43ba208df822327c6545bb8605e472bc9b349eb55c3878df49680a00c5269a4"
+    "e43ba208df822327c6545bb8605e472bc9b349eb55c3878df49680a00c5269a4",
+    "314590cabf2af27acbe865dc37292d2711930b4696d1524bfaad9aa13bdf8ca0",
+    "4278d0aa3c634636a5d99f030b79d039a9676b07fa541028807f7de15d744b36",
+    "61727addbaa1f93abea0d5e98e94157928d296990a2034d5483cd7646fe53fde",
+    "a9ec1471c529b8d5d3c7e271887d3720dd5fe2fb48e0cd41e648ce6fbbf35605"
   ],
   "title_hashes": [
-    "91e2be4b1875c2157ac3ddae61942cec1d3385afc306820e5fe14fd8018b1bd7",
-    "5fe82ae70c261bc2fbd84b747018990f671b192eb14cd1aaf6aec15451d620d1",
-    "a1af0bd0d6d754c98650e6eeb916fbada41eec25f48a433dc7ff759cc1c651a5",
-    "3ac93d3ef4a5a34c87003f92a99b4ba2994b875aeaa1892599905a5dc4c08a36",
     "4883132c985fbe127e8b23fb5858f59d90291952b14363d31d0bd07e0790ce29",
     "6e693c59c1b5be68704adf59c74b53a8b576d12bd1a950d9ffed14929a744615",
     "a27837f6b80a339de6a698cd834d3c541af2ab12f690bb47d0347bec26f1e134",
@@ -8002,23 +7998,13 @@
     "57319d48930f11844c9268b2387d1ac8718d20a489e714cf6b760f1779b6a6bf",
     "42907a80ee2bbaa67d1684aa47188853d47792a070f89d66ccd936169a8ea090",
     "a20d43895f8d40cd8a7fa43434bb6d6199425c05c9fa6fbcefb072ef3aed8bb2",
-    "9a8b3415970b1e85923a3d2d0ad86a11f4f45d0fece44d11b99952e1946e6a5c"
+    "9a8b3415970b1e85923a3d2d0ad86a11f4f45d0fece44d11b99952e1946e6a5c",
+    "aed4170f21fe164f6f1b45daad51afad0fd3b483bf79b3eaa21f677b000f8c64",
+    "b26e39900efd3c965cad78a0056d4b7aa6faad44907a4da1a8e1787a07ef9f57",
+    "5937a7e39b72b0cefe80d3631b13300e23d3e36561a1944bc5d6e8456b81cb5f",
+    "350322f5831a4e0de3edadec2c8611160efd51d44062ebcb597f31b4c34c9d8d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "SSR Mining Announces the Closing of the Roxmore Resources Acquisition",
-      "title_ko": "SSR마이닝, 록스모어 리소스 인수 완료",
-      "url": "https://www.streetinsider.com/Business+Wire/SSR+Mining+Announces+the+Closing+of+the+Roxmore+Resources+Acquisition/27509839.html",
-      "ts": 1798036340
-    },
-    {
-      "source": "Barron's",
-      "title_en": "PCE Inflation Today: Inflation Remains Elevated. Another Fed Rate Hike Looks Likely.",
-      "title_ko": "오늘의 PCE 인플레이션: 인플레이션은 여전히 ​​높은 수준입니다. 또 다른 연방준비은행 금리 인상 가능성이 높아 보입니다",
-      "url": "https://www.barrons.com/articles/inflation-federal-reserve-interest-rates-2fc1ff26",
-      "ts": 1798036393
-    },
     {
       "source": "MarketFeed",
       "title_en": "DOW JONES UP 66.33 POINTS, OR 0.13 %, AT 49,847.56 AFTER MARKET OPEN",
@@ -15004,6 +14990,20 @@
       "title_ko": "임페리얼 인베스터 \"인수 제안가 너무 낮아\"",
       "url": "https://www.bloomberg.com/news/videos/2026-12-24/imperial-investor-takeover-bid-too-low-video",
       "ts": 1798105846
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and China’s Rare Earth Deadline",
+      "title_ko": "트럼프, 엔비디아 블랙웰 \"15분 만에 구식 될 것\" 비판…저사양 칩 구상과 기술적 현실 충돌",
+      "url": "https://wccftech.com/trump-nvidia-blackwell-obsolete-15-minutes-chip-export-controls-china/",
+      "ts": 1798106009
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FORD'S COLOGNE SITE IS BEING CONSIDERED FOR DEFENSE PRODUCTION, RP REPORTS",
+      "title_ko": "포드, 독일 쾰른 공장 방산 물자 생산 검토 중 (RP 보도)",
+      "url": "https://t.me/marketfeed/1101684",
+      "ts": 1798106073
     }
   ]
 }
