@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798154195,
+  "updated_at": 1798154348,
   "id_hashes": [
-    "d4764178e93baa377311204cd8b33bbcefd6752a3c272c65dec293c2279c1c0b",
-    "13fec0ee5f9908f052d3fd8057cd8cfb00f503d4c3abcb8a99006248e2545a5c",
-    "a82496745ee8bd4f95ffd66ffebfc8dd2b433c421a507e340fa8745da590cb22",
-    "b350ce023fb7b695b9d407ae7419f6c232916d4090e7eec73f0ad707818b937b",
-    "2f641f6bdfa2f2e101223d0ce8f8ad24f58000fa80a58303cc6ddfa7605c8963",
-    "fd870e3760224e2b6e701e2aa273bc1505207f8e98274961083e798704502e85",
-    "cb6fcedf8571a69fe9aee7607bfaec245651a9e190965add19dae8eb541f0721",
     "c1bc6b4e4cd3740d986181a166ecb31a0439f3bc74c3b72e9964dfd30c8a3e3a",
     "cfd016ab30e6785031e3cd370105c1c50742b3b4635539158a09ba31ed276c11",
     "5a87ce7ed628332b475e99063156010e1c1d330b6e41bdb54a4435809da8ed70",
@@ -4000,15 +3993,16 @@
     "b1f551a286b61d6431498ef8df04573d7c32c8876801d4d5bc8f611d2aefc6c3",
     "c2d3d71c079a7a097946a5d7e89fa1c669b9409edbb2902ba4d9aa4598d96938",
     "b466cc7383104243bf0b8cc9dee66af64d674bf743d144d0be476b0500a11cd8",
-    "fd5913f18a8d6168f2de978efd3f712c5c6a36748b895b4bd18103b4944811b7"
+    "fd5913f18a8d6168f2de978efd3f712c5c6a36748b895b4bd18103b4944811b7",
+    "6399fbd7393b8765ee4cec9741e31333b2bed81bd30b66c3660738567976915b",
+    "ee2e5b3e8f088e3d1bc0e61a18559cee71a3f05309d99ec054532b17e61ff62a",
+    "2b08e3eae4d70f5e0f2289a33412f949d0373f00141f5b94a7c468ca118a6d72",
+    "76ba28cfe9a79a75fd156bc4f4f0223bd7f4d47d47cb12f38ace76c894bc3483",
+    "91a2e6a6d307686a55a52a3d470115938e990d28b444b977fdb964cf03759fcd",
+    "7dd7b4031605d5aaa8283a0fcecce6e7fd127fd87e6ee0344fdb6a880361d595",
+    "84dd0953b6b0719ef601fcd4b4be73727ff34db434f48d1f60167a07a4fadd12"
   ],
   "title_hashes": [
-    "d9d712aa04428ac47c69975351e3d000f9aee8ed553d74d6e9463f7d87fdc0ea",
-    "f80a7eff362f5776c46afea2bcb5a8aa1b2c8c62a0d8b3cd61a89216ab6fa146",
-    "688334990b4d7249e4e012f6853d127b839b130959e86ee687aeb329aff6747f",
-    "34572960b2044a58e4d69f94c3bf27d2af33ded035abe40af04b6b674fb83a90",
-    "953fb1f0c59de635d0b608775a38dd910695864e9091894d8e5b5f2592c9de48",
-    "04728b3af3603e538678f15594b088a388e911eaca3d8529e303fe8825f56432",
     "e2d8097d7d83a9a46aafcdbc2126fe4542b3c4adec6fc2122b3fa6663dcdd6c5",
     "ef7c786b7eeb711ce3828b1b7eca85cd07b8a9d8c9974153e2e4edc011451cb3",
     "4c477c5b61b5b3ab542d922f60eb73d0c39710191ebce418d55fd39526e74537",
@@ -8002,16 +7996,15 @@
     "5da823bdc93bed7993ad8d25c6687858e6d23de0363865db722c75b54f2cec3a",
     "e0f19cafdea63a1269356524015b60fa42a0141c60bc1d56b0bf82e4ab3996c3",
     "f429e9986c8542442e80cd5531bd593678e56e300d4c618ac2e4ad5e65c2dfa6",
-    "a1eb5574b58f754c8e4b974d9aeb41dc094914a524b7c8cd36c6f60bae2dde75"
+    "a1eb5574b58f754c8e4b974d9aeb41dc094914a524b7c8cd36c6f60bae2dde75",
+    "9d66bd58e18b420a0af562ef50702128d749f71771031026f5e59e6addd1c207",
+    "f6f8bc21c14c445e789d716673571e3db2bb251e398dd777785cf40db8b84a6f",
+    "750bd578a8e6d74d6fdd66cf4f3e0c9e8cb280723e5d75014bec929be697183e",
+    "447d0607af5ad150c6323fd2612b952126e029f193bf08a71cd8c728a5691f78",
+    "95de2a90ff1d38d8a25942825016330c8cc8dd9343fe9230f441f8654cf48bf0",
+    "ecab37cc8edaf829af9d19c84eaef00847f3fcc9f848959f78a03eadc37da061"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Freedom Holding plans $400M Nvidia order for Kazakhstan AI hub",
-      "title_ko": "Freedom Holding은 카자흐스탄 AI 허브에 대해 4억 달러 규모의 Nvidia 주문을 계획하고 있어",
-      "url": "https://www.streetinsider.com/Corporate+News/Freedom+Holding+plans+%24400M+Nvidia+order+for+Kazakhstan+AI+hub/27512830.html",
-      "ts": 1798060239
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0....",
@@ -15004,6 +14997,13 @@
       "title_ko": "귀주은행, 29.12억 주 유상증자 승인…마오타이그룹 6.19억 주 이하 인수 예정",
       "url": "https://wallstreetcn.com/livenews/3220614",
       "ts": 1798154194
+    },
+    {
+      "source": "딜사이트",
+      "title_en": "[SK의 에코플랜트 셈법] 우선주에 889억 배당…3년 기다린 소액주주 퇴장 '눈물'",
+      "title_ko": "[SK의 에코플랜트 셈법] 우선주에 889억 배당…3년 기다린 소액주주 퇴장 '눈물'",
+      "url": "https://dealsite.co.kr/articles/175315",
+      "ts": 1798154285
     }
   ]
 }
