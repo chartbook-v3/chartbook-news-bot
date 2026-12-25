@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798228796,
+  "updated_at": 1798228954,
   "id_hashes": [
-    "d87816281d31c94ba85888daf06be1ce2085c8264565dfa4525d84210607ef16",
-    "f3a777d32da6a6f2f1083c3043f97475147db43ab0b28f3f38821827de201f22",
-    "7ac046d83b84cd3769ac8e809f7e603ec50615f7cd4be5bd9fca689326b2e593",
-    "e2a12e0881b2cfa41a02e4d54030b9c4cd8b2033b14a18697a91d139b431bd90",
-    "bddf7a3ae7584e503591a95eb256a5a4cd5c5f7e027a57f6a6360028e2ba83ab",
-    "364c38c7030739ae3128c710e98771498e1d33c3258ce252b9b06053c7952ab1",
-    "f8bd540a21aabdbbf479a12fbe6dca22801de233bea1990a72200ddf5dc29e5a",
     "95fb6105c16408c0d8f5a8a560350a5c5ed3e4058f4ea356c3c34a608a42f317",
     "c66276ec213080ebd380a0892e0e49cd8d459c8daa8c305976194b503bd118c5",
     "99836beb2cb0a08e1a07ec571f1f3b872b9e843bafd95273394308777398bc5c",
@@ -4000,15 +3993,16 @@
     "3c6cc143c0eb04e93265df421d0127fc11865871e8c55a470a60f84a7d8c756f",
     "385d3eaf927d7bd7b47a38462f9d6a2b206924ef7b8bdc26f71a1ed8b728ab0b",
     "5a3d02d8d487688d4c8b434d498102b0cd12f6ef7f8abfc26bbb035c13dab6fb",
-    "1ac29c1cea0306ac5dfbc463203122db54b6aae60b590ab12311fc78a28fb611"
+    "1ac29c1cea0306ac5dfbc463203122db54b6aae60b590ab12311fc78a28fb611",
+    "77eb7b4e798fb5ae4e8eaa8c3cbae62d0410aab8b80f52a8297de05892102a1c",
+    "51097cfa883725f5750dc389cc40e282790ae0dc1bc3f5893a01bf36d05f1b3f",
+    "b68bee5e1ab041c0bab29820a249ffea838b88361fca14768da13986cf199a5f",
+    "436269423a21cb80afc9262413b31adee1ee96dd8957e9e347274cf43bc4dee5",
+    "ad32e3cbc345cbec58fca2e9787262adae210aed0c186515abec7f6dd2ac7328",
+    "5bb2eeb85cffd91daf67f5f5cc6fe9b8f178e40c5cc012698af477791d6e7815",
+    "9da7a2005f9dba7751f3b74045bf2cd8a27ed0411bb000bbc58c431716a07339"
   ],
   "title_hashes": [
-    "621e957296178280cef22fa45fc670591c7d73de4c6564d883f2548d546fb710",
-    "629846f9ea97bdbe0d82e940b6764b340763a1ea2599f8003aafd9b7d40f4455",
-    "039c2d51a4efead089f34ec54f6fbc31814f8440796f516d502e1c27c08e357c",
-    "365578e1a2b9e29e9d4b1d566181ee25fb1753c952586179ec9003c88e4f37a2",
-    "99386e952b3695a7bbe954f7e8a00294180fc0a8b36759f9ed58c1313a9a67bb",
-    "11fd3af84d150a4e3ad06e29a4212250029f0e88a7cf0998d2c14b811fb669ee",
     "cc208834772924701129302c5133bb0b4000e67042e02c3ab5a6e3d590839397",
     "15dd0bfacfc9fef71d6e2fb9e42259f98a33c4fe682ced158ec40a0e1718533e",
     "a4468484c105fa75c93ebedb30c20a429341674f7a76b015edfe94fe07bbe411",
@@ -8002,23 +7996,15 @@
     "c201f3d3f81348e8639f941b0c549ed38b5cbec60a58fa3cf726e8c68ae59038",
     "c9ff90c7d2727a4939babfb0e2c8fa92511363ca8d3d48f3c0436468144c4f97",
     "3be96d7004dd00cef04ba1ba0e725d96af1acc335044eec0700a74afc5c8aeb8",
-    "e75668f7b08c9e83ec6ec5b26b1d0d1ce84f8013022530576d43d2ded62b29c3"
+    "e75668f7b08c9e83ec6ec5b26b1d0d1ce84f8013022530576d43d2ded62b29c3",
+    "6bd35242388bf52d79c4c1e0cb0d02ca17feac911fa2fdc6fe56ba2c7ac0d9b2",
+    "c25770531f6c9a08dbfc55a02c4e91b76b83b2a1a5447185532a049217b2fe1e",
+    "3d2d1c68dc967b709712efd43893cfde5ec3656ef5f5728d4dd7a43072ac52f2",
+    "ac5629a8878037720c8e87b04e701c5949c158f9bd39c471487763fda616bf3d",
+    "016a1a8669efd56d14f0ed803791be622c175c7d2a98a3d3549f297c9b0cd4d9",
+    "6615a5508ae19dc1e84bd0393f4a1475723205ffa81fb9ec1ad80696ad7c29a4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Why Jensen Huang Still Won’t Name an Nvidia Successor & Salesforce AI Toll Backlash — TITV [Video]",
-      "title_ko": "Jensen Huang이 여전히 Nvidia 후계자를 지명하지 않는 이유 및 Salesforce AI 유료 반발 — TITV [비디오]",
-      "url": "https://www.theinformation.com/titv/qefq7",
-      "ts": 1798073831
-    },
-    {
-      "source": "전자신문",
-      "title_en": "ASML 코리아, 지역사회 미래 이공계 인재 육성 지원",
-      "title_ko": "ASML 코리아, 지역사회 미래 이공계 인재 육성 지원",
-      "url": "https://www.etnews.com/20261224000029",
-      "ts": 1798073862
-    },
     {
       "source": "연합뉴스",
       "title_en": "오픈AI에 상장 압박…\"내년 컴퓨팅 비용만 120조원\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "손정의의 5000억달러 AI 데이터센터, 자금 조달 난관…자회사 상장 보류",
       "url": "https://m.ddaily.co.kr/page/view/2026122604352397078",
       "ts": 1798227571
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Opinion | I Miss Freshman English, Before ChatGPT",
+      "title_ko": "칼럼: 챗GPT 이전, 신입생 시절의 영어 수업이 그립다",
+      "url": "https://www.wsj.com/opinion/i-miss-freshman-english-before-chatgpt-88f1cece?mod=rss_Technology",
+      "ts": 1798228825
+    },
+    {
+      "source": "매일경제",
+      "title_en": "‘뜨거운 방산’ 다음 화두는 드론·저궤도 위성통신망 … 한국의 경쟁력은",
+      "title_ko": "‘뜨거운 방산’ 다음 화두는 드론·저궤도 위성통신망 … 한국의 경쟁력은",
+      "url": "https://www.mk.co.kr/news/business/12242913",
+      "ts": 1798228953
     }
   ]
 }
