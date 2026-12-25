@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798216308,
+  "updated_at": 1798216468,
   "id_hashes": [
-    "f1675dfca564fbbbcebae2d837db596f70a2ebb2a20af2bb24dbabf1c83f2fbd",
-    "42368a0be019536886dd35656fb444f5d5ee925b740410843571723d0ee2ec49",
-    "18006c59a603acf77b3f8d60626e0a6850340b49ef89d3768929922aa01abb53",
-    "6d8cebabfd7f9d6162e068fe4f807a9b217d3be556ef87478b1e6cfac3d2b1dc",
     "eca6c399cc76c7e9297c28d85fa5e9515a17fa60dfdbe837d5f7e3f3fd07e12f",
     "7272dba3f7facd477119b1643b4392f65f3e4e5e11caf6389bf3a5d58b466e16",
     "aa8fa1be1522c85dbe86f2d95e98e9190c8ce283478827d6006b75987346357d",
@@ -4000,12 +3996,13 @@
     "d5b50d728064c70e1a49abf7193709667e1abff25ca3accd80c2633a7e738755",
     "d25395549b05b7f640f50f2541fbdd74e5f8e0193f7779521d033d48402d534f",
     "7830d0f626d2364e218cf535b37143f891b55e098b77f8acbc03a6f802f71c1b",
-    "22e190c64e80d8122ae6c06561b849d00fd2fe7a14eca1b8b363cdce1c2a9365"
+    "22e190c64e80d8122ae6c06561b849d00fd2fe7a14eca1b8b363cdce1c2a9365",
+    "dc88700702af1d1e9dec3741644a3ae94abd5698fb7c15d64cd25ef1533db479",
+    "3490e601066d20a72b1a2cd15a4a2e9090d5782485d016c2465b77b7b4e3aed6",
+    "29776b7f0a84fb7080a2fd7bf771e8a7a76a8e4853bb675c92c8a86de7bb9633",
+    "48f2e485202498de23068040c645359e72581916f77dea0bbeb8c791620c3551"
   ],
   "title_hashes": [
-    "088efb0e1b11098934f7adb00f3405f519696b9733973de5268e28a866a105a1",
-    "3cf47b25a7e930dba33314560fa7e238135cf3f83d1e92ab118ecd6a1b1bfe06",
-    "4931c5d1ff419195eda05672298afeb04833e1ab6189e710b6a3d50a546d1c08",
     "a3ac9e189fbe4dbc2500441ed49ecbc42901777cb20bc6990fc5e6bb29bb6b94",
     "76db297dfc80673647bec60a41b8023033ce29d4647e8afe0193b68e2c046196",
     "2e6c8a9b35c026e425696efc036da7914df8e81eace9aa29b49aafd477b79b3d",
@@ -8002,16 +7999,12 @@
     "43dcaec403234eaf20ce19849cbde015066b55a6912bb691527e75b3fb30626c",
     "c5bb7572353e2187f09366251d9fb824a3a00b64579a4d15d7c51b88a1590245",
     "cfa4cd0f55f0bc3cd02b77750c38878a6eb88db6c2a667ea2ebe9afce3530696",
-    "5366ff8d9d8cb5bdab67b67acb8d52100b1268e3fa0a9c47034bbe617bc9ecd3"
+    "5366ff8d9d8cb5bdab67b67acb8d52100b1268e3fa0a9c47034bbe617bc9ecd3",
+    "a84fb5130c46b5193db8d3116369c50383ad33eefb1e89f0ef4208d671624f94",
+    "caf32bfbb9d1f63c4dbc3e7b9bfd3c14b9e5a35a6ae7f926ad65c3a3e051c02d",
+    "5a1df61bbe7b4f633b2ecd39a1e6f1a4fcbe5377636dc0da6fd5afbdf9a9f13c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "美中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
-      "title_ko": "美中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
-      "url": "https://www.etnews.com/20261224000019",
-      "ts": 1798072442
-    },
     {
       "source": "한국경제",
       "title_en": "\"전쟁 때도 하루는 쉬었다\"…실리콘밸리서 나온 '성탄절 휴전론'",
@@ -15004,6 +14997,13 @@
       "title_ko": "핀란드 “격추 비행체, 러 미사일인 듯”… 나토·EU, 동부 방어 강화키로",
       "url": "https://biz.chosun.com/international/international_general/2026/12/26/4BRL6HMHLJDITPLBVAQZZTAQJY/",
       "ts": 1798216181
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: BANKS, PAYMENT SYSTEMS AND GOVERNMENT AGENCIES HIT BY A SERIES OF AI CYBERATTACKS THIS WEEK.",
+      "title_ko": "이번 주 은행·결제 시스템 및 정부 기관 대상 AI 사이버 공격 잇따라 발생",
+      "url": "https://t.me/marketfeed/1101967",
+      "ts": 1798216467
     }
   ]
 }
