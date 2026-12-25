@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798237927,
+  "updated_at": 1798238104,
   "id_hashes": [
-    "89c5f80f23567bb613beb1a3811a3a879db8bcbfe67acac6d73214b8a68fe005",
-    "0f9e1b2db794849cee839c6bcb3229a77f1974f0b182f88ec6280948e3bf9c85",
     "51a4ac05908b6a26ad72aa2d9bc78af1470a850c4aefdec8fea10a59817ad33f",
     "8a30ef00e832b4efe937e770886b3ef05dcbcedbab2550acbc98afc25c6a100a",
     "30747220e6928b20872986f8329b40ad8740e783d0111069d690a4e71d6c2dc5",
@@ -4000,11 +3998,11 @@
     "027f4d6ae013e2c28d71dfcd171aba0f7e473d122c01eeead6c08a939871b731",
     "dd1f7b902393a0436312201635146d3c0663412a654bd5fa9f4e750ce924160b",
     "cfe3d4233cc9a3f2754aec6793a49d5e2f965ef35af1cbf6e84e0bb8e0525d04",
-    "bfd3a8e656dd69848f37a73c7224eb0105a645b19e37a51bcb91ee869e20e59b"
+    "bfd3a8e656dd69848f37a73c7224eb0105a645b19e37a51bcb91ee869e20e59b",
+    "37f1bfc6c70052f891481cf19f5a6b4e75b1bc07cb6efd08b9228eadb2d9a587",
+    "55c8b23834aefb4816f9fc7eb206c21ac28e1c13bb30c0f20c23241acbb74165"
   ],
   "title_hashes": [
-    "642f0b49e9e76ac99a96f57de15b6fd1c27019c48e20c34e22e2e7ebdcbc06fb",
-    "52e7b27f9f7a541ec3273387abfecc5e009e4918c9a09354f1b93cc9e8701ddb",
     "b2978153bfcc8928808818298babd14fd04069332bbcafe54e8386d71107c03b",
     "e190d9844a37d7d512cff40df12c192f59a4693a9eeae59faefdff93521e32ab",
     "87c60a444f5a4110891c1f93971405539ef07caae921f3a415a44a92a67281d0",
@@ -8002,16 +8000,11 @@
     "619a6cbe780754d05ee7c7c330e41b690172528954f1dfb8af734da6fb7a48a1",
     "2bf456fa5866ebb56b7fdfb217bede9c4089e6710700fe809a64fc7731362ad2",
     "5192e7b46a7d36747509168ca29f5df092ec05107c7945d4f501110137813acb",
-    "0c9d00144e578f1c7563be222ece06081651bc30ca4e355c347def64eb941585"
+    "0c9d00144e578f1c7563be222ece06081651bc30ca4e355c347def64eb941585",
+    "da8a08714db61cde2b478bab56e3f0dad61a2380dc5057124590b8f580e9fb2e",
+    "428660525199ada108269d43481ff0d00ab2fd149c7f0e71f0d31ea3a40c8665"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "What Apple’s Stock Ascendancy Signals for AI Devices",
-      "title_ko": "AI 기기에 대한 Apple의 주가 상승 신호",
-      "url": "https://www.theinformation.com/newsletters/the-briefing/apples-stock-ascendancy-signals-ai-devices",
-      "ts": 1798074327
-    },
     {
       "source": "DigiTimes",
       "title_en": "Tesla wins EU L2 exemption as Mercedes, BMW hold back",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 프레스TV: 호르무즈 해협 인근서 유조선 2척 기뢰 접촉 피해 발생",
       "url": "https://wallstreetcn.com/livenews/3221106",
       "ts": 1798237558
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+      "title_ko": "월마트, 온라인 쇼핑객 대상 '애플페이' 도입 재개 추진",
+      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+      "ts": 1798238103
     }
   ]
 }
