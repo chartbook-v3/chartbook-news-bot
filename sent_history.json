@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798204212,
+  "updated_at": 1798204391,
   "id_hashes": [
-    "1c44b45480512cda64922c201f31b5d451a64cca92279e0e4663400c0186e784",
-    "d5ce886cecd2795128e7755d27db1d108ffc0254307357fb5c528fad26e68304",
-    "995497a60af7aa0aa1e6fa930a602454970285b8f93fd8efd3aeb5d7ceda5542",
-    "b5c200ff0a42992120b6db2432a87e5f8db0463e05d1d8613ac7ef2be6041c4a",
-    "68b1f7a471782762e115b5736c1065b231a28b0992448409249ef66b029643f8",
     "5e912ba16d7212da3acaf6a48d5d3f8abf7e641b08cf0af1873f9dba855b3ac0",
     "260d363fdb4b03b2dfec7ad2c69fd11182979718034124b2cf60e8320b1817a4",
     "c0074d085adc25cf26e4ffaaff0a4f314f0fed03b9523bf39109f9dda182ae22",
@@ -4000,14 +3995,14 @@
     "141aa0989447f7b9e6bc7036b467a397e8faa20841accf0735e3a67025dddc28",
     "b76b7b9c7fc01a6d1f4a8447287ba31c44478a8e3ba936c7457c5498d1a82bcf",
     "6edadab5651f43bbfef607ec5c7a661e355f0969e62a231977e2046eae6fa2dc",
-    "964989e33f707c3a13a3c984195a7e0932a222dbd5566727fe3879f7ee1d9244"
+    "964989e33f707c3a13a3c984195a7e0932a222dbd5566727fe3879f7ee1d9244",
+    "e6dfc64cd15c8d910ac75ababb1ba6a534c79fec0603b826a20692e433452e32",
+    "eb095b75711ccc62c4d4c1254290a6983b44e34dfe84cae8c076a30f2cb7b561",
+    "2861eb4855ef36a97abd966f5e697246871c81c2a9658ad6db6ee7f2231d43e5",
+    "d356c6f8656d951fbf74ee64e44ff24e5741c131242b3beb5eda69a0328a36ac",
+    "e24dc97f52015fd3b976c1c1bf093e0950d94a0c4f793dc72bf9d1a5c61c917f"
   ],
   "title_hashes": [
-    "df56823ff6e152dc2675dcd1509415022aeab4fe5552c03fd9785440f9169749",
-    "a810f6e5c4b3b404a76d942cf4c529bc017b93601af841248b4e04ac7a265beb",
-    "ed0349b3f9da0af1ab8ac8e7186be78f4194c44560281f0bfccb4c3c5e638a72",
-    "0e1f7b785d576cf5fcf4281a903e92756d19e49631c9a1785ccc2ceeec814e2e",
-    "0207590e8bb202b3a2a4d60eea219c5baf1e4f2791d20085de50211b6fe3a944",
     "62bc3df765954251be5b039b4c2b97b3ec7c9a6b1c7e82346f42f253bccfee54",
     "7e7f80f24f3dc216b5748dd96269bd0089faefed7622b877c320e83d53823acb",
     "f8e572874a4710839a634c45a320aa8aa39f2c39f285ac30a263a2185af9efb4",
@@ -8002,16 +7997,14 @@
     "25ceffb59dbefcf37c38cfacd9dd5ed5bdaa79ed74b4ddd94f212349ee89d702",
     "f9d8b57e41e6c391ea9ff63b8bf7432ff50372ae3fd2447f564d5066aae5f122",
     "7d33af11c7e58cd15086ef73c36bb458f658ef6fb81290106604f398ca7bbcca",
-    "c8b5a8bd9b0e0f94939f9c447323f6e10ff1fb5ded11729ae928d8f801905b2c"
+    "c8b5a8bd9b0e0f94939f9c447323f6e10ff1fb5ded11729ae928d8f801905b2c",
+    "417da5efb49031a7ad70b9aefe5874b19162bbb90d9fd5041e35edf0ba49de59",
+    "a38c66d9becb26e2ff993cd2ee72afd621aa7c03551c6a46be16d2f442bed4cd",
+    "62fdd230bdf1d6766d60d7e9f33d316b061827bc251687024f327ca9053a37ae",
+    "d3ea87995a41f1dbc770448cc8e14a07cfd2183ab5058c9e5bb967cc47098c7b",
+    "5c1a95248c370bbd5e4114d0d7cb742b4465655bc7e26c29ddf68eb0dba89e21"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "코스피, 장초반 0.83% 상승한 5267.00…코스닥 0.91%↑(2보)",
-      "title_ko": "코스피, 장초반 0.83% 상승한 5267.00…코스닥 0.91%↑(2보)",
-      "url": "https://www.news1.kr/finance/market-exr/6397466",
-      "ts": 1798071481
-    },
     {
       "source": "조선비즈",
       "title_en": "[특징주] 루닛, 최대주주 312억 매도 소식에 17% 급락",
@@ -15004,6 +14997,13 @@
       "title_ko": "인도네시아, 러시아 전문가 기술 지원 받아 부유식 원전 건설 착수",
       "url": "https://wallstreetcn.com/livenews/3221003",
       "ts": 1798204148
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EUROPEAN POWER AUCTIONS: UK FALLS TO LOWEST IN 8 WEEKS",
+      "title_ko": "유럽 전력 경매: 영국 전력 가격 8주 만에 최저치 기록",
+      "url": "https://t.me/marketfeed/1101958",
+      "ts": 1798204332
     }
   ]
 }
