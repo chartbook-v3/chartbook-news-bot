@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798201236,
+  "updated_at": 1798201388,
   "id_hashes": [
-    "72f9a7fdf92eb4244e9af1eec46df3c59a73d3dd30eaab933fcfa533c35f1134",
-    "6ea9bbcca1c3f6ac5da2aca931c5a6bba7ea7542f7ee53772689633e7027c29b",
-    "28a83dcf8c3559b6674062a192e7fe6adbb1e3d75b0a836a5718bb4662090724",
-    "635e10f640e48e85eecea41b0417ea5fef99169c2979f013ee088d52171d6750",
-    "1118178ef9832605f97db54a1d38d15ffb08b0d251495de0145dab5099a0c9b1",
     "105d3ceee5bd3a8a2880cde435dda097aea5c90e1c6ab849e915a3dad7d571e1",
     "01a4eb7457dfd8d504829bfab897dd2f5d16e24db92b51eef6d5b315602fd238",
     "e54d8f1bd1598282e5658d2f37fc17d4882404645eadfefa2fd7effb9265df3a",
@@ -4000,13 +3995,14 @@
     "8b602f0f1bc1962dc710536aa1f4d1d472cfbd95268f02f2bab6c50f8ecc745c",
     "3a48cca72c7870b8158783ed7b60ebbc4f594ee18b00ab76cd263a479565121e",
     "2968f4a75ae11e0a07d4d8ad42c822778c46af6e3077691ca0f554feef63db3c",
-    "51c650ede23ab94a15718efcc4795b10c49c602fe9f91701bb68e6da99418c46"
+    "51c650ede23ab94a15718efcc4795b10c49c602fe9f91701bb68e6da99418c46",
+    "9d261a71627e8a2f4ebc9cbb5d1e08d8763f62130a913c32a3951073eba15d2e",
+    "b53ebad2307ba2aabbcc892325bba0008315882b42b4f6033fde840b841d6f7f",
+    "8a60defd336688ab1e91c30c0faab6053322fcf1e4997cb11e97fa8d70afba0c",
+    "eac4b3704e3aa751c548bc44dfba9303cf6b9d4fc952efcaf121f6c30d10dbb5",
+    "98bab3f7dc6a08e2632f3f40f9e488d45b816823635803885692326ed6013f70"
   ],
   "title_hashes": [
-    "701474730509d45aca80b7141e67617ceae53b0bb39eb2ff738fbf953eccae8e",
-    "eccab967aeeaa22b4df52d0265cbb1879f61a20613aed23e15f2feea9eba7f49",
-    "942f29fe22d9db15d60d7fe7000e3997472f99399387425cf2f9618ddf5ea54f",
-    "ceb75d20aae482e07911360402d9a52214c53e524d3215f6355146be12b8b017",
     "64640d7dcbab3056f3c39ee11d15885a53cebb36dfce26ebe6eb289cd988ec8b",
     "c478844193a90ab5d43905a7278472d81ae0c788cc040c91b3775fec686ba75a",
     "0b77ef9a540d35f815c83a3d4e9264a3816949115c398a9a73f59ae652d1aeb2",
@@ -8002,16 +7998,13 @@
     "fd2ed6ae7224d523cf40bff7e845b349fc19726e03ba5da33172e55c6a8e956b",
     "a17d11814479a9646385764b324f5ce57cb4858e58e5f1be00a4917ccf004b2a",
     "6780efd2d3b0faf6a733d2c20faf6a6546da040dff8baa16bac6e10a6bf68931",
-    "56568a325e96fa173d6f80ccfa315e8df36bd3798b81747b74b74cc4a4b4de15"
+    "56568a325e96fa173d6f80ccfa315e8df36bd3798b81747b74b74cc4a4b4de15",
+    "4dab177efcdaee883c795352137d4aa2070429e65ecac6f0c60f1bcb1318209e",
+    "8f4dfe77337a982e7f67016903c724bc1c9bfff2952886e1cd9cc53db72b5951",
+    "e6fa26c9a52ae4c4b7fca4bf08b30dfe7e3df4ccf2ef732862e8c251d9ac413b",
+    "656a352ecf5fd0b5db7974f6ca1426f96fe98de4ad6d349f83ad8a6f50e7b636"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-      "title_ko": "칩 주식만큼 주식 선물 상승, 무역 거래 연장으로 연말 랠리 강화: 실시간 업데이트",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "ts": 1798070954
-    },
     {
       "source": "뉴스1",
       "title_en": "김종철, 제8대 새울원자력본부장 취임…\"안전 최우선\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "AMD 라데온 VII, 제조 결함으로 7년간 방열 패드에 보호 필름 방치…보증 스티커 아래 'REMOVE' 문구 확인",
       "url": "https://www.tomshardware.com/pc-components/gpus/apparent-factory-blunder-left-plastic-on-radeon-viis-thermal-pads-for-seven-years-film-printed-with-remove-was-behind-an-intact-amd-warranty-sticker",
       "ts": 1798200173
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "中 \"반도체 수출통제 강화 땐 공급망 대혼란…전적으로 美 책임\"(종합)",
+      "title_ko": "中 \"반도체 수출통제 강화 땐 공급망 대혼란…전적으로 美 책임\"(종합)",
+      "url": "https://www.news1.kr/world/northeast-asia/6398884",
+      "ts": 1798201387
     }
   ]
 }
