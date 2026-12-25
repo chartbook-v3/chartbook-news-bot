@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798196348,
+  "updated_at": 1798196515,
   "id_hashes": [
-    "e1da53aa9eaaa62d1a6c7f96061ee02d9e977bc6e1acaf7795fc772e2c6aeea1",
-    "c8706a113b578c4e1cd3b73bbe9e0ebd46f12451cf09cc3be8621e29157b9810",
-    "06a176b44dcb430c62a1f9aefd2e08cea9c7db927579f3f2a9bf52baa0b67880",
-    "0e1a6e3c500ed39c3fc84ff06e4539f9cdf58bf54f79238e78103f5682750499",
     "ab43a536989ec1cb6150a2eebb8db278255d6843b94bfe18245b6aa366f30797",
     "2130e45e9ffac2188753fcbce195195b2360ab268394ce6944bff55a5283a303",
     "e1cab78ac5494c8b8372d34ea4f19badbc0d34d8a4f58fef49cb0017509b196f",
@@ -4000,13 +3996,13 @@
     "6cf979e7a5eb4aa28f26541b3878b7bd03508bebf01eeb962933cb8714047a18",
     "a6c6df69c76233b58e56a47064904a46178e0370d21225117ea6963616f73c81",
     "ee4c6a71d299f43ef99beeb3ae914e1eb0bdc8ede5c4145a9108e0d0b0e559d3",
-    "364fa234a8a1cd9182a65319f6615e7f83ba0dc07f6fc5c05854737337eaecbc"
+    "364fa234a8a1cd9182a65319f6615e7f83ba0dc07f6fc5c05854737337eaecbc",
+    "cfae1cf035c066680031732a8544338d74368793f30764d76b92ca8c2dd02dfa",
+    "c060c711c4be25f2b4783b083e3f6b6ec2c988d7e54c97378e07d01b0c5083e5",
+    "4f123c38e8b62e55a8931c80af535a075884dcad2866aa5e62253f428d2b1915",
+    "58bffc3819d6f09188a665588e20ecfceb49d3a4a9854da1917d3833e00af2bb"
   ],
   "title_hashes": [
-    "a26e455df9939e35bedc8d07b8502bfae7d6eec24c37aee443565b6f4ce00faa",
-    "6fb0bb6c21fb2afaec3698d4cf4b03d6fcb73c42cc192c84f0822b5f32421e67",
-    "2bdef3959ab946702a18b6a2bab79855fc191e3ea8c75827300f488c2b449299",
-    "64550546df82c9fdf8becd6497c488447e20c34d2dc71cb848f7c6e67c8c5449",
     "c2e087e246fecce302da67495051bf7ae1a2dc8dc2ab9e4e162057833de88afa",
     "3d7649c3c07b82d6b1b0a586703ba6128d700ece3bbb569d403d3ad44f11ae3f",
     "6fa0b740b37e65e2ea7b0d885c0e9ec0e6374d4d9a8921637a613272bf3f9c9d",
@@ -8002,23 +7998,13 @@
     "579eafaf6b44f7ee16f4db680fc9f6ceb04a4391a303353d7f10ad085a49c1e7",
     "d64850f664283c34337e13f0d12217fb8e9f5bd848c6ffbfec652dd1eed07d05",
     "98f908304ee7da58b3a1168b25069ceec37ce63195077f50b798540b208122ba",
-    "f1e2847d65a69c8af390cc2e96186f22d8069cf6a7d53ed5fb3b6c8bdc3c3770"
+    "f1e2847d65a69c8af390cc2e96186f22d8069cf6a7d53ed5fb3b6c8bdc3c3770",
+    "cb24da4ec23d8e0f3c5b469677eb3feaac0374d883c3e4ae30ef3d536b856204",
+    "6c9ded2fe8b297e93d38c41c41ad6b1119dfedead24c5b09f63420c16de64a30",
+    "eeef0573be05c419868c79bde0c2f472fadabbfc4d47a7ba06061e2668be4362",
+    "c539b702ed9eccdc4f461d6a6a631e8d708795081ccb6b685b11ce67e65fef30"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "[오늘의 증권가 콜] 하나마이크론 '매수' 하라면서 목표주가는 '뚝'",
-      "title_ko": "[오늘의 증권가 콜] 하나마이크론 '매수' 하라면서 목표주가는 '뚝'",
-      "url": "https://www.hankyung.com/article/202612249547i",
-      "ts": 1798070051
-    },
-    {
-      "source": "한국경제",
-      "title_en": "\"스페이스X 스타십, 다음 단계는 회수 기체의 재비행 입증\"-유진",
-      "title_ko": "\"스페이스X 스타십, 다음 단계는 회수 기체의 재비행 입증\"-유진",
-      "url": "https://www.hankyung.com/article/2026122495976",
-      "ts": 1798070054
-    },
     {
       "source": "한국경제",
       "title_en": "'美·中 휴전 연장'이 살린 연말 랠리..반도체·사이버보안株 오름세",
@@ -15004,6 +14990,20 @@
       "title_ko": "강파룡(Longsys): AI 스토리지 코어, 글로벌 유명 로봇 기업에 샘플 공급 및 도입 착수",
       "url": "https://wallstreetcn.com/livenews/3220926",
       "ts": 1798196190
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Apple Stock: 2027 Will Be a Product-Heavy Year",
+      "title_ko": "애플, 2027년 신제품 대거 출시 전망",
+      "url": "https://www.barrons.com/articles/apple-stock-iphone-tech-ai-consumer-329d0bd1",
+      "ts": 1798196508
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "中共中央政治局召开民主生活会强调，持之以恒推进全面从严治党，以实际行动迎接党的二十一大胜利召开。中共中央总书记习近平主持会议并发表重要讲话。（新华社）",
+      "title_ko": "중국 공산당 정치국 민주생활회 개최, \"당의 21차 당대회 성공적 개최 위해 전면적 엄격한 당 관리 지속\" (시진핑 주석 주재)",
+      "url": "https://wallstreetcn.com/livenews/3220928",
+      "ts": 1798196514
     }
   ]
 }
