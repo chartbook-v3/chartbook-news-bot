@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798178657,
+  "updated_at": 1798178811,
   "id_hashes": [
-    "3b54917b718c0814b49d10e70b4f2f0105e8075568793a6a7300135e72ef2d62",
-    "5aee3392e129c6e16f854b5ae980e5f46f6996082ed29f7ec3cfce80fdb55a32",
-    "36afcc9ec111c8bfa53759781279f425a3466d27e14b15099ead0ddc0258bea8",
     "6c8446a8c7486af49006c1224d3621c0816af59962247f9cc8912cc807bf6efc",
     "758d4bf0aa8e82a24b297f81a93c42d46d8b4df2395948d96ff2e15af0ecaef3",
     "bfe881b924b9fea0ec1388dfcecc97299b5db9033b8bf202e725dbdb735586bf",
@@ -4000,12 +3997,12 @@
     "20c92950fd134f2f9cffbe36da2a7a3ffca3ea5cadc35dc0c84fe62768de9df3",
     "bdf9abfc3689f3678a655966097c57a54ee18ea4b4f9ac6d71a325722ac11fbe",
     "81146a0141ad4f6812bdfdc49b3eb35520661b6614b254563e8717670a84573f",
-    "d2406b14644e36fb3709e016b99f0edeb1733d9366b84a9e8967879f4d89c4e8"
+    "d2406b14644e36fb3709e016b99f0edeb1733d9366b84a9e8967879f4d89c4e8",
+    "85ce07ceff4828215d8e945fd0733d0abaffc3874a6e8f9a4b4801494748e487",
+    "7bbd8edd6d427b8f3d630a9abd26fffd09417f5e3e40e962a46b257964c1c80a",
+    "60802e981072e6e24b79f0e044cfbe9a42600c265da821b5ac6164c32dfc9739"
   ],
   "title_hashes": [
-    "f893d2109fe0e100894368adc8c809cbf411de6406b466162236f895a06f5d71",
-    "dd1babffca42f2d17608fdc91871d5cebda4361933355e6f0af78a55771d8409",
-    "ff980e03b6c8c210f440d60aa9e1ccbc010ce7016f1e2e247010a65bdaab6c41",
     "3624012050770ae7354e773755e75d244d55f86228ddcbe00aaf961f52710193",
     "3d2b73c1a6a1f0c45b214788ebfd8c54095fb82bba2abeb91cbf40d81a480538",
     "fd922f1e9b6ddd34cb45c5cbda571adaa4ecca737279f87e625c88d066ee764c",
@@ -8002,23 +7999,12 @@
     "bdeb3d343a8e08a7c54a75e476f9d6e89de168ae08f52768d0ee7d850027b881",
     "4132136093664b218780ecb7b63f5583326d97b3c699a32b3ce6ff559e467997",
     "1fccef0f71aeefbd22efa148aed640b1825862af9bec33a5c8c20a623913453f",
-    "59da8b055310571d2469513896e2e6c3a5df860cb2187a677077233407c89a2a"
+    "59da8b055310571d2469513896e2e6c3a5df860cb2187a677077233407c89a2a",
+    "9193f1205c95adfd1a0f3a429cb991e2ca6ca0d0c5b390580191f6ef38c789bc",
+    "14659420d68c2393ada77dda4759c58564dcf8eabb168526871448f5738e4dc2",
+    "6005bca9e225e2b9a930c7c8722e34d1b1ce7c7eb47fafabb87c22eece456e78"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "韩国央行工会宣布与政府“全面开战”，上千员工集会抗议搬迁",
-      "title_ko": "한국은행 노조, 정부에 '총력전' 선포, 수천명의 직원이 이전 반대 집회",
-      "url": "https://wallstreetcn.com/livenews/3220040",
-      "ts": 1798066278
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
-      "title_ko": "트럼프 무역고문 \"관세는 韓·中·日 보호무역 막을 유일한 방어막\"",
-      "url": "https://www.news1.kr/world/usa-canada/6397319",
-      "ts": 1798066305
-    },
     {
       "source": "Reuters",
       "title_en": "Libya reopens Al-Hamada–AZ Zawiya oil pipeline, resumes operations",
@@ -15004,6 +14990,20 @@
       "title_ko": "PV5를 현장 관제탑으로…기아 공모전 최우수상 - 전남일보|진일보",
       "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098148",
       "ts": 1798178656
+    },
+    {
+      "source": "재경일보",
+      "title_en": "마라톤 완주 로봇개·누리호…올해 10대 과학기술 뉴스",
+      "title_ko": "마라톤 완주 로봇개·누리호…올해 10대 과학기술 뉴스",
+      "url": "https://news.jkn.co.kr/post/1195961",
+      "ts": 1798178749
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "韩国海关旅客申报网站遭黑客攻击，约86万人个人信息疑似泄露",
+      "title_ko": "한국 관세청 여행자 휴대품 신고 사이트 해킹, 개인정보 약 86만 건 유출 의심",
+      "url": "https://wallstreetcn.com/livenews/3220744",
+      "ts": 1798178754
     }
   ]
 }
