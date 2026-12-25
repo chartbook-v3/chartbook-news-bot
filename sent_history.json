@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798240306,
+  "updated_at": 1798240463,
   "id_hashes": [
-    "270eabed0f8b354b687781e9f6479abf65472120e259f1e304ad00ff51948f22",
-    "1058d9cc397664a03575f1658cd466f9c6080fcbdb461236b4a4b2f6596c0dcf",
-    "768b4523472859c9d5915a5978f62ff90dd89d640d7f1f37f5b302d543bfbf9a",
-    "14ab8dd1c01f4f9948fe6f1ba9eafd99331f8baa56f1d8618c8650877454cb9e",
     "7fbded52e18d7a2c46a7a6be8972cccbf85eee0886ab43984a66b4237d2bb80e",
     "b0678f1afdc0233c807e91757d715d38a84d438ec5ac1391d0b447e699563cef",
     "79a4b2427809baba441c30e481d523fd43e5269fb3502818213e46cf84f6efa9",
@@ -4000,13 +3996,13 @@
     "7998fcd69214f908f61bee17795297e9b054034a901d840ed3a8ede7a2d2738f",
     "e82e345499752d65225accca999e6b4e74b2745047e3537d3bd2e0125e7a2a42",
     "169cbce0135f9fc76bc732c4cf82408a76a73bd432b4ad3c6a3e717994927632",
-    "acd05ec0519dc22b17ce8941173085218e7ae5e8e0e70bbca05be5b035621a48"
+    "acd05ec0519dc22b17ce8941173085218e7ae5e8e0e70bbca05be5b035621a48",
+    "2e077964a7af5624cc89dbd23be5b1e68a0421d4feb1e04e9a931cdd24a58abf",
+    "bd74621dc6b2f7b873e7665ba4ad514260329632052402aa591d20f33bfea5a6",
+    "08211f82d6a40e936c7e85f8c6d8196f3462078a9929d0eb8eb6c90a26e234e8",
+    "5e346fde6c987747ec3f826406504d2052a71801e0a6c1446ce7064a16a319ea"
   ],
   "title_hashes": [
-    "742fbc8fafa97a0aa849d4d52cd06ad6e8fc4c4cbf1218dc2291831492ef9047",
-    "6d7ebc8e84411e85f288b6ec8b7e911a0ea383ef164b5040568e5995e2de663d",
-    "4726a1ff8c691bf7d5a506143de27af10245a1fa729aa4794050d83dd7a95ced",
-    "88abcf92ffc4520320b2da3a6255edcc308493568121f1636fb5ee614c409324",
     "f5067dda41d0221fac6fb3bcacc57b31b76e055cb2cfc4a830daebcfe4013b7f",
     "493e19424bce277559cd06a287ea5a79aaebfc61fdd226b6fefcc675c8fb4e82",
     "9fa1e045e81b312d207bcae27f01c68de4c0d2b39c350ed183c388040f327b73",
@@ -8002,16 +7998,13 @@
     "c728c393eaa81306340f43bed62807156f02eedd829231ce72c0caa99879876d",
     "f742f18ecff5dc2b24c0a4b5895ff3722b45109115dceccb9d51cadfd2298ddf",
     "65db7a8c4e06397c96abfbf9b60add32018d793e217b44a5d56e18ee9a482cbd",
-    "9db50bc4ef12da2602363d6ef2549d99fbece7ec02f9e4816a5ef9f23ff5bb02"
+    "9db50bc4ef12da2602363d6ef2549d99fbece7ec02f9e4816a5ef9f23ff5bb02",
+    "4828faa6b3d064fa88c5b00b1cf3b64957aeb89f580f0985b1a9d1ad1e422907",
+    "c127ad3aafc915bbec01ad1c78244c32d207805bed7c61babe960b929d131182",
+    "59e5eeb4e8688619f6976df3c1900eaba29b0be63117ef37d9732985e9b527c4",
+    "fd0da8a72220d0297aa847ff7d43c2ca2e89ebd7197a8d84fe94328ce4efe687"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Intel's 2 million GPUs target China's AI market, facing three hurdles",
-      "title_ko": "인텔의 200만 GPU는 세 가지 장애물에 직면한 중국 AI 시장을 목표로 하고 있어",
-      "url": "https://www.digitimes.com/news/a20261224PD201/intel-market-chips-nvidia-capacity.html",
-      "ts": 1798074372
-    },
     {
       "source": "DigiTimes",
       "title_en": "Clevo targets higher notebook shipments and prices in 2027, but PCB and GPU supply is tight",
@@ -15004,6 +14997,13 @@
       "title_ko": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
       "url": "https://www.yna.co.kr/view/AKR20261225048300008",
       "ts": 1798239846
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"친환경 부표 자부담금 환급\" 보조금 51억 부정수급 업체 대표 실형",
+      "title_ko": "\"친환경 부표 자부담금 환급\" 보조금 51억 부정수급 업체 대표 실형",
+      "url": "https://www.news1.kr/local/busan-gyeongnam/6398462",
+      "ts": 1798240462
     }
   ]
 }
