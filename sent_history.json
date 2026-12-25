@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798206573,
+  "updated_at": 1798206735,
   "id_hashes": [
-    "4cab2e7d28d1994b9c111824da3e89115a2e521a8a173a08397e1ef8d466b379",
-    "593934b3a8d5212c7da96b165748bf64d5edaac0a71abe235923bbf889b68150",
-    "b318ec1c256ce302730bfa487f95801de4a52b6c1710df8db442ff9a11529404",
     "e287b4bd294f02b351f04b0547b9bf133b5d5b35a265593365f31cec0affe48e",
     "89497e31ba4af716dce3e794b7c931c70bff68dbf5956c4316358c92541764d3",
     "ada910816b39de8a76193899a31818275b2d07bec13a383d812f78d88fa8e2d0",
@@ -4000,12 +3997,12 @@
     "48198c7b2e4d9d59cf1e845b70b8a623bd8cfd9f9c3d6f84e34f79f26b5a3f01",
     "00727073657dc5d793cdb72646e11211e9fef4f25f6aa3a4713f4cafa09ecc8e",
     "093b5228f08ead9c148a20382588979b30e39fb51f343dbd509c20c52406c59f",
-    "373aa329b6203bee4b44833b9bcbeba8e754098133b734eb88fe2d59b9a9bc9b"
+    "373aa329b6203bee4b44833b9bcbeba8e754098133b734eb88fe2d59b9a9bc9b",
+    "3d0e8c93abcae41e048d6b3b9e001b99f4aa1aa312afc00c24218e7d3558d1a4",
+    "9e3adeddb943ae08feebf1ec67272364fba5931bf88e3e38121c9cf784d8d456",
+    "831456e4f5bd3069c14cf4d1c3919456f8e150762ecfe120af8c896fedec8225"
   ],
   "title_hashes": [
-    "e980bb30cdb8a8d9ddba365228df24b53733f453dc0ed2aa57a19056e8a36999",
-    "6d3792273939a4b6b0dc436c3e4d7e820ba5535b6f33bcd9843854ccb6b0f833",
-    "10f7d4faab8149bf0351cb3377f422336a124fcb73ad36177fc85513a916a842",
     "8bfb00ffe2a6c123ece6626b31007936cb5680899528de3d37b837cb4c2ea07a",
     "1871f4e9c5a4773c129bed0223691bbbfd474703f91cd9dfbbc5b55807022601",
     "9147f0e81c7b5ca579e76b137a6d5b3f6548b7e7d30e1f48cc6f4abf479adc45",
@@ -8002,16 +7999,12 @@
     "388bec10defdf12d09ff47266e469049101a8c9bb77efb6d66ae3fe90ccb1ba8",
     "abc64cfab73d62815ffeb5175258eb3836fc363a905b5351aa6596a6aa85541a",
     "6dec523ee6003bb8683da0b11e042faafee1e6d66deea4a6acb66b7c3330974d",
-    "bafec76fbd56fb0ad0d53dfa30eb5ed9a1f1dbeb3e1dd9123224b44b7aacfaf5"
+    "bafec76fbd56fb0ad0d53dfa30eb5ed9a1f1dbeb3e1dd9123224b44b7aacfaf5",
+    "640b4d1809043757e498916e3e9cb9327990af129c6a751d87ddc1479221d6b5",
+    "feb5b6fca59fef6a62754b7dced12d63834992526aeff22195e99789564cab44",
+    "dd4e716b8beedfe3ee5373f4477af91f4c7a991c0b22926ff53661449810d0bc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "트럼프 참모진 '마러라고 내전'…CIA국장 \"널 박살내겠다\" 폭언",
-      "title_ko": "트럼프 참모진 '마러라고 내전'…CIA국장 \"널 박살내겠다\" 폭언",
-      "url": "https://www.news1.kr/world/usa-canada/6397467",
-      "ts": 1798071933
-    },
     {
       "source": "뉴스1",
       "title_en": "김포시, 어업인 면세유 보조금 1억 원 지원…리터당 140원",
@@ -15004,6 +14997,13 @@
       "title_ko": "혼다, 닛산 지분 일부 인수 검토 (교도통신)",
       "url": "https://wallstreetcn.com/livenews/3221009",
       "ts": 1798205726
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "EISENKOT: I INTEND TO REINSTATE THE TRADITION OF REGULAR BRIEFINGS BETWEEN THE PRIME MINISTER AND THE LEADER OF THE OPPOSITION.",
+      "title_ko": "아이젠코트 \"총리와 야당 대표 간 정례 브리핑 전통 복원할 것\"",
+      "url": "https://t.me/marketfeed/1101962",
+      "ts": 1798206733
     }
   ]
 }
