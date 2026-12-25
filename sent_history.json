@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798170940,
+  "updated_at": 1798171092,
   "id_hashes": [
-    "d9f0d8b940c135cc0767abca3964d04319e9ddc054756e456167c1248dab1b26",
-    "d0d7e3886af53f9f1ecb44380d294956988e20919a44461a341e3dd0c12be906",
     "61a23893f2a15391caf85d4cf48ffd89ff6373fa43221cd072ad159fc61bd1bb",
     "d7acfff79d94d607c1dc83c393c1013ac187654dd71e39ff6b41c6e92c7e4c40",
     "936e84338049f3f896c5e61d4d2c8f1ffa5bc5cae9a2e3f49934f5d0b6e2f100",
@@ -4000,11 +3998,11 @@
     "a28295634f2ece69bb57b16339d493d6685f54e0d83ba21616efcfbd2def91f7",
     "caa93118c2de7a23561202e042c3911ffbfd4b966bfdf8a341b7cdacb1bc12a1",
     "8a0bcf13e5c1e637a09b8b731e8ee58f98c492c3c6d770b37eac7b9200c8b917",
-    "6a5657471d70e2689ef6f1e95d17dbc358829e7d531b3e860287bdcd5bfcf891"
+    "6a5657471d70e2689ef6f1e95d17dbc358829e7d531b3e860287bdcd5bfcf891",
+    "6a07d2e3b87eebcf2712464dacb7e2721bdb2d73e2561e59711bad5147bd4d0f",
+    "27c74aa3200cec2ddffbf2ace6d1d729544f94f55521ea15cfca2aedde9a0c77"
   ],
   "title_hashes": [
-    "5d77e3c4434dd0e4249f15221b6b3e0c0d118c5771dda6264cd72075c1794072",
-    "dfe05b70e91dde5c6f100e8e5d270394c93ab4d49eae46e54f826b5f80373edf",
     "84f1fcc0bdaa0c3f67f8a1e24a7bfce066637c9b1d4473f3d46904c07a20c416",
     "03d54f96fdfe548efd0e81d393223259958d2b125f6c8e47a6af1ad186a732b0",
     "d2c851c8eea3298b1e32816ba7d2122b69ae55e4cebe571940479fcc1260a49d",
@@ -8002,16 +8000,11 @@
     "11b9dc55e1138414ae6c32a3316c04edcff053f29f1eb46df1b9cc8626e950c1",
     "b5f0b2de4723511fdf9223c6cb2bcf2246e9c16b2acbf992600334757ca266b6",
     "2cabc59cee3ef7ba52343a796c4e045a392da3d33fd23d5e3cc6458ff2274849",
-    "b720c18664199d0cd4fb0e4d14e42907593aa79a8f4a82df167074ca3c86505e"
+    "b720c18664199d0cd4fb0e4d14e42907593aa79a8f4a82df167074ca3c86505e",
+    "b12d2d64946a169a4240880039397d4a6ca228ce6a111892ed27fed08908b813",
+    "53104ec10f53c9059a4a92d5ad80fae807e7c32dfa21e393bd084f1c8e47a83e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "커머스닷컴, 헤이블리에 피인수..4.15달러·프리미엄 28%",
-      "title_ko": "커머스닷컴, 헤이블리에 피인수..4.15달러·프리미엄 28%",
-      "url": "https://stock.mk.co.kr/news/view/1223150",
-      "ts": 1798065141
-    },
     {
       "source": "9to5Mac",
       "title_en": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
@@ -15004,6 +14997,13 @@
       "title_ko": "마조리 테일러 그린, 트럼프의 쿠바 군사 계획에 의문 제기",
       "url": "https://www.benzinga.com/news/politics/26/12/64439895/its-bombs-away-soon-marjorie-taylor-greene-questions-if-cubas-nickel-cobalt-reserves-are-behind-trumps-push-toward-war",
       "ts": 1798170662
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 피규어 AI, 로봇 400대가 24시간 설거지하며 배우는 '더 루프' 공개",
+      "title_ko": "美 피규어 AI, 로봇 400대가 24시간 설거지하며 배우는 '더 루프' 공개",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50279",
+      "ts": 1798171091
     }
   ]
 }
