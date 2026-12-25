@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798209086,
+  "updated_at": 1798209253,
   "id_hashes": [
-    "ff37b23776c8c5121427884ae2742038e4dd13b0183435353e11592985dceaa5",
-    "9c1a95bfed64f904b6e9bbf0ab41303add747c8d2bb7798eba55fd39003f3fef",
-    "cf9df2fb42ea719198ab529274ddff30fd7b5c567bbe640cb612372e5a965c9a",
     "5d2fada39bd90dbac7d46b0fd68a813defa08ed38ca90024597421b1f9f6e573",
     "2598ebdfc9a115688c4d7da2268bdbf8341f6f56305fd20a28398d5296f327d1",
     "045936d424165f3039d75b37d2546d667dbf3668da911d67057fae6df735f91b",
@@ -4000,12 +3997,12 @@
     "41fcfc86fade4a02baece52997bab6503aba3b180bb5f922e11592c8ed38b885",
     "24b92e48bc7e69916292950a8cafd3b60224e5c4ecd15aa600e213e123536382",
     "bf5cf062b36fcbd82e1d2345bf1b70fd665d7b61baa5849e5457dca297aab22b",
-    "f2c2e0c25d184c1028bea9559c2d50ddd202ffa5ab1f7a6a7c16fdb3c5273a3d"
+    "f2c2e0c25d184c1028bea9559c2d50ddd202ffa5ab1f7a6a7c16fdb3c5273a3d",
+    "b5c21d7d6d8e82f8c95d22700a73b1dd5708dd3fb5bd9cd66edf709e72fd0ec1",
+    "a86ed464ae3213c0e5761ca650db67a555e4ea37d45d02c294dd271be87f4f75",
+    "b2c1f5ac2b0edf8e75c968e156837807b3f88930f52bfcdec3d7b4d0ace578dd"
   ],
   "title_hashes": [
-    "122d01ade23a601060d504c49db4e8d6c0b744b4a9d48190b66e03acacc23a06",
-    "8562e99ed9729bf554358eb92ab01d20e6f99e9b83cd12dff52fb7633d5a5a1d",
-    "941fd9318e4c76393278102980ee05f3cfdc388341195840c6fe87db98bfbe52",
     "1a7ca02a1251f879ea5d1e1bbdd6438a1a59076bebc5afd3ce147a5aff48886e",
     "57b793dc57bf24b9df3330eecad8f6979e8b2020b280b7215b8f60c8a55c32c7",
     "45b1f992ea36474722cc14941feeee7bc2c03d0825a49738fd5c9c89bfbc8fa4",
@@ -8002,16 +7999,12 @@
     "f35513724ac927ea072b9d05ad0c25856b15a4e1bf6e511b68af3ce021c6d704",
     "b014eb3e978a159b532ce2d6475a711efbda8bada8ef4b5d40c181d3e21c2307",
     "493e22f9d7aa20ff2f12026fcd603303c66f79281e954339383327115883e1a7",
-    "9e5c09458c37bc743a2cac7cb379bf9a0023d6d824ba5c6f5685f9104d7a605d"
+    "9e5c09458c37bc743a2cac7cb379bf9a0023d6d824ba5c6f5685f9104d7a605d",
+    "c547e7c32ef75d5f53aa495060b076b99ee0258c597cb40d2147cf6734cb9a59",
+    "33311d5f90100c7030cb31be95eb8b1a71c9ca99448280046195580ec9b97260",
+    "896562d2bc480f478fe8a67a0416f8591d21dfd65e824ddb699084fad4d7a082"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SAUDI CIVIL DEFENCE WARNS OF POTENTIAL DANGER IN EASTERN PROVINCE",
-      "title_ko": "사우디 민방위, 동부 지역의 잠재적 위험 경고",
-      "url": "https://t.me/marketfeed/1101574",
-      "ts": 1798072190
-    },
     {
       "source": "한국경제",
       "title_en": "삼성전자·보스턴다이내믹스가 고객…주가 20% 급등한 부품사",
@@ -15004,6 +14997,13 @@
       "title_ko": "핀란드 \"러시아 순항미사일, 영공 무단 진입 가능성\"",
       "url": "https://wallstreetcn.com/livenews/3221028",
       "ts": 1798208623
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Japanese residents sue over 170-foot-tall data center in neighborhood, demand it be classified as a factory — residents complain about black smoke and heat, but gov’t leaves judgment call to developers, others",
+      "title_ko": "일본 주민들, 주거지 내 170피트 높이 데이터센터 공장 분류 요구하며 소송 제기…매연·열기 불만에도 정부는 개발사에 판단 일임",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/japanese-residents-sue-over-170-foot-tall-data-center-in-neighborhood-demand-it-be-classified-as-a-factory-residents-complain-about-black-smoke-and-heat-but-govt-leaves-judgment-call-to-developers-others",
+      "ts": 1798209252
     }
   ]
 }
