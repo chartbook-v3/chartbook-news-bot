@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798159712,
+  "updated_at": 1798159867,
   "id_hashes": [
-    "72d85866469e3f4a5e178d39f1652694d60234e5479d3435d87b3b47d2919a6a",
-    "b20c030864425853923f58c846a74ba68da83985bd1ca9f982c5f856b08b8da0",
     "48461dcd063e1436178467f6e588fa19a8efe84bd1e1dd6980b858a8c66b0b96",
     "0046b097955da01c0bc22aad64e86bafa657ea60103bdd5eeef9c3f0c25b71c5",
     "8b4a77edaa1f9837b5fcb6607bf1517e67ebf2f92a9503775e8e3a001e2ba1f0",
@@ -4000,11 +3998,11 @@
     "44a0d22fb13829446c80cd2f35cb720a8cfd5de9bc3d6933dbaf092217a3b841",
     "41b8ee2545d9853f2591e39bda294e7810053cfef5874d24cd6b6a344ce233aa",
     "a29a64ca7be6c1db536770f6b9d0106f44ec4d439288d78527ed4fa80a296819",
-    "51629a9792fdc14e231b22b14dc5b1260f04dc182fd8c3d84ebdd43df2e7e266"
+    "51629a9792fdc14e231b22b14dc5b1260f04dc182fd8c3d84ebdd43df2e7e266",
+    "3e154b3df6d496839772f95a66cfc5bf1c2a98a0c7a77b98659ebcdb18029bde",
+    "4b3fa1af47c005513124ab8527dc8ef6d9dc786e5b9267a8bbc55ac23977bfd9"
   ],
   "title_hashes": [
-    "e98fef08c87709612399eff18a949cf98c3a7bfe8eff51952a8cde580418e8f8",
-    "54f0a5958d331cafaf5050d4ca0dde8b6d008cdb6428106ee444ce8a79ff1140",
     "c4afc1ba69d8cfca6abead763a589728ada0af4eb71a9ce164fb8058d44e33d5",
     "01b2400bc7d3d93098979d691d81a65194dbe1cc15342850057a197a2804fc98",
     "5a06efe2749e35a161addc446583c074294ed37c7a8254b3c67bf51b8cb9225b",
@@ -8002,16 +8000,11 @@
     "b65e38e1581be42481bf9e34bfbd438b40a07b6f7e5d50e9057fe680f4645a72",
     "f154d7b4314723ea51da2b1df2f0ca1f3aecbd368824e4d1bb12f31453a452fc",
     "3ef73d500b6d9dc6bd0238831f28f2d9ccb1c1f8f16a86259ce28f9b23e396d2",
-    "bbe3d5156da2f06c7b89029d00ae107b98c9903aa849cfb0e423b749c77140ca"
+    "bbe3d5156da2f06c7b89029d00ae107b98c9903aa849cfb0e423b749c77140ca",
+    "44b6ecc1bd8fd2ffb72ee570a4beaacea7599650229ac843e8e9fcfb2e13dfda",
+    "a361b929ce3ac796a010d94b52b74031b1c1da062f380a79ba90a20c64f9aba8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "미중 무역휴전 6개월 연장…트럼프, 반도체 규제법 서명 고심",
-      "title_ko": "미중 무역휴전 6개월 연장…트럼프, 반도체 규제법 서명 고심",
-      "url": "https://www.news1.kr/world/international-economy/6397299",
-      "ts": 1798061729
-    },
     {
       "source": "MarketFeed",
       "title_en": "PETROBRAS PARTNERS WITH EDF POWER SOLUTIONS TO DEVELOP A 167.4 MW WIND FARM IN BAHIA, BRAZIL, TO SUPPLY RENEWABLE ENERGY TO TRANSPETRO.",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 미 대통령, 무연탄 수입에 100% 관세 부과 서명… \"자국 석탄 산업 부흥 기대\"",
       "url": "https://wallstreetcn.com/livenews/3220637",
       "ts": 1798159474
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Japan plans $2.3 billion rare earth push at remote Pacific island",
+      "title_ko": "일본, 태평양 외딴섬 희토류 확보에 23억 달러 투입 계획",
+      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
+      "ts": 1798159866
     }
   ]
 }
