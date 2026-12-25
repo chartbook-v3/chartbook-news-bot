@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798180955,
+  "updated_at": 1798181109,
   "id_hashes": [
-    "0ebb872d8b2375af9552a830728795daee29e25e2678ed128048782b90e37e86",
-    "1276d062bc07913690227f3ce0628d3a2347ce69c02ca7048b933fc3625b07db",
-    "09ef9cbfd328280fce5b162c9d9b99648b65f610cbd63a05307d0f66c1c663c0",
-    "fb09e4018e66d717ea1bd7067167747610edbaa83461de9a3a73bd9a83f027ed",
-    "561df34defcd47353025f4678f72c75cd9881581dc71b8876392139b53ec51dd",
     "45270329e3e16e9260c5c34b787f61a8da579e123badf10708940d3ef9f9ea00",
     "de4daaed39244308a79a1f27b537a336bf17cc43b8eba821521d238c35c63623",
     "e4243b7fa6b3796270f8386850098907e65b5c396b35951e8bc10311b451423c",
@@ -4000,13 +3995,14 @@
     "10cad611fff6e136ff7a5f7a38bb485812653b7e088c9b88188952c918a96cdc",
     "5cc356ffab6cfbbb5c074a483650789497e17b49605d191e4e85a2992784ef5f",
     "e3c6880eb0ff306913daf9a9af61074420cb3e52f223ed06aa58231f794d1565",
-    "c490234a25a21e49d63faa2ec1f4968ce8647343c2dcb2186a3c72ceed0c9dbe"
+    "c490234a25a21e49d63faa2ec1f4968ce8647343c2dcb2186a3c72ceed0c9dbe",
+    "2892f32457d1883ce299f9c6ab42f71a1f63ede04ec20ef86d25ead3ff465b7b",
+    "eb0b35c4cc88e9a6808f7a88299a8cc0b9789a833de178318848a64cb83ad827",
+    "d451e4c644168e4785eba991fcf82dca50bbdc1873ebe2d752f808c220edeb85",
+    "a26b8ce69319dfdf52671524de3e0640c312d5d8a644b0e7da7943a1c5a0923c",
+    "39a260d3aaadf01644c7f86870ab58b7e642020e9a1e494cc58b48001692dfab"
   ],
   "title_hashes": [
-    "14204a3dd3e829f76e753df27a2e4297b32f4586bb1dcb5bfaa9251c67642cfa",
-    "4bf9901b814d8d40bc25a69f578d1468bbc240a183d088808ec01f6c36d5acd4",
-    "6506a25069bd72e504aed36d2224118ef7ec5d55c701601d8e101bd90b80c4c4",
-    "1ff0b72ecfc5ecde1eb4d82c325de658c3468f662122cd10ddc88785de562a1e",
     "86a1210d3e01062713e78aa9ac7d8df16a53df939d2d0653b41beba60f006f46",
     "8e799fa42ae324d01eb0ed044070de6cba2154fca2fe069f708595ddd5cc6e77",
     "05e5bd462b3024a62caeff9d3cc8db7b42065c5d385af17fed84f9b0696b3b06",
@@ -8002,16 +7998,13 @@
     "07bf0496e464b8eca708461fdac05f4558d97ae523b61069d4a2bc59f5fb42fa",
     "1467242ee719f981789bb2dff1b5039fda037890104d0a550bd4601924a3f62c",
     "eab16655e2d5fc0d77414c40ab89eb513466c9b975c70053f081902de0afa4ff",
-    "d71bc44d04e4016fe93ead2ee0a41f7f4da56ad0ea24aab486c2f1933f106d12"
+    "d71bc44d04e4016fe93ead2ee0a41f7f4da56ad0ea24aab486c2f1933f106d12",
+    "968b55d779568ef9b1128f2d607d3a8cf789580c532ea3b111be6ffc8a051316",
+    "34a3a994d414bb77e3ffb57e897ef044fa035cc17fad8142c6ea7145f1d3807a",
+    "a13cd8970c5667579288ad103c735d4d2e8833d6d2e53cd3ac36a01c97ed8c47",
+    "991d55a4b89742aee0954b64cd8b8b5091e7068e3f20e857f08e4c317a991c15"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SOUTH KOREA CONSUMER CONFIDENCE DEC: 102.0 (PREV 103.1)",
-      "title_ko": "한국 소비자 신뢰도 12월: 102.0(이전 103.1)",
-      "url": "https://t.me/marketfeed/1101550",
-      "ts": 1798067333
-    },
     {
       "source": "StreetInsider",
       "title_en": "DXL board reaffirms opposition to FullBeauty merger ahead of vote",
@@ -15004,6 +14997,13 @@
       "title_ko": "캐시 우드 \"AI 칩 부족 현상, 90년대 통신 버블과 차별화\" - 인텔(INTC) 등 주목",
       "url": "https://www.benzinga.com/markets/tech/26/12/64440060/cathie-wood-ai-chip-shortages-telecom-bubble-hyperscaler-spending",
       "ts": 1798180652
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "俄外交部：不会对日方扩充攻击能力等举动坐视不理",
+      "title_ko": "러시아 외무부 \"일본의 공격 능력 확대 등 행보 좌시하지 않을 것\"",
+      "url": "https://wallstreetcn.com/livenews/3220752",
+      "ts": 1798181051
     }
   ]
 }
