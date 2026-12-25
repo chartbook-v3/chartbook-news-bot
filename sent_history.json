@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798234223,
+  "updated_at": 1798234376,
   "id_hashes": [
-    "b2a358530b674c4d573c46ea0c40643941be4bb27b027e146881e83d978dc291",
-    "1f8661a3541c79bd5c60ada70acae89de7bc9ef68c12183ce2ee2fbb37e7b961",
-    "e1ec1d5a70278c30bf1dcf1fcc24b160bb2db833c9d95402959da33af11debb7",
-    "013c313f345423c307e33d90b408987615b19b03e41b2813719866c152fc544d",
-    "3bfdbb9e28b8f75e639d9745d43573c798ec5b5f3a4b04676764ef37229c334f",
     "c39227785387950d1251b31f07adcbaa9d72e600752121db52d690fdd046d687",
     "fa811b35a9474af88851bf84f30a7b7b356daba8c627b4c540e5f3f6c7ed1f6d",
     "4bbaf1a96be64fcea6fed8440697860ec530382781c068cee5532cb57ad8c26c",
@@ -4000,14 +3995,14 @@
     "10782c7d976807da5c77f2cc6f2e5d469839e4a1810c9edac0ae692e53b53c73",
     "63c722f08764f35c0a6740627a893acb5fd950be4c4770be3b870582ef04cadf",
     "5d26b7c10e4d492f56c09181f9ecc73f1a25c5006d1ebc403d80f7f28c800b7c",
-    "8c4433f34c6a599af5a296dd1aa61d6607a46adef0094a599a6a2163ca345863"
+    "8c4433f34c6a599af5a296dd1aa61d6607a46adef0094a599a6a2163ca345863",
+    "7becf2d89d95b0f491fcdc2711356fe767bc329caec511c6298f07db8f3dcf6b",
+    "29613ded5fdfcd6ec0420289816efe7f3b06ede5e6f6e4ef9c7b9d896c75ad79",
+    "a9a308b9ffc8699489e2b91782fbcd714d7e1c5b069e4d85674c934ee5ed8cea",
+    "367fd5af4b7541f490d2561aa718d51e700906f86501b88a25bc7a12e3affcee",
+    "891929dd50f38061dd90c0638c643a642fea15daa8d3ee2e318e7303ad97e212"
   ],
   "title_hashes": [
-    "aed4170f21fe164f6f1b45daad51afad0fd3b483bf79b3eaa21f677b000f8c64",
-    "b26e39900efd3c965cad78a0056d4b7aa6faad44907a4da1a8e1787a07ef9f57",
-    "5937a7e39b72b0cefe80d3631b13300e23d3e36561a1944bc5d6e8456b81cb5f",
-    "350322f5831a4e0de3edadec2c8611160efd51d44062ebcb597f31b4c34c9d8d",
-    "6ad8ecbf17e037aedffb9b3d1031a1c1164300336e35f9c20c655295bdd6d1e8",
     "1244cb726b927a747a2e79002ab80095fc53320950e735b05f7ad1fd0b7a1f65",
     "1b0a20d95d6ef9fc4236ccb218d9871ea271ba606f1ebd3f3d1784bc2dd82115",
     "26d28761df2f68ff832926e8d45f14c08dc629ae22efac13785db5e31c2e02fd",
@@ -8002,16 +7997,14 @@
     "8aff6808c329d6fc76135f327ca072d74cc50cfff0c6a80c21a8704e41c5add7",
     "e68cb7ab6c9222593d894d26685f76ab2c67c892ae9f8dc5747e3240cb24b402",
     "73258fbd725ee4cb877de89e6d86b2abde28a09820f4cec0b218d4a2959d0b0c",
-    "4e50b51ea15fcb62b70d3512229f6186398e59d39eeed431718254efac3213a9"
+    "4e50b51ea15fcb62b70d3512229f6186398e59d39eeed431718254efac3213a9",
+    "6ebef29924770cb42b9df07b3a1a34aa9cd129458a6d59f8f93e3c7eb6ca84c7",
+    "c220db52005a3e90e5b8a9b4d20e90bf7882a56431c342e9f2662ca65aa864a1",
+    "a342b8821eefa234d21ee56fc680fc5c3213dbf44926e7fce120958357bbe88f",
+    "dbf98c9de13a8337408b5c97b5500ec47bf1ccf97036943420531a7965fed631",
+    "05d6398f0e38d75ed945c26e98aebfb0be0b3bb7343bb75cfd7c05dccf5353ff"
   ],
   "recent_sent_articles": [
-    {
-      "source": "TrendForce",
-      "title_en": "Intel Chief Lip-Bu Tan’s New VC Fund Secures $80M, Draws Microsoft and MediaTek CEOs as Backers",
-      "title_ko": "Intel CEO Lip-Bu Tan의 새로운 VC 펀드가 8천만 달러를 확보하고 Microsoft 및 MediaTek CEO를 후원자로 끌어들임",
-      "url": "https://www.trendforce.com/news/2026/12/24/news-intel-ceo-lip-bu-tans-new-vc-fund-reportedly-secures-over-80m-draws-microsoft-and-mediatek-ceos-as-backers/",
-      "ts": 1798074176
-    },
     {
       "source": "전자신문",
       "title_en": "테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도",
@@ -15004,6 +14997,13 @@
       "title_ko": "아틀라스, 텀블링 안하고 작업한다…현대차 다시 'CES 랠리'[종목현미경]",
       "url": "https://www.news1.kr/finance/general-stock/6398337",
       "ts": 1798233000
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🌆 Market News Digest: 25 Dec 2026, 07:07-15:37 EST",
+      "title_ko": "[글로벌 마켓] 12월 25일 주요 뉴스 요약 (07:07-15:37 EST)",
+      "url": "https://t.me/marketfeed/1101972",
+      "ts": 1798234249
     }
   ]
 }
