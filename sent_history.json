@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798168736,
+  "updated_at": 1798168890,
   "id_hashes": [
-    "fabb61a005ad8f23f843f6e55f582760922870875b337ecf3fd3e0bfa81a0af3",
-    "e9b4b18b2b2312b102ccae8ee56b405749c70eadc174f782a111468173962d28",
-    "08c22bf3f32bb43dcd308822bb6afb14549826cc5ee6637a5b2c198b2870faa6",
     "b3d601846f7374ce5aab2932a3ccd6677e2b188269338a8046cd681715f95c7f",
     "5c8e0f1ac2a6c466a86abb3a9d85012ebf1152164a278e886c9fa20b94f3c499",
     "b76d42514f1af4228247507eae82e626499c8ec5e4476e5137544170413ad801",
@@ -4000,12 +3997,12 @@
     "399b120b7e0c198a7da8876342b4a414fc7808e5ea7111e34921dba1ab3c021b",
     "d5909e43d597df7a280294db2edf661e4ae5d78ae2d5b5ee8add64a2762f611c",
     "34cdc04b1e097e4c52e068432fbceb5028a96f7d0c721887870bcff668485ec7",
-    "dc7fcd7cf5f3245f412aba1fc881344ebbdfdc22bba8e5209946eacbb02955ec"
+    "dc7fcd7cf5f3245f412aba1fc881344ebbdfdc22bba8e5209946eacbb02955ec",
+    "03feb7e75e3393fb564feec2c372279a57cee356f3f377b223da3be07b2826fd",
+    "66263cfabd83904a30e4145c9481daecd610a799833c6445f76b545c43e21519",
+    "7d4382e41539a424f714b96ab66120e0c4e7d6a0c08a8796a9fa7d49121170e7"
   ],
   "title_hashes": [
-    "ead7abf5bc40e776c9d057740f5e9988f9ecf15880f4024c28115a1998d48a60",
-    "f9cc8254069d8f0182dba8b7f711928174f0bfe1a78a5016124ce6f6da178f9e",
-    "bb89b09b3642ca5270660f8bd3526944a772ff3c8e4ecbc52b9e23704b7d342c",
     "3271adf6d06866ffd6f03a15509a9f9408af6928d8a49cc45748033a3c31b821",
     "236910b2d7fc8c4bb9ddcea0618f54f6b5990587f39ad30d6ff769df5bcbe8a1",
     "6f1232fb4e747e7d16436b0b914b4f7b5a1294edc32cb8273f5b93024a4516bc",
@@ -8002,16 +7999,12 @@
     "3ebb352750f95d2c0419e14c1bd6612e524c6f0fd602c406a413ed3973f19cb4",
     "3b819934b12e236f135c57ae5c1ce92522146fe9f104238e10186d4c20dc69a8",
     "7cf557fa710b8a97de8ca263f72e43da71bd9071345460893b89fe5d82959c94",
-    "1798c1be64f43249a669b2121088b923352ac38442234be862f64f8b3d05d061"
+    "1798c1be64f43249a669b2121088b923352ac38442234be862f64f8b3d05d061",
+    "2a5ff12d13aaeb66dd7da6c99c6a234894fd452593578fa4407ba3d284ba654d",
+    "88c34a411dcac276f9a60d9e4bdef9bcf4aaf12a3a9df51803c6fb3ce7aae576",
+    "fab724a24a8d4f5f8856404c68c46893e45401097a6cb9726d12482e187efa7c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "标普道琼斯指数公司正就道琼斯伊斯兰债券投资级精选10%上限指数总回报指数的潜在调整与市场参与者进行咨询。",
-      "title_ko": "S&P Dow Jones Indices는 Dow Jones Sukuk Investment Grade Select 10% Capped Index Total Return Index의 잠재적 변경에 관해 시장 참여자들과 협의하고 있어",
-      "url": "https://wallstreetcn.com/livenews/3220034",
-      "ts": 1798064645
-    },
     {
       "source": "조선비즈",
       "title_en": "[투자노트] 美 증시 산타랠리·1월 효과 ‘흔들’...“코스닥 주목해야”",
@@ -15004,6 +14997,13 @@
       "title_ko": "일본 SMFG, 인도 예스뱅크 지분 51% 이상 확보 추진 (이코노믹타임스)",
       "url": "https://t.me/marketfeed/1101885",
       "ts": 1798168735
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "湖南发行10年期一般债地方债，规模21.3691亿元，发行利率1.5300%，边际倍数1.28倍，倍数预期1.54；\n\n湖南发行5年期土储专项地方债，规模15.0300亿元，发行利率1.3300%，边际倍数1.38倍，倍...",
+      "title_ko": "중국 후난성, 10년물 지방채 21.3691억 위안 발행(금리 1.5300%) 및 5년물 토지비축专项 지방채 15.0300억 위안 발행(금리 1.3300%)",
+      "url": "https://wallstreetcn.com/livenews/3220688",
+      "ts": 1798168829
     }
   ]
 }
