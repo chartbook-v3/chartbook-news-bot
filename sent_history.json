@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798218474,
+  "updated_at": 1798218640,
   "id_hashes": [
-    "16065de3faa12d139e3c863239b54e053c73af5cbc00cca10da1e0f528f54bf6",
     "fada883da7db77042298c23f5dfd341fae579879b1f9897edd61011a4471f7b8",
     "1f0c18bae03ffa3901f0241831418387b215b5bce0f008e854479609dd9f0b03",
     "76e171b79005a1e9f24622e2fe756a2a4a4802df3b6897ae6e39b0def0a328b7",
@@ -4000,11 +3999,10 @@
     "d9ba3d8424167a3fa44d19b37aface0ad2f5e5624fa74ec40435bed0f2d577da",
     "3d01b2206c63d4d20cdc753f0cba83630e66906f59b1333d52702fff46c1df41",
     "21970035152c3ec2a09fa7b244c7dd6a7fba039cc32c3de4b711040b05c59b24",
-    "880c813755b461d63853fe31bb474e5d178dcb2a64017fdc1433802a73f66286"
+    "880c813755b461d63853fe31bb474e5d178dcb2a64017fdc1433802a73f66286",
+    "c1870fb79119855c5c40c9d95ece5379d666025e4caade4d4397429ad4055397"
   ],
   "title_hashes": [
-    "28733b830cde9cbb9fa4b5667f961a31cc96286bc031d7d3d85668092f97b56e",
-    "0f309dbee703361e4656278a1a40a998a6e53b11977272b657ad92493f253d61",
     "dd0897316f884900e16ba106ff3ff22cb669ee3457ee8695728ca217415ac7cb",
     "64d8e131cb79119ad6d0993b164b007f27bbdf1391d4a9b9b4e2c5765532f906",
     "77a4c8c0906753cfdc16a81dde476194e7d07db7eb8204ed72e7b0368211a532",
@@ -8002,16 +8000,11 @@
     "870b10778dbeafbad0401e0d5bd20667b161d85d816565a60d131cd964b87ace",
     "b6892a7abd2990560a0da3da7fb0bc6593773f6595184f1194aa233e90749123",
     "d94aaa36674a27d277a8b23dab0a9c1716ed7736cf2089cf7d95767f3aa055df",
-    "62cb8978f626242598a4cac3a531eb14d7428c111e76aa91f4e6c39ef1df5a08"
+    "62cb8978f626242598a4cac3a531eb14d7428c111e76aa91f4e6c39ef1df5a08",
+    "da3eacda2178bf6ab4e8be51f7d3abd7e1c5dbc4dc05217e1026b40cf94af8bd",
+    "ec9ba5b7e29b0ba5d5e3aadd7a8d32049de3aaea85b192e11fc429dcb5d191f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "샤페론, 아토피·안구건조증 신약 물질특허 일본서 등록 결정",
-      "title_ko": "샤페론, 아토피·안구건조증 신약 물질특허 일본서 등록 결정",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6397556",
-      "ts": 1798073395
-    },
     {
       "source": "뉴스1",
       "title_en": "파마리서치 '리쥬란', 국내 연간 매출 2000억 원 돌파",
@@ -15004,6 +14997,13 @@
       "title_ko": "코기 에어로스페이스 & 커머셜 에비에이션 ETF, 주당 0.2386달러 배당 결정",
       "url": "https://seekingalpha.com/news/4686726-corgi-aerospace-and-commercial-aviation-etf-declares-0_2386-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1798218171
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Anthropic’s Claude Opus Accused Of Silently Removing Scientific Training Data Over Alleged Biosafety Concerns, Stanford Researcher Warns",
+      "title_ko": "앤스로픽 클로드 오퍼스, 생물보안 우려로 과학 학습 데이터 무단 삭제 의혹…스탠퍼드 연구원 경고",
+      "url": "https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/",
+      "ts": 1798218636
     }
   ]
 }
