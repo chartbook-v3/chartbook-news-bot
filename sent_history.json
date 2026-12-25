@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798159382,
+  "updated_at": 1798159539,
   "id_hashes": [
-    "adde88bac5b8484437eb6bc8f3af4b0a33f4fe905e483aa8fe5b67652b140fc1",
-    "edc9d42a90f07f46ad304a5223f88b74bdcfca35695ffbecbce3327f011d028c",
-    "614049789d237de8769e09dff69749e9c20f8d10942da1d7ad4809768a64181d",
-    "62f64d66e7e0a9438bd903d922e491f906caf9b452af0cbfb2d93c8f9a580a1d",
     "ae6b3ac1439ef86fc334a43a1e3d6837dfe9e39fde840a0def31d68b0a91836d",
     "a9e0889ce282c5d06ee06631a9460bc5b43015d4de5586a8aa9cf8b17d9b4d9e",
     "c4463c2e91be2861c1a2087222064629f738dad1e4d42f3c823746f6edf8d58c",
@@ -4000,12 +3996,13 @@
     "3ea354e9e43cd22f6b218d7170fa2aae7c606bcf120463848d2b14832611153f",
     "eb3dff29715e4578da873862382d6ce520851027842cffcd5726a8af9e7bd155",
     "f9f9061ca5eb34413b8f25e4467a3917b7046b63eec8d09d02a7ca79e92c0354",
-    "afdfd2caa9d081f3ced646de2ce052fa5dc28f0e6a0e7330d1f94fd68dc7aac5"
+    "afdfd2caa9d081f3ced646de2ce052fa5dc28f0e6a0e7330d1f94fd68dc7aac5",
+    "49ff3cd280fdf4ed3c45829b091eccd741387406b3fd1bfbbba046a90fc952ac",
+    "080796845a7e2d8dc84ed618c06d33006b1798016d24d34e2f838ed596c22b97",
+    "c076bce06456bee8f28dadba84f806f740c6f4eca6bbefe415f4f7470c1c8435",
+    "1556fafc28f5767fce3020747dd0f14dcb45ad80905f8d14c4bd846228f426ab"
   ],
   "title_hashes": [
-    "11065c2fa86d8a03d0024c09c36000dbbda42d4de9ec7feff0b67b953c7e4e09",
-    "7244ae84bf5d2e99ab729d5901fe30dbdcf4b9c2febd50cea604afd727c80f93",
-    "02dbce8ad1cb696f7d4c3bb9a947d439ac0f63eb278f0baaa92c9938369d74f3",
     "9fc610b9d9d7248842e39d4c534e1ffa3b6c7fcdbaa36f356033cda6af22085e",
     "bc889f6e03a153f5526960e8bf978b7084f9240d528ad4491944bb5e99f9db7f",
     "33d1cd98acbb448adc0a75fb7f909b4fd8b87146bc56645448d854091491662c",
@@ -8002,16 +7999,12 @@
     "aa649547b4b7e379d1b17446cbf2adcaa0afb587a25951c44eeccef6b542838e",
     "52d287d67656fc7e08f593d80be12c874d49548c328b898abd08b4eb466d76b4",
     "3399440b8bf145ea16feb2a32d73a4437ec06f3cf95a784abc49a4e386274042",
-    "33acc4ae929fe2682bcf32af650cf645686694828e9a1ed32a48a5e40cfefef8"
+    "33acc4ae929fe2682bcf32af650cf645686694828e9a1ed32a48a5e40cfefef8",
+    "71a302a1086fcefd0f8eef9cd0e1568e1438e59c57b6270018f01457d9bd623c",
+    "009f0971de648a791c440a9b570a54d33bd26bbd7b2fe424c0750bf376c2a1a3",
+    "cdfa069be62f060c7b5862518bbe2b6a0e16f95f29e251f3840c514419ba2f01"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国总统特朗普称赞众议院民主党领袖杰弗里斯。",
-      "title_ko": "트럼프 미국 대통령이 제프리스 하원 민주당 대표를 칭찬",
-      "url": "https://wallstreetcn.com/livenews/3220017",
-      "ts": 1798061701
-    },
     {
       "source": "뉴스1",
       "title_en": "미중 무역휴전 6개월 연장…트럼프, 반도체 규제법 서명 고심",
@@ -15004,6 +14997,13 @@
       "title_ko": "골드만삭스, 티맵모빌리티 지분 81.5% 6,000억 원에 인수…기업가치 7,300억 원 평가",
       "url": "https://t.me/marketfeed/1101870",
       "ts": 1798159012
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国总统特朗普：刚刚签署文件，对无烟煤进口征收100%关税，这将使我们的煤矿蓬勃发展。（新浪财经）",
+      "title_ko": "트럼프 미 대통령, 무연탄 수입에 100% 관세 부과 서명… \"자국 석탄 산업 부흥 기대\"",
+      "url": "https://wallstreetcn.com/livenews/3220637",
+      "ts": 1798159474
     }
   ]
 }
