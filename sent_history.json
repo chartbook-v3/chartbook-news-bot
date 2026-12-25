@@ -1,19 +1,6 @@
 {
-  "updated_at": 1798158277,
+  "updated_at": 1798158434,
   "id_hashes": [
-    "55aaf99d9a2f47d9d8f9328484a8ced23bc7088d00c2dee57c8acb8af50d8e23",
-    "8890c57d0d97cf0e445ae36cfe6c43490542878f1f4ea81fe245ea9821138bd8",
-    "ec441a27e97e9238e59288487ec71d05787e343d7ec611a46c5e3b9d8fc7712a",
-    "8c0967e2aa2fe3bf90830568b298ed7f79cb6d25e36da0247941c69c26a65287",
-    "c27b9938bcbb74d15be227fcb3278983e1373096bed04fc59e45173cb8caec01",
-    "7b6360eaab1416830cbf5b0541227dc38d4194f9b67efa842806ed9cf1e5512a",
-    "8c719191793a2e4336bd0d076f8ea83600b34414ff11e09d740c22cda283b8c0",
-    "00e42d532985b1c07d8a18b6379e9173a6e8ebd30acf422c67f6a4d9f3e4d3a7",
-    "fbabb52bf8760613981ab33865c66ae8f17d650432a73b0c8097793dcceba46c",
-    "895233b3436f065f2ec7e9996c61479da8c939c0bcea28cf64c6fe4018a4f9c8",
-    "fd355f3213b53d1aca7a9ed809da585c3ede818173934f621c1aa95cd9e62cb2",
-    "a3cc166c81da1acdd10ec77ca173254ac397f9a72dcecfec7ad6c3897085deb8",
-    "10517848c4d675756fc213476f84aacd51292719151e0195c01fb7bd811e36a8",
     "10556526f1e93e0dda3d055dcb7d39130a3945bb916e7cfbed34b691d9492659",
     "4afb50a2900179d68148bac1fe1fcf8defacbfe17eaa99f8dad6169af7009115",
     "5ab83b4a4c9716370d355cb3016ff5d6d690daf0a88b6f0e63ee62cbc784361f",
@@ -4000,22 +3987,22 @@
     "61f466f0aa789af8782b84f4e998a0e2ec403d5410a41bd62b4909bb19d9e963",
     "d94c0d31c9da016fb6997564aa1182748c151fd42324b8e36ea5b718941fbacd",
     "f51e5510938fb31a1c1d3341a7e8fa0cf0074c14df7afe620b54323f4eaee5fa",
-    "3b8f63e13840eb1580554bfa69d137ea0e8fc7e88d8af967be9df83eb2380295"
+    "3b8f63e13840eb1580554bfa69d137ea0e8fc7e88d8af967be9df83eb2380295",
+    "3e81054c9f6c366cbd99c0b14d8936852d93a99a356e4eabbcdeebc6923f598e",
+    "20dd03c7e6db825bb60bc72b496ed4dc43531d45b9e68268b2c8ee704e76d80d",
+    "1f891ad53a3f30a71969bda6522a86e254e0571524d702e5e7fe0f11a4ef623a",
+    "db9d4f33a6ad73c3233200d14c91ea964fbea64dfd53442ecdb10b221accd287",
+    "743f6ab96d8d9190129ac12131022e456e714c3ad844e03a6688b84f57d892f4",
+    "ab71d371d47b29c96fc0627f45912078ad80017dad6a50486ac9ebf9b4ce8e31",
+    "41da09fb92c251dc4c6cca365a29a24f668ab1422c4cbe05371df69e5c4fd077",
+    "238beb8ad90230957efe61c11aaaf76fea099c00121613b3ce54394b13f85627",
+    "0c036d9306f446168ff42d26e5c687aba0becf73b0c07c3e4c81f8b133c16018",
+    "431dd4118fc9c88c4ea8758d260a8b0df52af9381bfec1db9dd12ca88efd2a30",
+    "ac7174f62890dd232cbfaa957732e902f63aee77ae4b443a2d448036081c3e6a",
+    "800d6ac9bc5b0afc89426dfadf5471a9a9de145581a268515de133b71df45669",
+    "52220374e0c4bb00a7348ef649e170eb0abcd6ac2edbea8c960ee26363f8e8f4"
   ],
   "title_hashes": [
-    "e63f41099b50b0422d68d368ceaf946064e261a7629e9d719633ed5f605e0ade",
-    "af3514b652657388d92b125083219d7103abcb157e8220d4f19a61a193a00654",
-    "760a577c7d904e83bae0b1a118cb1c01f2c0d60b6e978c8e8e0ce44be8cf8005",
-    "521cdeb010869910459a8941084d46b4ed85ca552b4a0d4a04cdcdf40ec26dbd",
-    "c0e948032ba30487f038fffb9ab6c436fe4882a34fe0680d19d10d47923ac964",
-    "a25c5954c6a813060e4bd3415cda2f1503f37c012db88b927ee752f7587489ec",
-    "dd19550786805ed9b039607291db6d5655fb2b414518a513f1b36e4fe3c7e3ac",
-    "bcaf31c84ff2394c267a3cbf7f8d66818287c9153c92796fb014f1c99eeea0da",
-    "ac2c6982f937a8b1d3482ca56d0a3167779990f0c3c2a87a04e4edb8c44f255b",
-    "8c305d95cc883b50bc5725e36ca57b1a323def8e58ed3e4093075ee1c61700e6",
-    "a5decaaec0c74fb7fa97d09011faf01e08b944a127d750b0dc98db0ca8dfe1d6",
-    "c19150c85331cc9261c45f87f7abc0194eceb0dfa9d73600e69c33378d3f70cd",
-    "0782679be5ca07c8906fe0f49f6341333b47c7b225008a852efb593c6f4d5566",
     "7b6c597c3d7181dd92f226ff4a0b05969507d6905854571d025fafba25581f75",
     "7b3849cbd1081534acb1c38a606802444683c49cb24e47b325f48d7bb62fcd41",
     "dc62f17f4ed1e37b1b3c9a3a5de321abf2d92e4400503cfeb6ef9a32fcb6b3cb",
@@ -8002,23 +7989,22 @@
     "384dca8fd52ed530cf20534dafe68cdc599993235efaea7599c54895d27bb89a",
     "767f637be5cc76206e1aff2d574a402253bb2a2da32c2eff67a3caab4b4ef345",
     "a3f35dcaca488c5054b5da63e9e429a7277cd2ad12293bfc3d5c401bbe902dd1",
-    "bb61b5b68eac8d4bec78e21f55e17ee802a2d1b2114ec31339e125d5ae118409"
+    "bb61b5b68eac8d4bec78e21f55e17ee802a2d1b2114ec31339e125d5ae118409",
+    "7829cf2bca65e45c2aa710bea6218c6a3ff011f2ad1ceb11e82df7a159ba3617",
+    "a629540a5bab3aaf5d629030b8b2da9fcef25f04bca341d5883b64eb8c5b025b",
+    "ccf005502c00f21f201d90cae7adeb6d817c77ff544f0022bb9da6829201ca65",
+    "03194b7ad94e8f48453e2a54e5967bc7cb802a59fce06917cec08b424e20973d",
+    "006d2eacefab432a732c24dd4f50685205076f8968c85b48d583020162616f91",
+    "bb54a5a2a27d9bbfae989dc13f757d435c78d0a28c60942637589c7caf90d3b0",
+    "c2101d3f2f8bb1617cc9a42948d98f8633b872fe63c23f920c33e51193b01b07",
+    "39762c237f24d346bdd4b1845295b8b9a6425311c404e546165ba015e875e750",
+    "5f0666b8794583c121c8bb476adb6ee90c4ca94524ddab838ac855b6930b357f",
+    "869a553630fac03a29d284762ce4779077ee0c83e0297d9650911442cb0fea82",
+    "0361059af2a642259b1ddcf289e77e010be51376ba06874ff80eb930a5ca258d",
+    "9f0c906c7b76c5e5e6b360252806c1b98a36ad59bddc7ba6647d5e3286cba2ed",
+    "6993d6945c3333c3cd90a9ccf98155bf0b9e40565d4e919ded9ffe8d31d6ac39"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "🌆 Market News Digest: [Dec 23, 2026 EST]",
-      "title_ko": "🌆 마켓 뉴스 다이제스트: [2026년 12월 23일 EST]",
-      "url": "https://t.me/marketfeed/1101531",
-      "ts": 1798061473
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Massachusetts Opts Into Trump’s School Choice Program on a Lag",
-      "title_ko": "매사추세츠, 지연에 트럼프의 학교 선택 프로그램 선택",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/massachusetts-opts-into-trump-s-school-choice-program-on-a-lag",
-      "ts": 1798061537
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Trump: The stock market has gone up since Lutnick testified.",
@@ -15004,6 +14990,20 @@
       "title_ko": "스페이스X, 스타쉽 최신 발사 취소",
       "url": "https://www.barrons.com/articles/follow-starship-launch-spacex-musk-b326743a",
       "ts": 1798158276
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
+      "title_ko": "[단독] 정용진의 10번째 조선호텔, 대학로 진출…메리어트 간판 단다",
+      "url": "https://www.mk.co.kr/news/culture/12242716",
+      "ts": 1798158307
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "올해 S&P500 기업 자사주 매입 1600조원 전망… 역대 최대",
+      "title_ko": "올해 S&P500 기업 자사주 매입 1600조원 전망… 역대 최대",
+      "url": "https://biz.chosun.com/international/international_economy/2026/12/25/LRMMH4NU35GWHBREOIICPZ5P7M/",
+      "ts": 1798158309
     }
   ]
 }
