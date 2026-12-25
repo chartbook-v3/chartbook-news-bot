@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798216468,
+  "updated_at": 1798216623,
   "id_hashes": [
-    "eca6c399cc76c7e9297c28d85fa5e9515a17fa60dfdbe837d5f7e3f3fd07e12f",
-    "7272dba3f7facd477119b1643b4392f65f3e4e5e11caf6389bf3a5d58b466e16",
-    "aa8fa1be1522c85dbe86f2d95e98e9190c8ce283478827d6006b75987346357d",
     "c27e2ca47442f2c409aefa28731955014f24ee849deb7ade743f1cb5699df529",
     "25855fe831009bd5e28e32054417463ad86af59d2647ae6b9c62c014a74f89d9",
     "4cb74cd2908eece362b0008afcb5659c4ab18f815569267fd28b3fec61f23458",
@@ -4000,12 +3997,12 @@
     "dc88700702af1d1e9dec3741644a3ae94abd5698fb7c15d64cd25ef1533db479",
     "3490e601066d20a72b1a2cd15a4a2e9090d5782485d016c2465b77b7b4e3aed6",
     "29776b7f0a84fb7080a2fd7bf771e8a7a76a8e4853bb675c92c8a86de7bb9633",
-    "48f2e485202498de23068040c645359e72581916f77dea0bbeb8c791620c3551"
+    "48f2e485202498de23068040c645359e72581916f77dea0bbeb8c791620c3551",
+    "5026f3c2ef33683f1e841e1e61b2c060ca4516df751e08e3558816ac4f92d54e",
+    "3beae258f26e0a8bb8a092b21c506932e2c4a4868e3d453fb840c55c437ec317",
+    "03a98460fbe061cc222b2423a5bff489334f1e4c0d14401cc3ae7068ed1e9aa9"
   ],
   "title_hashes": [
-    "a3ac9e189fbe4dbc2500441ed49ecbc42901777cb20bc6990fc5e6bb29bb6b94",
-    "76db297dfc80673647bec60a41b8023033ce29d4647e8afe0193b68e2c046196",
-    "2e6c8a9b35c026e425696efc036da7914df8e81eace9aa29b49aafd477b79b3d",
     "1be10d8d4099ed49c85f52dc2df38b6c233902ab408ac4c1e92e2b94caafca9d",
     "97bba33b258bc9d6750f6477b683b12a52069fd99d50ce0f14ac51d6cf189f24",
     "f095645ca154061ff5f622cedb9bc344c73cc5896fbc255915efe59b9726e3e8",
@@ -8002,23 +7999,12 @@
     "5366ff8d9d8cb5bdab67b67acb8d52100b1268e3fa0a9c47034bbe617bc9ecd3",
     "a84fb5130c46b5193db8d3116369c50383ad33eefb1e89f0ef4208d671624f94",
     "caf32bfbb9d1f63c4dbc3e7b9bfd3c14b9e5a35a6ae7f926ad65c3a3e051c02d",
-    "5a1df61bbe7b4f633b2ecd39a1e6f1a4fcbe5377636dc0da6fd5afbdf9a9f13c"
+    "5a1df61bbe7b4f633b2ecd39a1e6f1a4fcbe5377636dc0da6fd5afbdf9a9f13c",
+    "b0c3736010ef3f605b2d1e38ed954809d06c22f5ea59e85b2ed66b9ad8d72353",
+    "77e0ce76621cfed5500da05d123da9972768654f506b8b1be905c1c41bf27488",
+    "f5fb75126ffcecc2ffd8c77d706646862ed56993652e827de581a521eb8be2b1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "\"전쟁 때도 하루는 쉬었다\"…실리콘밸리서 나온 '성탄절 휴전론'",
-      "title_ko": "\"전쟁 때도 하루는 쉬었다\"…실리콘밸리서 나온 '성탄절 휴전론'",
-      "url": "https://www.hankyung.com/article/202612249617i",
-      "ts": 1798072753
-    },
-    {
-      "source": "바이오스펙테이터",
-      "title_en": "이노벤트, 中푸헤 2.24억弗 인수..\"RAS·STAT6 확보\"",
-      "title_ko": "이노벤트, 中푸헤 2.24억弗 인수..\"RAS·STAT6 확보\"",
-      "url": "https://www.biospectator.com/news/view/30805",
-      "ts": 1798073083
-    },
     {
       "source": "드론매거진 뉴스",
       "title_en": "\"시속 129㎞ 이상 단말기 차단\"… 스페이스X, 우크라 장거리 드론 위성통신 차단 2개월 만에 인정",
@@ -15004,6 +14990,20 @@
       "title_ko": "이번 주 은행·결제 시스템 및 정부 기관 대상 AI 사이버 공격 잇따라 발생",
       "url": "https://t.me/marketfeed/1101967",
       "ts": 1798216467
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "How Apple Stacks Up Against Dell Technologies And Seagate Technology",
+      "title_ko": "애플 vs 델 테크놀로지스 vs 씨게이트 테크놀로지 기업 가치 비교 분석",
+      "url": "https://www.benzinga.com/news/26/12/64440836/how-apple-stacks-up-against-dell-technologies-and-seagate-technology",
+      "ts": 1798216492
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Robinhood CEO Says a $1 Trillion IPO Would Need to Hit $1 Quadrillion to Match The Home Depot's 1,000x Re",
+      "title_ko": "로빈후드 CEO \"1조 달러 IPO가 홈디포의 1,000배 수익률 기록하려면 1,000조 달러 도달해야\"",
+      "url": "https://www.benzinga.com/markets/ipos/26/12/64440835/robinhood-ceo-says-a-1-trillion-ipo-would-need-to-hit-1-quadrillion-to-match-the-home-depots-1000x-return",
+      "ts": 1798216621
     }
   ]
 }
