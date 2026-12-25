@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798162828,
+  "updated_at": 1798162986,
   "id_hashes": [
-    "960e57a20dbf10983c2ffcb72a3fe9a3f8246cc7479c414fbf6c06566e204e90",
-    "4efdd604ad78d1cea5744035c8f48cb9cb40433f9aecf29cf47e18eb28e16a88",
-    "903f6cf8a36255504c3f3b733ea255911dfd542f4647ac19e1ac772a0011c9aa",
-    "dd2e809b2091acf91e6c4ba2eb8e51cfc22ed530a2f8ebbfaa8a156371fde64a",
     "5da1962e931705f1db98e89a7e74f05f549921ccc8f2e928d7f689e22c0ceb36",
     "6c27a14d1778abd204891a6ec39aa7796cfcb2565ff7483db97afbe198f4d83b",
     "69991da1f7e4b374935006e3c93ba633fc1db135247e22eaf4af23a57dab120a",
@@ -4000,13 +3996,13 @@
     "983e5312aba39d4c241b5e4d780a3df4e2e647d4fe6f3b815dc9fa74f0bdd445",
     "3ca51884dd23d2604d456e8b8b696dde2e58e23c1e379ec0843c1e51b647bf70",
     "5ff8cff7ef43d11f8639cea55df9b3bfb190d313b65c76f300e7cb1c2273d125",
-    "835c1f17ddcec69f6a32a217b372b1e5823dc2e0c620b6e98ebdeb09448f57b9"
+    "835c1f17ddcec69f6a32a217b372b1e5823dc2e0c620b6e98ebdeb09448f57b9",
+    "4b750a6b6f98fc74e74c01267990eacd3c608c4c2935e77edbc66112fd17ae1e",
+    "62ca5467771687c2c0da1c765e886e4009344b29becf3db9088d82af436fd7e8",
+    "2858663be122af5be84199d5153aa48eae728c831c91455991669fb680feec3f",
+    "eb694f50dba12635656ea1d7ff10710b5034cefd7dca63da8d2837165f32bf17"
   ],
   "title_hashes": [
-    "955f925b69c7e6058c1781a94444d74e9461b7bd5be38e32cde1329b9de70e68",
-    "7931a001f5862e79cffa6222345a5096237527af0102e77e4fcf3f513634e76e",
-    "6741c483afcd301458e63ccfad02dd10bcbe9f733176a042a07e4a701733e813",
-    "72722189c9b067952cba8d8f05a910f3d38603aff0b3e11116f272f6181bce11",
     "de5ee3879961f2f643100767dd20a0a16c43d8937c1e3c37b69f54e0f75adb63",
     "a5b65e4ce7ca1ea4a288b5c25ad9f5e42211f613ad89ae8b508d3a80ee2cbf58",
     "3a4fda2ba36043a9c272189d56d189909fa35875b27ddc9c8346b7e6b1872b64",
@@ -8002,16 +7998,13 @@
     "5a760ee1045a82156b03ca35535375056e26ec76b6a2e738dc344f07b42b492b",
     "33a030f8c3f0517e9675b3bd51d2d3d28bba232d5c254c20c14e983588f9aeba",
     "dfd715f288078cb9d46c9fc065b53363be14c548a2aa1500cd2e18eb15fcc962",
-    "3f1c020521dbca9ac09dbf758b8e7f8104833a64c0a6e73e1398ecb3f5505e94"
+    "3f1c020521dbca9ac09dbf758b8e7f8104833a64c0a6e73e1398ecb3f5505e94",
+    "13ccc16d890781ed811c2bf99fa226dcf7f752786ea5a0cd3db270af3ec865cf",
+    "7f0232bdf98286b3e4a9d7e1018f1cbb45f527b6f45806960160175ded27a303",
+    "23ad89f5afb2bac95c3324856ecacab5ea66ab0752887722f59736dd6ce5ad89",
+    "c66e5e86d7e6f00c5c86dc889577f58b80db07602f0802f6858efb6ceb531417"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "GOWell Energy Technology GAAP EPS of -$0.92 misses by $0.99, revenue of $14.58M misses by $0.17M",
-      "title_ko": "GOWell Energy Technology GAAP EPS -$0.92는 $0.99만큼 누락되었으며 수익 $14.58M은 $0.17M만큼 누락되었습니다",
-      "url": "https://seekingalpha.com/news/4686497-gowell-energy-technology-gaap-eps-of-0_92-misses-by-0_99-revenue-of-14_58m-misses-by-0_17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798062204
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "[뉴욕증시] 기술주 반등에 하루 만에 상승 전환…엔비디아, 4.4% 급등",
@@ -15004,6 +14997,13 @@
       "title_ko": "희토류 영구자석 테마주 강세, 성화자원 상한가 기록",
       "url": "https://wallstreetcn.com/livenews/3220656",
       "ts": 1798162298
+    },
+    {
+      "source": "데일리카",
+      "title_en": "AI 데이터센터 때문에 광섬유 쟁탈전..제품값 7배 뛰었다!",
+      "title_ko": "AI 데이터센터 때문에 광섬유 쟁탈전..제품값 7배 뛰었다!",
+      "url": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63557",
+      "ts": 1798162985
     }
   ]
 }
