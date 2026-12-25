@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798199534,
+  "updated_at": 1798199683,
   "id_hashes": [
-    "7d745d604fff815a029724d4c2b70f1b94f5eea54afc7dc7c2ff03f7b9c5c2f4",
-    "37a7fe1fec73c99a8127732e799644b20bfa64a094077fa170fd7fd08e074b78",
-    "95c28097e460a20ab30d8d0bfa9eaa3377d9d4a5b63606c05fe722533b43271e",
-    "004757340c55f19bf1affa9fb3d504b6d9390c53880aff7945cb7d8bfaea979d",
-    "09044a77d0db4951859d9391245f115f36dea75ff673d6146e977fa12150d082",
-    "62e5159db8816d51f9fa750cbd39c4d9efc4a9f4f7f9121f0fa37567691f372b",
     "ca02a06acfdc621a83e39ad452d21263398d4c2f826fcb8a22093a89ba06a03d",
     "dde8d20911ffd7881cde50a0a9673698f7f0f5942bce90d2ab5442038a9e09d7",
     "5436aaae791be0198f157129179eaab2713f908b2f6ea93ee6e50f0bf2287c77",
@@ -4000,16 +3994,15 @@
     "29e4ddab105ef86a529a1206b62ae7acd406560bc4a77fa8d2414bc66ba7dd0d",
     "07debdac2b88ea8653cfb269fef289b4faa19bd213d8279de61dc2c6174ab21c",
     "c7252561f98c20cd56c89a27425b51950d147ee4505cb05ace446068445286ee",
-    "a670037c1a6778eed4e58446443258c624f9ffd0494be3693b4c0812aa598ec7"
+    "a670037c1a6778eed4e58446443258c624f9ffd0494be3693b4c0812aa598ec7",
+    "b145b92c298af0a28c43970440192197fb07e672e3a1af79e82d256489cbb289",
+    "cef03f0d54f9d055fcf97047333f7e24d03bc5b74f863ca9ae7a9f7cc289adb4",
+    "492b167593742ef3282e60c5d10ea800ac482f626c28dbafde2ca1777be77922",
+    "3b94e4a996a339762b8859838ae52495a841cff31b57eba6f4eb9d94667a8bdc",
+    "4fd43cae16e21c4077f15c41e5d0e008e1ae9cd6e3e01e08e9f7e56b38d3f597",
+    "7ed3cd34796062e3c81db06748955ce5102d191d9ee46d6cd1c3342d99f3d335"
   ],
   "title_hashes": [
-    "0d99e17da036e722a2fce2b34ec5eee342386cdfa8b932693ffd6163f6f6f0cd",
-    "5ce2ac7dc95262f6582a7294afeea68e7368e5034fdf486f019b242270c4574f",
-    "d0ff1b7c217651f2d8c47a291ce0733c1952da9786fd023e114cd6b1f28c3402",
-    "80decfb9f95d2fda83e6148f09aedb50dd0adc3bb79d39b4703ff9b988e8cdc4",
-    "c8b33182ff491454e80b3cb842b849b6bb5a03ba92f1ef7d424623b8d1d6cf6f",
-    "3002248528724d545be5d131c61d2f86b6a13318d936e94a8e7cece6e52f0778",
-    "77eee2389df30f7780e5eff36c36ea93f7c52f971bf2d2bd2ed2a5473dceedef",
     "e1207dab6796c66b098cd44cdac2d19f79fad4427d9d50f3b7461cdd80b69b56",
     "2d25c9d22ae30e67b4dcddab271bd0572bf57a05b2f072d24fe0f5228af8178c",
     "5f42d923a7a712a17b14bb361958c68299264e0e24138a814d31d5b878d9667a",
@@ -8002,23 +7995,16 @@
     "4d2c743fbd5cd5c9a93d4a6269d29f93a311467486e10d575f91bf9df648a73e",
     "57f948ce818df37ae6c16b03010230f794dd5ed903c00e0686d2be9b8675a50a",
     "56d878a0b01ffe2c5d56b2f04e01b066dd6f3f355441669398bc8ee686c15ce5",
-    "021fef9df4adb5360adffbd51409a51b451a01a74c18c3e4191cdcbcfa905c9c"
+    "021fef9df4adb5360adffbd51409a51b451a01a74c18c3e4191cdcbcfa905c9c",
+    "865fa6ca56f6921168e3834a0f534aa49c0c2a20964376c9f502de694f40a3a4",
+    "d4113851bc54efeea514386e9b1defce705fffdff303fca17c6721cca0cf5bca",
+    "4ffe233841b20aee59412d64a1a693a6194152fbe1c69981f66d30aafbf76aa7",
+    "1cade5d01691988c97f12dc2b4a53f22f37dc1d1d5db8193ae56ecd417e15990",
+    "877283c26a10635515b7f3271e638ecfdfa996ae465606f908e8f6d67c8e2211",
+    "b24c3fce7b20f5be135e0675575e3eb33fa0378c3440b547e1081e0e42fa3815",
+    "7410ea4cec41de634ade1f24e44723342eddb44d4d4094edf8e35c65cbc49dfc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Samsung unveils Exynos 2700 with side-by-side packaging to cut heat resistance",
-      "title_ko": "삼성, 내열성을 줄이기 위해 병렬 패키징을 적용한 엑시노스 2700 공개",
-      "url": "https://www.digitimes.com/news/a20261223PD238/samsung-exynos-ap-cpu-performance.html",
-      "ts": 1798070787
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "South Korea's sovereign AI models trail US, Chinese rivals",
-      "title_ko": "한국의 주권 AI 모델이 미국, 중국 경쟁사를 추격",
-      "url": "https://www.digitimes.com/news/a20261223VL209/government-sk-telecom-performance.html",
-      "ts": 1798070795
-    },
     {
       "source": "이데일리",
       "title_en": "[속보]코스피, 미중 무역휴전 연장에 1.34% 상승…5300선 눈앞",
@@ -15004,6 +14990,20 @@
       "title_ko": "푸틴 러시아 대통령, 2027년 징집령 서명",
       "url": "https://wallstreetcn.com/livenews/3220970",
       "ts": 1798199320
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "China commerce ministry: strongly opposes U.S. 2026 export control modernization act, vows decisive countermeasures",
+      "title_ko": "중국 상무부, 미 '2026 수출통제 현대화법' 강력 반대…단호한 대응 조치 예고",
+      "url": "https://www.financialjuice.com/News/9907989/China-commerce-ministry-strongly-opposes-US-2026-export-control-modernization-act-vows-decisive-countermeasures.aspx?xy=rss",
+      "ts": 1798199620
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "China commerce ministry: U.S. should assume full responsibility for effects of export control laws",
+      "title_ko": "중국 상무부 \"미국, 수출 통제법에 따른 모든 책임 져야\"",
+      "url": "https://www.financialjuice.com/News/9907991/China-commerce-ministry-US-should-assume-full-responsibility-for-effects-of-export-control-laws.aspx?xy=rss",
+      "ts": 1798199622
     }
   ]
 }
