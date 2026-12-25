@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798186612,
+  "updated_at": 1798186781,
   "id_hashes": [
-    "3325b550fd156ac9de645dc6fc4a5eccb333cfdca68564bdd3e08f938fc843bc",
-    "4fd866336efb5ab7350c69288d231bec1b75a780750a8761f3a8ca1693606fce",
     "005a8f6b0db97db60e4ee916a99c8cbcc0980d6237f772fe3f48e7e026db0bd9",
     "aa25e9ec97e2fe60d0725d58ec8162390adbc1ce61e24e424abead5aa15b39e7",
     "9233d18cc42717bb5c950c99fef88eb5193cdf7f33f22d6461a6914d89a10a3f",
@@ -4000,11 +3998,11 @@
     "0a410498ff2fefe13effa00b97b7b2c829ce2ac0d4f924c6c83c1cad12aecfc3",
     "a3e34563cf1f2578672e322a0ef3df7e8ad2004a788c11700a9c94e7d0009554",
     "fd5ceea49c418e07b284bd34673c768a5016e66c804fe54030e8be742ab75f08",
-    "27c3824f6c41b71f69ed18b9f4de87d7bcd5208ad54fdec58f44126172b4fef2"
+    "27c3824f6c41b71f69ed18b9f4de87d7bcd5208ad54fdec58f44126172b4fef2",
+    "febf25a339e3a27c77048dd0b4eccc64858a338a30e1480bd88d72070f2361cd",
+    "5bef555802300cc17326ae54ca855bd5f0682bf3114d189824397c91ce43255a"
   ],
   "title_hashes": [
-    "7f82e01a4067e4a8888d0f32929daa08c2c1d91612f687e2aecbd421f2d99aca",
-    "f0c6c143597ff9564ff70a390d65a61c99c41e30ca0c2b9cceb5eb4f1a9e5f48",
     "abedd20351d57c4ad661e3581aa1290e8adecc8714c66d69ff947a7380c56074",
     "5e48659ff8c79fb8e23baaceb686f4c12ae60bf3672b7a0005b1e77aa028f3f9",
     "010d9209a474b445c720ab1bf0af23ba2dd2d210c28c3ef2259afcde5a048d97",
@@ -8002,16 +8000,11 @@
     "6fb663dc823888eb1e0317b009c443dc827786a634b52a99f497fd2f9d336b9b",
     "bf795af709800a74304f0990450d6216ad28ca8ffde83a78778311bacaa5e704",
     "dcb1ce93e09951c7f319c3d7bd3e3c598dff6f9dd80ca73d911450256bce7c3f",
-    "655b3d6e0991c66e076400fd4d2f45af47536d367fcd09895142dcb35430eabf"
+    "655b3d6e0991c66e076400fd4d2f45af47536d367fcd09895142dcb35430eabf",
+    "069646f4a87251d69c4964e656834a6ee525cbedc4938d8ebbbbe781d0380a56",
+    "8919736359a90bfc6b88c96409064836c48f9291d6911fb6d8675f7e4b542b21"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "Palo Alto Networks to Buy Cybersecurity Startup Terra Security",
-      "title_ko": "팔로알토 네트웍스, 사이버 보안 스타트업 테라 시큐리티 인수",
-      "url": "https://www.theinformation.com/briefings/palo-alto-networks-buy-cybersecurity-startup-terra-security",
-      "ts": 1798068025
-    },
     {
       "source": "StreetInsider",
       "title_en": "Montage International Announces Plans to Expand Its Portfolio With Acquisition of Luxury Wellness Brand Sensei",
@@ -15004,6 +14997,13 @@
       "title_ko": "브래드 거스너, 트럼프 저축 계좌에 50달러 매칭 지원…아동 15,000명 이미 수혜 자격 확보",
       "url": "https://www.benzinga.com/news/politics/26/12/64440273/trump-accounts-get-fresh-backing-from-brad-gerstner-with-50-match-15000-children-already-qualify",
       "ts": 1798186611
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸",
+      "title_ko": "이란, 호르무즈 해협 부근에서 유조선 2척이 폭발했다고 밝혀",
+      "url": "https://wallstreetcn.com/livenews/3220796",
+      "ts": 1798186780
     }
   ]
 }
