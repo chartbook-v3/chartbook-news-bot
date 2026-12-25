@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798212225,
+  "updated_at": 1798212383,
   "id_hashes": [
-    "fcca628eef78764ae3b41620526d922f97b371e2f2f1cb64e383b48b4ee29748",
-    "9b8a609db10b9e56f1501d875f94f27ec507b7f73e13e33971f8de99e8278835",
     "65d2839652feadb9f397cb1498aca8a4ed73ce5c17f43d60dbf977cb6dd04158",
     "617f0235bf7287705ea6cb1dd5da590b6efaa2f997dd83c964f5627b3059f29e",
     "787a550fb05bccab99be28ae4e395423f68ca695ad892a34618192d02e73cefd",
@@ -4000,11 +3998,11 @@
     "816f5df5a4e9c047b98482ae46cc27ea3719b484a3903ae0f6add85579167fc9",
     "52f8a28d3407263baa65f68defc3e58f07e3713e8121553917a6309d04411bfb",
     "2b7a9009401308b42844eb5f31507b358467cc1c629ca574b831d8387486dfa0",
-    "b8d665fafc11847c450746b5f3b55fb8f4c1af9c781bdc269d1d3531781d7909"
+    "b8d665fafc11847c450746b5f3b55fb8f4c1af9c781bdc269d1d3531781d7909",
+    "94e96071fbe4277ae5fd103318572bcd443e68b96b780e660cb2ccee4693f369",
+    "fbd14b4e265f1463ce356b9bb5df9f07b8ab82e4b64cc31dbefd7f2de450aa87"
   ],
   "title_hashes": [
-    "6060e5ef0cdde21b3e0d9e7e6dc7126747466fbabf6b664d3a0a9a4fd2fe5314",
-    "64d4bad72e778961288792dcd3a683097b6f6eaeb29d646428ef2a45b44bed58",
     "004c2e6d6eca5d4db0302d5899fbd0fac268edb64bd481cb2a4ebb62382017d2",
     "6e5813c97bf70519dd61eb935111b04ab0c52b17c5255f4b653f231f571b55f1",
     "974ef603e54f0e9a219b143ee96946020dcceed151bf9f66caf90a0b6a8b2e66",
@@ -8002,16 +8000,11 @@
     "41cd44253f50e317dae461f1e1a6f75503958cd7ef63c520d3b5283f1594d0aa",
     "823c27faf707e77dffdc05b0c0124a12d665a0f718ebfe13ce7acaaaf59170f0",
     "6b2192aaa30856282749e6d7209e01ed4e04fb834410bad4cca753c6ac917684",
-    "00275fa288395bf3c845760c2db4be88fd7d8d32e40e206924ed1de97c93465f"
+    "00275fa288395bf3c845760c2db4be88fd7d8d32e40e206924ed1de97c93465f",
+    "59bdcf3d974d83eba47079301a23a2f1fe9fd28ee4abf700f16c4566b698a137",
+    "700ced2d13cab71325638af7db1a712b231f3d7c315b53e65fd2b3bf7dd108ef"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Japan's key services inflation stays elevated in November",
-      "title_ko": "일본의 주요 서비스 인플레이션은 11월에도 높은 수준을 유지",
-      "url": "https://www.reuters.com/business/japans-key-services-inflation-stays-elevated-november-2026-12-24/",
-      "ts": 1798072433
-    },
     {
       "source": "뉴스1",
       "title_en": "\"브로커에 속아 전장에서 숨져\"…러시아군 입대 태국인 최소 43명",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 “모두 메리 크리스마스… 미국에 놀라운 새해가 될 것”",
       "url": "https://biz.chosun.com/international/international_general/2026/12/26/Z4CJR2HQCNFSFHORX4M6EHR3MA/",
       "ts": 1798212004
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美军售欧洲买单 欧内部对军援乌克兰存分歧",
+      "title_ko": "美 군수품 사고 유럽이 비용 부담, 우크라이나 군사 지원 두고 유럽 내부 분열 발생",
+      "url": "https://wallstreetcn.com/livenews/3221048",
+      "ts": 1798212382
     }
   ]
 }
