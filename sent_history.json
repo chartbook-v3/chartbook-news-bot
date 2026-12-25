@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798205631,
+  "updated_at": 1798205787,
   "id_hashes": [
-    "022cec78a47946a08ebadbca3cb220b81c87b0ebb2982d829b4c79525aadaa9b",
-    "353030fc4fef5cc01d6c5b9289a7b9b4ad593d95ce3a1aa8f4513672efbb47a2",
-    "28f923dc948fd1d045f1a1b9fbf7d72b5c2954d95dd9947424053d7514bdb3cf",
     "332cd5315baa88ec14607a013ce5354b3a9afe0b84e883c805fed1a102331631",
     "8599a003d2e0c9a000bce7a85a7c20c8d654d86c15816fa54366e47485d8c976",
     "3a0b441c3ab0776fe6f2142efc1bda5c4e79993edd34899c7c5924943bbddb7e",
@@ -4000,12 +3997,12 @@
     "9c4f74f0291cc51b910f2e7b1b953cb1d74b6331c68b58130ff3a428e85bb166",
     "eeebf46a73d4580bad3925130ff564a0cdd364615f078cd569f21e5ffdc1e8ad",
     "8d9b35d36976fc0efddcb6fc8f5fd18b74fe76caa346da189ea7ff45436d77b1",
-    "baa35cc5bf53ef634d9f079d9ac632bf4f88808ff3b3c7d63956e323d7b3a9df"
+    "baa35cc5bf53ef634d9f079d9ac632bf4f88808ff3b3c7d63956e323d7b3a9df",
+    "5e9ec90fe6ebcea9c0c1f2bd398c7203ef077c5cf701fd90769acbdc2aa024a5",
+    "8561bff5fd3424ede5117c4d1be61480c0a7266925b2132e14742e1890c937b5",
+    "d917dac5cde969e1d11681511baf8667b78b0e3cae29b8d600c4afcdb3065c58"
   ],
   "title_hashes": [
-    "7773f06c7a0b44cd19202753ba7126d134201c6c1038aabe7b2dd25f47f5f048",
-    "f1c8bbe61072d2d08e8e274d6d6534a59d8bc35e521ae061e26ee2d902762609",
-    "82dc24d74e19b368cbf1eb6aeb0b9e462f5a24a125fcbbe4b3044ba87176bb88",
     "a28e8fba91ddbe3a6f6858a4c19e425f5f944de0736137f1db449656a41628d2",
     "eb45337aab6e540647cd63aae8b4601a820177ad927dac3270e3635ec8c47520",
     "302e34f0a94fe2f3926ea49ac6acb680f83a5b34a90d40a47d636fed76c774ff",
@@ -8002,16 +7999,12 @@
     "e3f8af0c8b8da26bf04f4a263efbf0cc4323f214bb364814258a1a4b6aa6bfb2",
     "72437488564ec8e0b8efd99433bc670a9a9d4a2f5cdcc3ba734e8fac5b5af7b4",
     "258990a1be6bad4e57bc461d0ec6505f07a344ac5408399430cace32060fd9a9",
-    "10e4cdc98f5f8aa00353d539a9db34c524e6a18d6eae9cb58c28a03b33b5f87b"
+    "10e4cdc98f5f8aa00353d539a9db34c524e6a18d6eae9cb58c28a03b33b5f87b",
+    "fa069c5f0212830287bde25500ff16c5e544c9cdf5f2f3ca94eb55d20f417b16",
+    "9ec298aca272f99f70884302936872762b095edbfa98faad275ab156b5dc7c0d",
+    "ffbe2f98e932729a1b628279636d5e40c573ed76a5f43ec4df6067f3ae6cafe7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "펠즈·마이펫플러스 맞손…반려동물 검진부터 후속 진료·임상시험까지 연계",
-      "title_ko": "펠즈·마이펫플러스 맞손…반려동물 검진부터 후속 진료·임상시험까지 연계",
-      "url": "https://www.etnews.com/20261224000013",
-      "ts": 1798071930
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프 참모진 '마러라고 내전'…CIA국장 \"널 박살내겠다\" 폭언",
@@ -15004,6 +14997,13 @@
       "title_ko": "스트리머, 클로드 활용해 미출시 인디 게임 20분 만에 복제… 개발자들 AI 표절 우려 확산",
       "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
       "ts": 1798205630
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "本田考虑收购日产少量股份。（日本共同社）",
+      "title_ko": "혼다, 닛산 지분 일부 인수 검토 (교도통신)",
+      "url": "https://wallstreetcn.com/livenews/3221009",
+      "ts": 1798205726
     }
   ]
 }
