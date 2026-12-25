@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798167094,
+  "updated_at": 1798167273,
   "id_hashes": [
-    "7328b9179b9437c0d71dece8b70ddf60fd145cfecf32b42989d6f0e6974f7dda",
-    "3d21414fbbd2d16fa24ef4f13c9bedea363d004b9ba930ec4565dff0db9dec77",
     "86c8f84ffaee4bf61f7719ec6f351362e42d7af26417e81e31d0e1fd57c685f9",
     "bf0506683f2aaf44215ecc24dcb4dc41c30c44a0c411ff6af99ed9e3e18077ad",
     "267d02ea1e282713a5a2a8e844ab3c4339211f2a2fee91a407106ebddf2db7c2",
@@ -4000,11 +3998,11 @@
     "bb66ed1e6dc7e10ac04631966f25f98a129fc9e44405c619e062052228598b29",
     "620611c377a4f60c39fcf12ff9bc1c23cba50b24a14fec966c62444966ff387a",
     "1c6411f5efdd9c384ef12c3d31d33cf8f1cf4b2373377f42fec4fe7782650e50",
-    "86208c6b3c036c435e49e0b8e245506c1bfcda05a4c00b132bb0825d09a87cf5"
+    "86208c6b3c036c435e49e0b8e245506c1bfcda05a4c00b132bb0825d09a87cf5",
+    "270b4cb3e980675fcc174da349cb69126b4452154de8ebe9363edb00739dd3d4",
+    "be1166d004a9e035a23217a59fc58e9cec15225666e80b4b2734c45668770a95"
   ],
   "title_hashes": [
-    "ed975d7c87a194171b8d70659833259f3a198b4cd53d51fa01f719f5967bab4d",
-    "df1b999de632baaa12a906b09bfa12b769f7634502101fbddecaec23608c99ee",
     "e89c63057668ef0e203c330d7635780d6b24356d88aeb61bf0024cf68fcd7077",
     "5954bb20f31db1e6372c98310df03b623ddc826024c0bec1ee5f4486c758f9f8",
     "eb022b8fa5c8a5bbe7eaabdad0dfe9a9096a24ad141898b939bd3eb91686294c",
@@ -8002,23 +8000,11 @@
     "172b0af871963b4892c964517304c4cd96f0c3b12f3cfee02a817a59c07889b0",
     "427f2d154526cc0ae8c2729eee2d47bad7024677ca9ff7662c3835fff0a50bf8",
     "11db82d51d7b1cf7e76100bcadabdf355bd266941025a7c53a803db88339ee58",
-    "349e6e00465f06ea54a5efdf0d7096556a49ec5ca5f72159bae9aa1a7cc1f0d3"
+    "349e6e00465f06ea54a5efdf0d7096556a49ec5ca5f72159bae9aa1a7cc1f0d3",
+    "5412957d2af86cd644220135a446af16452437b893d583588c55b6ec79d95d3d",
+    "831bc8143dc4e4df25adabadc6feb5eddeb60e0c839bc1e5a60886d03b2ecdd9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "딜사이트",
-      "title_en": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
-      "title_ko": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
-      "url": "https://dealsite.co.kr/articles/175143",
-      "ts": 1798063999
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Signs Major Farm Policy Package With Support for Ethanol",
-      "title_ko": "트럼프, 에탄올 지원으로 주요 농장 정책 패키지에 서명",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/trump-signs-major-farm-policy-package-with-support-for-ethanol",
-      "ts": 1798064001
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "周三（12月23日）纽约尾盘，现货黄金涨涨0.72%，报2625.58美元/盎司，全天呈现出W形反转行情，北京时间21:30发布美国PCE通胀指标时微幅上扬至2608.55美元，随后走低、23:18刷新日低至3568.3...",
@@ -15004,6 +14990,20 @@
       "title_ko": "스페이스X, 스타십 상단부 및 부스터 회수 성공…우주 개발 중대 진전",
       "url": "https://www.barrons.com/news/spacex-aims-to-complete-historic-starship-double-catch-957f4f9e",
       "ts": 1798167093
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JAPAN'S FINANCE MINISTER KATAYAMA DECLINES TO SAY WHETHER NEW DEBT ISSUANCE WILL STAY NEAR 40 TRILLION YEN IN FY2028",
+      "title_ko": "가타야마 일본 재무장관은 2028년 신규 부채 발행 규모가 40조엔에 근접할지 여부에 대해 언급을 거부",
+      "url": "https://t.me/marketfeed/1101878",
+      "ts": 1798167269
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TAKAICHI SAYS BASIC POLICY IS NOT TO RELY ON SUPPLEMENTARY BUDGETS",
+      "title_ko": "다카이치 \"추경 예산 의존하지 않는 것이 기본 정책\"",
+      "url": "https://t.me/marketfeed/1101879",
+      "ts": 1798167272
     }
   ]
 }
