@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798199217,
+  "updated_at": 1798199382,
   "id_hashes": [
-    "8238c8960b4cf060ba690ad5519df32aec38c72d086e504352c5df213014348c",
-    "510e2e670227eca6bb5c8d38d5148c8e56a3d3084f2c0c5297262a813abbdb1d",
-    "31f018025b5fd7792fdf8002939c3741152890882f8e54e8eb4f5fd8ba1b620a",
-    "e93fd30b859d9cab49f46960534db38ee19c1637200326665718cdb39883d609",
-    "49d1f201469bf7f2e8e7f5ef42e7a320666f787e523e9ce42ebdcbd5e3e7fa60",
     "7d745d604fff815a029724d4c2b70f1b94f5eea54afc7dc7c2ff03f7b9c5c2f4",
     "37a7fe1fec73c99a8127732e799644b20bfa64a094077fa170fd7fd08e074b78",
     "95c28097e460a20ab30d8d0bfa9eaa3377d9d4a5b63606c05fe722533b43271e",
@@ -4000,14 +3995,14 @@
     "d4ea4b5ba9f1f6c0a1edfe2cd6b9ae0d1ebaf084fe0ff1aac35144489a1bb776",
     "3c8e0a1ba78400a404d2b9625a471e55b4e194c778359c82ab9847d23b33c385",
     "2a712362b45e3c02f7bc6c55f28de37f175dd2e8461b8988cdef477888f5b0f4",
-    "02a10fdf10145ea87fa348daff69498b08ee1840198b346923d268f37a74af55"
+    "02a10fdf10145ea87fa348daff69498b08ee1840198b346923d268f37a74af55",
+    "12f033a02e4abfea806d5c2d9b2274c1d48c85640d6a88f2f2045f4e65ce16d0",
+    "29e4ddab105ef86a529a1206b62ae7acd406560bc4a77fa8d2414bc66ba7dd0d",
+    "07debdac2b88ea8653cfb269fef289b4faa19bd213d8279de61dc2c6174ab21c",
+    "c7252561f98c20cd56c89a27425b51950d147ee4505cb05ace446068445286ee",
+    "a670037c1a6778eed4e58446443258c624f9ffd0494be3693b4c0812aa598ec7"
   ],
   "title_hashes": [
-    "a6f192845f0647b021a3e641f59eb80bad6a9965280a1448d117bf5b2de2a7ca",
-    "83f079abf23905b38956620a044308eb9611ce30c7e7ff8a2bd439e72d9e9566",
-    "745fe96e83f4fc0ed1cd756d607ed675dabfd826296ad6bac9c28de4824dd22d",
-    "871bd3d6a6a16945b6dc4285b66970a03bb43c951dad16ac348edaddca97f9a7",
-    "ceda522a405c874b0d7eda9db5834f0cd127608a6407688595dc175f7917960c",
     "0d99e17da036e722a2fce2b34ec5eee342386cdfa8b932693ffd6163f6f6f0cd",
     "5ce2ac7dc95262f6582a7294afeea68e7368e5034fdf486f019b242270c4574f",
     "d0ff1b7c217651f2d8c47a291ce0733c1952da9786fd023e114cd6b1f28c3402",
@@ -8002,30 +7997,14 @@
     "3c9d6416b9021a2013fe86f1698c44cfde68b690f30e8ca0afd7448d5aa86236",
     "5f47ec0922f36a414546477f9f1b1ab33c8b736941a3440651f7e1443a61158f",
     "7e5ec138595930d6581673d4e3b6fe363dac72950c317c34f218601a5b5bdb88",
-    "c7132e98c6b3a262d18049ebc1cfd334f3d2571f5ee5e95d52ad6f77e9f0592d"
+    "c7132e98c6b3a262d18049ebc1cfd334f3d2571f5ee5e95d52ad6f77e9f0592d",
+    "3974402be92e23fff708efef025e1cd93c39e60a898f1cea31ee268df3c24891",
+    "4d2c743fbd5cd5c9a93d4a6269d29f93a311467486e10d575f91bf9df648a73e",
+    "57f948ce818df37ae6c16b03010230f794dd5ed903c00e0686d2be9b8675a50a",
+    "56d878a0b01ffe2c5d56b2f04e01b066dd6f3f355441669398bc8ee686c15ce5",
+    "021fef9df4adb5360adffbd51409a51b451a01a74c18c3e4191cdcbcfa905c9c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Formosa Chemicals & Fiber targets non-China SiC supply chain, 12-inch wafers for advanced packaging",
-      "title_ko": "Formosa Chemicals & Fiber는 중국 이외의 SiC 공급망, 고급 패키징을 위한 12인치 웨이퍼를 목표로 합니다",
-      "url": "https://www.digitimes.com/news/a20261223PD229/sic-packaging-supply-chain-12-inch-demand.html",
-      "ts": 1798070770
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "SK Hynix reportedly plans Silicon Valley AI chip test platform",
-      "title_ko": "SK하이닉스, 실리콘밸리 AI 칩 테스트 플랫폼 계획",
-      "url": "https://www.digitimes.com/news/a20261223PD233/sk-hynix-data-center-silicon-valley-ai-chip-performance.html",
-      "ts": 1798070777
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Physical AI device shipments set to climb as CES 2027 shifts focus to commercialization",
-      "title_ko": "CES 2027이 상용화에 초점을 맞추면서 물리적 AI 디바이스 출하량이 증가할 것으로 예상",
-      "url": "https://www.digitimes.com/news/a20261223PD234/shipments-ces-2027-industrial-management.html",
-      "ts": 1798070782
-    },
     {
       "source": "DigiTimes",
       "title_en": "Samsung unveils Exynos 2700 with side-by-side packaging to cut heat resistance",
@@ -15004,6 +14983,27 @@
       "title_ko": "루터 나토 사무총장 \"나토, 동맹국 핀란드와 전적인 단결 유지\"",
       "url": "https://www.financialjuice.com/News/9907981/Natos-Rutte-Nato-stands-in-complete-unity-with-ally-Finland.aspx?xy=rss",
       "ts": 1798198680
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "AMD Zen 1 to Zen 4 CPUs to get performance boost after 67 lines of Linux code deleted — certain memory operations up to 8% faster with no new code added",
+      "title_ko": "AMD, 리눅스 코드 67줄 삭제로 Zen 1-4 CPU 성능 개선…메모리 작업 최대 8% 속도 향상",
+      "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+      "ts": 1798199254
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHINA’S XI SIGNALS HE’LL PRESS AHEAD WITH ANTI-GRAFT CAMPAIGN",
+      "title_ko": "시진핑 중국 국가주석, 반부패 캠페인 지속 의지 표명",
+      "url": "https://t.me/marketfeed/1101939",
+      "ts": 1798199256
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "俄罗斯总统普京签署2027年征兵令",
+      "title_ko": "푸틴 러시아 대통령, 2027년 징집령 서명",
+      "url": "https://wallstreetcn.com/livenews/3220970",
+      "ts": 1798199320
     }
   ]
 }
