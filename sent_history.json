@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798172472,
+  "updated_at": 1798172629,
   "id_hashes": [
-    "a4c1359c1202ae2b92460f310cf3a4270a16a9b5e291d47ef1639cb8f90f84a5",
-    "05b3559555f96397e9a8b3d0387674cee7965debc6083e71adca3dc7dcded788",
-    "c768c3702a7149ce77261a6db219fa74b63b7ec7b16bd07f14465586905c830e",
-    "a76af8e09dfd9463c21d1b5ced6064e031e2bf60493114919b0aa89b7a166997",
-    "e9047af6dfc9cda9d3d235390b5d8f9c1ee7a3cf0ee9cfff08d2f88dceea559d",
     "4ae71d3465f140b18087d8dd6e3cf186819715207d3d706c2c865c226cfd3cb1",
     "2f163521ea42979a5beccea5bb223aefce935a87b1db9fb442232058826f3ca0",
     "ddadd2078da3b46c626d59e67f726ac34e657f9d82a20811e8f1fb348d719c5c",
@@ -4000,14 +3995,14 @@
     "a5c9bc4a66758a9b97eb62ef783cfa734fa1b8e06893363e0e4915c7cb7129be",
     "944d17e3a834d6faad610f172edd8fbfcf0e15f205a6bb02b1a257dacdb239af",
     "dec1e804387d9e265a6f6b19b3dc3dbd5f3f6af5f998bbf50435c0f5c8ddbb82",
-    "ebc33b7be394f3bb5a4527f3cab9ff26eaafef63034c5c725fec37db5bbd263a"
+    "ebc33b7be394f3bb5a4527f3cab9ff26eaafef63034c5c725fec37db5bbd263a",
+    "87a49da80b6bbf7fa1033478948e4abefe0a089cde17860973824144b2919862",
+    "61e1e185da564b41434e401e7e11591e3fe4ad5cc56105514fdc82b8b09aca73",
+    "ab2fa6df38726f420ad4d03e732e077c274bd264b12fcfca84573fe10b2e2e37",
+    "3f0e3d593b9e080f09b96a6eb961940183b3f36ba9525277127053167bf35f1f",
+    "46ffdbc0312109c20786a3e4eee2c8031e3aecfe60505b7ece46bf053a50e86c"
   ],
   "title_hashes": [
-    "ec54339b02d4c3b68d06e48156ed7ca2c5e69cfbb7946c2a3068c7bb71a44cb3",
-    "7aa525a94e3c68dacd081cd64c7b73e9f9c44911cf34f1d1b521c97e361eb137",
-    "ae25df308457c59a8b6dc62fa7b87a5e52febbdb129de7da00d942ad7f32e07a",
-    "0391843cef929bdb9c5a56dc9627023504cef6ef73d86763e9a598a61ed65edf",
-    "2f3516893a63e1339e47b024cf30959f2d224ec6d33b1d3d395e8763876d19a7",
     "8ff3a472e08168d755d78be92f8b3011dd55340bc0b4d1246651d863a6830a3e",
     "75e93e5090dbc9c8f263f9b211ed554298a5367c8acab61df938a8c62b934975",
     "cb0ba2bfe2d57667da69eb68e1c6953d54cc434340612fa01dfffbfcb5e59ab9",
@@ -8002,16 +7997,14 @@
     "fb3984a324505d8985bb2a00fc1b1a46a440b2d065a61167e4e3b8b90070dae9",
     "d70a9d9ee1f80fdc4efb84c23a1430222147a70ad96852c40f9f262054e3c050",
     "13fba55822b6a65405b69bc5debefb19f3dc8d84951547d5bedab088242b52f0",
-    "97e58093c241ed67f3944ad5bd7ee06b00ad94338f9ceeac2c97112da7cfa541"
+    "97e58093c241ed67f3944ad5bd7ee06b00ad94338f9ceeac2c97112da7cfa541",
+    "ed22c681181a02e469d5de28be513c63f0dcba3d043a34fc816c96c57a058de4",
+    "3b6a304d5d6c492e042fd4d3065ff8faf86a3ccba4968260388e9d13eacdf6fa",
+    "17cb7cc498ae0238f12dd6873524e66a2ff8caadbe02a067a4bddccb0872926a",
+    "a9afcb4a850036be9fb80b6066e3fe708afc9e0f5a1343bc41b3d3f4b5ae847b",
+    "ab923ece76a06a59560ad530383e49e07b65a4dd3791ce8bceb62697ff6e46bc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국정경신문",
-      "title_en": "한화시스템, 대드론 방어체계 사업 확대..레이저대공무기 추가 양산",
-      "title_ko": "한화시스템, 대드론 방어체계 사업 확대..레이저대공무기 추가 양산",
-      "url": "https://kpenews.com/View.aspx?No=4372639",
-      "ts": 1798065147
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "英伟达在投资者寻求特朗普交易信息的官司中胜诉。（彭博法律）",
@@ -15004,6 +14997,13 @@
       "title_ko": "테슬라, 獨 공작기계업체 'EMAG' 자산 인수",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50280",
       "ts": 1798171578
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Ukraine And Russia Say Christmas Truce Holds Despite Violations",
+      "title_ko": "우크라이나·러시아, 일부 위반에도 크리스마스 휴전 유지 확인",
+      "url": "https://www.barrons.com/news/ukraine-and-russia-say-christmas-truce-holds-despite-violations-4b5b67d5",
+      "ts": 1798172628
     }
   ]
 }
