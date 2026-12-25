@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798161099,
+  "updated_at": 1798161255,
   "id_hashes": [
-    "d587aa5c1a04fb5109c17d7bab7e3b59398665c9c56a0c55260573660160e014",
-    "b77e4eca25ce75062078ab49e852f7acbaff2606b93c4e11af684999dec85bbb",
-    "1fd2a7aaed50cdcb45cfecc871a047ea316a4ed926f232d51d811d16ba0b648f",
-    "f3330edf102ec3d9ee1cedcb46654f3e3a8793dcb55d97e640471a8ca76dc906",
     "d290a30313e9c49ed045384c3a7dc7019ddc1282a883b0054916a5f9c422cccd",
     "505c223df07d0f5d812b07f0f50fbf71b74b185dbc34a271ca5bb47e5897debd",
     "bcb732e59365ecce0e6b2ae776f16de7298e7d068294cd51f2de7e3334d55b85",
@@ -4000,13 +3996,13 @@
     "6e6cf5cae2c3bdee9c2a51751381a33200b1c55f28bba11f73ad63f312e33a40",
     "938962762117e3a26258701140290faf5034fdcf2844806097b4ec16a325349a",
     "489076252aae2ff4586d6e2ba6dd18ce927427554a63f32ce0c560d8cc4cce8d",
-    "5bc312083b095c66d3c9500efeeed0784d484ed4e5a59775656cab19613f1eb9"
+    "5bc312083b095c66d3c9500efeeed0784d484ed4e5a59775656cab19613f1eb9",
+    "4fdf589d5022d350690fa4128cba2f594b3faecaef666b2ed207d22af8996285",
+    "130441a28ba34ebaa49160c4871254d4394f02559991f432e5af1c0b7f749411",
+    "8a12829ab4d0fc1c1dc8a6702674dbf6c38aee9d2d1f6b1f1b5354c07ffc97dc",
+    "11740d163c3c6fe1880ed48c50b938ecd8b0f6eb9af2933a588d5b4ea99a699b"
   ],
   "title_hashes": [
-    "1954064d344749bad625855d4c8d6e1af9e5279a042984a77be3c66bff2aee65",
-    "17ef5d5b9626e5185488615769346cfad65b9d57e85f295544ff27ef71da1d41",
-    "57c8e5b1e9ca02423920ae2817056b1988d238b7243be3117b8f40333f0cdb21",
-    "6ce625b7506b6d42f76f1a60fbdeca7ed239f6a9fad8cc08f3aeabc431e908cc",
     "23d7521af21a13476d663665b0651edd74ddeb25d26fe9f0cd8aad9e5e8f4c84",
     "aad7814b07e292931c993ec63689457030cfe70bcaa9111b88b02de731b0e56d",
     "001044b0f40deab90c09347371fa997c9a394d3cbec5db77a0198a288ce5daf7",
@@ -8002,16 +7998,13 @@
     "ab713d57666b79d623286aabe8fb23580cf0416d700219ba6205e014d7ffead2",
     "d97bb4e7f7f44c6492855d21aea48397bbf4c214b0002ca8de0771402983797e",
     "df31398db1c2b94cbbdc86a39171ac2d771ffcd34ba5811089c10a280e69e264",
-    "41d91f7e97302fe9a5740fecbf6f25f860ee131ceb5ffb59ad66b7777500281a"
+    "41d91f7e97302fe9a5740fecbf6f25f860ee131ceb5ffb59ad66b7777500281a",
+    "4b6d015e6a30306e0da34c01e072733fb23c70ac48cb7b518ae32e286a4e5a59",
+    "0e33faa6d381b3a7cb44942b13a0f272bcf38c718504f9b33622432a69e02288",
+    "8a5cc37830789019eba1f9860a10245de744cb60df2259686f81b4dd821b4868",
+    "10b29c533fb2057b30cc3ae3d98bdcfc666462bae178b580ad2f1eedabf15c7c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-      "title_ko": "SpaceX는 드론 사용으로 인해 우크라이나의 Starlink를 제한했다고 밝혀",
-      "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-      "ts": 1798061906
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美国总统特朗普：将降低肥料成本，在美国生产肥料。",
@@ -15004,6 +14997,13 @@
       "title_ko": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
       "url": "https://www.hankyung.com/article/202612251882i",
       "ts": 1798160942
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"트럼프 \"\"우크라에 패트리엇 미사일 추가 공급…비용은 나토 부담\"\"\"",
+      "title_ko": "\"트럼프 \"\"우크라에 패트리엇 미사일 추가 공급…비용은 나토 부담\"\"\"",
+      "url": "https://www.news1.kr/world/usa-canada/6398680",
+      "ts": 1798161254
     }
   ]
 }
