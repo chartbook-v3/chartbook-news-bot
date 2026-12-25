@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798167585,
+  "updated_at": 1798167741,
   "id_hashes": [
-    "2600384141a147591bb1de06635623a2de85e4bd822cc32b7b5fabe756677bec",
-    "57473de4694f61610b0c70431dd00383e90451b519a5cc8989d449c74bb28889",
-    "7e294f3287465c21b031fdde091fcb0c2c52812ab1b9cf59194908cb57e6ba84",
-    "1855be08316deb8a7b446c66d0c85897d40756d279b12c56dca1dad485d37f91",
-    "ee37e943b3e1aacab8d9c49f3eb6a6fd9a190a63e4be2d8d261eb7820a8e24ea",
-    "859d69cbe5a9bc34af9d791892bc2642d1207d5e211b19ff74a87f6693aeb08f",
-    "06ccdb4eb4eeda165db181150f4a7c7f0ae53d1cba488ec78cc60cbd594dd171",
     "08d6e94f7930a6085132ecd103fb3476b90643b157328645581698f2d72a1ca4",
     "154f93c8ef36a8b9815287ddeb625bcd32f6811a1c692fc3a75dac09564e94d8",
     "3d54342652e7fada60b0594eff4afc5a0bd31a3cf11e9095e7c40eeadc3df203",
@@ -4000,16 +3993,16 @@
     "a4160b8da1eaef22a7f19fa6096b78d8d15d367e7f938d5559f04112d83e3282",
     "e4fee2d7cc0614286acf3cc185aa580eb9d77d98766eca606e2de3ec22da6356",
     "b2bc18958e13c7a791222870ef733f3b271a3a05660fab51b88d8d390514ad8b",
-    "78597fb09f1f3fd1ba3d0e6afec025090c958344fae7ab05ba50e8bbc606d2da"
+    "78597fb09f1f3fd1ba3d0e6afec025090c958344fae7ab05ba50e8bbc606d2da",
+    "a5cc62b6247a2ae4eddf29c31438ed24b0fc12c385b5bd212f44dbbd5f457c56",
+    "b5baa752ab722510cfccd8b821e04c0416aae461b5cf5a6877c6cffced0625d5",
+    "d2c2c86f0724c3b2a70e6190f940816aef42ac4f53a0a828450d2dd253ca11bf",
+    "c70004ae6641bcdcbf80d01d1e803a1570432ceea2d394e981f2dab80466975a",
+    "e63125bf8bc550796e430e3d94458ac3fcdb6497d397a2e54bdfa65f9b5e7b49",
+    "e2df7254696a6803b1c4aedd162ab5be9f27fbc730749010a25c3b691a912cab",
+    "b709409b4576ea17b05424ebb2d98a5c7636561c468a74c200e1405b2ab9500e"
   ],
   "title_hashes": [
-    "a2544b4aae3a451d3d2c02cefd7120bcfe6f41ac1b581d96dbaade4ea1c87c9b",
-    "99b0b9443261e95117144d9f9b1d7d0446edbf3c7da11e93e576724b6bdbc3c0",
-    "37ea5c6365e904ffdec99099f33c5d4621a9956d678ef4bde2dfb1ca189e604d",
-    "d7c3fea15e9a721126f729a335e26c16a3045afd773b08f0b77770768be45afc",
-    "0a0ddd0cb31bcc319d424d91d5a8b5607caa544978df7b9dee4d800b9755bc88",
-    "c4b08dd3c91959c706e604649a7a2062666ae1ecaa568ad86e5a05a37af529d2",
-    "1cdfa0e77851aa336fa0a758cc919fe60e4603fc4f3969b8e86b5316ed959155",
     "c8516b37139a6821758edad176fd2869453946ac7a22212c377ccaf72247ddbc",
     "6f5eaae7af78bc62d1a60f1f7119462298713b8266e074b6f59a19b0d553f52e",
     "ac41ed7d05cc3d9d3c44d20f0787675251359108c236367021c53257f88d9eb9",
@@ -8002,30 +7995,16 @@
     "f5d723021e8e1730e5ff8309f8334e3b7725104194575ffdc2b0d879f9db665f",
     "73d4adb32738d6d9c12a338c7e5643345ca11fb8b0ad8d3a35ad48f1178bde04",
     "f105eab6688de839afcd347791984a3fca8ccc7cc2a597c0935abd18d93ebca7",
-    "be961b6a9146e07dc3c4ae60b5b7688dbfe9f70c69213bd668d3a40f8ed6a33c"
+    "be961b6a9146e07dc3c4ae60b5b7688dbfe9f70c69213bd668d3a40f8ed6a33c",
+    "b88e280a4abe66dd7328b31f2d1c840e0154f8db69d9ff6f101cb574840f5c91",
+    "0f16d01db4a78e26b4aece858322a110780b0a344ebc9207f5063752408717eb",
+    "152daf491cc9647d161bde5c1701f97923ef3b75ca6770c1eac415e46c05d307",
+    "78b8faf39127e1d253258cde64a1e5f1a390f221db0b66aef8019450da5b76cb",
+    "7ca689cdfe52e284dbf88c320992e5bb620f8af86a15a43057aca47101b37e70",
+    "fe982fe6c6a01456b6c532f0d2cbd4288c07f3b25e4639121890bde06d6d7dbc",
+    "c28a33fc1692b9b8cdac2690d17a419a17be38f55d813999d662c3933a885222"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Citius Oncology posts $9.2M revenue in fiscal 2026, net loss widens",
-      "title_ko": "Citius Oncology는 2026 회계연도에 920만 달러의 매출을 기록하고 순손실이 확대되었습니다",
-      "url": "https://www.streetinsider.com/Corporate+News/Citius+Oncology+posts+%249.2M+revenue+in+fiscal+2026%2C+net+loss+widens/27513670.html",
-      "ts": 1798064320
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Howard Buffett Says 'I Have More Friends in Ukraine Than I Do Back Home' After 28 Trips and $1.33 Billion",
-      "title_ko": "하워드 버핏은 28번의 여행과 13억 3천만 달러 후에 '고국보다 우크라이나에 더 많은 친구가 있다'고 말합니다",
-      "url": "https://www.benzinga.com/news/26/12/64423844/howard-buffett-says-i-have-more-friends-in-ukraine-than-i-do-back-home-after-28-trips-and-1-33-billion-committed-by-his-foundation",
-      "ts": 1798064350
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "FORTESCUE - CONCLUDES IRON ORE SALES CONTRACT NEGOTIATIONS WITH CHINA MINERAL RESOURCES GROUP.",
-      "title_ko": "FORTESCUE - 중국 광물 자원 그룹과 철광석 판매 계약 협상을 마무리합니다",
-      "url": "https://t.me/marketfeed/1101543",
-      "ts": 1798064412
-    },
     {
       "source": "이데일리",
       "title_en": "[美특징주]옥타, AI 보안 수요 확대·인수합병 가능성 주목…주가 2%↑",
@@ -15004,6 +14983,27 @@
       "title_ko": "다카이치 \"예산 개혁 달성했다\" 밝혀",
       "url": "https://t.me/marketfeed/1101882",
       "ts": 1798167584
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BOJ OFFERS TO LEND GOVERNMENT DEBT ON THE SPOT IN MORNING OPERATION",
+      "title_ko": "일본은행(BOJ), 오전 공개시장운영 통해 국채 현물 대출 실시",
+      "url": "https://t.me/marketfeed/1101883",
+      "ts": 1798167608
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TAKAICHI SAYS DEFENSE MINISTER KOIZUMI IS THE RIGHT PERSON FOR THE JOB",
+      "title_ko": "다카이치 \"고이즈미 방위상, 적임자\"",
+      "url": "https://t.me/marketfeed/1101884",
+      "ts": 1798167611
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "‘You Are a Traitor’: Elon Musk Hits Out at Jimmy Panetta Over SpaceX’s Starlink Limits on Ukraine",
+      "title_ko": "일론 머스크, 우크라이나 스타링크 제한 관련 지미 파네타 의원에 \"당신은 배신자\" 맹비난",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64439856/elon-musk-spacex-calls-jimmy-panetta-traitor-dont-respect-break-word-starlink-ukraine",
+      "ts": 1798167740
     }
   ]
 }
