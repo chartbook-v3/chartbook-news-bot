@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798184604,
+  "updated_at": 1798184758,
   "id_hashes": [
-    "bfcf43baa2bb613935ac02178968bf73abde88f62f6e2a3652a7fa335db3132a",
-    "3c63992cb7c634c35dc1b7aa5e41ec080e4e62a5e1254e6297e8b33266ca178d",
-    "3c542ab7090e31e7339e8fa16f9a6226a820675bf83f1c32c78007f5892b94d4",
-    "a27d8d06241c719aea2ab5bfb2e67398bfc26ee1cdf0271e31ec8e460772ae8a",
-    "8d8cbed48c379ea14101bb999074edc22028d0e04b9b78918ab85187cef31ece",
     "8df478e964746652a12a21f12bccd10dacfa3f1f63f3515e65fc2d8d05216427",
     "8e907b928bf1d98a2a345bef3422a51463e77b86b52f72cea761045712b6b154",
     "b0a51520344ce746dcbfa4eb7d55fcdc0acdece1b21fbd0c98cabad7cf48fbfc",
@@ -4000,14 +3995,14 @@
     "998eb131d41c8b99c5b3e30f52dbb5a58b485e0227b3ec8eaadef69598f05372",
     "442df062506dbc5c19b5781085198c2cef80c56b6e5018f250c48772d440dc81",
     "cc8ab89b2494eef4a69f764a90a7abdd48228c172f683dcabbe618fa4e82791d",
-    "666bc0124d9370698f747ec2bc0a1b94c535f4f5d0eea91d9633d69c3b41099a"
+    "666bc0124d9370698f747ec2bc0a1b94c535f4f5d0eea91d9633d69c3b41099a",
+    "0d1aa8a375651785f888d6c7e6e0a039f9026cf5d0e5d4b4dd9bf2a7d730e217",
+    "50f263d5b5b39443fec2fd96f5abc92badbab2982a02f68df892a69d82f6aea0",
+    "2ff356ec4d186dd76d41951fc5633796eec498e558f24aa6325a94b814896dc4",
+    "19fcc1b3c6ecdde6638289c6dce18e0722e34cb716f1b5aa7200dde0ccbb8ddc",
+    "a127d15f87571d590bdc81f97378fab2a0a5db9be079bdd72467441aea4ea263"
   ],
   "title_hashes": [
-    "c3a24d721c3f60f99000f412d14a7774f4ecd438634944c7f041365e717aebf6",
-    "7b77dd7bcbd8f3f167aff4b72c649e677501ddd88b1d6a847172e18585b6cd94",
-    "15d4ff16117e1dc3af0964f03e8d72a6d7d98fbf56b735ec5737eb08a6e6f948",
-    "e22ac941e1bedecd24cdf75c5017be84a27c238b38f15967c982b369b04c9d8d",
-    "11d2ac3e139dde710af22d38c8e159fb103ee06cd78376a713b4e51c46b6ffc7",
     "ce8697c5a9f9ce80215041d5b1bbc63b316c466b2d52215f432fb815afaf8b83",
     "1b458672f535e0024e3b3573c2a8ec4007a2d36b78f9dd60243a2fa9b88d5303",
     "1600b1e78310b031f74a1ce792275d56900a75b852b2b3ee4f9c0acbfc41780e",
@@ -8002,16 +7997,14 @@
     "46100ae6761233c4dcb919aa8f910f5a676d410ec6061f43d2184623c2b5bf7e",
     "6ca6a40d6d55eaf70903aaffba58b461548b7421692b3f5cf7f34e0def27644f",
     "6c9b3b2dcfa04d6e5ad8858fd1ad1ad74dd336d46e60c942112331a5112c43fb",
-    "4e127df3d7cd2deabe2d9d5948697bd830ece26334abaea075a92c02a614763f"
+    "4e127df3d7cd2deabe2d9d5948697bd830ece26334abaea075a92c02a614763f",
+    "10df7321385f98a76f326b512ff73fbbc8bdf9dd23fb435b6e5e8374cd44e56c",
+    "72b81750d58eaf044dba1a9295622a27ca8afeacb1d6aa3a356503fcc638fd1c",
+    "302ab6f2a9481272b0adf39416cfa657f08bfaae575242d6cb6ea48051974384",
+    "f5dca42f74c386f4bf14f520c9f2bc5fe47fcb739dbc41fdd8b92dcd1b5579ae",
+    "753454f8a262ed9ebf952158e87b0478239a9dad314541d9e00e19ccc35587a8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Soybean futures rise as outlook for South American weather turns adverse for crops",
-      "title_ko": "남미 날씨 전망이 농작물에 불리하게 변하면서 대두 선물 상승",
-      "url": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798067867
-    },
     {
       "source": "뉴시스",
       "title_en": "스페이스X, \"우크라 위성 인터넷 사용에 제한 부과했다\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "사우디 주도 연합군, 리야드 겨냥 후티 반군 드론 요격 및 파괴 성공",
       "url": "https://t.me/marketfeed/1101905",
       "ts": 1798184603
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "무역휴전 연장 하루 만에 미중 또 충돌…中 \"반도체 수출통제법 단호히 대응\"",
+      "title_ko": "무역휴전 연장 하루 만에 미중 또 충돌…中 \"반도체 수출통제법 단호히 대응\"",
+      "url": "https://www.news1.kr/world/northeast-asia/6398811",
+      "ts": 1798184632
     }
   ]
 }
