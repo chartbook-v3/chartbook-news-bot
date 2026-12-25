@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798218954,
+  "updated_at": 1798219111,
   "id_hashes": [
-    "316c2208ac3c352db1b7f5a6a7bf67c2dc08574d3662fc6b6dcb1019a64d002a",
-    "e70e7c7a97ab00e5396934a918b493d4cbe142f4d1fff535eb44597a68540ae0",
-    "ebb723ef77bcba8547e151c9ef1b6ad946290ea017a2c4546769c8a52e7574b8",
-    "9aefa85a1eef757458ba04ad9ad5c2e11acffb0d00982517ece2437499d4e6c7",
-    "9860b1ece37fc9afb69ef217d2ae3c62d4ca4cb871a3bcaabeed31bcf05c6475",
     "645acba15f7b4db843e7f612e4bc17430109a8790df38ab934fb98d8b125098f",
     "375f2c0db2edd7fadb9be5a2a05883fa7a75b438cfdafa382fe7ef6127f8ff25",
     "c93314d0c4e4894a07ab957161bb035c0bf8244b241e3bd197c71a0587b83738",
@@ -4000,13 +3995,14 @@
     "cfaf5b2936f49c7a2a92675b71c552d03c5b58418fed335e336b154cb01e3df0",
     "ddceee6af868deb92dc28e5bc1da3b7d090a75a9d0a455623cd028e626135853",
     "fb1bd4c6b92849d3d9058afb442dff0624695dadd554b3b7fe79d6a70c90983d",
-    "221792bdee23eb704dc38f2caf3f5cb0abd5dd194b0dd3c0b069127c99423baf"
+    "221792bdee23eb704dc38f2caf3f5cb0abd5dd194b0dd3c0b069127c99423baf",
+    "e61730fd02621a363475953f272ccefc09a5b6b8cd127352d3bba29a7acef75f",
+    "a559a13c743a44b8044ecf1e772b2eda8e9fc844a13872a283335915f9a673f1",
+    "ad6618fc5d33bc98a8a73267864677dfe6cb6ac474a8b22fc49a84955c4ec39d",
+    "5483fb0931794b8ebf0de8d62b0e5cde76af13b21578cfebb74fda9566197c24",
+    "b4b33bebe331d5d5097b5da4f882fedc33163c70b4dacd67cbdc57a1ba7d33ff"
   ],
   "title_hashes": [
-    "150206a868d569b190a38a331b79f95088a45407dd7032ffde27d9fbede4843c",
-    "e097a27639dcdb3c08ba557f65f8945aa4548f4ee7b5102a80079a1098bf8788",
-    "df6158d735524553b7dc8de05cabf107d156bddccc882b325b22955cacb9cf31",
-    "da1015ef8c672da207b8c45b535be9514b1609a3231f3b327c15d0072267831d",
     "e058bb4fcc47d9715ebdaf3d5539282900e8875b94670e03119f1a1955731e3d",
     "6c9e2a084e4a7b63872ac479fd20b29a3c6e951d925b7d2902e54c317158a37a",
     "14ba6d845731d27b45eb3fd3bb9b4a464061fd09a57564c1dd2b982fb57bc53e",
@@ -8002,16 +7998,13 @@
     "7cf2b97c8dc9c871bb47d0c82507d12dde5f8082f8b9072b9f4be3fc103f7970",
     "d95b5ab2b31392aed054f77afd56ecbc6dd872ba5962b95a0166ed218926ec02",
     "e67531494d88be92ff5e6f21033bcd24517d33489bbe22fb19a4db83858ae1dd",
-    "70cc9d46b17ed554a242afa57072e6ec14d049bfc470529f9e5f94d85dba5bae"
+    "70cc9d46b17ed554a242afa57072e6ec14d049bfc470529f9e5f94d85dba5bae",
+    "65946626748fa1825714d12647c7d0cc594019053bb97e325bad7c7879e653d5",
+    "9e8877a4772a3d2e6d049e499d81f3e69a1c836806b05632282c7a2905d1f17c",
+    "276b208dee1e2cc1322d4dc38cfb440482718fe77f3b92d3e2c51edd8f746e47",
+    "0ea3b5273009056f3054a196ce0c3476237916de990937f975cc9866db5c5cab"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "[특징주] 씨메스로보틱스, 100억원 추가 투자 유치 소식에 7%대 강세",
-      "title_ko": "[특징주] 씨메스로보틱스, 100억원 추가 투자 유치 소식에 7%대 강세",
-      "url": "https://biz.chosun.com/stock/stock_general/2026/12/24/HX2QODFJEZG5NJIABACSM3PP7Y/",
-      "ts": 1798073547
-    },
     {
       "source": "연합뉴스",
       "title_en": "한울원전 1호기 디젤발전기 성능시험…\"연기 방출·소음\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "머스크 \"제1원칙 기반 C/C++ 기술 스택, 효율성 우위 입증 중\"",
       "url": "https://wallstreetcn.com/livenews/3221072",
       "ts": 1798218800
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: BANKS FACE \"ONSLAUGHT\" OF AI CYBERATTACKS, FT REPORTS.",
+      "title_ko": "파이낸셜타임스 \"은행권, AI 활용 사이버 공격 급증 직면\"",
+      "url": "https://t.me/marketfeed/1101968",
+      "ts": 1798219045
     }
   ]
 }
