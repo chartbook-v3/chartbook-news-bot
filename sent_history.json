@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798208467,
+  "updated_at": 1798208624,
   "id_hashes": [
-    "87716b4b1c46b5fba4136be3b1b633cafa9e2b8ff586494b018a427b82a42260",
-    "b7746a8167411bb710bd1cd6a161ddf3de8f157be5440816d36f0a91b2572354",
     "8fd6e4d38eb84c91af2dd319d279186befa24dd361061f42f7f9cf9ec0f504f1",
     "981e59b1d1083a9bd48e6f77cea4fc3a28031d6e10e14e3896fa73a487d55a25",
     "bce48b2544c72d16c922e113cb67d598649f4b5d4b5a6fa53fa664e30c418486",
@@ -4000,11 +3998,11 @@
     "3d40b516264bfd706c9d176c62d73da02a3f98624c9c84edec8cf36915ae24fc",
     "6540b0582e2a29cb8c3a67b47e8d0df921ed2a28d7cb0b4782a6b59953d2f6b6",
     "5495f5f0c30af6359c05bf465086a689f9faa8253678035f8460408291cdc690",
-    "f9b3aec1c76729693ca1327ca0a9cb12ece000b00bf4bccf11de3c899f6a0da7"
+    "f9b3aec1c76729693ca1327ca0a9cb12ece000b00bf4bccf11de3c899f6a0da7",
+    "42ebc09204b5ac514ab73f6cdd385ffacb38a8870c68bb258c8d67d12a5d9c05",
+    "c1a8f0b18b7087f0a25c18bf84aaf85477aaaf86fc028e9d9c78ea4836f50c9e"
   ],
   "title_hashes": [
-    "060555644d76d1aee32adbfb741f75045660657203f36cab384c3160ecc7106f",
-    "a20b99a318180545e758c6aa309cd698cf10ce093696d3526212e38ade03228b",
     "5e5bd80d13d63859256d2e9b36379af99bc386f36243cedb36bc32b802aee734",
     "307fc4c2d4221148b9b5c3c99dfc2022366596117ce9dbb9ad6769c2922f1330",
     "176f9a87ec94f6a6189b3da17f2af14a1e10b7ee4af8939e2bc6807ec8e9e5e7",
@@ -8002,16 +8000,11 @@
     "7e62cc7634a8b400aa357ed154acf97b5201cb8c36a17d63463a638eba728856",
     "9da1c46a41ec4db7a764dbf808bb0ea02818949a4f90ffa97d032bbc43c16f0d",
     "69d2034987c0b60de7c3332b6b43bfe89f48a76b3d75d441d7eb455908c6614e",
-    "68e2a85bc26569ca1603c8acb507d12071a750381575fa4f886da8e8859eca6f"
+    "68e2a85bc26569ca1603c8acb507d12071a750381575fa4f886da8e8859eca6f",
+    "3877ad15af5b0e8e40a77d50cad2da14627e1f0bc85ea33919c238779c65bdc5",
+    "4985c984296f92e1541e4bb2496a582aabd02bb5311a2c81aeb4b46d3ce9e69a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "KB證 \"삼전닉스, 분리과세 확대에 재평가…자사주 소각 늘 듯\"",
-      "title_ko": "KB證 \"삼전닉스, 분리과세 확대에 재평가…자사주 소각 늘 듯\"",
-      "url": "https://www.news1.kr/finance/general-stock/6397393",
-      "ts": 1798072126
-    },
     {
       "source": "MarketFeed",
       "title_en": "SAUDI CIVIL DEFENCE WARNS OF POTENTIAL DANGER IN EASTERN PROVINCE",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 정부 \"신규 정유 설비 도입으로 연료 공급 확대 전망\"",
       "url": "https://wallstreetcn.com/livenews/3221026",
       "ts": 1798208251
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "芬兰称俄“巡航导弹”或无意进入其领空",
+      "title_ko": "핀란드 \"러시아 순항미사일, 영공 무단 진입 가능성\"",
+      "url": "https://wallstreetcn.com/livenews/3221028",
+      "ts": 1798208623
     }
   ]
 }
