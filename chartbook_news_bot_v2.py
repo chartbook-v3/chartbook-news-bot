@@ -97,6 +97,42 @@ logging.basicConfig(
 )
 logger = logging.getLogger("ChartBookNewsBotV2")
 
+_REDACT_PATTERNS = (
+    (re.compile(r"bot\d+:[A-Za-z0-9_-]+"), "bot[REDACTED]"),
+    (re.compile(r"\b\d{6,}:[A-Za-z0-9_-]{20,}\b"), "[REDACTED_TG_TOKEN]"),
+    (re.compile(r"AIza[0-9A-Za-z_-]{20,}"), "[REDACTED_API_KEY]"),
+    (re.compile(r"AQ\.[0-9A-Za-z_-]{20,}"), "[REDACTED_API_KEY]"),
+    (re.compile(r"gh[pousr]_[0-9A-Za-z]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"github_pat_[0-9A-Za-z_]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"([?&]key=)[^&\s\"']+"), r"\1[REDACTED]"),
+)
+
+
+def redact_secrets(text: object) -> str:
+    s = str(text or "")
+    if not s:
+        return ""
+    for pat, repl in _REDACT_PATTERNS:
+        s = pat.sub(repl, s)
+    for env_key in ("TELEGRAM_BOT_TOKEN", "GEMINI_API_KEY", "DIGEST_GEMINI_API_KEY", "RELAY_GH_TOKEN"):
+        val = os.getenv(env_key, "").strip()
+        if len(val) >= 8 and val in s:
+            s = s.replace(val, "[REDACTED]")
+    return s
+
+
+class _SecretRedactingFilter(logging.Filter):
+    def filter(self, record: logging.LogRecord) -> bool:
+        try:
+            record.msg = redact_secrets(record.getMessage())
+            record.args = ()
+        except Exception:
+            pass
+        return True
+
+
+logger.addFilter(_SecretRedactingFilter())
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -1021,6 +1057,33 @@ class HistoryStore:
             }
         )
 
+    def merge_remote_dict(self, remote_data: dict) -> None:
+        if not isinstance(remote_data, dict):
+            return
+        cutoff = int(time.time()) - (HISTORY_RETENTION_DAYS * 86400)
+        merged_ids = list(
+            dict.fromkeys((remote_data.get("id_hashes") or []) + self.id_hashes_list)
+        )[-4000:]
+        merged_titles = list(
+            dict.fromkeys((remote_data.get("title_hashes") or []) + self.title_hashes_list)
+        )[-4000:]
+        seen_art_keys: set[tuple[str, str]] = set()
+        merged_articles: list[dict] = []
+        for art in (remote_data.get("recent_sent_articles") or []) + self.recent_sent_articles:
+            if not isinstance(art, dict) or int(art.get("ts", 0) or 0) < cutoff:
+                continue
+            key = (str(art.get("url") or "").strip(), str(art.get("title_ko") or "").strip())
+            if key in seen_art_keys:
+                continue
+            seen_art_keys.add(key)
+            merged_articles.append(art)
+        merged_articles.sort(key=lambda x: int(x.get("ts", 0) or 0))
+        self.id_hashes_list = merged_ids
+        self.title_hashes_list = merged_titles
+        self.id_hashes = set(merged_ids)
+        self.title_hashes = set(merged_titles)
+        self.recent_sent_articles = merged_articles[-1000:]
+
 
 # ==============================================================================
 # 5. Google News RSS 리디렉션 -> 1:1 정식 원문(Canonical) URL + 3단계 실제 발행시각 검증
@@ -1526,10 +1589,11 @@ def _translate_with_gemini(text: str, is_x_vip: bool = False) -> str | None:
         if now < _GEMINI_MODEL_COOLDOWN.get(model, 0.0):
             continue
         try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-            resp = requests.post(url, json=payload_fast, verify=False, timeout=(3, 6))
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+            gem_headers = {"x-goog-api-key": api_key}
+            resp = requests.post(url, headers=gem_headers, json=payload_fast, verify=False, timeout=(3, 6))
             if resp.status_code == 400 and "thinking" in resp.text.lower():
-                resp = requests.post(url, json=payload_fallback, verify=False, timeout=(3, 6))
+                resp = requests.post(url, headers=gem_headers, json=payload_fallback, verify=False, timeout=(3, 6))
 
             if resp.status_code == 200:
                 translated = _extract_gemini_text(resp.json(), multi_sentence=is_x_vip)
@@ -1806,6 +1870,12 @@ def format_telegram_message(item: dict, style: int = DEFAULT_STYLE) -> str:
     safe_cat = html.escape(item.get("category", "주요속보"))
     safe_title = html.escape(item["title_ko"])
     safe_url = html.escape(item["final_url"], quote=True)
+    if len(safe_title) > 3800:
+        cut = safe_title[:3780]
+        amp_idx = cut.rfind("&")
+        if amp_idx != -1 and ";" not in cut[amp_idx:]:
+            cut = cut[:amp_idx]
+        safe_title = cut.rstrip() + "..."
 
     if style == 1:
         return (
@@ -2032,24 +2102,61 @@ COMPANION_BOTS = [
 RELAY_CIPHERTEXT_HEX = "d98d1546754122c8f7bbcbc55d90fb4efcf8884f1dcd0f3b02e7809e1ea66cb9a6c84dd8b70a1e84"
 
 
-def git_push_history_in_actions():
+def sync_latest_history_from_origin(store: HistoryStore) -> None:
+    try:
+        subprocess.run(["git", "fetch", "origin", "main"], check=False)
+        remote_show = subprocess.run(
+            ["git", "show", "origin/main:sent_history.json"],
+            check=False,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        if remote_show.returncode == 0 and remote_show.stdout.strip():
+            remote_data = json.loads(remote_show.stdout)
+            store.merge_remote_dict(remote_data)
+            store.save()
+    except Exception as e:
+        logger.warning(f"초기 원격 히스토리 동기화 예외: {redact_secrets(e)}")
+
+
+def git_push_history_in_actions(store: HistoryStore | None = None):
     try:
         subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=False)
         subprocess.run(["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"], check=False)
-        subprocess.run(["git", "add", "sent_history.json"], check=False)
-        diff_res = subprocess.run(["git", "diff", "--staged", "--quiet"], check=False)
-        if diff_res.returncode != 0:
+        for _ in range(2):
+            subprocess.run(["git", "fetch", "origin", "main"], check=False)
+            if store is not None:
+                remote_show = subprocess.run(
+                    ["git", "show", "origin/main:sent_history.json"],
+                    check=False,
+                    capture_output=True,
+                    text=True,
+                    encoding="utf-8",
+                )
+                if remote_show.returncode == 0 and remote_show.stdout.strip():
+                    try:
+                        store.merge_remote_dict(json.loads(remote_show.stdout))
+                        store.save()
+                    except Exception:
+                        pass
+            subprocess.run(["git", "add", "sent_history.json"], check=False)
+            diff_res = subprocess.run(["git", "diff", "--staged", "--quiet"], check=False)
+            if diff_res.returncode == 0:
+                return
             subprocess.run(["git", "commit", "-m", "chore: update sent_history.json [skip ci]"], check=False)
             pull_res = subprocess.run(["git", "pull", "--rebase", "origin", "main"], check=False)
             if pull_res.returncode != 0:
                 subprocess.run(["git", "rebase", "--abort"], check=False)
-                logger.warning("Git pull --rebase 실패로 rebase 중단 (Step 5에서 재시도)")
-                return
+                subprocess.run(["git", "reset", "--hard", "origin/main"], check=False)
+                continue
             push_res = subprocess.run(["git", "push"], check=False)
             if push_res.returncode == 0:
-                logger.info("GitHub 저장소에 최신 sent_history.json 동기화 완료")
+                logger.info("GitHub 저장소에 최신 sent_history.json 병합 동기화 완료")
+                return
+            subprocess.run(["git", "reset", "--hard", "origin/main"], check=False)
     except Exception as e:
-        logger.warning(f"Git 동기화 예외: {e}")
+        logger.warning(f"Git 동기화 예외: {redact_secrets(e)}")
 
 
 def ensure_companion_bots_running(headers: dict):
@@ -2143,16 +2250,18 @@ def ensure_3h_news_digest_running(headers: dict):
 
 
 def trigger_next_github_workflow():
-    if not TELEGRAM_BOT_TOKEN:
+    gh_token = os.getenv("RELAY_GH_TOKEN", "").strip()
+    if not gh_token and not TELEGRAM_BOT_TOKEN:
         return
     try:
-        tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
-        key = (
-            hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
-            + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
-        )
-        enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
-        gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8")
+        if not gh_token:
+            tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
+            key = (
+                hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
+                + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
+            )
+            enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
+            gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8").strip()
 
         headers = {
             "Authorization": f"Bearer {gh_token}",
@@ -2219,6 +2328,8 @@ def main():
     args = parser.parse_args()
 
     store = HistoryStore(HISTORY_JSON_PATH)
+    if args.once and os.getenv("GITHUB_ACTIONS") == "true" and not args.dry_run:
+        sync_latest_history_from_origin(store)
 
     logger.info("=================================================================")
     logger.info(f"🚀 ChartBook News Bot v2 가동 (시안 {args.style}번 | 실시간 {args.max_age}분 타임락)")
@@ -2259,7 +2370,7 @@ def main():
             except Exception as e:
                 logger.error(f"Actions 스캔 루프 예외 (릴레이는 계속 진행): {e}")
             finally:
-                git_push_history_in_actions()
+                git_push_history_in_actions(store)
                 trigger_next_github_workflow()
         else:
             run_cycle(store, style=args.style, max_age_minutes=args.max_age, dry_run=args.dry_run)

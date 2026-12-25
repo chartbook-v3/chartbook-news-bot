@@ -105,6 +105,29 @@ load_local_env()
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@Chartbooknews").strip()
 
+_REDACT_PATTERNS = (
+    (re.compile(r"bot\d+:[A-Za-z0-9_-]+"), "bot[REDACTED]"),
+    (re.compile(r"\b\d{6,}:[A-Za-z0-9_-]{20,}\b"), "[REDACTED_TG_TOKEN]"),
+    (re.compile(r"AIza[0-9A-Za-z_-]{20,}"), "[REDACTED_API_KEY]"),
+    (re.compile(r"AQ\.[0-9A-Za-z_-]{20,}"), "[REDACTED_API_KEY]"),
+    (re.compile(r"gh[pousr]_[0-9A-Za-z]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"github_pat_[0-9A-Za-z_]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"([?&]key=)[^&\s\"']+"), r"\1[REDACTED]"),
+)
+
+
+def redact_secrets(text: object) -> str:
+    s = str(text or "")
+    if not s:
+        return ""
+    for pat, repl in _REDACT_PATTERNS:
+        s = pat.sub(repl, s)
+    for env_key in ("TELEGRAM_BOT_TOKEN", "DIGEST_GEMINI_API_KEY", "GEMINI_API_KEY", "GITHUB_TOKEN"):
+        val = os.getenv(env_key, "").strip()
+        if len(val) >= 8 and val in s:
+            s = s.replace(val, "[REDACTED]")
+    return s
+
 
 def strip_emojis(text: str) -> str:
     if not text:
@@ -397,12 +420,13 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
     for key_label, api_key in api_keys:
         for model in models:
             try:
-                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
-                resp = requests.post(url, json=payload_fast, verify=False, timeout=(6, 45))
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+                gem_headers = {"x-goog-api-key": api_key}
+                resp = requests.post(url, headers=gem_headers, json=payload_fast, verify=False, timeout=(6, 45))
                 if resp.status_code == 400 and "thinking" in resp.text.lower():
-                    resp = requests.post(url, json=payload_budget0, verify=False, timeout=(6, 45))
+                    resp = requests.post(url, headers=gem_headers, json=payload_budget0, verify=False, timeout=(6, 45))
                 elif resp.status_code == 400:
-                    resp = requests.post(url, json=payload_minimal_plain, verify=False, timeout=(6, 45))
+                    resp = requests.post(url, headers=gem_headers, json=payload_minimal_plain, verify=False, timeout=(6, 45))
 
                 if resp.status_code == 200:
                     data = resp.json()
@@ -417,9 +441,9 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
                         return parsed
                     print(f"[WARN] {model} ({key_label}) returned unparseable JSON.")
                 else:
-                    print(f"[WARN] {model} ({key_label}) HTTP {resp.status_code}: {resp.text[:160]}")
+                    print(f"[WARN] {model} ({key_label}) HTTP {resp.status_code}: {redact_secrets(resp.text[:160])}")
             except Exception as e:
-                print(f"[WARN] {model} ({key_label}) exception: {e}")
+                print(f"[WARN] {model} ({key_label}) exception: {redact_secrets(e)}")
 
     return None
 
@@ -510,11 +534,28 @@ def render_brief(
             total_selected += 1
 
         if sec_lines:
+            sec_header = f"<b>{html.escape(sec_name)}</b>"
+            cur_len = sum(len(x) for x in lines) + max(0, len(lines) - 1)
+            # 최소 1개 항목을 포함할 공간이 있을 때만 섹터 추가 (HTML 태그 중간 절단 원천 방지)
+            needed_first = 1 + 0 + 1 + len(sec_header) + 1 + len(sec_lines[0])
+            if cur_len + needed_first > 4050:
+                total_selected -= len(sec_lines)
+                break
             lines.append("")
-            lines.append(f"<b>{html.escape(sec_name)}</b>")
-            lines.extend(sec_lines)
+            lines.append(sec_header)
+            cur_len += 2 + len(sec_header)
+            kept = 0
+            for sl in sec_lines:
+                if cur_len + 1 + len(sl) > 4050:
+                    break
+                lines.append(sl)
+                cur_len += 1 + len(sl)
+                kept += 1
+            if kept < len(sec_lines):
+                total_selected -= (len(sec_lines) - kept)
+                break
 
-    msg = "\n".join(lines)[:4050]
+    msg = "\n".join(lines)
     return msg, total_selected
 
 
@@ -547,10 +588,10 @@ def send_telegram_html(msg: str, dry_run: bool = False) -> bool:
                 wait_s = r.json().get("parameters", {}).get("retry_after", 5)
                 time.sleep(wait_s + 1)
                 continue
-            print(f"[ERROR] Telegram HTTP {r.status_code}: {r.text[:200]}")
+            print(f"[ERROR] Telegram HTTP {r.status_code}: {redact_secrets(r.text[:200])}")
             return False
         except Exception as e:
-            print(f"[WARN] Telegram exception ({attempt + 1}/3): {e}")
+            print(f"[WARN] Telegram exception ({attempt + 1}/3): {redact_secrets(e)}")
             time.sleep(2)
     return False
 

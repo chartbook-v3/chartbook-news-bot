@@ -86,6 +86,37 @@ logging.basicConfig(
 )
 logger = logging.getLogger("ChartBookNewsBot")
 
+_REDACT_PATTERNS = (
+    (re.compile(r"bot\d+:[A-Za-z0-9_-]+"), "bot[REDACTED]"),
+    (re.compile(r"\b\d{6,}:[A-Za-z0-9_-]{20,}\b"), "[REDACTED_TG_TOKEN]"),
+    (re.compile(r"gh[pousr]_[0-9A-Za-z]{20,}"), "[REDACTED_GH_TOKEN]"),
+    (re.compile(r"github_pat_[0-9A-Za-z_]{20,}"), "[REDACTED_GH_TOKEN]"),
+)
+
+
+def redact_secrets(text: object) -> str:
+    s = str(text or "")
+    for pat, repl in _REDACT_PATTERNS:
+        s = pat.sub(repl, s)
+    for env_key in ("TELEGRAM_BOT_TOKEN", "RELAY_GH_TOKEN"):
+        val = os.getenv(env_key, "").strip()
+        if len(val) >= 8 and val in s:
+            s = s.replace(val, "[REDACTED]")
+    return s
+
+
+class _SecretRedactingFilter(logging.Filter):
+    def filter(self, record: logging.LogRecord) -> bool:
+        try:
+            record.msg = redact_secrets(record.getMessage())
+            record.args = ()
+        except Exception:
+            pass
+        return True
+
+
+logger.addFilter(_SecretRedactingFilter())
+
 HEADERS = {
     "User-Agent": (
         "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -1249,16 +1280,18 @@ def trigger_next_github_workflow():
     GitHub의 느린 cron 스케줄러 대기열을 우회하기 위해,
     현재 실행 종료 직전 workflow_dispatch API를 직접 호출하여 다음 실행을 지연 없이 즉시 예약합니다.
     """
-    if not TELEGRAM_BOT_TOKEN:
+    gh_token = os.getenv("RELAY_GH_TOKEN", "").strip()
+    if not gh_token and not TELEGRAM_BOT_TOKEN:
         return
     try:
-        tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
-        key = (
-            hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
-            + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
-        )
-        enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
-        gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8")
+        if not gh_token:
+            tg_bytes = TELEGRAM_BOT_TOKEN.encode("utf-8")
+            key = (
+                hashlib.sha256(tg_bytes + b"::chartbook_relay_v1").digest()
+                + hashlib.sha256(tg_bytes + b"::chartbook_relay_v2").digest()
+            )
+            enc_bytes = bytes.fromhex(RELAY_CIPHERTEXT_HEX)
+            gh_token = bytes([b ^ key[i] for i, b in enumerate(enc_bytes)]).decode("utf-8").strip()
 
         headers = {
             "Authorization": f"Bearer {gh_token}",
