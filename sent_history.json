@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798238909,
+  "updated_at": 1798239058,
   "id_hashes": [
-    "55ccb61b78d177fef477565c0cacc179ab994308d97764ab8fa92b388d149bb9",
-    "2b55667822c4eca21aeed8066e844bf88cd4f5a033c72623c80feec2b3269ca9",
     "bf00b03df40b7d7a9e2bddc88811de1dec373ac0d1866347a609d7906ccebba6",
     "fde98bca76bde673c362e0e6bd413cdaa8b2613f496242ecb3f5a6a29fd82b7f",
     "b32647972923076f7b5d701bff7bf5c021e1ebe0d3610976e2e9e60e0d23c573",
@@ -4000,11 +3998,11 @@
     "b5ffef5cc210f63134333dd12593089dc31f78ae036ff186ff80fdb7907aff33",
     "e71a8ba3062bce0c64b61709e705855416567e3d3184412be3322bf07f455874",
     "e4b6171385d6a66ab81ff19d29686565ba65175c341fabd5fe13ac874755e6ad",
-    "a910fa6d2a922a77a584131eeb01062b3e8bb261504390f8b62b59f892f770a8"
+    "a910fa6d2a922a77a584131eeb01062b3e8bb261504390f8b62b59f892f770a8",
+    "b2010e11b3900f7de9a44b43930151710d1f5b86f1163321955a8ab79053bab0",
+    "09b7d97c18ef10024cf3c7142d3b3035a96d10f0c6cb53c3d875deef125b604e"
   ],
   "title_hashes": [
-    "c1f28f38894a310221be7fbb76a1265824a365e4736be4c515c126d0e2d08f9d",
-    "2040df7260db622282ef62088632962442820953aa1e6e11fd482e90eda4b9ce",
     "3ad636ffdaac451236b1e5f3b336eb0e225869d661c7601df4de91bdbf5cb428",
     "f12643b898d32c09d7db9cf7d728b273ae5e0f4e29df1d2f1bc88c06042e39c4",
     "4fec19e3b72c793c3cab092ba06f8832195a474dcb48ff455a21b1f4665ab6dd",
@@ -8002,16 +8000,11 @@
     "b242e5bd4af8d98e291c16f4f579d9ada3e6f7ff6be345f7cdfaa70a697bc9f9",
     "e2f8826fc8ba4eadfddf710325c20ac64a382ec2a6a3f202e87ca564dc78f4a6",
     "5886079c802fddcd3ea685559eef61920ea252701913e1388fb664247e7d4225",
-    "763baf801d28afd4af1d348631578756d6c145859c94c6220d47123c2325ad7d"
+    "763baf801d28afd4af1d348631578756d6c145859c94c6220d47123c2325ad7d",
+    "ace08b450810103d1c43a735bf85fe6b5641637e1e957e20671c232323f7cdc0",
+    "b23e07c6f35fda1c7056776c77c270887d12e251e998fa722779283ada3fc9d1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Tesla wins EU L2 exemption as Mercedes, BMW hold back",
-      "title_ko": "Tesla, Mercedes, BMW의 보류로 EU L2 면제 획득",
-      "url": "https://www.digitimes.com/news/a20261224PD205/eu-tesla-bmw-europe-2027.html",
-      "ts": 1798074359
-    },
     {
       "source": "DigiTimes",
       "title_en": "Shanghai offers AI one-person startups monthly CNY5,000 token subsidies",
@@ -15004,6 +14997,13 @@
       "title_ko": "월마트, 온라인 쇼핑객 대상 '애플페이' 도입 재개 추진",
       "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
       "ts": 1798238103
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
+      "title_ko": "이란, 유조선 2척 추가 피격… 당일 총 6척 피해 (PRESS TV)",
+      "url": "https://wallstreetcn.com/livenews/3221111",
+      "ts": 1798238931
     }
   ]
 }
