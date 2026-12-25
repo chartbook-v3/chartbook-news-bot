@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798181265,
+  "updated_at": 1798181418,
   "id_hashes": [
-    "106e45aa43f5bcdba73f117b377bd554def35e7d40d3d130585b9c640e43d2e1",
-    "bb32967056bbeddb37be163ffbf8a586980e2802663c4821245213153a311621",
-    "25e5903e579ccdebff7a4b09fa48bc6bf937193374e7b043e31aee20bae2eff5",
     "96684208bddc7b5af9a0228056c94705a809ba73a2a38a1663181a393e7e23b5",
     "87a29f45346a0d6af499e84490f40c5d6ac6df82b74adf5bb0a8afe07fdd1795",
     "c294a06c7c68a61cbe6475b3e286932317c03b0c0e0f426b34a695ee1bdf40fb",
@@ -4000,12 +3997,12 @@
     "39a260d3aaadf01644c7f86870ab58b7e642020e9a1e494cc58b48001692dfab",
     "07640863a7443422df15df84f3f8da21dd18da3611fe3d0335943afbc3d57d83",
     "d524c78b2d03ed9de6537209979ddb1afb32416f6e6e18e31037d445fe0d3b62",
-    "6b3be3b9edc9c18f3e90530d788c62e8171d630baa6367d61390128494891c1b"
+    "6b3be3b9edc9c18f3e90530d788c62e8171d630baa6367d61390128494891c1b",
+    "9c3cd25a6698baaee979d2dbbf5b271fcfa1307d0ff821ac67c85f950ceb87d0",
+    "121b1033070f8757d1929f05c84772f5001625a53fcebb7bfa4cd9978af9a5a1",
+    "b833714426e3fd960f30ae4639a239a59f36041d3b2730281ae7f6c3b597c1e8"
   ],
   "title_hashes": [
-    "c3a7e13baabe94961c03437c20002a0e33fa1f6885af827d2c024a5d07f48d50",
-    "f735f32404ffa8497f58ad82cbb3d7311c338502cb742f1554b9decd2ac3b255",
-    "71729c6e514c4c7e8689b6a71ce1be697059c83ed60cb5bd357cfbc42d1ce3ba",
     "3b7a4b5a8a4ddb605f13f77223c1e895cc8bf43dd45047241fa973a978caacce",
     "19c962e813eea7736f15dce1574d0ae04907db19837221b98ca83dc66b268df8",
     "ff395a84eaaa02e8d092eed8af54e2de5430dd0825f1a72ab7bf6f8c903b059e",
@@ -8002,16 +7999,12 @@
     "991d55a4b89742aee0954b64cd8b8b5091e7068e3f20e857f08e4c317a991c15",
     "01a00f7710259433a2af9819941fc785f4051557d3d6db56e8451eb68396781f",
     "0e1a16daad5e362c128f5d938f7bf61615ecd6b34ecec91b7937541bf8b252ac",
-    "ae0e98430f74c4dbf83ef9b341687e28e4e4da1e9cad739fb74322deec893ffc"
+    "ae0e98430f74c4dbf83ef9b341687e28e4e4da1e9cad739fb74322deec893ffc",
+    "b56326a91d3919a2da8109254a831bcde2352ab6d08d948e27b28e4929427bbb",
+    "9d761850f864519efbc6e472f328ad0ca4a73c30c4c32690d1a1aa8260df7832",
+    "cd3e38b3b5e3d2e61f7a2ed9a35c5700399e3a1cf00a8d9c322e10a241047e8b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "DXL board reaffirms opposition to FullBeauty merger ahead of vote",
-      "title_ko": "DXL 이사회, 투표에 앞서 FullBeauty 합병 반대 재확인",
-      "url": "https://www.streetinsider.com/Corporate+News/DXL+board+reaffirms+opposition+to+FullBeauty+merger+ahead+of+vote/27513901.html",
-      "ts": 1798067398
-    },
     {
       "source": "매일경제",
       "title_en": "알리바바서 엔비디아 최신칩 사용확증 찾은 청년…\"우연히 발견\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 외무부 \"일본의 공격 능력 확대 등 행보 좌시하지 않을 것\"",
       "url": "https://wallstreetcn.com/livenews/3220752",
       "ts": 1798181051
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美国议员要求调查SpaceX限制乌军方使用“星链”一事，马斯克愤怒回应",
+      "title_ko": "미 의회, 우크라이나군 스타링크 제한 조사 요구…머스크 강력 반발",
+      "url": "https://wallstreetcn.com/livenews/3220754",
+      "ts": 1798181356
     }
   ]
 }
