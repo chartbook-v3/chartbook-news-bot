@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798180033,
+  "updated_at": 1798180186,
   "id_hashes": [
-    "be198d40ec78aa5ba70b44910afc322340872b4c07e0fbc261042bb05fb54928",
-    "72abd09c65ee30af0134dbb885b40862524c9ac42b9045216beb4ceae7a85c72",
-    "dfccbbf638ca69500a1d205a4380ccd33449ac30456248ab4c721603560ceb54",
-    "cc4b29fbb87325fc4d69eb3e8f97ee1e7659e020540290e41e1aa898493a1f17",
     "d33aa5fb231c82c0990c19e303610c972a3e7254024db34e477d0f871dd1bd08",
     "25d14b28f52ee4680da15d0853dac5ecf38243aee8203056782d7394e87c8d2a",
     "a4a586cb3d0901e859f061ee7f3c68cc6e227ca3c53ac133b24ed2975bd80b7e",
@@ -4000,14 +3996,13 @@
     "1d4c161e53b16284ccaa5070b304895c6d328eb361d8877a01bd8a79ab277149",
     "f238d0be6c278bde18b86f6787e9d8db8769ec0ec8456908a3632cab9f7a0f66",
     "6d3c09ed1037fa42407aade0630159f3d000ede181b93af46475b0d8faab8645",
-    "6e6693c5f7e77cb88be0e423ec187062299dd2d440e97cb7b04ab46064c07d64"
+    "6e6693c5f7e77cb88be0e423ec187062299dd2d440e97cb7b04ab46064c07d64",
+    "ecd6d89b76bb6371afc962c77057aa0c5d638216fc5329afde7bd81cbd1683c4",
+    "b5795a54dcc205a9a5de3ccba65e5437bf75177582197d2ba12439868f4f0f57",
+    "5000f098a410b5fba02c4644bc86bc969dcaf8f2910a02a6f42bdd00b794ac3e",
+    "845214fb9aa552e373b0b7592e6cea3807f5f70533c920db2d79d099fef2d195"
   ],
   "title_hashes": [
-    "bcbdb14a16947badc624265cedd1d2f4423d7988f12c179e8f744e4964cbf5d2",
-    "5273fd3a40d358b50b650420aa9c8a7a9eedb2e294f361f44653bed91d41e020",
-    "c04589aaf16bdc400cee13c4fa623b98ae5bc85f27514db682fbec882c5376fb",
-    "5c2e4bcd5a0ae055f38c8e582b4f0ab7108271ebc44d4130575b222c3ed4ab75",
-    "b1e83e8ee7364f77d0e9964acd2bc67cc4625e13bbf88ee4f404973227e990f3",
     "54142b226a9fb85580cdf3411f5f449a5830878420d1f013e4daa6a57977a154",
     "96d8b41b49d3ca791e15bcab9d66f172e586d2af337a102a88130d2a639393bf",
     "29c56b968b0a65b56d87cb87a07d9ef380589e622056976078e72e5844ac224d",
@@ -8002,16 +7997,14 @@
     "8bb893260fae1c0fba4d157d9fe5fad7e212f601c3b31ad1a1d35d53efa93300",
     "63f07d18628b46f8bdf69251f2475f64c09f7ef715fd9a9d3246a8648fef8f58",
     "f6b6ca3c15715fa5c51bc75ff05a4f2814b0f368f9a9735a09b3489c717c54b6",
-    "fb7969a96635ed136c5eb35050df6d69ce0726f2428c8fadc1a2d3c073c0d000"
+    "fb7969a96635ed136c5eb35050df6d69ce0726f2428c8fadc1a2d3c073c0d000",
+    "f58d700fa05499a5feb14cce4307753488765db5ed9573c2de369e1b58ea8cbc",
+    "b81feef160a70faa0754733a924aeedc53185f1c0d8db69e4e12569bbd8a2be4",
+    "c4d3084503c65733894f0d19a63c9f59aad7c14f9b00c6d83baa30c6fd0fe98f",
+    "be4427da007bf5cd9e52f95c6abe7c24953906a2f891c3f92c4a5bb4a5d90364",
+    "b4d2ddda17ed5177f9e84483ba4584a4f2d8b63e6b5c12f626267034d3e19588"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "https://x.com/MarketNews_Feed",
-      "title_ko": "https://x.com/MarketNews_Feed",
-      "url": "https://t.me/marketfeed/1101549",
-      "ts": 1798066844
-    },
     {
       "source": "매일경제",
       "title_en": "엔비디아, 허깅페이스 인수로 로봇사업까지 확보",
@@ -15004,6 +14997,13 @@
       "title_ko": "'시총 2803조원' 앤트로픽, 상장 후 최고가…스페이스X '11조원' 턱밑 추격",
       "url": "https://www.hankyung.com/article/202612252081i",
       "ts": 1798179969
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "俄称挫败乌情报部门在莫斯科对俄高级军官的恐袭图谋",
+      "title_ko": "러시아, 모스크바 내 러시아 고위 장교 대상 우크라이나 정보당국 테러 기도 저지 발표",
+      "url": "https://wallstreetcn.com/livenews/3220748",
+      "ts": 1798180123
     }
   ]
 }
