@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798201388,
+  "updated_at": 1798201537,
   "id_hashes": [
-    "105d3ceee5bd3a8a2880cde435dda097aea5c90e1c6ab849e915a3dad7d571e1",
-    "01a4eb7457dfd8d504829bfab897dd2f5d16e24db92b51eef6d5b315602fd238",
     "e54d8f1bd1598282e5658d2f37fc17d4882404645eadfefa2fd7effb9265df3a",
     "1030f058a6176e3976e540f25224a9053c30a2b5776cd748891543996ad1e019",
     "417d406089498988a3e8e59aa1f55382ef4a5b7a65a66751f3bf100900361c27",
@@ -4000,11 +3998,11 @@
     "b53ebad2307ba2aabbcc892325bba0008315882b42b4f6033fde840b841d6f7f",
     "8a60defd336688ab1e91c30c0faab6053322fcf1e4997cb11e97fa8d70afba0c",
     "eac4b3704e3aa751c548bc44dfba9303cf6b9d4fc952efcaf121f6c30d10dbb5",
-    "98bab3f7dc6a08e2632f3f40f9e488d45b816823635803885692326ed6013f70"
+    "98bab3f7dc6a08e2632f3f40f9e488d45b816823635803885692326ed6013f70",
+    "c45ad14beb20a719dac2b66666ecbf48f8945657c04d623aee367cb9ee07bd79",
+    "18e1e7ccb64a10be17add0af3f054390a6ae9373f9621429fa04f4b023336363"
   ],
   "title_hashes": [
-    "64640d7dcbab3056f3c39ee11d15885a53cebb36dfce26ebe6eb289cd988ec8b",
-    "c478844193a90ab5d43905a7278472d81ae0c788cc040c91b3775fec686ba75a",
     "0b77ef9a540d35f815c83a3d4e9264a3816949115c398a9a73f59ae652d1aeb2",
     "6629918c9e3907c676e63a030b6555b3a8e7b23d0e10f1ba692edf35a79e1a8d",
     "4cea23c527aa35a4c2a6265b8255c1441087b806d9078a0d29cc03c85225339b",
@@ -8002,23 +8000,11 @@
     "4dab177efcdaee883c795352137d4aa2070429e65ecac6f0c60f1bcb1318209e",
     "8f4dfe77337a982e7f67016903c724bc1c9bfff2952886e1cd9cc53db72b5951",
     "e6fa26c9a52ae4c4b7fca4bf08b30dfe7e3df4ccf2ef732862e8c251d9ac413b",
-    "656a352ecf5fd0b5db7974f6ca1426f96fe98de4ad6d349f83ad8a6f50e7b636"
+    "656a352ecf5fd0b5db7974f6ca1426f96fe98de4ad6d349f83ad8a6f50e7b636",
+    "315bec830d9c799d3b1b73d8df3bc70d6885bf3d54cadfd778e0fea8b439c452",
+    "753a95b2401ff691249117ded12e4ef87bb86041927946753f4e650fa482d67e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "김종철, 제8대 새울원자력본부장 취임…\"안전 최우선\"",
-      "title_ko": "김종철, 제8대 새울원자력본부장 취임…\"안전 최우선\"",
-      "url": "https://www.news1.kr/local/ulsan/6396765",
-      "ts": 1798070956
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "[달러·원] 환율 0.5원 내린 1338.0원 출발",
-      "title_ko": "[달러·원] 환율 0.5원 내린 1338.0원 출발",
-      "url": "https://www.news1.kr/finance/market-exr/6397445",
-      "ts": 1798071113
-    },
     {
       "source": "연합인포맥스",
       "title_en": "\"엔비디아·코어위브 주가, 무시하기엔 너무 싸…재매수\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "中 \"반도체 수출통제 강화 땐 공급망 대혼란…전적으로 美 책임\"(종합)",
       "url": "https://www.news1.kr/world/northeast-asia/6398884",
       "ts": 1798201387
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FINLAND: WE SUMMONED THE RUSSIAN AMBASSADOR AND DEMANDED AN EXPLANATION FOR THE SERIOUS VIOLATION OF OUR AIRSPACE",
+      "title_ko": "핀란드, 러시아 대사 초치…영공 침범에 대한 해명 요구",
+      "url": "https://t.me/marketfeed/1101947",
+      "ts": 1798201474
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CHRISTMAS MORNING EXPLOSION ROCKS CRITICAL NYC POWER SUBSTATION AS COLD SNAP SWEEPS NORTHEAST",
+      "title_ko": "성탄절 아침 뉴욕 핵심 변전소 폭발 사고 발생, 북동부 한파 강타",
+      "url": "https://t.me/marketfeed/1101948",
+      "ts": 1798201477
     }
   ]
 }
