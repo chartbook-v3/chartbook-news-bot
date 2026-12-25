@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798161737,
+  "updated_at": 1798161895,
   "id_hashes": [
-    "e9febba9b22836b4303fd89a1cfad1ba531e7c1f3dad9244fcc6bbc8b7d5ee18",
-    "8b84ef18764f5e01ef119b896d0dad9ffd13da27df344dc2466fb81c6754a0a9",
-    "e21fc1a6b665172e98937d1d810a03caa962b1fdeef4d591ef9a4f6b5e680736",
     "7c7c9e17ae111d5f6b8e4b832c861f409ddd6e35a4afe8e387685b1c50113568",
     "66af57e49ac4326110ff8ff7d30015df76a6ea395b71a557005bce772ebffef7",
     "e38ad6b3c0a1625523273f8f3882abbed7fae16c220e49b493a2c0d5258d46f9",
@@ -4000,12 +3997,12 @@
     "fb488957fed0891af18ce5fae5726a2d4661bfaed7396046872bcef30ca3c83c",
     "6bf0816a21fcfbd09e94c5b50030f3b16c2af25346b1b476326de1f7dd5a9eab",
     "4dc5912e850e0c26dc8325efc046fba8f53fa8900541cef781765684c19bb2f6",
-    "8b8a0fa4314552f8865f2b7111ae29c55e8f68ccc7ea5dd902c90c59af2424ba"
+    "8b8a0fa4314552f8865f2b7111ae29c55e8f68ccc7ea5dd902c90c59af2424ba",
+    "a563b76c948f3cb6de2290a39d84538671fa6e657b0c8c06ddaaef4182305461",
+    "6d6917154c7365f844ca3ff78e1bb29ad6a1c5d82e1bd1a1aa50d7eaef67101f",
+    "69a89baf3ae93cddd5e6d53e4f57123c9c3927b094e18a5dc7ba938024ff5265"
   ],
   "title_hashes": [
-    "5b59c434bbdb292cea8cadd9597bd359007320834e6ab4ff10bfa2d5f9191e52",
-    "95407f75c6f281985311b969cda3f2de1583f08115de7072fe40f5191f979459",
-    "af68b683ea3b1b94cb529a68bd71f3b52b9a4193e3fb8395c14399e1d38af89e",
     "e754edfedfafd9cd8706c1b5f0dd2702083bfb3b108248e0ca707731082470d3",
     "25af04f55330b595c5d1b08d590ee92dbcf51f28ff33047b513e3c8713b66bf2",
     "50fce31a6895abd6d9c1d40fa7950796f7258eb7e50524f00a8a045085ee1fef",
@@ -8002,16 +7999,12 @@
     "0f6cff39492342c26c57719169c6b534c252c9a73a7e20358a5a4b35b00070b5",
     "e92440ecff6948ee58737a2db4a0b3fbeadada8e732810f1ee4cb8e606663c31",
     "0c9cd234077efbee5f1066f71ad9ef8dd8788a658f66d2b03c0e725d92d1dc60",
-    "f18ad08e3c021eadd141b8a4873f88ad7cf0543a650d65fd07597ae67378456c"
+    "f18ad08e3c021eadd141b8a4873f88ad7cf0543a650d65fd07597ae67378456c",
+    "976ed120c2d07697024b02db7cb83fbe4c84c4efce98a87aff2ddf66b0711f98",
+    "3c3ab2d1e05954815d1fed2d6af2b10ef19cb0d7b70b2a6b738c5597ea04c883",
+    "e7bb87bd1d486c71af80897b28aeaec0a3b294852ebf46ff7b8e334e7169b64b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "이데일리",
-      "title_en": "[오후장특징주]엔비디아, 앤스로픽, 코어위브",
-      "title_ko": "[오후장특징주]엔비디아, 앤스로픽, 코어위브",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01781046645681800&mediaCodeNo=257",
-      "ts": 1798062067
-    },
     {
       "source": "매일경제",
       "title_en": "씨엔에스 파마슈티컬스, 폴드로직 자산 인수…선급금 100만달러·대표 교체",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 인민은행, 1.25% 금리로 180억 위안 규모 역레포(역환매조건부채권) 매입 실시",
       "url": "https://www.financialjuice.com/News/9907768/China-central-bank-injects-18-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx",
       "ts": 1798161736
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ'S AL-ZAIDI TO VISIT JAPAN STARTING JAN. 7, KIHARA SAYS",
+      "title_ko": "키하라 관방장관 \"알 자이디 이라크 총리, 1월 7일부터 일본 방문\"",
+      "url": "https://t.me/marketfeed/1101871",
+      "ts": 1798161831
     }
   ]
 }
