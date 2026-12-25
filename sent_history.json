@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798210793,
+  "updated_at": 1798210961,
   "id_hashes": [
-    "a8ae5cf77e289f2869e10f46de87e7e82579ab949bae83faba026cfd8bca5e06",
-    "d6917b2254c6f9739995c66a9f3c71f843fd8ef2f96880f1c4931b5e19389410",
-    "685f9049562e3ea3890427931aeb99b0a973fc483b71dfc77ac760a2672b0914",
-    "8086c8a02a9c6a1daee478776f15326380beeaca3175759d993190506d3df5df",
     "146ea7418097fc50bec32520c961070420f41baa7110bdbf7b56797fc5263f81",
     "daa015166602753e8d07f798fb84b18744dcb27c43883399e90ef0b055d22410",
     "5f1fed0b89bb702caedab86799d7c8dc506701a9a6d60a2c3d565aed51eaca8f",
@@ -4000,12 +3996,13 @@
     "818e474abb5097bbb9c5e6a7461a07114ecd984e9624b62d7f0a76a09afd1b18",
     "43d39649dd3a1329d1d9b39cfc360b38ad7eece2dfe6a9f65d90919d85436c29",
     "8722a438c5586d2abf55c9f0e379e4f75321f224d8af622633761b4da6af3773",
-    "6d9a039e3c2dae78995e4914359d052a4547ec0b64687797f1de81909762a2cc"
+    "6d9a039e3c2dae78995e4914359d052a4547ec0b64687797f1de81909762a2cc",
+    "a524aef4193f58bb5aeff3f5613470333ca8f3100527787dc387aa5095dd3ace",
+    "04e4f87137d1aeae483a7bcf46d07f7673b058127ab6b7c3229e5d3c983ab419",
+    "dfed5c486ffec55f2a60f1f800ae6ff5829affd7819b7343c8f85de83080010c",
+    "e9a940aecbd3068185ea039575e4b6ccdc9c1899b48bffa76ef52f24ff3a92cb"
   ],
   "title_hashes": [
-    "6401489a4266bebff9dff7b364a9d2d7eeb2a8af1f5c392caaede5bf54c4c792",
-    "da038f74deccf3a93f45084063c03b8a86984a0e52e4fa56e0135ac5106fe7df",
-    "008843ec9183d795d48303e119ec2d3b7c417ca9375be692f70a6e638af8a579",
     "14fe7c8bc48643e7cb80d0c92968a2d9b7fbbc4f8ee4aab28e1bf554a2b17271",
     "474277f785fa691da96013cf46849203858de0b15df10f7d723abcd4fe624adf",
     "da8ebe1b6ca4b76e893b04998edfd36105ab156d6fc80ec44c07ade1919460b9",
@@ -8002,16 +7999,12 @@
     "02d851d72edb72c96f36329b618e7c7ec278b121c33eaf401438f401effff14b",
     "276e38c95dd4cb951649755ee171f4e86fa1a87dff3c7ab69b0c4bccd3b488a8",
     "7b5c9c8abb3cd505bd15a0ac76ffb72128ee14468db1e3fbdb0d8ae73feb99e2",
-    "ebd0fb3f97410baf3d6c0debddbd31bc3e07de775a823b7e164e29ce1066263b"
+    "ebd0fb3f97410baf3d6c0debddbd31bc3e07de775a823b7e164e29ce1066263b",
+    "f8590728e9a6c5fb70221e88f84b3ad067cb2f7d52b8147605dbd296dde4476c",
+    "d7b3513a8c5d2068eecf7e09949ffda083d9dc5e45b3b3b4761e9debc2e385ed",
+    "f679076af96fc282bcf1f5167a29b67f9aa2bf0591372ae32301bdb1a7a05cc6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
-      "title_ko": "[AI 고속도로] 美 최대 전력망 감시기관 \"신규 데이터센터 연결 중단해야\"",
-      "url": "https://zdnet.co.kr/view/?no=20261224091535",
-      "ts": 1798072270
-    },
     {
       "source": "디지털데일리",
       "title_en": "“美 반도체주 반등에 이틀째 상승”…코스피, 5250선서 등락",
@@ -15004,6 +14997,13 @@
       "title_ko": "사만다 우슬루바스, 신규 임명",
       "url": "https://www.theinformation.com/u/samanthauslubas",
       "ts": 1798210273
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "日本计划五年内投3700亿日元开发海底稀土，被质疑挖上来也没用",
+      "title_ko": "일본, 5년간 3,700억 엔 투입해 해저 희토류 개발 착수…경제성 논란 제기",
+      "url": "https://wallstreetcn.com/livenews/3221041",
+      "ts": 1798210900
     }
   ]
 }
