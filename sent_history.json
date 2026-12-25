@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798166936,
+  "updated_at": 1798167094,
   "id_hashes": [
-    "1b5712ea4a035f2dad7238cbb148762e101c5ded639c14015f85d386e4ce822f",
-    "0f49b74d4b5b2a26ae080f885f8ea3c4670939fad4d8c1ebef1ada5d7303e6a1",
-    "c8a1b98e9c76fe515458197ba489a8093754afc58ef6e98ea22b3358079bfdeb",
     "7328b9179b9437c0d71dece8b70ddf60fd145cfecf32b42989d6f0e6974f7dda",
     "3d21414fbbd2d16fa24ef4f13c9bedea363d004b9ba930ec4565dff0db9dec77",
     "86c8f84ffaee4bf61f7719ec6f351362e42d7af26417e81e31d0e1fd57c685f9",
@@ -4000,11 +3997,12 @@
     "270dc2ef62cb88eb7c31084f0796721cfad7ae4be643b1bdf90ce2abef682fb1",
     "959698a14449b6f6c94fad13b65ec8219224549a70d2877b833163fe5ce74e23",
     "b91fe8c4c4af9ff42e11b0bb5ecfd6e07ad4323fc63083f0e5c98481c0eda1ea",
-    "bb66ed1e6dc7e10ac04631966f25f98a129fc9e44405c619e062052228598b29"
+    "bb66ed1e6dc7e10ac04631966f25f98a129fc9e44405c619e062052228598b29",
+    "620611c377a4f60c39fcf12ff9bc1c23cba50b24a14fec966c62444966ff387a",
+    "1c6411f5efdd9c384ef12c3d31d33cf8f1cf4b2373377f42fec4fe7782650e50",
+    "86208c6b3c036c435e49e0b8e245506c1bfcda05a4c00b132bb0825d09a87cf5"
   ],
   "title_hashes": [
-    "ffd5bdc1cf00b2e87e8ef05bd574cd7a8a423e714e042ffc803d2d04fb9e3503",
-    "24951c1da04c303454ad8e4dc6358d4dd698b1079b2810099a5822b1684b78a1",
     "ed975d7c87a194171b8d70659833259f3a198b4cd53d51fa01f719f5967bab4d",
     "df1b999de632baaa12a906b09bfa12b769f7634502101fbddecaec23608c99ee",
     "e89c63057668ef0e203c330d7635780d6b24356d88aeb61bf0024cf68fcd7077",
@@ -8002,16 +8000,11 @@
     "8fdd9b7d637754f352808d916f969970df4b73191ae99b475ea7409bcacbf758",
     "7dba3e311b9e74b6cb866964ad03e2db24ac34aaddbbac392f9821758421eb6b",
     "172b0af871963b4892c964517304c4cd96f0c3b12f3cfee02a817a59c07889b0",
-    "427f2d154526cc0ae8c2729eee2d47bad7024677ca9ff7662c3835fff0a50bf8"
+    "427f2d154526cc0ae8c2729eee2d47bad7024677ca9ff7662c3835fff0a50bf8",
+    "11db82d51d7b1cf7e76100bcadabdf355bd266941025a7c53a803db88339ee58",
+    "349e6e00465f06ea54a5efdf0d7096556a49ec5ca5f72159bae9aa1a7cc1f0d3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Rare Earth Stocks Pull Back After the Bell — Here's Why",
-      "title_ko": "희토류 주식이 벨 이후 하락세를 보이고 있습니다. 그 이유는 다음과 같습니다",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64423687/rare-earth-stocks-pull-back-after-the-bell-heres-why",
-      "ts": 1798063869
-    },
     {
       "source": "딜사이트",
       "title_en": "CJ포디플렉스…국민성장펀드 대기 속 고금리 단기채로 연명",
@@ -15004,6 +14997,13 @@
       "title_ko": "용인시, 노사민정 협력 유공 고용노동부 장관 표창",
       "url": "https://www.news1.kr/local/gyeonggi/6398716",
       "ts": 1798166627
+    },
+    {
+      "source": "Barron's",
+      "title_en": "SpaceX Lands Starship Upper Stage And Booster In Major Advance",
+      "title_ko": "스페이스X, 스타십 상단부 및 부스터 회수 성공…우주 개발 중대 진전",
+      "url": "https://www.barrons.com/news/spacex-aims-to-complete-historic-starship-double-catch-957f4f9e",
+      "ts": 1798167093
     }
   ]
 }
