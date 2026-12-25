@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798190694,
+  "updated_at": 1798190872,
   "id_hashes": [
-    "d39e69bf3fbeb7d4721dd72841186f08d152b35e78def042817c580c86189e52",
-    "f63c30c1be9d63678be0e00461cd9fba69bb4c5860cd8efebb2057b5db273a0a",
     "6afcfa721eeeb5fc08fe523b4462a7b5d7f57d8fa6983a283b0dc0a8c9ce78a6",
     "5157cd48baa8f3dd26bde87810143c19088284fcaa3d09ba1b3b3e436bb2a7b4",
     "3e9d895261b70fe83bd9bb9899749269a685331a85fca3f6ce15e1cddbb84f6d",
@@ -4000,10 +3998,11 @@
     "2619a7c737b30130648274c8b03a488ed4bc1d1410649eb46bd08df32cfe1b6b",
     "98dac47bf6b742c5712b098eb9fbf81bd63469379aabdabde178aa20ef483087",
     "0d23509ad0d0cc4ab30fbbec1544c38dd5c07199e9c0d91551a9245e0edacad4",
-    "b57033e4e4cfcdfa14f8f15f735617932d4c774c5e7516d59da71b4e03b2d5c7"
+    "b57033e4e4cfcdfa14f8f15f735617932d4c774c5e7516d59da71b4e03b2d5c7",
+    "4a7584ba1b5bf797a11d4eb7db60ca5d1e97b12c336f4f3ae7dfdadc06a88f77",
+    "73792138ec9758a6195466df849b82f6a34a55fd9f81bd5d2cad55e7d37f9ad1"
   ],
   "title_hashes": [
-    "d7d0d825ae576c065f214fb549f3c40fb1e4af2d88bf75339c1f8a3994e466d4",
     "f8e92d243c4d6f91fa015b8280cbeb69cc10eff0277e49c74827b0fe839c20e8",
     "d26111c79061662e6952a0be47c56269557502b84cb66280b71839bba6a1f2ab",
     "44954a621adbee708a89bad8a6678ebfcead3370626b42cf6fa5fa33cc4ad7a2",
@@ -8002,16 +8001,10 @@
     "8f55c693f48848c55bb63bce760359596d5f7d7be7ac059c002d7666c965c5cf",
     "bde51ec0b5cbd74237e00d25e3168bb490288376677dd9e970a642c48739e900",
     "6f34b734a74e4f6109171f03ec4a068a359480b1239b6e39f22b4adfd975b06d",
-    "c972e2d3574cfbb509549645bc3229d4dbb3a0949f2ca4650533a3a7feebb0a8"
+    "c972e2d3574cfbb509549645bc3229d4dbb3a0949f2ca4650533a3a7feebb0a8",
+    "46fcdb9492454d6510baf49e64729d675b3249a99030c1a96343b498dac0c117"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "알테오젠, ‘아일리아’ 고용량 제형 기술 국제특허…망막 질환 바이오시밀러 확대",
-      "title_ko": "알테오젠, ‘아일리아’ 고용량 제형 기술 국제특허…망막 질환 바이오시밀러 확대",
-      "url": "https://biz.chosun.com/science-chosun/bio/2026/12/24/TJNLCCYDUBC4ZAYSYH6USRGGVU/",
-      "ts": 1798069130
-    },
     {
       "source": "핀포인트뉴스",
       "title_en": "AI 서버 늘수록 기판·광통신도 뜬다…이수페타시스·오이솔루션에 매수 몰리나",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 인민은행, 2027년 6월 1일부 선불카드 규정 시행",
       "url": "https://t.me/marketfeed/1101913",
       "ts": 1798190631
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "机构：记忆体现货价格自高点明显回落，NAND Flash近两个月近乎腰斩",
+      "title_ko": "기관: 메모리 현물가 고점 대비 급락, 낸드플래시 최근 두 달간 반토막 수준",
+      "url": "https://wallstreetcn.com/livenews/3220845",
+      "ts": 1798190871
     }
   ]
 }
