@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798245438,
+  "updated_at": 1798245595,
   "id_hashes": [
-    "1465c0112ba5d7caeddb8184f49121fd9e029928d7070b8c6df87dde6733f1ec",
-    "fbc686c1d52b00141552e8734c75827ae1b169a98c5ade12d2fc01493ff5f3b3",
-    "742738917271da6648eaad9b36ab23edf9903fe55d9cb23ae42e981e21761f4a",
-    "33b7050f3552a8a6d673652720360de41d0fa742216c9ae0abce9c421abae486",
-    "064357754eb32289126bed33591e01be40c4a3275e75e8995c7326d4a26607c8",
     "2909898fd32f2d8ec8e27b065538e031f300e029847cfc26651d2ddbcc84a767",
     "b3136062160114ba435ab2193a0fc0bf628222e871aa7b6f177a67ac6ab0d154",
     "8f6cdb8e6da8b84521b3036bb230df16caa5ee1cc0c101a2afc9c806d9974277",
@@ -4000,12 +3995,14 @@
     "53f6e1b6146df8e53e04ec0e8010f9227c7a249648e36de76973e6f897c901c2",
     "dd7ce4fe966691ec2dca80ec54ee3f2df826c8c24ec2953f6bde5ca95aa44783",
     "4fa0ac6030d35a419d9573c9ff880879c5efe47ac04d3f85433de298fba1b3f9",
-    "2419dafdf542fc8339f10ac036878c30b7278da068b3f037fb561c0fba7dbdc4"
+    "2419dafdf542fc8339f10ac036878c30b7278da068b3f037fb561c0fba7dbdc4",
+    "c9089a0294b3524e8ff41109d7d81cafcf4d5afb0aa90324fb03c8e6f057d04f",
+    "a508964c2e3dda0447a7df250b2ea39cba7ec6112f0e9d9d49a6af87e0548fd0",
+    "ea50b562140764c966fcc3ef2653ef66aba18d6a59c55a430bedf44193a6df78",
+    "3a1c3db96492d970f74943628b14bb64eeeaa1875b147d6a9a550a53c1eef94f",
+    "c2cc04bbf7e1df4e1a23773dfd059f2ef89b423163d729505c98e60668cef563"
   ],
   "title_hashes": [
-    "dcd3f20af41c1f81d29cfeba0fe2cdf9881037fff36cf88cae29eb887ace25eb",
-    "7352a5d7c31f57111c332f9706fda8a1c5ef17b69791078f8aaef97c7c232d7a",
-    "8a9b07d7a2653bf5e91e2d8933d6f2287880308acf335aa4f719fb7a6337b7ff",
     "a3cfd25ac3395f25804d0f8ef516db87266ae092b4a411ed942e5f54b91d2b2a",
     "c66001901183ff76b2abcadc04f4916ea7b735c1ddb0da11fb84729103b5abc6",
     "b2d40ff2952a0ea0f582c33d76599a5627aab25ffa8613a90269634cc5d59dbf",
@@ -8002,23 +7999,12 @@
     "d8cb0145f2512805e8f36e6672f81e570e8a613113c8564a15be236332b32ef3",
     "7bc9c1e2b244987ba1385c3bac35689dda4b685760b071848a5aeb24b1a161a4",
     "71c9b020ea848eaa1b37e3dd5f2881483b6fb98db45176dc55ddddf865baf7bb",
-    "01dad1842960417f3ea4b389cf8e266e5c6e5c22da8605dab742b84b3a541879"
+    "01dad1842960417f3ea4b389cf8e266e5c6e5c22da8605dab742b84b3a541879",
+    "006f1273003f846c12bc6615f330b5ec53521b2ecec59d82bae7b9d6f2158955",
+    "d410a83e1ab908612b798f9c0245d912cf5e13cc58747e6e76c95772e83ea391",
+    "9a3d1361b650dcc0d2f323b41495d32220919ac212c485ca21577e8912a21655"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "[AI 고속도로] 정부 GPU 새해 2월 말 배분…활용 효율도 높인다",
-      "title_ko": "[AI 고속도로] 정부 GPU 새해 2월 말 배분…활용 효율도 높인다",
-      "url": "https://zdnet.co.kr/view/?no=20261224095831",
-      "ts": 1798074831
-    },
-    {
-      "source": "전기신문",
-      "title_en": "한전원자력연료, 美웨스팅하우스에 용접장비 공급 확대 추진",
-      "title_ko": "한전원자력연료, 美웨스팅하우스에 용접장비 공급 확대 추진",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=376603",
-      "ts": 1798074954
-    },
     {
       "source": "The Verge",
       "title_en": "Meta AI lawsuit quotes employees saying “we are disintermediating websites.”",
@@ -15004,6 +14990,20 @@
       "title_ko": "\"美 대중 반도체 통제법, 中과 AI 격차 2.5개월 더 벌릴 것\"",
       "url": "https://www.news1.kr/world/usa-canada/6398950",
       "ts": 1798245278
+    },
+    {
+      "source": "The Information",
+      "title_en": "on… When Tech Workers Sit as Far as the Eye Can See - TheInformation.com",
+      "title_ko": "테크 기업 사무실 복귀 본격화, 다시 붐비는 실리콘밸리 현장",
+      "url": "https://www.theinformation.com/articles/when-tech-workers-sit-as-far-as-the-eye-can-see?commentId=3391",
+      "ts": 1798245591
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "2026年A股结构性特征凸显，红利赛道成最大赢家",
+      "title_ko": "2026년 A주 구조적 특징 뚜렷, 배당주 섹터 최대 수혜 전망",
+      "url": "https://wallstreetcn.com/livenews/3221114",
+      "ts": 1798245594
     }
   ]
 }
