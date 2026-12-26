@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798293006,
+  "updated_at": 1798293159,
   "id_hashes": [
-    "cf5662fc4c106a6d85fc153882ff50a22919c1c788540e97af3c8d2304f16c29",
-    "e5c748d5629c00d7ca468cb71875d360fbd67933bf15ca554d9591232cdb58bc",
-    "adc71507d6868b70940be746dd7477c24978ac61bd5d774ba4703fe393250cf3",
     "55f36651fd36518977a64464c8ccde56f94e0b5b2dee1735ea46862f2cf25ff3",
     "bc7519be8be9bf79e43827bdf0ea6fb6c7b705b9da27157eb1e64b620d8635a2",
     "9d62b216fae3ee48be3121b8a679fbc4056a24944c5c19ff11098956793b298e",
@@ -4000,12 +3997,12 @@
     "b3975b77dedbe05f2fe181987f179048f1cebe88228f1907369d3ab3e472af2d",
     "9dc7a0e232e265f296c72c121a9d53fe6c1bcf7eb7de453505498c9a733c4607",
     "de462408160368800e508ee462dd8c9808c6827f919948cef232f28210eb401e",
-    "ea02cfeb860b36e764dabc47f2372d283fae0f068b04f33ba6c495e9882aeaed"
+    "ea02cfeb860b36e764dabc47f2372d283fae0f068b04f33ba6c495e9882aeaed",
+    "999c839e63fe6ef536f152873674be9b23d96bc3ea172cce24a64b8ac4854639",
+    "ee198d9bd39c4a5347e0036e07043e984f0898faf843fc6ec9a37831ab11a687",
+    "2e32dc39de3265133255265ecf489762a1f100e23b498c3a506b57b35f5fe2c1"
   ],
   "title_hashes": [
-    "4cd28ea29c902c25a46b7fd4d43f000cfbc9f64d1d3f2ba728007e38d0e5f7c8",
-    "45c2dbb42f4841cdd01325af3529fbdb2e6afa517fcb17cf2879da5defd1ab71",
-    "3fdacd379fb8469c82a2e6922634f6280b80b90efa36dbbe8de9d066f6cfe76f",
     "5168f50b937d17e3fbfd62b95042700d8d35fea609daed670c94d2801bc10b68",
     "3d307ddd8ba9b96a43ab38ca24947a54a66ac06884215359b6c1434bdb8793ec",
     "0beb2b3b31cce0449619c1b9ee7b0d2554b2fbb5682578ee97db7a36d4fc6365",
@@ -8002,16 +7999,12 @@
     "cf3e8f0202395f452364e0b3441d51ae23f9869c646d816043e9801d818988f2",
     "b4c2a87ce401831e753ead4d1c2a1ae3b992ceb1d2a04ff08bb63bdb233bde57",
     "6d03d16c2bdb6ef46c5727dc83a3846101284a6428a66a8117950e30a495ec67",
-    "17390cf0d2ca707b3e57e682d9fee46ac0c035a366f7fd7e74ee28f182c712a3"
+    "17390cf0d2ca707b3e57e682d9fee46ac0c035a366f7fd7e74ee28f182c712a3",
+    "bcb1c1ccbfe6258d6b1aeff1a54885fa02fc0c960b648d54766dae5cc55c8824",
+    "4b56a12bf72e38eb1d1f4cbd416ae01d16ff39166b70b525fab20e6e604633be",
+    "adf422bca83dcccfbd579018793c1454d4a2c58167047e42b586e4d24db0e959"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Nikkei Asia",
-      "title_en": "Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026",
-      "title_ko": "위기에 처한 엔비디아, 열정보다 AI에 대한 두려움이 더 크다: 2026년 최고의 기술 스토리",
-      "url": "https://asia.nikkei.com/spotlight/most-read-in-2026/nvidia-in-crisis-ai-fears-outweigh-fervor-top-tech-stories-of-2026",
-      "ts": 1798081087
-    },
     {
       "source": "조선비즈",
       "title_en": "美 방산시장 진출하려면 중국산 소재 빼야 하는데… 딜레마 빠진 유럽 방산업체들",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 매체 \"미 군용기 약 20대 플로리다주 집결\"",
       "url": "https://wallstreetcn.com/livenews/3221269",
       "ts": 1798292543
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "俄罗斯液化天然气（LNG）争分夺秒赶在迫在眉睫的进口禁令前运抵欧盟。",
+      "title_ko": "러시아산 LNG, EU 수입 금지 조치 앞두고 유럽행 물량 급증",
+      "url": "https://wallstreetcn.com/livenews/3221271",
+      "ts": 1798293100
     }
   ]
 }
