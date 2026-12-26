@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798246538,
+  "updated_at": 1798246691,
   "id_hashes": [
-    "c58cdef53b46d6400b244d1895fcc5a75b0514175438c5d09b3c0761e5eb7f51",
-    "ea42e500bf31fe220df878ce67397de96be1b5c2debcd52294ccea30e9847612",
-    "6ec1c572f9327a362d07cf5b93ceafee9807da2d0eb452f3b69f5f0f765f97f9",
-    "9dce65472c03a20ff1870e8fff151c4f218e245fa5a146a27cca9457cceb1d03",
-    "1c5e4eafa84eff80c62d6100964d7623d4c037723f4247f33c65216ad4be52f7",
     "4cff1c1cae9830336eb59e362dea06292f3a1ea4c9261ed47f0799b8d5724b54",
     "54a113adac70da4096e81e780bee9fe2fc4f5504a4760d36089b574d4ac54c39",
     "c533a5b751187015fc3200631cf891bb6b745975462df71525fb873607345261",
@@ -4000,12 +3995,14 @@
     "00469609c0159c8cd1d4e6dcf80b0bbfbe6c26b408571c4938e7cac1ac008ae4",
     "0bc9c094114f2513ab43d1ac4e2b6a81400228c4404404f5b2cad5a162a9917c",
     "94c308ef4e58fa63939a676b07c26fc7437ad3e0e2c1b8d9ae0d0adaccc200fa",
-    "93c84c4f8c6cd83bfd24a0c1af5e352465e92c197f0bdbe22946a1a71a78039d"
+    "93c84c4f8c6cd83bfd24a0c1af5e352465e92c197f0bdbe22946a1a71a78039d",
+    "2f794fe6f7992d00e063eacd82a29b58a36c0734446b4878896dae1a23404d87",
+    "dd3724ee138c1caf4611918059579186fec98c52418385232a12839df2a30b8c",
+    "21fc1083fce4ae771a59b5521ca6a499df4517488d13a703119753138ac3900b",
+    "4f39831d03c15ea4c40d0484436c49a8e401b045bfa71b77fb389c11b725b0cf",
+    "140e69d559faaca04d97f3af6e751caffb3d2fa930a29635e9ae58a135b55b15"
   ],
   "title_hashes": [
-    "524fe87654761028da62494a14b9b8cae9164ce78ac6ef87b24fe8782c77e79f",
-    "4ad3053e5a322c011bf4ba3b5c72492d25268b0461258de9a41176417741d342",
-    "9e4ec20a7fdd094166c81c75ee7fe141c1eea8cac7bbdc74b33786a0bbe06e8d",
     "47e2f150480660753c024544c2e2d4145923f7bc95cedd5089b56cb5a66619e5",
     "920efd2151b71f5114507286bf00210d817cdbce551a7657c02bbfc975de66de",
     "2ae5bfe86d358c33f279e65a71c8671d1d13fbf2976d556772165d3666922d43",
@@ -8002,16 +7999,12 @@
     "108f2e08b0c744a841fd7a8705325372f9771e98f1a3fa79a8c39ed595cf4689",
     "6f7bc8fee33bdf37dc3f78c1e05f3354f9a19f26f3533583c3c1f194298c7368",
     "d2c73ab029032ddd0aaadc6629d484c7aced318a35f7d01e620b7b8f494e090f",
-    "09a5f58a7242aa24e32e1c4a889e489bbc70d5193af00b8ff27b10bd5ee073c9"
+    "09a5f58a7242aa24e32e1c4a889e489bbc70d5193af00b8ff27b10bd5ee073c9",
+    "7eff5a1cc8aa4ee768b98f7ed26cbbb3d550758e2c342966fb680422d982f080",
+    "cd9720aba45db723cc8e3d58048b16baea377b3622fa52723da36f298ab14da5",
+    "d1764f3854899a77e140c3767dac4cf21d075dce4bc8967620839d0c102d2643"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "人民币兑美元中间价报6.7040，上调41点；上一交易日中间价6.7081，上一交易日官方收盘价6.7052，上日夜盘报收6.7040。",
-      "title_ko": "미국 달러 대비 위안화 중앙 환율은 6.7040으로 41포인트 증가했습니다. 전 거래일 중앙 패리티 환율은 6.7081, 전 거래일 공식 종가는 6.7052, 전일 밤 6.7040에 마감됐다",
-      "url": "https://wallstreetcn.com/livenews/3220074",
-      "ts": 1798075050
-    },
     {
       "source": "Bloomberg",
       "title_en": "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
@@ -15004,6 +14997,13 @@
       "title_ko": "김자연, 25세 연상 삼성전자 고문 남편과 첫 성탄절…“더없이 감사”",
       "url": "https://www.mk.co.kr/news/hot-issues/12243117",
       "ts": 1798245633
+    },
+    {
+      "source": "전자신문",
+      "title_en": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
+      "title_ko": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
+      "url": "https://www.etnews.com/20261226000013",
+      "ts": 1798246690
     }
   ]
 }
