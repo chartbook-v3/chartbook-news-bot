@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798265342,
+  "updated_at": 1798265493,
   "id_hashes": [
-    "40d11420d9db6b4189f4237e27a9df4813b10feef7634214f6e93259874dc6ef",
-    "2942e6f8ccd77a5e739b818000c49be80a759f8e4e4c35451af9aad80584294c",
-    "2398273b659b7771334c8df68f563e6adf7b6e9972e75414084cd730668977b9",
-    "a8942ef62bf4b86c45640e675affeb178a0103e753d368174bcdcef84f106721",
-    "301a502cfef6bbd3993e9be579b0b0f484bb18efa6da4f11621636eee829bec4",
-    "152d005047b95fb1de9a09cd7fc40e069e9f2ffd49677385acc7a08e4a71c37b",
     "aa98e688169455f95ea8549664008c50ed8d9b185f1ef20c986ec869a5a8670d",
     "215c47c9f521b4cb31059e374bcd24a3ab2891170e96dd7af7e93ec3278ff78f",
     "9fb13caac69a8d940ebad427af57d39aa995640ace3a6ed2292074129a20bb65",
@@ -4000,14 +3994,15 @@
     "8fec13f9a47f4f6b96efea7691a1f34bbe108e08931c630529b8b3f23bf859f1",
     "e4291d0fd69cf4c92cc5837bbc5753e38890a0e0107ab04c5dd62c176c832cea",
     "202dd09571aa861bf2a78fc40f4853e65bb247f354409fb521e3305124491e6b",
-    "fb5da3886037da8ce5204074afa10f02ca48954630949ec22bab72f0c0a27886"
+    "fb5da3886037da8ce5204074afa10f02ca48954630949ec22bab72f0c0a27886",
+    "4b494bddbf812268083ae0548635aeb913bd59233da1eb5f8dc2bc60c5fc5bfd",
+    "a65dd89d01d72b5f4498f68aafcc248840a4bd8182b70adb1b450f78d6c742cd",
+    "cbe3c5083248059b1f6e1f5fd0afbacab4ae247e07318a6661271ab64c14c9b3",
+    "294885f11f6589c5c406cffbbf2f7c15ce9e7ddef51fc9e8d8013822bf85f168",
+    "5896335349ac8e72574d325dc2cb384c999f8c28efa9b57fa55be0f79c2fba2a",
+    "dfe590ff76c6bc355dfa26e8be30aac8896371d608c701b0b20763842ab32c7f"
   ],
   "title_hashes": [
-    "14ea99d2c6af639696ba38c1dbd201eb1524f5abeb1cd4c4fa57620ae54b3138",
-    "ca55edb8a9156821228d5bdac2caee709f7568acf173543704f18a20b24cbba0",
-    "7f121c8d7c6bd3568ecdcb5fab0805548a34b7e28067cd911a408ee59f670866",
-    "75e389284df34ba17112ba62579af04f710ef395f861d5ad0ee950037f0e48ef",
-    "89149b60d49b0622b2d60cb239d08c19230c6ad6781c950397b5bffa9a642b25",
     "d4d47e09071027ecbd6371a5e6f1281c6ba29e2012a1f119f88beb2b407f5cb7",
     "94bb82fac73831f551bafaa1e30f5af716a3f9cc367386349f6b817e426b1201",
     "23f7114262253b171364b2a4fd2f927b63a211ded8d6fa683d035e783bd1093c",
@@ -8002,16 +7997,14 @@
     "dbc72490e708e041aebfbdc77f173128cc5c226305ed0320698c42033064b074",
     "e8a0c7f6af68d556b8fcb0520fc5a4416473b5e5d2fa2cbeda1a8cf303d60891",
     "93f6544999ccd9d64dea48adc67b12c79f9313f59cda73bc5819fcd0d056a7f2",
-    "5ae9e91ef14779b244cecf8522f9f5e1ce4bf64f79a8c072ec9a47d8086aec0c"
+    "5ae9e91ef14779b244cecf8522f9f5e1ce4bf64f79a8c072ec9a47d8086aec0c",
+    "9a2fd397db991bc017913fdb5c38d2cb2c6d7e3ce6a56f0fd8e742d63cc4f234",
+    "ce092f50d8d212cc4af261e35a5a4759d146f35ffa7a08cbfd53255cb9ffb84b",
+    "46e7f06c63ee6c966ae7eb1bcd49f5d7a82dbb56f0cb83d5a55a89fe12ce60f7",
+    "08413a7482b87e7d324b05b5c6c5e42d56fb901bc8d75d36ab44c2fb49bb92f4",
+    "c3839c15402b58667ec6f2fb893a43bafb171daffa43abd336f9d8563d856527"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "TAIWAN SHARES GAIN MORE THAN 2% IN TRADING",
-      "title_ko": "대만 주식 거래에서 2% 이상 상승",
-      "url": "https://t.me/marketfeed/1101580",
-      "ts": 1798077550
-    },
     {
       "source": "뉴스1",
       "title_en": "LG전자, CES '휴머노이드' 공개 기대감에 5% 강세[핫종목]",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 \"미국과 어떠한 실질적 협상 경로도 존재하지 않아\"",
       "url": "https://t.me/marketfeed/1101978",
       "ts": 1798265025
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ARMY SAYS BOKO HARAM ATTACK KILLED 56 CHADIAN SOLDIERS",
+      "title_ko": "차드군, 보코하람 공격으로 병사 56명 사망",
+      "url": "https://t.me/marketfeed/1101979",
+      "ts": 1798265430
     }
   ]
 }
