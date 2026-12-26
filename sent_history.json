@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798243881,
+  "updated_at": 1798244033,
   "id_hashes": [
-    "5398baff592c10b1b9fbea3833916010f0d7694fac8cd506d637640bdec1e681",
-    "b319fdf8217d0fca2bfad089c34f1e70e0f3285f7bcbe1c29f13a49c7be0b706",
-    "4b54523512d1634b76b2da199edf05dba64af245f96a44d9722ecf4b4f5460aa",
-    "7df598c0677aaea2fc46311f3c426a23d487bd3e3b1e59a71114da6762980ec6",
-    "976da8393a4bb958077641b7cc4d77c24176d32e989a00685870ee6a1f016bd5",
-    "8731500e27391eebd286b9d60ea0e7d574fcb55188bb1c6ee17ee614a3f85179",
-    "039a1240608fb9fe939c85aea77443bc87794bb8906dcba496799e02f78b516e",
     "3de135b6171014102e61822206789ba1930c7ded56735b20f06548fae118a796",
     "e18714978ef99124be7ede617d68a7ab02facd24f6c06a07756b41ea939558bd",
     "a62fc0923cb6948c827a1d54490015fd050db686fef9b1ef603bfabe1b279211",
@@ -4000,15 +3993,16 @@
     "7e65e258ada909bb8ad28e558a181f0227dfe1a743548bf2e0fdbd187ef21176",
     "7acdc3142a72321dc33eeaa25c20300f1221c09d456a3eaa667cec73994a5f9a",
     "29c0cf2dc72d941e09f2430bb7eb973941c447dd42aa11af45c8e8311719e2ff",
-    "52dc866d184532a0547f1ac347944d7698e53840b980ac15204bf488cebc2a48"
+    "52dc866d184532a0547f1ac347944d7698e53840b980ac15204bf488cebc2a48",
+    "d5a754d6336bc70c75700c2b7e95ee2c8364860e78fd18424791df559f3f4f8e",
+    "702b736d247b8b1e0e88620c02e5ffb3795347d09cdd4e87d21c73e977efd719",
+    "6e938a75c493e3934d53943274526b8af83c458aec608fae47d821ea13465c03",
+    "8d2d512a87fa838c9b4327497df530ecd4ddd576c47b77a8e84418306a57dc7c",
+    "1c93001707854e01866ed62c908e0a326e7ae281474b630b2202be673101a621",
+    "a87a9c4e0d058d922f6fdc9772b643fabf0a7a2489f4679d35ee54e4bf58cd1f",
+    "a0fedbf3a1f8f7b4ae9f702fa28cce56d39105bba79ea55901b167c467e0378d"
   ],
   "title_hashes": [
-    "3a2b92bf7e32ab1ba3c18128cccf9446a6ec212e92d7bcef985ced24e0de6295",
-    "99aefb18982a3b367f74545d80b65e12d43aa98950f79c5e8d325bbd4f8135ca",
-    "b13ddddc79d2e15907f45ff37fc43571e9b22954a60439d9be63c47c88c3d5ad",
-    "db773ed5111509e0cba5080fe40c6c4d700f32a9bc746cad26e16f61601b30af",
-    "9fa7d36669ba7d106577a59c39b304b74942f5ac71eab6608efc8ea8960aacb7",
-    "29f2c61654ab0030008591b2789d72d6fc86900d787d2f93e8bc44bf07a02a09",
     "2675b93df720cf8f5c40437d6fa48d2d6c49f130a62c578ceb52143c4ecb7fa7",
     "dbd3b9a29e70a7194cd5b2acbc3cdb03445dde55f78fca2730206939089cb5c8",
     "35a82f153a3d74319e4939db97a5e79fb719ee92d9722d5b25558c8d43e488e1",
@@ -8002,16 +7996,15 @@
     "05d3c4e51ac56406ca127f2c0850a1dfe7fc8cf2780040b44f89b3526a0f01d7",
     "2c47ead7b3863362b696161a5a11d8222cbd0eb999c9f68a4d06649103f093e6",
     "aa34073fbed535b33ee783b08e11d06a1685757e4d8168f68bb9fd1978506961",
-    "ef2158258772e542f93b2c7fe9f2d0508246c51f0fc033809f5aa95174abc4dc"
+    "ef2158258772e542f93b2c7fe9f2d0508246c51f0fc033809f5aa95174abc4dc",
+    "46c8ca6fe11c62829664336d6ae31cf24ed4784ac471156d25c887da8be39e6d",
+    "2c52449571dfcfb4cd885228f17dba2b3af8d61f578fc92d895810cb47ccbc56",
+    "656e1794d6b008e6f45b1519da1a78bb6ed5398ed01f0e6faf647bff33eba7e0",
+    "37110eca81bb9678da19786bf29cd05daec11233632fd1e58c886f2a7f86170e",
+    "f47847c81445b7b7dbadd3a9ee114a2621c7b68df817d05574dbd123f0940207",
+    "9ed29e87ceec9df19009657383169305bc037ef14d35c49e0f4cdfd8c875dd00"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Asian Currencies Consolidate, But Fed-Rate Hike Prospects May Weigh",
-      "title_ko": "아시아 통화는 강세를 보였지만 연준 금리 인상 전망이 부담스러울 수 있어",
-      "url": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-but-fed-rate-hike-prospects-may-weigh-88f7c4f2?mod=rss_markets_main",
-      "ts": 1798074578
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "크리스마스 이브 '산타랠리' 오나…5300선 턱밑까지 오른 코스피 [fn오전시황]",
@@ -15004,6 +14997,13 @@
       "title_ko": "외국인 11.5조 '팔자'에 코스피 비중 37%...\"8개월래 최저치\"",
       "url": "https://www.fnnews.com/news/202612260839077637",
       "ts": 1798243724
+    },
+    {
+      "source": "매일경제",
+      "title_en": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+      "title_ko": "“이자 장사 쏠쏠했는데”…금리 상승에 마진 줄고 연체 늘자 은행권 한숨",
+      "url": "https://www.mk.co.kr/news/economy/12243112",
+      "ts": 1798243906
     }
   ]
 }
