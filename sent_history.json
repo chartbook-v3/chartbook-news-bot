@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798276374,
+  "updated_at": 1798276570,
   "id_hashes": [
-    "9a359be39706cb5edfe22f23add20824ac1ac56482ceba3f7f1f85bd60c9ca34",
     "4a1b3ecccb8e0b22eb092f9d725f77b63c807ed64cd2311252d7e089b915dcbc",
     "3f580d9df60f22fd662014d3369d9004fccb2669f054f5814ea66efe9d3effda",
     "631d7b4537e01246e56591e6b018ba3af69aeb9ae0bed336e2d881f8e2995014",
@@ -4000,10 +3999,10 @@
     "0c23e0853ff570c214f3ed69f521b16906a14d5ccfaf589180978a468e3be60a",
     "8b9aac792417ca4e30ed6eacc7dbf02d671ecc64f10517b9d73fe713a55e4369",
     "00edbd5f98e6851e607ae6d1ae38031506d1f4c439969ce2bdd63a96ffe46ca7",
-    "4bd72387e76ce4952877ef36210780984c5fd2c0f704b0528aa58466279d949d"
+    "4bd72387e76ce4952877ef36210780984c5fd2c0f704b0528aa58466279d949d",
+    "8d53a8a8f221cef0679a3c33b60c9c2087c54ed6dba3d9b4b904f065d9aab4d4"
   ],
   "title_hashes": [
-    "ec9cebe786ce811b053c2eb76ebbcf2c4f24a6abba4d536bb29985f243206467",
     "62b4add8622360150d9eca5f0e3278bdccfad3776b56f6f49de02ceb11ff6a1a",
     "6d53830dc96385ed9e00be0212b67a90fc07795d8c23e1dc910cfc9f22d0f77d",
     "fd598844e15690b98c68d49be2499645ffa3384cece9b77739404934f4f2ff50",
@@ -8002,16 +8001,10 @@
     "e1318eee9eb51662c52201a1c51ffe197331beefa4194397ad0852a1ef31a437",
     "470e4c2f218aeed9df405f8bd0574966336a19836fc1d9d79ae1851663e98337",
     "4a92cad786bacfe4117c93f78448ed4fa4bedc3ea429b6854988547e17433a36",
-    "4fe5415f4cfc8ac5525200974389dca95b648c0b6d560e6f46b29c301d279a35"
+    "4fe5415f4cfc8ac5525200974389dca95b648c0b6d560e6f46b29c301d279a35",
+    "97adf7110f01cd0dd6bcbe548f22394ac8ece936c36a11d913f422e388117eb6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "OpenAI: this is an internal security incident, no evidence of impact beyond OpenAI",
-      "title_ko": "OpenAI: 이는 내부 보안 사고이며 OpenAI 이외의 영향에 대한 증거는 없습니다",
-      "url": "https://www.financialjuice.com/News/9906955/OpenAI-this-is-an-internal-security-incident-no-evidence-of-impact-beyond-OpenAI.aspx?xy=rss",
-      "ts": 1798078237
-    },
     {
       "source": "FinancialJuice",
       "title_en": "OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse",
@@ -15004,6 +14997,13 @@
       "title_ko": "주말 시장 업데이트: 독일 DAX 지수 26420 -0.14% 마감",
       "url": "https://t.me/marketfeed/1102003",
       "ts": 1798276061
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源",
+      "title_ko": "중국 기업들, 앤스로픽(Anthropic)에 반격…성패·앤트그룹·원점성휘 등 클로드(Claude) 데이터 크롤링 차단 착수",
+      "url": "https://wallstreetcn.com/livenews/3221212",
+      "ts": 1798276569
     }
   ]
 }
