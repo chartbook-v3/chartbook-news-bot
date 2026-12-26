@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798289053,
+  "updated_at": 1798289206,
   "id_hashes": [
-    "b331196ad3d5d186a6d08a6a8434d58d08394263918774c7436180f4219af881",
     "4ae2272b7ceaf1cd8cc1934c50e7e43cc2e17b3b0a32f948154ce29fa0094284",
     "a6be0d62d395d4dd9360385ab19c60760ade1a19f8eeb2f820e8c0992d00e56c",
     "e7050ebbd9a98ca7af5643d770ac395ce59c631dd10ee65627a977c1fea2c3d0",
@@ -4000,10 +3999,10 @@
     "d718e53470c6ad33b559c47f8cbdbcd00fac63067866486b33cf9983f940a475",
     "17b73830864b3ecc8d3b1fa3aadcd0d8f522dc43ee07f5293736a35bb73f4e2a",
     "a314a3f73279e1275443ebcae1ec2bcafe9cacac0fa604a0fe5cac15097cfc5c",
-    "42dae7817cd5e817d460f4b2a4b15653e50b0343cdd6803f5c3bc9fac97544f9"
+    "42dae7817cd5e817d460f4b2a4b15653e50b0343cdd6803f5c3bc9fac97544f9",
+    "e0851286609db8490b149bab57dbf89a850467b704294178d864e88a8f8c090a"
   ],
   "title_hashes": [
-    "0f5f5651af2aacd4d0379ae67532828be19573533f0908bcb78130ed57aa9c0e",
     "d8fbd9ecea58acf72156c783cea05a63a93e341d36a0c0134faa7a4d69a84875",
     "d306042da31336546abcaf400c7253f08629da86ca21b5015ebe1c58c57d9264",
     "01320f88c5d3adee03077e5739c7257ce265db4038b41f88e98c208a4a8a0fb9",
@@ -8002,16 +8001,10 @@
     "231c59c5a0809ff3ec0f334f49f36875792e416da548f719496c8356b999d3eb",
     "e9c9c064a8d87d7d4f31f38ef9bb1b41667295d7250e247e1eb9a0a4f89569f7",
     "a21a2529b5a82f4667aabb2f93d2cc57ab88aa4e0c41ba75a3637a7c4fe0ebf3",
-    "b4abc62fa3899d9fe77dce9c8af5c2c51098a4a81e096ee5e26e0771c3943d65"
+    "b4abc62fa3899d9fe77dce9c8af5c2c51098a4a81e096ee5e26e0771c3943d65",
+    "a60d4b0d653e9192e397fa7599fd9dcf6950ddb66c1226f552a79a1185ce8bf6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
-      "title_ko": "국고채 금리 대체로 상승…3년물 장중 연 3.469%",
-      "url": "https://www.yna.co.kr/view/AKR20261224077600008",
-      "ts": 1798080762
-    },
     {
       "source": "뉴스1",
       "title_en": "\"비트코인 암호 해독에 237조 년…양자컴퓨터 위협 과장\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "유비테크, 산업용 휴머노이드 로봇 누적 생산 5,000대 돌파",
       "url": "https://wallstreetcn.com/livenews/3221254",
       "ts": 1798288054
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "NVIDIA’s GTX 1080 Ti Refuses to Die: AI-Assisted DOOM: The Dark Ages Mod Bypasses Mandatory Ray Tracing, Achieves 64 FPS at Native 1080p",
+      "title_ko": "엔비디아 GTX 1080 Ti 건재, AI 모드 적용한 '둠: 더 다크 에이지스' 레이 트레이싱 우회해 1080p 해상도서 64 FPS 달성",
+      "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
+      "ts": 1798289081
     }
   ]
 }
