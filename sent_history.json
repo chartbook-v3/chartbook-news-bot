@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798246691,
+  "updated_at": 1798246854,
   "id_hashes": [
-    "4cff1c1cae9830336eb59e362dea06292f3a1ea4c9261ed47f0799b8d5724b54",
-    "54a113adac70da4096e81e780bee9fe2fc4f5504a4760d36089b574d4ac54c39",
-    "c533a5b751187015fc3200631cf891bb6b745975462df71525fb873607345261",
-    "1a3bd441002fa0e5d1e1ee41cddb9c7e630774fd3ffe648df148e39b8060f6fc",
-    "bbf7549e59dcd51ed28c797dd235894e0851598e9fee4a2f1038fc23b51e0848",
     "298eca56a5efa820fd9a4a5110d31d9fcb020e7eaef30fde0e6fe1c4826f41a9",
     "e5cc22bb61a15e813c521d58cd9c1d32b31b4fc04a89c8be9b03ece4e97de39d",
     "dcb7e95482d308cf1542cf3a5f8f4d6c60b86801f13acc02f7d2e9868094437e",
@@ -4000,13 +3995,14 @@
     "dd3724ee138c1caf4611918059579186fec98c52418385232a12839df2a30b8c",
     "21fc1083fce4ae771a59b5521ca6a499df4517488d13a703119753138ac3900b",
     "4f39831d03c15ea4c40d0484436c49a8e401b045bfa71b77fb389c11b725b0cf",
-    "140e69d559faaca04d97f3af6e751caffb3d2fa930a29635e9ae58a135b55b15"
+    "140e69d559faaca04d97f3af6e751caffb3d2fa930a29635e9ae58a135b55b15",
+    "37d88328bcce57b03ae53a0d68e7f6b4ecf71733213e13eaf242d144c80170cb",
+    "a7c0faa927871013054e2aabbfefdf8f13a0811b4b9974b0835460c8a2620150",
+    "8c416b59af6d43490a43d6ff84484541283c8c3d2206b919b22ecd146aee18ee",
+    "238cb832de6b17fda4ec63bee458326c621c6d6a0ee170913210e3906fb652b0",
+    "91f901a47a07f4af8e3bc1c6486861fa17a9a4a94abb0c42e6f6d18d1187e443"
   ],
   "title_hashes": [
-    "47e2f150480660753c024544c2e2d4145923f7bc95cedd5089b56cb5a66619e5",
-    "920efd2151b71f5114507286bf00210d817cdbce551a7657c02bbfc975de66de",
-    "2ae5bfe86d358c33f279e65a71c8671d1d13fbf2976d556772165d3666922d43",
-    "30d0c86d6cf96f2ab64ddcc2c97967ec3d52f8a290343688c144c76fb9045057",
     "49c3063bd24fb072f25babbeac50f08d370ccb472bdfcb0d1223dbde47c87a13",
     "44a2123f77c2f4859adc88b336a477b590bd9da473585b9a728b5e83cb2d9b77",
     "3496c02edd0177ac3d414e61ba819b3df992a862963e1dae7af19e931de4b69a",
@@ -8002,16 +7998,13 @@
     "09a5f58a7242aa24e32e1c4a889e489bbc70d5193af00b8ff27b10bd5ee073c9",
     "7eff5a1cc8aa4ee768b98f7ed26cbbb3d550758e2c342966fb680422d982f080",
     "cd9720aba45db723cc8e3d58048b16baea377b3622fa52723da36f298ab14da5",
-    "d1764f3854899a77e140c3767dac4cf21d075dce4bc8967620839d0c102d2643"
+    "d1764f3854899a77e140c3767dac4cf21d075dce4bc8967620839d0c102d2643",
+    "bf60841154148328cc75d985de48e1e3b947529154a16461bea2ea441a4c257a",
+    "44ed03dac18ff37d6eb48127686cc7a39beadf70b608ed5f6a971b11bf7899b6",
+    "b770a72f8810d348f85c353ba381a8873fa21f96e2f609d749830bf4776b2707",
+    "e69f4e05983963ace09250003cac05b9df78804b2e8e573bb5372b1f62e15acd"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Fight Over Korean Central Bank’s Home Puts Autonomy in Focus",
-      "title_ko": "한국 중앙 은행의 본거지를 둘러싼 싸움은 자율성에 초점을 맞 춥니 다",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-23/fight-over-korean-central-bank-s-home-puts-autonomy-in-focus",
-      "ts": 1798075114
-    },
     {
       "source": "Bloomberg",
       "title_en": "Kim’s Arms Pipeline to Putin Dries Up as Ukraine War Shifts",
@@ -15004,6 +14997,13 @@
       "title_ko": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
       "url": "https://www.etnews.com/20261226000013",
       "ts": 1798246690
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "第一阶段节日停火期间，俄乌互指对方违规",
+      "title_ko": "러-우, 휴전 기간 중 상호 위반 주장하며 공방 지속",
+      "url": "https://wallstreetcn.com/livenews/3221121",
+      "ts": 1798246853
     }
   ]
 }
