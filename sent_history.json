@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798287314,
+  "updated_at": 1798287468,
   "id_hashes": [
-    "d9dc9560c56d619df6bcacab519100e7847cda46b524da7cac5c3cbcd543f4b3",
-    "e18936b278ae0be6fe4c868b7423ca9754c668d2544ba6dc2f174f420837a9b4",
-    "b87bd7cd854b0d57e4fff5ae06334b9d480141105d474142b24aed59ac947c5e",
-    "de6cedb49e10b757fd85c43b869d9d590a7f83d8e25565fb7e020fe3b896dd79",
-    "047b531418e6b0dcc6469f95d6b31f087e9d228060f964c8a2ffaf64e4dabe73",
-    "e2e2ee11d68fdffd8863e88a17680a04e5500880b0a996ea4b318dea7d6dd967",
-    "4f6c786a4e99236af97c8807a93d919487d81a439910718963da79e3c086673e",
     "458c8240dc5295cfb7c7b92f87cea007fb13c653d6b5b4c8c18ad2566219ace4",
     "c8542f66b5ca7ff3cace0bdf0dc342d5b43a81dc41de7c6580ee70ecdac703d4",
     "4fdbe582d249cc7836957e5da4e8adc9278e20280c78a1b482f44ec0765aff5c",
@@ -4000,16 +3993,16 @@
     "7653615b9ab25feb65cc6f5af75a8155f0e466408da2eff979c46e9f4608104d",
     "f7775958f52b6b4e2c794840af0e9db9d9c787d57d66706c81562233993e981a",
     "aff3c06a449e6ae02e1cefadce998bed75c394529471a876408611a474a2141d",
-    "ad731b4caf9bf5d839918438691d09f8ec7cf84e5b278bd33445464f8c3a4ad5"
+    "ad731b4caf9bf5d839918438691d09f8ec7cf84e5b278bd33445464f8c3a4ad5",
+    "9e85b1dcd5f646c55205cf0c26dc147126c6d8c95e48aa3d06de801596f073e3",
+    "8512b08ea04865e377d1af6b5c5762f217f84a17b73c478b6438d16ccbf254f2",
+    "8d865f8f5a2eab08446e9e48bf8c3e8038479278e8e24c98a2c2a595225f1381",
+    "60f4e9a753b97279575b52c61a1abf71527b04556e1edbe822fa7bae8dae50b8",
+    "cbb51b28d4a15cd071bd82700c3c8e8a1c3a877e7467e64d0865c7b686f62f2f",
+    "18dd7a0c08481894f52fd3dbc941846ea252588ad7a4665e4e14fa43fb270fd3",
+    "3d407a2dff38129def92145a5f992b55767b22487dc27025fca91877a89bc8eb"
   ],
   "title_hashes": [
-    "e289fe1f57c086416b82d5ec4a5f2e0a782a4f8055fea71fe45011576b1c9c89",
-    "0040e0b4d1233e39a04df6decd8e2a96ee04e9d1151a649bf1af0ae4a63c089b",
-    "9e85d42725e43bdf121cd30714265b4f729f2e40e3feca3604421de5694f9e48",
-    "9100a97ba64fac4918bef53b473e3b42878f498a52e1349b6bd0ac1ab6c378d1",
-    "3bf5e5ad58bc649f87dacde01a19cbe2f4fc0be8c85579146e68a69072205370",
-    "fd1265f436e0240a551529e12c66bcb070f145b89f049822299b636f8c96b4ee",
-    "46a5baa783b86f1dbd4f8c8629761fd1835952d6be89d2701188a282e0e05ce7",
     "9905785a21e970bdfc092ec3d591d28a488800718b78694e2fb1159d2ce48a35",
     "5559fb1f44292c9bc72664adc48f559f8445597f88b399090adc1df8e4a9a1a0",
     "c532cb9619eb2df9259c7a2a60f792cad2879c02d272a4407d25d55c745ff92b",
@@ -8002,16 +7995,16 @@
     "22344d9c0970f981dd0c552e998afd6f834b94cd4ec65797d8f6ccf1d8d82492",
     "aee656a59766e6ad55de6115543edc6cea95d8af83545e1b06518b77dc06c93d",
     "00701a8c3623fea72f1f3a527bb437cfe0b9fe2851b9b157d78b071aac8d17cd",
-    "05e1496a767053f9e22ab27ab6dcbfd634df8c905e11d4e8e473ffec8fe7f8eb"
+    "05e1496a767053f9e22ab27ab6dcbfd634df8c905e11d4e8e473ffec8fe7f8eb",
+    "55bffe0f394de720ea63890bb840521443264a92a63bb644fbd5b3fc278f6b86",
+    "903c1aa4a49585c507fe70639903bedd088299d76d1d65b880576a578ccc1b86",
+    "9cb7851847c4c017c80c2239c2e266fb7426b3b60caafd63fafc9e825d8c7bb9",
+    "fd736329bca7d4d25a200817ef26b119c5a963f535c65ed66a2ccbc216cbde5f",
+    "90a4548440f9cd44cbb75e405b5429ec3a69ca17dcc73bec08a42d87213b6d8c",
+    "3defd4e48cd4f7d6bc148d1318325e73e6998bcdcfb9c31b4c45e880815c5d37",
+    "39e491ca8bc95cf79e033c9b8532335e286cde651248b9dbbaaffa0bf6269fc4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "OpenAI resumes internal experiment after agent incident",
-      "title_ko": "OpenAI, 에이전트 사고 후 내부 실험 재개",
-      "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/",
-      "ts": 1798079660
-    },
     {
       "source": "MarketFeed",
       "title_en": "JAPAN'S TOPIX INDEX GAINS 0.4% TO 3,915 AT MORNING CLOSE",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 내무장관, 바그다드 전역 보안군 배치 및 경계 강화 명령",
       "url": "https://t.me/marketfeed/1102030",
       "ts": 1798287004
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ'S INTERIOR MINISTRY VOWS ZERO TOLERANCE FOR ANY MOVE TO UNDERMINE SECURITY, STABILITY, STATE AUTHORITY OR RULE OF LAW",
+      "title_ko": "이라크 내무부, 국가 안보 및 법치 저해 행위 엄단 경고",
+      "url": "https://t.me/marketfeed/1102031",
+      "ts": 1798287467
     }
   ]
 }
