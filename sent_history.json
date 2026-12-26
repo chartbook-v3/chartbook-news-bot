@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798295520,
+  "updated_at": 1798295674,
   "id_hashes": [
-    "d5357852cb71bde04a35c08928855c733acb766da8108c825ee9376adcf577f7",
-    "4b7bfccb57d9dd8523d97d62b9de99ffd030501446b75868db36e0eca36ad080",
-    "906d8c6d85efc3e21e767eaa99f01a5f19122c734be6c164bb363d21d31d7984",
     "28bf8e6acd000874ea89b2e04cf7bb6715b5f1db1acf6b6cedc879a522b14772",
     "e8a5293754faf7a9f469e9f32880846c2a7525eade173a64de3483d70b05c12b",
     "da3cdced2ef3aa5f1dd8fbc5c462d018be0e0d59574bad04fce232681b9e660d",
@@ -4000,11 +3997,12 @@
     "709d9674809c7eac31307a47edd0272c032269787808589591be57a6bb5cb001",
     "28fce5ebf75fc7c2574b68cbae3695c93e3c1e6319880670cabf8805a1a68507",
     "6fa723bbf686fa5d1838e76f283df2eef6748a33593e954c3fc9635defd87477",
-    "fe66ac5c5cd10237babfb876483f26bfd69f7fa165c2c46806d4f332d924f80d"
+    "fe66ac5c5cd10237babfb876483f26bfd69f7fa165c2c46806d4f332d924f80d",
+    "d4728a44d980d59c886562c8ff4842a76c9758af625832388983844076080838",
+    "5ce227c35928325fb8ec5de4e9feac061706ac0d630930bc9e1716ed91748c4a",
+    "d3f7055418fecefc4f48b3200032a7673ccf5e641af7d623a58ddeb35e7fbac3"
   ],
   "title_hashes": [
-    "41f2d4631a61d6a473e3a084b29d0a3df39af3702d30f69d0d16f02d0e8f3390",
-    "4eb783be19fcbc894ee77495cd1b0be7fc95176f626ea12c1d6cc2e35c39ccbc",
     "df689d399ea4a6872e11ecde8d719352462e0b5108b2e03cd5bba918fdf56a2f",
     "792995710afb167952e954189d4971440f5972b03f1b2908005599ec8eebf4d0",
     "93f8103610be1f4e011b9ef7189227b228ffa25914dee3634a17bf854456db29",
@@ -8002,16 +8000,11 @@
     "04444875659cd1a807c1289f2763d293f75a09e18728db8c7a4934ef7e096567",
     "7bac8f5b589b437f547ba99a932a35a912bb6198207fb060380025afe6efc4f1",
     "e73bf44e13ee2dd1c5ee7c8fe7ee608fc9f2628104c4992ffc78a6e32073cfb2",
-    "9b92b4bd2cd44f0f299a431ba642f8fd60a5083c5f9799643bbbd707ff2d2173"
+    "9b92b4bd2cd44f0f299a431ba642f8fd60a5083c5f9799643bbbd707ff2d2173",
+    "b28c7245de270f67cc9d122135b1dbe6bd2d61b3087df2e1e8053ceb6afbdf90",
+    "f88814d1fec664f45750f934da16617234d1ff31f338ee87bd3de4e7cfbc5aa6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "혜인, 카카오엔터프라이즈와 295억원 규모 데이터센터 공급계약",
-      "title_ko": "혜인, 카카오엔터프라이즈와 295억원 규모 데이터센터 공급계약",
-      "url": "https://m.ddaily.co.kr/page/view/2026122412162364059",
-      "ts": 1798082713
-    },
     {
       "source": "디지털데일리",
       "title_en": "회장은 ‘금감원 2인자’·행장은 연임…농협금융, 관치 논란 속 안정 택했나",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플 보안 리포트: 맥(Mac) 사용자 주 2회 입력하는 비밀번호가 가장 취약한 보안 고리 지적",
       "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
       "ts": 1798295394
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
+      "title_ko": "라즈베리 파이 5, 명령어 한 줄로 macOS 27 네이티브 구동 성공…에뮬레이션 없이 커스텀 Metal 드라이버 활용",
+      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
+      "ts": 1798295673
     }
   ]
 }
