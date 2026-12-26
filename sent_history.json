@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798322085,
+  "updated_at": 1798322237,
   "id_hashes": [
-    "2858663be122af5be84199d5153aa48eae728c831c91455991669fb680feec3f",
-    "eb694f50dba12635656ea1d7ff10710b5034cefd7dca63da8d2837165f32bf17",
-    "f85011d746cd2d2ffbac255b1dd90267de79c3aa21f4641d2196ea5f2fb4da14",
     "93a9d2f4547f1c729bfc3753a999aa2721f7635bfe7f85bbf467221d48af18a0",
     "dce31ff7089b9fce7e3c5b838c156fa7ebff3d496c238b486772ff80b46e1bb9",
     "32e038205d2d3addfdd21623a7720fc73075e5f976632496e9e68a904561afaf",
@@ -4000,13 +3997,12 @@
     "1f65b828c4d748ce63a75922c47d9a0de0a16a3d56fe069feffb9c7b028fdda7",
     "cadfdceae08e1ca1c21559ad422b4ce292bee573070ba85662d7815c9bb50666",
     "c42859f708dc777afc77671af2034ae209af1173b7b0d34c30e411a3fa866bd0",
-    "6021b11ba0c7ba80f1e24e8cecdea910b501a8ea45531f197dbd84c140162471"
+    "6021b11ba0c7ba80f1e24e8cecdea910b501a8ea45531f197dbd84c140162471",
+    "20952c1c1de084c31b20ab760f79f818a42c773a20a3cc11fe208ec5ae933e96",
+    "598a565d5eb72f32e33e48cdba2d487f28b5c2c781a2e9239a5fa87957378998",
+    "387273fbde41b553b8ee67e9f5bfedce1f35a49cccac40d1ad3a1c244ca5f87d"
   ],
   "title_hashes": [
-    "e40ef86c8330d696a306d93312c73755d33910bde7e9c49e8b1d2ec7866b6c27",
-    "20921966bef19f91c0834d4da23a8638d63da552ba03e30861474c871564a88c",
-    "99ac2af59dba898d0d7ddac7c686b4aa6d3bfac8bc4e4f1413ba8d7bfe744374",
-    "ae4e6209370422bc6e6d36832dccb2263f068e3d4a3ecfdbb3a94996aca8a781",
     "4ab6c7d4c790b958a432f1e73e944a061344a7fa7fd7a91505722e3fd66da448",
     "4d1103a03727562f16e9bf68d128f0b00d6383e8a418227226c458b17529a7e4",
     "33360217a9d5314a6d2b56e3d40f19b21e94d3e87935b4d03c775c22ca18c9b3",
@@ -8002,23 +7998,13 @@
     "7f74b9e63dcf8eaaf7f5b2b8ffe97db56af94f7daba1112dd7ee9bd6434d7588",
     "2433a9e3f73b94de65e6673e5302790747e4144eb19b8274f164dd6f51badaaa",
     "722f1f9777190f9fb9895a1b404daf7b32a9392f7a2b5d8b8c4451b813779a6a",
-    "828484ae25c4c572aae221d310f0428574906fa7e79d44433e3590bc5bb6169c"
+    "828484ae25c4c572aae221d310f0428574906fa7e79d44433e3590bc5bb6169c",
+    "2efe5498af65db858d8d883f55872f886f664b232cee5e4850123ab5c7337688",
+    "7740769adce00ffa8f20dc3a05ecfb6fbb0eca76bb243ce16493ce8a55097afa",
+    "8658d949a707c789c6c372c127d93ba2a96e1b1e876e273e24967c65d9e9b5ec",
+    "cd7dd28b9c8302721a17bdeb2622cac6383b45749f9f357663aa8278319496b2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "핀포인트뉴스",
-      "title_en": "양자컴퓨팅 상용화 기대 어디로…통신주 웃고 소부장주 울상",
-      "title_ko": "양자컴퓨팅 상용화 기대 어디로…통신주 웃고 소부장주 울상",
-      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517686",
-      "ts": 1798086675
-    },
-    {
-      "source": "머니투데이",
-      "title_en": "[단독]147대 1 뚫고도 \"안 갑니다\"…지방 이전 '예보' 채용 미달",
-      "title_ko": "[단독]147대 1 뚫고도 \"안 갑니다\"…지방 이전 '예보' 채용 미달",
-      "url": "https://www.mt.co.kr/finance/2026/12/24/2026122413090565103",
-      "ts": 1798086678
-    },
     {
       "source": "Nikkei Asia",
       "title_en": "Telecom giant Veon targets rural Pakistan with loss-making Apna bank buyout",
@@ -15004,6 +14990,20 @@
       "title_ko": "엔비디아 RTX 3090, 알리바바 Qwen4 35B AI 구동 시 초당 300 토큰 돌파…llama.cpp 대비 2.6배 속도 향상",
       "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
       "ts": 1798321760
+    },
+    {
+      "source": "직썰",
+      "title_en": "[산업 직썰] 위성도 대량생산 시대…삼성·LG·현대차에 열린 우주 시장",
+      "title_ko": "[산업 직썰] 위성도 대량생산 시대…삼성·LG·현대차에 열린 우주 시장",
+      "url": "https://www.ziksir.com/news/articleView.html?idxno=158387",
+      "ts": 1798322111
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$NVDA $ANT $GOOGL: JENSEN HUANG SAYS NVIDIA PLANS TO BUILD ITS OWN FRONTIER AI MODELS, PUTTING IT IN DIRECT COMPETITION WITH OPENAI, ANTHROPIC AND GOOGLE - KALSHI",
+      "title_ko": "엔비디아, 자체 프론티어 AI 모델 개발 착수…오픈AI·앤스로픽·구글과 정면 대결 예고",
+      "url": "https://t.me/marketfeed/1102076",
+      "ts": 1798322173
     }
   ]
 }
