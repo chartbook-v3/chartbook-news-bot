@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798308232,
+  "updated_at": 1798308388,
   "id_hashes": [
-    "7aab62bd486ff1b930ab2a34bf4977a8b249ec525d1d373acf775bf0857e9264",
-    "08ca1d150f37032f1b1ffcca8b77e3ded1d412e77cb47bcb679a9999fc56cc45",
     "af4f792218a42829ef341f15cf322175ad9d48324af207d6dbf670395f2c12c8",
     "a0ce4480cf1a16173891436d9852b889118995d86af9ac10fc5bb4816f2ea7af",
     "5d8e92e8921e73627e0eb7d7c6b479aa743be699ba9e1ccfb79ca117f5f7ecf5",
@@ -4000,11 +3998,11 @@
     "97c37acac262e3095cd0fb5bcc8fbd5b8ab9aa3760b9f0fdf73dbd851cff0205",
     "a081101ced3cf64bda1aecb3edd2bd7f57b784db7c31b01c78440694386bde99",
     "2b8c72934f1230b2a6f8d022d0cf4075e76173263d2d921bbfa77fa0048e2f37",
-    "bfe6ba6635339ed3b9f17caa30d94b104524c8d0262211eece84c68f728e1eea"
+    "bfe6ba6635339ed3b9f17caa30d94b104524c8d0262211eece84c68f728e1eea",
+    "636a26414a9fdfca88bd791d082afe939f291a05783a43d8b84452cf87412b28",
+    "be3afcdf9e59c03437e704281bd710b789f15c7f8052718d5c23a34f438dad2d"
   ],
   "title_hashes": [
-    "1cb0f6064e20e3e2704d9fb914832ad0f25dd3b43cecf7b49eb184ecf64e540e",
-    "94ce4a8a13a0ede1a13bbd4159c9c04d04ec8cdf6499c679a29c1d5f8d8febda",
     "286e931c7d107f223eacd4a24b9abc2f1d5869896cab4c7fa69dade6c38ad546",
     "6ecfdfd9ba298050bafb43c3a16a763767a92c08b43e72fe721b44a002234aae",
     "7a278e40ff5b8c7b50ce30bccb8837d08c3e7c6af61300c6456b2773029c3315",
@@ -8002,16 +8000,11 @@
     "556427e2e82eff9db9f2ecef4d2a19ab33f72a286a06e72efc8f9dc4d338ae8b",
     "959a92b9f714896213d43019e5702f867794594704c85cbbb5eab62ae3e83a84",
     "38cba4b88302415437cfdd656cb2f7f71825f934c37a388b0a18b2b3eb986d9e",
-    "5939dba865797a4d815e0a3f976c8c9c2e3fc6d5aade206ab4a02eff9bcfd8be"
+    "5939dba865797a4d815e0a3f976c8c9c2e3fc6d5aade206ab4a02eff9bcfd8be",
+    "c3c0714bb0da4c23a83fc8a2e41b0ed708fbec86c6b66879e7a57d4ad60d7f60",
+    "5a79e54b52e9bcc1a215d103b5fb60f45a66ab3ff35c74956a8f4fddc85dc146"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "E-Mini S&P 500 Future Jun 2029 Overview (ESM29)",
-      "title_ko": "E-Mini S&P 500 선물 2029년 6월 개요(ESM29)",
-      "url": "https://www.barrons.com/market-data/futures/esm29?mod=md_future_recentContracts",
-      "ts": 1798084616
-    },
     {
       "source": "MarketFeed",
       "title_en": "BOJ GOV UEDA SAYS IN SHORT-TERM, RISING GLOBAL AI DEMAND WILL EXERT UPWARD PRESSURE ON JAPAN'S PRICES MAINLY FOR DURABLE GOODS",
@@ -15004,6 +14997,13 @@
       "title_ko": "써멀라이트, 4.58인치 LCD 탑재 GPU 지지대 출시…60달러에 시스템 정보·GIF 표시 지원",
       "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
       "ts": 1798306387
+    },
+    {
+      "source": "DigiTimes",
+      "title_en": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
+      "title_ko": "폭스콘, 젤 상태 배터리 양산 준비 착수…안전성·성능 목표 달성",
+      "url": "https://www.digitimes.com/news/a20261221PD233/foxconn-production-performance-manufacturing-demand.html",
+      "ts": 1798308387
     }
   ]
 }
