@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798311230,
+  "updated_at": 1798311383,
   "id_hashes": [
-    "a0860519331d89d6690940ac15a1a6bd54bbe1ce6a49bea8d49dc5fd513ee6e1",
-    "c05ed04c4ecdcf1cbda482f190cb9156d1d237780f7fe593e423b77de009d079",
     "1781281b504cdaefb0ab23a72013628842f1787d1606ccea26f3cfdb0c0c5f7e",
     "aa7b3026a809452bffb0620dbee5a6db50eeb8f5e3513c2ef0243067ff2d63cd",
     "4d64d8f977959ac602eb8bc570197fbbcb7aa1449d50ec49a3665078f11e102b",
@@ -4000,10 +3998,11 @@
     "8d76e3943a10665e5c66970f3c37feef74d0b8656a02e22b6316bb08e22c9dba",
     "15e447374f261580a66e6796c880c8bafc82eac50bd62c5da58b89a000982cd4",
     "c581d6f20dc60313fb2b47505910c92b8eef966544734d55b0bfb719067b286b",
-    "393af65d915d352ce7bded5b53dbfabcc23970c911ead8c759b6b47f62acb69f"
+    "393af65d915d352ce7bded5b53dbfabcc23970c911ead8c759b6b47f62acb69f",
+    "06f8cd38329a1f046e6e3b777f26f707a5055d857be70787c247c2559e61040f",
+    "ca13de4b22a310fe1e59fe957d03e779aa4a79dd0c6f600c1c5ada764654aa7d"
   ],
   "title_hashes": [
-    "9152152eac4ab3fad75e51d804c23aab611c92bcc4998f4dad849fcb31ff1046",
     "e49780f51185408023e72e1a2f76aaf79fbce2301b4bd258d7ebbfa62c60b9d5",
     "cfaee0d36d807845f93d62130466b4bf5406cec1d51d8dea6e31497a772acd39",
     "c23277a406292dbc9af25534e6332368bad68a36105f32f023ac6ac20988283e",
@@ -8002,16 +8001,10 @@
     "31926e3319f31a93b6026db5f4cca5a58a5bcac6d52762d7ed49347101120f82",
     "0bb19f651bc871f8f983850a8b29aa51bdaa41e2435ad04b4fd3076afe4421e1",
     "a1065333e0ed14e563e10b0cfda41d4e1ccaa3f9d664226378874cecee57fd49",
-    "e3acfa5920ece6edf735f79017de5de847c4954174162bc06474ab9e331080de"
+    "e3acfa5920ece6edf735f79017de5de847c4954174162bc06474ab9e331080de",
+    "e5283d201e4fe250d9e4974be4846693138375fc656c7abceb3bf50fc70362c2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "boj sees developments around al as key factor in timing and pace of monetary adjustment",
-      "title_ko": "Boj는 AL 주변의 발전을 통화 조정 시기와 속도의 핵심 요소로 보고 있어",
-      "url": "https://www.financialjuice.com/News/9907018/boj-sees-developments-around-al-as-key-factor-in-timing-and-pace-of-monetary-adjustment.aspx?xy=rss",
-      "ts": 1798084746
-    },
     {
       "source": "MarketFeed",
       "title_en": "BOJ GOV UEDA MUST SCRUTINISE HOW AI, THROUGH CHANGES IN ECONOMIC AND SOCIAL ENVIRONMENT, AFFECTS NATURAL RATE OF INTEREST AND UNDERLYING INFLATION AS WELL AS VARIABLES KEY TO MONETARY POLICY",
@@ -15004,6 +14997,13 @@
       "title_ko": "[속보] 비트코인 49567.00달러, 2.05% 상승",
       "url": "https://t.me/marketfeed/1102069",
       "ts": 1798310058
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump Aide Waltz Says Cuba Is Shaky, Isolated as Pressure Grows",
+      "title_ko": "트럼프 측근 왈츠 \"쿠바, 압박 가중으로 흔들리는 고립 상태\"",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/trump-aide-waltz-says-cuba-is-shaky-isolated-as-pressure-grows",
+      "ts": 1798311319
     }
   ]
 }
