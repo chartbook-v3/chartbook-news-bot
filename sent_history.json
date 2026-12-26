@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798247481,
+  "updated_at": 1798247637,
   "id_hashes": [
-    "4f42140ff3d160967a27e54873d2604e3ed62f379aeab2ab7b1ecd7431307b19",
-    "948c41bfd25ba7c48d2de234e52d54a489f4b6606ab94ce1cbc4a1fd8a7721a4",
-    "0de0046bcead084961e88868d33c92f792626b8f7a38faf096e99cf06971015e",
     "990abcf9d235382f1eb89de2a67939175d7277cf9595abe4aebbee76afd8ec39",
     "de9c053c2ce1c06477d12627223046af58bb07305a67f551b1140285b0e48c5d",
     "1c3eb790551fc85009219a54557afc7fd8df05a474374a2192129a2c29e7b2d9",
@@ -4000,12 +3997,12 @@
     "ce6f2e613988a72f62fdff377282c2241c6dab3917353d17e647c6bcc22398aa",
     "6a9771984b0a49271dc5e92c358ff91285690170cf958228865c0dcfe622093b",
     "79efcce6b661ac75c191d0d5ed159ee57ecedd7e758297be08b0f04b975e818f",
-    "43ff6d31b6f1e6fc096b80a34c15444a2c20a49875850e0e78c9380d5c0d65db"
+    "43ff6d31b6f1e6fc096b80a34c15444a2c20a49875850e0e78c9380d5c0d65db",
+    "f48e05f6c37032ad1a82d95a23cffb090eabada6ec2658736ab8102ea909c6ea",
+    "f4a1bfe84708c10ca890b861048d8f24268119811a878e82b66fed0ac99228fa",
+    "58d5bf84400e5a3d4df58247244f0b8173bb4de1b99704bfeba79469bb321bb5"
   ],
   "title_hashes": [
-    "df25bf0d2bafc2b9145ad48a39a4be6b73dd3d94afef871baa6df75c130ca4fb",
-    "dd910bc95c78dcc135aaa3c239241ffcc576596f8c425f37c057c0fb249785b6",
-    "dd465fff34b79b2393cab7a09fc82747b7cd7c534d412c9d8e89abb9d619f662",
     "fbdb6d815e4d7a32b8bb05b093fda3d62333c6bc39fafffc5ce213cb90741e6e",
     "279d5fd3e3e3aae01106153e8ccd4d4157298b539a57e27dc041d87b0da297e7",
     "fbda2321ca6a0306b2fa28c914951a8ced8ff678c3900636c7438f0a89a18d1d",
@@ -8002,16 +7999,12 @@
     "06009d23b8eeec39f6cae49295e845c1341acfc9a2f036f62be1dfec47b08e49",
     "fa15eee6a951df2d3135bc3780693b3697bd32ff95576604c5072d1726db81d8",
     "95aaf8f08cf1140715c8202efe35eb85e8c7951e94da00bd0ad8ace5f7c15736",
-    "c03519b923b051486f04c40ea93d9ff88bb3eebcfd8f0f99c755dd7889eab008"
+    "c03519b923b051486f04c40ea93d9ff88bb3eebcfd8f0f99c755dd7889eab008",
+    "0f85f9a43e125fa63950ffcd72ffa50ad9981fca6d943a023715ec6d1b9b76b4",
+    "ac086b6e4b173128ce9f39e00f75c39e58c757072be742a89c44a7c8d3e87386",
+    "d93fada45b0c210ecebe7af8dd4fcdb14742878b1faf490add9e240379206949"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다",
-      "title_ko": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담는다",
-      "url": "https://www.mk.co.kr/news/world/12241958",
-      "ts": 1798075144
-    },
     {
       "source": "지디넷코리아",
       "title_en": "넥슨 '마비노기 모바일', 시즌3 일주일…이용자 수-매출 순위 '반등'",
@@ -15004,6 +14997,13 @@
       "title_ko": "뼈 전이 암 환자 위협하는 골격계 합병증…'엑스지바'로 예방[약전약후]",
       "url": "https://www.news1.kr/bio/pharmaceutical-bio/6395374",
       "ts": 1798247169
+    },
+    {
+      "source": "CBC뉴스",
+      "title_en": "RFHIC 5%대 강세…광통신주 혼조, 빛과전자도 2%대 올라",
+      "title_ko": "RFHIC 5%대 강세…광통신주 혼조, 빛과전자도 2%대 올라",
+      "url": "http://www.cbci.co.kr/news/articleView.html?idxno=639286",
+      "ts": 1798247635
     }
   ]
 }
