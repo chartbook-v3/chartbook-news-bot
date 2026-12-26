@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798301507,
+  "updated_at": 1798301660,
   "id_hashes": [
-    "75fb6f4241d0807bd220e643e607850367aa8a3777e159b1d8f9bf84ad0a0efe",
-    "4c56966dce52ce1caad06e650eab80edbd79bb01010f8d826e3e726224ee5f6a",
-    "468c4e24132b4158ee8fa0563f7bb3cf766d407b2e92168171bc5c999f6b89cf",
-    "ff1a3c3c47ee796ffe559c01396eb57a8efebcab74652892eb430b5f2b72971a",
-    "84a7bfe84e08d989bd9426bbeecfefa2f0c5d7c1d9cd7bd84e3a7454020c946e",
-    "473cb2719f3e12f31e5b18c341e35ce0d66cd642d6c88cdc8c9f0956c04813fe",
     "07fbca3210da2b2bfac2c922337d8e6f04a26c5ca9cdb300843e67e695f6bab9",
     "e90f2afc9c069989118b03bf4eafdba752738d3774a27789a6fb4c1f5d26051e",
     "d8bdd95b53847de9be666a59db768d0d68af97756a0ada7fbba7f87ee0531898",
@@ -4000,10 +3994,15 @@
     "e51eb13ce8e3e487431e1a16c84f686744e189b2890d7e626048b30ac2a75c96",
     "6517f2570182826709ae0d9b71ec70991347c86f2297c1424dd8b508f63b101d",
     "8dbba39db68e489f89e147d55055a0f428b84ff4217dfe0cd0ea181153b5aa1e",
-    "dc62575d2125c4aa83b35ed302f40ba573d0ea9ed75f8aa47fb67a45e72c3834"
+    "dc62575d2125c4aa83b35ed302f40ba573d0ea9ed75f8aa47fb67a45e72c3834",
+    "a31ad47bf69646ae0269237ad2135e1687618d1181d2ab24d3e0bfe68e63d13f",
+    "8b561a4873cb1b565e7ccbd293f6cc4157060cd5dcf65fcef6866a4f84ea1afb",
+    "1647d2810089fbc744416e8131a5feeb6addcf25b75dbe6251a6a8ff00b9760f",
+    "27c1aa0ca12194017c7a57557207e1a1f28f2a15495ff75f3cd459dc74ca99af",
+    "716696399a7f5c608179437e76a6fb1f0b5698ecdf9878920762966a95b1ee00",
+    "daaf6a8c2fb583f71a7b2e3659202910d11f40a18cd3da6b065736651e351899"
   ],
   "title_hashes": [
-    "67b28ce9c49d86f4a344a87f12a8d3073c39a0475110f03df38548d8e610f943",
     "19e882bb53097d61ddf6ad02e18bb85962e6d5c3b0aef3be8b385d3a50fa24b8",
     "2e4f7174c5bdb74cb5ed87b28409a1c32854e3b8bf972fb0bf5b2e9ee8e81b74",
     "ce38631531289ccc2390427f0a720f6a2e8ef75af6df808189635e998e141dec",
@@ -8002,16 +8001,10 @@
     "948f6288dfd5228b83ec583fd06dd68deff365b07577886ff1c0fc47f4f96690",
     "4a93645536e8207db6cb1d1d72bd4752a38584983a268d23a0f3578fbd4b74b4",
     "a585987f5d143c93608eacae3628a88833038fef256f35d68525030e08ba72d7",
-    "0684f514922333b7c6d88e930a73ba736ddfdcf1b4a24b57ce6dde62962e8e51"
+    "0684f514922333b7c6d88e930a73ba736ddfdcf1b4a24b57ce6dde62962e8e51",
+    "28060355edfafbb4bfb8c9e791740f24306ad0fb519f5400008f389cdff269de"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "BoJ Governor Ueda: business confidence rises among smaller regional companies on strong demand for AI-related products",
-      "title_ko": "우에다 BoJ 총재: AI 관련 제품에 대한 수요가 높아 지역 소규모 기업들 사이에서 비즈니스 신뢰도 상승",
-      "url": "https://www.financialjuice.com/News/9907006/BoJ-Governor-Ueda-business-confidence-rises-among-smaller-regional-companies-on-strong-demand-for-AI-related-products.aspx?xy=rss",
-      "ts": 1798084052
-    },
     {
       "source": "뉴스1",
       "title_en": "삼다수 매출 3000억 무너지고 영업익 '뚝'…제주개발공사 조직개편",
@@ -15004,6 +14997,13 @@
       "title_ko": "마이크로소프트 투자 칩 스타트업 CEO, 스페이스X의 AI 냉각 기술 회의론 정면 반박",
       "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64441757/lecun-nvidia-space-chip-cooling",
       "ts": 1798301011
+    },
+    {
+      "source": "FT",
+      "title_en": "LONG WAITS FOR UK TRAVELLERS AT GERMAN AIRPORTS SPARK CLAIMS OF TREATY BREACH",
+      "title_ko": "독일 공항 내 영국 여행객 장시간 대기, 조약 위반 논란 점화",
+      "url": "https://t.me/marketfeed/1102055",
+      "ts": 1798301603
     }
   ]
 }
