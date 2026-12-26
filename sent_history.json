@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798260026,
+  "updated_at": 1798260184,
   "id_hashes": [
-    "8265b6a1b4b6c8adfed452ccb03da61c8af02eb291bd5ab0c43ac20b92de41b6",
-    "0c433dae38a0a14feb34c9a70ddc1015755e50e5b6bb723789c0cc61b4b1aca1",
-    "b46ae8e8c496e707e4d5c91441dd32d9e9f6150fa3fea3de84d6a0ee7aa59cfb",
-    "725b74b5e80a07afcc7c834723fe96dc951bb1cf48e20effdd4232a10f7556fd",
-    "d3563cbea5603814150d014543d089cee538f987d7eb498a52846a537ccef942",
     "798857ade946e0f7dbb0828c8dfc56a668d8c7b477531654cb80f65bedaae352",
     "b3fb2e58b37043608e0ad5aead81496ef6a18a70d2813ccf1bb8fd6b65840103",
     "bd9031af5911654ee8b2fb5996b3efa4bebed45b7b242d9f17bf377112400ce7",
@@ -4000,14 +3995,14 @@
     "23851d1d5249d9cffdf4e0d9d27e052b71f524b51bf8caffb7d9ecef319be0c3",
     "6329ead4b494a15f3a84ed0500e7357663b0ef1f1e9a8348523d49f17b240533",
     "ab2d356b2d2731af3d4dedc86f2902d0cb48952f5baa20c67a0e875df5af646b",
-    "b6d20f955482df9b74bd8acd0ad078177cddd64b3a20a371d326bc67e917e596"
+    "b6d20f955482df9b74bd8acd0ad078177cddd64b3a20a371d326bc67e917e596",
+    "86b225c0f24c8f93d8fb490e24b7e2f2473d371f06c6cdd695c8c2c768235e15",
+    "61e91aa4e3a9d3ecf0224ef3c28d3631f0d945203e148733132bd752395a2e49",
+    "66e01c5547aaa6bbbfbe754b465d2d9e95dd8e51912e199822bc90fb1ff40035",
+    "a678482a80db3abaab78fdbc42b79b15d3b1a85c7b3d8cf14fe4a2bcddd1e611",
+    "ed74677dae09a11819e7ee9a9c59b95a4bbdc41e3deee818cbb7c738d53e6b2e"
   ],
   "title_hashes": [
-    "0dc136b11250b08f485309d59c57b784426ccce788a9f0b62a986e162993bc65",
-    "afbbae6450b72f9a68d2d83cda5ff5a8187973bd15667fecd914acf0d6e37685",
-    "395c6dde36ce7b91200ff39e564d75a2e31eabd97dbf9059d8d868bffebad9d8",
-    "7c0775befbc97692f839c0ef747cfb9eb3cb9c73611421c650bebbf30f94fe9f",
-    "60d1fd47f94cc2589aa78b7f2ee9996894e1745221dbaef64dc4362c5fbed45b",
     "d3034c1d5511c5abdc1a7b111fb21d5d41f0b4c8f344016eeb82e2e36bc471b1",
     "d1c81fd70df3980b5a508588fa3416b7abd065eee3b333d15a1525c3b0969d96",
     "248680def9efab3269ec4c52cdf267520c4ac545402a5626c8acbeb38845e16d",
@@ -8002,16 +7997,14 @@
     "444bb557e620009a76960ae0d291b5317d4ab8d99665eab051ef3613591e3996",
     "e06a9a706f062857091119f5d38b1f3ba9facb61b23c33b528805759ab46a08f",
     "bef8bf9a89d3adc2b76c29e0c893ff3caedc55ef9c13c2f3d348baf5b7d572a5",
-    "6dcc174b92698508278a60f9bb2ed36ef29ca06cdce43f217eb9b0e691e4313f"
+    "6dcc174b92698508278a60f9bb2ed36ef29ca06cdce43f217eb9b0e691e4313f",
+    "d7830ac3b7a0a67434f2d7e02b492fa3a9e5a72c5da5a7cd07f0993b7881f62c",
+    "56ae127e555201236cc93245557d6fe2309c300bbdc362b24d2e458964e1e1a2",
+    "7439f28dc6e2335f6c373aea710c4b392246f882a3208c83c9eb37647a21db68",
+    "7dda7dd1043c38757f76ede5dfe8b267c1591bb2690e28b51b14ceb1d5d7459c",
+    "f9b5ee66d4cfc09712e78621a7a36877a2ca13c40ec650d228d32ca1fbe9c5fa"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "US urges humanitarian release of jailed Hong Kong activist Jimmy Lai",
-      "title_ko": "미국, 투옥된 홍콩 활동가 지미 라이의 인도주의적 석방 촉구",
-      "url": "https://www.streetinsider.com/Reuters/US+urges+humanitarian+release+of+jailed+Hong+Kong+activist+Jimmy+Lai/27514024.html",
-      "ts": 1798076216
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "机器人概念股开盘拉升，文灿股份、秦川机床直线涨停，禾川科技、斯菱智驱涨超10%，恒工精密、双环传动、震裕科技涨超7%。",
@@ -15004,6 +14997,13 @@
       "title_ko": "튀르키예, 러시아제 S-400 인도네시아 매각 추진…트럼프-에르도안 F-35 거래 탄력",
       "url": "https://www.benzinga.com/news/politics/26/12/64441316/turkey-russian-defense-indonesia",
       "ts": 1798258878
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Elon Musk Urges Users to Treat Grok Bot as a 'Super Smart' Digital Employee - Apple (NASDAQ:AAPL), JPMorg",
+      "title_ko": "일론 머스크, 그록(Grok)을 '초지능 디지털 직원'으로 활용할 것 권고 - 애플·JP모건 등 주목",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64441335/elon-musk-says-treat-grok-bots-like-super-smart-dedicated-employees-wants-users-to-give-ai-agent-their-hardest-problems",
+      "ts": 1798260183
     }
   ]
 }
