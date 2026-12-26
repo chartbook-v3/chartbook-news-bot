@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798290129,
+  "updated_at": 1798290297,
   "id_hashes": [
-    "ddda8bc2be41913550121d3288680ccb41a2bc03bf07afe8afa59d058137d141",
-    "0ed5f0bcd83cd5ce55e9c5ae02e46aa989d0b32e385471f7a56ac2dd9e1c1512",
-    "201da0ab4081c790a61bd61a6923180bf8e977bb7afa75e92dee68557c8c4307",
     "9f8f516d0f91a7e5f69f99b491b1a8e9139b75e8fcf981aa9ca0bb628a4e573e",
     "aebda9b5d92937a67115d854755bce4c55178d81b32f8040f01bc41885a076de",
     "5d8a5ab2736ab60db5b25219282a50c739b5f5845b6e2d47d5f082f0658cc075",
@@ -4000,12 +3997,12 @@
     "c1872f02323978fe85c50f02bb50595337492eda3f581bce59d83b22f092c6d5",
     "2f2fb87e368ce2807bce0fcc8221960d5c3d418ecab8658fd2716bb3c86a77db",
     "1d36f9e28df9c34a18644da15f8a8c534c51fb7c49133aa3f0ac4d106eb86efa",
-    "848bb901a9e64f94a8b781be4c35d1628380b44510a0f043527e802925f48a54"
+    "848bb901a9e64f94a8b781be4c35d1628380b44510a0f043527e802925f48a54",
+    "04b5b7af23f78b1020ef7d1f26d210400ec9738d9d1a0c3b82a7edc678e04bce",
+    "98486cb8c0a03623d36ce7892b56a78084f873bbca5d05790b6384e517d96105",
+    "fbfd19fed0d9bd18fab5f536ae00cbeaf1d217b7ced20bfd3e4e823fc377f12c"
   ],
   "title_hashes": [
-    "133a91b368769982dbcefb2d3fe92374f7ce50cb808781e8e9e77ae0fc4eb9b7",
-    "d91378dd64787948d70105339e9c5516ce8f7c511a610c00f53ead6a2c780df2",
-    "c7deaf0b07183b987cc434fe4206dba60c333b219c194e3af54620bf3279ce2f",
     "c686e384e92d69af1b71cbf4b43c0ec29482034683e6207685a90a500ca0fab6",
     "807b7712b39ed60742e7754de2a0fdbc8f010e17851ec20e21407a8b45945b52",
     "e25be45fafbc3f26fd080ee36406dbf0bd4fcc8015b36a03977fa0e83d1532cf",
@@ -8002,16 +7999,12 @@
     "3cf333960b6603f9c383a7a8d3776c6abf21825048e759d4d3fc4f96b8220024",
     "d26828fe3ccd9f9bc055a426e9f822bd1c7c0db1dbf87936f78b048f04263a41",
     "57fe0f61d1018ff01137eb1f8e06d1ef47024ed7cd094ea48ec396f4c31ba154",
-    "88148cdffc017c2aa4db343c744ca5d137d08c941aff5a5b2a1b1ca2b0055728"
+    "88148cdffc017c2aa4db343c744ca5d137d08c941aff5a5b2a1b1ca2b0055728",
+    "6cee29aa53e4a9bd24512b813ef7b3214654f157e98c8275cc5eab03c09d4eea",
+    "c648692851027eca8dd8d69420039aa82207562447fdbe5ed4fdc39bb7c2e1b9",
+    "f9555847ad1371e1190fa5e028845c2a867a639e8ad493c77d7cc8a918b07ff9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴데일리 경제",
-      "title_en": "한화시스템, 제주서 1조원대 투자 추진 … 우주사업 청사진 그린다",
-      "title_ko": "한화시스템, 제주서 1조원대 투자 추진 … 우주사업 청사진 그린다",
-      "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450114.html",
-      "ts": 1798080859
-    },
     {
       "source": "산업종합저널",
       "title_en": "[국제동향] 피지컬 AI 현장 투입·우주 발사체 시험 가속",
@@ -15004,6 +14997,13 @@
       "title_ko": "젤렌스키 우크라이나 대통령 \"러시아, 연말 대규모 미사일 공습 준비 중…美 적극 대응 기대\"",
       "url": "https://wallstreetcn.com/livenews/3221260",
       "ts": 1798289360
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Benzinga Bulls and Bears: Anthropic, Intel, KB Home",
+      "title_ko": "벤징가 강세·약세 전망: 앤스로픽, 인텔, KB 홈",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/64441641/benzinga-bulls-and-bears-anthropic-intel-kb-home",
+      "ts": 1798290295
     }
   ]
 }
