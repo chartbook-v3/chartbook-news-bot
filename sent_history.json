@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798267041,
+  "updated_at": 1798267192,
   "id_hashes": [
-    "ffcbdf94d632c043f4c3996a620c7e12a0617baabc281f1bdc47d00fe12ceb91",
-    "a38a9555a3afa84f2800cd1006956bfd40d61f7bc6537bae6d272fff0ef77e8e",
     "05961b749213af07dac24a412581894727248340b3e278059fc2d48a56202e79",
     "841bb0f4db907cb3e9145ea9c516e849a0e272c540027cc8ea6bb9566eebe173",
     "a0878a9cb0e30aa18029c40c2e710c1823f94ba5cb68b9cdb81521aa68799f65",
@@ -4000,11 +3998,11 @@
     "994681815df178a478e3a47fed82528627b7c51ae2b96d390aab9201bbfb58d6",
     "324f8b038d3e4dee66dbdac65086a743c1365eb9895a66073a303b3db72784e8",
     "f2e924c3b5103019d29489d32b49308b1d2c3027860f2f626fcb3a5fe3dab54f",
-    "1c86a289b5a5695dd065e35526c97f2891c51a538af3dad57f67cc8090e27ac0"
+    "1c86a289b5a5695dd065e35526c97f2891c51a538af3dad57f67cc8090e27ac0",
+    "925ff935c7f20804c85da48c8fb2025cc83dff7bbc48e9eedd301eb481b78e9d",
+    "48ff504ed6743af894392432eb92493f03abcbdd0faaadfc76563d83d01533a1"
   ],
   "title_hashes": [
-    "d8734cd8ab30f924097f42b9b1345a5cb23ddffd69654314709598c61fcbc74c",
-    "4ad42b7f673188eab24a49f8f35584188299f2c9ae3ee91334aa514021ee2ceb",
     "8d74d7e3f631795fb0e525736c17de1cc30c2bcfbb4a562307126e3d5ad19f31",
     "c5abf1e2ab49d64e0bdfec5235f6d03e8b9d8674d29ab09c7ea0810b48ee0d7f",
     "4cddf901b62bbdb0fed781a8afb68e47199029a7c3e0b3bae98c78cf2acd2d81",
@@ -8002,16 +8000,11 @@
     "50025e6031c68fd672f6a848bb5278689c7f0eac435d0f409012db72a4a2c9d5",
     "b36ef1afb08f48d0e6ba9fabba4fc1852f4aafadecd3b930268f7badd4d7c8fc",
     "2f50097f42d1e9d4340716a57ba290d3df841dcbd676b509ddda36869f9190e1",
-    "edffc603bf72f1d0ac51029f4c10ccd056d9dce380bc1e12aff0efca8e0e7a79"
+    "edffc603bf72f1d0ac51029f4c10ccd056d9dce380bc1e12aff0efca8e0e7a79",
+    "39c2e29cd16d26041674e41921adf076bb88e3697b15eb214d725bbabb277fa3",
+    "82639c04a702dae6ac7f7d9c43dda960b78161131578348ce2c7f1b452699af4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Oil Mixed as U.S. Signals No Immediate Action on Iran",
-      "title_ko": "미국이 이란에 즉각적인 조치를 취하지 않겠다는 신호를 보내면서 석유 혼합",
-      "url": "https://www.wsj.com/finance/commodities-futures/oil-mixed-as-u-s-signals-no-immediate-action-on-iran-a5928132?mod=rss_markets_main",
-      "ts": 1798077712
-    },
     {
       "source": "IDNFinancials",
       "title_en": "Djarum 그룹 계열 상장사, 상장폐지 추진 중 Rp150 billion 배당 발표",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아 끝물이라는데 누구는 '줍줍'…개미들 깊어진 고민",
       "url": "https://www.hankyung.com/article/202612262983i",
       "ts": 1798266736
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Jared Kushner’s Hopes for Peace Beyond Christmas Shatter as Russia Strikes Kyiv After Ceasefire Expires",
+      "title_ko": "러시아, 휴전 종료 후 키이우 공습…쿠슈너의 평화 기대 무산",
+      "url": "https://www.benzinga.com/news/politics/26/12/64441413/jared-kushners-hopes-for-peace-beyond-christmas-shatter-as-russia-strikes-kyiv-after-ceasefire-expires-ukrainian-lawmaker-says-ballistic-missiles-are-heading-our-way-again",
+      "ts": 1798267066
     }
   ]
 }
