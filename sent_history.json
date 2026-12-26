@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798289206,
+  "updated_at": 1798289361,
   "id_hashes": [
-    "4ae2272b7ceaf1cd8cc1934c50e7e43cc2e17b3b0a32f948154ce29fa0094284",
-    "a6be0d62d395d4dd9360385ab19c60760ade1a19f8eeb2f820e8c0992d00e56c",
     "e7050ebbd9a98ca7af5643d770ac395ce59c631dd10ee65627a977c1fea2c3d0",
     "df926d319308f1fef865970ad43f033dfff8ca6bb60ed8100d025d6f433f5601",
     "8c8fe27cf293ad081d6c086414adb96b3af953274bf74f84655f5dd6a5131926",
@@ -4000,11 +3998,11 @@
     "17b73830864b3ecc8d3b1fa3aadcd0d8f522dc43ee07f5293736a35bb73f4e2a",
     "a314a3f73279e1275443ebcae1ec2bcafe9cacac0fa604a0fe5cac15097cfc5c",
     "42dae7817cd5e817d460f4b2a4b15653e50b0343cdd6803f5c3bc9fac97544f9",
-    "e0851286609db8490b149bab57dbf89a850467b704294178d864e88a8f8c090a"
+    "e0851286609db8490b149bab57dbf89a850467b704294178d864e88a8f8c090a",
+    "c74016a45afbbffe7b0e624e8fe6de98e8bf4b607ee7d4ae5241d87701bef564",
+    "3215dfce105dbedd275ec74b297aeb95195e82ec5f7c7c80dfe1e8cff57a8979"
   ],
   "title_hashes": [
-    "d8fbd9ecea58acf72156c783cea05a63a93e341d36a0c0134faa7a4d69a84875",
-    "d306042da31336546abcaf400c7253f08629da86ca21b5015ebe1c58c57d9264",
     "01320f88c5d3adee03077e5739c7257ce265db4038b41f88e98c208a4a8a0fb9",
     "c0fd34de6f732ab3643afa3f52993b44af2da411232128bdb193d7c008997e12",
     "9d43c1b40d6dda43cda4d2ef17c93464a41786a96f55589e8fdffcda4955d208",
@@ -8002,16 +8000,11 @@
     "e9c9c064a8d87d7d4f31f38ef9bb1b41667295d7250e247e1eb9a0a4f89569f7",
     "a21a2529b5a82f4667aabb2f93d2cc57ab88aa4e0c41ba75a3637a7c4fe0ebf3",
     "b4abc62fa3899d9fe77dce9c8af5c2c51098a4a81e096ee5e26e0771c3943d65",
-    "a60d4b0d653e9192e397fa7599fd9dcf6950ddb66c1226f552a79a1185ce8bf6"
+    "a60d4b0d653e9192e397fa7599fd9dcf6950ddb66c1226f552a79a1185ce8bf6",
+    "28609d0bc30a5c6456f3a136a7df22f8a13339b7c8fd404476f0c01db8c804c7",
+    "be130f4ebf84be5596d7e121a7dcc28adf527044a9ea0927614d5747a32e725d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "\"비트코인 암호 해독에 237조 년…양자컴퓨터 위협 과장\"",
-      "title_ko": "\"비트코인 암호 해독에 237조 년…양자컴퓨터 위협 과장\"",
-      "url": "https://www.news1.kr/finance/blockchain-fintech/6397826",
-      "ts": 1798080793
-    },
     {
       "source": "뉴데일리 경제",
       "title_en": "한화시스템, 제주서 1조원대 투자 추진 … 우주사업 청사진 그린다",
@@ -15004,6 +14997,13 @@
       "title_ko": "엔비디아 GTX 1080 Ti 건재, AI 모드 적용한 '둠: 더 다크 에이지스' 레이 트레이싱 우회해 1080p 해상도서 64 FPS 달성",
       "url": "https://wccftech.com/nvidias-gtx-1080-ti-refuses-to-die-ai-assisted-doom-the-dark-ages-mod-bypasses-mandatory-ray-tracing-achieves-64-fps-at-native-1080p/",
       "ts": 1798289081
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "乌克兰总统泽连斯基：乌克兰国防情报局局长汇报了俄罗斯正在筹备新一轮大规模袭击的情况。\n\n俄方正囤积导弹，意图在今年最后几天发动攻势。\n\n我们将把这些情况通报给我们的伙伴；我们期待美方能更积极地参与其中，支持外交努力并防止...",
+      "title_ko": "젤렌스키 우크라이나 대통령 \"러시아, 연말 대규모 미사일 공습 준비 중…美 적극 대응 기대\"",
+      "url": "https://wallstreetcn.com/livenews/3221260",
+      "ts": 1798289360
     }
   ]
 }
