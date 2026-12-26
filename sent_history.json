@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798302275,
+  "updated_at": 1798302436,
   "id_hashes": [
-    "7c3e49e2c514e9219db738fa947bec431645bdc9c8baef91b68c41b38dd65450",
-    "c05194575be5cc716df799e74571d4b71a90d631fae19ccb01f2083d609ceb31",
     "aa6305db9e3064789a4b40a953566717928c62f1922d7f6b83b6d66cca4d3b81",
     "11cfb3495bb48dc6c150ff934858cf691738ca3fe51e99eb8e0ef1144e4b84d6",
     "d1c06a3e8b1d23ddfb726150e7234747bfd74c5d0d91795fac39e206808b6116",
@@ -4000,11 +3998,11 @@
     "08f29f24119c49d3d73bfc9f0befa8687821dddd7a3e12047e7c4b8a4e57747e",
     "f122d36ef348eb50c7f83ca032614fd4fccf103ed90f769dfe9ff9fe2f2a9ae4",
     "14119870c4ec22142feacd1438efa9cbfaaa3ecdc3cf4726619c7f1d407a5ebf",
-    "cb0332e38a3cba52742d107fa51453f31b3239bebb24e4fd12f8e3f50b856ca2"
+    "cb0332e38a3cba52742d107fa51453f31b3239bebb24e4fd12f8e3f50b856ca2",
+    "d68073fb69cbae48e335c663ccc3240b837887ec46a93fc4ba3f9e057c2d0bb3",
+    "dfbc4be0890497415dd0ee0e91e402bf791de72144e359b7fefcdd08521569cb"
   ],
   "title_hashes": [
-    "5e069a02a5160671a6c329718b3f5be10dfe8ee6a7dacbbfa5de1b60e56b479b",
-    "6a20ffe4397860cd8b3a9b90370ee956d2b7311225c9b933de0993da61167b4d",
     "3060ea6f9f1e9cdb44e223a507167694120eefed19c7383f99359daa38139814",
     "ad61e0e72354a7faca660ae8c9723a41d8669b17626b94b47df9fb510c4dcdbd",
     "2f504c580f506c381bb9ef92b482bf3bc6e018b3b6f09be5bc17f34be1a9f8b0",
@@ -8002,16 +8000,11 @@
     "c7c21fb34844d776db4c38a0fb10698ef1064e17c45220060d5c27361b3eafa0",
     "6e245e2915f5fcee427b1e5579c180fd4ea99233abf654c000cb65b4fe9824a0",
     "b2f0757ef097236c4aab40e49ab00bf6e94964c4136f6b993b44d4a58e1b98cc",
-    "731eb5c831230f1657488275d730e10c7bdfc0e24b7a06e0b89b03ee82fa5f0e"
+    "731eb5c831230f1657488275d730e10c7bdfc0e24b7a06e0b89b03ee82fa5f0e",
+    "5c84a82a4765fc701aa299f222d1eb7ede768dd9a73256b5f3107f14a283fdd5",
+    "6039b01f3f945d37ed4639e08ab197d98918f10b642c272bec89a35c2388d22e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "BoJ's Governor Ueda: if al adoption boosts productivity medium to long term, it could raise supply capacity, potential growth rate and exert downward pressure on inflation",
-      "title_ko": "BoJ의 우에다 총재: AI 도입으로 중장기적으로 생산성이 향상된다면 공급 능력과 잠재 성장률이 높아지고 인플레이션에 하향 압력을 가할 수 있음",
-      "url": "https://www.financialjuice.com/News/9907010/BoJs-Governor-Ueda-if-al-adoption-boosts-productivity-medium-to-long-term-it-could-raise-supply-capacity-potential-growth-rate-and-exert-downward-pressure-on-inflation.aspx?xy=rss",
-      "ts": 1798084211
-    },
     {
       "source": "FinancialJuice",
       "title_en": "BoJ Governor Ueda: close public-private cooperation essential to address AI challenges and maximize economic gains",
@@ -15004,6 +14997,13 @@
       "title_ko": "캐나다 2위 통신사 로저스, 사이버 공격으로 고객 개인정보 유출 가능성 제기",
       "url": "https://t.me/marketfeed/1102061",
       "ts": 1798301901
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "One Developer’s Primary MacBook Got Overwhelmed With 40 Coding Sessions, So He Pulled Out Four Retired Macs To Make A Closed-Lid Server Rack For Claude Code",
+      "title_ko": "개발자, 맥북 과부하에 구형 맥 4대 활용한 '클로드 코드' 전용 서버 랙 구축",
+      "url": "https://wccftech.com/four-retired-macs-claude-code-server-rack/",
+      "ts": 1798302435
     }
   ]
 }
