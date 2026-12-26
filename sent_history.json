@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798287468,
+  "updated_at": 1798287624,
   "id_hashes": [
-    "458c8240dc5295cfb7c7b92f87cea007fb13c653d6b5b4c8c18ad2566219ace4",
-    "c8542f66b5ca7ff3cace0bdf0dc342d5b43a81dc41de7c6580ee70ecdac703d4",
     "4fdbe582d249cc7836957e5da4e8adc9278e20280c78a1b482f44ec0765aff5c",
     "3f114f728314f3352e5df82d4102918bb55e6656d44ddf68107cf55a04175b12",
     "0ae16e6fb619fa415acb430e34c65ba449b892d1ecf166c40a62f38428817bd4",
@@ -4000,11 +3998,11 @@
     "60f4e9a753b97279575b52c61a1abf71527b04556e1edbe822fa7bae8dae50b8",
     "cbb51b28d4a15cd071bd82700c3c8e8a1c3a877e7467e64d0865c7b686f62f2f",
     "18dd7a0c08481894f52fd3dbc941846ea252588ad7a4665e4e14fa43fb270fd3",
-    "3d407a2dff38129def92145a5f992b55767b22487dc27025fca91877a89bc8eb"
+    "3d407a2dff38129def92145a5f992b55767b22487dc27025fca91877a89bc8eb",
+    "43e1adac3f69a07bc7b7cde32b4b407a8e653e5cbecb7c8e2e94105da4ca1d40",
+    "c29af3c3863dae1592df88501afad9aca333a9e4e1509fb0632b4462e29c78cf"
   ],
   "title_hashes": [
-    "9905785a21e970bdfc092ec3d591d28a488800718b78694e2fb1159d2ce48a35",
-    "5559fb1f44292c9bc72664adc48f559f8445597f88b399090adc1df8e4a9a1a0",
     "c532cb9619eb2df9259c7a2a60f792cad2879c02d272a4407d25d55c745ff92b",
     "24690b070ac57629d721463d0581442dded65f6174d5ed5b39fd44a88ad414a6",
     "c114dacf2731c7fb215a3b6e68971379ca4d84e42553d07258f0d29792ff1348",
@@ -8002,16 +8000,11 @@
     "fd736329bca7d4d25a200817ef26b119c5a963f535c65ed66a2ccbc216cbde5f",
     "90a4548440f9cd44cbb75e405b5429ec3a69ca17dcc73bec08a42d87213b6d8c",
     "3defd4e48cd4f7d6bc148d1318325e73e6998bcdcfb9c31b4c45e880815c5d37",
-    "39e491ca8bc95cf79e033c9b8532335e286cde651248b9dbbaaffa0bf6269fc4"
+    "39e491ca8bc95cf79e033c9b8532335e286cde651248b9dbbaaffa0bf6269fc4",
+    "e5d7916b531eb6009ba3cca3bbe13442c11462077253e4a35b8d4c0342df3f9f",
+    "722ac776c2e6e186002679bad1df5c57b0ab962a673e9d44a42509acf2862fc8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JAPAN'S TOPIX INDEX GAINS 0.4% TO 3,915 AT MORNING CLOSE",
-      "title_ko": "일본 TOPIX 지수는 오전 마감에서 0.4% 상승한 3,915를 기록",
-      "url": "https://t.me/marketfeed/1101596",
-      "ts": 1798079662
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报92650元/吨，较上日16:30价格下跌100元/吨。",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 내무부, 국가 안보 및 법치 저해 행위 엄단 경고",
       "url": "https://t.me/marketfeed/1102031",
       "ts": 1798287467
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "title_ko": "엔비디아 엔지니어, 리눅스 커널용 GPU 공유 드라이버 제안 거부… \"LLM이 쓴 횡설수설\" 비판",
+      "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
+      "ts": 1798287622
     }
   ]
 }
