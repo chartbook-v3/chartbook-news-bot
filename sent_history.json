@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798302614,
+  "updated_at": 1798302777,
   "id_hashes": [
-    "11cfb3495bb48dc6c150ff934858cf691738ca3fe51e99eb8e0ef1144e4b84d6",
-    "d1c06a3e8b1d23ddfb726150e7234747bfd74c5d0d91795fac39e206808b6116",
-    "2ecd07d1d6047ee95041ba73c7f7c7f0689594e1224bd1ec8c4ed198e9d579ee",
     "8d30609259b2abaaa9a21a860ec92ad523b977662d53b974d9594e4cfc45897c",
     "2d7ef1c8d13478dbace030346ab83da4a37c34959abdc5ab031e9da92ab218b3",
     "9d1acd8c7c8e46b0c0bc56ff393867ccac51fba770b575dedd490187f2e83c3b",
@@ -4000,12 +3997,12 @@
     "cb0332e38a3cba52742d107fa51453f31b3239bebb24e4fd12f8e3f50b856ca2",
     "d68073fb69cbae48e335c663ccc3240b837887ec46a93fc4ba3f9e057c2d0bb3",
     "dfbc4be0890497415dd0ee0e91e402bf791de72144e359b7fefcdd08521569cb",
-    "cb206e4296a31d64a8beada25bf658d52d7f067c2f135184dea616c8b3a03cce"
+    "cb206e4296a31d64a8beada25bf658d52d7f067c2f135184dea616c8b3a03cce",
+    "9d7f9d2b5880c712e7cacf633552dbaff1686b7b168278a74b3e0cd7ba3f6c0c",
+    "13967441891dd33ef9c3887ed28cfd248d1d89f3841cd7289e3bc941c705b088",
+    "243202be70a1a94337aba5c923cc708f2d58321781067214d65fc6d0e3679200"
   ],
   "title_hashes": [
-    "ad61e0e72354a7faca660ae8c9723a41d8669b17626b94b47df9fb510c4dcdbd",
-    "2f504c580f506c381bb9ef92b482bf3bc6e018b3b6f09be5bc17f34be1a9f8b0",
-    "4b8d0286e79656234fa96be036e5e5e1c05a2955dc50a670f6f1cdb29398a132",
     "44ea487bc1c817cc2f556d19a4153c1a674155be156203574e805ee5fb4e3b3f",
     "e9925af988e0322d3f2b4e88ab0af1b09b57ab7786bde816b095947b20fd8c42",
     "f5292d19daff0c9369d77ecc3e1b4095dab28f917584f6676fbedfba84834fd3",
@@ -8002,16 +7999,12 @@
     "731eb5c831230f1657488275d730e10c7bdfc0e24b7a06e0b89b03ee82fa5f0e",
     "5c84a82a4765fc701aa299f222d1eb7ede768dd9a73256b5f3107f14a283fdd5",
     "6039b01f3f945d37ed4639e08ab197d98918f10b642c272bec89a35c2388d22e",
-    "08c279242ec748219d66706e2fb926104e6561affbf5ebf7b002b351ae9a8b6f"
+    "08c279242ec748219d66706e2fb926104e6561affbf5ebf7b002b351ae9a8b6f",
+    "6c2a0f609e5b144a852a77fd8ae79896b12904c30f0cf4bb9e50e624ca91e227",
+    "2031a674a6f2acd0df68fae2da7902dd3cfe521fb3747c6d9ea1e5de44995cb6",
+    "578fe6a0725753c06d2bc0f39447baeb51eaaa17e75218e90ea2e4c1881eefea"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "BoJ Governor Ueda: close public-private cooperation essential to address AI challenges and maximize economic gains",
-      "title_ko": "우에다 BoJ 총재: AI 문제를 해결하고 경제적 이익을 극대화하는 데 필수적인 긴밀한 민관 협력",
-      "url": "https://www.financialjuice.com/News/9907011/BoJ-Governor-Ueda-close-public-private-cooperation-essential-to-address-AI-challenges-and-maximize-economic-gains.aspx?xy=rss",
-      "ts": 1798084214
-    },
     {
       "source": "FinancialJuice",
       "title_en": "BoJ governor Ueda: global al demand lifts chip and goods prices, weak yen drives up business-to-business costs",
@@ -15004,6 +14997,13 @@
       "title_ko": "개발자, 맥북 과부하에 구형 맥 4대 활용한 '클로드 코드' 전용 서버 랙 구축",
       "url": "https://wccftech.com/four-retired-macs-claude-code-server-rack/",
       "ts": 1798302435
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Start your AMD gaming build off right by saving $184 with this three-item bundle – speedy Ryzen 7 7800X3D CPU, 32GB V-Color DDR5-6000, and quality Asus TUF X870E motherboard at a discount",
+      "title_ko": "AMD 게이밍 PC 번들(라이젠 7 7800X3D·32GB DDR5-6000·에이수스 TUF X870E) 184달러 할인 판매",
+      "url": "https://www.tomshardware.com/pc-components/start-your-amd-gaming-build-off-right-by-saving-usd184-with-this-three-item-bundle-speedy-ryzen-7-7800x3d-cpu-32gb-v-color-ddr5-6000-and-quality-asus-tuf-x870e-motherboard-at-a-discount",
+      "ts": 1798302775
     }
   ]
 }
