@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798306234,
+  "updated_at": 1798306388,
   "id_hashes": [
-    "486b0e692505e8cbcee4ebf0a9a61582c8ffc345cf4085e41548753ce04e630b",
-    "4b167eea81b47f41cc61e651e25d3a0907d4a767d78cb2c5afff382b89c6b545",
     "6ac45a05ae9a695af957b7cd4cdbf6f6e0777de39859e0aba1252efff48f2872",
     "785247af63793ef8390194530c8d563ee3f738a0d73793c67710051ee27efe7e",
     "e631f4957dfddd585968345bf4557a6c42a8f8d7762267f51ff83f2f42c9c024",
@@ -4000,12 +3998,11 @@
     "9fef587e9207d8e348ec817b880771bc4e57b4b2efbd8d439128c183c957595a",
     "1bd6e3d4692be35d226e706f45260ffb54b183fbc5f28055dc4ed274d2224cec",
     "357e873e6a6fb97c99b3e2f75011872b4b95aa72961ca4f4d0afae1d964207c6",
-    "aeacec9b30adbbc1a2b1e4c9e5f1777c23eaf70dee2b76c3eaf8b82180e97233"
+    "aeacec9b30adbbc1a2b1e4c9e5f1777c23eaf70dee2b76c3eaf8b82180e97233",
+    "a1c128dfb2e67291374c0f20c8c23002bae2efe2abdaa95f05e8a38ed3e55d1b",
+    "f3006614dad21de6a8ce131383c9df14e1d6cc8b319e0a654c6add7b7b4cd1d8"
   ],
   "title_hashes": [
-    "08345aad521f75dcad84d0c331124235e329686e624d77f2c41fdd13943ccfaf",
-    "a6f6939b5b2df6808ef7b89c45a1f4a9c53dc3741ed56319d4f477be3dfd8ebe",
-    "9d497cb1cba92807025d04bfc97f10b3ee540a9c8988bb34d869b391da472d50",
     "9c1779546b334f5293efe74df71c39c0dffe66e913a0748c74b3099b1e642949",
     "d6f9b08d3ce7788420e9ccb9dbdb3099e04f8f74160a36cc1c21ae041537dc94",
     "64c0a9487c2a205e567016afd6a6564e8cb81c48e90fa2cb000b139891a79716",
@@ -8002,16 +7999,12 @@
     "891ca11929618df20b487093042170d33eb86223c68b76f149bd8d017ebfb2fd",
     "bf7100007cfb6fad4b8393c9a201a8abf392497e585d1571452a927419c16b6e",
     "7be21daf501ef8cf55adf38fe939bdfa245ecd4ae0ad452dccfe99a59e195ad0",
-    "f4ae2bc6ef11d41e6fd733e699e4b84452d22f66f7aaedac6e9c475a712f7823"
+    "f4ae2bc6ef11d41e6fd733e699e4b84452d22f66f7aaedac6e9c475a712f7823",
+    "c37c005fc3f574c59af0a6c807fc73e8ab20a427fe92ce4bbf4583e24ec31fd1",
+    "0dc5aa38bc41c0f981634950a214261eb81bd228de5e0de57ba1a39157b05465",
+    "dc601bf70040e77aea781130b30223a242d16698e3eab4f0c43e5b7a6881a45b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "GoPro Shares Slip Overnight After 56% Rally - Garmin (NYSE:GRMN), GoPro (NASDAQ:GPRO)",
-      "title_ko": "GoPro 주가는 56% 상승 후 밤새 하락했습니다 - Garmin(NYSE:GRMN), GoPro(NASDAQ:GPRO)",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64425089/gopro-shares-slip-overnight-after-sharp-rally",
-      "ts": 1798084589
-    },
     {
       "source": "Barron's",
       "title_en": "E-Mini S&P 500 Future Jun 2029 Overview (ESM29)",
@@ -15004,6 +14997,13 @@
       "title_ko": "젤렌스키 \"러시아, 새로운 공격 준비 중이라는 명확한 정보 입수\"",
       "url": "https://t.me/marketfeed/1102064",
       "ts": 1798304311
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Thermalright’s new GPU support bracket packs a 4.58-inch LCD — $60 anti-sag accessory shows system stats and GIFs while propping up your graphics card",
+      "title_ko": "써멀라이트, 4.58인치 LCD 탑재 GPU 지지대 출시…60달러에 시스템 정보·GIF 표시 지원",
+      "url": "https://www.tomshardware.com/pc-components/gpus/thermalrights-new-gpu-support-bracket-packs-a-4-58-inch-lcd-usd60-anti-sag-accessory-shows-system-stats-and-gifs-while-propping-up-your-graphics-card",
+      "ts": 1798306387
     }
   ]
 }
