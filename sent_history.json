@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798284988,
+  "updated_at": 1798285144,
   "id_hashes": [
-    "3add3f3342bf25351bfb84af517db21b053803aa93a58c8d9bf8f1bfde5312b0",
-    "8ff0451426864adf72ace9a7c53256c8c6b6e0689565cc772824161dd0e2c309",
-    "45e995997718ebfa7d48e188b28004671f2e39df089732d4807ed5938b822167",
-    "9e7dd1bafc4097ed6dcadc4b1179556efa0cbc0b36cac8fe484f0b17c7e689fe",
     "395876c87962d32c741245acd7e8520207c2f37167cfdb58e1a9370d333daa27",
     "c5bd5b8b5a17c1416db136434cf1c8b75647f7e48261f17e433e3475a2c33929",
     "da752ffc602df7a3773606634e0d03cf26b9a706b8de6eb4572f468f8c00fa3d",
@@ -4000,12 +3996,13 @@
     "5120c67044b6f7565cf1713105ebbc80208efd720a9225ce1c30f3e800688b4c",
     "e029e13ddb81a7d1588c72159286eeefe8ab750a90d2f0d3f62ca1bfe841e93e",
     "f3615079b12df62f818283033629003ea996233fc8341cee8496f4d71f827d29",
-    "9a45373a71c0b70b29db9d3cda52b3ae80d83ab5782884800005568887046d2b"
+    "9a45373a71c0b70b29db9d3cda52b3ae80d83ab5782884800005568887046d2b",
+    "31ef3a96917d018c34b56132d46ff0da1cb47090f0ccd337a54036da85b6bb77",
+    "54d8d097365a212d37d5a89a753dadd5efc1ecfae4341bef424168837bf906ba",
+    "039abf3a30a944c8cfa516b496dc40252ae233ed038f1cd46dbb35de44bee8bf",
+    "94ecf6f3115bd658207a8cf67df101c634848e345074832beaacf33eb29d718a"
   ],
   "title_hashes": [
-    "bd2a2371d31254bd20050717b2fadb3f3338deac5774b7cf898e76f32bac82bf",
-    "eb037361dd6d848c6c6ff04180dac80a06aa35497d7f7d3a1e7e07b2f7e1d13b",
-    "0b57b15938556ab57a83582fdf1ec4adcefed06f772bf9233099f881e537952b",
     "5e0db97a280f3c85fe3e9200350b083769837bd9a1f641295a3982401af7da76",
     "9fcb6cd35e94e9426cdc9cae8a8cde7222e237b5114df38c864756036901ae3e",
     "d1c20a0ff14182e1cc3d89b36e8841c84e4056d391da9b3f375dad1386a9d3ed",
@@ -8002,16 +7999,12 @@
     "f9c16d2319865eef306eaef7a4ea112af779e0a9ba424c2d3d2c6f599b49a09f",
     "309bdd97390e94b2b104780b1965ae2b8c33f0f787cbd0f63c7e10c86ce0f517",
     "30a72db24d0d38b7c588eb6a996d12efcee19b8cfe008624252bdcab64d61fa0",
-    "e77c10d1075205754889c0c082b13fd7fa5e3b4d02f954e0f62456bf3f173914"
+    "e77c10d1075205754889c0c082b13fd7fa5e3b4d02f954e0f62456bf3f173914",
+    "a6113ef37ea14ae9f656e2c8fbdacd2cad79881eee3ab64e58d4a7a78863cc92",
+    "a3bf6224028fc1aa865135d488f409a3346a42294b4382ff083e46835a7dbb72",
+    "ba0955011a07dd8ff4c4f6511761035bed2a3d069e05fe34cb9fa379ece2c26b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Asian Stocks Track Wall Street Higher As Tech Enjoys Bounce",
-      "title_ko": "기술이 반등을 즐기면서 아시아 주식은 월스트리트를 더 높이 추적합니다",
-      "url": "https://www.barrons.com/news/asian-stocks-track-wall-street-higher-as-tech-enjoys-bounce-320d774f",
-      "ts": 1798079202
-    },
     {
       "source": "뉴스1",
       "title_en": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…신사옥 건립 추진",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 카타이브 헤즈볼라, 바그다드 주재 미국 대사관 인근 주민들에 대피 권고 statement",
       "url": "https://t.me/marketfeed/1102023",
       "ts": 1798284866
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KATAIB HEZBOLLAH WARNS IRAQI PM'S BUSINESS PARTNERS WILL FACE REPERCUSSIONS, ACCORDING TO STATEMENT",
+      "title_ko": "카타이브 헤즈볼라 \"이라크 총리 사업 파트너들, 보복 직면할 것\" 경고",
+      "url": "https://t.me/marketfeed/1102024",
+      "ts": 1798285143
     }
   ]
 }
