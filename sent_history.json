@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798247637,
+  "updated_at": 1798247791,
   "id_hashes": [
-    "990abcf9d235382f1eb89de2a67939175d7277cf9595abe4aebbee76afd8ec39",
-    "de9c053c2ce1c06477d12627223046af58bb07305a67f551b1140285b0e48c5d",
     "1c3eb790551fc85009219a54557afc7fd8df05a474374a2192129a2c29e7b2d9",
     "2f2e3ea280c9957b5b4eb4f631378307b4126daac473e11afe3a0b331eff7090",
     "2003dce6bcb781c1f82d7eb7e7eada2ac9e334475c99e7a4fe3db56f4c129bb6",
@@ -4000,10 +3998,11 @@
     "43ff6d31b6f1e6fc096b80a34c15444a2c20a49875850e0e78c9380d5c0d65db",
     "f48e05f6c37032ad1a82d95a23cffb090eabada6ec2658736ab8102ea909c6ea",
     "f4a1bfe84708c10ca890b861048d8f24268119811a878e82b66fed0ac99228fa",
-    "58d5bf84400e5a3d4df58247244f0b8173bb4de1b99704bfeba79469bb321bb5"
+    "58d5bf84400e5a3d4df58247244f0b8173bb4de1b99704bfeba79469bb321bb5",
+    "27f67f314b392a296fb65f5d2d533a958526efa69e0cf345e60c668df9534355",
+    "3175ee66e16b80a5d6f273f3ff2764f6060e3feb451286c9cd8d085d3bd60ac8"
   ],
   "title_hashes": [
-    "fbdb6d815e4d7a32b8bb05b093fda3d62333c6bc39fafffc5ce213cb90741e6e",
     "279d5fd3e3e3aae01106153e8ccd4d4157298b539a57e27dc041d87b0da297e7",
     "fbda2321ca6a0306b2fa28c914951a8ced8ff678c3900636c7438f0a89a18d1d",
     "779d98901bec8071c25cc353eaad37c4a5bfc972a370e4b85a6350f0ee487ad4",
@@ -8002,16 +8001,10 @@
     "c03519b923b051486f04c40ea93d9ff88bb3eebcfd8f0f99c755dd7889eab008",
     "0f85f9a43e125fa63950ffcd72ffa50ad9981fca6d943a023715ec6d1b9b76b4",
     "ac086b6e4b173128ce9f39e00f75c39e58c757072be742a89c44a7c8d3e87386",
-    "d93fada45b0c210ecebe7af8dd4fcdb14742878b1faf490add9e240379206949"
+    "d93fada45b0c210ecebe7af8dd4fcdb14742878b1faf490add9e240379206949",
+    "13fe606df23bff739ae2a0ca739c45a993de88d86e1cd92be83a87959766b883"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "넥슨 '마비노기 모바일', 시즌3 일주일…이용자 수-매출 순위 '반등'",
-      "title_ko": "넥슨 '마비노기 모바일', 시즌3 일주일…이용자 수-매출 순위 '반등'",
-      "url": "https://zdnet.co.kr/view/?no=20261224100836",
-      "ts": 1798075274
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "中华人民共和国国际贸易谈判副代表张力会见沙特阿美高级副总裁杜拜卜",
@@ -15004,6 +14997,13 @@
       "title_ko": "RFHIC 5%대 강세…광통신주 혼조, 빛과전자도 2%대 올라",
       "url": "http://www.cbci.co.kr/news/articleView.html?idxno=639286",
       "ts": 1798247635
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "供需缺口扩大，中国变压器企业订单火爆",
+      "title_ko": "중국 변압기 업체, 수급 불균형 심화에 주문 폭주",
+      "url": "https://wallstreetcn.com/livenews/3221134",
+      "ts": 1798247733
     }
   ]
 }
