@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798286539,
+  "updated_at": 1798286693,
   "id_hashes": [
-    "60f8bba4b130494a49299f00a0adca1237347aa6d8bcbe3c470f1b2f51918259",
-    "c1858e0f5bb80ae60c00537e5d479d4d772764ae2816e6849f09e9201def1fb3",
-    "aacbbdb9fae2cc09bd81337b8388d90ab54f123121d53dd09d855480cc1b512f",
     "9b0d5cddd2bd737e6350157e10ddd8ab76392eb9347df87c79ce1d6a03fdaf03",
     "313f29dc67b87fad245efa59da0bef9ad09aa62900301a4d4c252e009862b551",
     "402cf77d651a6e3975b47aa89e48bdac9d0a69d74563effe58cc8a2c0e17c924",
@@ -4000,12 +3997,12 @@
     "dd92c7238a836672f775ca8434752a77df1aa0754ee2e16bb213bb3b8bdc9e79",
     "1dae3c6c402dc1e980fa4295353e61119a28dd428e6622a6a848fae74589ef7d",
     "390615085239e4ef83d844cb031a04c6ab49dff165347598e7854c7572ea3c04",
-    "662a4a14d99f8d09a2a634e9a85e18de99f435080c1d831e2de3ba03b66c286e"
+    "662a4a14d99f8d09a2a634e9a85e18de99f435080c1d831e2de3ba03b66c286e",
+    "d5d89e07d355625f3f3801e7c22079c9ad86e0402e8b88dcf0d985ef2774a1f1",
+    "b92505a9fec39b0c30930162e9f86aae4db917285a2480ff4ea6a481752c3c72",
+    "7246823ce60902efc24917a953c3755c893de6a7e2d62e511f7afc47c5f6db39"
   ],
   "title_hashes": [
-    "b2b2f0bc6de0a62616cf680aa13a9f8113cc0bbaa49b65171fba58a65c35fe86",
-    "ea882b73e2680a23179cc7ca094ec3ef75a173e7bfe651d4b78ff211a2736c91",
-    "fe29778b94f0afddfd6c4bdc83560a4fc4c0c706683240494ccad094d0e51f0d",
     "d6d23950f0c0371fcb316d7c02b3777fe2e1fd68573e6d75cfc592969a64d27a",
     "4c9071aac456201376c59852a440cdaf74d77885893f64859e533a88325f2197",
     "abe7aa537d70c1b6c97a2a594766cff033918d6555cbfe9b2b018ef7e5013e66",
@@ -8002,16 +7999,12 @@
     "afb9c1383e837c783d43b6415203f4730f870591b298fe8a2ab2b39d89051115",
     "5b99174eee08eae1f185e3dcc76ad90013ec09d5b861d217ec5964a5ef277768",
     "368cbad64a3c1f0592e904b7b7e4ce18d7de23bf68ea36474539f6044196cd6c",
-    "545082adc48edcf118f5d09fbeb4eac8bb4579be8776f771ab9c5360c588787f"
+    "545082adc48edcf118f5d09fbeb4eac8bb4579be8776f771ab9c5360c588787f",
+    "76a0e3900899ef7a3820170826f2b767ab574f989cfedd0ad79e3c0698b2e130",
+    "114ab9dfb51d98adb7c0c998a54de74cb4d55ad2a5165380d5dd1695218bc2ce",
+    "ace8a39b71d80430f91f08b0c48d4331a1de92f4d29c3800f0f427f1ebd97584"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "호남 반도체 국가산단 부지 75% 넓어지고 토지거래 규제 94% 축소",
-      "title_ko": "호남 반도체 국가산단 부지 75% 넓어지고 토지거래 규제 94% 축소",
-      "url": "https://www.news1.kr/local/gwangju-jeonnam/6397776",
-      "ts": 1798079651
-    },
     {
       "source": "뉴스1",
       "title_en": "LS일렉트릭, 송·배전 패키지 경쟁력 발판 '이익 개선' 선두 도약",
@@ -15004,6 +14997,13 @@
       "title_ko": "사우디, 후티 반군이 리야드 겨냥해 발사한 순항미사일 요격 발표",
       "url": "https://t.me/marketfeed/1102026",
       "ts": 1798285849
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+      "title_ko": "미국 기업들의 가격 결정 관행, 연준에 부담으로 작용",
+      "url": "https://www.wsj.com/tech/personal-tech/corporate-americas-pricing-habits-pose-a-challenge-for-the-fed-d9c520a2?mod=rss_Technology",
+      "ts": 1798286630
     }
   ]
 }
