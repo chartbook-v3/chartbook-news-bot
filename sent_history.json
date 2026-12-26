@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798292216,
+  "updated_at": 1798292376,
   "id_hashes": [
-    "9fc44597476eead192c81857c4958c9ab8aea7c78ea7c2e3e948966287d29f01",
-    "4e1d2e09c7534acb60ccd202c4b59dffdd29afe0e3fdf8e7245ee6c3c3f77f67",
     "04ffd762972b8450e44f182fb2d94ab319e9b5726236e53106e96d3e217d0951",
     "275243b0606b1fe094b0d55d6dc54664dad95b865eda71a1d9344c846c18c422",
     "cf65c4e406585ddeddbd28d9dca43280e4001be9da27582d578553e3ccc3dd24",
@@ -4000,11 +3998,11 @@
     "b61d517d976f1aa75045b567532ee93b456fc138ab2dc94df9950ab455890b3b",
     "5d3a8529a0d896e37010df88f310267e8fcb73a97d1fbf32a0b8d1ac94df95bc",
     "14d82b63195e76100cadb2f7472c2f02771e3d4bf4b4c4543baef2b5393b7cf8",
-    "b524c7061b9a8541c65a73ce484308ed360d5de3b357c2fd3fccc8a25909aecd"
+    "b524c7061b9a8541c65a73ce484308ed360d5de3b357c2fd3fccc8a25909aecd",
+    "4362bfff3a0a0bdf160ff8d75b0017f09fc50e8dc7bdf12bb9b3c1053ae7a1bd",
+    "ef4293d58f708786226a59e451dbbabd22447ce2f623ee60503dad89b5ec7ad0"
   ],
   "title_hashes": [
-    "1d6d9f4489d7f18edf6254ddf384c81660c79d93ed53f45986a7df05184564c1",
-    "77cfa3a368caa0526f227ab164afecf3c7ccb6127b4eee285a05a676306f3204",
     "3c2bd13ae2ddf30dd0bf475dfedfed221e40fa0b4be9a482e80c953653fae6af",
     "d6a462c08313bf97bb65815de53ed76a61b8d5cb3cebc126ad40304e65fa6e37",
     "4a4e459ea720366329274d2b0d0e029639485d377a8d29bb3e025f32b0380843",
@@ -8002,16 +8000,11 @@
     "e2ff8cc500fdf4a7b07923920f43d906004402370e46b74931ca591025c77930",
     "faa70718c4e7dad98f66768e848d1124014a5868f4edd92eb40866bd1f108322",
     "22ea6c6bafff60d9d2c25f20b2f5dbc7e96d474cf32e764f642f172fddd50b39",
-    "8c7fac64e901e10c28015f9254a0a6d14cc28ca56d20fe89d5653e85a6703c4a"
+    "8c7fac64e901e10c28015f9254a0a6d14cc28ca56d20fe89d5653e85a6703c4a",
+    "d0b4006941f00b23aae234d01ec73a70f9dd6f81135a526f1de6db24f43a1f47",
+    "423fabe8416faba1fe102d019102a7d466f5806546fd2b14400cd6975c4575b3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "머니투데이",
-      "title_en": "[오늘 이 종목] 위성통신 · 방산 두 마리 토끼 'RFHIC' · 삼성 로봇 손 '대성하이텍'",
-      "title_ko": "[오늘 이 종목] 위성통신 · 방산 두 마리 토끼 'RFHIC' · 삼성 로봇 손 '대성하이텍'",
-      "url": "https://www.mt.co.kr/stock/2026/12/24/2026122411457042746",
-      "ts": 1798080926
-    },
     {
       "source": "한국경제",
       "title_en": "[오전시황] 기관이 떠받친 코스피…크리스마스 앞두고 이틀 연속 반등",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 공신부, 희토류 쿼터 위반 시 조업 중단 및 10배 벌금 부과 등 처벌 표준화...미국 반도체 규제 보복 대비 공급망 통제 강화",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
       "ts": 1798292063
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ’S SECURITY MEDIA CELL: ORDERS TO RAISE ALERT STATUS AND COMBAT READINESS TO THE HIGHEST LEVELS",
+      "title_ko": "이라크 보안미디어셀: 군 경계 태세 및 전투 준비 태세 최고 수준으로 격상 명령",
+      "url": "https://t.me/marketfeed/1102035",
+      "ts": 1798292375
     }
   ]
 }
