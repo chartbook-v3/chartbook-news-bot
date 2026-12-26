@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798251649,
+  "updated_at": 1798251799,
   "id_hashes": [
-    "6b3447b6ae36f2435b7b3f14bedd529000ee32f8e9fc4bfe6bf061c55ea50bc2",
-    "afd6c8af0d3d9f9d10aaaa640ce9e10cfde7056260330ca1dd15f67527a45087",
-    "d8f57e44e6c3e69514e91ccf3674fe4c0a7dd36ce01b9f901e86180c5ffcb79d",
-    "28a4af06e74288959c580d75f9103a01cfbcdd30bf8cc552c647ba99b60492ef",
-    "029709dea56a8dc751d1d5a22c2db9c78d176b021e2de93318b672b347261d34",
     "a786ed043c75caf04ff0f0a13a07fa4bee384eccb409c7d474d291d37538ffd7",
     "48b57a9310b89979b1696c6aa40123fd2f1a7207127e2e52b1028898a44b8ef4",
     "a4ab6b3ec4c2795e195a73a259960c007878d8cef9323e69dd699c994e6d9d65",
@@ -4000,13 +3995,14 @@
     "bf400a2a91c3b705d640c7bce61696de8bac69f4cba4276284520dcb1fed894b",
     "96ce4c200bc23191989b309af8d35f0c399fe02202f55026805ed2ef0de9f466",
     "c6f33bfbca9c919e14a263d2819ef789b8988241352bd76f16670cd56cc575f7",
-    "984fc76772e9784b3df6f47a3f58352f57d2dc147864b71b53933d411d8e4e62"
+    "984fc76772e9784b3df6f47a3f58352f57d2dc147864b71b53933d411d8e4e62",
+    "0004a54c93619c6af08908d4f36310b5695a8f797362604611a5f7fc083e2111",
+    "30599adb93a0bab4fdb2f1cb02099b58e801329f7ce56a122eb68de1a65c20f6",
+    "22ea169de75998ef936c53f092ee7446e525a85414ba4379cc16d7d2e4db7a19",
+    "7a4dbd4c7d5ccfa608935ac70c61b91a4642eddc17c3052cd3395809289c5c75",
+    "a03de8c129d1db22e874f75607c79e11ed4dae225f0ce2fe593f58cc759c590b"
   ],
   "title_hashes": [
-    "2ec71b1e26308feebe567c70231a1f7f1d5649c57a079560d1d8f2b57ad37c23",
-    "95d10a1de31dd9e1917a360e2f059e260cd339d2f0894a3fc9885d0332431a66",
-    "90cd5128110fb6c4fefec30a1517cd3a1eefccbdd6af4ddf88331730f856976c",
-    "2b1b03e01f93543181b4cb433a37780e82af115cbc0befcba452dfc6c66af235",
     "7cabf39327d0efc4e024684264996eafc85cbb0356d454688de17b031634cfad",
     "0ce132cf79f33c3e55662b29622635b85c7bd880aa08a76024bd3954423ec6f6",
     "665224356188a960a85683853e4b481668f09b4a7d1a1b1da89d289db4c2960d",
@@ -8002,16 +7998,13 @@
     "77f4a9a6dc0c9ca66b9010ac751ed24b5d0e47e2349bedd877cc5747d84d58f1",
     "a740613e464809b9adb759f331765b2735a2484a9721c19538179eacde26a9a4",
     "415f8e1250df94d3fbcccf5024de7f8b31dbe2473c743e5a7123d50bf00361a3",
-    "da0261f21607cb4c72c994cc0db992980c7158fc9b1a7c67e2795339878594ec"
+    "da0261f21607cb4c72c994cc0db992980c7158fc9b1a7c67e2795339878594ec",
+    "12e635976b9784ce54c0d7878d7dcaa76da7c839a01769ec3937c04d8ed92538",
+    "1021972de0c266461aa5fd110d62d76001d172a791472cafca33dcd7e229cd81",
+    "053d8b14f27f6fde0f0e7a105b02a227d7c76c50279e0258e2210b2193728a7d",
+    "6a9f1ee9542937059c2a0497be6e261cd3e5ae0a80e2d66d37c2c58f2e7583d9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "일동제약, 위식도역류질환 신약 '파도프라잔' 품목허가 신청",
-      "title_ko": "일동제약, 위식도역류질환 신약 '파도프라잔' 품목허가 신청",
-      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6397634",
-      "ts": 1798075459
-    },
     {
       "source": "뉴스1",
       "title_en": "\"내년 로봇 부품 공급 본격화\"…비에이치 22% 급등[핫종목]",
@@ -15004,6 +14997,13 @@
       "title_ko": "성탄절 한화오션 거제조선소서 40대 근로자 추락사…전사 작업 중지",
       "url": "https://www.ddaily.co.kr/page/view/2026122610522586565",
       "ts": 1798251493
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "\"똑같은 반도체인데 여기는 60% 올랐다\"…삼성전자 개미들 속 터지는 이유 [머니 시그널]",
+      "title_ko": "\"똑같은 반도체인데 여기는 60% 올랐다\"…삼성전자 개미들 속 터지는 이유 [머니 시그널]",
+      "url": "https://www.fnnews.com/news/202612261117067218",
+      "ts": 1798251672
     }
   ]
 }
