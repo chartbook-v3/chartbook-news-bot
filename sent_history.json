@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798300396,
+  "updated_at": 1798300550,
   "id_hashes": [
-    "df678e9d02525e7be35d211a00e316566e88ef83fa54d37b3040a419f5e36f0b",
-    "22caeca3d3a3eff2f9e41886143281aa1ddd83df418620942798922dd3aac537",
-    "ffb72d7e0af3b9b6f4a535d8b4915b4b66dd3dcaa2cb144d1bf72bacf3cc7e75",
     "4977b46c2e9ac9cee34de468ee8f607f3e949e7ecae4b414387fe4e4104749d2",
     "a4e8beaa7fd73aad35f05eb1250d027d55e8a9e14bbe15aa2d7b031a14f51e4a",
     "57fb8cdc1a46763da181fe4835bee3ffffb7dc316a7365254f8b7e94bc5a90bf",
@@ -4000,11 +3997,12 @@
     "b4c679ccb0bca4f92d63bbc10c205c3299db88d90ad845ddee280801655e2e34",
     "7241c093831455e2c920597fa27d810caeb01b002525b72a236ad5adfefa07c6",
     "150242dea35c9e4bad4aee0651b551ccfbefe02577e5f7fedaf7d0f5cffa16e6",
-    "dc5d2d51d5adcdd4256c95e2409d11f994b3932bf1a6db9d6a15ecafa68f9148"
+    "dc5d2d51d5adcdd4256c95e2409d11f994b3932bf1a6db9d6a15ecafa68f9148",
+    "849293a9635c2465821c39a70679fd75f313e84a971de00ccf46a91612c39394",
+    "cdbb7d5718bdbd51f360c2d21d64d1114c1b11cb90b44f9ce940be5511a79566",
+    "42669c86c76fa6d80169569cd92e7b59025004a153f2486add1faa5ba08fb6ec"
   ],
   "title_hashes": [
-    "edcba665057969f701c847d0043c327de39b11aafa9befdc9091d2e57c786bc2",
-    "342656daf3cac1b1d1ef5fba205d32442555c8563950e00fa5a13a27c4e249c2",
     "331c729be7235ce999926a174059ab697a5fa54513c942ee9934320ef772559e",
     "6901e4f9b95171da6828cd3cdf316079db1792bd8a9df5b448c970c27386c40d",
     "3fe8ed002cf2ffa7eadbeb5996624f8cf355ecbb9462abc2b8cc4af152e468ec",
@@ -8002,16 +8000,11 @@
     "bf63e5205fe7022e9ac0aa763eca50ef91b1dc2ae811107a6f4ad91153a20dc7",
     "d52804b4644e7c85c78c8584adcba3425f15c77377c8bd6f3b73dcf2d6267051",
     "6f0630e42100eb16428fb23098e52735933bbda96f1fc3175bae3a64085dca23",
-    "c83162eee8336ded809ece3eca6cb5dcffcd12969777f1cb55b344b0b95c625c"
+    "c83162eee8336ded809ece3eca6cb5dcffcd12969777f1cb55b344b0b95c625c",
+    "6f2baed74df41a2897ddafaec78a29c400325aa1104c628e1393c649d7b490b8",
+    "ced3baad7e3888c8739875ee4df333a93993f61dd9af6e32f162f445398e901a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "UAE-Linked Firm Offloads Stake in Trump Family’s Crypto Venture",
-      "title_ko": "UAE 관련 회사, 트럼프 가족의 암호화폐 벤처 지분 매각",
-      "url": "https://www.theinformation.com/briefings/uae-linked-firm-offloads-stake-trump-familys-crypto-venture",
-      "ts": 1798083961
-    },
     {
       "source": "FinancialJuice",
       "title_en": "BoJ governor Ueda: strong global AI demand boosting Japan’s exports, corporate profits",
@@ -15004,6 +14997,13 @@
       "title_ko": "🇨🇳 중국 결제업체 50여 곳, AI 사이버 공격으로 수백만 위안 피해 발생",
       "url": "https://t.me/marketfeed/1102052",
       "ts": 1798300395
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
+      "title_ko": "애플, 첫 터치스크린 맥북 개발 착수…향후 라인업 확대 전망",
+      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/?extended-comments=1",
+      "ts": 1798300423
     }
   ]
 }
