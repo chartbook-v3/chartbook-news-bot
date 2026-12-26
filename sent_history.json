@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798324538,
+  "updated_at": 1798324708,
   "id_hashes": [
-    "1d664a91e2686f7951921ca5996a471cfbca65c56cf4638b67cf965bd4087ee6",
-    "4ae0b8fbadceb21ad302944b5f528d7ee1be03d1b7211a9b7b726420bab91b94",
-    "1c3805f3cc9b0853ac504ac2b2a4552542454620868c5d2209054788902a1a5a",
-    "916c3dfa2485d784cf2b9a2df9383714f114343e22e619a8d5357c0ec6707315",
     "3e56d43b94156ad99ee12fc9d8cf4c6aa619a6508de6a944291533c7035458d5",
     "fb151e995aff3e1301cff90e02e0a9c895b63a51c706b2ad9283ef586e8f41f0",
     "331ff382a0b0fac1c29dffa2ab338541a153b2472b26ea1925a8a56d3f0f618f",
@@ -4000,12 +3996,13 @@
     "bded9f82adb4788d82511650fe3cf2f71d9846563c8549b629fcb1b1b182d95f",
     "00c3bb79a9768cbd5784ee879b3425e555a2c970f8647b0be6ca2de15833f728",
     "331eda35526762bc33975c325180ff7e2a16460a5507651cb17e922906c025cd",
-    "84290a5510444559e545a44de145017afaa8922c73b222b187f54851949abeee"
+    "84290a5510444559e545a44de145017afaa8922c73b222b187f54851949abeee",
+    "0762245331ef597033db754ef6ff1c9f87b76c8d4e5e2bc7b2db3f05baa81421",
+    "6ebad92afcf933c52b6a0f4e2485e569603bdae338ee753ee9537b822925e271",
+    "b011f8966160a5ffe25cfdb80876cda69657e5a655f187acd1a523e016406f53",
+    "20c69934cb8dcfaf8a85f9a69c9c9f7aef8b0e16bf33e99ab3c165814904e224"
   ],
   "title_hashes": [
-    "6993d6945c3333c3cd90a9ccf98155bf0b9e40565d4e919ded9ffe8d31d6ac39",
-    "7ab42c0bbf687ddf210becd91f4c4582db484032bcef9e6011bc43743a6381f5",
-    "a6e1a8615b33da9850cb147ff9c7800c3c6205c8108f0132c8c281c0e6609bb9",
     "5bcec6bccc0f0db7c79e2e1144f09f26b5a86feda5822a9486ffc8c2e877a1f7",
     "510790e0abcd98ffb038124a19097161c0a9b2637281d1f43a4c47cebf4e9c8a",
     "ec09bfd40f28736acfa71956b12129d797366126a3784a97c4c1b281257ff18c",
@@ -8002,16 +7999,12 @@
     "375b7b994284ac138271accc942b523b64eb7e4984c2c299637d6306cfd51a49",
     "588f51b4d3bbcd920cc70a5ba155faaa48d73bf8c19b200f435b4c572dcfda8d",
     "834df483d65c0602de1402a037ed19a4b936e6e27c130c7928df48085595a150",
-    "18842dd097fbadc3f5e0e58ae10acf4e5c17885af8e44e881433cdf66e826afc"
+    "18842dd097fbadc3f5e0e58ae10acf4e5c17885af8e44e881433cdf66e826afc",
+    "6a3e59fa6fa17624c46596abaec101059392ac740ef90fd794d260b872369c21",
+    "a5cb8ecbc919422b501005ef8e96faa722a731b8446baff71115f7df6fc007ab",
+    "d2a5c09f6be96a3aafc313b818f10665f7b059c6bb1f9908f597d175f46a5080"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "【中美就吉隆坡经贸磋商联合安排延期达成共识】在两国元首迈阿密会晤重要共识的战略引领下，双方经贸团队经磋商达成共识，同意延长双方元首2025年10月釜山会晤所确认的《中美吉隆坡经贸磋商联合安排》相关安排，由2027年1月1...",
-      "title_ko": "[중미는 쿠알라룸푸르 경제무역협상 공동협정 연장에 대해 합의했다.] 마이애미에서 양국 정상이 도달한 중요한 합의의 전략적 지도 하에, 양측 경제무역팀은 협의 끝에 합의에 이르렀고, 2025년 10월 부산에서 국가 정상이 확정한 '중미 쿠알라룸푸르 경제무역협상 공동협정' 관련 합의를 2027년 1월 1일부터 연장하기로 합의했다",
-      "url": "https://wallstreetcn.com/livenews/3220126",
-      "ts": 1798087037
-    },
     {
       "source": "MarketFeed",
       "title_en": "MEGASPEED TO FACE CHARGES IN SINGAPORE COURT ON DEC. 28",
@@ -15004,6 +14997,13 @@
       "title_ko": "스타링크, 스마트폰 데이터 몰리면 옆 위성에 넘긴다",
       "url": "https://zdnet.co.kr/view/?no=20261227072444",
       "ts": 1798323959
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+      "title_ko": "'하루 영업익 2.5조원'…삼성전자·SK하이닉스, 브레이크 없는 4분기",
+      "url": "https://www.news1.kr/industry/general-industry/6398567",
+      "ts": 1798324707
     }
   ]
 }
