@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798300854,
+  "updated_at": 1798301012,
   "id_hashes": [
-    "2383fce7a511e5f9d51faf5a6cd8474a1051457f5ede908f6003038601b5c7ea",
-    "3505338fda71dae4d853874a6ef54797913814ac174262ad095cbf39a5f90565",
-    "613c407fe4e4743719038e5a0539525f26952a7826cb17375c96b23d6841bb77",
-    "077c94b0f7cf274a7795a12a2e0639124e317632d5c344b9bc8e5a5b725b2f5f",
     "71403ee25762933992833b67e7b310811626479abb682432d2dbab5cffe642ad",
     "2a3f606ddf26b2284289a89cc241a3b0bcb15a1982df1a467a9775ac5a5f2395",
     "1c40058178ea90d15293ddc78e943ba75dfc39722132b999c5940c46f838ac37",
@@ -4000,13 +3996,13 @@
     "42669c86c76fa6d80169569cd92e7b59025004a153f2486add1faa5ba08fb6ec",
     "8796efed542ad4aaed1e57d84fbb257431ab37c2db91175e30a0aa361bb58740",
     "9f6a9ee8a40e621c3d1a7433c8d95113104d3c4a1d647d6c4b3ee3d3faa7f4e8",
-    "1de38d49fa8f75bad993885507513f632a6619b4250dc1f6e36c0f97575fcaed"
+    "1de38d49fa8f75bad993885507513f632a6619b4250dc1f6e36c0f97575fcaed",
+    "360707b486406c689d6450076dceec2cf1746a54e283ac5e7bd8852193dff41e",
+    "80a0a6fb0e7c41f126fdb1cd801dd94125bf292a903031ec22955637fb208ad5",
+    "32f7bf15963f37447c9cc83362724dd2e85aabf2c387ad64ed570634710d2039",
+    "efc7ddf1e6fd1d96252645ca27c9711f79f74d5a52eea6d603bf150506171495"
   ],
   "title_hashes": [
-    "3fe8ed002cf2ffa7eadbeb5996624f8cf355ecbb9462abc2b8cc4af152e468ec",
-    "a7ad70288feb4ed6d721fb81d78344470752a83761d2dea2c1a99320ff7e9c1b",
-    "36d8f2ca4d219782b7f93d741c86b8359e89ae0b69def71666eecb964581fca7",
-    "f289dd3a5de3feb4e75286db0a0866b273b4b5d5c4c10537ea82f1eb38aa975a",
     "778a20bfbf8c7c4e322e634da208f09105ecf7b331a5f018121816226745c665",
     "7d256ac6eb74734233e993b5870021e28ab2c98dfc15ad213273563e086cd245",
     "3a44e4b4dccdd9ebd691610c7413107c4ed33ab8b9a5236de6daf57a9a5a5e8c",
@@ -8002,16 +7998,13 @@
     "6f2baed74df41a2897ddafaec78a29c400325aa1104c628e1393c649d7b490b8",
     "ced3baad7e3888c8739875ee4df333a93993f61dd9af6e32f162f445398e901a",
     "7ee7df3e1a041b9fd50414a2342e300cde98dc017d6cfcc9ef309591ef7db071",
-    "5df6bb89abf146ef47c6a7f908361e84f934fd6a07bdf1e79624fc28c20a1657"
+    "5df6bb89abf146ef47c6a7f908361e84f934fd6a07bdf1e79624fc28c20a1657",
+    "63e6b091a2413530271a09b731369b2292ecd0249afd279d362a3674c07e4597",
+    "9585c08bc309e84650d6027525a97b129619c4e2cc7a47982bb1f60e4d40a767",
+    "61a1b524a08e5cbe3c0246f623bee73e530e18eb699c8fad92fc93309ac9e12c",
+    "0fb487172b4dd0228993a68808d2b5f2013cac579f5bd2e067e9da53f6f2d02f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "BoJ governor Ueda: strong global AI demand boosting Japan’s exports, corporate profits",
-      "title_ko": "우에다 BoJ 총재: 강력한 글로벌 AI 수요로 인해 일본의 수출과 기업 이익이 증가",
-      "url": "https://www.financialjuice.com/News/9907005/BoJ-governor-Ueda-strong-global-AI-demand-boosting-Japans-exports-corporate-profits.aspx?xy=rss",
-      "ts": 1798083964
-    },
     {
       "source": "FinancialJuice",
       "title_en": "BoJ Governor Ueda: business confidence rises among smaller regional companies on strong demand for AI-related products",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플, 첫 터치스크린 맥북 개발 착수…향후 라인업 확대 전망",
       "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/?extended-comments=1",
       "ts": 1798300423
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Microsoft-Backed Chip CEO Challenges Space AI Cooling Naysayers - SpaceX (NASDAQ:SPCX)",
+      "title_ko": "마이크로소프트 투자 칩 스타트업 CEO, 스페이스X의 AI 냉각 기술 회의론 정면 반박",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64441757/lecun-nvidia-space-chip-cooling",
+      "ts": 1798301011
     }
   ]
 }
