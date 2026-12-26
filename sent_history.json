@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798272442,
+  "updated_at": 1798272599,
   "id_hashes": [
-    "52e85eb5c389ecedb93cd62412818a1e79675c0de4ebab334d173611a5a7715c",
-    "647b27a2fccbf3eab1e2706e67b30c077868335b16df8d9af623f0bc4abc2dbe",
     "3336b7aa930afd9e940f701a548a08dc32a4d170928f503a395e7b9268691fcb",
     "24d86a50b73b5c198227d5f948db3876f46c68ea42019deff5d5cb9a1e4bf1a5",
     "86aa705b48622fb5ae5f3cd2aeb34eb20db2d8586ba4be51b4dc6fbcc2e76039",
@@ -4000,11 +3998,11 @@
     "4acd31d8d25a7f12fe392ff4358ca0df01375d03ab28e6f897d8e83fa3e943e0",
     "1f89e264fc0faddbd2f927b9e033eaaf3160d0d524f1f2c9b72e26e64280f05f",
     "aeebc541889aede607bbc8b1e2ec8f5c2d69c3ddf9ceb269b17e8d721804ffb9",
-    "6cb3939869ba30c0052178cdc72c58847aaf4382b648d4137f36a83d681d082d"
+    "6cb3939869ba30c0052178cdc72c58847aaf4382b648d4137f36a83d681d082d",
+    "0ff2938e84f65eb513564d08a5117825fd618b6357872ac7a89bdbc42d93752e",
+    "41b63c49f57a9591177d7a4dd4ed44a582d841320537b77bdf3763a4bf235fb0"
   ],
   "title_hashes": [
-    "d9bc8d673ea448dc08fe61b06d39b7b4161418b74025f8b5c3d46592afb66d07",
-    "c59b895840306578bd09ade7729a2533d40949a67152887526d0205b9f035bb7",
     "beb8d751cf4e6058c7c73cb0d8117ece427034312cd53481105a7128543efd88",
     "99962d2b6964c82bc91017acda2fee40c3a0ec9fe99566a9ed5f2340df76b731",
     "38da14e7b8593c1a91f94be324c4fd7816258863fce7002718987ec87db6bb9a",
@@ -8002,23 +8000,11 @@
     "42e24c1806b76dec42f7550403e6a407c292cdf21a93da3656973aa04355af82",
     "07b37b8dd24040a9318658c721bd91ca415c95af18ffcf7a0bf55ef619c25373",
     "33abf5fcca761009d58c2d0ecb4173f9a56f72c59bd8cf2e6bf9a10778b6d52e",
-    "15ac524013a7b1e723b1f3e99160086c3ed2b0b2aca290d0b8bee5b821bb47e6"
+    "15ac524013a7b1e723b1f3e99160086c3ed2b0b2aca290d0b8bee5b821bb47e6",
+    "f1e543cc2c88eb53f24406409f0986228c5893de76714533950819e69a8c3baf",
+    "ed0b23df7563d28d9873cc13fdb4a45d7c73497d868fc509db9724ccedfbe0bc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "테슬라 로보택시, 자가용으로 쓴다…'사이버캡' 첫 개인 판매",
-      "title_ko": "테슬라 로보택시, 자가용으로 쓴다…'사이버캡' 첫 개인 판매",
-      "url": "https://www.news1.kr/world/international-economy/6397701",
-      "ts": 1798078065
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Panmnesia, AMD to explore rack-scale CXL memory, with switch still in pre-release",
-      "title_ko": "Panmnesia, AMD는 랙 규모 CXL 메모리를 탐색하며 스위치는 아직 출시 전 상태입니다",
-      "url": "https://www.digitimes.com/news/a20261224VL205/cxl-switch-amd-production-data-center.html",
-      "ts": 1798078072
-    },
     {
       "source": "Benzinga",
       "title_en": "Cathie Wood Buys More TSMC Stock as Trump Questions Chip Curbs, Ark Trims Anthropic",
@@ -15004,6 +14990,20 @@
       "title_ko": "네비우스 그룹(NBIS), 나스닥 상장 관련 최신 뉴스 업데이트",
       "url": "https://www.benzinga.com/quote/NBIS/news",
       "ts": 1798272097
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "报告：中国自动驾驶处于由制度与立法赋能向运营赋能过渡关键阶段",
+      "title_ko": "보고서: 중국 자율주행, 제도·입법 지원에서 운영 지원으로 넘어가는 전환기 진입",
+      "url": "https://wallstreetcn.com/livenews/3221199",
+      "ts": 1798272479
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "我国锂电池储能柜首次实现铁路运输",
+      "title_ko": "중국, 리튬 배터리 에너지 저장 장치 철도 운송 최초 성공",
+      "url": "https://wallstreetcn.com/livenews/3221201",
+      "ts": 1798272536
     }
   ]
 }
