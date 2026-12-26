@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798313725,
+  "updated_at": 1798313883,
   "id_hashes": [
-    "105d598cedc42b69df20e9ebe2edee2ea9fc56a91a477419c490cb2112a8bf04",
-    "520ef7ed17bdf106e6cf5dfd4edd25a35f22c7cb3832152e42708b7f7886fe14",
     "d578769a2bc848e11a3463b416663d7bec7300f86621e90fa26083ac57c887f9",
     "5a1d565bce5f6cccd63aec726efc9821c0550a25d6d8963f4f7b0d64eef726fe",
     "32116b0bae33306a42858ce60a60c9eabcc0ab79120cf20a2247dc5655f6e52d",
@@ -4000,11 +3998,11 @@
     "6dee7e4571149dc0cca683fda76108a34200a18371dc4e6d1e1fd2e4e10197d9",
     "e4602945b147f8ce56641b9c17fad8a4ba97b057f1400e1717708b9ae7bf19fe",
     "b9e7b6a738721bb699ec30c0b4c6ba9dd112ad64922d20f292766b4a3f7f33db",
-    "84ef7610592dcb348c5cd51aeeea207e70aad66c50a007e1bd74ae4b95ee7638"
+    "84ef7610592dcb348c5cd51aeeea207e70aad66c50a007e1bd74ae4b95ee7638",
+    "bcc9b78b3398ac82f601ef879296869a67e1dee46f2ad80bfcc4db00894dd320",
+    "a791cc366f81a233038cdb8f9e5b94f3c98e38020f2c05f271eb0e4b5587a73f"
   ],
   "title_hashes": [
-    "73db15c0985d966f3ea0caae1c14dbbacedb938819e3d1b02e176fc3f26ee966",
-    "d56d1dc686ab52efe64115740dd88aef1683d553c5b01174becddab37565814a",
     "bb62d6f91e4bf5a65c96d8b56a59f1cb86bac91a989bd65821f58a0fce97b2d0",
     "5e8d13dee7adebadee99a12e16a4aab993518289640325c597e208d19751bd4b",
     "562bf235497203d945041a636ad7fe35e4a6b6c7ec394a64e6a88c3b22d83ce6",
@@ -8002,16 +8000,11 @@
     "537f4f1d7644fea9d5b44ca04eb7ba3f81c71474685f37e7da5b0e4cbd728a8d",
     "8c12e8b1722661c2242f7dca5839b46fad85e46a13596c6edff4b442b66488f0",
     "ba3a0c009423dc05cf2e9142804e03c70e58fa83103c77e9f285e684115ff2ff",
-    "da6493e1d3096f7d2495ca70770fd82b58061aaacc526aa3efbefd917cd63406"
+    "da6493e1d3096f7d2495ca70770fd82b58061aaacc526aa3efbefd917cd63406",
+    "e276290da5b5d3d046c8b7da36adc7bc4d70539ba22a583a969f88d61f44f96b",
+    "bd58251eb8a82b867f9844bf64534d1f8778ec724ff5098c9df1abad1dc0ce53"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "LG Innotek validates camera module in orbit as space camera market set to double by 2031",
-      "title_ko": "LG이노텍, 2031년까지 우주 카메라 시장 2배로 성장…궤도 카메라 모듈 검증",
-      "url": "https://www.digitimes.com/news/a20261224PD211/lg-innotek-camera-module-camera-market-performance.html",
-      "ts": 1798085064
-    },
     {
       "source": "DigiTimes",
       "title_en": "India keeps laptop, server import permits through 2027 as US trade deal nears",
@@ -15004,6 +14997,13 @@
       "title_ko": "차기 백악관 대변인 \"쿠바 정권, 최악의 고립…기반 위태\"",
       "url": "https://www.news1.kr/world/people-people/6399216",
       "ts": 1798311710
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "POLISH ARMY: RUSSIAN UAV BREACHED POLISH AIRSPACE AT 19:24",
+      "title_ko": "폴란드군 \"러시아 무인기(UAV), 19:24 폴란드 영공 침범\"",
+      "url": "https://t.me/marketfeed/1102070",
+      "ts": 1798313882
     }
   ]
 }
