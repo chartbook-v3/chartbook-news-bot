@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798269744,
+  "updated_at": 1798269893,
   "id_hashes": [
-    "dd68a41838e69c0edcedafb9e269cbff00bf818237e4b5332625f542c3b1664f",
-    "017eba181e4895e5f303bb1cd192c189a548a1933e585715567c6bc76c5898ba",
-    "0439ae1a317cdae27ba45747b444624ec7c45d5aef8089037ddfaaf78dc06e14",
     "d2ef554f0db5cccb2b70821daa2ea98cae38f4d7e7390fc0114b06aaa0c89a89",
     "15bbf7d6578e7f1630a3559fd3fa883b557c3bdf2be462da766d1a0d9606969a",
     "422d639fe3f1ae9d634bf2680fe47ac2851a9566531494b3ad69417dddefe8d7",
@@ -4000,12 +3997,12 @@
     "2669edb8155af00f04f9d4ebedd93fd8f3598ca0126ce6c725ce2645fd71d1dc",
     "aeafa914c6a1ffc3b1b7526eededdd8831296039fcfcd1eb4e4d22f4811449ab",
     "62cace31e91c177ba45ce56428c09faf2f9e9a266a4673be2fd9a83b8cddedbf",
-    "1b60d57f426b97525fe87ddc26c9774e00123647e3123588c541de4b632bc494"
+    "1b60d57f426b97525fe87ddc26c9774e00123647e3123588c541de4b632bc494",
+    "ed47f814223aae9859fde136a050056e044601a7b223f68cf44c87d557fa8f31",
+    "bb29e2498bb6c68e94457b0fe391a3963e15e9f952e914ced3e441aa2758033c",
+    "b86b4b193842b4c0c698207e452c16268ec0f819e6e55efa5fad8130ac8e957d"
   ],
   "title_hashes": [
-    "9165d8424c35f3886cd71a10db1f041d6dd99ffba497736d7a3aec6f584b289c",
-    "0a1942672c37c8637879493ed9054220d5f9cfad28d4c3d60348f634d9af21f7",
-    "0010642c5083d6b98925df6ad6586c99e290d043feba1154660e352577fe9077",
     "dc2e2eeaf1b9b95277c350e60e079192c141df9a311524372f0fe15fbb592582",
     "f845fc1b4e7fe62a2b2254960780265c87bf8f464001a2e38f6a06037beca393",
     "8679b69adab793c80c232a4371973e11607a8c6e8057d19500fa2d8ba6dda234",
@@ -8002,16 +7999,12 @@
     "aabd3ab37184b4ea0f840b89eab32e26ed93a7d6388fcd333d852363e5d6d2b8",
     "3c40d2f11cce895b8d38a6633bd8ea6fdb52c41773f666773226512b010d0e4c",
     "eb90d3bad344a532e71a2b10a491644b832f685be97ff1d1d8f51844e994e866",
-    "6c875971be56a0d569a42c9787e13153839af3614df83cb730b8dfe15a9f1cd0"
+    "6c875971be56a0d569a42c9787e13153839af3614df83cb730b8dfe15a9f1cd0",
+    "f8975a857aad2025664462f3e6089365e419991df7a5c70aef700ef6f123ae5c",
+    "e81211efbac2c54e93c78ed277d14d4fbd7f2e4f9f943becd3e92ad5e42bb7cb",
+    "41954895593ddc4639fcd3988c28cc335c71694776cdacd2bfe0670fd76278d1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA CALLS ITS MOVE A NECESSARY RESPONSE TO JAPAN AND PHILIPPINES' UNILATERAL ANNOUNCEMENT ON BOUNDARY TALKS OVER WATERS EAST OF TAIWAN",
-      "title_ko": "중국은 대만 동쪽 해역에 대한 경계 회담에 대한 일본과 필리핀의 일방적 발표에 대해 필요한 대응을 촉구",
-      "url": "https://t.me/marketfeed/1101586",
-      "ts": 1798077887
-    },
     {
       "source": "조선비즈",
       "title_en": "쿠바 공격 저울질하는 트럼프… “점령해도 게릴라전 각오해야”",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 외무부 \"국가 AI 모델 관련 국제적 전문 지식 교류 추진\"",
       "url": "https://t.me/marketfeed/1101989",
       "ts": 1798269263
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "智元在横琴长隆飞船乐园部署机器人超600台，新增百台机器人巡游项目",
+      "title_ko": "즈위안로봇, 헝친 창룽 우주선 파크에 로봇 600대 이상 배치 및 100대 규모 퍼레이드 프로젝트 추가 운영",
+      "url": "https://wallstreetcn.com/livenews/3221191",
+      "ts": 1798269837
     }
   ]
 }
