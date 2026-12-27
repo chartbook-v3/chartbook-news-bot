@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798357362,
+  "updated_at": 1798357519,
   "id_hashes": [
-    "eb095b75711ccc62c4d4c1254290a6983b44e34dfe84cae8c076a30f2cb7b561",
-    "2861eb4855ef36a97abd966f5e697246871c81c2a9658ad6db6ee7f2231d43e5",
-    "d356c6f8656d951fbf74ee64e44ff24e5741c131242b3beb5eda69a0328a36ac",
     "e24dc97f52015fd3b976c1c1bf093e0950d94a0c4f793dc72bf9d1a5c61c917f",
     "657e69e47599b6dcb0fe7e0e5564793b399cba09eb2e574de6c7614c796ae026",
     "85938b9f5879db44896c89a08d98ffdcfd567f04c1565c26328b47b4168d5035",
@@ -4000,12 +3997,12 @@
     "c6a74c0c531227dedf18df511418bb7efa204ad72e8cb76ac67181c9d631598c",
     "51e3bfb64c1bbf67f89b34eb075e0af98615e25e0af46825ecf51f50ac6ba2eb",
     "937d830e9de7bd5dc004adf2f7b4623e2d24ba8dd3a8c81b33cbe4be09e25e36",
-    "169af3a00d8ec3408dfe7384b5312d17f945bdf32be53804f5d0c0bc73d43136"
+    "169af3a00d8ec3408dfe7384b5312d17f945bdf32be53804f5d0c0bc73d43136",
+    "936d624a68559712b496f74bee6f1aa44d2aa19fcbf5c7204bf2b42cdd7a89a8",
+    "f26ce064c9886d5ddae10195cde4e2fa69bb0bdeddc1cb9e8e2b5abaf4ea3582",
+    "079a71752c8fbd110b645a197a3e0c1ba2b23f32482b2d714d08442beb6dfb27"
   ],
   "title_hashes": [
-    "f1e2847d65a69c8af390cc2e96186f22d8069cf6a7d53ed5fb3b6c8bdc3c3770",
-    "cb24da4ec23d8e0f3c5b469677eb3feaac0374d883c3e4ae30ef3d536b856204",
-    "6c9ded2fe8b297e93d38c41c41ad6b1119dfedead24c5b09f63420c16de64a30",
     "eeef0573be05c419868c79bde0c2f472fadabbfc4d47a7ba06061e2668be4362",
     "c539b702ed9eccdc4f461d6a6a631e8d708795081ccb6b685b11ce67e65fef30",
     "b2b3f86292cddbc81ae3998fb32d0328ace4d14a5b43e84b2355e02fa802c628",
@@ -8002,16 +7999,12 @@
     "834242627af9314e1579e572043bb3626346ce73b3ba841a0fcede225579b317",
     "38111ee408218918faf8347b6548d6f3d39649e74cde0fbcb41bdc454fd06fc8",
     "7c7bc074fe3a42f5f0ae62ad6a883eb62b94f83c1beafcd7f6169702cb0e3905",
-    "32aea311269c5fa551674a870c9fb6b91d39adffc0b44032ef2585741720d3e5"
+    "32aea311269c5fa551674a870c9fb6b91d39adffc0b44032ef2585741720d3e5",
+    "4284ee897ef01c3a91e618b174091cfee190bbe5302a8d2c3e06773974dc0fe2",
+    "90f86678d389ff25abde3a33ddd3105db326cf0cac3128b0a73050313875798f",
+    "13efd4a4da58e929c3ab8d57a60c16bb5d19c2ae86adf74211c6453f262d2644"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "러 \"우크라, 성탄절 휴전 위반…로스토프주 공격에 7명 사상\"",
-      "title_ko": "러 \"우크라, 성탄절 휴전 위반…로스토프주 공격에 7명 사상\"",
-      "url": "https://www.news1.kr/world/europe/6398191",
-      "ts": 1798096311
-    },
     {
       "source": "뉴스1",
       "title_en": "강릉아산병원, 상급종합병원 탈락에 \"안타깝다…중증·필수의료 최선\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "1180억弗 보증한도…엔비디아 강등에 AI 금융도 경고등 [fn마켓워치]",
       "url": "https://www.fnnews.com/news/202612271607443356",
       "ts": 1798357235
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Michael Burry flags Netflix's slowing growth, favors Broadcom amid Nvidia woes",
+      "title_ko": "마이클 버리, 넷플릭스 성장 둔화 경고…엔비디아 부진 속 브로드컴 선호",
+      "url": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798357517
     }
   ]
 }
