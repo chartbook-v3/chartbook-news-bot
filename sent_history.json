@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798393195,
+  "updated_at": 1798393353,
   "id_hashes": [
-    "6152517025f1fa87a2279608bb0d28a64929cea399dcde16ee32b41a0b12c02a",
-    "e809d18f718b1a229cb83bf78a23a95869b7b43fa84953f242af0ced1daf80e1",
     "a355f8ef9cc5641ed921457fd395b1cd40d77825efc87e543c9a5048588ea9a3",
     "33f48004dd5eef41afa7f7b0fbe703e8ee9c1e7616fea7ab10b00447cb7e8a2f",
     "dc8f5bf6d41738af4b329e24ea6f53cb24baff0c97a2e2a89b080e662edcacc5",
@@ -4000,11 +3998,11 @@
     "425cbfb8d4ab27736f66548d517c136c75d40e9fb9ce48384db7b6ba1bf88b92",
     "c9e621bb4f4f33826b0027cc7f2482d232ed23d57c65afa32df261bb2772dc89",
     "a88cf6517bcc775c6912cd396bba79a4fbd4e96b73a6873e3992f412cad056d4",
-    "da74bf3340d8af7631c5827dbe58d327ed6dc35bb56c4dae390914ff13074dd9"
+    "da74bf3340d8af7631c5827dbe58d327ed6dc35bb56c4dae390914ff13074dd9",
+    "bc463c3547a66f591295ef09499abbbfc92d0e969ea6cc03c8cd594b00d0c09e",
+    "0f835cf67580ad7d7b373deaa696b9a90029e23696d5537be7b407396b6b5963"
   ],
   "title_hashes": [
-    "8370ffcd16ba57f3bfa909b94ef06945786d22ea7a7dacc0b9ee680e18a21fdc",
-    "dfb8c6f0b90361de88b516814227c7c50b1833a8c939f1b1c27d3f36dd95e5d0",
     "1755d8fea8b3dbfa4679da1777676356cc13b98ab94420fed6e93d7cc1397d55",
     "4dc1751753c8cbd0c7ff0ccda0a51786eba6def5b6d16f58f3bc81dc49cf060d",
     "223c61bcd5f0240a4f02d3c31eafaf4f062c04d837d72b237b1b1291b59b5799",
@@ -8002,16 +8000,11 @@
     "c8eb0825536bbe51ed1eaec4e4d0dfe45f3f0f6e309e6811676b62dfd9d98606",
     "9c88a0706e66a019ddf7082d3f1133cc8467100380a09e8df36284f849a5a125",
     "9f0e99ef11fdccd7df6965feb431b1bd454a9dd75e7e643ae30c6d0510d5bcec",
-    "5052e063414a83c6812e99e87ee10528018488c4ef659674e9324dbd8c355aae"
+    "5052e063414a83c6812e99e87ee10528018488c4ef659674e9324dbd8c355aae",
+    "e2511d7056470ab8743a25868095b409fe4aecaa2256f42e28fe54cffdb05578",
+    "73766f2f59d30ab352b23f0085bdb627777614d48ac18e566673f61915052d60"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Greenbrier Likely To Report Lower Q1 Earnings; These Most Accurate Analysts Revise Forecasts Ahead Of Ear",
-      "title_ko": "그린브리어 1분기 실적 하향 전망, 주요 애널리스트들 실적 발표 앞두고 전망치 수정",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64426206/greenbrier-likely-to-report-lower-q1-earnings-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call",
-      "ts": 1798104371
-    },
     {
       "source": "MarketFeed",
       "title_en": "PBOC TO HOLD 200 BILLION YUAN ONE-YEAR MLF OPERATION ON DEC. 25",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 내 이란 쿠르드 반군 캠프, 폭발물 탑재 드론 피격",
       "url": "https://www.reuters.com/business/media-telecom/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq-sources-2026-12-27/",
       "ts": 1798392889
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 테슬라, 완전 자율주행차 ‘사이버캡’ 첫 개인 고객 인도",
+      "title_ko": "美 테슬라, 완전 자율주행차 ‘사이버캡’ 첫 개인 고객 인도",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50291",
+      "ts": 1798393352
     }
   ]
 }
