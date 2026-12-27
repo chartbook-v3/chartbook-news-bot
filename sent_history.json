@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798383237,
+  "updated_at": 1798383396,
   "id_hashes": [
-    "fa76bffcc899718d6a4cfbabb61ff014984bf5b5116d53bd3c9f7104cb858ce2",
-    "8c9f12c8c6f30bd73b8ad04fa84f8133b4bc8afe952f404ac8f2d85a5d802815",
-    "3835526f9b868841119b9f7c76d33d1709aa760fae7d06fd12145d87ea5be885",
     "2cd57cfb324ea72cbdc1342c99a3f35bf9770d17d1f6246e3d42f12547b7b0af",
     "d2c0e6adcbf5915c89bb2d5e70d23f5f0dc45f83bbea612fb0145c1df4cb6bcd",
     "cbf57694fd1dbb0197edb43b607d09662a2d76a5134a264644f1229efde08694",
@@ -4000,12 +3997,12 @@
     "d2e80c346606bb5eee72175a08d37fd2c65c82ab6b3e61177aa6cbecb54d4293",
     "67d727ce44c70fdfc7ded9815587eb13db9d19dbbfd6cbd8fe9dcc5214ccb2a1",
     "921bbd4cc1b2d62de63b4a1121f1b427a9f7154b86a520f5699eac17be6a32a1",
-    "0f70e454efad214af6b894319b9a7ab11795aefb2bbd9bf19816e6b935a5cd59"
+    "0f70e454efad214af6b894319b9a7ab11795aefb2bbd9bf19816e6b935a5cd59",
+    "647392c1c59f95646150360c4fa8b3ca7e068f1930b032bc30225ce440d3a27e",
+    "6360952f4cf8b107bc7d2dcc7e01164d3241321bcee6ef01eaa6bf5b33d000db",
+    "8e112463bb416b236b5956a6d99c29eb3ce7951709b77341b91ce7962956d1f2"
   ],
   "title_hashes": [
-    "d77e2f4b3c70e4be8269140fdb2a16cf7ddfd02ba8e3d3f796dab1cff90bd791",
-    "f9f0b7468b143da1f4d82a601ac5f293d839a01c24065895a9be1eba7fd67ce4",
-    "e0176ec89ea408b884ca45a16615684385275d8358c29ada75b0bc1c3d25781c",
     "821a33e2aab74093a6fddb7a5d9e20f6cd982ce0fe05c3a53b4d77c3a7fcc9a3",
     "a73f388e7a65af4ab8cd20742678b0a48c6b09adff39ed09cf07ee0f3e5c2c89",
     "4058f196d7eb36941880163a1b81d68559dc6649b37ec043d7d0f95ebf9863d0",
@@ -8002,16 +7999,12 @@
     "c0dc7706ad7aa4a12d0a5ff38560237ba630c030f6c0a5b9c7a3c8b67456ede6",
     "cde18a8516de0a7b1e8b458a75496f2767bbfbbc7d0b89fb1a7325660638b289",
     "269d81a4cfd8c263223345c85242e37192199ce0bf3b450d100550879c75ae34",
-    "7b3a5cfa12fe8505732a35bc082ebbb4ae659d4b153687c03601c03479f3c344"
+    "7b3a5cfa12fe8505732a35bc082ebbb4ae659d4b153687c03601c03479f3c344",
+    "1a1eff3c5b9779e4726c3d63d9c4d2e916ec556021320e6d3b9281c63a4c8079",
+    "7fd149f7983faeca882115a1f2e18c53b0a1e80ad109742ab51c7f9e0afaa78a",
+    "868021f2a586d201b1bf3d3220018ec72fed2df9b4c2779330bf6f22c5eacb19"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "여윳돈 35조 '장투' 나선 삼성전자…올해 이자수익만 7조 넘는다",
-      "title_ko": "여윳돈 35조 '장투' 나선 삼성전자…올해 이자수익만 7조 넘는다",
-      "url": "https://www.hankyung.com/article/2026122412951",
-      "ts": 1798101691
-    },
     {
       "source": "MarketFeed",
       "title_en": "BOJ YEN INDEX DEC-24: 73.21 (PREV 73.27)",
@@ -15004,6 +14997,13 @@
       "title_ko": "34년 된 윈도우 3.1 소스 코드 유출, 도널드 트럼프·빌 게이츠·게이브 뉴웰 관련 농담 포함—최소 2명의 개발자 OS 빌드 및 부팅 가이드 공유",
       "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
       "ts": 1798382280
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "ChatGPT’s Memory Feature Raises Privacy Concerns",
+      "title_ko": "챗GPT '메모리' 기능, 개인정보 침해 우려 제기",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+      "ts": 1798383394
     }
   ]
 }
