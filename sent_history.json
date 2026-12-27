@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798399859,
+  "updated_at": 1798400010,
   "id_hashes": [
-    "92f805ea72df7fc5d838f44019ff5e332fdbfa97817ebae4541a89f8c29f3665",
-    "abf8a500c16e23f8e9ca916a7c3ac805fcd5bcc0d825b535ae8ddfdae3dd20a8",
     "7763e7d412e6753e486f51f190b3ffc30a06e460e05a8ce3ae936ca95028e69f",
     "113063cd120897418ac23b57fd861174defe8ec30814befead0d166480e08e07",
     "e768c4e60e88df5e38646a72813f4a53a75dc6c028933ebe2bcb5f665d267d19",
@@ -4000,12 +3998,11 @@
     "7d8c2bd1431da379e08bf15b2e884cb0ee968678defa2f4b793dea9b37511063",
     "72299042538196c47be53fbc3a7791b40d8773a2e7be3e7f766aae9517b459a5",
     "8f8737c78f6e118f3005d068ec73960b12b89004402458501abdf0d1198adabe",
-    "3a72bec21a59f7180e19771cdd0214b08eb6b746d9307ccdc63110d960f566af"
+    "3a72bec21a59f7180e19771cdd0214b08eb6b746d9307ccdc63110d960f566af",
+    "df3c511052e38db988698715d335ff85cd1b10a2fcdfa79b71004784d5502ba9",
+    "341f4d75e8576462870cf2dd5177173dcb56d6077ed54b59587519123f346a25"
   ],
   "title_hashes": [
-    "3da5cffab3bf451e105005aaba1a7492d1d82762a65fa985b1602a1c0be5f44b",
-    "3a87e30ceb7aab15df2d40e0591252fe40ac0ff7850667d0373a32d0314596cf",
-    "623781275f0d4cea8f6e2f55166c794d904a4c7d59ba038f4811f87dcfb164ac",
     "1b3544134128367d6010b8c278ff8b63dab70794c881d1771ae245ce0490f619",
     "5b3ed47fadfbd8979ce565db253fa3a400192af11edbfa08f9e8e44d2a0792b3",
     "687a45899067c2efaf0752190d066ad3e563157f08fc4ec0e6d811478e1ec838",
@@ -8002,16 +7999,12 @@
     "ece2a71b80f3e672131fa612f6a4d666cf451fdbefaf894ef89e3cca0bcdd176",
     "fc27da691cdb423e313bf5b564fdb1770ec8d46542ae26544eabcfd4e52ab056",
     "21a0e83477b2437177b3e5dc0bd00cc7001768d987907bc2be437933dabbd876",
-    "9751ac45d8846b6915876e2e030e8fa32883fb58d68d7bd4f0903f1992527c59"
+    "9751ac45d8846b6915876e2e030e8fa32883fb58d68d7bd4f0903f1992527c59",
+    "fe1528c3968dbcc8d323fa1f7da10a56336c8c97aa2e9b34b24f7f1e0d0f7519",
+    "4a148a443d67d7c13afa55641db124ec796a74bc6beba68389e79aa77bb45a43",
+    "06ac3cf68258585614b978ec7f4bde89731b72eb54c74f955a2b080141593f83"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FORD'S COLOGNE SITE IS BEING CONSIDERED FOR DEFENSE PRODUCTION, RP REPORTS",
-      "title_ko": "포드, 독일 쾰른 공장 방산 물자 생산 검토 중 (RP 보도)",
-      "url": "https://t.me/marketfeed/1101684",
-      "ts": 1798106073
-    },
     {
       "source": "연합인포맥스",
       "title_en": "IRS 금리 전 구간 하락…선물 연동·한산한 연말",
@@ -15004,6 +14997,13 @@
       "title_ko": "이번 주 연준 의사록 및 주택 지표 등 주요 경제 일정 주목",
       "url": "https://www.barrons.com/articles/fed-minutes-housing-data-what-to-watch-this-week-204b2fbb",
       "ts": 1798398174
+    },
+    {
+      "source": "매일경제",
+      "title_en": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
+      "title_ko": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까",
+      "url": "https://www.mk.co.kr/news/world/12243536",
+      "ts": 1798400009
     }
   ]
 }
