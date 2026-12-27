@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798355480,
+  "updated_at": 1798355636,
   "id_hashes": [
-    "6f658b338893a3376e76431137b049e9ecb67d2cba12795c8b8c91451e8f905d",
-    "ba4d3a4ff27c253587293c003ae0faa0b27fd7675a53559e9a9b7922e77900c3",
     "bc1f7d417b1b49cbdf02cdddd450d83dcb51f1ed82830f04eebdbc77bb8c2f25",
     "ed880434316fdffe756a3258200ff70b14c4e815c35b953dbbae7269cb3a7645",
     "ae3a5c9df298ada033686dfbd19b7add91ee5624a822bbf315e8bf2bae6d4374",
@@ -4000,12 +3998,11 @@
     "09ca3153041e94b039c8890f3fa6a1fa3134a6c47cb58152fe893f9295df1517",
     "e0bccff8e6fe17d0df0eb7652dfa2af849ce202fa79e7ba97b56e97c7ed9d620",
     "b82dac9665ffc6ac15fd397abc201b686f82e8f6f2c2fe02f67e89e1dc9057fa",
-    "af0bc59055f2fd92054cfcd8b607699f36a144306c3fc82aebc77b69e7c9e14a"
+    "af0bc59055f2fd92054cfcd8b607699f36a144306c3fc82aebc77b69e7c9e14a",
+    "a8a5c26f39625160a2e1e7931db2fa7077175e2ccbd535f8b6910a8c1fbed7d4",
+    "cf0615e3f0bd7a943c03db4edfd925daeaa513bd9807b40bbbff45c3b19be19f"
   ],
   "title_hashes": [
-    "cbecc12786b0e8a314ffad65751b6e1a4f0926e0725aed6963fa0dbb02bd7c4b",
-    "0ad04d67e08c8d6d961c178a719f2d170f2518750b805f0894e768e9fa3f8b3f",
-    "84a6645f62138e6807bea3d67b409980957cc3d22945de5009a69e7e9ef79d4b",
     "a87921a3a8403dc9fa92d2400147872b2549422d0cb9105dd26ce5af4a82523b",
     "2201427604fd7b4f132767dcdf0c3e9345565e32daa15a2e1127c9ae07769370",
     "3ba7e1a2508cc5c9de4b4ad87067391e89489df623fa521d1b022d02e4a5b723",
@@ -8002,16 +7999,12 @@
     "ae5781fb209964f25c32fa9053c802d7c05dde01e835d4ae5a16b3424ee96616",
     "d83d843f054417a0e733bc59135e0c26b0d4f2696dcdfc51f09e2e221efd13f1",
     "27408074922ead37c206c9dc233113175892f8ca884f546332cd292ed359866e",
-    "bac28778777ea1954ee624bfa943543dd3fd97623621202e2ff7120f46633cff"
+    "bac28778777ea1954ee624bfa943543dd3fd97623621202e2ff7120f46633cff",
+    "0b6c7f8c65ff6fa20607764b63a59db9b30a9f79784c7cbd023a5eae1c85c469",
+    "b9ecd8a281c549c8649b7757598e6341662ebe6421e25c9394543ccc38e75a07",
+    "5f8f5b37cd13b3bc2f3a54d5e608fdffc7464c9bbe10150ba9918917895f1ca1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Statement regarding Merger and Intention to Launch Offer for Subscription",
-      "title_ko": "합병에 관한 진술 및 구독 제안 개시 의향",
-      "url": "https://www.streetinsider.com/Globe+Newswire/Statement+regarding+Merger+and+Intention+to+Launch+Offer+for+Subscription/27514146.html",
-      "ts": 1798095888
-    },
     {
       "source": "MarketFeed",
       "title_en": "CAC 40 FUTURES RISE 0.35%, WHILE FTSE FUTURES GAIN 0.45%",
@@ -15004,6 +14997,13 @@
       "title_ko": "젤렌스키 \"연말 휴전 앞두고 러시아 대규모 공격 경고\"",
       "url": "https://www.benzinga.com/news/politics/26/12/64442273/zelenskyy-warns-of-massive-russian-attacks-before-new-year",
       "ts": 1798354819
+    },
+    {
+      "source": "매일경제",
+      "title_en": "\"집집마다 냉난방·온수 통째로\"…LG전자, 유럽 첫 수주 솔루션",
+      "title_ko": "\"집집마다 냉난방·온수 통째로\"…LG전자, 유럽 첫 수주 솔루션",
+      "url": "https://stock.mk.co.kr/news/view/1156758",
+      "ts": 1798355516
     }
   ]
 }
