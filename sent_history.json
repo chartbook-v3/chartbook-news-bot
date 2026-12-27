@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798404300,
+  "updated_at": 1798404469,
   "id_hashes": [
-    "bcc747db42909b0079a97a88b50c0c78766220187e4ac2a22bc78eaf948d2f7c",
-    "10d44822385b7caca8a7346a43e7e1c26f06dca8f26a6baadc1eba68f87b1f1e",
-    "825b42da56098366b78d82e90235632ff8d9a062986c5b112b163b92f47b2e2c",
-    "e7538cd7b7ab666f74804e1746005ff588f0c316c80fb9263c22d6b7c9036b8e",
     "fdae293e4969c4213a675cc13e4b0af4ee334d51afdee05295b5a5948ca9032a",
     "64c5e1e9d2c089dabcdf4a69c2592116630911936ff45d6988c77216f99ad069",
     "b7ae9448730b8ab1a44fd933ddef7965be4115f589cb968473716931c38b95a3",
@@ -4000,13 +3996,13 @@
     "99c5d0623d2fdb909ad4538233e5e315b821876b4708be92ab3e238d5418c2e7",
     "daa5600de577ad60729c89b2f7afdc4459b10b2c01b37ebb7e77f7752f4c8bd1",
     "bccbf9b00e69e1074facc0f3ce03fada180b44d970705168bfd07c9c2e856643",
-    "f04fecdd33d99a27eceed8c9ad71199f0056b28463c84f7a312c7402cc72533d"
+    "f04fecdd33d99a27eceed8c9ad71199f0056b28463c84f7a312c7402cc72533d",
+    "20a06b0241876e50a348f16f1ce6e85efde8dd082e2d35afc4a1dd3618051308",
+    "ae2423aff183af9cdcf973423b6232f8fde75432aec5d6f087a952c2006693ab",
+    "d0cdc18e5e616a8a88206868918db001e9f8c10589acf86bc2a261dbc8221b8a",
+    "f251ca565253deb334560d185ede87e3ae9378d226d3b9a95f1e8cf75c0caa67"
   ],
   "title_hashes": [
-    "ca1b7744977151d3ea44458ba6bebd184609c504d6d992d2726680d4abb41ba9",
-    "0dc797b410cc004fe8c85072c3fe1447629b3ba3d58e43b538969ae884ef4735",
-    "7bc7574cc5cd188bf65d274d6596255edde65f94c6912985d61a74e943116c2b",
-    "6f3a76c1defd77780e22d48ac59f8e09ed5adb910c3f1271cdfceac7f344dc3f",
     "4cd75a282df188337aa5090ca8c2e755eeab98ffd1c46d16d25c8d724182126a",
     "c5551e596f2e415a5d96d3d6f5fa4b73efb80988d8e10f809bd0dd3b0e63f042",
     "83303227a8ce5a75b13d6f13a999aab082f8e208258da4cd98c863dd342e5227",
@@ -8002,16 +7998,13 @@
     "688e7446fcd6717e66fa0a2038178b3e471de687b9c1cc33cb76b931b8025c62",
     "727e13d370237413a03e1c4fe2a107eacf02b22c598c47d4436e05627d83ef65",
     "30149b40455e426553f1f46b3fddc9312ef8975138f95ac2afe687b79921bee5",
-    "096755f99285c6856aac8b01a847b5723892da444982d7f55410abdd6284ccdd"
+    "096755f99285c6856aac8b01a847b5723892da444982d7f55410abdd6284ccdd",
+    "78e1af7d8009f82b5802cf93ee6a94f60917c75281b5e6039064f42595e8ebff",
+    "b45eccd3708969e40b3e93c200a1e22e2c5b488d7aa32023333bacc218a0381b",
+    "665fa9a1aa91c10980d7a3fd85a81e3d0fd0103758ceafc85f7c12535db89b70",
+    "0e1104fdf8629b326cb577a5caaaa6005b8ff401d9a2b05c1f9f1f8da39a208d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
-      "title_ko": "윌리엄 블레어 \"스타십 성공으로 스페이스X 기업가치 재평가…불가능해 보이던 일 실현\"",
-      "url": "https://www.streetinsider.com/Investing/%E2%80%99Seemingly+impossible%E2%80%99%3A+William+Blair+bullish+on+SpaceX+after+Starship+milestone/27514265.html",
-      "ts": 1798106883
-    },
     {
       "source": "Reuters",
       "title_en": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
@@ -15004,6 +14997,13 @@
       "title_ko": "이더리움, 푸사카 업그레이드 이후 연간 수수료 66% 급감에 가격 하락 위험 고조",
       "url": "https://www.benzinga.com/crypto/26/12/64442879/ethereum-price-at-risk-as-annual-chain-fees-plunge-66-after-fusaka-upgrade",
       "ts": 1798403687
+    },
+    {
+      "source": "The Information",
+      "title_en": "Google Bars Gemini From Helping Break Encryption",
+      "title_ko": "구글, 제미나이의 암호 해독 지원 기능 차단",
+      "url": "https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+      "ts": 1798404468
     }
   ]
 }
