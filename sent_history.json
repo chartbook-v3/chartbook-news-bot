@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798384828,
+  "updated_at": 1798384985,
   "id_hashes": [
-    "d5a754d6336bc70c75700c2b7e95ee2c8364860e78fd18424791df559f3f4f8e",
-    "702b736d247b8b1e0e88620c02e5ffb3795347d09cdd4e87d21c73e977efd719",
-    "6e938a75c493e3934d53943274526b8af83c458aec608fae47d821ea13465c03",
     "8d2d512a87fa838c9b4327497df530ecd4ddd576c47b77a8e84418306a57dc7c",
     "1c93001707854e01866ed62c908e0a326e7ae281474b630b2202be673101a621",
     "a87a9c4e0d058d922f6fdc9772b643fabf0a7a2489f4679d35ee54e4bf58cd1f",
@@ -4000,12 +3997,12 @@
     "d98a2e677ba76eb04d543c62ea905de387a314004ce91b51f5bf43157a21d507",
     "18fddd45a779434c302da0c5a4678bfe7310935a1e2a213573876c09d12ca568",
     "cb3ee717b25411a29c1520fbc87d00fd63141e758ce314199b69e14826f10e48",
-    "3d3db373ffd0963ddd6e6b79a34b22245018f27d1b0773c0b5a0715b1d4e0041"
+    "3d3db373ffd0963ddd6e6b79a34b22245018f27d1b0773c0b5a0715b1d4e0041",
+    "36739554d9b3758a6163e7f9320e2b847cca1f5f28ae0f3e177f9d3e114e7561",
+    "1d00b324ea09ef97b5ffcf27260e0799b75171d8749bea7d1ea3699506bd3430",
+    "68550bf6cbf91b7d9140b77d7cc342bc57af5aa4545329d14b5c25b5050e82eb"
   ],
   "title_hashes": [
-    "3a672ac1859baf5815206e2902cacc18ff3ada35217e94548c662046749e4be4",
-    "fe22aacad0f8b912416f76f0ea23db051636187ae453ac09c0ca574ddd93b9e1",
-    "9455b67959c56e2f10c446e143844e49a40c80c5054d007773b6f455e9a2cc5e",
     "f7ca44ba73a39957b749dcfa659731212202c4c8cd9cb249960a41ffc4de1d40",
     "9a9c0389a1e10e75f59a334f638892bc7f663d98a2bf6975970c4acda4aed562",
     "046fd20d6e19405f331470cb53cf5da144e63fc262574ef21832aa920544b403",
@@ -8002,16 +7999,12 @@
     "20a310e761e8bd7f5dc1ade1b78bc7b6a64f39478b1d66746d81c9322dd18a75",
     "04a8b28048dbcd0194becf76c08114ad02c529328514d9e2ee2df8381c8d06ab",
     "3e49248130255d4e323faf62aca990ea8dc59178217dc046e1c0391a39899eef",
-    "e6df7bfe33f114c9ebb9ea73ce616e0faa7a55f7674e020457a58845a25ba216"
+    "e6df7bfe33f114c9ebb9ea73ce616e0faa7a55f7674e020457a58845a25ba216",
+    "b948aa181eb583c2dc1fd8f1b16bb91557a1cd30537fe46d61438d37904a834c",
+    "328861428d19f4499df758551e766bd75ebf928746d3905f6dca556dc1af784c",
+    "7d42cd72f0348e00371aa7c6725e83a23ea24d643aef9ca00d5c8ab8c135d431"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
-      "title_ko": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
-      "url": "https://www.hankyung.com/article/2026122412981",
-      "ts": 1798102671
-    },
     {
       "source": "MarketFeed",
       "title_en": "RUSSIA'S DEFENCE MINISTRY SAYS ITS TROOPS ARE STRICTLY OBSERVING THE CEASEFIRE",
@@ -15004,6 +14997,13 @@
       "title_ko": "공정위, '중소기업 기술탈취' 다원시스에 과징금 3.3억원…법인 고발",
       "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219636",
       "ts": 1798384672
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
+      "title_ko": "에이수스, 서버 메인보드서 PCIe 슬롯 제거하고 구리 케이블 채택…AMD 에픽 '베니스' 서버, MCIO·MXIO로 PCIe 6.0 192레인 구현",
+      "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
+      "ts": 1798384984
     }
   ]
 }
