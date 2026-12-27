@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798333779,
+  "updated_at": 1798333933,
   "id_hashes": [
-    "35a122965a390a8fe248f958a2ab29baf15f153cc2c91b19e034dc6b1009bdd6",
-    "6009b4da026acd3a875c11e86ecc7ab754417c2c4d7c155ffc2eb55012099ea9",
-    "9b5766c30cfb4e873a1737ba70de801d5b17a0f0983c822227d712d36676d7fa",
-    "52eb11ef35a683e7265228597947211060da56d31535dc594a80e56ff4b2db76",
     "a735fd5502f2b7e317e78680370192a2b2c2a8ef72ed5bd86165e35e530b3878",
     "b418637f99d8edc6cef982e8214276ea532d06f2f2b1d9a387e3fe15e43050da",
     "44fbda7e11a4c652bd8f6e768d73ae549537a85f4e16230bdb89a5b2b5b31c60",
@@ -4000,13 +3996,13 @@
     "bbbc6366ddcb8a3a05af9cffd2736a381574850807c5d00933996b066d734631",
     "e6b3ab529a29ec465d2e24055d79d7b83c9ac2ba70e339e383c9f28fc1b6e30f",
     "96fd87ec6e8a7e1a4011f7b515d6172f646c2ce017eeb7b7cc1d25e8e7a42885",
-    "dd6aa4661a97a8fe00b16760e7addc320f4547ba8eb62f41fe9be42a7c153451"
+    "dd6aa4661a97a8fe00b16760e7addc320f4547ba8eb62f41fe9be42a7c153451",
+    "dcf4ba60bd005e560772415f99f3e49db5c8c1a4f32c28fd21b3e9e4847355cc",
+    "c51805b7d4db5f0ac4a0b9f818237228d295bbbd88a4d84d657b0cc95538b856",
+    "849f439d83b3e9b1dc13a8873ea4f61ebdc1f25e575e628c56093b739224d09c",
+    "43e5b43211f1dfcc765c53522a21fb61e932be5db26bf89f678f08276579b9f4"
   ],
   "title_hashes": [
-    "481ee04f925e68272e679a79b29b4e03c06ecdf4d9ac7d1184e24475d5448d3b",
-    "03897f394afc1ace3a01674eff93875d136344cbc8cd85ee0e856f73b9b4d0ae",
-    "579ffe8217b5b0fa2882b0cc328992ed4c63ad1d4895dc23b18e213313d50617",
-    "5ca04dd16fcc41f480c5588529b6e09466220e9d0f87f84a9490f63837750921",
     "a7764ddb6d1b97403b6c74348a292a7f05e8677a5cb0f51614cea98bbeed5e11",
     "6b95523379992d629cd3afcada8fe40cc9ef49c4b97bbb2eac7dc2dfc85b892a",
     "221ecfed7f91586383ed2cc6e4e306b1d77c0dfa37dd15f1539486b5abd54c10",
@@ -8002,16 +7998,13 @@
     "cc6397686efbc7c1a4b73c41087e4078577d050cdf632819d4ef8e951d052f77",
     "75319ab4d44a5fa886884a51e82a9bf1e5b2c8e208edb55915c9813cb235bab7",
     "46d1611c03dfef782ba882cf3efd627517c23ba9fa9e1d88d86358e2a1ce20cf",
-    "2e985269daa1899b3783ed4a9d81445061e0820c0003239d899a2b96905c99d8"
+    "2e985269daa1899b3783ed4a9d81445061e0820c0003239d899a2b96905c99d8",
+    "9bfc2c89a2476b1eab40e73adde032bffd182046d17a09e3d1a9b0cb7d0f4338",
+    "75a989e65a8ed9d4762e2b9471bf5c867020cf04a9fdfdde83c99b2855a96555",
+    "474cddc2fb6799b729140c482eabf73d8b84a064221c33f47bf6b30505d96971",
+    "976d698828229986028c5d28c61942b656009dba4e5c09c745e94a449ebe9416"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SAUDI OCTOBER OIL EXPORTS ROSE 48.9%, ACCORDING TO GOVERNMENT DATA",
-      "title_ko": "SAUDI OCTOBER OIL EXPORTS ROSE 48.9%, ACCORDING TO GOVERNMENT DATA",
-      "url": "https://t.me/marketfeed/1101631",
-      "ts": 1798091065
-    },
     {
       "source": "Benzinga",
       "title_en": "MKBHD to Shave Head? Elon Musk's Tesla Delivers First Cybercab - Tesla (NASDAQ:TSLA)",
@@ -15004,6 +14997,13 @@
       "title_ko": "시민이 뽑은 전남광주시 최고 정책은 '호남권 반도체 클러스터'",
       "url": "https://www.news1.kr/local/gwangju-jeonnam/6399115",
       "ts": 1798333778
+    },
+    {
+      "source": "서울경제",
+      "title_en": "메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다 [biz-플러스]",
+      "title_ko": "메모리에 연료전지·ESS 넣어 실증…SK하이닉스, 美 테스트베드 갖춘다 [biz-플러스]",
+      "url": "https://www.sedaily.com/article/20130835",
+      "ts": 1798333806
     }
   ]
 }
