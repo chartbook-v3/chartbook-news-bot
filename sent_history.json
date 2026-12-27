@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798407824,
+  "updated_at": 1798407980,
   "id_hashes": [
-    "a3332559ec0eece8be2ec174e7828513bcd87edb9651d4ddf836d82bafd56ae9",
-    "16493c4511293b5c02c21b7f9c0a87ffe50b9f61cd9b5cf383b2e09f5ea8a37a",
-    "16828cec87ab30fde4bb840bb25e2bfd7195c9ab08bf25222dde7aba49e9a703",
-    "30c6efcb386fe371aca24bc1b4d9b9aca45e0a50294e4640751b39fce36ed5c6",
-    "a60b0af91381fde1841908e1fb88f5dcefbe51f0a86e862c3b153f5a7d7ae47f",
     "814fd712b3815a7095fa3ef600660e7167b2d8a3956451df817127d3c61efa7d",
     "71e036649327cc4c7fef6d26e737a8daa82e92cc22b1b7404f7e69ddb2586f75",
     "deaf5b553f0e139bbaa56e4baa5a04e87f7dc5f200be369c457d3f7a025d2c4a",
@@ -4000,14 +3995,14 @@
     "32efbefbf74b3a42e326dc99cb10ccf62a3701e2d9c6e099cb5bd8e0e7736e1e",
     "ade6de918e86b43d7d6ab0d36783521bf8cc7496ad8956cac0176f268e986360",
     "200da1b83a9676414e782d7096b476abd5508b0b8427f91f515a0ab011c5b575",
-    "a19bbf70182d0c22ba1e30aa36e12396b193471746f3ea769d825f818ae50856"
+    "a19bbf70182d0c22ba1e30aa36e12396b193471746f3ea769d825f818ae50856",
+    "95c9090d7e62333c619954773a841c9e793876d8f530d4e493e4633a79274933",
+    "8126ca31dd2d8104fb71cf1d402e09c1c94248f5bb8bfef2649f1f9c3333cda7",
+    "c3d38f37f1b0f033c4fab022cde0aa6127eab7885e72065e5aa35a1811c2edfe",
+    "fe46bc3134a5a8629d0fc776cfdcccbc451dcd07f574dfdd4fd84533a58c974c",
+    "d6c56eb93453d5a5db6c683a57335411ef8b39aa63630b28f0536bb0739da67a"
   ],
   "title_hashes": [
-    "c32692d6c6666603e4d2933ce476128de3228e6d3acf1d98d4390ba06429976f",
-    "36534a54179649346bf82c8fa31da1611b0ebb4c2233c1348b82e8dd2da6e22e",
-    "4d7b9bd6e32e67a9eb8e4afa287c7864be5481adf74f650edb5c6cd43ef052bb",
-    "60565ac776add2bf37c6c307c6023b4bdee9b558973e25ef2b80c647ebb2dfbb",
-    "30c6f97f9c16273c15583f57103d0d48812998f097d30329ed67414f4ae04b55",
     "98f3ea55661aa7f68aad26d76e2ecde1f46ef4431a730adcace71d92715aff59",
     "92c7d83ed23217e1ad76d12e195a326a4f139eb9a966911ca750972d8180082f",
     "0c162dd6e23eb47126ae6018915bac05cbbd6172bfd86bd17de9c07cd75aad7e",
@@ -8002,16 +7997,14 @@
     "7aa4de0b50638694c113b0664eda3c5014b7a1010193e6d4fbe31e6e8068071d",
     "4e8045201231d5ece0e452a9803f49065a1f368a11efab5f49a34342ffdb5414",
     "2667474ae45626705b1f220f99f231c993186127de493c80e8965a9329fb4b20",
-    "50bf2f388bf320180c86858a6764ac6fe30164e9ad662b6ce71ac1cac4546a3a"
+    "50bf2f388bf320180c86858a6764ac6fe30164e9ad662b6ce71ac1cac4546a3a",
+    "5f6d6a607c8b810bf3c792ecf21868864155a2c27e33bd4b9b43181f8dac93ae",
+    "fa27e3798095bfe479556a3dd7c9d87c458392015f2100cfcb54bd28712d057e",
+    "1c22a8dc21b8fdebd8a33bce438bd97fe4f98142c72e6c108dd6626aa61fbff8",
+    "d10fd59b54158d052278ca02e3be7197099825b334daf4d5b2695ffffb9d48e6",
+    "475d7455546454cdd3d05f142fc919cd88a032cb91fe1ba4850af05b5802f2c4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SOUTH KOREA NPS REVISES STRATEGIC ASSET ALLOCATION BAND FOR '27",
-      "title_ko": "국민연금, 2027년 전략적 자산배분 범위 수정",
-      "url": "https://t.me/marketfeed/1101701",
-      "ts": 1798109655
-    },
     {
       "source": "Benzinga",
       "title_en": "‘Don’t Count Out Elon’: Brad Gerstner Hails SpaceX CEO After Historic Starship Double Catch and Reported",
@@ -15004,6 +14997,13 @@
       "title_ko": "시스코 시스템즈, 올해 다우지수 최고 상승주 질주 이어갈까",
       "url": "https://www.benzinga.com/markets/equities/26/12/64442935/cisco-systems-will-this-years-best-dow-jones-stock-continue-soaring",
       "ts": 1798407822
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+      "title_ko": "[속보] 트럼프 \"대중 반도체 수출통제법 서명 않겠다…미중관계 타격\"",
+      "url": "https://www.yna.co.kr/view/AKR20261228007700071",
+      "ts": 1798407854
     }
   ]
 }
