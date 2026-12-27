@@ -1,19 +1,6 @@
 {
-  "updated_at": 1798330058,
+  "updated_at": 1798330217,
   "id_hashes": [
-    "7d8b37ebd64c010495ffaf2df5af5121f3a537e5a76cc65e0be3861c77efe5cd",
-    "abcafb1bbea6d171552c83cc2e6c41e4bdd54ddd6602850307aa2d9dcc1d01c1",
-    "988cdcde6adbecfa13eb7c2625a8a8778ef8cc0e992e2b06b1bb1372b1f9ea54",
-    "5f890dd207b991d2a8c09df178dadb8ac40b8b493b4ecb5dd96547a1cdf21608",
-    "a30fa68e9e5f5d45c0833367c257f9fb2362a24d5e6ad8b22eb44260b4ae0f73",
-    "37d477100bb5b37a7250cb4ead4963cf669dd06e8ca7a06d2e3fb17426d3daab",
-    "bb1aaef33fab7ddd712582f4e7f88b1edf2a62076d87f4cc2221b687614e3289",
-    "b7edd902158a3554412e1c9433c35197c4ecbe1d38ee76d6d5c1dd195c5be5f2",
-    "970ff2f9e6d30cf55a45738ef14e69d1216755d70601f4eba23cf12bd998cd1a",
-    "44b4311da654371a373dff65803226c828e8d3061e7e8daf244599b1c661a18d",
-    "95b2f2c4882a876646173d2b973996357f58e344b6af39b65348e5b6bf9f9293",
-    "bde1c31bca40d557505b74014b7f9ad05767fdeb545b2ad8933a1fce26dd8dfb",
-    "b3ef2aa6eaa6798f265fbeaaf3d59bf6502d9d13f2050b4923aeba9eed778828",
     "ada3228dd659862893f2bd00c92f8998cbfa1a56106fe1864a544e72a0b64f8c",
     "91b6e678409e4320e86ee30cc3327a76f450f6cd12285e4e73e1d83c51896962",
     "a5c9bc4a66758a9b97eb62ef783cfa734fa1b8e06893363e0e4915c7cb7129be",
@@ -4000,21 +3987,22 @@
     "f2d88fbe476f299b58b042a590bfadf3c9271fc727c2119b3009e9a7a3c664b4",
     "025e487105c5a3d533a8f68842d4b3079c7ca60d8b341b10c0d2a6932ac280c4",
     "a46be2ce896250247a7749fc757944e8c314d5ecd0d6a2a76c515c8d6d52feb2",
-    "ee4d406af262afc4117b395456867e820fdb9af21b370d7fcedda4fc6df4d52b"
+    "ee4d406af262afc4117b395456867e820fdb9af21b370d7fcedda4fc6df4d52b",
+    "55926592eaa0f47dc217da6c4503fc94ef87348c81dedd6e25cc183d6421e380",
+    "6a9383d40a6a90297ad89b4f3e37f7f10354180581ef787617ad7aaa97d22e18",
+    "ef3ac0ca927958ae5489be9b95496c8a3adc9e67a4d26b85d17cf213bafd1311",
+    "13c8e4e596389cd45e1f13883f538af8b1b1f61ae1f5adcc797e07600dbbb9a0",
+    "23383dad5d13d6197743e3e63c5443ef1f47c45accaca53bb4004e23f691931b",
+    "af91edf9ce2d8be58db1c1317c9b307fbcd2656c48e8b51a9c530245dbed7202",
+    "2e6887db5d79bd958e0441aa9b5bba1adce0ba08cc7ea27545b25f158f91092b",
+    "9b51d96e362eca0cb41e1073e3824750233c5a7e55c35266bcd6990a27cc5401",
+    "89ff06206c80c3eb67f98df52513880b940069b580ebe0b5009e056cf7d5b049",
+    "1b3aadbe3a1a2dc65f95b381695558fecaa546b4feaf047fc99e177266098671",
+    "0e20dbff969a3bb740593721662176beabc97e76a5f4b31437a9c64b7f0b0abb",
+    "e22b093c30c660b366b0c0316fae1860a4f6de2e06a7ebb75a6281447b7a4c27",
+    "ab281fa809b05fa039a540d2f0a0781b1b3f92def849bb9aa3b6d1d147c819f3"
   ],
   "title_hashes": [
-    "9327eef677a45987ee20ad6f99e0711c8e51bd65777b33ea134f777784c66fe9",
-    "8a430da3e66a18d7ee8163ecd2ef29f6726f4f95701960d70debd344c5ffb76c",
-    "0a0ed6cb05097c07c3361383b745fe90aad424fe82f74106b15680cfbbeffd52",
-    "4bbf84317fa9799cfbb57cbeff818d086d22347e06491ef0b38ceaf79fb32f62",
-    "b2fd92d7de7128f785b265bfbaee356d5462b513653c459a44cf3b5f31edefe8",
-    "9a9bfd663c90e313f7f38680d1b9e7a2163ee49b0582407144ba60048e7ce72c",
-    "288a54d5a490a538a473c6e24e163c5c360addd6365053c83c9a41306efa1adf",
-    "52c973e3594ed8e13cd93f3db644b1eb048e857f9decc8768f6e65e9fd3b3961",
-    "61fe871e8820502fef851998229d52973858fa7b07ab34024dc92b890e25f0b0",
-    "e75484cd0d56b242b2e7ede52affb79a377ed084acf9ab40e2c6caaef93875b0",
-    "6b0afa8008d16ef11a90b2beaf9c5fecf713dd2c7cb31d76ae34466d5a5b288c",
-    "8d452e6d492c5dce043af9e9aa94bc55a905917e24e04aa3b84e7d03d068c228",
     "b1872885ce2802e7abca2ae052f7bdc944b36b683f08c08dc5716e20cec492cd",
     "6d5685cf8c692cb502ea28c378ff6535d72e1036465a56a23439059082031cc2",
     "505076993add861c6d9ddda800d7fa1aad973fb1954a63e8027d02ac4047e886",
@@ -8002,16 +7990,21 @@
     "2a42e4a8191f725ba2868d98fe1ea7268c289c7b38193c55bb2b7ed90d54451a",
     "0794e88e5d6fc829692b52755442628e6bb0b318d057ef0c6b11e0d3121e4765",
     "b0ae5f110b6d680ccb0c1e1480cb7d38e05edbcc02c64aa46a658164aabd42dc",
-    "5e6540ba0492a127e22a4d0363a63ed936af44bc46723d48ac511c89a2ab7cde"
+    "5e6540ba0492a127e22a4d0363a63ed936af44bc46723d48ac511c89a2ab7cde",
+    "ae35dc4c21633fe7a841740728e2417d7f54d3b6c879f401511e641f4eb62e19",
+    "18cbde9ded9522811ebff91357dc1d00057440a8678cd0b10ca0e2fefc5f44ae",
+    "07cca1b8973c6e1f8e1dc2c89526148a8db87508e70d93cfc6ef6167ca894685",
+    "4d468ee06ace42c5e6e19c04fd7e994f42254aabeef5bd27c2b244c81f759110",
+    "ed442fecf14a89646927b8b8ecc29257cb22304f2f4a13ab9262f4d9acc3c119",
+    "73f1b71bbdf1bcfff9ba92835dc5741aa1f852d594543e6c4fde98687d7fb21e",
+    "c1d0774eef83db7e1735d832d194d95e434cb1ae3a4e469c97ec0b2420727450",
+    "5ed387499ac443b141ba17e71084a2d1de6919bfed7146be175cba9cfb494668",
+    "b22a3cfaeceb550ef829bfbe9e007c779085d334c02fb2e4f2845d498de71360",
+    "150bc02c4c330ebd28da6b44b6c429df0ffc32e320044c5c9ef88b03dd145e8f",
+    "de2dcb440a89d1f407b61f178c4146a8f3a3ff7a83a02afe2d061aaa77e4fb4a",
+    "1f9dcbe567cc797ac7630f108d4bbaf8df3a621a025caf8579c62f9386cabd99"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격",
-      "title_ko": "엔비디아 中 공백 파고든 인텔, 추론용 GPU 'D시리즈'로 반격",
-      "url": "https://zdnet.co.kr/view/?no=20261224132447",
-      "ts": 1798090067
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Dutch GDP YoY Final NSA Actual 2.2% (Forecast 2.1%, Previous 2.1%)",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 의회, 타인 명의 허위 세금 환급 방지 법안 통과…트럼프 서명 대기",
       "url": "https://www.benzinga.com/markets/market-summary/26/12/64442056/congress-passes-bill-to-stop-fraudsters-from-filing-fake-tax-returns-in-your-name-it-now-heads-to-trump",
       "ts": 1798329896
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "경영승계 독립성 요구 한 달…‘금감원 2인자’ 농협금융 낙점에 신뢰 흔들",
+      "title_ko": "경영승계 독립성 요구 한 달…‘금감원 2인자’ 농협금융 낙점에 신뢰 흔들",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdGJwQUI4Zzl5WW1QWWJnMm5PQmhRTnAyX056bEd4YlJGUVRVZVlHaGRXamxMdHRfZDRQM1QwelZSa2VPZ1RCRkRDeEtHd0xZMG81S1kzSG9JWjBWQXl4dXFXYWp0YWVUSHozOW1fSlJBLXR6R1diQ1RITVk3ejctdENvWFY?oc=5",
+      "ts": 1798330216
     }
   ]
 }
