@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798343416,
+  "updated_at": 1798343573,
   "id_hashes": [
-    "8758b71f2f6d41f9f63da9c66878ff69911e48c968a72cb5d6c05970d1a1045b",
-    "9413ffdcf861833d7a350cd4211e1da002b5dc61905387ba60daed91a420ffa4",
     "bf019c669c9a552eac4abd1393698d7ae3d79f9540e6282c64d1751cc39c336b",
     "d998816bd004b5293a132e4579a0d670cc701d3bf0bb07e84ec2540528d57b16",
     "62f0755ac5d590606387e053e0b88f8f0dcf11ae9a96c02df87803a081da73f4",
@@ -4000,10 +3998,11 @@
     "8cdc2dd87c23f8131f2af42e444fd28ebf738a16b89c13a6e98ec1ded873f6ce",
     "00d5aeafcc6cb8f65e0f2ab1010761583d5298d9c4a84c7932b3d1cb0a70d129",
     "15e1590f7a225dd0ce2ef418b061e8fe746751f91ea77171d5fa1d7a6dafd5c5",
-    "d6f04c0c4e25e1c8685399359021ef9313c734e616366043c24188ad9546f3a0"
+    "d6f04c0c4e25e1c8685399359021ef9313c734e616366043c24188ad9546f3a0",
+    "daa16df8412d18fc4eb2b7c9d0c5d3372d6ec63b0cf47efd89f8cf5f92f38e90",
+    "d4b10c1ecdfdc03900a84ce3eb3d50924d88030799d1f0108152177bd6ece89d"
   ],
   "title_hashes": [
-    "c911bf64daed52e825d1ffc706a88e656ac7abad416197ee630d4ee7adcaf306",
     "9f9318d1afdf0e1bbb16a3169c05d27d6688e311a17816e52e800c733485380d",
     "4e59a9a494342d0b2dcc202e1b46668186a275ba74557a240dd83e09b8cb3a57",
     "ab6284f66104132f241bafaced49c043284a833a4300618348dd6ab96514dfe0",
@@ -8002,16 +8001,10 @@
     "116560870aa4658835d013ba87b2d264e0276a6802e18da8ac08fc3c8858c1b0",
     "e22ce15d5b311f51b812473ba95def112bbd6b7839637826c8a2b14e7a5319c4",
     "47dcadad38f2b8cb3a590cb619de3267738247e38716607b76b9f3d9a3739073",
-    "a00d6651e453a5e074d9c2c473594e566f39b5d34ba41f4b97e701690ec90e7a"
+    "a00d6651e453a5e074d9c2c473594e566f39b5d34ba41f4b97e701690ec90e7a",
+    "22b069505d1687d802e375720f960bf4cb9a04d1f4a9a29480633e6e98bae6a0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "넥스플렉스 인수에 2190억 투입하는 아이텍...자금 조달 어떻게 하나",
-      "title_ko": "넥스플렉스 인수에 2190억 투입하는 아이텍...자금 조달 어떻게 하나",
-      "url": "https://www.fnnews.com/news/202612241520424823",
-      "ts": 1798093787
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Nvidia beats investor challenge over Trump chip licensing deals",
@@ -15004,6 +14997,13 @@
       "title_ko": "[ZD브리핑] 트럼프 반도체 수출통제법 서명 주목…포스코 차기 회장 인선 촉각",
       "url": "https://zdnet.co.kr/view/?no=20261227120019",
       "ts": 1798342178
+    },
+    {
+      "source": "CBC뉴스",
+      "title_en": "제룡전기·비츠로테크 1%대 내림…전력기기주 약세 우위, HD현대일렉트릭은 소폭 상승",
+      "title_ko": "제룡전기·비츠로테크 1%대 내림…전력기기주 약세 우위, HD현대일렉트릭은 소폭 상승",
+      "url": "http://www.cbci.co.kr/news/articleView.html?idxno=639390",
+      "ts": 1798343572
     }
   ]
 }
