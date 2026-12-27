@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798406864,
+  "updated_at": 1798407019,
   "id_hashes": [
-    "09457d1f0d8d01b5393805ee5774c0da3b020ba9cbad242867dd3ef85c453746",
-    "34cb03c329ae08fd6eb93aa86e72800d74257b89ff8a80888f1982628b3d33b6",
-    "55b189b6f606377721c21b37e217f1b31edbd5a50aa8cb53d9bbe06812d57fe1",
-    "4c9895bc65c340880b1d6a18dab4459f74cebe941de0bdfc8570da559b66f385",
-    "14b43a6621ece106741fab93f8575ec5653be1de91525e06da083e97faa0f5eb",
     "8c660704ea1fab46bbdaf2c4c2eae367cb8ecaf3e7c217f67d7e7bcd3b9fb9d3",
     "71eabcd7183695bac701ae50d98f1b11373537198683698917f9053c5c67d55b",
     "84f6cdf70725a71be527e7e90e9b6e5b2ed52b8402355b5b4ec6362df0bf8276",
@@ -4000,12 +3995,14 @@
     "3ae597431c49e805d22d2b77a5ea8a396e8ab7e875fdce483127196ff8f860a9",
     "69e0de867c6a6966eb759248c06dd481e5b8dc67f9b39cf6d58ec0b7d0c378cd",
     "41b47891116457bcdd8a373c148a87af0a1c2502780831416603905ce5a687b4",
-    "58c66a773fbd85e7de96c1789b1cc886e8a481ee277641797c0044f7539dc5d5"
+    "58c66a773fbd85e7de96c1789b1cc886e8a481ee277641797c0044f7539dc5d5",
+    "21ff1404cf8984b910327586385da97ec47fdf866ad3ddff6d4d71c911896a4c",
+    "1d309b633ce47527f3a4574b7b4f9269f7dd284cc30fadee7454953e65a3cb07",
+    "94e609b3bc75a57f77c3ec920316f5ed2e8ead6d890e3b575ed2f28216944bd6",
+    "17000675c3286fddc649d8e3a3d844e5db29ce6aac5334da2089811d63f6d3b4",
+    "52c6c69187f20b1c576dd1761a833b3902333d271f5e2b556ac061354d8364e9"
   ],
   "title_hashes": [
-    "efe07fed982436014f301f57452a76c85142db9ba3b604ad25aaeda8340c7a9c",
-    "bcc6b8ff8dd83952db3b4b5c34cca29cef78426ca8906611ad7ee0655055ac9e",
-    "c09953f93c688a56134088bfacbc0e25066da1f7134f5b013b8321c9359ae1cb",
     "396429e4a0397ff0c549c1f600a77589ea7069c4694d734c53323d7acc1664b5",
     "056abb3247a013cebb9d048cb8d2f088cd27c7328cba7dfd66c9fe9e7d38f442",
     "75f50e68370a8657baf5efdf4544d0de8d2adf21bf058425b986c8bb4a0408be",
@@ -8002,16 +7999,12 @@
     "b4a69c7780b99545708eb1378db2e53fb10a550eb8e3577778292c666cf767ad",
     "56d2064bfe0b543a3e3a641ea065988bdcd7bd84e1494ac73fef9663e0ad6438",
     "26b996d0878477871a170af37541be717afc5ec0c33026be5a0f5bb45bf715c7",
-    "a1800a17115332d568e6b1d26a4aa3eab274f3c4677fd009f41a97a58d9415d0"
+    "a1800a17115332d568e6b1d26a4aa3eab274f3c4677fd009f41a97a58d9415d0",
+    "970da4c05974e5b321e42b48312c2752900c95231d64854e668c96bafc012873",
+    "35a726bb46497415441950a5cdedda90a5e26c4d7eb4a541a87c74b64131490f",
+    "fb4b58eb5acf55a69210558596f2c24a08781b751821efe85d46133ba93e5010"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "S.KOREA NPS TO EXTEND FX SWAP DEAL WITH BOK THROUGH END-2027",
-      "title_ko": "국민연금, 한국은행과 외환스왑 계약 2027년 말까지 연장",
-      "url": "https://t.me/marketfeed/1101700",
-      "ts": 1798108914
-    },
     {
       "source": "TrendForce",
       "title_en": "Samsung Electro-Mechanics Glass Substrate Reportedly Passes Broadcom Initial Tests, Packaged by TSMC",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 \"중국과의 관계에 심각한 타격\"",
       "url": "https://www.financialjuice.com/News/9908622/Trump-inflicts-serious-harm-on-our-relationship-with-China.aspx?xy=rss",
       "ts": 1798406863
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP: WILL ALLOW MISGUIDED LEGISLATION TO MOVE FORWARD BUT WILL NOT SIGN IT / TRUMP: BIGGEST CHIPMAKERS BUILDING MASSIVE FACTORIES IN U.S. DUE TO TARIFFS",
+      "title_ko": "트럼프 \"잘못된 법안 통과 허용하되 서명은 거부\" / 트럼프 \"관세 영향으로 주요 반도체 기업들 미국 내 대규모 공장 건설 중\"",
+      "url": "https://t.me/marketfeed/1102199",
+      "ts": 1798406896
     }
   ]
 }
