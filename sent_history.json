@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798384359,
+  "updated_at": 1798384517,
   "id_hashes": [
-    "ad83ab4caf2aba2fdf1a4bb8a468145e9cc702b6fd8882cbc6a6d907e24ea4de",
-    "50fa8f9e9ffca697e1697b6e27c574f2d556b14298b0c7e3f1f018548c8d332a",
-    "bdeedbdcf473b28723cf6b2b5813b495e0af818ee82b562d4e8235805607dc02",
     "7e65e258ada909bb8ad28e558a181f0227dfe1a743548bf2e0fdbd187ef21176",
     "7acdc3142a72321dc33eeaa25c20300f1221c09d456a3eaa667cec73994a5f9a",
     "29c0cf2dc72d941e09f2430bb7eb973941c447dd42aa11af45c8e8311719e2ff",
@@ -4000,12 +3997,12 @@
     "01bcdc39d5724140ba13f3323f6c6527860e1be9bec0c49841dc2bb108ba04de",
     "576f41862f0acd3d761c4b7dc7109d63b6bb0d86d48a45cb2d48190caea6b30f",
     "0d1d6b8adebf0a03c97694a5742663979e336d595390b387088d6acd0dcab822",
-    "2512549556b915d0dcc4c66b1069c2a021918b94cd679c6372df75eb760223b3"
+    "2512549556b915d0dcc4c66b1069c2a021918b94cd679c6372df75eb760223b3",
+    "3771afd8a4438ae3f229ba3c473d4189433fdbd4511d938e0ea83e4cbe6ea866",
+    "68792185cdea859fd287957b0a314806ebca503d4bc4158928bf6308279cc4cd",
+    "fdd9b0905664d5b9aebcdf7a630bef9a8f5a1aa66acc5129bb2979550acc84a5"
   ],
   "title_hashes": [
-    "5060987d1d95b0bd852f55ff86489669153e3f8221bdf3ab5d413e22ad32c39c",
-    "7676abefd2561af1d8e88574dd7612085d02d54c0d286745d1de68b08d85f832",
-    "13fdd7fa901cfa6565b5204a458c5c093c693ba5a485b81927a982858605a8fe",
     "f0374ff905a251290caae3d1acad662b32227ecf4db8299d1be01619dee4685a",
     "794f1b9551338e17a6c59010e0c2dfb7b3d76b0c02d8e44986f929c34f176f4b",
     "4a429c37b7454a075c74b513cea5704ebda3e04ef6553873c7f52d48db2551f9",
@@ -8002,16 +7999,12 @@
     "d34c75993a21414ee4bc728da46da007967da889e13e48d9e42ac9a70ac0b82c",
     "a6a448fe945e40018546e3cef2f0fa7a6b3edcd190f501b577993679d399305e",
     "155a87d7c0eddd4992b2f3a0e52545f620b49d0175fec3ae3a87c9d827099df6",
-    "e47157e6d555e30d626f0f8f3e5b8e52956635528ade6ebeca3f62d56c5bc134"
+    "e47157e6d555e30d626f0f8f3e5b8e52956635528ade6ebeca3f62d56c5bc134",
+    "4d8f187a4b04a08ba8f5985783241262bb280cfd3cce190ba758453bff2e7395",
+    "d91cba65ee9cff37fca45540eba014c886183268f385a1d587904cdeb69369ef",
+    "96106ce00ae8055a0d8397946759839f47f46afc59c21e087a83d7e306994b43"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Maison Solutions receives Nasdaq delinquency notice over delayed Q2 Form 10-Q",
-      "title_ko": "메이슨 솔루션즈, 2분기 보고서(10-Q) 제출 지연으로 나스닥 상장 규정 위반 통지 수령",
-      "url": "https://seekingalpha.com/news/4686550-maison-solutions-receives-nasdaq-delinquency-notice-over-delayed-q2-form-10-q?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798102521
-    },
     {
       "source": "한국경제",
       "title_en": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
@@ -15004,6 +14997,13 @@
       "title_ko": "용인 반도체에 양자·AI 더한다…용인산업진흥원, '융합기술' 육성에 첫발",
       "url": "https://www.etnews.com/20261228000001",
       "ts": 1798384358
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQI TRANSPORT: THE SUPREME MARITIME SECURITY COMMITTEE HOLDS AN EMERGENCY MEETING TO DISCUSS THE LATEST SECURITY SITUATION IN THE TERRITORIAL WATERS",
+      "title_ko": "이라크 해상보안위원회, 영해 내 안보 상황 논의 위한 긴급회의 소집",
+      "url": "https://t.me/marketfeed/1102160",
+      "ts": 1798384515
     }
   ]
 }
