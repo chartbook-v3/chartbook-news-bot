@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798397250,
+  "updated_at": 1798397404,
   "id_hashes": [
-    "984fc76772e9784b3df6f47a3f58352f57d2dc147864b71b53933d411d8e4e62",
-    "0004a54c93619c6af08908d4f36310b5695a8f797362604611a5f7fc083e2111",
-    "30599adb93a0bab4fdb2f1cb02099b58e801329f7ce56a122eb68de1a65c20f6",
     "22ea169de75998ef936c53f092ee7446e525a85414ba4379cc16d7d2e4db7a19",
     "7a4dbd4c7d5ccfa608935ac70c61b91a4642eddc17c3052cd3395809289c5c75",
     "a03de8c129d1db22e874f75607c79e11ed4dae225f0ce2fe593f58cc759c590b",
@@ -4000,12 +3997,12 @@
     "e7d3bd9949ea56511e895552990e43bda4e8d6b74567c854f1cd663ea701cf0e",
     "4e2422dfc0655fa5708acfb9fdcafd574cab3ff3389595a1d1b09b022787c3dc",
     "7029592b3822b3efa6930ed9852b66b79da4c4d7510c44a5d9ac3afed19a7ffb",
-    "5f2f0d90f7c2702f408a517972f9ea94a39bdfbbc8dbf85d2360b96c0c24012e"
+    "5f2f0d90f7c2702f408a517972f9ea94a39bdfbbc8dbf85d2360b96c0c24012e",
+    "4ee2381e6f3d9e1b42cc342a1e6c5099b450e97c7570dd1e02404f87f19aa761",
+    "863ea244f16d67c2391fcc39fd6f02c0458f624bd236cd12b16e697f8da4c648",
+    "4051fe7a27ea320522a15ccf42da92136f029ed3189e6ba3a4136166114d8702"
   ],
   "title_hashes": [
-    "d058f062e280177cfb37dd793fe690d053c0e8a05c36b90ea00e5869c0841410",
-    "619a6cbe780754d05ee7c7c330e41b690172528954f1dfb8af734da6fb7a48a1",
-    "2bf456fa5866ebb56b7fdfb217bede9c4089e6710700fe809a64fc7731362ad2",
     "5192e7b46a7d36747509168ca29f5df092ec05107c7945d4f501110137813acb",
     "0c9d00144e578f1c7563be222ece06081651bc30ca4e355c347def64eb941585",
     "da8a08714db61cde2b478bab56e3f0dad61a2380dc5057124590b8f580e9fb2e",
@@ -8002,16 +7999,12 @@
     "2b3288c8b0bff1b116566ded3efb18b6ac8f60a081ab50e5414a3569a35fd457",
     "a6cf5d2fbe0070492ba0274ec3692bd7cc685c98f140348f423850843acdf4ae",
     "0322ed5fef5ebe9d3fd7435df635519e4df6fbff34ed93064d5d20c7fa6fc4fe",
-    "73117d4a41903b053fa6ec5ef53a911033f5286d3ae04ea1de4533d29011e386"
+    "73117d4a41903b053fa6ec5ef53a911033f5286d3ae04ea1de4533d29011e386",
+    "31bfafd1b6f89214cc717f03f3f264b2fd3b3f643a5942b1df1eeab1fddc5d46",
+    "4f49de9d65b2046b393d7b14d527429c5884f3b2525e4d1a6c97d58c18a067ec",
+    "baada4f081aba3b305845d8c8adf4f9272535305cee7dc5d287aff3d4a32cd62"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Imperial Investor: Takeover Bid Too Low",
-      "title_ko": "임페리얼 인베스터 \"인수 제안가 너무 낮아\"",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-24/imperial-investor-takeover-bid-too-low-video",
-      "ts": 1798105846
-    },
     {
       "source": "Wccftech",
       "title_en": "Trump Calls NVIDIA’s Blackwell “Obsolete in 15 Minutes” As His Lower-Tier Chip Pitch Collides With Maxed-Out Wafers, Silicon DRM, and China’s Rare Earth Deadline",
@@ -15004,6 +14997,13 @@
       "title_ko": "백악관, 반도체법이 중국의 대만 공격을 \"불가피하게\" 만들 것이라 경고",
       "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
       "ts": 1798396787
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "State Street Nasdaq Equity Premium Yield ETF (QNDP) Stock Price, Quote, News & History",
+      "title_ko": "스테이트 스트리트 나스닥 에쿼티 프리미엄 일드 ETF(QNDP) 주가·뉴스·정보 확인",
+      "url": "https://www.benzinga.com/quote/QNDP",
+      "ts": 1798397277
     }
   ]
 }
