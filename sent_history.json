@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798386274,
+  "updated_at": 1798386429,
   "id_hashes": [
-    "275b155b5430b21f44d0db66c5b5b343a333cb658ae55193b127484a8c6c3007",
-    "e1ffb0bf6ece0e91bbb142ff49a40186ec1b0beec300f3b8702620a15ae9db96",
-    "f28351bfb7bcaccb3e057b03e2ca8cc6013b7c1efcce5a9220c1d0e6189d1f35",
     "53f6e1b6146df8e53e04ec0e8010f9227c7a249648e36de76973e6f897c901c2",
     "dd7ce4fe966691ec2dca80ec54ee3f2df826c8c24ec2953f6bde5ca95aa44783",
     "4fa0ac6030d35a419d9573c9ff880879c5efe47ac04d3f85433de298fba1b3f9",
@@ -4000,13 +3997,12 @@
     "64be1b5df368224a3cd054f6f1893c431aa7ae2151890a3d20c29be1e2ee8f3e",
     "27972dacd1d1946d56a46b878f0093375c36b3eb99a19f79c7d4612482ae11e6",
     "748b1840ad83930c2705ff6676785c2b62a5f260a642ad3f699e5fe1150b3c66",
-    "487c1656a5eee41ac4ed4584895ebbf0425b75567b602e6f4a29dd683a2f4236"
+    "487c1656a5eee41ac4ed4584895ebbf0425b75567b602e6f4a29dd683a2f4236",
+    "610d0932e2649339ebe6c120f8ba14cd69ef8c8b4b39a06f7df0f349898771a3",
+    "3658fc3847c35b01d5e0585f6f72bf1c0552f020a2f86fc1b9cdc58a973096c2",
+    "3185c371f10ae3b96102b78eb98db32c8295bae01850ac2aa67cb82d34c13072"
   ],
   "title_hashes": [
-    "e2957c44b7be61736b2aba5a5ef0b600cf0649ce84acef3287ac8b42eb7515c4",
-    "12c49f36f737d3434bd6c94121f94b8cc10a3d10fe8b2f936edc5cdfa9a2dc30",
-    "441a015582fe225a942e66974138d3da22e9c0a1f8323866c5aec8620e6085f7",
-    "4f1c1af9efcb4d8842ffcc36c00c3af08a2e6a20da7c5c95aca1eccf18f317b3",
     "e717f26b61e12486444fccebb3d8b56ce6d8376aa3ab48caf1945b2781d10e51",
     "98f9c29714ff974a9b2e5ac43c6af58c00e493bc84d97504bf55d5131b441d98",
     "e747fc7f0f0333c168a1ff207f98890692874d477c39fc6d9809a7c7a24846fa",
@@ -8002,16 +7998,13 @@
     "5c795e407e57a0ea0d88999097abf7e5398d1209e1930b8b6abf8ae98f4fbd98",
     "9b8642fc461b9a4474f4eb02838e776b4ea365be5ec11bf940efd54003244dcb",
     "4904d471dd4f3e945b04dd3fd4f5be9d2aeabe78569f6ee7973454b813bd13d1",
-    "de3e21cd3d35359532b0820abf760c1ff6af67eb4f9586887d9d94240d5a268d"
+    "de3e21cd3d35359532b0820abf760c1ff6af67eb4f9586887d9d94240d5a268d",
+    "5c8e957fdf32798fed7f7570cf6aed09a3dd68a6aac733df27ade37a39846ec2",
+    "4fff439ed5078e46cc71f2749911dd18d5a4fabb564f8dc4a22b8ddbb1a2c814",
+    "99cffb1b471d9ba75dac0cade914c3263204641ee12dd5a18fbbb061fd238898",
+    "eef9250f0c2a1125e3d924ad67898f4dd05d59ea6233a092a452f4c1d1176ac4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LME ALUMINUM ALLOY INVENTORIES HOLD STEADY AT 1,500 TONS",
-      "title_ko": "LME 알루미늄 합금 재고 1,500톤으로 보합세 유지",
-      "url": "https://t.me/marketfeed/1101671",
-      "ts": 1798103204
-    },
     {
       "source": "MarketFeed",
       "title_en": "LME ZINC INVENTORY FALLS 1,425 TONS TO 139,225 TONS",
@@ -15004,6 +14997,13 @@
       "title_ko": "사우디 인근 해상서 유조선 미상 발사체 피격, UKMTO 보고",
       "url": "https://t.me/marketfeed/1102166",
       "ts": 1798385965
+    },
+    {
+      "source": "전기신문",
+      "title_en": "[2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…업계 이슈 총결산",
+      "title_ko": "[2026년 전기신문 10대 뉴스] 발전 5사 통합·전력망·ESS가 흔든 한 해…업계 이슈 총결산",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376667",
+      "ts": 1798386428
     }
   ]
 }
