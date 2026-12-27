@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798400166,
+  "updated_at": 1798400321,
   "id_hashes": [
-    "113063cd120897418ac23b57fd861174defe8ec30814befead0d166480e08e07",
-    "e768c4e60e88df5e38646a72813f4a53a75dc6c028933ebe2bcb5f665d267d19",
-    "1fce31dab599863ba6164faadca56e5e2601c601694af7336035208618d527f3",
-    "104e82b7a6d71b7e6bbc339960a49981450eed9eda41b23d5c7a34897227f221",
     "aaf8b44d7b7becb92c5e9c64aa9bbbae42642a1a5bee88d4d56d4e0c6e5e62e1",
     "b7fbfc89578e8517442519113abd9043a5b549ecebef8255380d48a2c8a1e23b",
     "0f09a5c112fd88006ad14a7641c4ff5623f115d939839d16d115fbb6ca3d975b",
@@ -4000,13 +3996,13 @@
     "3a72bec21a59f7180e19771cdd0214b08eb6b746d9307ccdc63110d960f566af",
     "df3c511052e38db988698715d335ff85cd1b10a2fcdfa79b71004784d5502ba9",
     "341f4d75e8576462870cf2dd5177173dcb56d6077ed54b59587519123f346a25",
-    "79cdf3ab82a19507e881152313f59e466845726b50b959ea29ddec54ab242449"
+    "79cdf3ab82a19507e881152313f59e466845726b50b959ea29ddec54ab242449",
+    "231d481e5229b1adb7484217007c044372f85e645fa2738ad39a0bfd919e2c48",
+    "56b15ea0cea8afff9faebeb205e2beda5221f71561557fa614299f49247753ac",
+    "2002c1593cf3a026d0abf15a5763fa6017e1d0090811ecc1e8fb6e49e379e3c8",
+    "7e549f9a117a8ce88325de3d332d872f46b5596b7c5a4bf8cc51a2e21fc6b6b1"
   ],
   "title_hashes": [
-    "5b3ed47fadfbd8979ce565db253fa3a400192af11edbfa08f9e8e44d2a0792b3",
-    "687a45899067c2efaf0752190d066ad3e563157f08fc4ec0e6d811478e1ec838",
-    "b3a8535b7d62e5d5dbe624decdd1155ec212220936008047528b6812b2fe363d",
-    "44a247dcfb55301a9a469ae1904f9cf71cbdb19fb95eaed21a21a30ccd830c48",
     "c0f1e56c829cd6e4e0b8e5a74cceb146ac6d3a2d17b7beb6ead0282f95c08b64",
     "e6a4a803342bfabf1f2b879fa25b79891fb259fe2d7721f1fef648a5d4dc6685",
     "a7e0b788f1bf5c16091cbb279a5accc6a1a7640a35e34a4530fd6d06f8b231a3",
@@ -8002,16 +7998,13 @@
     "fe1528c3968dbcc8d323fa1f7da10a56336c8c97aa2e9b34b24f7f1e0d0f7519",
     "4a148a443d67d7c13afa55641db124ec796a74bc6beba68389e79aa77bb45a43",
     "06ac3cf68258585614b978ec7f4bde89731b72eb54c74f955a2b080141593f83",
-    "ae50dd4a98a92f82247f717ad31c6277838e97bc09c477dc128fb2c14a7ab5be"
+    "ae50dd4a98a92f82247f717ad31c6277838e97bc09c477dc128fb2c14a7ab5be",
+    "f9700d69ff8599bec62d17ca2065aba2928a0c3bbecd8f80613b83c82a0726d4",
+    "52cbbe69b0331170ada9838e7d4340580b91f9f0b480892f2d913de3427def15",
+    "43714a771ef2972c2795ba954248dba3dff71b7abbdd7818e1a0a7f7e4fc2b66",
+    "c43afa85d8939dbd9f1d8adb667a49af260769c9c804978444b691e2106ab1c5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Six days, 300+ winners: S&P 500 breadth ties a record",
-      "title_ko": "S&P 500 종목 300개 이상 6일 연속 상승, 역대 최고치 기록과 동률",
-      "url": "https://seekingalpha.com/news/4686561-six-days-300-winners-sp-500-breadth-ties-a-record?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798106546
-    },
     {
       "source": "NYT",
       "title_en": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
@@ -15004,6 +14997,13 @@
       "title_ko": "S&P500 및 다우지수 전망: 이번 주 주요 증시 뉴스 요약",
       "url": "https://www.benzinga.com/markets/equities/26/12/64442819/sp-500-and-dow-jones-outlook-top-3-stock-market-news-this-week",
       "ts": 1798400040
+    },
+    {
+      "source": "TechCrunch",
+      "title_en": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "title_ko": "구글, 제미나이 암호화 기술 약화 방지 위한 안전장치 도입 착수",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "ts": 1798400194
     }
   ]
 }
