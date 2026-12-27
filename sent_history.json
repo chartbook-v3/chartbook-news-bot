@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798377597,
+  "updated_at": 1798377757,
   "id_hashes": [
-    "aa4a94f147ef61b73336b6b1972302ae9c537a561bf9b3b9913fbb7deee9c776",
-    "f415a62af273003e5dcaa8566e271b8a905ee1727f251502c4c5a8a1d8169240",
-    "b5ffef5cc210f63134333dd12593089dc31f78ae036ff186ff80fdb7907aff33",
     "e71a8ba3062bce0c64b61709e705855416567e3d3184412be3322bf07f455874",
     "e4b6171385d6a66ab81ff19d29686565ba65175c341fabd5fe13ac874755e6ad",
     "a910fa6d2a922a77a584131eeb01062b3e8bb261504390f8b62b59f892f770a8",
@@ -4000,12 +3997,12 @@
     "fa41ab7ab8bd01ce1dc0abaa854027cd00f2704796a52f54720ed8c3d7e60103",
     "1113f5463833a3103f9213c5572aef48ef1e799f03868fb8733f389f13dadf77",
     "e41bb2e981d5763e0cbb4c4b418f5a55d621f6e58f921ace07d0a850a343d301",
-    "97bd3cb18a63e1c2d342374c56212d6a63fdb01c7b991b33845216f586ee0fe7"
+    "97bd3cb18a63e1c2d342374c56212d6a63fdb01c7b991b33845216f586ee0fe7",
+    "9291df7c3a55d75568cfac8fa6102f5b10d1788edad66dd37b79e8d0b4220514",
+    "f209cd07b9f9eba61f889ffcbed82101cd3d2066408813ae62f0579951af2341",
+    "c08ae24315f2c5d2568e49a1288232526a6fee531549446655d0e439a0908740"
   ],
   "title_hashes": [
-    "276b208dee1e2cc1322d4dc38cfb440482718fe77f3b92d3e2c51edd8f746e47",
-    "0ea3b5273009056f3054a196ce0c3476237916de990937f975cc9866db5c5cab",
-    "1f15eb5b4af1527da50e05c14c50968a16335947920452bdb0af6171a1d220f9",
     "5e7c134db38715f402d3f8bcac62f8a2fc8f8a6c2e4ba7b2bf73c3d339d48f49",
     "88e8dd941d3eec1c66052872cb6a3be3b5ab1638cce8728aca71288d3048b928",
     "ffdfbf734899266da243d700e15efdcf30bbd23bfd79243863cd7551ba056782",
@@ -8002,23 +7999,12 @@
     "9c1dccc2f198eff664eb2c442d7b9629478c542edbbb01915a5e6d326beb6da8",
     "dfd72582763d8eb179fb4b6bbd9bddc0957df4730865147734bc52bf8cb7d701",
     "7cd4899ce57c4f815ade864957c61895fe40e8389982dff25b34282d54732adb",
-    "7b6bd732b163482bba7d709cb643cefbcdb2079e444b4cf397e28009f2202162"
+    "7b6bd732b163482bba7d709cb643cefbcdb2079e444b4cf397e28009f2202162",
+    "fb79cd4e492d2357ef5a15a68b6ca7b56fcbf010d31ecf31bba4f0b8fe9d8185",
+    "00caabecd5375a86ea5fce1c86c083bd68b82b2b8dfceb2ad1a2b4db28c1df34",
+    "a659bda4fc269c821a903932107e85a1f50c9ee5b1f7152fe1862659f9ed47e6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FRANCE'S INTERIOR MINISTRY SAYS IT WAS THE TARGET OF A CYBERATTACK",
-      "title_ko": "프랑스 내무부, 사이버 공격 표적 확인",
-      "url": "https://t.me/marketfeed/1101657",
-      "ts": 1798100638
-    },
-    {
-      "source": "디일렉",
-      "title_en": "LG-LS 배터리 핵심소재 협력…美 생산 제품서 첫 결실",
-      "title_ko": "LG-LS 배터리 핵심소재 협력…美 생산 제품서 첫 결실",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67382",
-      "ts": 1798100843
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRGC NAVY: THREE TANKERS EXPLODED AFTER HITTING MINES IN HORMUZ - SEPAHNEWSIR403",
@@ -15004,6 +14990,20 @@
       "title_ko": "우크라이나는 크리스마스 이브에 최전선 '킬 존'에서 민간인 4명을 구하기 위해 지상 드론을 사용했습니다. 사람들을 안전한 곳으로 이동시키기 위해 불안정한 휴전 기간이 사용되었습니다",
       "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
       "ts": 1798377447
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "LEBANESE PRIME MINISTER: WE ARE COMMITTED TO ESTABLISHING A STRONG STATE THAT EXTENDS ITS AUTHORITY OVER ITS ENTIRE TERRITORY TO PROTECT OUR PEOPLE IN THE SOUTH AND THE BEKAA AND TO LIBERATE OUR OCCUPIED LAND.",
+      "title_ko": "레바논 총리 \"남부·베카 지역 보호 및 영토 수복 위해 국가 통치권 강화할 것\"",
+      "url": "https://t.me/marketfeed/1102153",
+      "ts": 1798377752
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ APPOINTS NEW COMMANDERS FOR THE NAVY AND AIR DEFENSE FORCES",
+      "title_ko": "이라크, 해군 및 방공군 신임 사령관 임명",
+      "url": "https://t.me/marketfeed/1102154",
+      "ts": 1798377756
     }
   ]
 }
