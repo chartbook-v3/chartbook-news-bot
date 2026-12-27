@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798336750,
+  "updated_at": 1798336942,
   "id_hashes": [
-    "5f8918aa169eb0a0e0eac40e99d9cd74c7b671abc9485f857ccb46ac694187bc",
-    "db387e51fcbf8bf1811537a6698db113758e7abcf09850b08239bb5f7982c278",
-    "191f625a9482de6e1fc95762f0d1074ae5fadb9963edbf602d3b1491fc7dff4b",
     "5b14b072246fc21f43fdbbd7ee38b6aa16040a48064f50cc1a5a3065712eff8b",
     "5762bb13d8a9ffe35c7715529ac09d1cef3855d7f4a4b1b668b4f6e2e677a823",
     "97b607bef6d981687644ac1df5c33eedf63f71374f7dc7cdd686b27b56021470",
@@ -4000,12 +3997,12 @@
     "81d850ad1b35e3938c488965140de715a138c1f91c8622d875fef65115687935",
     "c821c38c06081af29f02171095801fe89869d39c473dc2ea08f52d620e2702f5",
     "8ea1a91599cd3513ed18afb2d389bca6c02462ceb51a508e779a969b2ecd562f",
-    "39862bf8c521f871533e8afc79e8235ef312e35ba8587b2510fa787b8a47d0d9"
+    "39862bf8c521f871533e8afc79e8235ef312e35ba8587b2510fa787b8a47d0d9",
+    "2214adc98abbd1a4917cc0dc07fc369ad21566d536d9347cafff0f7873523396",
+    "2608ed1174fc733887c442b8ece9b5e794a78dc64ea99dc0dbf89d14dec6cdde",
+    "8ed7a805e38cc5eca20beab492e7bb25bd31e60049a8944bb9a753d7871d8b2f"
   ],
   "title_hashes": [
-    "abadaf79fe44ac5ddda6f76a591a5370c6eef5a13b1eaf5bc7e045cc9d0a94ff",
-    "c3baf32a86ededc70c04186cb72a036e24567bd2a443b79472f4ea5ef868f624",
-    "d75ffcbf3bd8d8285987eb9e12282958d2656e1fc60906d23be52fa6293b1908",
     "c27d7635466a2b46ae2d64ba787566729443b650c7b311ca5717fd4a0dfb51b8",
     "d17ab9fbd35011428e447bd015209fa8bfe45304e1d7477a3b4ef0d7aa2e2d74",
     "99d7bcb931d19569d1ee5185974a3741973e4ac86f956f44540d5004e6d3fda3",
@@ -8002,23 +7999,12 @@
     "e1574311bdd64b94bad756c5589158233eaa94c6ca43066f5d14c946ac3aacad",
     "a42068240f4c6367a166b23b1115d4e1a5e99b384abe9ce985211c1e4a4e9d50",
     "d3fe97a382e11af347bad8bc8a547990b0deba9c212c90882f5b3eaee09b6220",
-    "98e7e00ea20dfbea24af128a1897f53cdf0a45e5213d37f51be6f947c0b201d1"
+    "98e7e00ea20dfbea24af128a1897f53cdf0a45e5213d37f51be6f947c0b201d1",
+    "de2658879c3084eae3cef7e0b33d3fa673b118c498c83b9b26cd61e3e696edf8",
+    "83cc0b0992aa87843fafab4644fe8c3f39d0670f25011a3ff4222fd5d534d83f",
+    "29a9fdc40d835227300d50b3694e0a57b74f5f4aec5bbb676840c25dcaef1fa1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "SK hynix commits $10B to AI and semiconductor investments in 2027",
-      "title_ko": "SK하이닉스, 2027년 AI·반도체 투자 100억 달러 약속",
-      "url": "https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798091746
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "机构：原厂扩大供应、加速产品迭代，三星明年有望重返HBM营收第一",
-      "title_ko": "대행사: 원래 제조업체는 공급을 확대하고 제품 반복을 가속화하고 있습니다. 삼성전자는 내년에도 HBM의 매출 1위 자리를 되찾을 것으로 예상된다",
-      "url": "https://wallstreetcn.com/livenews/3220170",
-      "ts": 1798091812
-    },
     {
       "source": "뉴스1",
       "title_en": "'3조 9000억 규모' 춘천 데이터센터 사업에 코람코 컨소시엄 선정",
@@ -15004,6 +14990,20 @@
       "title_ko": "야 \"고쳐야 할 것은 한국은행 주소 아닌 권력의 그릇된 인식\"",
       "url": "https://www.news1.kr/politics/assembly/6399310",
       "ts": 1798336016
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "반도체·선박이 끄는 수출…내년 1분기도 개선세 이어간다",
+      "title_ko": "반도체·선박이 끄는 수출…내년 1분기도 개선세 이어간다",
+      "url": "https://www.fnnews.com/news/202612271056483652",
+      "ts": 1798336876
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Forget the Magnificent Seven. Wall Street Crowns AI Giants as Tech’s 2027 Champs.",
+      "title_ko": "'매그니피센트 7'은 잊어라, 월가 \"2027년 기술주 왕좌는 AI 거물들이 차지할 것\"",
+      "url": "https://www.wsj.com/finance/stocks/forget-the-magnificent-seven-wall-street-crowns-ai-giants-as-techs-2027-champs-c7199826?mod=rss_markets_main",
+      "ts": 1798336941
     }
   ]
 }
