@@ -1,14 +1,6 @@
 {
-  "updated_at": 1798385475,
+  "updated_at": 1798385631,
   "id_hashes": [
-    "1c8f85f9aee792786224e4e9019f1fff48ac5aa5f100859aaf2e722dbb597fbe",
-    "db13238035e251761dfcd82d5db360cf4b91d973351a9ec5c48b3f4f29d3928a",
-    "4ac8a5823d8e96670912fbbf626a3fe978720fdf2ae47ece0d753f1330fe3820",
-    "c74a229b8e4b12f80027de8ca3317ebad92bd446a45c3da82da942a87cf33308",
-    "918ebb6c103a6b58c5e79a7158de368c4e7bb97635ee6e2a5f7985fa46c2403b",
-    "4d8a7acf571a1ae5220ce995418dc64e4f3143e8732e44e2c540a077de8d48e2",
-    "277b5af00686ddc1c5fb19e4c303b7fbe40ff78f805e7268526a0f5c1347676d",
-    "2db7f9552fd9d22590c67570e0377fc8f9fac3ff65c26d48ef7571489a718898",
     "073716c6d52d88e1dc0977ab2cc8f83b77ecb992f73b158e3bd622b75235b217",
     "cb273d191c595ea267b34648145a940bc0b99843ac05e07a5d1d111a2f33a662",
     "1cb66304207ec421dcdf8a853820e880b853c369edf76678e4f343d925895cd9",
@@ -4000,14 +3992,17 @@
     "27cab0620c017df522a8b4d6eb4041bf845fc9aa475ed10ca8cc416b613403ed",
     "7c025dffedc83d3f4a3766d536f47e13b1debef45723954442c7821c5d6d7f2e",
     "ea7a5f5d3909dc2e08e7672f6da1868648ac3fa95139f9a5fa883f7fd6cea88f",
-    "5819e7726c7cafcc5617bee94d140fd86e84943d2873c53f01097e48c2b8b03a"
+    "5819e7726c7cafcc5617bee94d140fd86e84943d2873c53f01097e48c2b8b03a",
+    "f8ac0cb12831e46c1f1a845cf40acd5c7e2319fbbb0e2457bc3c7aab09d35efc",
+    "9f6c1f4e1fd11fa65cf9868c071012cc9a8092db18e566e9a042d60aa97d4aa3",
+    "80ae51d6e69d5319ac32b69efa8e6369c1f48b00bab169923c8ee6ddbf77d7af",
+    "802db68e6bffe763159e50edb27bcf1a2245e6182a396e0b0c2665c780592ebc",
+    "c8fe0a639616b7d7d487c4123bc73dc4e0ed13e455d4abb7171bec2ea62fb75d",
+    "69eff9f26951ea036ca15f347caf23e5038634f3a77e2cb5cfa566ce86a591ea",
+    "38f907eb5e90fd52cbf35809644ef89925d32c68858011492a5154b1a0334cfd",
+    "2d200235c47721a81a078c961dcb7e6490746ebf7c75851a2175ebcbbf18033a"
   ],
   "title_hashes": [
-    "ac5629a8878037720c8e87b04e701c5949c158f9bd39c471487763fda616bf3d",
-    "016a1a8669efd56d14f0ed803791be622c175c7d2a98a3d3549f297c9b0cd4d9",
-    "6615a5508ae19dc1e84bd0393f4a1475723205ffa81fb9ec1ad80696ad7c29a4",
-    "5a745fc7f1f365db22f9d1a5f6f3445efdd5143eeac0db02d05630055fdf818d",
-    "b65ea2b441c1270c334955e5473c643edc0f8f361eed920cba8d061b46cfac1d",
     "309fb6f8fc4abe169e8de346b29a50940f654b5db90d7dbe3bcec6c2bcfd5045",
     "8b237fd25a42a32383e2f053cbc1d1453749c5811162d60a2a593ffa8b1f027c",
     "0f8ce6a10367d1284a39b6c1a681d39f1e2b6cf05688390f51ece94d184af715",
@@ -8002,16 +7997,14 @@
     "57e4c1338e67d7bd0d3b3f379003c4a468bd39a5f04dafdeca5590e525062f18",
     "34d0909e831a5da107090a8543667f20d23098ddbb7110f5443914a4beb059ef",
     "dfa88829bf1e18d3af5c80dada0be50a4d3b3953bd72771909af7f30b01609fc",
-    "8b149c159695351ed6b972fcd2471c599ff6295040e30b489a30c09320a645c2"
+    "8b149c159695351ed6b972fcd2471c599ff6295040e30b489a30c09320a645c2",
+    "7400511a63ef3b713c991c75ac3043f0d22897db1001498c9d6e310979c35fdd",
+    "9371a5d825019145fac61346d9933d10b728337362c84c933b1f1874fec3cbcd",
+    "ff48a5b5ad0c1d7c5331d2e87a98d829f8568597d9d482b79b7270a1471e05d3",
+    "efd10f4f17b2fb2d99e4c7fe0878846962be189e45daa371495060c89d0c11e9",
+    "9a20b08ae14142e927f64b3d46a6f8c9b99423051748452233b93059c1de8e41"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "U.S. STOCK INDEX FUTURES EDGE HIGHER, WITH S&P 500 E-MINIS UP 0.17%, NASDAQ 100 FUTURES UP 0.15% AND DOW FUTURES UP 0.26%",
-      "title_ko": "미국 주가 지수 선물 소폭 상승, S&P 500 0.17%·나스닥 100 0.15%·다우 0.26% 상승",
-      "url": "https://t.me/marketfeed/1101668",
-      "ts": 1798102992
-    },
     {
       "source": "DigiTimes",
       "title_en": "Polytronics says embedded die substrates deliver 6x performance, TCLAD orders strong",
@@ -15004,6 +14997,13 @@
       "title_ko": "판가 인상·수출 급증 효과…농심, 4분기 실적 반등 시동-하나",
       "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219642",
       "ts": 1798385319
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "中 유니트리, '스스로 진화' 로봇 자동차 부품 공장 적용",
+      "title_ko": "中 유니트리, '스스로 진화' 로봇 자동차 부품 공장 적용",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50284",
+      "ts": 1798385629
     }
   ]
 }
