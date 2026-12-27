@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798375724,
+  "updated_at": 1798375885,
   "id_hashes": [
-    "268cb7a91fec282318c817f24e8d2937973269e6ac8caf7c71a419356a7a7aab",
-    "88d6fef7bda0ff1dad84620c506199ab7dd3ce83ed6c08a92b044bc895189f9d",
-    "b4330d6f71fdb90c0b62dd7ff8d2552714521d16505113dd91b22b0ef4afb080",
     "2656c766cc514c1c5b7376b41882f5bf60d6e9f65aa23c347a61b80c7680c738",
     "34991c2342581bfba860c073c975a1c0fe756b0be1e01a11dbb487ef0a2c6654",
     "5e243a08864ccdab97247fc0a7b86598ca2b91d260649dcd0ca46909cc21ed1b",
@@ -4000,12 +3997,12 @@
     "932ef363db44ddc561cea8f6b57c004300d693c10d27a675ac0523e429bc2af1",
     "e909821b53160a3883cd113b84d4c844efd23bf6cbb9be1af2f77fae13923942",
     "c4565ba5c5f7cc2ddea901cb9d10cb573a975502b2664eac9ec3323bef1c8809",
-    "4c08ad2791f1d1a6501a3e5b76eb899a26b7dd6e8d99179309ea19182b6083b5"
+    "4c08ad2791f1d1a6501a3e5b76eb899a26b7dd6e8d99179309ea19182b6083b5",
+    "a6d20e253cb28c9b169bdf7724c6850a819431def80e16cbe201482a3e46d396",
+    "8ff9a900ed18eb4ee19a7c01241c8516f2c705daaf3754ed2aaca7959e7d98ca",
+    "fd5a958863bebec0aba08edebdec9ded3f05ce704dd6301f936e980882c27811"
   ],
   "title_hashes": [
-    "9cb85bb581bd663caae9174e3f4bdd7e4248a44aa795ced7c6733f27f90ff05a",
-    "c5e3d8dcf3b1acf44fb8d86870ba0f8bbc3252578766a678a254e67eee59965b",
-    "0fd0963d01eace35e73937da94f3e4fb4820246d8cd0029095e980e19a15350b",
     "9dcfef85943512c2ded1e3e20e1019089e92b4f3bb6d662b269e796c82b02107",
     "b11fb25b1fbc02018829c7281d8518944e7ce54d53394098ba227512103ad59a",
     "276ec2e613bd08cfd27a71eb78b89a24c73b6f942d1c68da16558f6bf5d49293",
@@ -8002,16 +7999,12 @@
     "6fc6801237fa8aa8180c8a5838ec76c078fc496384d9a65e1ee47474e575c3b4",
     "76d82737eeb343af2299dfdae380a170d13b638c909751d3763ca70882572ded",
     "4c2105414f4bc16f1926a73c78bb9fe4839a097eef2ec6e0b9ce2220e247e0cc",
-    "d568acceeb6c2221485c6fe6b006731179767977f94135ae6e2e7cfbfeeef8e1"
+    "d568acceeb6c2221485c6fe6b006731179767977f94135ae6e2e7cfbfeeef8e1",
+    "cffa2fe97d7e706831fe1538d829fccb0a30bfad6c89a37b59399f5621b1fde3",
+    "325d53a832bbc359d41e5399dc971d037f3af2560729adbb9b15183ab66a3b03",
+    "567d8aa45d5a7a45a9ff6e3233239a94f1311b98079e73e087615155794ef644"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "UKMTO RECEIVES REPORT OF AN INCIDENT NEAR SHINAS, OMAN",
-      "title_ko": "영국 해사무역기구(UKMTO), 오만 시나스 인근서 사고 보고 접수",
-      "url": "https://t.me/marketfeed/1101654",
-      "ts": 1798100626
-    },
     {
       "source": "MarketFeed",
       "title_en": "TANKER HIT BY PROJECTILE WHILE AT ANCHOR ON DEC. 24, UKMTO SAYS",
@@ -15004,6 +14997,13 @@
       "title_ko": "가자지구 보건부 \"발전기 유지보수 물품 반입 위한 국제사회 즉각 개입 촉구\"",
       "url": "https://t.me/marketfeed/1102150",
       "ts": 1798373876
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Ukraine strikes Russian missile parts factory in Bryansk region, Zelenskiy says",
+      "title_ko": "젤렌스키 \"우크라이나, 러시아 브랸스크 미사일 부품 공장 타격\"",
+      "url": "https://www.financialjuice.com/News/9908530/Ukraine-strikes-Russian-missile-parts-factory-in-Bryansk-region-Zelenskiy-says.aspx?xy=rss",
+      "ts": 1798375757
     }
   ]
 }
