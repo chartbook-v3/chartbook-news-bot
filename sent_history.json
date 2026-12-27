@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798343888,
+  "updated_at": 1798344049,
   "id_hashes": [
-    "1ced4ac0567564ab330c3a7ad703d87eb8e47e94be625426eacb408e975cb17f",
-    "bcd28559cf54f55c7381b58bbe053c905152a7b307f201ee3996583fb65198d6",
-    "8117371390acbf77b96b8b41fa89ad9ea1f27c12f60ce03ca5389ede81afd2ac",
     "b401f02a53b677e3cf352fbba2a9543cb5b7e7b8b739e728f5e77456077912c0",
     "ac7a616538205605e8e7ed0a64343408e4e950c1d22cf39f0c874eff81f41f90",
     "c61d0b4f23e4b6d39ec982fea13720617553a955622e881a40027393b19b9b55",
@@ -4000,12 +3997,12 @@
     "0254bb354674eb61e4fe6c81c905138adb3a1e1d2b0091c42f43b9d87f9f61ae",
     "17f5ac7fd22ccae520e6ce17fecbea233c3ffdd9b6b61de7256f8128a753f56c",
     "f011a28722d53176dab880dc59d7330fe39d86a357cfbbc320f7a7a81268583d",
-    "57b16490e4d39a09879641a82158c628c0ded73e1d6d6114eb7453cf9cf0d3a7"
+    "57b16490e4d39a09879641a82158c628c0ded73e1d6d6114eb7453cf9cf0d3a7",
+    "37607a4ca570bf1a6997d066ad1d3bf4487776d0d0376a584da10c43b9e862f5",
+    "b1594ca5aa24195f1eaccd7d0022f7dceaf72763e6d97a74a743adee62511314",
+    "1843abc2200c16a6e4acf36dbab22b2ae6e2aba7e0208519a691c90c4b2d7380"
   ],
   "title_hashes": [
-    "258bcc334b194d370f21055d1f2db412d781a5eac5c73ee022f0d508b298bbef",
-    "b69644831b80498e47ae44bfbed54898aa1567b855efb1523ff32d52500984b9",
-    "b42bf80370efc49e051c9b30e92fac7f58066a1068cef68df09fed2e9a5d8b76",
     "4024be3074b5ce7335b133fcd61d53e4ab4d6c53715029b5888330534de4e60a",
     "9cde62e2c1c28677add4e35e4d620a7e374f67c08ce5034755614e492d667b6a",
     "d786b63cf7f7a490cecf95a018b2417b93063dc7f8f25e4ce1f68d31b561bad6",
@@ -8002,23 +7999,12 @@
     "e19a1fb48678ecff3c8f27629c770af97290a4ac9ce2cbbed57e3dcbd8a1fd6b",
     "a0025f4d6800e5dbd60f1b7aeab8b50f3c4cf7d3732ddb815b5014091917daf4",
     "eb110732aef4f379a8b0623e71ebaa331ee927a6c5f8a86b1cd5082b6d7ba09f",
-    "0a816a1c73937476e241152008e4902a169eec9a0f6170c478813648d682351a"
+    "0a816a1c73937476e241152008e4902a169eec9a0f6170c478813648d682351a",
+    "f9d15c3fe72988ad2c8a7a71365707fcfedc87325aa679b9644cd148a75454b5",
+    "a8420fc4e450ca67502a09b387e8bbc2bbea31ea2ed420d557c9ec8c70fe589a",
+    "262a2a113a6a3b6a92308f18958ff90d38fe2d97ac4df323995155cb1561a407"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "MORNING ALL!: - US AND CHINA AGREED TO EXTEND THEIR TRADE TRUCE BY SIX MONTHS TO JULY 10TH, 2027; US PRESIDENT TRUMP SAID CHINA WILL BUY MORE FARM PRODUCTS AND THE US WILL EXPORT CHIPS AT A SLIGHTLY LOWER LEVEL.",
-      "title_ko": "모두 안녕!: - 미국과 중국은 무역 휴전을 2027년 7월 10일까지 6개월 연장하기로 합의했습니다. 트럼프 미국 대통령은 중국이 더 많은 농산물을 구매할 것이며 미국은 약간 낮은 수준으로 칩을 수출할 것이라고 전해",
-      "url": "https://t.me/marketfeed/1101639",
-      "ts": 1798093819
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "IRAN'S REVOLUTIONARY GUARDS NAVY SAYS IT DESTROYED A US UNMANNED SURFACE VESSEL IN STRAIT OF HORMUZ, STATE MEDIA REPORTS",
-      "title_ko": "이란 혁명수비대 해군이 호르무즈 해협에서 미국 무인 수상함을 파괴했다고 국영 언론이 보도했다",
-      "url": "https://t.me/marketfeed/1101640",
-      "ts": 1798093949
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "LIG D&A, 해양정보함 장비개발·현궁 양산 등 3300억 수주",
@@ -15004,6 +14990,20 @@
       "title_ko": "경북도·시군, 물가 안정·고유가 대응 우수…특별교부세 28.5억 확보",
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399384",
       "ts": 1798343887
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "'농업에 AI 접목했더니' 딸기 수확로봇 성공률 95%",
+      "title_ko": "'농업에 AI 접목했더니' 딸기 수확로봇 성공률 95%",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399382",
+      "ts": 1798344045
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "경북도, AI·반도체 등 첨단산업 육성 국비 3763억 확보",
+      "title_ko": "경북도, AI·반도체 등 첨단산업 육성 국비 3763억 확보",
+      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399383",
+      "ts": 1798344047
     }
   ]
 }
