@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798411606,
+  "updated_at": 1798411759,
   "id_hashes": [
-    "6a51ee7cbd8785f6f97d64e57f69bd2b5cd956e6bdc5a18e6f17a033c98ad43a",
-    "fe040cd5e2ac8d4b0c9e3a5875e8fe1d95de631d124395488513f58e02c38fb6",
     "c5fedfebef944e13470f04133498c53a9faffe2ef2c5a5694a153671a093cf8a",
     "45d70ab776acb2328f8467f955ed1f0de32c3a8d2b7d87f3673403d632dc1c38",
     "9c018ca39ce7b1b88985619e0d155a6f39ad53a6f930bb0520c370bd97652fe4",
@@ -4000,12 +3998,11 @@
     "94415871efc576b950778b670416ed485857bcbdd9860de5b1f8a292826bb03d",
     "b1b066ed7e669c1344e489fa0d294cae660914d1d8aff9f7437418f30710192f",
     "f880bb1a141cac53369fd955e1b744128ffe0f2ee74b74d8890ff592c3163d06",
-    "6c3001fbbb176e1b7e06d076b0db9583eaf2daebca105775a638891089a6523f"
+    "6c3001fbbb176e1b7e06d076b0db9583eaf2daebca105775a638891089a6523f",
+    "62700ccd4fd6a2df12751f2606e1c4bdb47ddd97f8fd638f6623bd55fb30f3f5",
+    "9f6d896a2370c8d948616f073794b19bcf01724e67097773a5b214c683e814ea"
   ],
   "title_hashes": [
-    "6ee5298c1923cc2956360eccc8bd3c00c922d61e60b7450f16966d2c69bac560",
-    "c6e5c6eccf3c29e8c6de228eb724d04038f94132861060828193e4136755dfc2",
-    "3fdb3ed1f3e3beb48905771d2371ab93e971c1c43f05c79f82e5d43d4cf7f9de",
     "99d519a9df881fe797ec47706143ca380b607d7a3293f322073ba680b1c659ad",
     "d02ac57a722c6d3d3f31cd6286e6c80ad46859fcc47af49dff0290d1606a0da4",
     "6a9cc12d875e0daccca3aabbd405aae2829637dec362892e2aa5dff358c04bc0",
@@ -8002,16 +7999,12 @@
     "3eccbbc876d9257c9a90b392d9795aee3af0857e75ea8d732231daa9060f2ca7",
     "f8e83e4130637da602243afabccd6556fdfb1ba55852f6699b602604bae8476c",
     "0c6bfcc0c3269e9789f733c75e0b82c6fd11200bf0b1fc22c8d267ddb2942f93",
-    "71c45754773224d93e27e7e6b970f86d94639b63f6a2fbed781ac0207f88ed2d"
+    "71c45754773224d93e27e7e6b970f86d94639b63f6a2fbed781ac0207f88ed2d",
+    "4525a8b385edb71c5e8f79e7628f5873db4cea239c31f397a8357a8235cd1e2e",
+    "e84e86ecf77980a872fa4bc621ace02fdc1650859cf93efa7b20ba76378f93a6",
+    "380e8dab67ac7609d2295780557c57e1f9bd3031d8bdeb6d4ba40c2ecefa0389"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "META SAYS IT FUNDAMENTALLY DISAGREES WITH DUTCH COURT FINDINGS -SPOKESPERSON",
-      "title_ko": "메타 \"네덜란드 법원 판결 내용과 근본적으로 입장 달라\"",
-      "url": "https://t.me/marketfeed/1101708",
-      "ts": 1798112411
-    },
     {
       "source": "FT",
       "title_en": "Russia and Ukraine begin holiday ceasefire",
@@ -15004,6 +14997,13 @@
       "title_ko": "금리 오르고 세금 부담 커지는데…내년 서울 집값 조정 올까",
       "url": "https://www.fnnews.com/news/202612280730521233",
       "ts": 1798411324
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+      "title_ko": "트럼프 대북 강경 발언 수위 높이자 미 의회, 쿠바와의 전쟁 가능성에 제동",
+      "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+      "ts": 1798411695
     }
   ]
 }
