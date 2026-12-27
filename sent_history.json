@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798384985,
+  "updated_at": 1798385162,
   "id_hashes": [
-    "8d2d512a87fa838c9b4327497df530ecd4ddd576c47b77a8e84418306a57dc7c",
     "1c93001707854e01866ed62c908e0a326e7ae281474b630b2202be673101a621",
     "a87a9c4e0d058d922f6fdc9772b643fabf0a7a2489f4679d35ee54e4bf58cd1f",
     "a0fedbf3a1f8f7b4ae9f702fa28cce56d39105bba79ea55901b167c467e0378d",
@@ -4000,10 +3999,10 @@
     "3d3db373ffd0963ddd6e6b79a34b22245018f27d1b0773c0b5a0715b1d4e0041",
     "36739554d9b3758a6163e7f9320e2b847cca1f5f28ae0f3e177f9d3e114e7561",
     "1d00b324ea09ef97b5ffcf27260e0799b75171d8749bea7d1ea3699506bd3430",
-    "68550bf6cbf91b7d9140b77d7cc342bc57af5aa4545329d14b5c25b5050e82eb"
+    "68550bf6cbf91b7d9140b77d7cc342bc57af5aa4545329d14b5c25b5050e82eb",
+    "ac00603f9d26fe41d23be30c31b4385db4537705e2676bb5d15b8311406a50b5"
   ],
   "title_hashes": [
-    "f7ca44ba73a39957b749dcfa659731212202c4c8cd9cb249960a41ffc4de1d40",
     "9a9c0389a1e10e75f59a334f638892bc7f663d98a2bf6975970c4acda4aed562",
     "046fd20d6e19405f331470cb53cf5da144e63fc262574ef21832aa920544b403",
     "c201f3d3f81348e8639f941b0c549ed38b5cbec60a58fa3cf726e8c68ae59038",
@@ -8002,16 +8001,10 @@
     "e6df7bfe33f114c9ebb9ea73ce616e0faa7a55f7674e020457a58845a25ba216",
     "b948aa181eb583c2dc1fd8f1b16bb91557a1cd30537fe46d61438d37904a834c",
     "328861428d19f4499df758551e766bd75ebf928746d3905f6dca556dc1af784c",
-    "7d42cd72f0348e00371aa7c6725e83a23ea24d643aef9ca00d5c8ab8c135d431"
+    "7d42cd72f0348e00371aa7c6725e83a23ea24d643aef9ca00d5c8ab8c135d431",
+    "a0021980872ab68b1bebdb671e5ce55e55daa4a53103140429dba0c7a32f9b62"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "RUSSIA'S DEFENCE MINISTRY SAYS ITS TROOPS ARE STRICTLY OBSERVING THE CEASEFIRE",
-      "title_ko": "러시아 국방부 \"러시아군, 휴전령 엄격히 준수 중\"",
-      "url": "https://t.me/marketfeed/1101666",
-      "ts": 1798102828
-    },
     {
       "source": "지디넷코리아",
       "title_en": "AI가 설계한 반도체 배치도 94.5%, 내구성 시험서 사람에 뒤처져",
@@ -15004,6 +14997,13 @@
       "title_ko": "에이수스, 서버 메인보드서 PCIe 슬롯 제거하고 구리 케이블 채택…AMD 에픽 '베니스' 서버, MCIO·MXIO로 PCIe 6.0 192레인 구현",
       "url": "https://www.tomshardware.com/pc-components/motherboards/asus-server-motherboard-ditches-onboard-pcie-slots-entirely-for-copper-cables-amd-epyc-venice-server-uses-mcio-and-mxio-to-route-192-pcie-6-0-lanes-instead",
       "ts": 1798384984
+    },
+    {
+      "source": "FT",
+      "title_en": "Kremlin’s war against Ukraine spills across Nato borders",
+      "title_ko": "러시아-우크라이나 전쟁, 나토 국경까지 확산 조짐",
+      "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+      "ts": 1798385099
     }
   ]
 }
