@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798408294,
+  "updated_at": 1798408449,
   "id_hashes": [
-    "ae1f2a97e85f2d574c6daa0c8a36f30ca8cc9e8b61864d645cb80cd0c39d6c2e",
-    "546e00dcef62d2c53e07d971f91777f8dc82512e67416dff99f76049ab5327f0",
-    "b63f925f0275172e92044f4408a6766de44361b434212f807d36aef83953add5",
     "b4b99b39d04a2286c5818b363e2133bf3b9968a78e974af0554b4790cf03a1a4",
     "3867f39beda6c111ceaf65c19c32d2916bd546217a6e83148cb4d867c9e8d888",
     "3bf5db4c2af51a7f811dd0f871f04d70f3c682ad1789a4de411f3e6a6513657d",
@@ -4000,12 +3997,12 @@
     "1af8acfc5a6a1a97199d9d055f1a2e4424a07ed23c72e7003334943b386489d2",
     "a0e634560d93e4f78aadb91148f8e72de0bceae191feb6a1502af9610ba7a6ff",
     "3af1d92651bd3a3ac8bcd37d677d71040952ba2bb3f5024d514d8dcf4b075e45",
-    "8c4dd6b4271a9f2a817e744f5e37052fd85a0bc40b26e72f8e678ea7cdd3e7bb"
+    "8c4dd6b4271a9f2a817e744f5e37052fd85a0bc40b26e72f8e678ea7cdd3e7bb",
+    "7eaec2d50f15ec66b5a251a72db08a4ab2d841f9f9a2f1704e5ae3e5a8713e78",
+    "7d547872f9047f894bef68a7ccc5c0eec2f660cf218774dc15ca2dd1794cb96d",
+    "659d5f89982b917413290d39d8ef998902cede4d0ed5db07472dffb7993a9fa5"
   ],
   "title_hashes": [
-    "cb530bf59b52ea6763d22da3b01af010e585458024df4ce3eb0041137b1ca133",
-    "76dc9bdb0c30605bec97709acd5d141aeb3af11111968debbd63c7f0c36ed3d6",
-    "436822c2c25da3bbf8d4e45a9b5d78faa8c13dce76a71b3c34afdd289f7a406f",
     "d5e4dcc2a5cf5aa25cdc2c9d90829a22a6a73361d7e5e4cb144f34298dcfe572",
     "7ea7233dab2d5311ad8d2e8a20118c4cf21810126c5ccc39b540552dcf70a017",
     "8435afa91aafa99ccfb1c0fe6973ebd3b115f79a6762af3de386edef7b2b40dd",
@@ -8002,23 +7999,12 @@
     "dbcfc7ef117fe3b2fa4cf4e1171408efa5f282eb01b4daa9cded9777603c5f2b",
     "cd527736d74aa7c26f98728871b71a1d3e0e36306c88afbd4154fd377c57f570",
     "616ea96d3f87a960a1dd337c2572060c1455b087c6f2b953e209e4f4c401078e",
-    "b50b08fc02896a8c2264f7a51894e6a8e53031cea579629ccf6cbee5c96cc417"
+    "b50b08fc02896a8c2264f7a51894e6a8e53031cea579629ccf6cbee5c96cc417",
+    "93d2bc520654ce1c8d0955e107505964b50c6bccaed01aa0108a9cb7edaf4613",
+    "e62115698273dffbc8acc6b20fd8cda2426cce2dec3bba5e9d277de06444688d",
+    "0c521b1a64825c8c2299fe013f2b3f5233db4922d241565c1cf2d4f315371efc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디일렉",
-      "title_en": "TSMC, 4분기 파운드리 성장 독식",
-      "title_ko": "TSMC, 4분기 파운드리 성장 독식",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67398",
-      "ts": 1798110143
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "VOLUME OF WORLD TRADE ROSE 2% M/M IN OCTOBER: DUTCH CPB",
-      "title_ko": "세계 무역량 10월 전월 대비 2% 증가: 네덜란드 CPB",
-      "url": "https://t.me/marketfeed/1101702",
-      "ts": 1798110153
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump Ramps Up Pressure on Cuba With First Sanctions on Private Business",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프, 대중 반도체 수출통제법 서명 거부…거부권은 안 써 자동 발효 가능성",
       "url": "https://www.ddaily.co.kr/page/view/2026122806441209488",
       "ts": 1798408138
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+      "title_ko": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
+      "url": "https://www.yna.co.kr/view/AKR20261224146500002",
+      "ts": 1798408321
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇺🇸🇨🇳 PRESIDENT TRUMP WARNS RESTRICTING ADVANCED AI CHIP EXPORTS TO CHINA COULD LEAD TO WORLD WAR 3.",
+      "title_ko": "트럼프 \"대중국 첨단 AI 반도체 수출 제한, 3차 세계대전 초래할 수도\" 경고",
+      "url": "https://t.me/marketfeed/1102207",
+      "ts": 1798408448
     }
   ]
 }
