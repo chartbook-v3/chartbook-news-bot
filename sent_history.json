@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798382110,
+  "updated_at": 1798382281,
   "id_hashes": [
-    "337b9d43dc795399fc2b69aa07aad69076057722b9a6b1ba0f98e0eb62b5fc50",
-    "c1727fb6fa9d2f70c6ba29785a350479dfa14e5d8366263d5487f2d4101a4fed",
-    "c9b5370d0ffd25762edff6a6602c841f60b11a6689bfb055bb37d551a22a82e6",
     "edf0d7c83b0f3d0cbc85a7ff216f1a4c0f37869e644317fffee5c1910cfcdb98",
     "ece28a6e1ca9b64274aa6d092de4b4e8557278f86501f22c586015de4e7e94a4",
     "96086932dff8b6638a616930b9cab7ec21524f699b9032094b55c6cefa9e0dd8",
@@ -4000,11 +3997,12 @@
     "f466055aa05f8bdd591cd22d1aed218599f46f2720690194b6f9ad5017b74b3c",
     "20f055c88b6b1cdc65df2d9bc57256ac1884930814f63dd44315686cd661195b",
     "46ef5b9b2f46346771242074e4345e5007bf7e7014ccdad995fba94a77b9a6d4",
-    "69b75809d8f15496134db6dbef486b44b99bb8ac7f0cb0ee2c25c25682e8a56b"
+    "69b75809d8f15496134db6dbef486b44b99bb8ac7f0cb0ee2c25c25682e8a56b",
+    "c3d6e7570fcf72bc63387586a8b43dd9771cddeefbb65afa17064bc07809e0aa",
+    "a63a6fd0196174eb69bb055ba2c1095ce7bafeba7883255e243b86b624726343",
+    "7bf551a35f08ffc410541485085e9d73869b57d5c764a34dbf874161003fa27c"
   ],
   "title_hashes": [
-    "1abd827ea5f2673705aac9625c7fd662ed1bd4509a8e04330e2aab35f2d5429c",
-    "b845925fb0112494b9ffd9e958748a4d8731423b4eca3d6feb72ae68d315b935",
     "fdcce3746ff8df39491d8d203c86531d815467e3a601b4bf7cabcf38104ed987",
     "9ba556c14b96126b3044558c7bfefdf37913a6498744740ee733c4d1dc5bc4fc",
     "6eb255c92f85710e089941e79b28ff1931e7781e24e8631d7da73ffb966abdae",
@@ -8002,16 +8000,11 @@
     "bf7436ab94be4321ac6194fe26cb1ed0d2f172797739f620ff8a60aec78630e4",
     "441b44d37fdce032cbfed1cf41a0096b81a14a9d90d6be2f82f06886fbf18188",
     "d11238eea93397d4476afec0928e64691ff4fdbb3a1f1b9ae9cbccc5bb123541",
-    "ca943099d3d3cf53ddec5760ee3a460fc94b7d2209164c762ea04ae96b12c463"
+    "ca943099d3d3cf53ddec5760ee3a460fc94b7d2209164c762ea04ae96b12c463",
+    "91cf4d88a2f606486bd288413c5515dcf01142b2d2d8de9a5a97acaaeba6177d",
+    "0614cd4d56c84c29310df9c7ddddbc25bd1b268f722d1182b82cd836673f1884"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
-      "title_ko": "삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹",
-      "url": "https://www.hankyung.com/article/2026122412861",
-      "ts": 1798101527
-    },
     {
       "source": "한국경제",
       "title_en": "여윳돈 35조 '장투' 나선 삼성전자…올해 이자수익만 7조 넘는다",
@@ -15004,6 +14997,13 @@
       "title_ko": "딘 캐피털 \"글로벌 메모리 수요 급증 속 중국 반도체 수출, AI 주도로 성장\"",
       "url": "https://www.benzinga.com/content/64442589/dean-capital-highlights-ai-driven-growth-china-s-semiconductor-exports-amid-rising-global-memory-dem",
       "ts": 1798380837
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "34-year-old Windows 3.1 source code leaks, includes jokes about Donald Trump's old sex scandals, Bill Gates, and Gabe Newell — at least two coders have already shared OS build and booting guides",
+      "title_ko": "34년 된 윈도우 3.1 소스 코드 유출, 도널드 트럼프·빌 게이츠·게이브 뉴웰 관련 농담 포함—최소 2명의 개발자 OS 빌드 및 부팅 가이드 공유",
+      "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides",
+      "ts": 1798382280
     }
   ]
 }
