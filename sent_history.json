@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798356879,
+  "updated_at": 1798357033,
   "id_hashes": [
-    "be5e1aa10b44d81ee521a3bf7f99352f41ef599cd22aef525f2c44cb0f1db3d2",
-    "5c54b62363b106a91e71ac7d8065cd2c46dad1ac7f28be1c6fa1167bab8f32cb",
-    "12cc6c8739d8e6231a58a52a61217f4b4a25ce1115176073b7685e0d48c5cf30",
-    "048052a92d6b38c4f2000d6685ed35a8968b3c378c8e9bb500be89635e095a83",
-    "5a87a892d5279a4f054f1d6021c13fce67506769d88528751ccb87b28d0d0916",
     "5a298ece264569150b7eed552a4b13efffd58a63976dadabe40828b0ebc69486",
     "47491cca6c0820d81083c636e757ce62d71afdfeea76af7480988e543ae3f06f",
     "134bf90822c0657df10bbb439468826440e1f44d19ebb41cd0eb5b7891f71e21",
@@ -4000,13 +3995,14 @@
     "b85226cc4d4873a1a19c609e83020b0b5a1859e49f1d4960773738b0a07e2431",
     "7d7d586c8f898c8667230a73b058c3db48871fd20d1f0e3bd6b2fe982778b337",
     "0e7c114eef78a560d964bedf9855ce9e7ce332e4340a6cd85c35b971b300c7aa",
-    "7e02e5c8c4af11a1a74534255a7632c1189533bdf6fc60e24660d3b7c466c971"
+    "7e02e5c8c4af11a1a74534255a7632c1189533bdf6fc60e24660d3b7c466c971",
+    "e4ffd44d19d0b5b559bdedd56f8aca3b5c0dd718fbd6f837952a480c65bc0153",
+    "fb0fc23f202a2cb209c208ab4adaa5c6fad6f721aa49a393176f14551277c8b8",
+    "122f7a0b3ae14b9c455ea0a86111c53fd5fbe2e0ced16341023cc19749f648a5",
+    "d36482a690366d4128c91ef177a931e6e25e162c0cb29c4a1e6ab29d5bad5780",
+    "b535a4dfde4c0c0b6ae75e820f6bfcbb8b5c95e166bad14972f6757413af7202"
   ],
   "title_hashes": [
-    "94bfdc63cd65b24359374130c522ca6236fa480061256c7efa4b5c434bee236b",
-    "dce7bf62894b6d7b83ccc8d09ed16bf216ac8e023386bf347a273c32e29c5b0e",
-    "393eebbf66d55b6232e6d0ae00705bb7c35f26aca616d524e301ea536ca111c5",
-    "c116e4ec2206a5687aa90c70b7bae1b83539db32a109b19497079236826a3f07",
     "97eae461f2da462ef2e8b8c7be51f6da80342ceaf10e944fff28031863f2565b",
     "9616659a1bdaf748b5175099780fc480967d93df6cf70d396823aae493d1f561",
     "8a633e217a09558685a0b17573e54dc0adb5a878de25845d3d279f690923c8f0",
@@ -8002,16 +7998,13 @@
     "4d26563d833c9f63635d762bb9b5e3a596ebd2f71c56ead64ba8f15c86eedf09",
     "dc8d585f1368fb4038ed9397b1f5a20b0aff4e6e68e42acfe08aa98492956aa7",
     "138447b2653bbf48d6c00de746da9f3e83241bc7e305fa16afa782c80ddce68b",
-    "31f8e68a169571a27c766db890dbdc9f5b3887ed9c5b3afdb8d2b18c9378ddca"
+    "31f8e68a169571a27c766db890dbdc9f5b3887ed9c5b3afdb8d2b18c9378ddca",
+    "cf941c291bfec8b9db46605b07fb6d086af4bdf8b35ec42bc84ff07bc084c2c1",
+    "0b23836e23d18c72b627e4dd3cce44cbe75cc85d0afa026def43620c0e725a2b",
+    "6cba75d7ac18947223a44115f4e0fada404e2d040440c84caa8370b0e22aea08",
+    "cdd4c1046d61e057cafdc46e93c7f7b0c41ac45fb4b6aadf131d8653d27d8069"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "싱가포르, '엔비디아 칩 밀반출 의혹' 메가스피드 28일 기소",
-      "title_ko": "싱가포르, '엔비디아 칩 밀반출 의혹' 메가스피드 28일 기소",
-      "url": "https://www.news1.kr/world/asia-australia/6398176",
-      "ts": 1798096053
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프 부부, 올 크리스마스엔 활짝 웃었다…백악관 기념사진 공개",
@@ -15004,6 +14997,13 @@
       "title_ko": "경북대, 'AI대학' 첫 신입생 모집 … 삼성전자 채용 연계 전공도 신설",
       "url": "https://www.mk.co.kr/news/special-edition/12243599",
       "ts": 1798356878
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "BRITAIN’S MIDDLE CLASS COULD BE HELPFUL IN ECONOMIC REJUVENATION. ALL THEY’D NEED IS A LITTLE RESPECT AND ENCOURAGEMENT RATHER THAN PUNISHMENT FOR WANTING TO EARN ANYTHING.\"",
+      "title_ko": "영국 중산층, 경제 회복의 열쇠…징벌적 과세 대신 존중과 장려 필요",
+      "url": "https://t.me/marketfeed/1102111",
+      "ts": 1798357032
     }
   ]
 }
