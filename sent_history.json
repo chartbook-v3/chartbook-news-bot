@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798345106,
+  "updated_at": 1798345263,
   "id_hashes": [
-    "6eec812bd345d55905c64f56610b3f61a6fea4e8cb6f54fbb61340bf5ba69a44",
-    "7d851fc86967c40c0be291abf028bcc55b20bc4da099135aec46a4ecf68320f8",
-    "f22781f3566e91d3e6affc8180d2b00a9d1a196d546010bd7b665aca73ac862d",
-    "9bd78a69a4fe0d8dce598c831773ed7ece150a3a6e29b8406d03cc3631e2a098",
     "8efee85ac26d5f9dc8a7d61a7489b434c70722f4cdf6b1c7ced551d3713ca852",
     "516f427252c887d48599d37aa94bd0b8dc661b906b8c1994af9e469ab7568d5e",
     "787197c510156959e3c4c59ebbe0c5048d8aac36f336d0465c31f34339389b20",
@@ -4000,12 +3996,13 @@
     "a920608302e12fa674f6e5f0ff6235a2a39f7ce237d84a58a1b5c372155c5864",
     "4acca49d5801a30bf7400cf267e960eb539356fe8d1266b2aacfafb8b6f7e7e2",
     "a2889394e32efcd14523acd13b1ee62100c45fc05b16c0ad47421961120e4732",
-    "801f72745b8aa5b6a5437f07e2b017e3a9dfbaf91eb5d84eaed41a19f83bc421"
+    "801f72745b8aa5b6a5437f07e2b017e3a9dfbaf91eb5d84eaed41a19f83bc421",
+    "fe7f8ba235cc785058277764b4cbb0249cbe786df0a639901b8047f2b5136c93",
+    "54eeff307f43ab6c098000fdd9f85077d4ee057641e2b1006232df54f86d35e3",
+    "699995a67a4deb5f27b335e76dc7dc704088ccbf7cb685a7473472a030b010ef",
+    "d5a72d05bc66426b4d97756a1238573a5e72b555634ad5ee123281a1dfbbdcf4"
   ],
   "title_hashes": [
-    "8b2eb9b487c48e10982fdf662970bcc33540bb496ff9bd073e428c3173a5368b",
-    "cbdc10ceeda5ee33a7a247e8c495aed0b8d01cfbb689f989bc501e9925a3e68b",
-    "b0866e1db412d88ce6dd96aa20da77d66a04e3a6999b9c18860412a3b817a95a",
     "05ab1f1f062adc918b28148e7e334efe5a064ac834f6f6e0378c6a4bd3d9c32b",
     "b4f2b4421646b9a865fe618f703f74843aba336337daed173e3ffcfd653e8bd9",
     "55f73da23887c19a5cdd81127a2f28035c5ab3d7da4ce7013ae5916652323f1e",
@@ -8002,16 +7999,12 @@
     "a03a0d324f11321bee69415c477029c9e096de9d87cb0552193bb74c2cdc51a5",
     "bf73306aa34aaa88b5591a47f003710d8980ec584aa437353071b6cf7877ad3b",
     "4c33e07cb4930d51de08979bcd4fc86c4cd9e0cb001535598d00ac01c88cacfd",
-    "eb47530079c22bbe50b1b1598ad0fd20d06c48c9c389e84908b0af4c3b16715a"
+    "eb47530079c22bbe50b1b1598ad0fd20d06c48c9c389e84908b0af4c3b16715a",
+    "fcfc32d440f4d314b14a83483178ab34bbc36837153f2836675504b33a43c091",
+    "19ce3f3d03d2a2f36eb6ec0db5bbd0520ca55b1384eda8e1d526234f65c27a19",
+    "c488422a819971b930ac84b5669dabd829e06cc2b73de081dc18211b707b450e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "LIG D&A, 해양정보함 장비개발·현궁 양산 등 3300억 수주",
-      "title_ko": "LIG D&A, 해양정보함 장비개발·현궁 양산 등 3300억 수주",
-      "url": "https://www.fnnews.com/news/202612241526581074",
-      "ts": 1798094039
-    },
     {
       "source": "인사이트",
       "title_en": "1년에 위성 100기 생산할 수 있는 제주우주센터... 한화시스템의 20조원 청사진",
@@ -15004,6 +14997,13 @@
       "title_ko": "경북도, AI·반도체 등 첨단산업 육성 국비 3763억 확보",
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399383",
       "ts": 1798344047
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "원·달러 환율, 내년 상반기 1200원대 가능성",
+      "title_ko": "원·달러 환율, 내년 상반기 1200원대 가능성",
+      "url": "https://www.news1.kr/photos/8282387",
+      "ts": 1798345262
     }
   ]
 }
