@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798403533,
+  "updated_at": 1798403688,
   "id_hashes": [
-    "be4906c75b35504d3a81e1a9acf8fb50be6e0555f5b97da928e69bec70201408",
-    "03fc84fb494a119ade1d3ac505a0bf49edee6d3908f94d745c0a7cb592b3c4a2",
-    "092691df8239f9c86307b6e1bafe9299a10080a57314e02056021d62b534530a",
     "162e4b4e615d708a9043133ccece1ca1a6e4341eb647b516a9744e48dd955295",
     "59875db9de1f5336d65bbc9136af43418f4a5072bd2b542300138b24a7e1b26c",
     "0a7302557989d9352c07e3b93b424863b73aa2adcc352d27c05370f45aac0377",
@@ -4000,12 +3997,12 @@
     "fa874a9fe0fcf45f2047f3fea39f55e25035131d62c39307c676241d8a2c7b54",
     "fd055ac63b4303578b5600c8895c896a1238f53d008addc04a44fa9f7cb7f043",
     "743a40eac8e51b22a89ec12c40193bb378b0bdc2e2948f44d809decab76df5b2",
-    "41e9c4ba823154967f40bc7e6c903741c89837e207bfb2deaabe23b77754a578"
+    "41e9c4ba823154967f40bc7e6c903741c89837e207bfb2deaabe23b77754a578",
+    "4c70af0592d14a4d0338d9c839fc4f0c2373d9e7ebff07da0b1e333ddc0c0150",
+    "f01a4b0d2f18f512679eda1a1a80b533c2fb454132492e6c002f3326df667478",
+    "9c6bc25ce20dfdb6341a8da953ae70e4db01f5a81566000d74821451f424c4b9"
   ],
   "title_hashes": [
-    "1615429ce91bce1b2b9ef34031caea4de98cfe99c42cb912bd3665687caccf06",
-    "8ca17590b20f529d01f2533345c4f77c78d6299559e414a8fe1c77505bab5a5c",
-    "2e3813be5f4b3c6049d68108d6772d813f91803657781a1f25ddf9f6e79216eb",
     "0fcb4aa3febf19ea01cbdf655ea6e5ec2f6a9fa2064f9985fb8a23a1af6d9c10",
     "0504ba7fa2ef8bf1c2bd55008b5f0d77ce0ec98d9c0f2d5019204da886dfff7f",
     "88207680873260f34467c3afd28ee5caebef2538110d171fabc5212b3d03952f",
@@ -8002,16 +7999,12 @@
     "397db76b0fef253e5ed5d3b2eae60dcea714d68cf537964e46794bb8447b4745",
     "9a984a4ab82525813c3bd5e2f29e1a85ab90283a6245d722a379b82064e9857b",
     "efb69fbbb6d9471592457adca5a63e4a53ed4570609afec5900c9521efd87b17",
-    "88783b3165e57b79e4793bf4b0e08e9116ea6a3b82758a2ae844217bec604820"
+    "88783b3165e57b79e4793bf4b0e08e9116ea6a3b82758a2ae844217bec604820",
+    "8f3172764f98a4a050d1d760caf5ae8702e1c34917c2e0364aaeacb8ede83eb1",
+    "d1e1e5556c3a4d90567e2196e28ae8bccd9a57e74b53122272c0261859590c28",
+    "0e5d373eb1f42fbf0c1d5dfe3682310efdd63877e0d47ecf106048aef5453267"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Strathcona and Greenfire set Jan. 13 court date for merger approval",
-      "title_ko": "스트라스코나-그린파이어, 1월 13일 합병 승인 위한 법원 심리 예정",
-      "url": "https://www.streetinsider.com/Corporate+News/Strathcona+and+Greenfire+set+Jan.+13+court+date+for+merger+approval/27514259.html",
-      "ts": 1798106878
-    },
     {
       "source": "StreetInsider",
       "title_en": "’Seemingly impossible’: William Blair bullish on SpaceX after Starship milestone",
@@ -15004,6 +14997,13 @@
       "title_ko": "페어 아이작(FICO), S&P 500 최악의 수익률 기록…반등 가능할까",
       "url": "https://www.benzinga.com/markets/equities/26/12/64442849/fair-isaac-corporation-will-the-worst-performing-sp-500-stock-rebound",
       "ts": 1798402311
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Ethereum Price at Risk as Annual Chain Fees Plunge 66% After Fusaka Upgrade",
+      "title_ko": "이더리움, 푸사카 업그레이드 이후 연간 수수료 66% 급감에 가격 하락 위험 고조",
+      "url": "https://www.benzinga.com/crypto/26/12/64442879/ethereum-price-at-risk-as-annual-chain-fees-plunge-66-after-fusaka-upgrade",
+      "ts": 1798403687
     }
   ]
 }
