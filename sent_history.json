@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798377283,
+  "updated_at": 1798377448,
   "id_hashes": [
-    "20582ed52f16ffb2289a1b4bcc769faf166cec085a73f8dda31a1c4de31ff9ad",
-    "cafda77e994c7a47130cc325c07b0fd1c7603f9f9c0f0233d8b584218f7d8bb2",
     "aa4a94f147ef61b73336b6b1972302ae9c537a561bf9b3b9913fbb7deee9c776",
     "f415a62af273003e5dcaa8566e271b8a905ee1727f251502c4c5a8a1d8169240",
     "b5ffef5cc210f63134333dd12593089dc31f78ae036ff186ff80fdb7907aff33",
@@ -4000,11 +3998,11 @@
     "5d7aa36400a06e44e00508971cbdd25a7b48c9a6902cc4e87421dbaff96c7606",
     "639054d016daa2a105b6747d85d0a06664c342953a75925a3ceedcc4c383d146",
     "fa41ab7ab8bd01ce1dc0abaa854027cd00f2704796a52f54720ed8c3d7e60103",
-    "1113f5463833a3103f9213c5572aef48ef1e799f03868fb8733f389f13dadf77"
+    "1113f5463833a3103f9213c5572aef48ef1e799f03868fb8733f389f13dadf77",
+    "e41bb2e981d5763e0cbb4c4b418f5a55d621f6e58f921ace07d0a850a343d301",
+    "97bd3cb18a63e1c2d342374c56212d6a63fdb01c7b991b33845216f586ee0fe7"
   ],
   "title_hashes": [
-    "65946626748fa1825714d12647c7d0cc594019053bb97e325bad7c7879e653d5",
-    "9e8877a4772a3d2e6d049e499d81f3e69a1c836806b05632282c7a2905d1f17c",
     "276b208dee1e2cc1322d4dc38cfb440482718fe77f3b92d3e2c51edd8f746e47",
     "0ea3b5273009056f3054a196ce0c3476237916de990937f975cc9866db5c5cab",
     "1f15eb5b4af1527da50e05c14c50968a16335947920452bdb0af6171a1d220f9",
@@ -8002,16 +8000,11 @@
     "894ac9d3921063030b92d617337ea958a0ea80e40a191168789d8fa18a7002ed",
     "f48449fe29006dd7c51593efe37d8ccdc36f63ef4e15fbd521b96010bd3e0a05",
     "9c1dccc2f198eff664eb2c442d7b9629478c542edbbb01915a5e6d326beb6da8",
-    "dfd72582763d8eb179fb4b6bbd9bddc0957df4730865147734bc52bf8cb7d701"
+    "dfd72582763d8eb179fb4b6bbd9bddc0957df4730865147734bc52bf8cb7d701",
+    "7cd4899ce57c4f815ade864957c61895fe40e8389982dff25b34282d54732adb",
+    "7b6bd732b163482bba7d709cb643cefbcdb2079e444b4cf397e28009f2202162"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "UK, FRANCE AND GERMANY CALL FOR A CEASEFIRE IN UKRAINE FROM DEC. 24 TO JAN. 8",
-      "title_ko": "영국·프랑스·독일, 12월 24일-1월 8일 우크라이나 휴전 촉구",
-      "url": "https://t.me/marketfeed/1101656",
-      "ts": 1798100635
-    },
     {
       "source": "MarketFeed",
       "title_en": "FRANCE'S INTERIOR MINISTRY SAYS IT WAS THE TARGET OF A CYBERATTACK",
@@ -15004,6 +14997,13 @@
       "title_ko": "연말 시즌 RTX 50 시리즈 게이밍 노트북 최대 1,000달러 할인…인텔·AMD 제품 899.99달러부터 시작",
       "url": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
       "ts": 1798376665
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
+      "title_ko": "우크라이나는 크리스마스 이브에 최전선 '킬 존'에서 민간인 4명을 구하기 위해 지상 드론을 사용했습니다. 사람들을 안전한 곳으로 이동시키기 위해 불안정한 휴전 기간이 사용되었습니다",
+      "url": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+      "ts": 1798377447
     }
   ]
 }
