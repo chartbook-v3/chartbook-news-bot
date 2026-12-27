@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798389431,
+  "updated_at": 1798389588,
   "id_hashes": [
-    "8934e182ef507d39500f1bf95286fa8ce5de74e59979e977b72ddb738ac9bfa5",
-    "c7c7c600eb6bf9ba464c5ff94d8131586a11eb12d94dea498362f23eb1f9ff49",
-    "559a885b4b593b34f1c8c9c980b09360978968a358d5c0cdc98a68a6d6a502a7",
-    "8c66995898201db3730cb7e6c66444b6afb464aeda00dbe3196bf436d087455a",
     "24d12a092441a1a9364cd776712a0d5c1397045c5a2f1c6209582c2eb4b2f1d9",
     "ba3a13046e98d83dc916b5435ac655bd3c0d7eea5acff58fbc6a5ae7265256f3",
     "a43b034d2ff94f31474ed03467386f5cb99f80e56d8eacb33c58e577926bb21c",
@@ -4000,12 +3996,13 @@
     "fbd73e635c48a8dab314d943f64dceef0f7eb9193797fd1fd2f727e6b40ce7ac",
     "5335a79c2c2f5754cce0a150f9ecaf4bb9aed69314f7735e35e872c5e2c3707a",
     "5a9c7cbb97e75cdeff5ffaec0a40e496a70992a1653493ab7172561a8df26ae2",
-    "2f29f940f77f9a6ad66cd146683a8c4ed972c3105ac0aa66d173f8be9d532048"
+    "2f29f940f77f9a6ad66cd146683a8c4ed972c3105ac0aa66d173f8be9d532048",
+    "c6085d8d2717a78f658a00c6c60e1c8295e4a94328d509dbe2129b2a113076e9",
+    "0d20fc535579a5c1dfc72014116d89a9624388b93e78297bd4e3d23c67bb2755",
+    "53ed7b1af1d986ff7027f33ee89de07092ce467d889ff3d717f87d62dabbe972",
+    "6355cd4448f7ebce013697e9e35f788660bb7f838c5c2918748ff4a8c2f58678"
   ],
   "title_hashes": [
-    "5edb5121cbe317afae3339e006f5faca2af50c215a67f374dadc000962dc4347",
-    "841a3360956c696bb748f995bde0efd9f465c34fbf7ef161be5e04d45dcdf500",
-    "86d53de7d072d281babd6b76ed45a716373b1a3411ca5da1251a603d2061802b",
     "c1307c5c3a419313f9ad683f1102e9010f13dd5305443633cdeeb4e6a7820a8a",
     "11eb908012e35e4a7fc893f13df9a32d3792bc1bcbe3a1a4f99685f11cb07d31",
     "58765fa97e89d1edb061113249e50c0fb2a18aa25ebf781ff3325af9d99f8ffd",
@@ -8002,16 +7999,12 @@
     "c96c2041ce5d607d4e427efa91a2f2c9960713c9c5e925ba4eff9cf6475b73cc",
     "1df492bb4157600c2922f5e8c6a8f4a28d60bb37a4861739bd46801537038c89",
     "fea6dbba5f8b2eeccef58ccef858dd982673304322545a3ad29759a17e6f0b5c",
-    "0ee78e0314d64aa730f33f92d3915abbb2b409d6191bf2b806fc7b9af962b18e"
+    "0ee78e0314d64aa730f33f92d3915abbb2b409d6191bf2b806fc7b9af962b18e",
+    "c8c47f27c7ebffc76c17bbccfb83a854e24de32540ce073e14004b99e990cc40",
+    "232c20b1036d5c7af751db8300930cfeff0aa87a41ba93d54874245022b77c7a",
+    "e589abb4a2d627c5de65e04eb54cef7ad774fb1d6dc111988eb05d5a35841b93"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "美 신차 대세는 HEV… 현대차·기아 '미소'",
-      "title_ko": "美 신차 대세는 HEV… 현대차·기아 '미소'",
-      "url": "https://www.fnnews.com/news/202612241810230650",
-      "ts": 1798103716
-    },
     {
       "source": "뉴스1",
       "title_en": "안유성 \"다시마 식초·꽃게 백간장 매출 100억…로컬에 답 있다\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 딥시크·문샷AI, 엔비디아 의존도 낮추려 화웨이 칩 도입",
       "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
       "ts": 1798388501
+    },
+    {
+      "source": "전자신문",
+      "title_en": "엄교섭 경기도의원, 용인반도체고 개교 앞두고 '통학·안전' 5억원 확보",
+      "title_ko": "엄교섭 경기도의원, 용인반도체고 개교 앞두고 '통학·안전' 5억원 확보",
+      "url": "https://www.etnews.com/20261228000011",
+      "ts": 1798389457
     }
   ]
 }
