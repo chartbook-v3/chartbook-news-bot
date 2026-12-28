@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798486631,
+  "updated_at": 1798486809,
   "id_hashes": [
-    "1afbf18d67862300ff4d7acc7b27d5dd4e7e46eb43a063c29254afb78c6a161c",
-    "7bad65cde343a4773e1ecaecbc8f67ec9498283b5a60cd54ac90eb5469cc411c",
-    "efced72f00d1f9915371450673a8ed976fa91aefc010d5da122e4ac60f8c702e",
-    "76af60c313e1d170c7a58581bd35dd4f17d2e1a4b1735e754cdfe45e29ec9313",
     "fcb868d099fc2f104ad5f26103f6b8089f7711e0453538ef8283a131a120e44c",
     "aaaf1355abf21de72d8b6c32a176c6fde8133e4137f8d28c1c2c1814ea3bac93",
     "00e231cc866dc5319174f60c7627eba24096798ab25581bd1f8cbc4cadc4a09e",
@@ -4000,14 +3996,13 @@
     "825b8a8af2df9ab02e6c12502af326fd1b4992282f5786287c112b53571e8b5b",
     "3793f0b062a14205c358e3e9816532f21d952c2a572d54971b18cce1a19e6ec2",
     "23a8462c082f553ccae1dd7fa19d87cbe7e56fa7fe93cffbdda4836401e730b8",
-    "9f5a2719b47bb814f60a2c1f0ab6e663bfbd0f1ebee01bdfc8ee3f48daa26a4b"
+    "9f5a2719b47bb814f60a2c1f0ab6e663bfbd0f1ebee01bdfc8ee3f48daa26a4b",
+    "74f9c41d9c49664c9e57a9ebc9624e288a1a024067c57231344462f3269798c8",
+    "90f673236fe306a6f4c6247b7d0d17595b5a9542f219181fd2e64d445f0f7b07",
+    "b7bf223ea0391f5f8684477f9efa1ccbd6d0e5b43e784a158ae0f90a7b827ec8",
+    "87499cab690ed0da789fb347c5425afb51236069c39869faf64467a6abcbb510"
   ],
   "title_hashes": [
-    "d2994e77f0cac02e37ce10a3ea27483a6ca481c77526af504cdef4c5c1f4d283",
-    "a23ed9d15b6d6e710228b8e4333e7d2d15e38f6e98271e45aea751006f30c479",
-    "5e24b7e96fade7264f87fdb3bc8bcf5db48c572e312281ce84eb2cae7f428ac5",
-    "d70b07ac675407fe9ff6133d77171f4242abf59d4e082b6da8f85f7d62b501d2",
-    "6170e6c25dafae6a79425afdccdb4d44ab2bc2a0f6b90a04f5e9e1d57b1ff2ce",
     "8f339b0ac5489e7039ac896abc93aca2fd14ce59a53f46f4bf6c5bee846968ca",
     "113a96ead7b831d0bdd713cc9f6db7730edf7c653673553f1ef89cca1d8aabf3",
     "8c1caa5b892b39ecbab8117cc9eb072205db33d362daa0461a7a56fef3282167",
@@ -8002,16 +7997,14 @@
     "3c8769ace966ed219059385412fd5d53d6d00f1af1cf9efd878ee31673b6a89f",
     "df0ad89a7a894105e1de9f4f29da2ba9b65eeb0231133ca2ce741be9ba5bb5d3",
     "5cdf08d9d5c3a36e065ab58d5fffd4fbb2700930330485b4722e70c25a22f9b7",
-    "c246bfde26d8f56e09b93801d1abf27ff024525bbc8178a111cb3eb73b93b479"
+    "c246bfde26d8f56e09b93801d1abf27ff024525bbc8178a111cb3eb73b93b479",
+    "1a389fa13152f8778d90995c62523c46a62bb2d46c66cc933cb13b7b55a8d3af",
+    "7e659d1c78b84f95d7b96a0586ff37912ab9b2409525de299d40a923e8034f51",
+    "a52b843fcdca95161fce0dcc34a6630fe291f0b099896cb480b7554fed14c8bf",
+    "4430e0bd567492c62675a246107625652d78af6e4633fc705c8270fbadb60b39",
+    "8ed65b6e970f49c5ecf406f5afbf27553e026960b76a467e4a6595df8aa5ae86"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
-      "title_ko": "가상자산 거래소 4곳에 해킹 협박 8건…금감원 핫라인 구축",
-      "url": "https://www.yna.co.kr/view/AKR20261224146500002",
-      "ts": 1798408321
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇺🇸🇨🇳 PRESIDENT TRUMP WARNS RESTRICTING ADVANCED AI CHIP EXPORTS TO CHINA COULD LEAD TO WORLD WAR 3.",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 AI 칩 추가 규제에 中 보복 예고…희토류 넘어 AI 공급망·ASML까지 사정권｜Global Money Club",
       "url": "https://www.joongang.co.kr/gmc/article/25491508",
       "ts": 1798486629
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple wins document order against OpenAI, but must narrow its searches",
+      "title_ko": "애플, 오픈AI 상대 문서 제출 명령 승소…검색 범위는 축소해야",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+      "ts": 1798486807
     }
   ]
 }
