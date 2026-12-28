@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798480433,
+  "updated_at": 1798480582,
   "id_hashes": [
-    "2d3820888a54e64a05412ddd5d97783de7fa438ac993c0c35d6c397164ced3eb",
-    "5dd736879f3b41e2db65a54b4f0ab9ff4817183b81f7161524e03d8c5bccef20",
-    "95130b7b0760f90394882e46882a480b2787f80869b52c47f3796333d752481b",
-    "e408f2b1f7eaf2d1a9b746e0fabe91e9b54d6f9b5670344f770ce109ce6a1c66",
-    "7f4b08f16f519e3d30f5bdc63beb3a2cbcda37f97325a909c8047318f489ab92",
     "d3da634baac2162835daa8df9055760e107f0688d85ce4b6c59e5f501f017b8b",
     "51ee446390becb275200b3518ce0a584573f61c5c0a8a3eadb25cbc30f8295fb",
     "36edee09170685c0ee4b913fb0227ba9f37d2e0ed03f0c66a7bdd891e1f745b5",
@@ -4000,14 +3995,14 @@
     "a5c87f4bc77341b44189ff9c984c4a676fdfebd20aa3cfb29dcbaaf0fb3ec68d",
     "b1e851ed9f1ade2b4dfea8b7cc8ab6c7e1688ea33da7d111fe7641d19e7ed5ac",
     "2d2cadce185ec7a638f179a2fa33854adbfae988d34141295b0846b6e6b4253b",
-    "98dd468247493bd47f59daaf3bcdeb795e1768f97c85398cb9efd564283e0086"
+    "98dd468247493bd47f59daaf3bcdeb795e1768f97c85398cb9efd564283e0086",
+    "ae335a16cb02101eed3584ced94e7196f17299c881aba81bd3f410ff32a2145d",
+    "878a5122038578597cabea339cb5c8c7b6a335172683652b1d28c8fcb17ccab4",
+    "be3e1b3cedca296fcdf2d858a0bdf478652a5a56c8b395f450905683d2e8b61c",
+    "53292261de693e038eaf24f83c16cecd7db90188a7de6a477d2c44dc134a8e7a",
+    "bd08b35b12b3439c43b7e6b5985e00346f1e5d53f7bf53bfa3dbb2e8c1f112df"
   ],
   "title_hashes": [
-    "e0831d8d0fdec6d081f7fd1eef834a46d99fc5141fdc0eaa57f29e507954c439",
-    "b7f1be520c5262b9be68914246e0b15b83a90e4473041e074e3db1c3303e6aae",
-    "4b085908e306a9d387361a397ecb8eb46671d13ac2e6f4cab9cfc8dfd7a4b4b0",
-    "1d0cbf4f2bb45999e8f84f7d1a566c33ceb376e66f13a4155caf2a37ec5600cd",
-    "6500e34e3740642ac718cc1e82e9543ee4f71de73d42265a850264a0d0e3ca6e",
     "1fa460f135527e4ea94727caaddc9211d434be8a684e6e651c3328798ad00308",
     "f089eaf7d8893d0e2965bc23c51ec2fc4c94541011c7bd14fcff7fd35a01f8c1",
     "60d91fc56f248792c6d6f65ed927eda27931764a249cb315fb91253051badf6b",
@@ -8002,16 +7997,14 @@
     "f420027ed4a8e249689dd24c5590ad60687132d9b51f32249ce8f2eb0a9a1f78",
     "f15ccc190b8740e9a67bcfbb621a8f30c938d7a0d57f8330c3cdbe06c2ce583b",
     "81aeddb7cb8f17e501de4b1128aa8608fcbe14affa9642c67bde7b0b74e896a2",
-    "345a8c1e0c282b713589873fb25f8e3ded9078c1144339e47b7a4782e62b72d3"
+    "345a8c1e0c282b713589873fb25f8e3ded9078c1144339e47b7a4782e62b72d3",
+    "a34c31313fed89fc92c8fb71acf34ae4338519c2890f4fe098c8121aaa5e036e",
+    "a3637a3cb31d3cc81cc9c46cbb7cedf54099f73d8a414516a3668b04f15a039c",
+    "c934090774e4d90c641c31cd7e03a676f9075307302b274ace9541475b9c58de",
+    "6a8749026f6e4fd93a6e3d0e19de1e7932c4fe35dbd008f483e52e2af5d313ea",
+    "2b94c838a6abfdb382493e8e6d1fdc8609c5cae64e7ad5332f6bdf6f85037edf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Axios",
-      "title_en": "Exclusive: White House warns chip bill makes Chinese attack on Taiwan \"inevitable\"",
-      "title_ko": "백악관, 반도체법이 중국의 대만 공격을 \"불가피하게\" 만들 것이라 경고",
-      "url": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
-      "ts": 1798396787
-    },
     {
       "source": "Benzinga",
       "title_en": "State Street Nasdaq Equity Premium Yield ETF (QNDP) Stock Price, Quote, News & History",
@@ -15004,6 +14997,13 @@
       "title_ko": "브로드컴, 마벨 아니면 구글? 마이클 버리, 엔비디아 하락 속 승자 지목",
       "url": "https://www.benzinga.com/markets/tech/26/12/64459329/broadcom-marvell-or-google-michael-burry-picks-a-winner",
       "ts": 1798480284
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+      "title_ko": "미 SEC, 시타델 증권이 지지하던 수십 년 된 규정 폐지 방어 나서",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+      "ts": 1798480518
     }
   ]
 }
