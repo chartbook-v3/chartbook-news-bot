@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798456808,
+  "updated_at": 1798456960,
   "id_hashes": [
-    "59a92b9f9fcf127c5bb04154fadabc558124ec3d60d51bdd1efcc49eb4cead72",
-    "826e22f2c9fbae423608e692a66ccfb65c6814c8d98698bdd02e7c7d036442be",
-    "e8c753801ba8a081adcd210b72c1be522c0cc64ba9edfbe7fd9772233b489530",
-    "9fe5b5646085d1b86570ac01c228ee81af2a19450298f581bb46cd50c236cdb3",
-    "82030fb760cdcc894f648a0f22623d3fc5aeb8ca70aeed1f71ce082d23afd123",
     "f8fbc1786c1aad24c94aed1bffbf7feef063b49afcae111963590b41788f60ff",
     "5fe747e950f0259955714a8264b28a000dd51c66dd1a16533395d233ec5b127c",
     "34621400044622fbd8f7a2e34569615143095a7eaa9e29cb16879f3681288315",
@@ -4000,14 +3995,14 @@
     "1397a515be69d9a7cf0990eed2c933dc7fd49a39425f8b374582d65e8a60d2b0",
     "5b007fea6dbe887f03417f1fecc1fd30f6063db9617d995cb4a7d3ba8686778e",
     "09cbf8887a2b424682fa97ce5f1b4259118fc96d0ae88707359e2ce0ff6d0fd9",
-    "34a5cb956d98acdfcdc9833dad6acbed3cce1bf75eb45df11510e59f05717996"
+    "34a5cb956d98acdfcdc9833dad6acbed3cce1bf75eb45df11510e59f05717996",
+    "d98366e0e664a63e52cf87ba36c27024eb1383ce25224589bfba62f8996e9c5f",
+    "0c94ef1b3df53dd047a7f08a318e0a1fd90478a0ebb2dcd5df97a7c8ac9b49ad",
+    "5f949a0b22d0bc0e9cf39ebfa398b3e83a80dfb816940b6575b9bab03574c5da",
+    "8e532c40ea5c39a0870de18110975ebd23f44d8dc9e3ce5eacbbf811e284590a",
+    "e9a9af025938fd625296d646fff8f4249b7353359ed336fb6dd1ba51130bc439"
   ],
   "title_hashes": [
-    "c5ca4d4d93805fa4b09e230335fe1f30e1dc7e7fd471c4918e9eb5144a326f63",
-    "27cba8ac28281c52a161969d13cc22cd45511b7f5047dc2476d0e311b1ab43b4",
-    "9a97fca2bf1ce7f070ad73ba4de44bd2471640ca639c12c7c77d3a1d511a78de",
-    "d0608193aa5c0a148b641283d2400eca155ea8231f4564f55d294bddd7535ef0",
-    "f4fcf709f168704d259e44d596d3d992a3486940ffb18c8f435ed3c9a90ce54e",
     "40236963c8ed5a2de4c8d8fc4922edf0cb6412cfb446484faebb2a60d2d67a72",
     "707183d89fe8453acb1f6e5229cd4cf5974f0f4315476b61bc5dadcc114a299b",
     "9cab1e69e6876c5eb2a108b06cd5fe554502cb2c2a970ea1b7bd0f5477f570bc",
@@ -8002,23 +7997,14 @@
     "18e4e31e8098b39edaeb51d6a1c18ccfef7b67212210a329229ef9a88b708fa1",
     "4ba6be247735954494d868052373db0b180a08cb9b66fd8d87e6fb6da7966540",
     "a50f70ce013852f2e145f6a73f4250afa7c6627e90750e47834122413a7ca04e",
-    "ca7569e1146d1b1d2d9de8c8d4aa06c2e8074e18383df1e62a3fd5b9d70c963a"
+    "ca7569e1146d1b1d2d9de8c8d4aa06c2e8074e18383df1e62a3fd5b9d70c963a",
+    "d3bf458f423a202577c09d639968b6b7d9b1df23ca4af7f6f790408d2968ac54",
+    "9582dff89d74f8de8a21675c09993b988c46c9c9d980dca755c71025e440e283",
+    "a42ffcfc7837c2302e92da87751b2f46a0c3d7895bf9f8ed5834a698dcd1f901",
+    "2c98818923dc0f92ab5abc3a89e0817925d6ba3a2ac6c56a08c1b0fa79da362f",
+    "fbd34bfc4769d0a5b6d97a57a3a244c3732f55c3a2a5ebdcd61405b9f4264b18"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
-      "title_ko": "애플 보안 리포트: 맥(Mac) 사용자 주 2회 입력하는 비밀번호가 가장 취약한 보안 고리 지적",
-      "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
-      "ts": 1798295394
-    },
-    {
-      "source": "Tom's Hardware",
-      "title_en": "macOS 27 runs natively on a Raspberry Pi 5 with a single command — open-source Project Malum and Pectin tools use custom Metal drivers and kernelcache translation, no emulation required",
-      "title_ko": "라즈베리 파이 5, 명령어 한 줄로 macOS 27 네이티브 구동 성공…에뮬레이션 없이 커스텀 Metal 드라이버 활용",
-      "url": "https://www.tomshardware.com/raspberry-pi/macos-27-runs-natively-on-a-raspberry-pi-5-with-a-single-command-open-source-project-malum-and-pectin-tools-use-custom-metal-drivers-and-kernelcache-translation-no-emulation-required",
-      "ts": 1798295673
-    },
     {
       "source": "StreetInsider",
       "title_en": "Grabar Law Office Investigates Claims on Behalf of Long-Term Shareholders of Applied Aerospace & Defense, Inc. (NYSE: AADX); Cerebras Systems Inc. (NASDAQ: CBRS); Corteva, Inc. (NYSE: CTVA); and Stryk",
@@ -15004,6 +14990,20 @@
       "title_ko": "중국, 미국의 쿠바 공습 규탄…즉각 중단 요구",
       "url": "https://t.me/marketfeed/1102339",
       "ts": 1798456743
+    },
+    {
+      "source": "Seoul Economic Daily",
+      "title_en": "Central Bank Relocations Abroad Ran Billions Over Budget",
+      "title_ko": "중앙은행 해외 사무소 이전 비용, 예산 수십억 달러 초과",
+      "url": "https://en.sedaily.com/economy/2026/12/28/central-bank-relocations-abroad-ran-billions-over-budget",
+      "ts": 1798456832
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CUBA REJECTS U.S. STRIKE JUSTIFICATION, PUTS MILITARY ON HIGH ALERT",
+      "title_ko": "쿠바, 미국의 공격 정당화 거부 및 군 최고 경계 태세 돌입",
+      "url": "https://t.me/marketfeed/1102340",
+      "ts": 1798456835
     }
   ]
 }
