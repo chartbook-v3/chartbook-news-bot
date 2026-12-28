@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798436223,
+  "updated_at": 1798436375,
   "id_hashes": [
-    "233cb56e68c9f3778f251e89f2df3db08b82ffe65d54c2018e073b10fda63003",
-    "962b273ed5cba497724387f24b708c40a9a244f4772a85d395b57e39fded72ae",
-    "b0215e852dbc9840bbddfbdbb35f61f06dd8ce872b20eed024ae5f40f1550590",
-    "0c2b807fcde2d658c5c8ac3179ef7e041165b84396ef281c4683e7bd2f28e3aa",
-    "060504103bd00fb19f704be875a94229effd938420e086433f413649778fcac5",
-    "d80c50f86b63d7e6be42ff25a5d81787e87e084bc248cb2193a7fbe8189be21d",
     "b1b930b934e2305dd90472beacc8486f748a82c4c5f1e419aa37e87ae3c812f8",
     "b8d5cb041c7e04d81e3a2985cbff536832a131401d711a0a5490a799f59bce63",
     "cb981cd372efaf4fc70c8baa9b936a0ba7c09c810995f137db49354649613489",
@@ -4000,16 +3994,15 @@
     "14c6d818cda6b36b64338b1eccb7c6896bddd244780e20c34947bb3e2d9e22bc",
     "b3e3e413cda0c7e4abdaa0a50bd8578237def036808f7bb738829e687f3d92d3",
     "2430ef4a9b6becd10630345128d19bd8beff8eef1575a5650fb51d0ecf4f8db4",
-    "9e77f5d1d1f72aa743964572c4b421ea28cead1b4c5a1c65f28e7fc084bd4513"
+    "9e77f5d1d1f72aa743964572c4b421ea28cead1b4c5a1c65f28e7fc084bd4513",
+    "a8d8dc0894de11d5f136051716af949fdb9cea2f6d5eb83f66c1b33cc8f6c74f",
+    "d1a1fe08125f878489d033a5ba6fbfbba172922ac4e36b4dd617f3838cd24bd0",
+    "ee1d421903ee74f65053bb7a08607ce070494250f7dc75ac496262246864bd59",
+    "d402d596b82f517917a1cf7ce9cdcb38388538f09f9dc3f40fb48a43cb5d89b5",
+    "222b78f72b29c6e2e6765deb6b2971649702e4f8d8fa61134d763975e1852df3",
+    "c6a2b03a69be1daccc7ee7c336ec047331acf885e2f668c1487cc7d7c367c2f0"
   ],
   "title_hashes": [
-    "0f9a6699f62dfd1f07df7d5642eaed467064a5690e1c696d08b426a4a3a28a47",
-    "b134e0e5622caa8ac0a8e6df8d37b206c7d1dd41d4ab56a84e62e3479c41df23",
-    "92fa060318c33f1291db724c4de8d694545f5026e89ff0ad5a2cb9b4a4773a98",
-    "b1b16a1f355fcbfdd7bd7b05c20e61183c10c1b417f7b7059a0cc4260a39a456",
-    "53fb0c4d886794c4f47ad1f121777e67cea83fe83da78722f1ce3624980f33d9",
-    "20d8e501cddeb312142b20ff4ea4e322261a47e76a8f58cdedc794469aee60c2",
-    "0cba084ed108e6761c3cbb23694905c89a7179c6e2cbeb191b037ed356fd088b",
     "4288f1d0729061aa909c343caf5bc789085da15e2ceb1dfd52e7906879a9e542",
     "9da4fa900df4d20ccbedfea6118c1676ed18b9b674c052ab2a88c84b57b9dc1a",
     "4bb7c81fef7599d7f7b32e78b744e066802d5e2b59ae5c3820564ff9212955d2",
@@ -8002,16 +7995,16 @@
     "58a0e2995e65335e251d157a40da632a9befcf19184c61c68ea0f3327ae93f7c",
     "ad479b09cc7712a94f3dc74c72fc83096871359e7ab719a18aff30b7a7d22dba",
     "96dbbcf46a8214ea6df1841d954c91b396c9348b4229a6ce747a7b962ba67fe3",
-    "f00c54e48105582c50011dc5f207bf08601c20ec73e7ecd5f6848b39be5ddd48"
+    "f00c54e48105582c50011dc5f207bf08601c20ec73e7ecd5f6848b39be5ddd48",
+    "ede49cafd315e31575682634e07ce6ac06b5b0fdf7df326425002fe2de1e01d1",
+    "5e398d3e402c01ecd01065d51815c66a1fca27816362c3bc57da013b325beb14",
+    "fb598581cfc7000c0c4014c5fabdeac68b1e268eac6da77b0b460ad1a182d8bd",
+    "15a80287265648cc9fd7472d64ba48af2b6912d81366de7c4e2ed414e0461523",
+    "f553212060a016b2d42bb2e1af4be1e0f9c46ce1130f3e6531c0d0757a4ddbd8",
+    "59c3914d84d194c5d942c4318b3bfadf640c8d3bfead66b1b9dc70b8b4488b00",
+    "641a80ba7a497f2e2a9d7ec90b5ef624b5ae0fde631fab94fa8c81da03a90682"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
-      "title_ko": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
-      "url": "https://zdnet.co.kr/view/?no=20261225113221",
-      "ts": 1798169043
-    },
     {
       "source": "로봇신문",
       "title_en": "中 로모다이내믹스, 로봇용 액추에이터 8종 출시",
@@ -15004,6 +14997,13 @@
       "title_ko": "中 희토류 의존도 낮춰라…K기업, '美 특허 선점' 경쟁",
       "url": "https://www.fnnews.com/news/202612281428516727",
       "ts": 1798436162
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Mark Kelly Wants a Stock Trading Ban on Trump and Congress, Takes Aim at AI Companies: ‘People With the M",
+      "title_ko": "마크 켈리 상원의원, 트럼프 및 의원 주식 거래 금지 추진…AI 기업 규제도 시사",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64443475/mark-kelly-targets-ai-companies-political-stock-trading",
+      "ts": 1798436373
     }
   ]
 }
