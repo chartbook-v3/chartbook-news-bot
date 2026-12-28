@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798431362,
+  "updated_at": 1798431519,
   "id_hashes": [
-    "9cd56f867f9bfa04141ea7b4b3e053d2c4426246e42756171a0fa5a64d29c35d",
-    "193fa8c1d9a0553a101727afa9347bbd12f59a71b40c6b0a809a1767c3eba13e",
-    "4453e0268f09558e25cf33e2d402effaa67c8948c576bf388af3f1e76941d627",
-    "0f7fbcc8748ee07142272097bc08e0103d751c65efec77e2ea3bca76f2be7595",
     "e03359b57868de06d6c11f423fafebd8c56eb67ffa48bc27e24399ad137cc143",
     "3ed46bbac9de0a28a99a88c62b7ee3f6c15a2fe46f8ab31e50cf6be10ccbf970",
     "fb6fd71700753be0ec600f7718a4a0dd05b1ba50b1d864bdf7f07820e82386e7",
@@ -4000,13 +3996,13 @@
     "8ad8c378d4e2d04f7bc0790b2683879730e03dfbbf0ff89502ee8bf6f1fd595f",
     "c9a05a152bec561bc6baace032d53e5c842e8d4f0b9a195ee856b1c92eaaa84a",
     "e5ad5f603940f7bdf65cdd0d985ff420f7924f6ed5359516b461234e66f6838d",
-    "eb935e60e73d1d8aed54d033609e7cb9defd8c35ea23a67007c08e2030c983a6"
+    "eb935e60e73d1d8aed54d033609e7cb9defd8c35ea23a67007c08e2030c983a6",
+    "739a852babf186a9fd4d524a58d508f0dc61e4aa407fcce0eb35c5b22c295112",
+    "34ecb4d7031196a3daf027d5a1536f3acecf4ba693a23c357f97c3f9f4969916",
+    "cd4b20dff479e55e537842e5b8f2df7183c42c87c8f6bc4f12c3a6807f051325",
+    "6faeb06a67478010bf6b8fd962b6bb78a804865aaa172e85973a1f40ce655ea2"
   ],
   "title_hashes": [
-    "18a92e99648fda3616964f93190a752198ab6a3e908bd94d7d43f082fbddccb1",
-    "c01b66f3e4b42abda80efa3f2610d2a9f377a639655a562b59ce9798d1184ba2",
-    "abad60833f03f309d716feac41ceb9f3bc0f5e597e7b0cb6f58fc113bcdee3ed",
-    "344aec014f8349e43b01cbb7cf2433b2c01cffc6b8296f25fc819d54582bfbff",
     "77c87744a5d9536ae96aafdb951d6afe887603b36ccef6953db04bd93992059f",
     "b7d542bb50cbdc57c5af03e9914b338f66376c8720815d84e11dbb0cb545e88a",
     "5b3f045810c2b29e3d2d9abba24133c5e55ed171a7f0b94c480700c9cbf3591d",
@@ -8002,16 +7998,13 @@
     "a089a4af637854c2dfe6eca5a4c49f962c5b5db5349e5ca9e75c33b6b0278152",
     "ddc25f4a53ab4e9a1742a6bb3b85db0cdef1af3bf3948d295b6409af42565d23",
     "7d4d4140b917578559df91ce50fb77239a1d8997458602b370cad50b2f081530",
-    "35e31d255b12d4268b164c5faacc8709cef14a43b787f6c1f1ba58d475fdd67d"
+    "35e31d255b12d4268b164c5faacc8709cef14a43b787f6c1f1ba58d475fdd67d",
+    "f34f7928011485bc82c2f57d3adeb033d0b382857b32435477062945e494ec5e",
+    "67aed7a550de4cad0739e892e5a4a36c871d784c5ea2c8eb84f69c7dcd59db61",
+    "af8859b5b30b63547e76d225123d92a4e9de8372942dae0cdbc52010c14a68c6",
+    "847b207ca46f378924e68c979d2be5d0934401fecbb76fa1bb21ca5f6d730cd1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Information",
-      "title_en": "The Briefing by Martin Peers, Jessica E. Lessin and the team at The Information",
-      "title_ko": "더 인포메이션, 마틴 피어스·제시카 E. 레신 팀의 브리핑 공개",
-      "url": "https://www.theinformation.com/articles?page=741",
-      "ts": 1798156054
-    },
     {
       "source": "Reuters",
       "title_en": "Core inflation in Japan's capital accelerates, cements case for more BOJ hikes",
@@ -15004,6 +14997,13 @@
       "title_ko": "SK하이닉스 기술력 띄운 중국…한국과 반도체 협력 강조",
       "url": "https://www.hankyung.com/article/2026122855417",
       "ts": 1798431207
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "연말 장세 속 국고 금리 일부 반등…국고 3년 1.0bp↑",
+      "title_ko": "연말 장세 속 국고 금리 일부 반등…국고 3년 1.0bp↑",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451485",
+      "ts": 1798431393
     }
   ]
 }
