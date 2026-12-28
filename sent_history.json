@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798476055,
+  "updated_at": 1798476211,
   "id_hashes": [
-    "c829c8b5172c39cd4a8369526f6f4cfec7076417340e7124c8834aacf29668b5",
-    "b3a72fcd08f6162d056708d12bbf4bbe3fb09f2d079463d5c2be2510851f9e75",
-    "0de7953945cfc720bf7a6eb03e5edb13d309cc02d1c9b971ce1b9e10002a5f6a",
-    "ecd3b1f0dd0b5d79b95e4ca92473b88f8bad10c567c78423291365951f9c828e",
     "4743356db8c0917da09dc7ef1d2d6e0f1b431a76349cff231dbb73cf47ad7f6f",
     "b3092b915f2f3d72e5186a3ec864ee51051ddc43209d1f918ecb4e25b0f32434",
     "deb2a4cb526f6d9757d64a460c75aa645536d3f6384ba9265674f57f612dcb6b",
@@ -4000,13 +3996,13 @@
     "c8771e30870de5313950a5ba2bed044393c1691d39910530e40b1eea60c28cc8",
     "562db4ec81d478b66fbe75acd1dbfd45f13b9727f708fe6d02671d8e84f4d9f7",
     "472e2c0059114c06534852b16ab3233d4b155f5fefe9911315646b351032a61f",
-    "f840f74ce24efb0ea2feb79549350691f7c545d6f0a3238fe1093fb2e968dc14"
+    "f840f74ce24efb0ea2feb79549350691f7c545d6f0a3238fe1093fb2e968dc14",
+    "54fd943fe93f269c0aa2f57650f34c67d749507294c6afd44723fb3fdfecbf9a",
+    "bed73ee87b0d9bafd80aaff8e1d18c49bafa4158b493cc8aa9b382bbeb685c00",
+    "d2001476a6d116f7d2ce10e98d1c4eefe8eeddbbadaa62b5a684e9294ac2d496",
+    "c8f8c7567c8a607b00139d54d1431973e398bd7d00099a0cc5d4634ae4893b88"
   ],
   "title_hashes": [
-    "934fd58126a470c6ca648e9049e8d61a36c8a66aa4b91e6df6d80f1fe8d46936",
-    "83f5445617bfe1a06fdf18c620d7720d314374b1bb8545da7dd6b7299ca51267",
-    "0befb44fed74399be4607a38e5721d4622ae9e0ad93a7d9f2658685de77a8560",
-    "fe03e848d7b870d221ea0504905a84a218d18de706a1437b160df0bbba4f9cb7",
     "b593ba9f5779160ee83d2244427e5eb356f18a296ec70493b64b3b3e77bb3e07",
     "cd66ba16e355498d745d4ed93cdf83a9d449fda506e66433fa57e8b003f8a382",
     "2ec160546a20b9c62a5c761495b0517829f2cd02f42f887c78e1338c258ceade",
@@ -8002,16 +7998,13 @@
     "7e26643efb0a07065d785a0ac6a2decac22aa3a37e71cabbed84d47469731eaa",
     "4657ab49121d55c4c4aea56c8d5ccd1effac92ade00fa2d7ba9ea3e9e3f07f98",
     "1e74fd126b06b55344e986dfd7167df0ca4797a374cd4ac70c18dfc9abb84eab",
-    "41d50e626227c7e466c31dc6b6802ee3e8cda21a4e7d6c79d5bf78ac227fd172"
+    "41d50e626227c7e466c31dc6b6802ee3e8cda21a4e7d6c79d5bf78ac227fd172",
+    "9b561b9f9b9d01273552a257563ce58e1b89aa77d31e36903a75ad2cd7d7d289",
+    "47cd8907688704c43e336cf566d45b1494f4d53102f4f1ebb8f0290fcb79a678",
+    "6ce6533d9a2178f653124e4e14c91e91a33aed539da35e5bca7e3788db48acf4",
+    "b134059c6b6d9aa57b3845328767de6afb19b7b688f5332b08b55337721b51d2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "인포스탁데일리",
-      "title_en": "공정위, '중소기업 기술탈취' 다원시스에 과징금 3.3억원…법인 고발",
-      "title_ko": "공정위, '중소기업 기술탈취' 다원시스에 과징금 3.3억원…법인 고발",
-      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219636",
-      "ts": 1798384672
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "Asus server motherboard ditches onboard PCIe slots entirely for copper cables — AMD EPYC 'Venice' server uses MCIO and MXIO to route 192 PCIe 6.0 lanes instead",
@@ -15004,6 +14997,13 @@
       "title_ko": "코스모로보틱스 재활로봇 ‘밤비니 키즈’, 국내 첫 복지관 보급",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50313",
       "ts": 1798475898
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "title_ko": "미 법원, 에픽게임즈 소송 관련 애플 내부 문서 50건 정밀 검토 명령",
+      "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/?extended-comments=1",
+      "ts": 1798476210
     }
   ]
 }
