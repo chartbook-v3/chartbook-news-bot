@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798460521,
+  "updated_at": 1798460677,
   "id_hashes": [
-    "8c0e71e6c8445539ed3fb144d6b889c61fc0b9fdc35c9d849997c480dbaa8ef2",
-    "24dc942259dc5ae1634457ae0c9505f4cd9dab5ecb666a824acb95d968b4de1e",
-    "ad3c1875284c340693e06b509a8975a8a06f920eaf754a50d0d614edee6557f5",
-    "94ec56b73c6f615338202ea314c0cf05a307b25c9cf5a1b7091f5881bc256ad1",
     "f4590d6967b23b01420e7431787fcdb7ab9cb7e035993d933af2f53c2555571a",
     "706bd463796af93d9dcac5f8123167c696da815b61a7c3b72dca988efcca04f4",
     "80cc13095ad6bd71c832f1581dd5ace2f4d2e53a4524acc1b37c9176d95de3fc",
@@ -4000,13 +3996,13 @@
     "a684b97ab1173fc44a2a00b9ca7ff75ecdaf52f00cbfc34a8d33d4cbb80df045",
     "d7236412b8e49cea2d8e97c54677377cdbe559e209beabf414232244a587ced0",
     "fec7b2cae757ce7fbdd0ab045786793171873bf18f691d1be4e061ef6f799743",
-    "e9a9d789fa04c42cf387e882553dbc7e7fcbb8436251ea461242f1153f1dc29b"
+    "e9a9d789fa04c42cf387e882553dbc7e7fcbb8436251ea461242f1153f1dc29b",
+    "c13e75997e534216375b00645d9fba5e46b35dab77c40e25efbbf0f832dc0833",
+    "c308929e68fe97a01d798837731cf669fbd64d9386dc2ddfd4e948c037335b72",
+    "80232005c7efa793636359736065217d6347d2eb4832482c30ba887d84799b70",
+    "7af1fc09a660fa2624e0a0f3840107e287f74bb4576e123c7cff3bfa73376b41"
   ],
   "title_hashes": [
-    "e034d4c6870d835b4589ca6a333d74fb817d6b3ddee124d2d444a0d597dae8f4",
-    "51d1f610f71d223474f5dbff6c8d566e0167bd9daca6ceaa41dde1b4d8963294",
-    "654741add9d2ad4a0bf5748c1d22066bbe7c5af3d31327053c08807d6c7784e1",
-    "3d9087104f782032102bf2ed1ee9e75260a2acc65079ff9b7e9f17c4e5eecfbf",
     "7186c56f3c66f3be0a86a489c7dbf72115bc161e512326bc735c9d0848905270",
     "818603d6c24bc347f3bb3759689526b358ba4d5043d94469bf1d145fcd66e839",
     "567dcdf71ea28b0d54039fd2c06c5e22eee7d3ef1783f08358329b7c8b7644d2",
@@ -8002,16 +7998,13 @@
     "bc6492f240c0fba0924b6ce900ca109cb0e6e48e03bb174a45816394b0fa0c16",
     "0450f678e170bce3537bc86629aab154002232f20a24c4b07943013e7e4a6c9d",
     "e80c519a820a20120defddfe051511d1e5fcc5e28aab5361750a27cb70c64080",
-    "71c9e9e1210d4bffdaaefcfc18b5034d5a7d1dfdac76e6949f2300458b4c1da9"
+    "71c9e9e1210d4bffdaaefcfc18b5034d5a7d1dfdac76e6949f2300458b4c1da9",
+    "4d63482e19a05698f96dbad22158b3572af63bd32920c2d594c465b81edd9fd4",
+    "f2950f7f421cc33df27e49c59e76c946c848c20b207331b455806d963861c760",
+    "7feb05a49e9691739be81e2a91ff4bf51169593408e45c3c4d58346f9220ee4f",
+    "a6cc181589415c4e5574075d4e13fcd2a7a114caaa7c7464f22517aa61930df0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
-      "title_ko": "\"안 울리면 허전\" 사이드카 올해 107번…'롤러코스피'에 없애자니 불안",
-      "url": "https://www.news1.kr/finance/general-stock/6398351",
-      "ts": 1798319095
-    },
     {
       "source": "뉴스1",
       "title_en": "폰으로 AI 찾던 금융위, 내년엔 구독료 지원…금감원은 'AI 대 AI' 실험",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 \"미국의 직접 대화 제안, 제재 유지 전제로 한 매우 부정적인 사전 조건\" 반발",
       "url": "https://t.me/marketfeed/1102356",
       "ts": 1798460520
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Tesla deliveries preview: Europe strength puts the annual record in sight",
+      "title_ko": "테슬라 인도량 전망: 유럽 판매 호조로 연간 기록 달성 가시화",
+      "url": "https://seekingalpha.com/news/4685941-tesla-deliveries-preview-europe-strength-puts-the-annual-record-in-sight?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798460675
     }
   ]
 }
