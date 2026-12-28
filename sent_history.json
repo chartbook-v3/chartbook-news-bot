@@ -1,20 +1,6 @@
 {
-  "updated_at": 1798432992,
+  "updated_at": 1798433150,
   "id_hashes": [
-    "50682db56807d2a6aa9e9087e5f119385de720473e48ee83a25b9d96d3ba39dc",
-    "7cb082c7db7c3429181442e0389f6ed658eff986fa37151adc03849facb6a586",
-    "d1c881672a34a42e54b5474fee8c9ec7aa95eda0693d696a5d53539616e00e01",
-    "b8983152739a1e6f111e2aba09d59b570c1f8df98e4a6182d3059ddcf74743b0",
-    "d9689281ea32bc17a42acd5b6d8783d09fcb32d8b36a47d504372d5355b16594",
-    "dbea99c6d1e06c50ab6f26bb5c7dd2c2b32ea4110229eddb43f7d5a85c2e6abb",
-    "e7b55a457b1695d185f74d43688a500e300d9655d8c70370d31947841d12b448",
-    "132303131fd1174d2492fc313c16d39afcc61efa3483000fd5e944fd4e8af842",
-    "aa5c21680ea6c4eb430111b8728b25dbab934f94d88166614db663b5b0545870",
-    "00bee16850296510e235ef2c30a7de1ab34b1ea24f02e4ace47f56e59e04e5a0",
-    "5c96fa8d06f21849185e354c0d2c9c70bbc1b32fcc97e73c2fbf78f350e7bb54",
-    "4bae068691d5d64a6a1bf25ec4aed8ac0e9d49ca2ec6e2c9a8cfc718514a0665",
-    "eb285d06ff6b87ec8e5f950b09d1d812a396e712a1b0de68982302455b945352",
-    "eccbdc34a00ea820551bef66e58811b117a85c41c74444af60aaeada08519775",
     "1edc1b6b20bf4cb3d3a637628233283e21d86a3d60a9a15e5e852bd94dc5c57c",
     "b1f16e29233670378ed3bea7ce6606cb53c52dc9ca50eb63bbc81b5cdf98e314",
     "bb949f557d156d739a8398d827ef4c5ab2c45bd9d103277f00f5d323604d448f",
@@ -4000,20 +3986,23 @@
     "38fdb40b138e965e6d3033582e6355e4401e10adbc23c8c25c42dba10bcc9043",
     "3bd04b604cafd12d689031237dcbf21cc1c04ce9d3e7ffb65334522bbcfae79e",
     "e36df3f3c718a37d881d2045bddfc9adbffd997e33ad11a6fd09848a2c01dcc0",
-    "43cddf9cd1a3cd6a3406329d0b9959cc4325dd580b6ad1f89a350318e9ab145a"
+    "43cddf9cd1a3cd6a3406329d0b9959cc4325dd580b6ad1f89a350318e9ab145a",
+    "a8060d2f8e6695cfb731cd245e4615b2bf0c9005b47aee85723144b00236ee06",
+    "7a3dc5f82ae74232129e6d5bd05faeed550a3e3583bd89ad2ba567be3165b36b",
+    "d51f213e565d26482642e3d05afc87a303e9a783ead6d8d2d1e6788e2914fd0e",
+    "73ca4d793f35198c2db0adcd749c8d3d28f6107b8920aa79b48d353fe8ac85f6",
+    "44e16d021d0ca3a46fbb176964ee97b36e6f7d5d55e9e7761d6483df5fb281d4",
+    "47f33e0b1260f0fba49217ddf23afd46db645ef6fa384bdbdd5cf7925dea373e",
+    "7b561748d94e577f4801656585de697d9fee8fcf02c9809c0111e60daa78c288",
+    "94bc38784ce7cdbe7b2bf6d1da80524f7243944acab56bc34d8383b9e2484f48",
+    "993b40e459b9d3c0127537c7fc513c2215729d9a9f04db9b1b3a896635ddf3de",
+    "ec6be14fb5b42a97b509c4e9c6e493537285cd612b31edf1e1eaa3bd9dd40824",
+    "e225b8ffef8f0a468114a473f4162d418238938394b09dfc91e4b3a7a56ac15d",
+    "87d4d793ec7da103b1963e4d17564dc8405475b9423e8637b977ce0b0c6bae37",
+    "02f4a5ce1a215443ae63d79e8cef2dcc15bea2f0fbc6e4e16bb8c84a333bffc7",
+    "25bc4623282b0812aba934056e5be311709c0c0131c9bec71e773951f13153c0"
   ],
   "title_hashes": [
-    "3180b1157619ea2fa0c96df14e3585bbfa764bebe25605ea1d526c5dbe78b3dd",
-    "7a6bfe736e41fe35b81475cc418ce9c85018bcc2dd9d7c673ee9666c085c5702",
-    "f2b46b7eea6b49f81788ffcd469d8f576fec11daa34c95938040f865e5a3cb53",
-    "b5f9b7e74cfc243f357616faf91006a5429224acb3104bccb981d9a09136bbff",
-    "6cb811dcef392e61ac4df7588181eab60550bfb408b52b7ef346fa8efafbcf30",
-    "959a93c4b801375b8a25d1beed097e8b55343f79d2cfca5fce0e8226d3574b0f",
-    "c907e07e084c589854aa34fcadd9a2319d7db81b912a2e009476274c284ab830",
-    "5acfedd4c264e779057044ee09e8e375595f9f98127c259b54a2c6d72471965a",
-    "0438e0fd79acdbdaf4d911e49a3f972e8ece4be95c6a92d212a296532d67c361",
-    "c24685011201ae652d9ed873369d63132e01299ba859e1a0a21b0f3d313be6e1",
-    "e2fab098fa788b3be5d08df5961206287391d58bd9ab0db68af0f8b189ae6367",
     "08f124355ccb518f595ab044f4082d41a99ad6b6065dd3c8400924e63411d818",
     "813b0b8292d1a1b39bc72b12b7dc05252b8fbc3457ca9789b7ded0a5a6aed22e",
     "964dbe33db31bc32be28d3a54f535f2ccb94ede92a905bbc3302a3cb95ef9f7d",
@@ -8002,44 +7991,20 @@
     "10dd5365598904197e80d59f52479993640f3eb25ee3382350cba1923dfea3f8",
     "2dfbf5177226376ec31b7ce7bbcd580a4ed44de9fef5ecfc84ce4b2e974499c3",
     "59c7e502d44ae37bd5115204ef1718025be11f0b8bb341f062f5b99f5eef7582",
-    "4bb5571e36a77e2d04d1eb08a09b7ba235f71b8d90cf5d479e7972bab245e5ac"
+    "4bb5571e36a77e2d04d1eb08a09b7ba235f71b8d90cf5d479e7972bab245e5ac",
+    "f63a5930476b1bc62d7795b2771929e1b32544de7c432c07172b59a7274de112",
+    "ede7f35e99fcd07db9223a299aa3f1d832b8d8bb3ce703f187c9a6b5d876951e",
+    "56239ed60117f215d67a4f0234708083315895c1a5c5e86c5c8cc4e72f2e3a5f",
+    "77c0597e4ef5b9b89fbd2a2bccdd999d1e834d3e2ce8654333cd32b01ce08171",
+    "98a29a5bf863f9b14992e75d6ae82af3cd527b48783e7fd2fe226ca8ce6205e2",
+    "281d3a46039dab7bc681f442703465bb4f9a44bed5b50683405bfe6a2ab50dd7",
+    "8fc06f353691f8e820a2cccde874350c2f5621b711f45f702d3b786563100280",
+    "dcdd73e6494bd509ac9fa5ba8a1006e177905cbccf91329e0db3c238b42a5504",
+    "1016ca6144db605212f99656c2baf54cc833fe9647ce1c1e6aa817ea1af81f99",
+    "9fdb1f824525331adc3fb7190cf72f1133b528d2f4463cb0b0c250f609c72d59",
+    "0a2445b75d63510b29be0dcaaee117fa38775f6b2f3857bd5aa5b0aa1187befb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도",
-      "title_ko": "트럼프, 中 겨냥 반도체 통제법 서명 예고… ‘느슨한 이행’ 가능성도",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/25/EE44W6PUNVAPRMVOWLGYM4I6HI/",
-      "ts": 1798158923
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "GOLDMAN SACHS AGREED TO ACQUIRE AN 81.5% STAKE IN SOUTH KOREA’S TMAP MOBILITY FOR 600 BILLION WON ($449 MILLION), VALUING THE COMPANY AT ABOUT 730 BILLION WON.",
-      "title_ko": "골드만삭스, 티맵모빌리티 지분 81.5% 6,000억 원에 인수…기업가치 7,300억 원 평가",
-      "url": "https://t.me/marketfeed/1101870",
-      "ts": 1798159012
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美国总统特朗普：刚刚签署文件，对无烟煤进口征收100%关税，这将使我们的煤矿蓬勃发展。（新浪财经）",
-      "title_ko": "트럼프 미 대통령, 무연탄 수입에 100% 관세 부과 서명… \"자국 석탄 산업 부흥 기대\"",
-      "url": "https://wallstreetcn.com/livenews/3220637",
-      "ts": 1798159474
-    },
-    {
-      "source": "Reuters",
-      "title_en": "Japan plans $2.3 billion rare earth push at remote Pacific island",
-      "title_ko": "일본, 태평양 외딴섬 희토류 확보에 23억 달러 투입 계획",
-      "url": "https://www.reuters.com/markets/commodities/japan-plans-23-billion-rare-earth-push-remote-pacific-island-2026-12-25/",
-      "ts": 1798159866
-    },
-    {
-      "source": "전자신문",
-      "title_en": "스마트라이프위크(SLW)가 6일 서울 강남구 코엑스에서 열렸다. 개막식에 앞서 AI휴머노이드 로봇과 전통예술인 합동 공연을 펼치고 있다. 이동근기자 foto@etnews.com",
-      "title_ko": "스마트라이프위크(SLW)가 6일 서울 강남구 코엑스에서 열렸다. 개막식에 앞서 AI휴머노이드 로봇과 전통예술인 합동 공연을 펼치고 있다. 이동근기자 foto@etnews.com",
-      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTVo5akNWcUdqU05yd3hYL0RTSzFmMnFqaXVYVm9KbENReWFYSnhlbE8rVGJCcnFaZS9HcCtMa3I5dzFtME1LcHdyWEhrTWN6R3pERUZQeUNNVSsrK1U4OGZNM1V6ckovaUhPb1oyMlB0SDgxYmRsY055ajJ4UytBOEpyRW5Wd29BWGJKcUM4dzYwZk9IOTBkVjEvRmJhUU9UWDFRWkRiWkhZN212M3R6allaZlFIQ2FzVnMrbWFTTDRWU1BteTlRRTd5dEJDZWdrS1JSQ3JQVnhSd2pua1JOdGVUaFc2eTlLaFVWdldVM1Vyb0JoMUtFdVRNV3FQVkFnS3BBWnliYUdHcVY1eDh2WXBuZCtqejVTTjZCeDJSdzJUTWFyU2JLTjVCV2RtVzdvRFZlWEo2VENDbUVHRUVNWW1VT2RHWU51dEtXWE9CaEF2NUFvRU5TcW9idk5zRzFWVmkrYXhkem1icStPVWRCcGdWMW9pSVlHQ0lUSkxLQitsK1dTMnVxMGplNytIRFovWjRFVlFuSTFUejZEdWNCZWo5MmhTVHlyVTVpWnBnUlQ2dUtDK1R4ZngwQXpMMTNFcFV5aEdXdVNCRXQvNWg5WXFTQW5oNGZZN0hqTmczeCtXRFJNTCtvY09Eejk0ZjhDYTRpamhoanVFYm0zenN3Z1RzbCt4RGtyd0xQU1VwVU4rTitDZ2EzNlVBUXdESUNoeUNlSnkrTFV2bE9Zb3B6MWFERVRacnc5Rk10WFZWcWRsOXZXNFFOZ0tiUnVqVkl6VVovSExUNWNlV2xvSFlRU1h5RVNXSWJ5TFFlY1BYNDJoSkFMdTdKK0g0MUNpSVI2OUl1cDY3Zk4",
-      "ts": 1798160348
-    },
     {
       "source": "한국경제",
       "title_en": "시진핑 부인이 입은 붉은 드레스…아디다스도 주목한 '중국풍' [차이나 워치]",
@@ -15004,6 +14969,41 @@
       "title_ko": "국내 우주항공산업 매출 13조원 돌파…수출도 33% 늘어",
       "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94521",
       "ts": 1798432991
+    },
+    {
+      "source": "전기신문",
+      "title_en": "오티스 코리아, 코오롱트리폴리스·롯데캐슬아이비 등 42대 규모 승강기 교체공사 수주",
+      "title_ko": "오티스 코리아, 코오롱트리폴리스·롯데캐슬아이비 등 42대 규모 승강기 교체공사 수주",
+      "url": "https://www.electimes.com/news/articleView.html?idxno=376697",
+      "ts": 1798433020
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "강스템바이오텍, AI·오가노이드 융합 신약개발 플랫폼 구축 추진",
+      "title_ko": "강스템바이오텍, AI·오가노이드 융합 신약개발 플랫폼 구축 추진",
+      "url": "https://www.news1.kr/bio/general/6400270",
+      "ts": 1798433022
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 모태펀드 출자 심사에 AI 도입...2027년 첫 적용",
+      "title_ko": "[단독] 모태펀드 출자 심사에 AI 도입...2027년 첫 적용",
+      "url": "https://www.mk.co.kr/article/12244076",
+      "ts": 1798433024
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "노동부·경찰, 평택 창고 붕괴 2명 사망 파운드리더블유 압수수색",
+      "title_ko": "노동부·경찰, 평택 창고 붕괴 2명 사망 파운드리더블유 압수수색",
+      "url": "https://www.news1.kr/economy/employment-labor/6399935",
+      "ts": 1798433146
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "‘Might Does Not Make Right’: Bernie Sanders, Chuck Schumer Slam Trump’s Cuba Threats as Democrats Warn Ag",
+      "title_ko": "샌더스·슈머, 트럼프의 쿠바 위협 비판…\"힘이 곧 정의는 아니다\" 민주당 경고",
+      "url": "https://www.benzinga.com/news/politics/26/12/64443387/might-does-not-make-right-bernie-sanders-chuck-schumer-slam-trumps-cuba-threats-as-democrats-warn-against-another-illegal-war",
+      "ts": 1798433149
     }
   ]
 }
