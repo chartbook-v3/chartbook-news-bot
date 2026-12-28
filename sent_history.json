@@ -1,19 +1,6 @@
 {
-  "updated_at": 1798438315,
+  "updated_at": 1798438466,
   "id_hashes": [
-    "cd0969766b69662ff6f8ca69763117200b50a099d1479e3336f38dcf702153fc",
-    "a82b5768763472fc9f4eb1b0176929da5165dac75926266febcc42b95cc5ff47",
-    "f70605ef68a9be4d1e894df384d10887b28e4f3ca1bf925082d3fb7c7397f59f",
-    "e66f4d2006d036e5789517b02977c0d137c1228c2f2c5ea81aac7f019c245192",
-    "6ed313e19fe4ebb1bb913041f46a71d6a06b11a9c927ae218be47939ae9e8d20",
-    "c7f67c3d8804c0c3134c2c725a0eaed8b5a742473f5594f6464fbc3b6ed37962",
-    "8cf2d095e23ef84502e84f521b89c719b77dca016172283bc4230b4518b52f02",
-    "14abd289cda50134f6273704009880dbc7d1811153c8a18ed7fb0e70ef54d90c",
-    "dfedc44b6824225795c95aab16da098823217aac20029f73544e614b81da63f8",
-    "243b1047fa5d9ff6815c6b4ce500194086ceb6424ff9119f1bf179090fb8e63e",
-    "cd83d6066528191e9db257f93ea472f4bb213c13940471449b4d3d73fe8aa3b6",
-    "37b5af4bbbf611918fb895e92af18c399dfc15c688c00eb22768804a9b8223f1",
-    "f1596aa6edc5058c1e330ef3f63955ee92e9d0ed3aa8fdef473fa7dc016041e1",
     "29d4efe21eb1ef5c3b00e68561a20b844e91a9ee9a0ac4b42004dc297356a190",
     "8190ee68082445e02d6fecbf9cf52c564aced90b733bf27c4d00a59f873cf85c",
     "c386c21c1b1eab88ca3848ef036b2c2770864134ccca19dfe49ac078285460a3",
@@ -4000,23 +3987,22 @@
     "b0dbfea03d2b381268d3533072ee41e3e530f0c63beede276f1e507c0d4122b9",
     "babd77c3a5577994bed16222d72bee70820500f7e26683572022b6362b6aa587",
     "1ab701ddba52ae7d099adbe2397376b4b099ce796e0f7af6cb6ec2e0a8cf8e77",
-    "fcfcba7c7d0aebc210f97ad9b89f470808eff471957df080be78e69d0c2b2730"
+    "fcfcba7c7d0aebc210f97ad9b89f470808eff471957df080be78e69d0c2b2730",
+    "ac90edc485481b81d5a0ae4e207d7788ddc420e71b59127371984c8c0a8fedb3",
+    "0436f3eb3129464338ee153dd4fc66adb1fdfef336eaa56d76e1c827e237d6f2",
+    "dce2c9adcaa4fcbaf20e5c9493dc6071096a6c46b17fd0cce35c9bea2cbde166",
+    "20c84b40af3cd906c381f7bfeac570d906492e37b1e4cc909755869c889e460d",
+    "df0211c257d8316edd0e9f6b3f26d48631527e07ca3c656a0d3b69801399ca56",
+    "3248b82a3c3b7f67e0dc53175e39a7f859c05abaf19d7881ff9510dc63ad6e4c",
+    "994672d80a2c17e602e5396c19f70be14b06f1f101070adf09783502a6975747",
+    "ee3825ce0100c1ce0b3a1061a9d3b33aa9d1bd1c6d102f33936dbf53ebd20955",
+    "d219c750630b9e86124c6a5de4c48784c7dcd6a7c41a090b57b2864d17c9c85c",
+    "ec4472d9502faa052de39a5e8be94b5e13503c6e8ffbbde0dccdd3a94fd10745",
+    "4ba24a30414b30a02ff52c0182013fdf3fd32c468a47a62e9b463e2b8898d13a",
+    "8fa461174b495ea710c6b7cd17c388c5dc05803f4da26c6e7fff7f5edf8ca5ee",
+    "355c89787247b31e20656d2f5f2f850a75cd19d2dd040b9d7a3f3bfa3f9a5928"
   ],
   "title_hashes": [
-    "b72c84adfd745a4038ccbcb325340c59cfe75cdacb1807164f5c9e41c947699f",
-    "88d5f66246635a1e15b9663dd85a5a32be852de2e8d271e43d512903915c958a",
-    "bebc88b5f1086fa8851b49a4c6d90cf743ab84a29c5777d5cb85048c24f966a4",
-    "dbf0f39416291b50b54d84c3d759cbb1622c1a49d799ddb3cb78a0cff1595067",
-    "b28ba564b3a5f8972f460a1d4e28e256f3d4ba96fd1f9d657b175872b774c25d",
-    "8db7b010e66fb27c904d0c32a2b88c385fc3a49afab5440584f4a8a380a7ee3f",
-    "6d1157ebf76bdd91c5ec3e42127d3269643ea4c9ddacc96dab49a5357204da79",
-    "1e0864f94837327fe5c11bf78142283f0301392dbfc665c26a774d77e56890fd",
-    "4ef7f55b43b453e18768d9965f3474c5fc9f3ce5cad15854d34deb1b7300ec55",
-    "4c582f2d1a84b535d78ca0e56a161d7da86808f492f545f9d1d152f57235f6d2",
-    "bc463afd80a9a72396ec9b69c440a3d2929fb82ff0caf67b0bb48032e22f87e6",
-    "789392892920d5b3c272043d2a3d2871d2e412b325ed3d2a13d636de1c6fd3aa",
-    "e56300f6120f26f2b4dae97e58ccca89adce7ad4c84ad7f33d0b47a17bbeb172",
-    "2a854426ebc53e8a254a9ff8e4d242963e920db0d293e669668934c2207c6fd2",
     "ddc8b3c93b659e4278ce097cb60bf67003b3b41896dc35748961efc4b87cf4a6",
     "b99eb499ca568c647648c456b276844c25eff6bb137d4c275bec8580142ff67c",
     "1000149d22cacab2b49ea27f77999b0418bccee296dbd86d21400cf0ada456cb",
@@ -8002,30 +7988,23 @@
     "c08360b0396f4803b23d0fb94fe484ea81308ba46a70d9f7bf61ed79bba166bb",
     "7ebd995f45a00480312b723e3c979630010e4275c31a9208d926c446105d7bd2",
     "280d31f8b26fb7bb241165e03828f91995c1f0144249473545c6debf0919ce42",
-    "0b7c5d3390c5dcab58af7c06d5910a23f9d740c4d3cfbca05070e06582606e72"
+    "0b7c5d3390c5dcab58af7c06d5910a23f9d740c4d3cfbca05070e06582606e72",
+    "8e1b752a42c0c4fe74c81e6110b9825790e03712bb45440cafc1050c3a7acc74",
+    "ef401fe1161cf032bc10b4ab4d685a56ae2358b890c51221668913d198425a34",
+    "cd48177cd6dca407707603890fa5e351d92f3b74d11a658f9e84081bfcfeac2f",
+    "ee2b4a48e14ef0a63ec1b7f888d343f8a7d7ef407076814fe6f4e2c7d525dcd1",
+    "46d14a9a2a431e3ac6982e4a108e5ddbf863319e08b29fa67375a5f53d9549a8",
+    "a23c03424ce5c16007e56af2bbdfb47d8494144f6b080af636f8ba3313979c09",
+    "04d781d48a186b49d6efe02d7de8e005655aa9b29573981a8f1591518bd873a9",
+    "bf619e4077fba903de96d97ab0727e67bb9a68a6355c610763affed2235975ba",
+    "1c1c144aeeede263300071be3efd911f50b51ba04d43c8cd3097b99ef0271ffd",
+    "776e1ce2c1bee51fff9a9ced62b166a89a5934ae96d3d6344d98d8395e95714e",
+    "5b321e7f76385e71ceb49944ffaf558a1d3c663011527c6d5caa86cd5218d078",
+    "dfd51d6af2c2c0c55f31e40189da4c643f173ba38efe02c587194f43d27a1fd7",
+    "23eb20c608d4bf860b127265f2bda3649aed4c50f68c02cf5f8423f1861083e1",
+    "69582d00e9a10636a4c16e14411c90f1890945ea6ca8e8415e3d89d5e926886a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "재경일보",
-      "title_en": "마라톤 완주 로봇개·누리호…올해 10대 과학기술 뉴스",
-      "title_ko": "마라톤 완주 로봇개·누리호…올해 10대 과학기술 뉴스",
-      "url": "https://news.jkn.co.kr/post/1195961",
-      "ts": 1798178749
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "韩国海关旅客申报网站遭黑客攻击，约86万人个人信息疑似泄露",
-      "title_ko": "한국 관세청 여행자 휴대품 신고 사이트 해킹, 개인정보 약 86만 건 유출 의심",
-      "url": "https://wallstreetcn.com/livenews/3220744",
-      "ts": 1798178754
-    },
-    {
-      "source": "한국경제",
-      "title_en": "트럼프 “수주 내 쿠바 군사행동 결정”…카리브해 전운 고조",
-      "title_ko": "트럼프 “수주 내 쿠바 군사행동 결정”…카리브해 전운 고조",
-      "url": "https://www.hankyung.com/article/202612252164i",
-      "ts": 1798178839
-    },
     {
       "source": "StreetInsider",
       "title_en": "Wealth Fronts Builds Educational Guidance and Analyst Sessions Into Its Account Tiers",
@@ -15004,6 +14983,27 @@
       "title_ko": "한화시스템, TICN-II 핵심기술 3건 맡았다…유·무인 복합통신 승부",
       "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309089",
       "ts": 1798438314
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Anthropic Customers Plan to Spend More in 2027, Says Daniel Newman - Anthropic (NASDAQ:ANT)",
+      "title_ko": "앤스로픽 고객들, 2027년 지출 확대 계획 - 대니얼 뉴먼(앤스로픽)",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64443526/anthropic-winning-big-daniel-newman-genuinely-dislikes-big-customers-spend-more",
+      "ts": 1798438340
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도",
+      "title_ko": "美 칩수출통제법 발효 유력…결국 트럼프 손에 효과 완화될 수도",
+      "url": "https://www.yna.co.kr/view/AKR20261228109400009",
+      "ts": 1798438401
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다",
+      "title_ko": "킵스파마, '난소암 치료' 사각지대 겨냥…신약 적용 범위 넓힌다",
+      "url": "https://www.fnnews.com/news/202612281510388188",
+      "ts": 1798438465
     }
   ]
 }
