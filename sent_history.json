@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798430340,
+  "updated_at": 1798430503,
   "id_hashes": [
-    "66e29f9083d6942b4823d77d7fc56bdfc4be82869048b24ad6cbc905a3acc818",
-    "0495f88f8f69467c4e4bf3705884acc16cdb83dc666b1575c944acce30bc8725",
-    "f4a1d02bbe802c6574494c9d90c391a73b60ba279a27eaca94bff141b7192e8b",
-    "cad2da0c09d9c3f5eaa62f37adcd5c04ba43c9da957eb59e52fe15320372aafc",
-    "01ba23a1120dae4645aeb4eeef8c21a641f61e289e8a2f806323b96598ee0a9f",
     "c0de0ea8744a199cedf97030ad72c817a7a0898e7ccf3c08592928fc2d515992",
     "c4f494f9b5c0a373693508685119b8c0815860e03cce2f30d6280d858aeaaef7",
     "8551001f16e947109fbf3dde12e767a05b7ca9c21f05ecc669b1ab28589bd8aa",
@@ -4000,13 +3995,14 @@
     "d00eb2e7421f4cbee085d3b7a59b4b245d04fe0b03dabbc64d5aed4f7084358c",
     "33b3268e112309fbf9884a06c0bff4b62d46fb96ff0cb8e0b1888f46c4a9b463",
     "bad782986b68786b5d0258b3f933ac096b0098561a41a0b647bfedf9c04cd103",
-    "a1938aa73fc8757b428065e9f4a215d0b7a26267cc49c219bf5f6ca6c928fca8"
+    "a1938aa73fc8757b428065e9f4a215d0b7a26267cc49c219bf5f6ca6c928fca8",
+    "a8ed03c60dfb0ed7d0f74f885937f1039c02d1cf858cfc4b2cc0d2f5053e8de2",
+    "30f941bed29e1e50f620844e46b3426ff1600bac79c3dbc2d6e2bf8e434f8ec3",
+    "9dc60a73199b05d79ec3bb3ad36bef6102c3bd1b87d9aeae92bf49a188f6db14",
+    "10a67d06a5cc3eac8b46028d8172e7524bb3e5101f94e3bbc6ceea9c12e88208",
+    "34152b1d27b556609395db3799ea11e7cb48bf99fb165414a4b8965b14ff9cbe"
   ],
   "title_hashes": [
-    "0c18f0b069cf7599165d1efa1d82833cc5700b9c186822f6e86732e71de57377",
-    "71d454c662133d8784c00aa3f633d609c82092d9aeb254e611184125d0d43fb4",
-    "3abb9d4ef4ae0b6ae0cfb5adb74f53167a4800669f5f9c998d417bb17b0ee382",
-    "470c73880187e12ee56419574e45000bde786035b32962128414db9c6cd5590e",
     "e530f375e0bebddbd8796a0a884df651fe46435167a18f90faccb50599b5632c",
     "6cab24415a7ad9406647e5a867affc77432135034005a42ff23428bf04d94289",
     "31a0c57f382713d14ddc2a972d34e59ac0fa80e8efa8279ec7ecc673fc470a56",
@@ -8002,23 +7998,13 @@
     "5c61b7b598a9d627fa56412c0c6ab4d900674dc5625d63338f9c78e09145b838",
     "90ed3bb53e3498d80d290f09524a4002cc8b322cbcb4a2ac706b8281f856395f",
     "16249909c4fe023183c88f28a6a5570a299a7448ce871c0568959b5e118c2b52",
-    "c81d41634575c4ec301d7d2a49405d6a598fffba9a74d07fa86b691fd3c0768d"
+    "c81d41634575c4ec301d7d2a49405d6a598fffba9a74d07fa86b691fd3c0768d",
+    "eb5757d0e59640989a1968516bcbf1c1e0f36d927549a45da0d670eaffb0b863",
+    "6e3715cf5430d639eabd7e875b6dff3d655bd56cc800b22a1a710794a80e8147",
+    "02c9bc4e7d5d0384a708177b87888c4cdded0b6600eee4d1d7dd9877c38a5d16",
+    "3aeb9de5cfe163eb420e47d8be8df5d699c64e5079f0649ad98c569f3e590043"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
-      "title_ko": "브로드컴·시스코·마이크로소프트, AI 분석가 최선호주 선정",
-      "url": "https://www.barrons.com/articles/broadcom-cisco-microsoft-ai-chip-stock-picks-bc5415e9",
-      "ts": 1798154371
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "TRUMP SAYS US IS ACHIEVING A \"TREMENDOUS VICTORY\" IN IRAN BUT WILL NOT DECLARE VICTORY UNTIL THE CAMPAIGN IS COMPLETE.",
-      "title_ko": "트럼프 \"이란서 '엄청난 승리' 거두고 있으나 작전 완료 전까지 승리 선언 안 할 것\"",
-      "url": "https://t.me/marketfeed/1101854",
-      "ts": 1798154653
-    },
     {
       "source": "MarketFeed",
       "title_en": "TRUMP SAYS THE US WILL HOLD ON TO ANTARCTICA FOR THE LONG TERM, EXPRESSING HOPE THAT IT WILL BE \"FOREVER.\"",
@@ -15004,6 +14990,20 @@
       "title_ko": "AI 공급망 기업들, 홍콩 연말 IPO 러시 합류",
       "url": "https://www.bloomberg.com/news/articles/2026-12-28/ai-supply-chain-firms-crowd-hong-kong-s-year-end-ipo-rush",
       "ts": 1798430276
+    },
+    {
+      "source": "파이낸셜뉴스",
+      "title_en": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
+      "title_ko": "中관영지, SK하이닉스 차세대 메모리 양산에 '한중 협력' 요구",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qaEtiVEN2OXJBT1pOTnBSaWRNQXQtSk9nd0xoM0FuUFVaYVl5TlBTdkZlRTRLNnNlcDhYWTRUTWZPeHZuRUFPYmc1WUxkRTNRX1hHS0pQUWRJdw?oc=5",
+      "ts": 1798430499
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "조지 소로스, AI 유망 종목으로 애플보다 메타 골랐다",
+      "title_ko": "조지 소로스, AI 유망 종목으로 애플보다 메타 골랐다",
+      "url": "https://biz.chosun.com/stock/stock_general/2026/12/28/MJSWEYZWMZRTINLCMIYTAYZYHA/",
+      "ts": 1798430502
     }
   ]
 }
