@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798487455,
+  "updated_at": 1798487608,
   "id_hashes": [
-    "b0429c717585456d60bf1a50d65b91bf957745b5a2c13cc8a4b4caa349368db7",
-    "ddea5f67cf84a38ccf27ed4a7487bdd07937d06b7bf8938c98ed6a4d749a1b3a",
-    "e00d41f4488b9f4f64c520aceebef9e1e076396b32fd4e0b85322ff5820618fe",
-    "55819d85b152fc03305c51bfaa8f72fcd60781bffba68cef5f491cc3ec099f26",
-    "a7f340452c1127eac5aaf08fcda68d1d3c64dee1a78357be6af6a0baa444597f",
     "5aab6a0375368f2e236c87145f678eae2eaee42e998d2707f73fdb1f6eab994e",
     "a2b0f47853e0acd0fb725e514f6f3e7e4bbe17aa40badb57f4368b2924f876d2",
     "a977d6d305ef9a8dfe2d2a616120c6479151f3374c152cb78a71df0a2c9b91fc",
@@ -4000,13 +3995,14 @@
     "7a820a6534ac6de338d3d3ed9e2618519844b4e0e3a366e489ee0ec01786f771",
     "27d63064a93a326b089243d5e1241fdfdfe0557dd4ef08ea0edf2bdedf841398",
     "e3530314edb311f6c9591293455924e3655b0bc591fcededc6fd80e5540115f0",
-    "755d3bf4445cf35b800ed20b406edabfad40579b555ceeb77f62373edcb4a637"
+    "755d3bf4445cf35b800ed20b406edabfad40579b555ceeb77f62373edcb4a637",
+    "ff14045df804de978df10ca81a5b1bcc5ebf3b143361034e0b5e060a2c907101",
+    "4c1e6911fc7ce60cd41f04e92a6fd15bd7f9e60a5722d70402b9cea72e70ca3f",
+    "b7a3dd83a71dc22332079fb4ed92c46d5744212fcf8f78c0a758cfaeea33233b",
+    "f4b6e7853c2a9dcc55d9462873313fd54eb297c588e7e62ae47efb79c6fb4ecb",
+    "0ad0e7c91da69872f63be015f361d90a23d052e0afbaf10595eedc224b1b6045"
   ],
   "title_hashes": [
-    "27f7ef914a6c3af9ef079fdcbb5bdc021b656c97b14ab480bc26aa10affeef5d",
-    "57d7915d53613a17e18605b9f6e1e24e0e5d524cbfb05f4f3bf7a6e8d0fca846",
-    "3084e549c2f2111443bbf213701bd29dd25d47a1a0d86b43e46ff4be30068d46",
-    "301aaf798cc4defc159f694870be2221d60f46e18af64e81a0a14ac883848dee",
     "0c080d387882eb873f5ce088d96f1a8efb15d9d4d924a0ba108c2e8ed9e10a4f",
     "f8e98ed974557b3ac688c0e2fc799f7f86536977fa3e7f3314a3acc5eb8a35d2",
     "dfd8c83625a097e2a38325671cc3d293f9aad1ddf9a5837f916c5e21660d150e",
@@ -8002,16 +7998,13 @@
     "5da1fffdde5f9a291e3d476e9aa67df605f3677c5938df504b345e630cfaa143",
     "42895bd72c0c2f09aca565ba8330446cc6274c961981f93cd455fa2e6aa0583d",
     "2a0fc20ddcb783aa5c2f007aa8ce08cbaf5d8a1f040e85015f97c60bea6e5833",
-    "9919abdb4e0fcd4868678e8680cc8682c71b536bccd3c481b5c191c3d528a720"
+    "9919abdb4e0fcd4868678e8680cc8682c71b536bccd3c481b5c191c3d528a720",
+    "fd83f706e7812be6a796bf7458446724c57d131c6775249b74c9e1f187675dbb",
+    "28f7dc24dd52072b363d9d55a4327651ed9417946966f12817cc272d94ba6146",
+    "5ed837b40bc2e9d935e8209b9edf68649885ae4610106d6f18a1a5799cb9cd19",
+    "63dec306e06afc4215b8c27326b878e88e9d69b2e1d034aea92c6fd3fd1b9933"
   ],
   "recent_sent_articles": [
-    {
-      "source": "조선비즈",
-      "title_en": "트럼프 쿠바 공격 가능성에 마가도 반발… 밴스·루비오 대권가도에 변수",
-      "title_ko": "트럼프 쿠바 공격 가능성에 마가도 반발… 밴스·루비오 대권가도에 변수",
-      "url": "https://biz.chosun.com/international/international_general/2026/12/28/AUVISPNDUFDNVPFWGJHNZYHW7M/",
-      "ts": 1798408688
-    },
     {
       "source": "The Verge",
       "title_en": "A cool (and free) PC game streaming app on Apple TV and Roku to try.",
@@ -15004,6 +14997,13 @@
       "title_ko": "WSJ \"미 당국자 및 선박 추적 데이터 인용\"",
       "url": "https://t.me/marketfeed/1102553",
       "ts": 1798487288
+    },
+    {
+      "source": "Nikkei Asia",
+      "title_en": "US attack on Cuba draws criticism from France to Russia",
+      "title_ko": "미국의 쿠바 공격, 프랑스부터 러시아까지 국제사회 비판 확산",
+      "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
+      "ts": 1798487485
     }
   ]
 }
