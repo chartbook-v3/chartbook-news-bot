@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798498155,
+  "updated_at": 1798498315,
   "id_hashes": [
-    "e06a06ccedfb0a399b6eff51a63ec037d649a568dab23121b1c0ba720f02dd05",
-    "95efd2170a222672e9a791ca1afae072877e42930ac66d92deae6b813764494b",
-    "81e0954013745fca1569398c9b8cdb22054d5b4bbdda0d484ab450007d51d7dc",
-    "e0853308700612377f8bcc20fa8ad462f441c1eae3eca3bf1d4588ca4d0930c7",
-    "89810b65be9eac3d9ade0b7d73f10e2ac95097bd216505df8af610ca6eb0db82",
     "c8d4da3f92832360b25f0d2c62ca8599e9d0a28c3e36cc8810a1483dcc15aff2",
     "8d8c3749c7bf9ca7a4398534d7b6adda42b0a2b585425b30dd0da38b16c6c614",
     "fa989cc9fbc80fff5fca1976aa042af71a48a3bb54c2804c00f23fcccec6cf91",
@@ -4000,13 +3995,14 @@
     "bb3aaa109ccdb5a7db3948d20034cedc70465416d862200d755e67b0866617cb",
     "1fb0c4ea7b4782994cc7f7e045f1afad55e302b5a723fef17092e9448305079b",
     "c72df950c5666584f0ee294dfd5ced7c370b251c205f17d594b2821a58c05f2b",
-    "3d022f29df6590996fa6e3b6b2e89776e26cecb6ab86e6697a1cb40b53607f76"
+    "3d022f29df6590996fa6e3b6b2e89776e26cecb6ab86e6697a1cb40b53607f76",
+    "9dc073c799deadef41c9d70ccd64d8acef6e39a140191229adc5c53ac9e4341c",
+    "efe91441b20221b2b3d15aabda41a31dbd9aee30165e3eaecdc4e37d740ff668",
+    "578dae17e505f2a3d85081d72ec861e373764adb52dc75ce7aeefe5f37e80cec",
+    "4c9d76a25e2602b7b7bec67c1e7cf913ffc2ecd504614140072116e2be48d020",
+    "289c6e8629dc0bc33024323c80ad54c9281efabe611ddf3474654e68be92ac1f"
   ],
   "title_hashes": [
-    "378c77f280ca347aba6e9ee44580c5b7f4a9fbae605e0cfa67e58bf32bc5b837",
-    "0bf46525a0ab69a885950a87eeb381fc7e69014a94f9cbd3b75cc79fb1becf29",
-    "2bd77c58bcfc6786327a750d3622f7943b2db1904a40ccc32eeca2d9054751a8",
-    "a59957028173a5f23150aeef7977aa295390f0d937a342721aba8e35ade479ae",
     "8f7b278b5eb165d42cf75828ba37e6d95307f229466aa87597a0c3d7643e1565",
     "b84c18c40769bc2186590936b3f1d4a326298e332a51ea138a6ee80119bae88a",
     "110005f2a4d9b6cff49f3f029c14452fdaba3a67f6d3ddf339fb8b5e77e15140",
@@ -8002,16 +7998,13 @@
     "bacb27755adb1537838871490266b06c2463cd5c33e2e9d654a04622961dbeab",
     "b0a7b9acf9130bffb91453bc5904c6431878b8066fe1b2a4b2e9b0b2ae7ccf82",
     "d4dfabed45a04d72991148261dcf1c896349a0969415315005ea2ec9464a7dd1",
-    "b61d99d2fadd3527288f0c2e7bf6952f6634b1d264115ae88d84e03ac998e34c"
+    "b61d99d2fadd3527288f0c2e7bf6952f6634b1d264115ae88d84e03ac998e34c",
+    "df1ad7c8c74f1da1e78fbfef8212a9a3bb2c80e0e4638f99347e99519fbfdaf0",
+    "5e8f804ac512a93bf3eb0d51f733c80d0340c1c19cf43e52acd77e2c94b8bf49",
+    "ecc630421327098c335ae5fd6562d416ef273115a8449c8579bdb337469f6e11",
+    "6f3d6cfc6df601240e6c464a25a52e77b2559432e3abc2d8f4b481e5262b8dec"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "코스피, 장초반 1.46% 하락한 5169.61…코스닥 1.60%↓(2보)",
-      "title_ko": "코스피, 장초반 1.46% 하락한 5169.61…코스닥 1.60%↓(2보)",
-      "url": "https://www.news1.kr/finance/market-exr/6399844",
-      "ts": 1798417077
-    },
     {
       "source": "디지털데일리",
       "title_en": "이원진 삼성전자 사장 \"에이전틱 AI, TV 역할 재정의할 기회\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "AAPL: Apple이 정의한, 주요 이력, 주요 제품 라인업",
       "url": "https://9to5mac.com/guides/aapl/",
       "ts": 1798497998
+    },
+    {
+      "source": "edaily.co.kr",
+      "title_en": "[오늘장특징주]엔비디아, 오라클, 테슬라 外",
+      "title_ko": "[오늘장특징주]엔비디아, 오라클, 테슬라 外",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02433766645683440&mediaCodeNo=257",
+      "ts": 1798498314
     }
   ]
 }
