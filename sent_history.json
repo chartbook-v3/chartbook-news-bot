@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798478789,
+  "updated_at": 1798478942,
   "id_hashes": [
-    "4d459091194c0dd1cd144f0d82c96f98e003bafffa124207082290d7adf20604",
-    "cb8ca709867926f3818ada56fe3b8f61cf987f0cee1e964f1f7704b1af9f4811",
-    "8f113c4c9ef4032a5d8e39db811472a120de51e06f09aa5e4dcaa5e3cba282e6",
-    "f41ebf183940344c33b3a12bf9b510f9d0d3718110aed74eb7964bee6ddf13b1",
-    "ebaa2a9c284dbf9d37a8aca125b24b71ab1c1ed8b56d96f22f5e2b8edb8229fa",
-    "cf00d794c0872b691eb858f7893b750a893ee8b8708e637ac7e1afcd9b98278c",
     "52900e89f2726c76880f806d795fc11247a0cc99c810e79538f87b167350314f",
     "8910d0a42d11a885c3d9515eac85c3625fcce51397f24c89bc06da96349d27ad",
     "f2872740883d8ed81b9b63b785cae8abe4c22e0e112dedc0d669ca8dd4951d32",
@@ -4000,16 +3994,15 @@
     "14e97849fe1de2f55ce50548c762f971a22d9a9824b1e1dab23bccf41c82033f",
     "ba2b83538abc9c9b63d1d4ccdea235bdf0b9803e85fd31312368d44177b5b5fb",
     "761871be5717246b7765ad520b6b018be9b1e6c379207c5e47b7090ab02344ab",
-    "f9904c11cafbdeab16007c5531e3845fb9d2fa4876085302547756dcdb4fbea6"
+    "f9904c11cafbdeab16007c5531e3845fb9d2fa4876085302547756dcdb4fbea6",
+    "b0da9cdd0bfbd6fde2cd5caae7cbd584b285f76be52bb6b4919ff295c449241c",
+    "de9e44b6b1ed7a1ed0d8f471513ebc35afbeaa1bb37958f6352d6e7b82b2c11f",
+    "194eee4c473bf73a4200e580676380653a4973997b8779cd89898b56984e4c56",
+    "64095e3a42a2660cb3f5f5e6336952ca09844c1d213f3bba4bd3281744041e86",
+    "7c910ad64e1d620817e27e54befc13d03d6ae6f5f955cca2051181bc416cc716",
+    "2067eae8ca254bce3df218401831276560d3fdcf5926d121660d502af22ae4c8"
   ],
   "title_hashes": [
-    "38a2c6d4f75d7eff3ad7928e23bf351e251abe8596af7dae6de228b6b58ec9a4",
-    "d81cdddb15f25f2ba076b5fcbcb04fdff5d8c7bb5f26d6c9e2c6a03ea593e118",
-    "3a958b5482a4878e9ce6c12749fe7494b4e27af54cdcb2cd3ef164b6fcdfe3c1",
-    "ecbd0b43b820e1c93b05b4181cb6597af281f6efe5a250e1d97c55f879fbc2e3",
-    "d5dc93518a90926e0fe9eacd38edaf84d6781ad8308651b591d5f693ecdfd619",
-    "3cd17ab89ad87244e8019114c5bc8c8b16b5a2d2d1ed89cae3058f0afaf28aff",
-    "adb99c44f0b987bbee06a3658f92af22ef4b3d884827110124c612892c5f63ef",
     "be5e81245bd2b91dabddde33157b97c6d77322566750151edfadaa04c4c7ac99",
     "57a966811b0967a76e8b2df553bcb05c9986d5cfc9ac25eaec3bf26b3d2ab6b1",
     "c9a78b623fde4e5c79f6d64eb04ddca323e6d1e6bb8e2daccd4403a258de0862",
@@ -8002,16 +7995,16 @@
     "8e48e6dc557dc9e1324f15b450b6f3d34eb3e29c394cd617c0b64099042dcee0",
     "82a409887003117e3d136e878afbd9915744f39092efa9cbdce74cbed0d95034",
     "4a35c94ccf425136e9b1c48e53c72bbfa578ae3c6ec1aeb5712dc40f62d066d4",
-    "9703841bccfe7c134cd2cf204479389250c7b9cbc7c4f148973c9fa34854e695"
+    "9703841bccfe7c134cd2cf204479389250c7b9cbc7c4f148973c9fa34854e695",
+    "794c7d96137a93ada3309e3cc4e5d50b2248f6ed56d0bf38a0b25624c07785af",
+    "52b9b95649356b725eecb1c018099ec3c08d881096e855f5537620e2c2edc19e",
+    "2ba4519f5b5a542d19cfa693e08bade33517d5588b51d11f784abeee20244723",
+    "155097a7f5a7f7b27266e7d681ac595b6125c10d52f385541486dd80cbb4b35d",
+    "3c85bb789fea17552fabe88ffaf0b44278473530ec7f54734849b6c432fb41ba",
+    "09ac38bea8aad17ddde58ff368f2f40f729e9fc03c8ea0c2aaf1787ce9e7db0a",
+    "a6d1f4f41a6d7da347290b592c46ae3fd94dea3360999f8a65aa61fdadcb7357"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "TWO UKRAINIAN MILITARY UNITS PARTICIPATED IN THE 2024 OFFENSIVE THAT TOPPLED ASSAD'S REGIME, OPERATING ALONGSIDE SYRIAN REBELS IN THE CAPTURE OF ALEPPO AND ATTACKS ON RUSSIAN BASES, NEW YORK TIMES REPORTS.",
-      "title_ko": "NYT \"우크라이나군 2개 부대, 시리아 알레포 점령 및 러시아 기지 공격 작전 참여\"",
-      "url": "https://t.me/marketfeed/1102179",
-      "ts": 1798392203
-    },
     {
       "source": "Wccftech",
       "title_en": "Modder Uses ChatGPT & Codex To Unlock Hidden MSI QD-OLED Monitor Features, Tripling SDR Highlight Brightness & Reducing VRR Flicker",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란과 오만 외무장관들이 월요일 통화에서 지역 발전에 대해 논의했다고 IRIB 보고서가 보도",
       "url": "https://t.me/marketfeed/1102529",
       "ts": 1798478517
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Cuba’s UN Ambassador Denies Trump’s Claim of Pre-Strike Talks",
+      "title_ko": "쿠바 UN 대사, 트럼프의 '선제타격 논의' 주장 부인",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-s-un-ambassador-denies-trump-s-claim-of-pre-strike-talks",
+      "ts": 1798478879
     }
   ]
 }
