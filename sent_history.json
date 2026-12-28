@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798497686,
+  "updated_at": 1798497839,
   "id_hashes": [
-    "be669df74564d4f22b9cd20e090ea9ac677f53203fb721b1111a192101ffe38b",
-    "4fa501f8d2f7c17063a83b28508fab5ac11ee8aae6e75e28d7b22779cc01be39",
-    "7fb60ff4a4cee97daa83075da8f2a0a429708ba661aa5d07d32102c3d7d365e0",
     "bd522b0b465aa3f40c1de6afaf2ee0aafc1805b0cb3ded9c44950cd1015dd748",
     "20e73309ebfac555981670c5fe967f87d01b76acc3b2e51035f727b40e4bedd0",
     "45805cddc852fd280337ae78dbc9d454754139abc69c5630df053fd0f389a4e5",
@@ -4000,12 +3997,12 @@
     "a9bbddb21596cfeaff0d3de7403a372eb94e233c6a43ccbaea1677d12e8d345c",
     "2d619d4029afd0e16352bbb5b778f9442b756bc6041fff060ddeac7694bbb7a8",
     "e56212e6e28ccacb4b3dc0120734d68e8997bd02ac0e1c9a82e688d99a3b933c",
-    "00ef6fbbe08e4b614ac68d67f58cb2e1dcbf7cc1d0abf532235bff97594cd182"
+    "00ef6fbbe08e4b614ac68d67f58cb2e1dcbf7cc1d0abf532235bff97594cd182",
+    "6810f76595d2590658e979094df8fd34a67e3499e27d08f3997746c0f75f45ff",
+    "bf4aaef3edb0ddc99d49475f3159b3339fbe440e4a917854d7e2b7b00329ec3d",
+    "d6cac22302e54c72d39c99806977173bed3fcc82481f0de9e2430798a8dba680"
   ],
   "title_hashes": [
-    "69582d00e9a10636a4c16e14411c90f1890945ea6ca8e8415e3d89d5e926886a",
-    "b226c91e48015787a2d013cb1fb39f00a40b8890649bffe4df11762a0af01aac",
-    "3438bb68f52c0264906a120b8d89bcc17dac4f428a5341f947350d7c5e5ca5cf",
     "b27a7cfeaf0cc89f5e55f025ccf3db36f787e482749dcaedd14401c12d3a1608",
     "cf3c7ffc6563707a92979872c8060913eecf16c6815e6547eb583ca93aef0608",
     "edf7234509c3958a40d68756c77d6e996fc59f483fcc93df9256cfab9a6e817b",
@@ -8002,16 +7999,12 @@
     "0faeae3f759a49a01cf189ab1ece0567584ebc04c008a739209706af95398355",
     "8e1a862b021a1d2050b839a67684d41438db565241929b9031e73b581f60d2e6",
     "227fa5030a3d52823c75c24755891472470fc13f0e3b595eb3a42b88bb2828ff",
-    "e320b8fee8140bb392c358bd422620ba2f6f5601b1d27da1f1e4f8a2223c5975"
+    "e320b8fee8140bb392c358bd422620ba2f6f5601b1d27da1f1e4f8a2223c5975",
+    "3c99ac7ef8a7c81fe23ad609e67094bff16fdbf5cdfc960557fa17f15a01fdbf",
+    "d6912da717f90d35b990e74d7564160fa341b19c675560226ecb699b1bf90ba3",
+    "1dabe83cccb47fe6621be7da4389c099eb8c4ffed7852831fdeec706f9609fb4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "华泰证券：港股配置上建议均衡 红利仍是底仓",
-      "title_ko": "화타이증권 \"홍콩 증시, 균형 잡힌 포트폴리오 권고… 배당주가 핵심\"",
-      "url": "https://wallstreetcn.com/livenews/3221393",
-      "ts": 1798416746
-    },
     {
       "source": "전자신문",
       "title_en": "AI로 반도체 웨이퍼 결함 찾고 입체 영상 비교분석까지 한번에",
@@ -15004,6 +14997,13 @@
       "title_ko": "K조선, 수주 늘어도 점유율 '뚝'…中 공세에 고부가 전략 시험대",
       "url": "https://www.news1.kr/industry/general-industry/6400439",
       "ts": 1798497565
+    },
+    {
+      "source": "The Information",
+      "title_en": "Michael Saylor’s Strategy Pauses Bitcoin Buying",
+      "title_ko": "마이크로스트래티지, 비트코인 추가 매수 일시 중단",
+      "url": "https://www.theinformation.com/briefings/michael-saylors-strategy-pauses-bitcoin-buying",
+      "ts": 1798497838
     }
   ]
 }
