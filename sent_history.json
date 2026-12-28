@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798490630,
+  "updated_at": 1798490806,
   "id_hashes": [
-    "9e0b0e3ea9200906f8a54f9ba467e7ff2a8dd53e463128584b07c69f2abaad3b",
-    "a298c9b742cd186205cf9d1420147eea1f5940429697ba08c640aac5dbea6ec8",
     "abb21f57a5cde39e2a0805950d0f8e994aeda7cfb3ae1850d3eb00641aea9d7b",
     "b25ccce5c14fd8bd9f4fab70eb63b6c58ba421fc3671420f8a77a84fd5162a89",
     "548d49b4dcdaa6b96cce89dbbb65c3f2f1ae1cbcbe6956e8de34ff89f496c813",
@@ -4000,12 +3998,11 @@
     "231edb838008565b5bc03e559f55f6f6c6b5a09ef03fe38b76521c8e34018e8c",
     "81da43c7e9275fca08d46e40f266e4947e93afe6faf63874d6e7633f5453815e",
     "a9055d832cb037772d7513f70176722af284367e0e2b9f069957f3d160b93a3c",
-    "5c7d688d2b7ec65a3c94a33c60fbaeebd75b8a8eae217a7d04d5bae95e79dcd8"
+    "5c7d688d2b7ec65a3c94a33c60fbaeebd75b8a8eae217a7d04d5bae95e79dcd8",
+    "36ffe61f622c2be7f7eb134ed487fd851f8f9ec86e220bf1c7210048e36d60b3",
+    "c83d5697b6696951390edc1119b9f4800e175c76a28092b4ef92aeb2663568a2"
   ],
   "title_hashes": [
-    "7700bde1572ea843a3b6ef191fabca3193e5b7e90099305cd74df49a5d5836d2",
-    "30dc3c250d64c81df861d92711a12a0d09f29bbc30fdcae4380a440d1046ea34",
-    "350a23b666d3c8120c05f6e34041bf4a2eef93c81dde37054745e42ca1885af7",
     "01eb7c828cc2f846de422cc26330f001bd93b70570edef9c812f737c0be7fd18",
     "aa83ce5890d14e86c74494adb34c26e5bbff15a16e4bd80418522a554f68c73a",
     "96a046352f8dd0d979f10d4cced67593a2924595f153ac9c1af3f6e4336cdc93",
@@ -8002,16 +7999,12 @@
     "5a67441e790f2e97523b25de58f81e1b4ca900eae7d3e7eeaa3e653458836cbb",
     "558842bb9b8708d0ba08fc23f7fdaf488fafe79ff5afa936bbd36fbcbdb01708",
     "e4d87dc04cbc9ac207a38fbff0b5b9c66ef268cf71723c410dc7359b63c17acd",
-    "8b83bf040883864aaa3771c96719d9137242823991f28b1f2040ef318a16c645"
+    "8b83bf040883864aaa3771c96719d9137242823991f28b1f2040ef318a16c645",
+    "248c33bec4299145d043d09fb0c17de7615422293f821ca89f1f41b26d8a564c",
+    "f16b160506ea3afdbd09a6e72e2dec2eaacc790d55218e270d084cc9886eb243",
+    "ae38e49975ed81b2f192befcb51822ba267839a4cc14ec068ac992884d5a4cb1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "금감원, 4대 금융 은행장 인선 집중 점검…농협금융은 제외",
-      "title_ko": "금감원, 4대 금융 은행장 인선 집중 점검…농협금융은 제외",
-      "url": "https://www.etnews.com/20261228000014",
-      "ts": 1798411139
-    },
     {
       "source": "조선비즈",
       "title_en": "하나證 “농심, 4분기 호실적 전망… 녹산공장 가동으로 내년 수출 확대”",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 필라델피아 반도체 지수 0.5% 상승, 장중 최고치 경신",
       "url": "https://wallstreetcn.com/livenews/3222034",
       "ts": 1798490414
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GOLD IN FOCUS – NEGATIVE",
+      "title_ko": "금값 주목 – 하락세 전망",
+      "url": "https://t.me/marketfeed/1102564",
+      "ts": 1798490742
     }
   ]
 }
