@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798477791,
+  "updated_at": 1798477951,
   "id_hashes": [
-    "72b23f9423da8c3390d6eba214aae123d181a385c9db9a39a0d1ad19ef6c37d5",
-    "ba3dbc3bafdb6e8df8575d3b693e8f5062ab43642b24749f7fb5f7c245208683",
-    "c73c5021b8183e241abfafe797d4045d29d5d19d7111ebe4c1728c118ea487b3",
-    "d15c1f95c3641fbbec5acb8d4b8b284f523f7968f5ae3b84ded3a9bbf9d8ba2e",
-    "efd9d945c0df8117d1a15e9597e7f4eab62933b68f0ee6c9fba7ebdea255cb52",
-    "bf04a7e0b06aba945ee85c6bba87b450313963d2f54af385567a02502bb5e3ae",
-    "b9269f2d93ceaefaf460499e932b9051360e6d8f9c865955442e82837a2f1b9a",
     "fc32e7f07dd1135dad4c10453e3814bd64475bbcbd418e372db033173b04c310",
     "388db880508a84c32beafcc6a4b6c643accc0b9591f2daabec2825eacd951130",
     "7952f87fbd38803780e25d5de32e643d772b56efc3ea40b356c0d01ba6d02651",
@@ -4000,16 +3993,16 @@
     "fc03199f21dc0788cca62a9849e693662dca0b34b85d7b8eb50dbc711625375e",
     "ba1f3de6dae2179b9c5a245f0ffe754567ccf6f65ee777c369be5f0346a9ae1a",
     "432c845f68463e266e7dce7883d990ed4287ff405eeac196dde1f034f7d29593",
-    "c2cf6333bbe3ab09c2f9e996fe3d6f005510035127c1a85abfdadea4e17c2d9a"
+    "c2cf6333bbe3ab09c2f9e996fe3d6f005510035127c1a85abfdadea4e17c2d9a",
+    "318881caba2df0fcafd5819815ae433973cd72ce30c84aca331a6b96c125ede6",
+    "f424f68c65d60a6360a0bbcf48b6697b8ef932b5413e63481395763e66378070",
+    "c00d210a3bd5b04b38e1fc2f635cd65be1a236303cc554187846d1587adcadf8",
+    "a8382ea58cd2c38f8ce6aba5ce2d777896ce5dff3b83a771d4c2673572783f81",
+    "8053d8f0934d9becbd0e3d2ddbe6e6d3076dbfebafd451a1350bbdea8832e33a",
+    "47b8de92a43ff4ead828973ff7756ff975f97c4ca16cb38ad6db91678a4a71a4",
+    "8cf6abb80d94b9b92b2614b3146e54a15b60f092a35b903a01f90b465a867524"
   ],
   "title_hashes": [
-    "ec98a3a84f9dc059a6844d1d5163d1cc94777354ec8b3e21a58db153e4f46a55",
-    "b3e87b9777ccb51844b330183a248733f2a019f6d323008cdd3313e0256fe919",
-    "6b586fdd428fd7a6b2b238a8f9e3bd7632867a3ec9446002e48c21da316a68a8",
-    "d8b7799dbe188c0e957de5c7ded4fe123be3cb31124eceb0654838dca0e93d8c",
-    "fd2ccbeaed1c53ec4e94d0c289021da17565ed57cb650a78a1046a4edf2ffe0a",
-    "d3ab81683fa2f13d48278309b37f776943201b1d865b6293d8ca7ca2e28b6710",
-    "648b22913b949a873e743acf313884f3391204d8e4c815e57ea92f077ea7f781",
     "ccb23cb93f2f556f18867a5bcac40471e2cae428c99429b5efff1294df4db751",
     "f46961f0f9f4159cd6ddfb684d309528a6998ad7326894bf31e0021e0bc228c5",
     "97cca98255149cfce7342fd868fe2d9c144a10d4a94d7510622fa18fd44ebc33",
@@ -8002,16 +7995,16 @@
     "6d295ecd7c533660ef001c10b2a2cbe35b88700fcbd7bfad2d0b76926f4aea6f",
     "87e88324f208eb91575d526d12d25cedf7197bf9e56b357897adeee4f4ca69c0",
     "3ee7e1a7fead1e34dccaf6339890285acf48837613b4dd75dcecb3ad4f595416",
-    "e016df3ce97cb96135ba442e14d8807f7644b26bdd113c9135240fe504c6b6e6"
+    "e016df3ce97cb96135ba442e14d8807f7644b26bdd113c9135240fe504c6b6e6",
+    "ff9647253e3d17087de4f3230aec911c7a52a31319ac9ecc88f701830694dbf2",
+    "44b098ac02e4596a3df8e2105d76978cebd4ad735c63f1ebdd44ab543835e470",
+    "2e645624282be37e608554d8d5db0c4d29ea2001683430e7d45173d989d80fc5",
+    "7f888aa47a57abd84a88e4913d06ed79bfc57424abcda6e8bdb4ab009992e3e2",
+    "ac11f45a92bc59cfe3e60e8112e1d25925808aa520936d8e65ab0a01db189c6f",
+    "efceec935ef24b97e9ad060e4ecd90a3ea2479197e02dd8c555d885d089d0aaf",
+    "6e0da21f72ead3c299f54d6f8808d2f8ad964b6dd2fe81a200157181a11bee6a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Nikkei Asia",
-      "title_en": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
-      "title_ko": "중국 딥시크·문샷AI, 엔비디아 의존도 낮추려 화웨이 칩 도입",
-      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshoot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
-      "ts": 1798388501
-    },
     {
       "source": "전자신문",
       "title_en": "엄교섭 경기도의원, 용인반도체고 개교 앞두고 '통학·안전' 5억원 확보",
@@ -15004,6 +14997,13 @@
       "title_ko": "일론 머스크, X 팔로워 1위…엔비디아 젠슨 황 순위는? (테슬라·엔비디아)",
       "url": "https://www.benzinga.com/markets/tech/26/12/64457429/elon-musk-top-x-accounts-jensen-huang",
       "ts": 1798477789
+    },
+    {
+      "source": "로봇신문",
+      "title_en": "美 앱티브-윈드리버, 엔비디아와 협력 확대",
+      "title_ko": "美 앱티브-윈드리버, 엔비디아와 협력 확대",
+      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50317",
+      "ts": 1798477950
     }
   ]
 }
