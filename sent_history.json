@@ -1,28 +1,6 @@
 {
-  "updated_at": 1798471767,
+  "updated_at": 1798471948,
   "id_hashes": [
-    "93c0cccbe1dbf17c28f06f8bea0bdf56dcb70965e31db0a58c7cee7718ba4fd7",
-    "f4a3941fd7c3ab3531014bbdd8bacfd85570e3630ff7f9d2f5e546d72bd3d6a4",
-    "435e7b3d74cdd65b4d0dbebc459a2865a0e3cae19614bc162bc06453cfab4f0f",
-    "8c43db4e28078512100e5952edd8bbebc191c0a1c9c540840c3f92568002479f",
-    "9c3074486d4995e98854580d89d2a7204d4393dfa6ceae14b31e04d24a692e2b",
-    "7d51b59e27e1449ad367301c2bbf1a1368e0084a23f3dd87900e5278267e469c",
-    "0369987017039c3108fe1f2deb185638ba7b1c9442d4b3060c1d36d3eb15d038",
-    "8c93497a5491a416d25fd32ae3ab2d75eeeb155d654e65e41f42edb2fc1d7dad",
-    "2a8737d4001b8b4167673d7924a10c340e5f03aaed46e59d08e071c9b670715e",
-    "394b18a864d64c6f2cc596c74851f3ff890000f5f5d58f8227a9baba1c4914ca",
-    "0aa9f5c5afeeccd4af50e034a18eb82524613b8c5ac5d620002937065120e7c4",
-    "492c93192ad84622127079c91da61a8f1a7ffd75ff09490850d0e6f28603eee1",
-    "656ffada533f9c1b1c6a28df3bf07f311efed5fa82249cac592a49f4c0d705a0",
-    "ce54f1e22d07d3a36e002c4984fd112e266a14ab48d4b13321ef616052221185",
-    "12bf04a58bc86a0f9b2b1a4a0c18405ebd9b309951ec567b73d07011c87fcb1d",
-    "18ba2c1699174895d6eb5515782c9a58a6a4b8615109b0c63825b78b5f2d7110",
-    "45cf4dedac6370cb06194bdbcea1cd2330cb0a794ca98649e51c28fd76b1d918",
-    "76066a422355b2958645fd39b40f0fcf36dde9d4ca83ee38d14abfb41768ad50",
-    "f541d0eb2e871f217e989cb4ae14ebe29d756ffba2147dc5bf1ff789d67ecdbe",
-    "64337ee3184ab157a1d80114cf7badb93c3ec5d92a9f0d75c65c85b7450282d8",
-    "94aac9bca59b44ccfd801dc2f8ae5ade2811d5a3b78a6b09edd62d8961705d07",
-    "392d27c0d3795312d48fe677304eb55336e20ac1dcd79bf2eb91409f24504b40",
     "96786397de238778b1fd36120cfc3c4f9d4a3d51cd48891f3599819cde5efa70",
     "9ccc2100ac72fd4f9dc2079cc82f4ee4e51f0ee3441a49a5f7edc39a4cbcf7eb",
     "ee6c662271345e9b73fdf22f76486e8408259aa84881baf55420ff0c6427e478",
@@ -4000,30 +3978,31 @@
     "76869b98ef7e936e94c0207a3a530b4140e18950d1a1b7c6b40dc7793214fc9a",
     "f67e2fa4f6fa65e6d0c3d871fd5fd99aba0e1d970f59c97ffefa472964ab3900",
     "0586e097052fd18b3c5487f8eaa40311942bb765620e224898102c51ebf1b1c6",
-    "c2433e169f2fa30ad273ba972c83d5bfbdf7e487b7286fb9a4a2bf7489349b81"
+    "c2433e169f2fa30ad273ba972c83d5bfbdf7e487b7286fb9a4a2bf7489349b81",
+    "3c3fc6bd83a801292e572fb6c8ef87b92292ae76ae0b578f82514f1457b6aa96",
+    "5ae7f444c637f422d1ab8d103f6132e3257a77d40bc906c406edbedec7a694b8",
+    "8d7d50ea4550bf6f2adb023826a7240cb26b44363fdc7b8745c77819cd22b9f9",
+    "633a92645fa6984ee525027a17a9912057aa7695e0f86c931c096a2925f817a1",
+    "237e965a00e6db2ee6e7ce3a5b7d93c3d9caf9db9a7a72a202244f859a8efa15",
+    "e5aa775aa6225862ece8827163b5341d0b5909f65e8573c6d80068cd28bd32c8",
+    "62c0e50a7b5c562873c1f757a0b752e345a1b36fabe7f3e8460474acd8c7e761",
+    "008e5e04154628253dc36f237383f74474621e4dc18af75b856bcf12dac0d785",
+    "e4ef64c4a09ca839297afe7b3329c8021115e472b00449b24b7d4a989d452af9",
+    "8e3b48db5df25855deeb55e1f9ffc14b0b631c3dfc6c5c8d545221ea453ffcbd",
+    "39976a0342fa31712fb6e64d8ad7441d30f53abfdb29d6755e00373c0837c9b6",
+    "ffed828a139a499556f5f38fb0448c67737e2a88e5969517f2373474cb525993",
+    "8795ba22ac980d52105a5b4c89f23c1c535f80564d4fd6f5ad35d4eeaf47dd53",
+    "8b1a0c20998c2c674a4ab752e6db21a20a912637a4e2c712f86e4e1ba12ebf17",
+    "911332ccb787114e89fc16bb9211683e06a6c5c6b7b9234081f008bb120e481a",
+    "7718864f81e45810cc5c877c6a8a8ed37e19fa497e471efd6c25958eb556c873",
+    "0b5c91b7b6d72d390f52d1009dbdedd70ce9cea4d377b0730c2fa66e22874a4a",
+    "74f8422a428453a4b08485721a002a23489c73e054a27f2d71271dc4a2b2b63c",
+    "87c7d074ef321b625a7f6a304cc8f8e02bc19a1ae503578e0fdbb5679f4c873d",
+    "1bcf5dac627d483d1771ce88c53bd61e4096e3ee96fe3e0765a0f91d45b7cfa8",
+    "b3416e907d385414c9f78f19e76f8dfe97391109b3d62ddd63f158e21dd267e9",
+    "5fff8c9e11d53d076df7488437e73041be508638b6066f4a1c2b6cb7efa91baa"
   ],
   "title_hashes": [
-    "5b0e9711dbffae8e9442124808669e7abfad3c79280354e62311687c98612eee",
-    "8a8e87c5fc7d5a0aa001c23bd2091e5c2c47bebd1d6d512b812eae0c69803824",
-    "81042fc35a37de9a3368f514b4f767a25666fe5dce7863b8a9436b2bd978da61",
-    "578b86e6dab96ce961adf59db921747b777d77d0f37a921255da6be35ff4d8e9",
-    "56f7e6b6d193df553d9012d7ba4671740210466a5d754eddb9e45c71dcf9d159",
-    "29cde4a5e6ce0e3c55f0712701c6e0e77dfde7a7ec338f23dcf370f50e5d6fc4",
-    "88cd2e2b1cd434efe7261e4f9c2b888606da2a8e07692c3715fd882e6926d78d",
-    "7e8e3d8483c813a6ecc8864778bce6994657b110fb2c7a2d9851c9cf97caa248",
-    "493fc84cd4c4e7b73325cf3e9579abbc3099e5dc2ee4597f63b16fd7e5ced53d",
-    "df5d94914204f2cc48dae9ca7712c37d70fc3d6e0b327fe28ad07feeca472066",
-    "80a5d0ddabd8d61a630b8c1d90b45b5bb1b924798e15923c6ea7afc11566983f",
-    "6532a8a14500aa0759596712ae3d859cfcb8e86867a54daed7731940e9f2bff4",
-    "e20a77cc3199a75a9473bc750ff1b842d23fdee7c8e2c8584602340ae9b92cc0",
-    "8e7a64bb16dbee7bd40758a4e03710ee4c9974b6e0062df677b6b1703b076756",
-    "4a0b12af890d17577952d70017f143e78fc1e87f8ad1906620b3fcea215605d4",
-    "accaea1b72de159f6bca66ff091250b14bbf3b4482baed90a94c6e58b3bf2411",
-    "35eee5078701fcbc66dc6d263784d0bf47e4386fc6969eb9061c7d18201bd701",
-    "740c4f903a69e378465cc002b04582ff85dca188696b557104cc373fede8f8e4",
-    "7365892f2766ed5ab16dc8e922a890f778b8d8186fb3f30674ec1abf632c4f6e",
-    "0de79841b68ca9e5aa5e72620a272265c9bfef49a33e8ae3e3545728f4043df8",
-    "b895ca0cdec46b9f83ff49e84e47815a88b4c6b0bf4d1c9acd988aa2ddc6cc43",
     "4fb9a5ee50a51d326afdc0230bd30250ea4be0e4a2965181c7a6eda6f407c720",
     "dd31ad7230c654e585d14fcff87ea7a61e17be901f1363fb502a8db18bdba3ce",
     "124c41653791f690da628cb973968b6e1f3d33c8b0179c3f79f4e60f07ec5400",
@@ -8002,51 +7981,30 @@
     "e2cf0500f24e2c608d11d78bf8eac06c5f34af8e1233150d3892ab6827c1f5f7",
     "c6a6c781fa06d3914d596a0d927c7425663f266f544751ae1bcb85f29a386470",
     "5ccab0bdd5c24303da1bb7bb38a572a6f8c777079485a95c2a94054669111dd5",
-    "431c2b7d1d70d922cbb2ab3d8bccef36767882d25f0c165faa48348864998471"
+    "431c2b7d1d70d922cbb2ab3d8bccef36767882d25f0c165faa48348864998471",
+    "ce0996080b6ff0fa2caedb1e9fca617cb82b3df72fc7976240eb14aeb2012720",
+    "7da6bacdf3e6d7ba27b823b1bee32e58d3fff7b0e995ef38517d25bf63d2d905",
+    "e24756eacc53987cdc13aa79dd4dff221b6876354c0c624c9073c719d07b4aea",
+    "5f602fe67c305babd1b0a75bf60b8644631bf290dd74b8cee3a2f3184e75fda9",
+    "35fa1e3dbe4d12a3116b00d57a3552ac6d3922d218eea326c8f74aded9aaa17e",
+    "4ba098f8d20243fee293daa000d2a6309daba76f81e2b64b8ef6c124f24f4e4b",
+    "f72ce605f1c36caf3012629d9c005b951a71e273bf61d38a49530814ac2ca826",
+    "681e916fa7cf8887d5b6e29bd023a45fa9d97d5a0bff878444109a3a641f408d",
+    "36bb4c6eec87c943d370b42a3820451a264b1a72ea0ebc9a4bf43e72775bf457",
+    "8369bc80f2a159e2f3893de00575da658d21b5bae8ab81b474f47fe62838bf62",
+    "1e749a174bf657277ccacb2c7fe79038020f0b7e349852c97705794e1c277638",
+    "544332cc89c2e0b8c18c26fb67cf003c2193c2352800b2375bd4051bc2a458ac",
+    "ec1394021ef999112a218759637920fcaa5556013eb6a281a76b07e93b1bb815",
+    "d19763762b288ad5493e26e2951d6995b1453ba975ecb6e290a95c704b4fed6f",
+    "ec9c72dc0b8597d27436c5dd90e50d0a87abd7fee0c3b7424ebcaf343962df25",
+    "7360cf28d94c6d586ee2781a8453c79823fef4922ba400397faa691dbae3e1fe",
+    "4430d3ed785199afb3d4ab1859221a47ebf35bf2cdb59cdae3786b1c63dd248c",
+    "06a32774d962ec782a39b69a2e759ba416f5c36a369e41b908df5ce62a994ca8",
+    "ebfd11128412613096b474c11de2fb27c1beff5e11f0434491c00e79f8de9ce2",
+    "93b39ae417777fddcbba31f6c3b954340f9d463d8b4b3041f62dd676ea459db1",
+    "d3c66f2fa88e9434e072c75e90649305407b4acb7753e0d2173c7b1d86bd28ac"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망]",
-      "title_ko": "배당락·미중 반도체 갈등… 연말 이중 부담 [주간 증시 전망]",
-      "url": "https://www.fnnews.com/news/202612271802292235",
-      "ts": 1798362341
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "삼전닉스 순매수 절반 ‘뚝’…안랩 등 보안주에 눈 돌렸다 [1% 고수의 선택]",
-      "title_ko": "삼전닉스 순매수 절반 ‘뚝’…안랩 등 보안주에 눈 돌렸다 [1% 고수의 선택]",
-      "url": "https://www.fnnews.com/news/202612271802234832",
-      "ts": 1798362343
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "美주식 올랐는데 손실?… 서학개미 울린 환율",
-      "title_ko": "美주식 올랐는데 손실?… 서학개미 울린 환율",
-      "url": "https://www.fnnews.com/news/202612271804378683",
-      "ts": 1798362369
-    },
-    {
-      "source": "한국경제",
-      "title_en": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
-      "title_ko": "이재용, 새해 첫 사장단 회의…로봇·공조 등 신사업 논의할듯",
-      "url": "https://www.hankyung.com/article/2026122740891",
-      "ts": 1798362432
-    },
-    {
-      "source": "한국경제",
-      "title_en": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
-      "title_ko": "튀김 요리 로봇, 커피 주문 車…미리 본 '피지컬AI 시대'",
-      "url": "https://www.hankyung.com/article/2026122740871",
-      "ts": 1798362434
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "商务部新闻发言人就对美两起贸易壁垒调查有关情况答记者问",
-      "title_ko": "중국 상무부, 미국 대상 무역장벽 조사 관련 입장 발표",
-      "url": "https://wallstreetcn.com/livenews/3221319",
-      "ts": 1798362437
-    },
     {
       "source": "매일경제",
       "title_en": "SK하이닉스, 3조 채권 투자 재개하나…신탁 대신 운용사 위탁",
@@ -15004,6 +14962,48 @@
       "title_ko": "트럼프 \"쿠바, 지금까지 협상에서 매우 존중하는 태도 보여\"",
       "url": "https://t.me/marketfeed/1102492",
       "ts": 1798471766
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP: WE WILL BE FILING ANOTHER CASE AGAINST VENEZUELA'S MADURO IN MIAMI",
+      "title_ko": "트럼프 \"베네수엘라 마두로 대통령 상대로 마이애미서 추가 소송 제기할 것\"",
+      "url": "https://t.me/marketfeed/1102493",
+      "ts": 1798471797
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: Haven't seen activity at Iran's Pickaxe Mountain",
+      "title_ko": "트럼프 \"이란 곡괭이산 활동 본 적 없어\"",
+      "url": "https://www.financialjuice.com/News/9909433/Trump-Havent-seen-activity-at-Irans-Pickaxe-Mountain.aspx?xy=rss",
+      "ts": 1798471864
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Retiring Congressman Sells Nvidia Stock After Jensen Huang Returns: Here’s the Potential Profit/Loss",
+      "title_ko": "은퇴 앞둔 미 하원의원, 젠슨 황 복귀 후 엔비디아 주식 매도…손익 규모는?",
+      "url": "https://www.benzinga.com/news/politics/26/12/64452316/retiring-congressman-sells-nvidia-stock-jensen-huang-profit-loss",
+      "ts": 1798471925
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Corgi Space & Satellite Communications ETF declares $0.2637 dividend",
+      "title_ko": "코기 스페이스 & 위성 통신 ETF, 주당 0.2637달러 배당 결정",
+      "url": "https://seekingalpha.com/news/4686952-corgi-space-and-satellite-communications-etf-declares-0_2637-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798471928
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP: NO DEADLINE ON CUBA",
+      "title_ko": "트럼프: 쿠바에 대한 마감 기한은 없다",
+      "url": "https://t.me/marketfeed/1102496",
+      "ts": 1798471936
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "title_ko": "댈러스 연준 제조업 지수 -1.9 기록…예상치 5 및 이전치 6.80 하회",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "ts": 1798471945
     }
   ]
 }
