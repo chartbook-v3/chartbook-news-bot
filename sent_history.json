@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798458747,
+  "updated_at": 1798458903,
   "id_hashes": [
-    "a03a1c38304b9a7a1f7e1fe13cc9cb6a8b7b4fdc2a00a6f1bbb94c858717e0c2",
-    "f47f215eab4593b55a98482a54eba09a7729e41655c1872a33f6d4a5ca8310af",
-    "496fd13db64b81b7fddafe12d7b81453aca9b529fd692d54cb2abf06f9ed6196",
-    "afefcbe01cdcb8df6e43984c463f36fe20b1d8d9f3429e768a2a96c8e84197ec",
-    "39cfaef8e5a834ced64ff0d5e43d9c88a9e8d9f50e1eb85e4f156e8a2a797dd1",
-    "819ea817dc60288e40b879b0064ec9d385a40066c8f98d771717430597f33fa5",
-    "7fbb295242cda970221964c1098309f5801f1c91e119111fd0ca84e179c64356",
     "6fb514495f7e55cf7eb1eef7225564b8205ccc678bb0a03282c8f9a31f8832b0",
     "6e95e7f92c7a30f105894ad25c103492585067b23a301de8883e4a0c3c0b0cc4",
     "8e7e5cbc3b3a2f75ab3d8da2bbe37f915c1b94beda79b54b577937ef90c60431",
@@ -4000,15 +3993,16 @@
     "41f73e97239038c8af74da0170b2c09cddd744c0cce49febcc248f311973a674",
     "51c2787cba0c41841721e9e56f29ebfd71edec194f34f708bb6655ae2e7f05dd",
     "455d172d466b402850909a2bcda609b08f61a6ba39feaa02ebaef8412aef8ef0",
-    "fb7260d2307cf1f6e1e6fe31bd47462332322828a375dc99479e189c1c168962"
+    "fb7260d2307cf1f6e1e6fe31bd47462332322828a375dc99479e189c1c168962",
+    "6090772be22065992245d51ef72672fcfcf8df06267c674be409f57c87d3f27e",
+    "9c7ae9665f0b08cfd60b281b9e5b95baa0e99f991acd3612d52fabd4130e5cda",
+    "09df65513eba69564edd9501b8ec75cae7fb19b4c94a04eb8e67e2c069335aad",
+    "a62ec84f7b280c6627c32bde9b18c8297988bb794fcae77abcc71259993a3015",
+    "303df11e90d89ce2ff001c9943d88075b37b05701e1512d12f60ce2ab711fae7",
+    "6fa0d24d43d6ca2255695322356b19e5bd618485b73a216bdcfcd0a48cb2a835",
+    "26c897404ac9798ec8ecaf214d4761277b5f32d94530bce9efea2836436861a7"
   ],
   "title_hashes": [
-    "e93b77ad8b5820e4ddfe73ccbdcc97d520d8fcf0d013af5e39056afdb7be65a6",
-    "fc2fc61c85f9809aec79ab122d227bf9d67bd46627f1af3236c63e28658b5f12",
-    "5b839d0ee0bc2df0accf1c16d8fa340b9065d7160c51f17f06ebb20242e4cca5",
-    "bfe52df0ea1aa390734700a6eacbf77f7643b70540c401c254ec7fb7abc55018",
-    "5ed9805753f4b361d0bf40b67b09b2f37f95852d47483c56070c54448adfd62f",
-    "1e32de318b80654234914b1cb8fdf24a15a28fd440ad0946a307f66c8317c567",
     "673461e4ea493bd42ca1a48404fd494af921ec926d4d8eacd201a8c22e901812",
     "954624eb3d5369ac2fd97f242581c6afa9ee19146cfed48044ef18056ae2d3b3",
     "3a4f929de0d1bfe739577b1a36ddeac59e1be390e3409b7f08ab0cdf2c5735aa",
@@ -8002,16 +7996,15 @@
     "29be946380cbc59dfdee6939f92f826500c23913be9fd11ef26b8e3e83153e8f",
     "e91238a4efa7d3804aa4ad9171d62f61a575947cb2ba9ae2a433ca707db70092",
     "670b93808f3166b9458db8ee7515d3d309b85aed64e8367298a85bb49d804984",
-    "3574c15cd6973de70f90891a7f723be621d96c3eea66bfcd01aeffc763921a76"
+    "3574c15cd6973de70f90891a7f723be621d96c3eea66bfcd01aeffc763921a76",
+    "15a72ac004c2fdb600e18643925ab7e61851ec5cd14a780ea2dde9bccc5b0f6b",
+    "27df56465b97042eb770ed5aecbf2ebbc1e69eb8f82f14a21bf7efb883882108",
+    "52906718decf42a9a797205aa6fc1001765e3d1987e7a98626f07ffdf735f83f",
+    "acbaf34cc98cf2712a49a0691356a648d053814dc0bf9a8ec71cf57da8422ffe",
+    "2b5c712cead7b110e081b7025f03ff83526b80adacc06e2fa0d37bd40f95bfa5",
+    "189d01ab33d5c5f9dc95ec3c7ea7bc52a69bf3bf603ecf6f1fe638c1c78fb3a9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Yahoo Tech",
-      "title_en": "EXCLUSIVE: Microsoft-Backed Chip CEO Says Yann LeCun Overestimates What It Takes to Cool Nvidia Chips in Space",
-      "title_ko": "마이크로소프트 투자 칩 스타트업 CEO \"얀 르쿤, 엔비디아 칩 우주 냉각 난이도 과대평가\"",
-      "url": "https://tech.yahoo.com/computing/articles/exclusive-microsoft-backed-chip-ceo-160008151.html",
-      "ts": 1798301840
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇨🇦 CANADA'S SECOND-LARGEST TELECOM COMPANY 'ROGERS' HIT BY CYBERATTACK POTENTIALLY EXPOSING CUSTOMERS' NAMES, ADDRESSES, EMAILS, PHONE NUMBERS AND ACCOUNT NUMBERS.",
@@ -15004,6 +14997,13 @@
       "title_ko": "아마존, 인스팅트와 계약 체결…이커머스 지배력 강화 전망",
       "url": "https://seekingalpha.com/news/4686814-amazons-deal-with-instinct-is-seen-giving-it-more-e-commerce-leverage?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1798458746
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame generation, and DirectX 12 Ultimate",
+      "title_ko": "중국 무어스레드, 게이밍 성능 15배·레이 트레이싱 50배 향상된 '루산' GPU 공개…64GB 메모리 탑재",
+      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
+      "ts": 1798458902
     }
   ]
 }
