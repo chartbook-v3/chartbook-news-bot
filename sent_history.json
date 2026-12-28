@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798500895,
+  "updated_at": 1798501062,
   "id_hashes": [
-    "9eb1302c5a72b9848f6ab81b475b489373d6b960b518de6baf51cbb58f5a215e",
-    "fcc16aeeffb1c7f32ab9855fc4db2ae88992802e27cfceeff2b8ec2d50080238",
-    "eeb32ef1b656730f592e00182fc6f7532aa1eff086b7291407e284b25122dd4e",
-    "399dc36c40aa45597836704aad497c595a8dfeafbdda8e50436074bd38aaedfc",
-    "cef16c818c1f54da5aacc362e6f65336915ba41383ba6e1d656d93b4d4fabce6",
-    "386775dece46b733c2004ac073e84530debed3217ea52288aca8d2a65d03a7eb",
-    "90cc52099bfb4060bc8220bc351800d391476d9a30f4e4bf350aacb8a6dfd35d",
     "0e16600857b600fa5536a6074878da43676e573377670fe15d2426b7dc755f31",
     "c0ec99b7d8d7027ab2f14a0e7d0747a962b05a26bc992ca37a181eb36c3e9557",
     "5b372946fc191d3c6d84c9bfb081715ad49a34d243ed6b1b056a9120af045ab6",
@@ -4000,15 +3993,16 @@
     "39f48f04c7666c3773e9927632e081dab6d896bf6ef7a500aa92ef638e9830a4",
     "102e81f7a457720db9d9c4a589d736b0c188a1b1c346eb340e83416f73ee4a23",
     "020d58212e8aab1670a91a79b882da7c112573d17f7ff0e139413203d47a8445",
-    "8380ba4e5c6ddbbf6feb5eff248a0fccda7b741699ea0fcd7ff0425d52882326"
+    "8380ba4e5c6ddbbf6feb5eff248a0fccda7b741699ea0fcd7ff0425d52882326",
+    "185d4fd96a11aa4fe9c9d8bbc6d15b525a7a45dad8d86ed33c5dbd27937a8c16",
+    "841cd91d8eee61551fb80cc3f6795814e1ff77cce17779492f431a21d446a470",
+    "f4451ff48fec328adbf427da47ba2db6345acba538752952639a8afdad5f6194",
+    "ebd8f642583d25a7745b024c22c0fc5d3c266ed26ed6bcd5d7f0e93c363a9bd7",
+    "9f68174514fba2a405b6178edc850f3c4161baebc253172d1cbe33b1f6d84cb6",
+    "32f8b6288df2e99b9b403a368bc6d45fcb8ef81ef43f2699f4e057085eab7df5",
+    "6beb77c68c9f35388675c2e1aeb9b9f1b389f3a6bb95f2b5c17db7a499cf9c25"
   ],
   "title_hashes": [
-    "95342fb00e3eff211c231632865d7a2c58f4873df06e40567479eeca48ded732",
-    "7fb6a6c413d4c11c4f6f79709737f1746b1cdae6a503a3cdfb19ffcf2a2f0171",
-    "d41bc787877fbbd8ce28cb2876a6920a8a6283f572acf47334933bef23416a66",
-    "07d8dca4b0e572443cbf6cbcc3ac49b76042d5a246ec2b0283e24f2195eaf7c8",
-    "5f1ba8f09bbd25728d20cede13837e17132908849d79d300954efcf96732913c",
-    "1b5d9f6e56557ebddda4fac8e6e5b443201b1320287399c7d3bd62798ff94fd3",
     "36eb8259bfaa6d22a9e5c1b34f6e65f1ac995b9bb9332a8455d9d73b8209b6a7",
     "57f6456f238ded74a7807606a2a118a7ef401c544276d78f1c8856484e2043b0",
     "f967b63e7d48994457a8932af00c21e474fd0645881df5e02a17e6bf2a3345cb",
@@ -8002,37 +7996,15 @@
     "6d42d53bae0e5e51bf57f00af1070d4137dd35558cf41e8c90973eaeef8e438c",
     "bf818c110b9676bb43dbf43ad38ac21025b09707d9f2ceec8995308eab7f475d",
     "0efa442fb19246b261052ba028ac7ef513a9da00126ffd2adf75fd8440c28959",
-    "cb534f02a5d7f24da8076d4ba28fa079f3207c66453992ccf84ed3d6b06d3670"
+    "cb534f02a5d7f24da8076d4ba28fa079f3207c66453992ccf84ed3d6b06d3670",
+    "0c2930982764e3da4cb13773853d21b42c0d8b0e57cfd3d8f2e4e4375befaadb",
+    "01dafb42fd623e89423c8eedd44c3e73635920b4255da59b620456eb37961e46",
+    "a86e8deab10e7d740f367eddf79799131840fa0a37a964aa7862de7491469e1c",
+    "212c34bcd31e2383aabdd2c2d4d4aad475d159ece6414f36b9b5cc5269a1090f",
+    "a9570f3c9fedd200a4b7c24b83407a5b3291ab6f5a3a42cf063bba22a2aed6b6",
+    "d92b8b84e9c448cbca00bf7c07bd7fe0cc652029763cb52808574c65c2f6fd0a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "매일경제",
-      "title_en": "특징주, 제이에스링크-희토류 테마 상승세에 5.82% ↑",
-      "title_ko": "특징주, 제이에스링크-희토류 테마 상승세에 5.82% ↑",
-      "url": "https://stock.mk.co.kr/news/view/1224044",
-      "ts": 1798418880
-    },
-    {
-      "source": "매일경제",
-      "title_en": "특징주, 한국첨단솔루션-스테이블코인 테마 상승세에 22.99% ↑",
-      "title_ko": "특징주, 한국첨단솔루션-스테이블코인 테마 상승세에 22.99% ↑",
-      "url": "https://stock.mk.co.kr/news/view/1224058",
-      "ts": 1798418887
-    },
-    {
-      "source": "전자신문",
-      "title_en": "LS일렉트릭, 美 블룸에너지와 'AI 전력 동맹'…누적 수주 5억달러 돌파",
-      "title_ko": "LS일렉트릭, 美 블룸에너지와 'AI 전력 동맹'…누적 수주 5억달러 돌파",
-      "url": "https://www.etnews.com/20261228000068",
-      "ts": 1798418899
-    },
-    {
-      "source": "한국경제",
-      "title_en": "디지털엑스 \"내년 디지털자산 시장, 금리·AI가 핵심 변수…비트코인 우위 지속\"",
-      "title_ko": "디지털엑스 \"내년 디지털자산 시장, 금리·AI가 핵심 변수…비트코인 우위 지속\"",
-      "url": "https://www.hankyung.com/article/202612285070B",
-      "ts": 1798419007
-    },
     {
       "source": "디지털데일리",
       "title_en": "인티큐브, 신한카드·투자증권 통신인프라 사업 수주…AI 에이전트 `확대`도",
@@ -15004,6 +14976,34 @@
       "title_ko": "올해만 198% 뛴 삼성E&A…\"아직 호재 남았다\" 목표가 상향",
       "url": "https://www.fnnews.com/news/202612290825399239",
       "ts": 1798500894
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "이마트24, 샌드위치 매출 두 자릿수 성장…'QWER' 팬덤 공략",
+      "title_ko": "이마트24, 샌드위치 매출 두 자릿수 성장…'QWER' 팬덤 공략",
+      "url": "https://www.news1.kr/industry/distribution/6401054",
+      "ts": 1798501048
+    },
+    {
+      "source": "아시아경제",
+      "title_en": "유캐스트, 한화시스템과 전술 5G·6G 기지국 개발 계약 체결",
+      "title_ko": "유캐스트, 한화시스템과 전술 5G·6G 기지국 개발 계약 체결",
+      "url": "https://www.asiae.co.kr/article/2026122908342176991",
+      "ts": 1798501054
+    },
+    {
+      "source": "인포스탁데일리",
+      "title_en": "컴투스, 안정적 야구·장수 IP에 신작 흥행 가세…목표가 4만5000원-대신",
+      "title_ko": "컴투스, 안정적 야구·장수 IP에 신작 흥행 가세…목표가 4만5000원-대신",
+      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219658",
+      "ts": 1798501057
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "아이폰20 프로, 배터리 용량 커진다…\"프로 맥스 6000mAh\"",
+      "title_ko": "아이폰20 프로, 배터리 용량 커진다…\"프로 맥스 6000mAh\"",
+      "url": "https://zdnet.co.kr/view/?no=20261229082527",
+      "ts": 1798501061
     }
   ]
 }
