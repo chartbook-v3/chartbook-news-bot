@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798461803,
+  "updated_at": 1798461965,
   "id_hashes": [
-    "3a4f5060a02983e4ee4178ab4a85d2ee77f3c23f1533c4e450dea85949ec3b89",
-    "6103d01ddfed5e5ff9e873ce2386b7b5581030f567b2a24912450fb7c3051587",
-    "a156139c1585d5a5f1ed9bb1b42c3905cf65a74cac47454a548f787b0c1cb5ac",
-    "1aa3f8d0eb1135ccf63352f2133dd1c76b67b09f26b7f70ac7b0def37981b6fd",
-    "aeed0bcf06c90bafb0f24835937e948ed799cce0d19eceea58c8a920a065f169",
-    "c45b7fe2180a6da6a7405990769e8c11a032d6be6d9f669eb1c02c41c5147ad4",
     "8f4ba898460d0f0b737a91a94cfce6ce9168cb5d15a87d02279ec0fc02742c02",
     "b53df22558269aa7d3cf1f5f43ea04060af105dbaf39df436feddd64c6a6eb50",
     "0b4dcdc89ecd34cc4c6ac1596b9978ff70bd53b3814de35efb598849f2f8b5bf",
@@ -4000,14 +3994,15 @@
     "3114290af2ebb295a9bceb004ef8495223f10165db1a2ef9c055f50d9b510675",
     "4ee0ba36c48c466b65287d6a377916d488bfe660c24f875b186f93c656f9b678",
     "e30615b976fafd2309797d4db59cd582180a30cdab16c718ca9a2594dfd4bd09",
-    "db3b18c205fe99de2b6059fae6c9a9281ccadf3a51ed91f7bb9c9d3fd6400260"
+    "db3b18c205fe99de2b6059fae6c9a9281ccadf3a51ed91f7bb9c9d3fd6400260",
+    "1312bb58018cedb5f4246529facd306d931d6c14e1eb52f8d3d67f9685662f67",
+    "6899d1b3f6cae1d44d360da55d1d20348646bf0415df494abe12e5c93f51b3ba",
+    "33670756509029d3c06fd8fcdbaa52c77d91683811ff88d6a12a9424d9a52687",
+    "a93065248b94a2aee10e2b07e1bfe8ce1da17d5ccc6324864475db56d09bef1c",
+    "83baba848d44469625304bd003489aa89f0f288a94ceb1653af1f4ff86b5e997",
+    "e2945414dc2ea8ac14834ec4f1d4dd53cbe7a440b29520a1e993e0d59827ac81"
   ],
   "title_hashes": [
-    "329225498c953ac9369659e528b9b3895a4636d33de228ec97f475871800ebc8",
-    "b70a20e88be4036322a93f39b6c4abe23e74ebaaa80ac38dc96ecb29abf44a8e",
-    "1346560a8250855409222d16510df020e8a26b3ec38f53c5336c7066b8081f52",
-    "e56b4a9791497cf840d9921e99674b23fb7a0d9396bbda0d444a7c9ee7f9bb7b",
-    "3e4d6315481bacf5367e8b56ec8e0c55bcd1e43d217f95a47a3585c8a4457594",
     "0067d607344d32778312cb82c4b7802e627a42c90e213ce4dabf443aee9baea1",
     "183026a7b5ec692ec0e2ecf1890f67f02c22be56ed8d883a5dbbc779aaf64081",
     "c9858ad65ac8bc4e5c8a5550098ab3b40a661a700cf8e345560493a9519057bf",
@@ -8002,23 +7997,14 @@
     "50c36d43d53c68ac59e63cf2f099567d9fe11c70404dfe40718e082bb7ad1114",
     "1fd1ae9294896a59f077cda0678d1ba2ed76377e3a7c8e924e82825e953c82b1",
     "cc1c15855013f9d5dddd64cada6c808a3a00ac19ddcb107867b26aa2ef28d110",
-    "5d924463d1afa1093e4237541570aa551de5caf47633981d89ea2ff502cc3a6d"
+    "5d924463d1afa1093e4237541570aa551de5caf47633981d89ea2ff502cc3a6d",
+    "6e873d99fbe9f0b05b1ef43a4ae0f3c59842e2508e70917658e985360d9cc292",
+    "f7f43071b3d390efc3fac62efac0da74613e1292892dba954526cf42c016d233",
+    "1500a7479b57fd81a5bb5336c8648367670853028771babf45cbdb5dfd9a7085",
+    "82ef2f375f712c34f02d5f6ec9f1df242c722b0850076369e1d913b40ce101ea",
+    "3ec79a0d9221b8c600ef91b61c6308b18e536901dd4c0e8127fcfcfa45c550a7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wccftech",
-      "title_en": "NVIDIA’s RTX 3090 Runs Alibaba’s Qwen4 35B AI at Over 300 Tokens per Second Without Windows, Linux, or CUDA, 2.6x Faster Than llama.cpp",
-      "title_ko": "엔비디아 RTX 3090, 알리바바 Qwen4 35B AI 구동 시 초당 300 토큰 돌파…llama.cpp 대비 2.6배 속도 향상",
-      "url": "https://wccftech.com/nvidias-rtx-3090-runs-alibabas-qwen4-35b-ai-at-over-300-tokens-per-second-without-windows-linux-or-cuda-2-6x-faster-than-llama-cpp/",
-      "ts": 1798321760
-    },
-    {
-      "source": "직썰",
-      "title_en": "[산업 직썰] 위성도 대량생산 시대…삼성·LG·현대차에 열린 우주 시장",
-      "title_ko": "[산업 직썰] 위성도 대량생산 시대…삼성·LG·현대차에 열린 우주 시장",
-      "url": "https://www.ziksir.com/news/articleView.html?idxno=158387",
-      "ts": 1798322111
-    },
     {
       "source": "MarketFeed",
       "title_en": "$NVDA $ANT $GOOGL: JENSEN HUANG SAYS NVIDIA PLANS TO BUILD ITS OWN FRONTIER AI MODELS, PUTTING IT IN DIRECT COMPETITION WITH OPENAI, ANTHROPIC AND GOOGLE - KALSHI",
@@ -15004,6 +14990,20 @@
       "title_ko": "미 국무부, 쿠바 체류 자국민에 \"공공장소 출입 자제\" 권고",
       "url": "https://t.me/marketfeed/1102368",
       "ts": 1798461801
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Donald Trump’s Cuba Strikes Renew Bipartisan Angst",
+      "title_ko": "도널드 트럼프의 쿠바 타격 위협에 미 의회 양당 우려 고조",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/donald-trump-s-cuba-strikes-renew-bipartisan-angst",
+      "ts": 1798461897
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Why Palantir Stock Is Roaring Back After a Rocky 2026",
+      "title_ko": "팔란티어, 2026년 부진 딛고 주가 급반등 배경은",
+      "url": "https://www.barrons.com/articles/palantir-stock-software-ai-technology-3973a966",
+      "ts": 1798461963
     }
   ]
 }
