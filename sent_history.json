@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798488731,
+  "updated_at": 1798488885,
   "id_hashes": [
-    "1ecf804a268b65686aee76fa03ab83b98396d7aa408a931ff0ddb9b102151210",
-    "5ca6d980c952f3b5e5fda7eb0deb94ee0e1c63cebc4e9f1b46f5bc4887795fdf",
-    "6dceb4542fa5882597035d72df0fdc15e47fa454297bbe3c85100acf7078f742",
     "44643cdbd7216ae1ab18d444bca894ba761d3277a8b35a74c01c874a9c01937a",
     "f4a4baca2922b801642e180058e853ae3b95581a0e3611dfb7e811da206857f1",
     "50bd3f80140ed81e1bc3cb8b037157f599855be473f25385d3289cfcbccffaa3",
@@ -4000,11 +3997,12 @@
     "f542f167cc4ee0c6a8f7ab554708297701ae9adbd1f3a42a2ad09fa688b6a1c1",
     "3fa9dc00de03446921d5aaafbbe80df563b44d782810c8fa9f78a683fc8706f5",
     "981ef51ae030a41ce4bf7c462a9a1627d9de0cefc67a82f620ec6c42462355f6",
-    "1587ec3db5e6ea30b6ccac26728d7f70affe04bbef3d54838d4335fca7b0e236"
+    "1587ec3db5e6ea30b6ccac26728d7f70affe04bbef3d54838d4335fca7b0e236",
+    "f894b468a8805933e7a35f3a4ac0e4ad33babf3fccca2c4b9f897d6806afe74f",
+    "fb4646418fa4da503fe2294e435ac1387c722d711315484f50764ce29f7e4fbf",
+    "3a6d251b93843d7398579f727d47856aa451df1d6237a6c1d2cf60048986a46d"
   ],
   "title_hashes": [
-    "68206598e235e7a8cf6561377ea4fa48790f5c27db0c68db711a381979d3f6ad",
-    "ab39ecbe66287d790c029fcb968bd4f234fdb6c4604263077bcf2b4848af1703",
     "0f8b09019234e3d568602c56ba329a321382057c2ff64a6c146c2f18d4ae82ab",
     "0c10d783c3e62b95414424466727b27125db42bfeeddc7226db469f406cbedc0",
     "991f782ecf9fa0b87c68fe9bf687e4891123c1883c09f6661ca4d8563fef3cb6",
@@ -8002,16 +8000,11 @@
     "3153bf6650273034ac6eae59d029dc7ed7fa02efee660bf1f0a29871245b42ab",
     "bc3cd0a1b28f19d5cedf9779f9a95fced3a79fcb765c0677fb7c64d5f891619d",
     "ff6f11fd762d06f137ffbb0de7416accd42310586c538c3a1a07484550689c00",
-    "d6346a66a3a9f7c34a67d02860b087ada2fe29d717a2eb2b9d5ce0560f459080"
+    "d6346a66a3a9f7c34a67d02860b087ada2fe29d717a2eb2b9d5ce0560f459080",
+    "abf940eeaf6027c06ca9f14ca20426606cd1bdc2c7833b277b51361de5781a37",
+    "51a52a404b8d7621dc67b40558765b53ffe8f329c2a83f755b7f4e4b866e5573"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Nikkei Asia",
-      "title_en": "Trump says he'll let export control bill become law without his signature",
-      "title_ko": "트럼프, 수출통제법안 서명 없이 법제화 방침",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-he-ll-let-export-control-bill-become-law-without-his-signature",
-      "ts": 1798409561
-    },
     {
       "source": "딜사이트",
       "title_en": "[이차전지 기업 생존 점검] 성일하이텍, 주가 급락에 730억 CB '부메랑'",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국, 쿠바 공습 소식에 다우 보합·나스닥 및 S&P 500 하락 전환",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=deedd363-7c35-4fd1-ae7f-508d5e0aa9bf&mod=mw_rss_bulletins",
       "ts": 1798488668
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
+      "title_ko": "우크라이나군, 러시아 남부 대공 방어 시설 타격 성공",
+      "url": "https://www.reuters.com/business/aerospace-defense/ukrainian-military-says-it-struck-anti-aircraft-facility-southern-russia-2026-12-28/",
+      "ts": 1798488758
     }
   ]
 }
