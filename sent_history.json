@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798485213,
+  "updated_at": 1798485373,
   "id_hashes": [
-    "9f437e892a6c1b916459295c274ffef873ee503bbca5eaaf565e26844fb94365",
-    "b953509797d050928ff89bee2b49244086d830bc6abe516b12e14652aba9f8f6",
-    "7ce3fb71d5582670dcb7da196de60f40ae29ef0be6c6b510854749d1441e6a56",
     "86efbcb06098c02ecc5c809575c3c6f3fcd04a3dc37926d1055e95c42c6950e7",
     "c9f9319bfddcf315906a59f3ed4786c6d72c300f4b0c71273fdfaa7ae60202c0",
     "389e058496c18df53d9f8706796499c7cc82519c0e02754556afd75d0d4861b3",
@@ -4000,12 +3997,12 @@
     "30ca156529c199c1bfa100254669439caa247389ba7bc1f7188a5bca7360384d",
     "c86e6ff53c1eecf836b47f89710a3d825fba576790fb97e544d42fce7aa7945a",
     "46813ce46f19267023f31e31b7cc899781591a6b8fe9482fb5fb039f59eb1b24",
-    "ee0890531b6e965470a3130261d429468418b6d574458ddb222f7b2d3e86c1d1"
+    "ee0890531b6e965470a3130261d429468418b6d574458ddb222f7b2d3e86c1d1",
+    "011e660e348f6cc787f28379c2a862a37c35df44bae987e9bcf6a37357ab2240",
+    "edd50e2199999f1c2b166a451eb4ac1359d4567501f8e069ea6ceb225599cdb2",
+    "4f6c520b4bc40901a6315f6a6629c6960a197ecf52bf787ffed27fe109a6cded"
   ],
   "title_hashes": [
-    "9bd24215cc7d793cfcfe157cab6a99589266dc299a47bbe0211ce96bddfcb49b",
-    "8e8ea8c010291bedd2f7a0f13a463522afc29823cbd8a9b1988de05139edfe9c",
-    "1eeb7fd923787ceebc8f684838bac4e7dd640d610491c6d2a22b758f1d85595a",
     "76874a572e11cd0da69ae6ad66d0a898c66b4e9bf5b131ea76ab045b36a8ff59",
     "9fa1a91243d7a56eb82d0aa0941344b6ecd58831b021d41683248d5bb9c6bf65",
     "668f62385dcb8e44b17cca7842962b63742adba4df2b3654674269fa641e036a",
@@ -8002,16 +7999,12 @@
     "aca20e9281e1f21ca05437e73f64adc7dbcff32b1584a01adb8a4e19ad842abb",
     "bc19bef00a5281dc07bead81ac8879af72c2b71e98c4cc4dae52ec5d1485a633",
     "54da07f022fe1b6d324ac00936594232d38b5243f18dacef0f067b88982e14e6",
-    "4ccb22e8697e09a98b541b731a2f7a8eb29fa1f8f4fb1bb13f127b3d2596ec9f"
+    "4ccb22e8697e09a98b541b731a2f7a8eb29fa1f8f4fb1bb13f127b3d2596ec9f",
+    "797afb6d0ce940e4391f7f2d1d96c1e2b572dc345cbb5f92107c82e023305be0",
+    "8f9648c54392ca3d66cb5f4a13b3ad09573ebcd6d1767950bac868596914c81c",
+    "693a0a39ac691c0c7fcb3f83255198f1f7cfe402126f8781a5d9b6fd8390a255"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "$GOOGL - GOOGLE RESTRICTS GEMINI OVER ENCRYPTION-BREAKING RISKS",
-      "title_ko": "구글, 암호화 해독 위험 이유로 제미나이(Gemini) 기능 제한",
-      "url": "https://t.me/marketfeed/1102204",
-      "ts": 1798407492
-    },
     {
       "source": "뉴스1",
       "title_en": "양구 방산 18.6㎝…강원 오전 9시까지 눈, 출근길 빙판 주의",
@@ -15004,6 +14997,13 @@
       "title_ko": "오라클, 5분기 연속 하락세 기록 전망",
       "url": "https://www.benzinga.com/markets/equities/26/12/64462636/oracle-stock-fifth-straight-quarterly-drop-longest-losing-streak",
       "ts": 1798485057
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "HOUSE DEMOCRATS TO HOLD VIRTUAL CAUCUS MEETING AT 5 PM TODAY TO DISCUSS CUBA, WSJ REPORTS, CITING AN INVITATION.",
+      "title_ko": "WSJ \"미 민주당, 오늘 오후 5시 쿠바 관련 화상 의원총회 개최\"",
+      "url": "https://t.me/marketfeed/1102545",
+      "ts": 1798485371
     }
   ]
 }
