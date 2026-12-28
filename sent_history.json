@@ -1,19 +1,6 @@
 {
-  "updated_at": 1798469220,
+  "updated_at": 1798469391,
   "id_hashes": [
-    "369e8d8130f73b32fe5351dc22b497a5da01d60fd70a548ec23205593b192fee",
-    "b7c2c9fa56374b7aa8593b50eccc3ca910d4b15264657ae91df11832218a0480",
-    "7ffcfcbaa9558851d2afe596fe25af42f260f545a5fc97e0c05d2b7506e5b1fc",
-    "e8ea1225c4f334b0d9f304d131b0edb224f4b21d1689d2306db3278274ba9f0b",
-    "d78608cae24358f90fcc6208148ef5ace104eadd476bfd8eee905b8c73e2fc96",
-    "11d9e45dd8ba6c99a23461eeb1d7356225fab7cec3589cab977e58cbe92d2bd7",
-    "c8c90f3b5805588ec840c87280ea731315c3b963cee0f54c6a40a325b731d23d",
-    "19753b7b3f7aedab421a3409675692a1bd6ef1cf1e79831fd78f8ce8631f55ca",
-    "4b8816af63182190e5e0f7ff68c4f02fecbc31bfe10a5a0387d67dc62b4054c1",
-    "879a44880b7f19f2d90b5e2a919fcd4424ca47c437cd1db5bf8baebb7ad7515b",
-    "0094e510de4805ee9d353c2dd22882c75dda537f42bb8861c32a22a61a5acc6a",
-    "2449def2da0ac9cab3f7cd133e8dd60bd2a13caac64c579cd67f975081febd47",
-    "65c27556a88e80eefce2c704f178a90acf136b0c4deafa86b35d316e91f73119",
     "9e04c4ca0d501b32e91f68c877adbc931bb9952455403bc217b072afa178c22f",
     "5e3c79d757cbafa736bb2055df0efd205e56580d87890dd38c4c2516b5f890ae",
     "dfec87b294042db5808a1cb843405a9e96b9aaa0e975612a74621aa740565ccc",
@@ -4000,22 +3987,22 @@
     "d345b3678cf6d9bccd7a3fb36d93764822524897c33d78e8ec439ff2b3a05b97",
     "00659753c11d63e26482135a9316d38fbef8992d87140fc4ba92c961b65e4fea",
     "6fa1faf6f74c59af71f7a0f6357ccedafde9599d157b5ca203d16f170e720fab",
-    "fb89528929fe246eaa3e91bde4983a1e2d4b1b9c0bc85420661ed6fc7e7d3d1e"
+    "fb89528929fe246eaa3e91bde4983a1e2d4b1b9c0bc85420661ed6fc7e7d3d1e",
+    "9df73f8232cc67b873f5828f1361babd29b86507956d588d42afb2abf1ba3796",
+    "8f83426a275679c1d3576dabab50056d31cf1557c0fb5fff42575e327afca28b",
+    "05ad409bb6d63abc00a72daeecb0bfbb1a4e71cacf47a9ebe789e70c1c3e7065",
+    "877139b7c3fa9648db86dede2665af8fe7403874fb0f6b63e977c1835e7026d4",
+    "2ebeaa31614130f7b00cc97f89054d654a3059e0239dd1c11c15d32bc648f4f9",
+    "aae1517412e09a3ee528177f8abba07e80e255224ed439feb10eb0efa1ee480b",
+    "b3e3c645f78e2f686a503c560f0d705ae83eedab0338705b39726d99129f9249",
+    "edadb23dc8dccdf9d9a771d0e1d0423be87c919487bf106988c12a23e340892a",
+    "9d2eef5a045325a0f6eaf7f7cf9efcb730fe3d76713778b5d966e2c282f3b55b",
+    "3de4ac6ad62d3ce9d8c65677daec1bbf7e8eba5f82fae0b672d039a32a326db7",
+    "0d37aa1bcc9fdefc31914988f2a1f58cc7c86c188384544fd1ef09b7a0e75437",
+    "9c1d9a7aaa3ccf0272f1dc543bd02b98350f24fe39d848c180140812b423e9c0",
+    "1f201115f423ce24481307fa8e8110ddcf685ca151effd6f84daf3b82da9993e"
   ],
   "title_hashes": [
-    "13a570f7d71c80e8636ceb05598c7f05b2ba6ae92cd94a18ae59dbf578638ece",
-    "0e61e762f5c832c9c026d340f2cb669897b0cafc25f30798a1d09a5c9a5b7043",
-    "58d7a31e59b713fd2e448ec2f12df6ee11c5030127dff13fdd8b80d476b02d8a",
-    "abee8d590e786c24fe1cb4d6c94bacefe76621c1a8b344befead984ce66b85dc",
-    "bb85b38550e5b75df9465f7ed7f0f83c0dec46bae71b4c189ce86ae1749b04f6",
-    "74d82bf87f46d9bf4ea97574e5abd5ad4d52ddff33e1eeb4ce3b5ef648a916f4",
-    "593a08bfc6da8231aabc9d1721970e32e464010980156bad9bdf71d56d7fe42f",
-    "1500e12bd72d2d962ef3b37699a916c147bb04cf625475ca760b4abb615a1ec6",
-    "bafb86caeb82ec7cc7e1ff94eb6dfa1e837b39969ff79e795fed2bf8b47e9f75",
-    "9fe69fe29fa72017ecd4e66b0256b3cda156757d61dd87cfbb8c288d4d490866",
-    "7f3ba5e83464227e0eff2759adc050301d3e3e578840000e4940b899532ceae2",
-    "46f08e78cc2b5bb5d86b1f9d6b6a72d7f801c7c3f3e3d53e4aab032de59542ca",
-    "7e2379ffec99ec37f0a92a88de040419b01a3300e54e25fc4a25bbbf0ac3273e",
     "c4901d1987026bc397d8a8e37d894493aebc986f32048235eb3aba3316a53a8a",
     "55d6281240ea45d0367fe4bcf4276b08593ab8ab9a383e0617737a82fad364e5",
     "a273820ced4097438be1fa4146e59afe440ba31675b9b1f7a6b5ba49f926556c",
@@ -8002,30 +7989,22 @@
     "bf0f2ef69be43ed26442241cc0db9d530b87b9641c5a4cdbcee8df94091b4d2a",
     "3c5b283220c365bbd76fbb5a9dccecbf7ee284337fe91c0b71d40be1f7d4f5f5",
     "91006adcf799eb1f25b28caf3f4a2e1582f4566cdff157471c33ba0a6a838572",
-    "3dcd63e55338f213d61782ab8f946f830ee5b1781e0cfa06787be10cdbf531a0"
+    "3dcd63e55338f213d61782ab8f946f830ee5b1781e0cfa06787be10cdbf531a0",
+    "a55e7f9f4f2cd639095b19d8d484409b679dab6c0a1e9e13b6c59218a69cb780",
+    "07718dcbc0601f882f0ba7897c2a529ea001fbb3b8d54e4a5f92c37fabae2f51",
+    "70bdbc29f69c802205889f28c1b6c9317e53d26109e5ab0b09166813f672e8e7",
+    "bfc28d6f0f18b6ef69c2507b600299847e5c3595eecd315b351d1942a3a3bac2",
+    "78ec0e0328607549b7a98dce552ae11f3b682355e2f5528eb0fa41f8c492c071",
+    "51b68c5bf8c9655a3a670be7a05042fb53773d5e9b351354d906ccf2258b2d08",
+    "c2e77ad5b2eb9d97a76233a9d72642eee8b2edb2aa00f0cb2b5557a39887d8c6",
+    "3f6dc6a8211e8f1d6e95e13dd84dbafc2fa27179384003bf7d4cdb353a3dc6a1",
+    "3fb969b526825a80bdf2f1514d9323c83b5acfa2a894f094c2df5fefa0ff4469",
+    "56fad53046fa5d4b932e58938905ca7fcd4205e45beaefeb5e0e2568d03dbe54",
+    "00a16660cf26ceecc94090fdf1a21b6faccb962030ae637667b453db9e725b44",
+    "b80656529ce4dff9e29c60a2ccdbfc14caea06830b65ef4e1bc6e4493d2de461",
+    "13eff66ae1efc1dc3bdb8ba329b2475ee0f42fa2cbe77fb0deb5bef2bd5e5c30"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "경북도·시군, 물가 안정·고유가 대응 우수…특별교부세 28.5억 확보",
-      "title_ko": "경북도·시군, 물가 안정·고유가 대응 우수…특별교부세 28.5억 확보",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399384",
-      "ts": 1798343887
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "'농업에 AI 접목했더니' 딸기 수확로봇 성공률 95%",
-      "title_ko": "'농업에 AI 접목했더니' 딸기 수확로봇 성공률 95%",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399382",
-      "ts": 1798344045
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "경북도, AI·반도체 등 첨단산업 육성 국비 3763억 확보",
-      "title_ko": "경북도, AI·반도체 등 첨단산업 육성 국비 3763억 확보",
-      "url": "https://www.news1.kr/local/daegu-gyeongbuk/6399383",
-      "ts": 1798344047
-    },
     {
       "source": "뉴스1",
       "title_en": "원·달러 환율, 내년 상반기 1200원대 가능성",
@@ -15004,6 +14983,27 @@
       "title_ko": "차기 미 하원의장, 트럼프의 쿠바 공습 관련 조치 착수 예고",
       "url": "https://t.me/marketfeed/1102419",
       "ts": 1798469162
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Salesforce, Microsoft, ServiceNow: Which AI Agent Stock Has the Edge? - Microsoft (NASDAQ:MSFT), Salesfor",
+      "title_ko": "AI 에이전트 시장 승자는? 세일즈포스·MS·서비스나우 주가 경쟁 분석",
+      "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64449253/ai-agent-stocks",
+      "ts": 1798469377
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Dell shares slip as chip export law and Nvidia shift weigh",
+      "title_ko": "델, 반도체 수출 규제 및 엔비디아 공급망 변화 여파에 주가 하락",
+      "url": "https://www.streetinsider.com/Investing/Dell+shares+slip+as+chip+export+law+and+Nvidia+shift+weigh/27516348.html",
+      "ts": 1798469381
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP DUE TO HOLD BRIEFING SHORTLY FOLLOWING US PRECISION STRIKES ON CUBA",
+      "title_ko": "트럼프, 미국의 쿠바 정밀타격 직후 브리핑 개최 예정",
+      "url": "https://t.me/marketfeed/1102420",
+      "ts": 1798469390
     }
   ]
 }
