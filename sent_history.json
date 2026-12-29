@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798537693,
+  "updated_at": 1798537850,
   "id_hashes": [
-    "be9f533b3636894d99548f4235981fe6e6b023d89fa65fe46b1bf767bb4dc6f4",
-    "ee0aa4735f51c989dd0bb8e768d446ef4da6d2706aa4f16b9efcc59c3a49b865",
-    "f7cc4d8a19e19c8d87ba6b17348d2e156e0990b57015fb120ebb0f1ef704eb85",
-    "577d8f98fe6dbbad000adc397350652e555fdd7a1116728db0df7683e3ce175c",
     "415776934285d1d896356b028c0a8870396d8bc996180acc1c58050d50868917",
     "f7ce470444b4c7c8121200d7e8770f117d965e996a872158c8476dc1073be80b",
     "6baccd234db7a478da658575bd817b7666566c036a7606145c4788bffa28eb9a",
@@ -4000,14 +3996,13 @@
     "dfc452570c98dd2fc61c4d0d858882a3cc1a5e28c9d3ed7816331928379c02a9",
     "61b17f25e25c7d83ae85da16cd6cb6c2ef5c6b4a0e073287e7863958d0c2f056",
     "887d3de804eef5a503aff7d3d6403a73f616f799aa9d9767675fecda45d257da",
-    "e2c016112cb0490e3af6565eddd6a0c35c7788606911bf41e9054bf235ba6752"
+    "e2c016112cb0490e3af6565eddd6a0c35c7788606911bf41e9054bf235ba6752",
+    "f932c59e9c442dcd5905a643b51ce089e114dc332da0ad0e881df5c7bfa6910e",
+    "6af72914696a9733b8b9304d42f0b981e5f9315992c005f88d9c4f4a1155fbac",
+    "2e0bb687930aa4ba2e8f4d9354bc07b4ac5f9481ff88af96a472fdc2a1550054",
+    "27f3bd7293459b81d2aec8314f73f62fcb8a917626bac5581a3865785e515bd7"
   ],
   "title_hashes": [
-    "b699552760a730400a3a901666435a9c2d9cd5564807e36b47f1e44b31fb61df",
-    "f8f4b026880bd45a6b52a6296b5f2266a7ee398d22f99d3eb981ed71397e99dd",
-    "eed2ba2dcfddc22b34ad760aaf1bf60930365fb344c17a40bf425a6fd25b2ec5",
-    "bbdfd9335d38bef3cab927aa5d25db0c95c4bf17c24dfac5b222c15a31ed83e2",
-    "af92a33eaacc46c001409ef7c8cb3b3b576b6dea6fef1220f1f67ee6a592f2c7",
     "4c0998dc55cbb540712de61032d0dbe04d88c8377afe70f3966349780b981c8d",
     "114c4e3c8644eb60b40a29ee845340319c946b25edb0f1a7cedf55b4508a5541",
     "38e37b8637fac7897cf5555ebaa691e8e71cf3260f627dcc1d8553d5146c7816",
@@ -8002,16 +7997,14 @@
     "15279d41a23e8df7ecbe54da2218afbcf84b295e1fa5af9702d9f73c9727b877",
     "b15d6c24bdc323176720203c0c0258b531abfc2622aab1cd4091f2e270c7c776",
     "21625d2f8e5ee66c85d6358dd22a10659703bfd1cdf1f7770622cc4ae5fd0ed8",
-    "f757b41751aef2ceb83f9ba7cff821017e8b7ca8357e5c33c4d0ea15437ba9a5"
+    "f757b41751aef2ceb83f9ba7cff821017e8b7ca8357e5c33c4d0ea15437ba9a5",
+    "01c1dfc6ac102ed002d7442a52f09ffe17971a8ae0ba087fb1c995efa6e5c4a8",
+    "e2fcc6cb93c7e1ddb9510109a4b43877a41bcff3ad856d8681a6afa59912d6c5",
+    "853b23ead974388edc1690dad9e7503b09d31d881669f76dcb19b98c38a6a0de",
+    "ae3c6a2c12b9f44e357e7bd55978291b50634758e0f977b5e590c1b9cf248c5f",
+    "5a1b69812e92da99ab5f37caa9b782e7a8459d9b6b16bedc3111da7e3a836690"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "MACRON: HOPE US WILL EXERCISE RESTRAINT",
-      "title_ko": "마크롱 프랑스 대통령 \"미국, 자제력 발휘하길 희망\"",
-      "url": "https://t.me/marketfeed/1102347",
-      "ts": 1798458282
-    },
     {
       "source": "Bloomberg",
       "title_en": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
@@ -15004,6 +14997,13 @@
       "title_ko": "2027년 유망 가치주 선정: 보야르 '잊혀진 40선'에 마이크로소프트·세일즈포스·캐피털원 포함",
       "url": "https://www.barrons.com/articles/microsoft-forgotten-forty-list-boyar-2027-7a28f5ba",
       "ts": 1798537692
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Biggest stock movers Tuesday: IonQ, Aveanna Healthcare climb ahead of S&P index inclusions",
+      "title_ko": "오늘의 특징주: 아이온큐(IonQ)·아비아나 헬스케어, S&P 지수 편입 앞두고 급등",
+      "url": "https://seekingalpha.com/news/4687074-biggest-stock-movers-tuesday-ionq-aveanna-healthcare-climb-ahead-of-sp-index-inclusions?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798537849
     }
   ]
 }
