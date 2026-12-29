@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798532404,
+  "updated_at": 1798532563,
   "id_hashes": [
-    "9fd90a6e7a2ad2b3eb28d2a240693cf85ddf8d0733f12185e9b83f3d090cec09",
-    "9aa663f4ea2b3c1ab1d77711dc5528343707a06cc2b3a15f59c0db1b974b4138",
-    "077f83b6aec2ca8321bb11e3deb439000abc1f4836ee62495986281934dbf8a8",
-    "9caa49de2f7148cb849b1f4bf609205561442df75e7aabd31bc71873bb0f9153",
-    "bfde3f3c78540810145bac5912ebf0354a442dd13547db4071c03ac8dd4952c6",
     "1d4806ca5230ef067b2b56139dae24c46759f347d5af1a3dae438581ef19c40a",
     "f0af3606697939cbe13b109241075fa5927dff1cd068ed4d3614eb2d85df7f1a",
     "78a75fa2b44e4ed9253d892afd4b9785c09e8019043a4986533424c7a4c3d66b",
@@ -4000,14 +3995,14 @@
     "88d95b8f191284aa214f458d4417efd7710024158e213960a1498a9f022e5178",
     "32f57fad591991346eea59f3f217d43c73845119f845c67d7eb120aa73527e7a",
     "3e68b35e476293a0f0d141c2ef933555e24d291884a06ee918d2453fe4ed259e",
-    "42c0a68e33e54ade8f406fc216696989763428ca2d1577805fe76f1f22290e55"
+    "42c0a68e33e54ade8f406fc216696989763428ca2d1577805fe76f1f22290e55",
+    "d216ecbf8ee7f849fb72c8aed358319476a8478f798401d015c2c635e473fb6b",
+    "9dd3bceb75a3fd8b2ad1bd39ea77fe7a58957305c65821a038563e4d0bd781c6",
+    "eace2f473ac33d8196e7a37443ab8b06a3b311e6f96ecd998302a1aab6ab26c8",
+    "583bdf0a6c9333086089e6905d897bc995c8fd62b77ddcea8d616d27e120c546",
+    "5852ef09060e251442bf1bfb4737ddc72a79b1ce430dc6f4f2566798db126d4a"
   ],
   "title_hashes": [
-    "e87f03eeed498069f8d82cdf11cd69864a8c03c7a46f57b16cb46cf92c6ba615",
-    "3d7f034cd6266958eba1d9c33c205bafb4835ac1dba06ab99eadeea9161bf329",
-    "63476964ab0cb1bc81ac1631d6b176e76bbd6ab8abb5fd1854ec99bcba6f636c",
-    "114d09528993b6aff32049bd37ffa0631e541cff19a5beefa5c6b17ae1ebd35f",
-    "c5106d2452232551c205f489ef9a083ee6c97d1bed4259b110a7dcc1ed0d7cc3",
     "e37f57e33b1526b73b16822b4e96e61e22f682c008789ea019f5227ba2268871",
     "e2c962f4cf7c2c3e06eebb374abea005b6ba3fa0ae0aea332534c1457677615b",
     "f31fbfa2149c5e6fb316477e8a4ceab74ae3da7c188f31eb6bf12bf2538ea6ff",
@@ -8002,23 +7997,14 @@
     "a34c4dfc2683411bd40bb0fd73fcf98656dacb182d57efc3b97f6965baf58d00",
     "2b9f7878bf7c3ec7f5227aa47ddad4f602700a8f4eb1adcec49380b5218add4d",
     "bb46c69ecf23a9953e93e608fd084dbedd7b3f08460c503c4e8182e739576960",
-    "470d0fe1cfe3b71f5da43b1ac4747145e739a6463b62157b0b8d289eac40005d"
+    "470d0fe1cfe3b71f5da43b1ac4747145e739a6463b62157b0b8d289eac40005d",
+    "1259db89b719f0dc3628c37c59d60489edf40136f3441753e291575ada6997cc",
+    "1854a1c5a62feac97991e178b7b007484d5a8c8959ee143ed5f0c447db00611f",
+    "af642ea95672c755b3f18d49557ca9de5b76936532c4e479e9c9246af8c2d91e",
+    "1c1e6a9c05efd01fd2abde47677023d40b1ab0f7f2c03774ea56c57098b117a0",
+    "5e132edcd7c9cc9493fe33a685b4bbbd217c6c048f4b335efd2ee2606ab8e1ba"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SOUTH KOREA UNVEILS POST-QUANTUM CRYPTOGRAPHY PLANS FOR FINANCIAL AND CRYPTO SECTORS",
-      "title_ko": "한국, 금융·가상자산 분야 양자내성암호 도입 계획 발표",
-      "url": "https://t.me/marketfeed/1102321",
-      "ts": 1798451827
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Tesla (TSLA) call put ratio 2 calls to 1 put",
-      "title_ko": "테슬라(TSLA) 콜옵션 대 풋옵션 비율 2대 1 기록",
-      "url": "https://www.streetinsider.com/Options/Tesla+%28TSLA%29+call+put+ratio+2+calls+to+1+put/27515083.html",
-      "ts": 1798451829
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프, 쿠바 공습 표적 추정 사진 공개…아바나 해군 조선소 등",
@@ -15004,6 +14990,20 @@
       "title_ko": "모테기 일본 외무상 \"쿠바 내 심각한 생활고 고려해 주민 삶 개선 노력 필요\"",
       "url": "https://t.me/marketfeed/1102678",
       "ts": 1798532248
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "삼성바이오로직스 노사, 임금 6.2%↑ 잠정합의…연내 타결 주목(종합)",
+      "title_ko": "삼성바이오로직스 노사, 임금 6.2%↑ 잠정합의…연내 타결 주목(종합)",
+      "url": "https://www.news1.kr/bio/general/6402084",
+      "ts": 1798532560
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "위례신도시에 700병상 종합병원 들어선다…2030년 착공 목표",
+      "title_ko": "위례신도시에 700병상 종합병원 들어선다…2030년 착공 목표",
+      "url": "https://www.news1.kr/bio/welfare-medical/6402083",
+      "ts": 1798532562
     }
   ]
 }
