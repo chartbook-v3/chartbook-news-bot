@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798538316,
+  "updated_at": 1798538472,
   "id_hashes": [
-    "0ecb6961275ea3e63b02ce6330aeecf1a149b4c2ef29b3c0036d4feeee64bd43",
-    "77f6aab53116a9d18908be05f7f5d896a6a71db60bc4fbca1d21a508eb0f535b",
-    "747374b437731c7cf5d98015d5449c3814968cdcaba8526840fd8dfd00af9320",
-    "d2590bd28417b510d5403f8fdbe6dcaea3fae65b18536d10ece1b5df283a8d55",
-    "cb068ac466c053d627524f1b279e0d261897bb46e27bff457c7058bdc7c615bc",
-    "0d56da0920a4441d8b9a9117c2e8389f4e927d95349933ae19067d6bfeb76328",
     "cc4ea8d992827788b28ee99c777d12207fef0f87fbf1d55348c59dc526a996c7",
     "806d3a3246b665d494741c1dd376b5b7bb0b5f72bbfb7f3513b35719389b5803",
     "965af0c8e6c92977f919d6d77159bcad283c1128920f4e4a82c57616bce7f750",
@@ -4000,16 +3994,15 @@
     "e0086d0995166d68a2951338885d7ffa4ad0511008a66464f7ea41b52b94bce7",
     "aa0de8e82f5d8f1f7854c7fbb478007b90c6fa5841487d6e56b6d8fec7c84f2d",
     "d4e156b323cddafd94044d7587d19a804afa5783d783ad3a5672119bc2960b5b",
-    "ba41824c7f74e53346f59f3376d20aaa08415908ea86d6fc6960834f4a691959"
+    "ba41824c7f74e53346f59f3376d20aaa08415908ea86d6fc6960834f4a691959",
+    "0a70df9f3f1fc90241a4f0471723f733bf987a33bc8e1a0d9ebb40e9a88a0617",
+    "1bf1dc0b623cedb07466e5dab8d2cb1785a2a52faff41b73a1783f0571df9c33",
+    "9212ebc503efa38c5e0f7f000a7f416453d10d89a7d6c4835980bdb23c9acf11",
+    "4524fb10f3685a5278623305c40130ef8993a303ee122845628fc382253c26f5",
+    "b01fc76bc298da4e634703e64718c81d4accdbbabe37c8da425c39f1ec99cd61",
+    "e94c38e85960e22004164556d158ae453ed9894d8846b01b18b1ba2d112cc8b6"
   ],
   "title_hashes": [
-    "b1185aba69398c2e1dae72c96b93ffa8fef855c0d86bbf8d37c783e77148cff4",
-    "dab3dc03e194f035a87f36a7bc68595d5ad271e79c44923c1e3e57e682264a46",
-    "209843e68b5d45756fe1e5b1f8e53aadd0d6fb934461d31b76feab981ad7a28c",
-    "3b99ee4d9b87700f34fe47ee101356d5853598b5e76363a57c769cd621a97871",
-    "7628058ba727e3281b316f10860ea3d7cb66be17b3cbfb6086550fd964ab755b",
-    "446770257db654a27f3d8d38e7bafa726f48490cd0e6638d8cf5f0170ca72d8b",
-    "c14d91e71f6b21da6642de1c5b573bb497fbe017cf572e26124ae5b091205ac2",
     "03c0c15c1dbfdaa4364e03a5b2ce35dfe8a943b74a4067931b68e989c88ef4aa",
     "143533e14a06bbfcce1d89dd8c60d26bcd71022b98dabb9c1cf4a9f627bf7c19",
     "c17e39402d6b1cbeef1120383a1869ef070f0f0a9459e82c01cac9829a4fc440",
@@ -8002,23 +7995,16 @@
     "54e002a232be86127287d6863d5d027ae55accbf39622ca95a448de6cd91bfff",
     "968eadac1f9e48966e4f5eba83e5a67b1046882b69d8f84df77622eacab2dbfc",
     "e9fd534e5101662fbdccbd8fa48fe8a6f4c672b2f4c9eb8827ef83920407f86d",
-    "5ba80d2d5124863ef4c538fe93968a900e553e91c3fdac10e0fa07d8dfeb6122"
+    "5ba80d2d5124863ef4c538fe93968a900e553e91c3fdac10e0fa07d8dfeb6122",
+    "2339d648bff3a998e036a413310cb320384c375391b3c3756ca59f36422a2346",
+    "a6289530303ec720a90a2a40d0ba4cb99bfa6332d8f45bc832594dba190fa7a7",
+    "170a66fcad4c80d0d81c9ba5d998dee20966245cd4f4d6784d1edb67eebd6bba",
+    "4f38fa52c8b970865f0721b38e8f4176a5ee5a088a62b307ef2f3a641bfdddba",
+    "c48edafe9c7b5e184ffabbce2ef96b578dbcdb6d50ab33945c9ac99b0f6b00c4",
+    "a9516572c98fc4f87f6305cee51f28568ec46329bb873e59e8211556be002f4c",
+    "b1653cf2f096b934e371fa89d470e499aa8134209c0eccc8c6787570e8c9c836"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Chinese GPU maker Moore Threads teases Lushan card with 15X gaming gains, 50X more ray tracing — brings up to 64 GB of memory, multi-frame generation, and DirectX 12 Ultimate",
-      "title_ko": "중국 무어스레드, 게이밍 성능 15배·레이 트레이싱 50배 향상된 '루산' GPU 공개…64GB 메모리 탑재",
-      "url": "https://www.tomshardware.com/pc-components/gpus/chinese-gpu-maker-moore-threads-teases-lushan-card-with-15x-gaming-gains-50x-more-ray-tracing-brings-up-to-64-gb-of-memory-multi-frame-generation-and-directx-12-ultimate",
-      "ts": 1798458902
-    },
-    {
-      "source": "Wccftech",
-      "title_en": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On Tuesday With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot",
-      "title_ko": "일론 머스크의 스페이스X, 1.8T 루프 아키텍처 전환 후 분석 점수 60점 기록한 '그록 4.8' 화요일 출시 전망…제미나이 4 네온·클로드 소넷 5.6 압도",
-      "url": "https://wccftech.com/elon-musk-spacex-grok-4-8-artificial-analysis-score-60/",
-      "ts": 1798459060
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "行云科技：拟以2亿元至3亿元回购股份，价格不超过31.89元/股，用于维护公司价值及股东权益，回购股份将全部用于出售。",
@@ -15004,6 +14990,20 @@
       "title_ko": "아이온큐(IONQ) 주가 개장 전 5% 이상 급등; 주요 특징주 20선 현황",
       "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64470807/why-ionq-shares-are-trading-higher-by-over-5-here-are-20-stocks-moving-premarket",
       "ts": 1798538315
+    },
+    {
+      "source": "연합인포맥스",
+      "title_en": "IRS 금리 상승…한산한 장세 속 커브 스티프닝",
+      "title_ko": "IRS 금리 상승…한산한 장세 속 커브 스티프닝",
+      "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451761",
+      "ts": 1798538344
+    },
+    {
+      "source": "토큰포스트",
+      "title_en": "앤스로픽, 美 장전 1.2% 상승…클라우드·광통신주 오름세",
+      "title_ko": "앤스로픽, 美 장전 1.2% 상승…클라우드·광통신주 오름세",
+      "url": "https://www.tokenpost.kr/news/briefing/461801",
+      "ts": 1798538471
     }
   ]
 }
