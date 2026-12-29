@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798585991,
+  "updated_at": 1798586170,
   "id_hashes": [
-    "4e6a20630176c2b7bae0645e497e79a8f0c99d313e87c273ee46013d508b7abf",
-    "9244b1861b64dc5c75c148844aa2eafd4b0a6a8c269fcc1abf8868df7863ff4b",
-    "f3098796daf6fe27e696153675d07bdaaaafd4555fea28c0ed8a4a4241145225",
-    "dc34683a87605609734bff8190a4f665d21e2b4b1a105d92da0d8c3a0b89e635",
-    "2b18823c3a90490315e204bf4ac9c779ded1d7ec1088405ac3fe311e3e3ecae1",
     "cd5ba288d05e359f5b2e2e0fbc7b794250e06c98d4e246632938e90fe170dc98",
     "4f293474df2040edd0fe6417e28d1cf11bcaf136a337aa56d48c4c60205d69ed",
     "0ea5fbc70fad4acc2da80d8a1a7214d460435ef5a62e10ef7bd2f6d252568fd2",
@@ -4000,12 +3995,14 @@
     "3964a0691f97ea5982bb08f26725df344efbe13b7e5a56b3d3f04c362e6cccfc",
     "a9a43511be67d20eb75216330089d1aeed9ca9fa4901f35d34d266cf924f9263",
     "e9a086584b0785da00bb398ca94ae52f140c48aee862029f2d3e457510021de3",
-    "72588bcb528a4b64486b6bceff9a5a48166d5cbc997a062a165e5fcfaf6c4621"
+    "72588bcb528a4b64486b6bceff9a5a48166d5cbc997a062a165e5fcfaf6c4621",
+    "58a1800dc2313d11dcfb920e6439fc09552060b9bf66e89a62669c14b847f5f3",
+    "1d179c678c07a7e689df79c963e7f1050504428d98f89233a1383bf4f6ac4112",
+    "915b0548e040419022d96a234e94d996d0a2fe2fe95bf9cc818c4026e66df8ca",
+    "e5e89d2ef0008fd7cd3c3a4001b5b0651cfbee580077c2a8f9c0c14abaf88efd",
+    "1a38f3e995984dc2e8179830e205919fc0e19d0cd18a3f27b53d995de691cc12"
   ],
   "title_hashes": [
-    "3958da67bc19627dd00bc3c85353503c8d33846e33cda28fdbdd230735e9117c",
-    "03bbea906e79067d9fbaebfa6a07f737b4a52a6ea1965bdddf3d98c68edbb999",
-    "19c9589526b60352f0aab89833ebe3550cee5f4616031891e2f2f6b5c5b5c09f",
     "7c3ebc7ae917fa13439ade85a8a4440d000981915d8ea33e4cc7780d7a0c65e9",
     "b7791aed94af679a9c419cbb14ef3cb455ef14a84cfc07af468c2dc11799975d",
     "5e37b807f5d71bd5664f97e4440c11f20a265ae83dd54f46c5071adfa23fad07",
@@ -8002,23 +7999,12 @@
     "cf2e1cede4ddb48544439e05faf7aed5a6ead468db66f1705d4041f2eefd1ef1",
     "4af228f2978bd1d4760a8d2b778642173c793edb4718dcac338e618e173226fc",
     "f6c517f63a4ee793358baeeb314b9cb4b92c4a4fb8cebc1824e773dc7a492a2a",
-    "c8ebc0ff4b490f391002fa0c34a60467f169e1bf86dd1a48a2282009f400cf7f"
+    "c8ebc0ff4b490f391002fa0c34a60467f169e1bf86dd1a48a2282009f400cf7f",
+    "b0321a436f803d00a1190345bd0e47c6cb88aaa752baa1f2ef18a7ca65319a76",
+    "307bce06f4fccce4bb3ee28d2525a37e7cd2375f7987c5a563b6daedda4a5aa4",
+    "0065dc239f299bdd393a968b7d7431fac6ef0a945fdae84c0aad3b4f13ddcc35"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "US judge closes Musk, Tesla fund created through SEC settlement",
-      "title_ko": "미 연방법원, 머스크·테슬라 SEC 합의금 펀드 종료 결정",
-      "url": "https://www.streetinsider.com/Reuters/US+judge+closes+Musk%2C+Tesla+fund+created+through+SEC+settlement/27519738.html",
-      "ts": 1798500731
-    },
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "베네수엘라 이어 쿠바까지…美 군사행동에 방산주 촉각",
-      "title_ko": "베네수엘라 이어 쿠바까지…美 군사행동에 방산주 촉각",
-      "url": "https://www.fnnews.com/news/202612290828037453",
-      "ts": 1798500733
-    },
     {
       "source": "한국경제",
       "title_en": "“엔비디아 말고 이것”…월가가 찍은 내년 주도주는",
@@ -15004,6 +14990,20 @@
       "title_ko": "\"SK하이닉스, 中 데이터센터 증설 차질 영향…목표가 190만원으로 하향\"-신한",
       "url": "https://www.hankyung.com/article/2026123098486",
       "ts": 1798585990
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "AirPods Pro 3 firmware bug may fill up iPhone storage",
+      "title_ko": "에어팟 프로 3 펌웨어 버그, 아이폰 저장공간 점유 가능성 제기",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+      "ts": 1798586164
+    },
+    {
+      "source": "아시아경제",
+      "title_en": "대기업이 주문하고 스타트업이 만든다…달라지는 K우주산업",
+      "title_ko": "대기업이 주문하고 스타트업이 만든다…달라지는 K우주산업",
+      "url": "https://www.asiae.co.kr/article/2026123008123684827",
+      "ts": 1798586169
     }
   ]
 }
