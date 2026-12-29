@@ -1,16 +1,6 @@
 {
-  "updated_at": 1798569737,
+  "updated_at": 1798569894,
   "id_hashes": [
-    "3da2abc0bea85bb60ea3524e47d13320966c78ab2505cdfe36297c216d87efc7",
-    "918cc66a5a7359f497e25c3c7c6be20aa273be07c6ab4bc28d7ad347d26d12ef",
-    "d59570e07468c9fb25190eb3a1f562886c3598f448c842caf10949ede96792f1",
-    "623e38356c4ccd6e268f33261e8ae5a6fecd1aab4afda93ff444466158e1f542",
-    "041d56594a92bb4e3e735b0cd2857a6f5a300bc58dcd3426e823e1a377f9f189",
-    "5bfe4a8778cbdede11f05cded13ff2b03f8dec8446f393f28451ebb146bf596c",
-    "8190dbbb4d320b1b9e94ad16218fc02d36a891f4192e429967a9aaed79510339",
-    "9e68f825230ab75e75f82cbc0c8e9a825bd9fe63b11afa42040e95b4aba3f5de",
-    "3db0b0df3432fdc3cd9550617c968ac99f78f64860d127a65d3eff287658ed00",
-    "272e0f38ad3866138213fa3ae7ace44699875eacaa77801c7df4f8d32128e231",
     "d9f31bb1c1dd2ea178f70c0d7e19805e55e7d6c725b0433892436704180534ec",
     "4d2dc4bb5c8dc5fc467e348ae226dc878a88e3a3c22d84d2442dc74a07663f81",
     "0575258b75706bbaf32fe8af136fcf63bdeb0218dc9c25e12e4db385a49093ea",
@@ -4000,13 +3990,19 @@
     "9a2eed7d9ce64d274c7c4499a427f0057530958fff691f743f8790e355ffd1cb",
     "5035cf6ad2627a534e79e2c5086048013f5ee04da42757c2b514af2635707d9f",
     "04f965f9b99f030d2b58f478d9d9df9b17804e7f5c89b6f98e1409259f9aed84",
-    "01e004f32f3935db3840661733c51580c66ea25d777d677b002d6be373858fdb"
+    "01e004f32f3935db3840661733c51580c66ea25d777d677b002d6be373858fdb",
+    "95e730f8b35b0e74d4c67911221f398330086052e6eb5acd946c93a01b0411d1",
+    "657757e28e22416098cf22d983b27c65b52cd0c3753354ebb6d97485776b3d37",
+    "a5b1b2527e14de04740bd14ab11fda834cd86a1a14a44eaebfdc870dd81f7f05",
+    "c79af93e962ff9689c13394f8bd001ab7d4379c77cc70f0d0eed57adaba124e1",
+    "c034eb16feb84935fb3dbd013289a34dd49dc87fd85ae824d5c6182639a5ae46",
+    "d47ef17248ec8144470ffdd0ae88446f224751c213dc53a7521fc4493543ac1f",
+    "784c0bda256618e0e7fa3edc1297b137c91772b9fb0bb92ef2cf14108b7274a5",
+    "ef8cc9dc5781c669e1e041d223781ed8c07cea8e4c039e91667bfc0010bc2f2d",
+    "6c4b5380242195ef7e8448d703a9218ec833fef975204cc9cdc903318d926d04",
+    "1ccc2ae989987cd33cf98e9ef1f8323eac815be0d5e30748f6cf171a4cb873ce"
   ],
   "title_hashes": [
-    "6caa589eeefc381b8df9020c088f8ddbef55b0ed2fefb6a18ecefd67dcfcea2f",
-    "ab6d2deb48370bdf49de2aa5a5001e934f786fb2790706eea6eeb50f930637ea",
-    "b530b4338000d059cd4cda1f44a23f8f5c6254e846d8e7a49d6e89685c57291e",
-    "0fd6a0034ebdf1511c9816a306314c4955d1df8eb5378750173d65abd85f59ee",
     "97807247ea539a8ddc640d21527192fae4f4f674328e1b114bf4cddc5e289532",
     "88ca4b07136f2cafe21045af3dc5c14deb7e021ff81cf7269387716bf3c72827",
     "b86b3c600d6d87604ae77074831c9c92806cf5d72e566485bac2ecf6eb6a9536",
@@ -8002,23 +7998,13 @@
     "4bc9de9a6c736cfeb662579084fc87c765e120aa02dcad4f98d63e0809ae2b75",
     "210f84a4599b560fc7ea795ef8439aabb943dcc2fd3ec8633944720a65035a19",
     "6ee7763d1a088a0bf8deab282352090657bc1980f925d5de0d8cdfcc23f586da",
-    "fea15efa1a367b85b0318ce93d29801b0b8a3194e67955dc6b9508327c2124d4"
+    "fea15efa1a367b85b0318ce93d29801b0b8a3194e67955dc6b9508327c2124d4",
+    "84d870576cd73aa58bcf13e7060ec610d6c22fd825c3c94c76d10ba3997a0454",
+    "922719983468a859601dda383804bc6b020ddd26f75cce8a019ee7ee04c4731b",
+    "938c023c973343f06882e3d2f1b322b3bf434851fd199e47d12e4702244a9323",
+    "fdae35814e1970b795a3bc665a09edcf96d0606e49dde12f513b628d25d48b2c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "WSJ CITES US OFFICIAL, SHIP TRACKING DATA",
-      "title_ko": "WSJ \"미 당국자 및 선박 추적 데이터 인용\"",
-      "url": "https://t.me/marketfeed/1102553",
-      "ts": 1798487288
-    },
-    {
-      "source": "Nikkei Asia",
-      "title_en": "US attack on Cuba draws criticism from France to Russia",
-      "title_ko": "미국의 쿠바 공격, 프랑스부터 러시아까지 국제사회 비판 확산",
-      "url": "https://asia.nikkei.com/politics/international-relations/us-attack-on-cuba-draws-criticism-from-france-to-russia",
-      "ts": 1798487485
-    },
     {
       "source": "핀포인트뉴스",
       "title_en": "HBM 조정에도 장비주는 강세…한미반도체·원익IPS에 '쏠리는 시선'",
@@ -15004,6 +14990,20 @@
       "title_ko": "왈츠 \"트럼프, 쿠바의 위협 용납하지 않을 것\"",
       "url": "https://www.bloomberg.com/news/videos/2026-12-29/waltz-says-trump-won-t-let-cuba-be-a-threat-video",
       "ts": 1798569571
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Brazil's CSN seeks to secure loan of around $1 billion tied to sale of cement unit, sources say",
+      "title_ko": "브라질 CSN, 시멘트 사업부 매각 연계 약 10억 달러 규모 대출 추진",
+      "url": "https://www.reuters.com/business/brazils-csn-seeks-secure-loan-around-1-billion-tied-sale-cement-unit-sources-say-2026-12-29/",
+      "ts": 1798569766
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "THE TRUMP ADMINISTRATION CRITICIZED THE EU DEFORESTATION REGULATION, WARNING THAT STRICT TRACEABILITY AND COMPLIANCE REQUIREMENTS COULD RAISE COSTS AND DISRUPT BILLIONS OF DOLLARS IN US AGRICULTURAL TRADE, PARTICULARLY WOOD PRODUCTS AND SOYBEANS.",
+      "title_ko": "트럼프 행정부, EU 산림파괴방지법 비판… \"미국 농산물 수출 수십억 달러 타격 우려\"",
+      "url": "https://t.me/marketfeed/1102806",
+      "ts": 1798569769
     }
   ]
 }
