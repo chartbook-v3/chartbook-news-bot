@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798537051,
+  "updated_at": 1798537204,
   "id_hashes": [
-    "b7ab3ae7b05a12bc036ae00d330119b15bc9e315fb034e67a0c7c16fdb8ff1ef",
-    "4b73da84113ec953108ac65b7d75f721058cc2cfd21cd0018b2cd18869bcc285",
-    "5b6be06bdada24f3c64aaacd3eafa56d02746726c03b57930377e5b894069d9a",
     "71c82159ae51d2af5ed17aa6499b38015faeba7b6c45f8558968274c7780e885",
     "8725e04eea61c5b0aeb521fa4160f3d58d3ef38369e40e662158cea928fd0d03",
     "1e43959b6de5f7aab0013be3d5f75fe47bda648a31c7a3bc7f88a16ac39c5ea7",
@@ -4000,12 +3997,12 @@
     "9733546b65daf4353372fda97a2fd09ffa5e7c30b73e8ddef307483dbc3dac6f",
     "a41c79d38adbc5df71032ed700d4ab480ff203737c3a84620dd48a1656dad0c1",
     "03546a27e896e29cb1c6c64bed0f1c7c3be67b2f464dfdd1978d90ae32729301",
-    "d323331b09e6da04e3ca5072e996681b88f2bcadc1f8e25e7ab9604ee41c50ed"
+    "d323331b09e6da04e3ca5072e996681b88f2bcadc1f8e25e7ab9604ee41c50ed",
+    "f7627f3fb88d9f871fdcfafac825b33784095f09c66152a6adc91a8afaedd1eb",
+    "4ef872d617b364f12a9cace3ef50cf2e753d38a6568e3e04ad74f7041ca2e1fa",
+    "1c602ba19fdaf69628c774ae32391b15be33a7a683cb87d618eb0dba2bd5bf68"
   ],
   "title_hashes": [
-    "6e5cef2567a63899b4e37dfbb48f9e3523582d49df35fdd3b01d85b8d2b5b088",
-    "39761c3e97e06af96bc981405eb86b96c1e2f82e2480b8760f506f3cba10f28e",
-    "876b59aadf0e95241869bfa9e42d4f5af1ba42df207961e65ba3a191041f7564",
     "d0dcd20fd1bb779dc68032964c974cb05c0d3ecd278a7a97958336c066ef656e",
     "b17e66ca07438ae04985faad3aab0f977a668f4ea89ea360a2575f713ed79d94",
     "84b952652a04c14ac82140c2f08961cebbe1ceff7aa012e5cd2fc16e2b1cce94",
@@ -8002,23 +7999,12 @@
     "f38ff026dbdde3b29830380daa8b30a544ae599e416eaed6fe0f99d0823bcc1b",
     "3cd0b2484d2a6e4523e4e95531ca28f124868367824466defa8855acdefe9d40",
     "2075dba44917a764fe3b8e65afe235ee18b86689eebe0f6777370ecab9c4c230",
-    "e1f04fb03f90588b0448f20f22639e76f2de3a264149075e380f00bd93d3ef14"
+    "e1f04fb03f90588b0448f20f22639e76f2de3a264149075e380f00bd93d3ef14",
+    "6fa7fe07a73404503c97d7dcab886fb34e66cf11c137c9b9ae02ebfbdc9dc449",
+    "ba4fc84e88729455e411d4c7f103c34611426123c756c8e9d496e126aa1fcb75",
+    "24e00476cfa073a90e92f363cd320a191ebe86ab081a2238eb9106c4eed45379"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FRANCE EXPRESSES 'GRAVE CONCERN' OVER US STRIKES ON CUBA",
-      "title_ko": "프랑스, 미국의 쿠바 공습에 '심각한 우려' 표명",
-      "url": "https://t.me/marketfeed/1102341",
-      "ts": 1798457271
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CUBAN PRESIDENT MIGUEL DÍAZ-CANEL: THE REVOLUTIONARY ARMED FORCES ARE FULLY COMBAT-READY, PREPARED TO REPEL ANY AGGRESSION.",
-      "title_ko": "쿠바 대통령 \"혁명군, 모든 침략 격퇴할 전투 준비 태세 완료\"",
-      "url": "https://t.me/marketfeed/1102342",
-      "ts": 1798457273
-    },
     {
       "source": "MarketFeed",
       "title_en": "FRANCE SAYS PRIORITY MUST BE DE-ESCALATION, RESTRAINT, DIALOGUE",
@@ -15004,6 +14990,20 @@
       "title_ko": "[단독] 20대 빚 줄일 때 70대는 더 빌렸다…75세 이상 은행빚 30조",
       "url": "https://www.mk.co.kr/news/economy/12245335",
       "ts": 1798536923
+    },
+    {
+      "source": "매일경제",
+      "title_en": "[단독] 한식 배우러 15만원 내고 줄서는 외국인…K셰프로 키운다",
+      "title_ko": "[단독] 한식 배우러 15만원 내고 줄서는 외국인…K셰프로 키운다",
+      "url": "https://www.mk.co.kr/news/business/12245337",
+      "ts": 1798537076
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[단독]해시드, 1월 '마루 프리뷰' 출시…가상 은행계좌 연계 원화코인 발행 실증",
+      "title_ko": "[단독]해시드, 1월 '마루 프리뷰' 출시…가상 은행계좌 연계 원화코인 발행 실증",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=04792086645683440&mediaCodeNo=257",
+      "ts": 1798537079
     }
   ]
 }
