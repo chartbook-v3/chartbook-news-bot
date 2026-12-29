@@ -1,26 +1,6 @@
 {
-  "updated_at": 1798553783,
+  "updated_at": 1798553961,
   "id_hashes": [
-    "6c803d8ff1b7f4fc3626ff1d29b043af9a58deac027aa5c2cce74b34958deb0e",
-    "0cb909501ff1b14edaaa1e1b3fee68ad51aa99564980d0ec2c9af51f5a8b90c8",
-    "a92240165a589a930b956bbffd90ed70768333c3e72a2fe937f5b23af92ad65a",
-    "8d06333e4bb92a3c9f76c8ab461cc47d59a7d78a1437bc82a3c09ef7c71f377a",
-    "3dd99ba331f84b08e2b6f256eddcbca24ff26aa2d434bebbaff3832f6498688a",
-    "a0f91272c557055ceb4d4e9ef6fa88cf957b572a08d891aee7e9588333620064",
-    "a85f03627d3fd9feeb65566000cc4d518d3f10cc71153b70e82bedb99319f14f",
-    "27c3d26459469d4a80aa0645e3ca848eb0bc38689fc4102a186a1abfbb9f2798",
-    "663f4115893bbd88df1490bad07179998fc37ed22960484a444d5628ba8215ba",
-    "04e3d5c5a26bbe348f42fb33203d79784937abd2fb9bda1ef1162202d120d614",
-    "62024f229f0dee786929d98b241c84842365129f7668fc0b9c040086a5d4c51f",
-    "c37f91dd6b3801b24ff38680f859bce16bae2025fce5a1cee9e5fa4b2ad16b86",
-    "565d9c6d657a45a4c4b7bfcec1d6304521596af96820dce0b821938f4e11b246",
-    "00425dd60cf26a376575f42b55229562fb51f7dfc751c891f874f36bb29275af",
-    "a29208da4d1a71bf27ff48544bfe7230960938dda7bd27693ceabd3bea1a6f1e",
-    "f60eca48a05ee27c44233227af201c9fd79dc294ee04f91b8264decc4dcf7c95",
-    "42b03d38eea1d25a95d8754bbc632d655062cb733124a38f03c15ea50d93b914",
-    "045b01c9e441d426e057c3f616f11ad96edb4108edc5ee161dfd1d7f40076ca3",
-    "c30729e7854b2accd727800dce60c93184ee68f31513fd10675ad822f7efb3e5",
-    "7c09b5002cc9804d4b445f31e1d436b65eda35de87c4c9a640f9b4a1a5fa5c4e",
     "8327e39d426a8f1b9fc3d2daea30528c7dada5bbeda5b13de5de77c370900277",
     "2daffe8ac5a2a7d23cd32343fc80bea431e186b2156c03812d6c4b71bddc7503",
     "a466a18b0f212e83fa07ecf4458ca91416999bd197c148ec1f57f33038bf9bff",
@@ -4000,27 +3980,29 @@
     "021218b2110a251d6632eaf045a1950b7222cb363a0494c3f8d522755024c70b",
     "ecddce964654e463c34ff7933d01812d21395246d8d80261b0d0607676daaaac",
     "3bc7d76fee60a11d0e91e4061257733320b520b8353e19402a0fc43cb7b0fbf9",
-    "4549cbf755a7684d7db44e668d17ba2f7ac03c90a2cdefb7945abb995d70f2f8"
+    "4549cbf755a7684d7db44e668d17ba2f7ac03c90a2cdefb7945abb995d70f2f8",
+    "d235a9173e55f166c151eda0e7dfa21449d8fbafa40f5782e07751df434317f8",
+    "48ca61da5985729460a3df4101b54b1b1eb889eb49b48664e73280ad4358ccae",
+    "4550663e769fa9fc29c8665ea30f5b8939fb1523ff232df35ad4fedfc74f965c",
+    "f537c34b28b87bc1b33d6008b5aa5da8bd043a6352ca489a9d55ad87f7836694",
+    "ed211390fa740c93c1fb4a584594f1e1d0afe1a3d0e10638c63bdd9a83334ab5",
+    "162c0fb6efc748ea7cb24a0224e52d94cf0f6088543f1c8bd4d2d507254b5af6",
+    "40bf4540ed91603a7acc8461c7d118c787fd6e861bc3fd2a464477df8966723e",
+    "2353747c8881b94f265c203f5750bd07a3e263765fc031cb72adb3d311396152",
+    "f6fa23605f6e223d7e07f1e57d8e4490a456d96c952010392ef7dbb4da70865a",
+    "4afc4a5d6332131a7231757e8e72ec96d811baca4ae1c22a526ae09d81af922b",
+    "acb1358e706fe1525aa322807bd20789f9838161aee9cd6450c9a231ceaafde0",
+    "92aa8f64eaa82f643d25ed6bddf4f5e00309ea9a5f46d9a495543cc4057fb62b",
+    "2c1446fb72239e5a92b97faebaa241d6b1f3fd6b1fbda28859ab2a651e3a19f1",
+    "f741cb6547ce36d187777f4675dafebd34cb56ec65c15fc0fd00272d0716298c",
+    "774767e910865684646fcec02ef1009a693a89f3a9f386e668bc47f3df4dad8f",
+    "02f941742609ef45ef8fedb0a300da6c634e413b0d0a6cecb915e51d721482a0",
+    "6f2ed4366e58570d1eff958a0ee834f72eb597a6266aa609b1b5d1aa18a5c2ca",
+    "8bcd323c78b4087f7ef49523d67fcbf7942a1f00b0f56795434556719f14998e",
+    "7502d9d4031a0a6d54b0eb31478a6457179c48f04e2f65f357226edad4575ed4",
+    "8ed75a7867bbc03ebe68b9c2af2e256ccb3b60fca65f7721693271950797d7be"
   ],
   "title_hashes": [
-    "3255b26d3d45d48dd0a6f78445a475118369a8a77463616945665843f8894f35",
-    "874923289a89ab3296c497f019ebf7ea5c02db7050809ba7fc506f2d657329e9",
-    "9c487869e713d9c29a0f60dbf360c45688ea99e20ba5cd960424f0357173acc8",
-    "ae9076621cd087a2f2442f6275d73b17b7a608358046b1519f3b0008b2247574",
-    "9d2c1344d464744e20b1dbe0abe9c48ff6fe773d1c460002d378a284423aa9f6",
-    "4781135bbcb1c1ca50152e76fdfacb1014cadea4ebcee6d69ae0c62ef3cf6b66",
-    "29b6b5e8b3250ac71425e18756ceac5e47195a0724a792a1136eb57b7f3ddb55",
-    "8941955b5c1e562cf5dff8f1ed7f1155641f58ffe2bbd75c5fb4244566bb7eb7",
-    "6da4b3ba7c3ff71e01f0677aa3f9e8dda5630df3d1fab69ee9c7303c483d5c52",
-    "623af672265a696537376714944ab45441e259b80b7a984195e6e40543f19376",
-    "6f9f950153163820fc223d3203cfa0bf422f71f19751c0d05db7c948285c411f",
-    "c929408d2a84564627338500be98799d68ed4f570e76b3090c4d1bac7ecd875a",
-    "71b187ea9b6a73913141a12f6d114d32e6afe3b21445f1bfc19c6b322aaa561b",
-    "31b25f3f00544883240e2a4f9d9e9518a93d97e3f516b6f2029645725f97e9b8",
-    "86c0d11cbcabccaf93e9f8e421750045bb20e7ef6264931fd1569042cf510785",
-    "0d71a434f948df3f27866ba8943eef749bb4246c1fc81acbaf13d1f428eb6314",
-    "b5dd2f6ba9c605151237d44bf6d02336b0bdd66688fb10f7c77ecba96aa87936",
-    "3425de9488fdbec3d0ebfa1d23dfa220022e1881f97b4b19414767fdf107e2d9",
     "be2e070197f1b947029d47c4aedbe8dc7c2c4ab7f6e1f4b0d709a7fcac9e05ac",
     "c486d3c949eccf2958d86a47198b55cdacf8ae2e605e5c2eedc2133e23259fe1",
     "9bcfaffc95c3ac80bd4eb8036253d4af3562eaa959c3682f34682003fe8f41b8",
@@ -8002,44 +7984,27 @@
     "12a047a10369267dc5857db5d42a292185110be78268f6aec980e08d3a6fcfd6",
     "172b683bd0c1d4e4456ccefcf751cf29db6f806ccd983dde80c506c0fb8a9f08",
     "9e7f0172d2446e8ea69422396a5c8c5391535cc8111b9c9716e4a815e16ea284",
-    "d135cbbde479ed7b6be8d3888a1c812ef9b99c17156e5d420d28836c516b3aff"
+    "d135cbbde479ed7b6be8d3888a1c812ef9b99c17156e5d420d28836c516b3aff",
+    "40c6a5c4f4d5579675275ac398726c480ce1fd48314659252918903c56a82dfa",
+    "3d3d99f83bdcc1ba35512a7197dfdcfdd84008a9d3417e9fad4a326ebfc78d93",
+    "e046db2ac3d9d305e0e739915aadb8f6d9f30766f9a1462da9da5bca739868ac",
+    "631bc776db547602c1a6910179a68c069159751689eb6801d5ed7f8367f6d564",
+    "61d9f9708f04e79b28132c052ce2efe9d4be3ed9d3097952ca95509af5448fe7",
+    "8bff9320e9b9820154807620d4b60c5ca0140ccacee33237e778a8058db66914",
+    "9e0766a06cdcdd7a30ddbbe41db9a660a86d1a6754850445dd0bc6623da4090e",
+    "de81759deb0fb71fd842f17a1fa794eedfac62bb123bbddee879e444e5c75978",
+    "18e2c3a412ef1589316df5ab18b27d47bc8c212b527b11c705891df8a2200cbf",
+    "360f1eeca5f35e562b390e03fefddc8f0693bbd7f05a45c9c4225df7d5801657",
+    "4478b84d5edb9eafa831e914801dfcae6a45636f67a38c84c9d61990f5e2f31f",
+    "ac73ac5630edc2adee898d3938426ceb431ec3197ad5698d4337d394691a2986",
+    "c7fd2347fceace19e32de219ef9639134bc47da0766759e84ca5649079ffdbcd",
+    "6a974a6688910b97c5361695eaab722985fbe67b92477114f1732e114d399eff",
+    "b1fe07829ac7f2a4d3739413af0b5ab82059318739f1d9364b2bca5e74ecc10d",
+    "d6e189c1f9fa7e4baf425edcff6f26541203585f9d71662832b35687c38a16ad",
+    "072e18d8518f5f43e10ce631513e6cbba07b183b78ed544dbb34dbc125f13f1b",
+    "65c069ff21d4e058094637d1890a962c319dfcc6ce6640074724f4b09cd26d00"
   ],
   "recent_sent_articles": [
-    {
-      "source": "인포스탁데일리",
-      "title_en": "캐터필러(CAT), 역대 최대 수주잔고·전 사업부 성장…“프로젝트 지연 우려 해소 관건”-키움",
-      "title_ko": "캐터필러(CAT), 역대 최대 수주잔고·전 사업부 성장…“프로젝트 지연 우려 해소 관건”-키움",
-      "url": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219656",
-      "ts": 1798470621
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "WTI原油期货跌破80美元整数位心理关口，日内当前跌超1.2%，在美元走强之际，逼近亚太盘初刷新的日低79.89美元。",
-      "title_ko": "WTI 원유 선물, 달러 강세 속 80달러선 하향 돌파…장중 1.2%대 하락하며 79.89달러 근접",
-      "url": "https://wallstreetcn.com/livenews/3221940",
-      "ts": 1798470651
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "GEN. CAINE: NO SHOTS FIRED AT U.S. AIRCRAFT OR SHIPS BY CUBA",
-      "title_ko": "케인 장군 \"쿠바, 미군 항공기 및 함정 향한 사격 없어\"",
-      "url": "https://t.me/marketfeed/1102466",
-      "ts": 1798470777
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "[속보] 트럼프 \"쿠바에 정교한 어뢰 있었다…실제 쓰려 했을 것\"",
-      "title_ko": "[속보] 트럼프 \"쿠바에 정교한 어뢰 있었다…실제 쓰려 했을 것\"",
-      "url": "https://www.news1.kr/world/usa-canada/6400927",
-      "ts": 1798470933
-    },
-    {
-      "source": "Barron's",
-      "title_en": "EVRLW | Everli Global Holdings Inc. Wt Stock Overview (U.S.: Nasdaq)",
-      "title_ko": "에버리 글로벌 홀딩스(Everli Global Holdings Inc.) 워런트(Wt) 종목 개요 (나스닥 상장)",
-      "url": "https://www.barrons.com/market-data/stocks/evrlw",
-      "ts": 1798470939
-    },
     {
       "source": "MarketFeed",
       "title_en": "BRENT, US OIL PRICES TRADE DOWN MORE THAN $1, REVERSING COURSE AFTER A US MILITARY STRIKE ON CUBA PUSHED PRICES HIGHER EARLIER IN THE SESSION",
@@ -15004,6 +14969,41 @@
       "title_ko": "구글, 2026년 12월 24일-25일 제미나이 모델 호스팅 클라우드 환경 사이버 침해 발생 $GOOGL",
       "url": "https://www.financialjuice.com/News/9910520/Google-On-December-24th-and-25th-2026-Google-experienced-a-cyber-intrusion-into-a-standalone-cloud-testing-environment-hosting-Gemini-models-GOOGL.aspx?xy=rss",
       "ts": 1798553726
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GOOGLE SAYS NO CUSTOMER OR TRAINING DATA ACCESSED",
+      "title_ko": "구글 \"고객 및 학습 데이터 유출 없어\"",
+      "url": "https://t.me/marketfeed/1102743",
+      "ts": 1798553876
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GOOGLE: ATTACKER EXPLOITED EMPLOYEE CREDENTIAL VULNERABILITY",
+      "title_ko": "구글 \"공격자, 직원 자격 증명 취약점 악용\"",
+      "url": "https://t.me/marketfeed/1102746",
+      "ts": 1798553880
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers — Anthropic, OpenAI, and Meta ramp up local outreach amid over 500 bans and moratoriums",
+      "title_ko": "빅테크, 데이터센터 인근 주민 포섭 위해 커뮤니티 매니저 연봉 최대 29.5만 달러 제시 — 앤스로픽·OpenAI·메타, 500건 이상 금지 및 유예 조치 속 지역 홍보 강화",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+      "ts": 1798553950
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Apple could bring the Camera Control button to the cheaper iPhone 18E.",
+      "title_ko": "애플, 보급형 '아이폰 18E'에 카메라 컨트롤 버튼 탑재 전망",
+      "url": "https://www.theverge.com/tech/1063197/apple-could-bring-the-camera-control-button-to-the-cheaper-iphone-18e",
+      "ts": 1798553953
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Avidian Gold Enters into Arrangement Agreement with Laurentian Mountains Canadian Investments Limited for Reverse Takeover",
+      "title_ko": "아비디안 골드, 로렌시안 마운틴스 캐나디안 인베스트먼트와 우회상장 계약 체결",
+      "url": "https://www.streetinsider.com/ACCESS+Newswire/Avidian+Gold+Enters+into+Arrangement+Agreement+with+Laurentian+Mountains+Canadian+Investments+Limited+for+Reverse+Takeover/27521013.html",
+      "ts": 1798553959
     }
   ]
 }
