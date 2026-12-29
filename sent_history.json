@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798567330,
+  "updated_at": 1798567484,
   "id_hashes": [
-    "753adc9692d273d5d5b0e39efde1c1369c96080210e71009c169f3c183cc4d16",
-    "be02b1a2133b033bc8c0162e095aa51f1b99a070e8481c30acdf9de4d75695c5",
-    "7b3a3dea0ec8f71bd39927fe1de85b64edb295af6b1c2e55b5309060457b3b8a",
     "fc15c5bc1ada463615bf902500a5c2a0f397c8026fdd01e54537d6689522f242",
     "2b155cd4a7825ad4473470e4cc22686ccdca8aafc8d60780e60928cc3cf2382e",
     "ad0440da7ba4c2afc3719f07994c404e8d234c8721e615cc64202ffc46bbf7b9",
@@ -4000,12 +3997,12 @@
     "bc6456dabe78d9ab44c9ab9471d722d652d24fd4a82e968ba39f3190adc1b3c2",
     "589502025861e94b86fdc2eb3b9073a339ea127f760ec6f90540c85bedeed25c",
     "4a444b7fcd8017e130ef95048a46e1a5d345b02b5819be66128040ed6eee1cb7",
-    "b549305e332bf525d8c4d47bb6603662e063c1168a9d679257becfe21faecdc4"
+    "b549305e332bf525d8c4d47bb6603662e063c1168a9d679257becfe21faecdc4",
+    "ed4de9871c915494d5185d94ef5779783a139be95e327c058fc0ef019abcbc3d",
+    "d62861ad50b5e5c3c1112c636957153c0a47b9b6aaba873369a0ee4473e4e822",
+    "7af9689e37d29651dc2f25a365c06e3ed0dd5177dc854890e3d6ac4e2ca351c2"
   ],
   "title_hashes": [
-    "5585c1631e7d8cd41332552f0e95019089754bb9920557c4547c9aa56bf72bd0",
-    "c7f8c04d384d6269c80945b0d0f6fa9ecf193d81e173d4a479c8d21e457e84d8",
-    "e82ec742e9babd95bbc30b785840a126c5fd72dddc421f5dfc96c185b4a0b59e",
     "2b0df5516e7dc564045c62d6546f0b3970aad78a39a5331eea6a6029074f591f",
     "83444a29454d82fa1698aad27d1a7871b658742452fe6f2001a638085179b10a",
     "f946f47cfd1de8fa175d62b95710e353d457aaaa460a62e34a13d14eb06698af",
@@ -8002,16 +7999,12 @@
     "ee29f93a06c6e19e12f5b624eee4131f7feff6e61864d3f7009774fe6efe8b7c",
     "6703cad2d2854bd5153a6223929e28f0776021484b6a39224521b2a89b2324a5",
     "05330623cef8a4d757fbd3313bcc8ce1328c506562a3f29a8f1c60c114cf5515",
-    "fcb7d4f20c8196ef335184d8b449409089fb0dbebe1b63456287d8fc27709228"
+    "fcb7d4f20c8196ef335184d8b449409089fb0dbebe1b63456287d8fc27709228",
+    "6b6f8a5752fa03b562d47aa2bdd1149b3848352958c1b92e00019efc46c759fa",
+    "95a18b6bc2be659fd8f57c0cb3be6ec804e3ab7b1d96721ee8ed82237a789606",
+    "2901d09c1ee0a07c860a63563491e2cf6e10ca03f53541347b6e14621ddab216"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "THE US HOUSE SELECT COMMITTEE ON CHINA RELEASED A REPORT ALLEGING THAT CHINESE LOCAL GOVERNMENTS AND COMMUNIST PARTY BODIES HELPED SMALL COMPANIES PURSUE FRAUDULENT IPOS ON NASDAQ AND THE LONDON STOCK EXCHANGE.",
-      "title_ko": "미 하원 중국특위 \"중국 지방정부·공산당, 나스닥 및 런던증시 상장 사기 지원\" 보고서 발표",
-      "url": "https://t.me/marketfeed/1102544",
-      "ts": 1798484413
-    },
     {
       "source": "Benzinga",
       "title_en": "Grok 4.8 Launch Odds Surge to 81% After X ‘Leak’ - SpaceX (NASDAQ:SPCX)",
@@ -15004,6 +14997,13 @@
       "title_ko": "440억 달러 경매 전 재무부 WI 7년 수익률은 4.970%입니다",
       "url": "https://www.financialjuice.com/News/9910735/Treasury-WI-7y-yield-4970-before-the-44-billion-auction.aspx?xy=rss",
       "ts": 1798567277
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US 7-YEAR NOTE AUCTION: HIGH YIELD 4.985%, 1.5BP TAIL (WI 4.970%)",
+      "title_ko": "미 7년물 국채 입찰 결과: 낙찰 금리 4.985%, 테일 1.5bp (WI 4.970%)",
+      "url": "https://t.me/marketfeed/1102799",
+      "ts": 1798567483
     }
   ]
 }
