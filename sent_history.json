@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798574339,
+  "updated_at": 1798574492,
   "id_hashes": [
-    "e42573d62cc021538d22d539424d3af7c5f4107d30449a9d6431e7d66a568517",
-    "c5b41f68defed8609dc2f9fcc2c4e2ddf5741a915ab5f723d071cb3f0a8d064d",
-    "545e33d41fab2d51942c889b3775d17fe79dd3e335155ea06137b7d90c85ee0f",
-    "8bbc018376928bd57d5dbf21fd97f4a5954c3666ec29de001799bebfde0b2111",
     "fc2afd32a2736d8c022b1dc6121c5b6c0e411ae4594be7676096816f2f524380",
     "4a9ae8c5afbdfc17fbb0e2060d30a4b5d3f9619a1c27c3fac62c199326ae8907",
     "7fd2c58931a8063f0936d1532fb8a3a977b7f1ef462f132f2a6a411507c476aa",
@@ -4000,12 +3996,13 @@
     "54f774e46d82dfd289b333cd1c2300cc6fe0592e099d124fb754a0cb15c754c1",
     "d504166f49f986d65c12aade94f185d0047dc4ea13e08571364cb1b52d32e02a",
     "f35182329521b5e41e64ced456c346b44c0d59752dd572c360267fb3ec879910",
-    "ca53982cd98f9092e626220b159bab4ffea3715e645d109b824f7b58f257a6af"
+    "ca53982cd98f9092e626220b159bab4ffea3715e645d109b824f7b58f257a6af",
+    "f7088d37c74d3920c43a6ae04f28548f340d8f0815cb61d6f464898c7c05d32d",
+    "7eaacf92521d45fee47fe59570e79c5c018e8444772bca657ea8a05f430cf09e",
+    "d6734e531487f7931319f911eb14d09838a9cf009e3000f8b83b751dcb42e3d7",
+    "dcc801f0c75f025f43189f90590d967ecaeb2a356196631d61f828d693be1588"
   ],
   "title_hashes": [
-    "a67c17c8164401423f30f2db7fbfa079020ea32216516f9bf771b948327c4f03",
-    "f62fd900ab0713aaca7e2b988353e7a2eec5f7b9511240393064ca2ebc647c7e",
-    "05b7ef6284be5826424be54db1ad0f88440068ed60c7677b240c5589fa9b8420",
     "37a0718db8e4c6becedc911114151f2902908369fa0317e55f4d594c8a01f0fb",
     "79237be21d0da52f332733c8003cccba00c3413c5150d238a47d90567b851135",
     "86418491300a867f932ae46a8c33180fd1be7e2354bead9bb02241f81dbe17e7",
@@ -8002,16 +7999,12 @@
     "328c7199f84e1a65a4512eae75bfde8fed777f5e10700e7bd7838dcdf1ae9fb6",
     "aff6db46b2edeaf94369247e2115177bcb1c55fdd5bbc8af6233e728588e1ee6",
     "9799dd416c09d3289b5cc924a7092114bc4f3970ddff91ffeef446068d046c7b",
-    "c0f8add4bd448b7b535173118872140f5d5b3f42d6d729d5b11bbd845c92c7f0"
+    "c0f8add4bd448b7b535173118872140f5d5b3f42d6d729d5b11bbd845c92c7f0",
+    "28e2dbe256b7912e057099c03f3b1ea7ef0092d021f565a96fe884a02a711a02",
+    "ff4c918376da741932bddb1f45ed75e7d4d5d37db37956fb74bb0323fd2a25df",
+    "e99f2f95be0564d107a1ca31ee8b2029f6eb32a87c58b0029db25532a6997e16"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美股费城半导体指数涨超0.8%，存储芯片指数跌0.4%，光通信网络指数跌1.1%，半导体设备指数涨0.2%，科技股七巨头指数跌0.6%、超大市值科技股指数跌0.7%。\n\n标普500指数初步收跌0.1%，电信板块跌1%，可...",
-      "title_ko": "필라델피아 반도체지수 0.8%↑, 메모리 반도체 0.4%↓, 광통신 1.1%↓, 반도체 장비 0.2%↑, 매그니피센트 7 0.6%↓, 대형 기술주 0.7%↓… S&P500 잠정 마감 0.1%↓, 통신 섹터 1%↓",
-      "url": "https://wallstreetcn.com/livenews/3222042",
-      "ts": 1798491679
-    },
     {
       "source": "Benzinga",
       "title_en": "Warren Buffett Inspired Trump Accounts, but Didn’t Invest in Them — 'Wasn’t Meant to Be'",
@@ -15004,6 +14997,13 @@
       "title_ko": "사우디 민방위대, 자잔 지역 위험 경보 발령",
       "url": "https://t.me/marketfeed/1102817",
       "ts": 1798574338
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Dow and S&P 500 on track for their first ‘death crosses’ since April 2025",
+      "title_ko": "다우·S&P 500, 2025년 4월 이후 첫 '데스 크로스' 발생 임박",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
+      "ts": 1798574491
     }
   ]
 }
