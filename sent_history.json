@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798567799,
+  "updated_at": 1798567981,
   "id_hashes": [
-    "918374504346abe2b8a6b1e86f54216d29eb6005c58b3f79da035a8dd3b1259f",
-    "5d26510840dd2e9fc66f48932f913c6c49e627d651f7836719e34ca5889031cd",
-    "29878eb51761b5e487d6ff7c4caf7cd8beaa69ff2ef8074a89d8ee151d8176b1",
     "f1f18168deacccdb1092470eab6e44541f28d517dc802ae89e2449ab5143cd14",
     "560b576e103ec4aef10a4cca70ba4a6dab6678bc98ab0c20c024e8988f5e35a6",
     "fe94b83392ffe139a18184929cb66b1199c5334325e0b7fd2e4037ff86d2fae9",
@@ -4000,12 +3997,12 @@
     "d079a0798846148014e704eb1cef81ca1cd095c60aec74ea42307428c085a818",
     "1f2fb395e5f2029ae0349656c02a535fdade023d132fd46a92521fd3b6e8e93f",
     "b51ff9d871c82ffdda719931ea268e2e13e42630044076a77f0ae67f8dae6678",
-    "2123e792644ad4fe980ff86f661f6a8297c8116b291a7e169268fbf9984d95eb"
+    "2123e792644ad4fe980ff86f661f6a8297c8116b291a7e169268fbf9984d95eb",
+    "9596a1117b7fcbf78814931a11ca8bd4e0379999695bf919f49a05ff0bf209e9",
+    "2dc412cf870231e73702b452f97cb9f16eaac8ddd1e5dc3d35932d4281e9f9e7",
+    "9997732d1556b5dd1bbe70f9e919666f77e3a9d03b4eb856706149d41062ff6e"
   ],
   "title_hashes": [
-    "5a8542cc22df3ddedec76fba86e6bfdf5c741e98ea72517d49fe5c83c7515c8f",
-    "8e26a044f4c3d3d54f1a3f3eba9229cb1c208585c34584a7c09b8955c0e56900",
-    "8bed1ea3fe134250d1f6fdb67218142cd5603821bb3ab0cca1d7a4187800dfef",
     "e849c52aad6cb45d2ad60a599b2d2ccc1b3616da9cfe70223e9135b572334a8e",
     "5d8bb06ccd83f82758bd438e1ff38aaf62a7035fb761a52eeb30ec2f259953dc",
     "09b5ddc8c53541ea2dd4ad991c3065d1960945df5fbf2f7c3b5cc740d43b063f",
@@ -8002,16 +7999,12 @@
     "e38accc9f959610426037c2e9367759a054cd3991476f3ae516818ac08e7303a",
     "12ae80a87514d904e2e136a109b80e26c8c9dcb305ece505263f822d6a8c92b1",
     "9f9244ed2e14ca33e109c49cfe150566795bae9dfa42ea3d8723b1ec6f6e047f",
-    "cdbf592056e5e3c03fe510bcd6e8dca0d9857d767fdec8bca0485faab66b7129"
+    "cdbf592056e5e3c03fe510bcd6e8dca0d9857d767fdec8bca0485faab66b7129",
+    "8effc4e2be981a939f12bfff3b2e2ceb913f129557b20b3e4eea7891e50f8b40",
+    "5ff9ab81d42d9648c7e37ce5c509fe43c891042f4b5f1e6871d93859ea8c074c",
+    "6275d972c24c56028febd2ca6c0b5a7ff7f10b86fb0ea8e3e3c0489d8b4d92f8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Alibaba Stock Falls as Trump Clears Path for Chip Curbs",
-      "title_ko": "알리바바, 트럼프의 대중국 반도체 규제 강화 움직임에 주가 하락",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64462531/alibaba-stock-falls-as-trump-clears-path-for-chip-curbs",
-      "ts": 1798484903
-    },
     {
       "source": "Benzinga",
       "title_en": "Oracle Stock Eyes Record Fifth Straight Quarterly Drop - Oracle (NYSE:ORCL)",
@@ -15004,6 +14997,13 @@
       "title_ko": "마우저·TI, AI 데이터센터 설계 전자책 발간",
       "url": "https://elec4.co.kr/contents/article_detail?article_idx=39165",
       "ts": 1798567797
+    },
+    {
+      "source": "FT",
+      "title_en": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+      "title_ko": "민주당, 트럼프의 쿠바 정책 공세 조기 차단 방안 제한적",
+      "url": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+      "ts": 1798567980
     }
   ]
 }
