@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798584863,
+  "updated_at": 1798585015,
   "id_hashes": [
-    "f85c4c20529a03db5bc98f95daffa4b35440e1a99d9a075a5546e51d5ae0d01b",
-    "19c0141ea6289fbf336da6aebf3eeb80c03207c43feab3e5cd7d8f578d8aee20",
-    "3f40b729655476d9bf1be6a97a75786439a06d41ab75aa87f895613a21b8bf27",
-    "13bed0a629761aa6cc4c0ef9ebc710f80f1a48d0a51e8e66218181884cc63d67",
     "d0b334e32dc8be84398e1f62e5a37ed4f87e2679a790f04c254f4bbe1f710493",
     "c31d514f558eddd380b617ffc4369b5214a23d6c45c6069d9a5cf9dab9bdf3e9",
     "942f2a99f1b1e574078d053ad6a91c565de33bf8e28382ee0d12372d0eae3772",
@@ -4000,13 +3996,13 @@
     "67280c8602b4441da6bc1b4d03187c9ba4327ddf3bc11b8768108da6ed63350d",
     "7a08036970cbaf6e39fffedc518329dfcccfe9b136180357217d591827a005eb",
     "d75eb6a53ab8727dc3a3005b255c3ff125f791d0ea1b28f6e51b23b476fca1a9",
-    "4de0358b758e4b381a44cff877e2fdd2d1d6e4efeb5daac17a2ab58f664f25a6"
+    "4de0358b758e4b381a44cff877e2fdd2d1d6e4efeb5daac17a2ab58f664f25a6",
+    "ae01f9ed411f27b2a50572710464c226753578346816761ed509703fd6602df8",
+    "20671c70834139daba22634cf5ac4cee90e51ff5237bee66fde429be4f050e74",
+    "7c02fe9e8f399e7e7fdd5f548276b7de6085e4317887b6920dcf8e4b7e1aad0b",
+    "608fbeea8d068a5856c3163301257a19a64651099ae1361902c68e8f888c7464"
   ],
   "title_hashes": [
-    "419c4428ee81a2d246b160bd4c68cb615aaaaaeb8433c1c6cf05cd76895b00c3",
-    "2c638d9289032b2ffb3bf229a3baf0e8b8735d271cc1ad1902b7862022aa2dbf",
-    "0fe084b7333277d3dd72c52cafdaac56103f517108066e577f367f74c2dd7c33",
-    "31faf43ae28976a2bc4676ad4a11e11361f998833e73b7116b847512db9da522",
     "dc1f85db1eab7fcd7f9d3b58c47da4cd20bccb0461f9dd7259a0e81d67b1edf6",
     "9cfe8f33da46dc241f08800b7198ed699b78d07fee9fa4a1d1d1c27efed571cf",
     "e3d8869b52dcd5d3d633ceca7f42364a9792445b4e9beef32f010827eaddf32b",
@@ -8002,16 +7998,13 @@
     "cde9920de8e56fc58ef717a496b7d1ba63fb5d24117f3e6c2cc2bad79b77d2e9",
     "eda8a8dc79ca5d1f5ac1778c108f59d38dcbfe05b09c089ac43d45e0163a5b9a",
     "daf9f8e0a8aac1802a7140635abffd9b51c3be304b85600fa0efea6cf115a722",
-    "5b66ad4ac507aba378601ad454da082cc96bebbffacb7e38799911739ec8732a"
+    "5b66ad4ac507aba378601ad454da082cc96bebbffacb7e38799911739ec8732a",
+    "f56d4b7a3a37b1cbadee98f3118001deeb434018911a3ca8900b359211d000e6",
+    "74fedcd06e929d88dec3639b7f76bf762821d3e7d5f35123e3a104cbadde1eb2",
+    "f5a7b40d077f4fb9732ce7378d9a84c4d1739241fcbdfa584fbd83a7f312af9b",
+    "8fe3f636eee84cf0dc82e2b0f412ea2798c8755ff76c83653640d259212ddd9c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Oil Steadies With US-Iran Deadlock and Attacks on Ships in Focus",
-      "title_ko": "미국-이란 교착 상태와 선박 공격에 초점이 맞춰진 석유 안정",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/latest-oil-market-news-and-analysis-for-dec-29",
-      "ts": 1798500246
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "特朗普助手Waltz：古巴的无人机项目在过去几个月里规模扩大，古巴曾被直接警告不得开发攻击型无人机。",
@@ -15004,6 +14997,13 @@
       "title_ko": "앤스로픽, 오푸스 모델 신규 데이터 정책 논란 확산",
       "url": "https://www.theinformation.com/newsletters/applied-ai/anthropics-new-data-policy-opus-model-sparks-backlash",
       "ts": 1798584862
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "\"이스라엘, 트럼프에 '이란이 쿠바에 드론 제공' 정보 전달해\"",
+      "title_ko": "\"이스라엘, 트럼프에 '이란이 쿠바에 드론 제공' 정보 전달해\"",
+      "url": "https://www.news1.kr/world/usa-canada/6402419",
+      "ts": 1798584888
     }
   ]
 }
