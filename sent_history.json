@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798538626,
+  "updated_at": 1798538794,
   "id_hashes": [
-    "c0275864b58138100f64b1661e611c8ede9ecad188418a4e508bf2e600db8777",
-    "10da29343aed991626563cacc50767b440db2479ce664954497c910fe965f7af",
-    "bcdb4b1e0a2e13b231335a184c0ae33362c21f072ed216617eb447707f01c455",
-    "6b3fe635fc1b604f7e36297368c440e10f5c4b74502377b3726e754f4ec8288c",
     "18a941428d21f7e8ae88c90dab934ac0b8f372705930b61d7295e96f2072c601",
     "bb495487dfba5e0f5da87a65a5c38519237a17036906368c52bb29c0a0269261",
     "4e5656322f2f31f858af84203837277ab5d8cf55276025283f5e00482159280f",
@@ -4000,13 +3996,13 @@
     "c84689146ca0b37bbfe6c4d0a621763fc7f820d60e480d8bb97191131bae6c39",
     "883ef4a9c3160f23248491ebd160d93949f2848e2d1a22f376327114129417e7",
     "5513eda55a0cb28241cd56c5b4aa84e012782d824d0bb9523648638a0207546c",
-    "e6743d64315501dc79e6930f35cbb47d6896d74263013f466875d97ed61b9c5c"
+    "e6743d64315501dc79e6930f35cbb47d6896d74263013f466875d97ed61b9c5c",
+    "f24e5c24595ab33018c8b5ebf8db519f8c2bd02dd70864b7547f6fa993cc44aa",
+    "5a974e8ccc4bf4370eda7e6b29b3820e14fefe8eab936a96420843fdb39c4da4",
+    "e3c22dcd7bda32c184c90186475661b9c0e5c087d4c6c49eba6c85565c8324e4",
+    "28ec846b0de49e6c71839d51f6d6551815cb01d2d5355d6d29742150752504c2"
   ],
   "title_hashes": [
-    "9a0e6477fe0794024b82b13571ed4e696aef4f0959ecfbf041750bee63c0230e",
-    "b712eb4e62a5166e7ee1e11668a32436fece7fdc376b78f8edae2f078fe6375d",
-    "72c2cff47e93c5ad5dc82fa49010eda99185befc1b23f23f4ecd013d3ade309a",
-    "a6ff7c353d2ae5a051832298f49c67b650ffe1eec324c05b1d4ef4d40d61695c",
     "ef3dd2dfd8b0ae68c7432eb6b7c4764f3f0c4dc1a691fc956f048d71782a3f57",
     "a18ea25f2f12821156f16a51b7fb8635fe0e347595a3127f29c30335d8a08f2d",
     "be5788d8011415fc530d09be39756901b6fafdd99dd9b4df3091a343c5583737",
@@ -8002,16 +7998,13 @@
     "af7660c962c80d6b5a4f9a88631ae21ffcec40ff181245e32283a51be8408931",
     "b5154947f3dd00df184c4b81525d0f841a83e6ee1453d0134af1d0d80f8348fc",
     "1adfd910bdaaa8f0d8bea4b69381db67c337890df663c4a6ffa6798f91247f9b",
-    "f1ffbc06caf31e32264f50f0663cb707b8bb39af49f59d271e8f18ef427d4038"
+    "f1ffbc06caf31e32264f50f0663cb707b8bb39af49f59d271e8f18ef427d4038",
+    "81846e5abb1a6a078e1edef588a14087d0987bdcb934af64963e3a258c64e003",
+    "1bbabc73e93cd88b453d9fa55390e9107d7b60cf58eaeb2de81ae2a237083642",
+    "8da815a784c9b4966dc784f8cd5e33d8f4762108b76afb1ebd79a30ade6160a4",
+    "5243ec45b0a3b3cc5f55cf0398eb5b2c8e8312adc1b21660c8e2bcb2607a9144"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "GERMANY'S KLINGBEIL: THERE MUST BE NO FURTHER MILITARY ESCALATION",
-      "title_ko": "독일 클링바일: 추가적인 군사적 긴장 고조 절대 불가",
-      "url": "https://t.me/marketfeed/1102353",
-      "ts": 1798459314
-    },
     {
       "source": "Barron's",
       "title_en": "Amazon’s Stock Looks Like a Deal—Even With $220 Billion in AI Spending",
@@ -15004,6 +14997,13 @@
       "title_ko": "일론 머스크의 그록(Grok), 5시간 13분간 '중대 장애' 발생",
       "url": "https://wallstreetcn.com/livenews/3222488",
       "ts": 1798538505
+    },
+    {
+      "source": "NYT",
+      "title_en": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "title_ko": "메가스피드, 엔비디아 칩 중국 우회 수출 통로 역할 포착",
+      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "ts": 1798538664
     }
   ]
 }
