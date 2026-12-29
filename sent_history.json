@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798576120,
+  "updated_at": 1798576273,
   "id_hashes": [
-    "928db56a55c8e26c7e00b74b7cad6896dec5bb89874a5d34ac5e76ab8d5dd2ab",
-    "e3cd3b0a7c023a8099bd3102d9cc7148984b506d88f1803cfa341f4e3b8068c2",
-    "28fcd9977f462add0b23af009699f5c3a11dab56a4c3f0c495981f299344c761",
     "c6d0f0a2348a0fee4219ad10b0772580dbddcaac0c61cea0356a0aeda5f8e64c",
     "2eab07c4b0ee3a17c72e5529f5177a3c6c0185548a70a0f9a9375542b4543f54",
     "4b54b3ca4547c5878a2f51b4ad87ab84028ef211eda999aeadbadedcdcaa17e7",
@@ -4000,12 +3997,12 @@
     "d0fd0a85fd7f8279dfd4916e80c43a78dd231491f3fc480aadb9b5d5119c96ae",
     "b7d699852e07a3213ea7d1e5207582feb487d7f0c1d16bf3d789c9276f9ec3c6",
     "0280dd9090ebbb517d0b8427fc6a9721942304803f4a6681cec887972aba50f6",
-    "e060efc0f051582db65e26ddee17663750f57bc54f3fcb7aa9866450e9495c22"
+    "e060efc0f051582db65e26ddee17663750f57bc54f3fcb7aa9866450e9495c22",
+    "80f498d9187f279b72947898c50d8aeae4c66f8c91f041483f6bce574ce7a9f7",
+    "ff9a6853f317813daafdbe0af4aec90646e128b676e9f4692e8772425bc16863",
+    "0f1ccd6f9a1a69d84db7d927ced4c4997feee959be9089881fa7f3b36150378f"
   ],
   "title_hashes": [
-    "ec40349c1204ef9d8eda39d36caee1ee45dd565b904affdc70810bebc73dfbe1",
-    "66d3057f935dcd24bdcff888262a4f1053cd11016401e72feac86bf7e4c282e3",
-    "1a806d5143f917879e1f6501b82256b89c0b53215c7dd1346532d6d65c76f639",
     "e591a42b7ef7a031342ea0f685cfe2bdc70993a584d9653edd24d5b9264dff50",
     "9f36b90d99eeb657445926cffe11d80af25e0cf91d2cf2d1cd5e5606986b6bee",
     "8d9aaf6e0199cbefc54006e69e7e5ad4e7691fa12051bb3d68aa8c4951b78034",
@@ -8002,16 +7999,12 @@
     "88aa37cbec61981934786994d0f7cb537cb9bd0639d8632473ed58ddddbffd6e",
     "a50c9928541cb078cea8ada2c7e82988aeb4727f024ee15b6f2fd6eb2e64c01e",
     "be7dc59bbbafddf561280298bcd29a0f6767c232714ff8a7878d3cc19d07d2ad",
-    "19a59ec595fa408203871fdfb7ad5cb1f4a03f139f625ff89c5d274183ed42cb"
+    "19a59ec595fa408203871fdfb7ad5cb1f4a03f139f625ff89c5d274183ed42cb",
+    "f853274463120d9aed44ad1e2d93f9b433f8eff6c5afbfcd9db8dd2f60ccdb35",
+    "92e17f50a6e65465f0a0b4e428f8fec62236a567274750a670f7c864356f86bd",
+    "5a66f7cb143bd522248dfd265fcd49d08ef98cbe974f0e150f5ed5664796abf6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CUBAN PRESIDENT DIAZ-CANEL SAYS CUBA WILL MAKE NO CONCESSIONS ON SOVEREIGNTY, VOWS FORCEFUL SELF-DEFENCE AGAINST ANY AGGRESSION AND SAYS ITS REVOLUTIONARY ARMED FORCES ARE AT FULL COMBAT READINESS.",
-      "title_ko": "디아즈 카넬 쿠바 대통령은 쿠바가 주권에 대해 어떤 양보도 하지 않을 것이며 어떤 침략에도 맞서 강력한 자위권을 행사할 것이라고 밝혔으며 쿠바의 혁명군은 완전한 전투 준비를 갖추고 있다고 밝혀",
-      "url": "https://t.me/marketfeed/1102575",
-      "ts": 1798492002
-    },
     {
       "source": "MarketFeed",
       "title_en": "CUBAN PRESIDENT DIAZ-CANEL WARNS US CITIZENS AGAINST BEING DRAGGED INTO WHAT HE CALLS AN UNJUSTIFIED WAR THAT COULD CAUSE HEAVY LOSS OF LIFE.",
@@ -15004,6 +14997,13 @@
       "title_ko": "다보스 포럼: AI, 비즈니스 확장과 동시에 리스크 노출 확대 전망",
       "url": "https://www.theinformation.com/events/davos-ai-scales-your-business",
       "ts": 1798576119
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[美특징주]테슬라, 美 당국 도어핸들 결함 조사 확대…주가 약세",
+      "title_ko": "[美특징주]테슬라, 美 당국 도어핸들 결함 조사 확대…주가 약세",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=01594086645683768&mediaCodeNo=257",
+      "ts": 1798576146
     }
   ]
 }
