@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798545112,
+  "updated_at": 1798545267,
   "id_hashes": [
-    "f79aad54144cb085fb8eadafb754dee39fda2bd9aad4c87fe130a678199536ff",
-    "0bf111effaaf92264665ec3d2cb990d2f3cc3b2dc25c224ff082bd721be2e739",
-    "c81c04dc9749f5c5099b9310c1fcb51c9b4cc3690901f43b943eade56eb5280c",
-    "e519346b18078c5d4dd64193871c947f10fa2cb4c1b6a09263f78838acf68770",
-    "8e2a290d5a8beba8ffbc7019eb87538d5c12a51239efebc52e4d412ae291a233",
-    "ba6ade32f47dd27879b594c8855172e66cfdb25b94a72081e9bd156ab81ba3be",
     "1a5024d7421fa91bfe27ca8d8ac22429f62bfe4d05700810e6e069a287051e13",
     "f24361ac952711f2043ce580209339cf5aa58bf07412cef17386ec4e12fcc917",
     "2b569766ecc0abb102e3b5500faf6236dfb0d75ea7e0f9adffa94cf44f64dccd",
@@ -4000,14 +3994,15 @@
     "0ac58061b791e206b582de2f378bb1088380119cf8135639a9bf3b83219b552e",
     "42f515f549183137cc721a8e662b1960467dcd308bed629782e0282519c252ab",
     "4eb008db3024918a03e9cef94d07a7d84bdd11458c0a82b8814b194d94b7cb87",
-    "1f8466607f1c5f4dddb465899ec5800e3b0c10a5189cb0f6c227f48bf44d2fb0"
+    "1f8466607f1c5f4dddb465899ec5800e3b0c10a5189cb0f6c227f48bf44d2fb0",
+    "030c0d72941a9d2a58ad998f2a41712ebddf005201e200b5bd28bf79b77d7c1d",
+    "7654ff43a08601dc5510c0001ab1555e8298931daea597e1b9b71fd553fc187b",
+    "3ea3ec214bee20189874a8678b4622637d094c4c162344ad0e5eb00a3ca7d784",
+    "f2a345b895bdc20e38b233c0a1d505176a21596a25de7ee1e184f6cf6d53f3d7",
+    "bf129c9e81d4dddbd23de6820d556b1e42d6e8f4952ed03f77f2cc0115ba4248",
+    "778ae76a3d5100b81d67516b18c32d421e77a560211b7a74670867c12be4c3e2"
   ],
   "title_hashes": [
-    "5f5ce1886b5006956b64ed172b783ecccab0e54b59c1a82e2af0d96f64a1ac39",
-    "0faeae3f759a49a01cf189ab1ece0567584ebc04c008a739209706af95398355",
-    "8e1a862b021a1d2050b839a67684d41438db565241929b9031e73b581f60d2e6",
-    "227fa5030a3d52823c75c24755891472470fc13f0e3b595eb3a42b88bb2828ff",
-    "e320b8fee8140bb392c358bd422620ba2f6f5601b1d27da1f1e4f8a2223c5975",
     "3c99ac7ef8a7c81fe23ad609e67094bff16fdbf5cdfc960557fa17f15a01fdbf",
     "d6912da717f90d35b990e74d7564160fa341b19c675560226ecb699b1bf90ba3",
     "1dabe83cccb47fe6621be7da4389c099eb8c4ffed7852831fdeec706f9609fb4",
@@ -8002,16 +7997,14 @@
     "03c3a3905b2e9bc77119546475548330033d2c17deb3e407f92732414934c4ff",
     "667eb047b93cf1b920b478c63ca3d2dc7e8e612b876a91a96d0774ea4da618ea",
     "c3dca9bb6827c4c7074037fc70c9d18363aa402a4a16e84aadd9981c9eeb6707",
-    "b0c68a0844f9b6c33dea37e1ee190b95721ba4ce0c4839c21550b83fc074c5ee"
+    "b0c68a0844f9b6c33dea37e1ee190b95721ba4ce0c4839c21550b83fc074c5ee",
+    "fce90b8c90e031b316f5fa2bdf0b07a3656781097f5f596faf5673afa9fc4d4e",
+    "6656ea0982b55a3570cf887d7621ef2002d0e3cc602851de5a6bdbe6fb099fd4",
+    "895684e6d72f1b04a8ce5d9199ffb955ef274984af635d652c5709e6c7cfbe55",
+    "d068aae310e12fe4d213a3f20b33f55d6cc2b0cc05bb89ab0d279bdcbeec1aa5",
+    "04531e63a750270364ce8afb7c669e178ea3a87cff81f7650da25c4cc6953761"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seeking Alpha",
-      "title_en": "YieldMax NVDA Performance & Distribution Target 25 ETF declares $0.1499 dividend",
-      "title_ko": "YieldMax NVDA Performance & Distribution Target 25 ETF, 주당 $0.1499 배당 선언",
-      "url": "https://seekingalpha.com/news/4686833-yieldmax-nvda-performance-and-distribution-target-25-etf-declares-0_1499-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798463962
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "Trump warns chip bill could make Chinese attack on Taiwan inevitable",
@@ -15004,6 +14997,13 @@
       "title_ko": "첨단 패키징 관련 뉴스 및 분석",
       "url": "https://www.eetimes.com/tag/advanced-packaging/2026/12",
       "ts": 1798545110
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Wall Street Puts Megacap Tech Stocks Back on Top",
+      "title_ko": "월가, 메가캡 기술주 다시 주도주로 복귀",
+      "url": "https://www.wsj.com/finance/investing/wall-street-puts-megacap-tech-stocks-back-on-top-a7627eb4?mod=rss_markets_main",
+      "ts": 1798545204
     }
   ]
 }
