@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798574168,
+  "updated_at": 1798574339,
   "id_hashes": [
-    "4856fdd40e884e7c680334b7fa836872a9796f1a7d0f3c2017d82c334b539810",
-    "1acce251961896968f9ae23126e84daa7f8f78d474266ca6e7376b544a5b32fd",
-    "7cd2d76f05838404b397d1af42665700588c430e079ca88eb208a392ba0be2f9",
     "e42573d62cc021538d22d539424d3af7c5f4107d30449a9d6431e7d66a568517",
     "c5b41f68defed8609dc2f9fcc2c4e2ddf5741a915ab5f723d071cb3f0a8d064d",
     "545e33d41fab2d51942c889b3775d17fe79dd3e335155ea06137b7d90c85ee0f",
@@ -4000,12 +3997,12 @@
     "4cd0a0357cd13273f6ab164cdc901bcec36d31ae0fd1007f0e814e4c3fbbff43",
     "1ed4e051c94c65c349b16374db9d7ded508b57d2e8baf7b6ca8c1b532c6fe704",
     "517a83ac2b9829eb6f7090697635964c325ed93f27dc0d6ed03075c13db02c97",
-    "54f774e46d82dfd289b333cd1c2300cc6fe0592e099d124fb754a0cb15c754c1"
+    "54f774e46d82dfd289b333cd1c2300cc6fe0592e099d124fb754a0cb15c754c1",
+    "d504166f49f986d65c12aade94f185d0047dc4ea13e08571364cb1b52d32e02a",
+    "f35182329521b5e41e64ced456c346b44c0d59752dd572c360267fb3ec879910",
+    "ca53982cd98f9092e626220b159bab4ffea3715e645d109b824f7b58f257a6af"
   ],
   "title_hashes": [
-    "45f7a0811323b7274d84a08081bc08ac3688d8c5e5ddbe56c2c5dcd963bcd9be",
-    "ec540905b25bf29aa6e54eaa79bac5561c25f61cb69987a6d50cd4751897ed64",
-    "128499cbf0f1742ac2f572a05ac4aae6201329917296674cc512381d536c3a81",
     "a67c17c8164401423f30f2db7fbfa079020ea32216516f9bf771b948327c4f03",
     "f62fd900ab0713aaca7e2b988353e7a2eec5f7b9511240393064ca2ebc647c7e",
     "05b7ef6284be5826424be54db1ad0f88440068ed60c7677b240c5589fa9b8420",
@@ -8002,23 +7999,12 @@
     "e545c213be94df63e51daa8126d719eee935c75c1093df410c836f2db43fd135",
     "a8a6d9a90313419380b1bdcf1bceb48049a7715aedb8b28960be507925d039a2",
     "2eee0819a750d193263b89514a40d369e03c905822d047db237b23590b597901",
-    "328c7199f84e1a65a4512eae75bfde8fed777f5e10700e7bd7838dcdf1ae9fb6"
+    "328c7199f84e1a65a4512eae75bfde8fed777f5e10700e7bd7838dcdf1ae9fb6",
+    "aff6db46b2edeaf94369247e2115177bcb1c55fdd5bbc8af6233e728588e1ee6",
+    "9799dd416c09d3289b5cc924a7092114bc4f3970ddff91ffeef446068d046c7b",
+    "c0f8add4bd448b7b535173118872140f5d5b3f42d6d729d5b11bbd845c92c7f0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "NEW YORK MAYOR MAMDANI CONDEMNS WHAT HE DESCRIBES AS US BOMBING OF CUBA, CALLS FOR AN IMMEDIATE END TO MILITARY ACTION AND LIFTING OF THE BLOCKADE.",
-      "title_ko": "뉴욕 시장 맘다니, 미국의 쿠바 폭격 규탄 및 군사 행동 즉각 중단·봉쇄 해제 촉구",
-      "url": "https://t.me/marketfeed/1102566",
-      "ts": 1798491299
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "美 국채금리 보합권…10년물 5.034%, 2022년 이후 최대 연간 상승폭 전망",
-      "title_ko": "美 국채금리 보합권…10년물 5.034%, 2022년 이후 최대 연간 상승폭 전망",
-      "url": "https://www.news1.kr/world/international-economy/6400970",
-      "ts": 1798491426
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "美股费城半导体指数涨超0.8%，存储芯片指数跌0.4%，光通信网络指数跌1.1%，半导体设备指数涨0.2%，科技股七巨头指数跌0.6%、超大市值科技股指数跌0.7%。\n\n标普500指数初步收跌0.1%，电信板块跌1%，可...",
@@ -15004,6 +14990,20 @@
       "title_ko": "미국 CFTC, 단일 주식 무기한 선물 관련 법원 판결에 항소 결정",
       "url": "https://t.me/marketfeed/1102815",
       "ts": 1798574167
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GOOGLE HAS NOT YET DENIED WHETHER THEIR AI MODEL WEIGHTS WERE STOLEN.",
+      "title_ko": "구글, AI 모델 가중치 탈취 여부 확인 거부",
+      "url": "https://t.me/marketfeed/1102816",
+      "ts": 1798574273
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDI CIVIL DEFENCE ISSUES AN ALERT OF POTENTIAL DANGER IN JAZAN.",
+      "title_ko": "사우디 민방위대, 자잔 지역 위험 경보 발령",
+      "url": "https://t.me/marketfeed/1102817",
+      "ts": 1798574338
     }
   ]
 }
