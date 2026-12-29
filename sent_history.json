@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798539445,
+  "updated_at": 1798539603,
   "id_hashes": [
-    "50d94fefbc08051e9531f34134d53c6c68c6c63d4e2154cbfc22a03bb6d3e5e9",
-    "a9bbddb21596cfeaff0d3de7403a372eb94e233c6a43ccbaea1677d12e8d345c",
-    "2d619d4029afd0e16352bbb5b778f9442b756bc6041fff060ddeac7694bbb7a8",
-    "e56212e6e28ccacb4b3dc0120734d68e8997bd02ac0e1c9a82e688d99a3b933c",
-    "00ef6fbbe08e4b614ac68d67f58cb2e1dcbf7cc1d0abf532235bff97594cd182",
     "6810f76595d2590658e979094df8fd34a67e3499e27d08f3997746c0f75f45ff",
     "bf4aaef3edb0ddc99d49475f3159b3339fbe440e4a917854d7e2b7b00329ec3d",
     "d6cac22302e54c72d39c99806977173bed3fcc82481f0de9e2430798a8dba680",
@@ -4000,14 +3995,14 @@
     "3e556190f699965a2fc01a60544d48042817522e0dd5df50ee2028bdfa4370d2",
     "8e840cbc82187b8a19335f8850ec2bc4f9c287273f48540ee39d31fd4447df5b",
     "0481cc8f8b6d23391ce3ca6d713d5c4fb98db68842d258dc7ee9960f502adebe",
-    "3dcbfca8083a233c91b7554ae99eb52bdaa4a674ba975670e7754cb9fc15c59a"
+    "3dcbfca8083a233c91b7554ae99eb52bdaa4a674ba975670e7754cb9fc15c59a",
+    "993b14dab86010b72b25a81a4ce0af7a6c0d8cec9db8b53a9802dc27c4d5b2c9",
+    "bd4a43238efe48bc9eba7030c511efacf478680abd575368251aa209cea16714",
+    "261014f2f3df1d696388a0eb29da5aca76407a2c2e82da8366bb8f2136a89f9b",
+    "b6a857259fffb681c969b7d81ed556a30a9dfa109012090b97fa0d65ed1a868d",
+    "dc7fd43a1eb630afac5c57f0f27ce8e5b92f6777d179dec20d58c1cd27c9329d"
   ],
   "title_hashes": [
-    "7f3a0ecd1713e8596fc56a4983fa2fbef5f4462470d88a94dd72d20d747c859f",
-    "a8119aac87604e060c0ba258db6f67f20d0632a21024fe4fd6044bd3fc95bef9",
-    "3c7118de2eca91e3d77b88c5532f99b9e09a08e0fedf45a1a34331ec4366ef4b",
-    "6ea3075565adec88f2ceadbcb3560d055ac47009901f38b76a7730ef2ef9b178",
-    "27a9b0d8565b2210be67227d9c3018dd574ff60418c8417e555ab3c4046b7237",
     "0103ae14d29a5e5c6fd0f3251d6b1f896fdda34d40a4aebe0f1970ce2fa5309b",
     "6db973cc1e715ee7671c9452980db41eadfeef0cd918b751e5cbdf138a34786a",
     "c367f7f6eeb98818c534872cdfda42a62c4551bc39dd82107d967e55ba3993ae",
@@ -8002,16 +7997,14 @@
     "d8f3f90270cf55bd83786a08c14323b13a642503be40c9e1c3cc61e8fcdf6967",
     "5231dbda3f21c07476641ed9d3be07fcc8f2f16c3fad18602bde80e975c1e49e",
     "f0945c9b73d32a8db76adb47366cb43fedc805174e259e388edb269ae804ae5d",
-    "d47c9525ca912a5352418f14078dc138072b3538590c7e44c5a1a5397461834c"
+    "d47c9525ca912a5352418f14078dc138072b3538590c7e44c5a1a5397461834c",
+    "c4ffa415ddfdad14a16e35b7e3f893b94653e40f85222e07132c45d60ff32e43",
+    "db7d197a1763c7fa948310a6c8e47eed8ec212faf5273580b9b984c97d9d8ee6",
+    "f23fa1c8375c6b87e855503029eeaeffa7e9bf75a2fc8911df60a102290e0620",
+    "7619d855213e5550274bf2405de64963b3e95034f2ba2abd56b469df731783b7",
+    "7ad8ba84f99859d11682469e75032d451b25ef5c1a06839a6422dec93b963157"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela",
-      "title_ko": "트럼프, 베네수엘라 마두로 축출 이후 쿠바 압박 수위 강화",
-      "url": "https://www.streetinsider.com/Reuters/How+Trump+has+increased+pressure+on+Cuba+since+ousting%C2%A0Maduro+in+Venezuela/27515632.html",
-      "ts": 1798459733
-    },
     {
       "source": "MarketFeed",
       "title_en": "EU AVIATION SAFETY AUTHORITY ISSUES CUBA AIRSPACE WARNING",
@@ -15004,6 +14997,13 @@
       "title_ko": "위성부터 발사·지상국까지 한 번에… K우주, 태국·남아공서 잇단 수주",
       "url": "https://www.thepublic.kr/news/articleView.html?idxno=333708",
       "ts": 1798539444
+    },
+    {
+      "source": "로이슈",
+      "title_en": "한국항공우주연구원, 천리안위성 2A·2B호 상호 촬영 성공",
+      "title_ko": "한국항공우주연구원, 천리안위성 2A·2B호 상호 촬영 성공",
+      "url": "https://www.lawissue.co.kr/view.php?ud=202612291908182850f34b3b3f63_12",
+      "ts": 1798539601
     }
   ]
 }
