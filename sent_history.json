@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798577681,
+  "updated_at": 1798577837,
   "id_hashes": [
-    "0918395c0653f04c09483e0a52563aada33212ee2fb13fb35c1e326f1ce90d83",
-    "ef1a09b6016f5c87604112228e219e4bd107c3b36e3888bd5c5d964cf2f7c6f9",
-    "f24fede4e5bf33b85890ee6eec8daaeb104c17b3a49687f028b27b31db201c74",
     "1ff4c4ee772e9f85c480651a0a0b2bd60cf12164046ccdb6c64f0d74f58a0c8d",
     "aeaf12d74a295e6c12a9dff4c2f493712468633ababfff3ba7411730f3f56650",
     "4a132f7d08a9b8c42a4a4623b7922b94d5a88079d505bfe72f70b9c72621d93f",
@@ -4000,13 +3997,12 @@
     "ef6f493635287295584bb866c81d7d935a3e0f62cdcdf7729bf689681176eecf",
     "0bac57d5872407f01cdf08c52f080d1d4231a2750234556fc2ddb6e3da536d3e",
     "c23fb626910b9d8905b63ac4ac1d4a5999352bf627f2bdf9af2df41642148f01",
-    "a2d9ace13fa5755e312fb38039f165de146eee32af5917673453614dd2d18e48"
+    "a2d9ace13fa5755e312fb38039f165de146eee32af5917673453614dd2d18e48",
+    "6762534c85cff982f709cf207e3940097888a71217a3d49d101fe13e611ca3fb",
+    "26f0fa598f28a0f9ee48132a2b01a694b6d4e88d0cf7c280556fcb76b0958f8a",
+    "9de4a7b7cac6d69a588c390ec38dbe9924100d4e189a14b419696f85d5dfd4c4"
   ],
   "title_hashes": [
-    "12d769dc68af83887e4d7966af256c79c51b189fcc6eb4004dfcc63e4fef91f1",
-    "c4634bf715690dc64b5b5f11f92ed4a1ac43de0f8ceb29ed3f21040ca65ffa02",
-    "eb2157e6fea0158985c231d3bad020b92ff39f9098c848715e17d3aaca779c49",
-    "9d709fffe768da25497cfc1f280672108be5588d30e4af260d02588eb8a9f8ab",
     "1a62abdfbcd86aa660de868ae221cad45aeecb23ec98a6f546926ce8a8a38c87",
     "2b98479e1b7e8a185e8dd8679532b1e0733435a341c35d83f4fb315f8f7d1079",
     "cfc730368585b006cb1a4937cd956674d71cb992e6646d860829f8002886c56c",
@@ -8002,16 +7998,13 @@
     "02c79f61f2a6161ef4b0399d38e860a003d3e20ef5564b4e756f09e81c9dfaf1",
     "8e643a88f67290ef2e45a6be2a518199f4b44a479a191a713c1039af4736751a",
     "36da92add3ea6ca1d5521b7d3910bab00cbf0062a79e284cf92f938d83e7df58",
-    "af801cd50e4e88612fed2c167a62bc204875c4e364613b8cbe6d02f6a102faf5"
+    "af801cd50e4e88612fed2c167a62bc204875c4e364613b8cbe6d02f6a102faf5",
+    "ecb68414e77f59194236c6625ab6a42861c94b9f49db4848152c5b3c15695fee",
+    "509017635ee1664e8ceef7878b7913c920570480464e6c0349b027e314bb48f0",
+    "edcda7bad2417d89c392efdc5c1202d5a10cd9c8636f9698fcf2ca2cc13a0717",
+    "7765df1b79811772508c34ad0283d6020d51fd45fb793ad220da011472879471"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[속보] 뉴욕증시 일제히 하락…반도체·빅테크 약세에 나스닥 0.38%↓",
-      "title_ko": "[속보] 뉴욕증시 일제히 하락…반도체·빅테크 약세에 나스닥 0.38%↓",
-      "url": "https://www.news1.kr/world/international-economy/6400977",
-      "ts": 1798492238
-    },
     {
       "source": "연합뉴스",
       "title_en": "[코스피·코스닥 전 거래일(28일) 주요공시]",
@@ -15004,6 +14997,13 @@
       "title_ko": "일론 머스크 \"스페이스X, 엔비디아 AI 하드웨어 할인받지 않아…모두와 동일한 가격 지불\"",
       "url": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
       "ts": 1798577680
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "구글, 최신 AI 모델 2종 코드 도난…실리콘밸리 주요 AI 기업 첫 공개 사례",
+      "title_ko": "구글, 최신 AI 모델 2종 코드 도난…실리콘밸리 주요 AI 기업 첫 공개 사례",
+      "url": "https://www.news1.kr/world/international-economy/6402378",
+      "ts": 1798577836
     }
   ]
 }
