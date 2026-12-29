@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798571619,
+  "updated_at": 1798571779,
   "id_hashes": [
-    "5fad5fd69232c8b9dad61d68dd69f33e0b6a8c803ceb4df32c92717f53c90e19",
-    "a84d0e6b970a5131c1849bc4ccfa82d0e03aa31128923373f5ffdc85829dbedb",
-    "4c26a4070bebc382226557b01b3a9ed5aee6a8e8be7a63750e081580973f4ced",
-    "52fd439eb5b9a0159ce7bac11bc40f1aaafe52ab87c36e95e5c8c63ca307dd35",
-    "400eae9977423f0e1286f5cd3bb3ca3f38bac558853ed8fc6ef5bc797ac66b84",
-    "1455f28c74f3116a952adf879b5c6d83dd5e69c138bf2870267a76c3c74e5133",
     "5c9226f1e6464c1dbce7e7ac7d53ee8a343bd07d0117094ac4fa0a3918ce9d81",
     "df7d92f2f0a619c41134bc712d8cea577d7669a9fe683d7dafe8be0e2593208b",
     "bab58537785a8862e419e87527ebb7123ffe2145a431c588924a9316c6b8b0e9",
@@ -4000,12 +3994,15 @@
     "32eda31df5eb3c137ad46404c67401817bf5c94e8b327a2dfad9e385c4ea45ea",
     "6db1eb3cb917d814725394df9e851d562aeb28d1c884e21fdd3bca062450d9da",
     "a8a79d0bec929638ae112e0c08a6ffd30aaf70b903fbde708dba27018eba543a",
-    "2359999f930eb73bd79e0878837164c1b50db5d6f2fd050ebc7b2a1d475c88af"
+    "2359999f930eb73bd79e0878837164c1b50db5d6f2fd050ebc7b2a1d475c88af",
+    "5bb0186ce6aac864d58269d60fd5aa9568f47d5b458eee3f5f84819183dd2ae3",
+    "7ae40ca7c02cf9e2e8df199740d7d0dfd55ce4f4668227fdedecbff1c0616e9a",
+    "9ee4ed2e2963e2fd37ac01303e10a3fd079b8e62009e6b83a1593cf3d76c08dc",
+    "bf4c092fd22cafa37010e244dd6419f48dcfde039056c61e293ca7239300067d",
+    "60cd91103496484755f891dc8050ccf2c2adb26b004e411437065a7656ce6b9d",
+    "ad81e50b326a047a380c4460bb373c2693336182d72df80d8136905d56e05797"
   ],
   "title_hashes": [
-    "1bf83ca1c5de470f957bb7e603638cf8c3c756651976b2f0e843f14eb384b279",
-    "c591d9e5e855e75662608504b1cf95932a1062036c5c2b63a04a57644e7664f5",
-    "26195bbc509dc0b18389c8fd76fc69292e61cfa7a809d48e379b997ae8181fc2",
     "541f44cc450e901674d27a203d3ac42e4fd8c555162775e9f6912c4f73c24174",
     "962bf93312ce9cfc5a62ec43e1020e1016d29f89c6a1e0a583b1879a84c074c7",
     "742b56e9057161ebb94f20b7f473cd02954c8c50fe2fcfe58361c292fd07ec24",
@@ -8002,16 +7999,12 @@
     "3e605c7aba998a9bf474171a041c9fa36ab2df24730c22479ea8bdbab3793ead",
     "a5ffeb9f9b8322237a74c036afc91472aec9f17c03cd3876020ad746c7240f33",
     "1b673b1d1896d51407e2c07222e76db79bdb8115e02c5594af1606bffba224a1",
-    "b2e2ce3bbddf26a7df30adb75d116e4e0a9be804536277ec6d3aa6f29d99949a"
+    "b2e2ce3bbddf26a7df30adb75d116e4e0a9be804536277ec6d3aa6f29d99949a",
+    "c9b5a1191cfec629f7555f749fb3031d4a24a59ba7941565f065a15aae811a0c",
+    "36400323f2b441cd3e61d642c852a999a3821ac9f87754a749854458fc0519fd",
+    "5cf5bbf6e81148dfb03da7ac16d265e997c8361a0c1fcf2e4abf2419528e1409"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Ukrainian military says it struck anti-aircraft facility in southern Russia",
-      "title_ko": "우크라이나군, 러시아 남부 대공 방어 시설 타격 성공",
-      "url": "https://www.reuters.com/business/aerospace-defense/ukrainian-military-says-it-struck-anti-aircraft-facility-southern-russia-2026-12-28/",
-      "ts": 1798488758
-    },
     {
       "source": "CNBC",
       "title_en": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
@@ -15004,6 +14997,13 @@
       "title_ko": "FBI, 구글 최첨단 AI 모델 절도 사건 수사 착수 ($GOOGL)",
       "url": "https://www.financialjuice.com/News/9910803/FBI-investigates-theft-of-Googles-state-of-the-art-AI-model---FT-GOOGL.aspx?xy=rss",
       "ts": 1798571617
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "AMC Stock Slips Despite Record Christmas Revenue: What's Going On?",
+      "title_ko": "AMC, 크리스마스 시즌 역대 최고 매출에도 주가 하락세",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64489327/amc-stock-slips-despite-record-christmas-revenue-whats-going-on",
+      "ts": 1798571778
     }
   ]
 }
