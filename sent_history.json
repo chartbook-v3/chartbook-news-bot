@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798569420,
+  "updated_at": 1798569572,
   "id_hashes": [
-    "cf17caf5e7249c159c4fbecb96006312557e141fd61ccc701896a6eb1e0edada",
-    "05d750fea94a34809335f4b1e71434285f5ccb6477fe187614cccfeb67a134b2",
-    "abc6318cbec51a385cf129ccca126bd7b8ebed7fbb8e3fb033d22128083fc967",
-    "c95538ffd75c937ab4e4f956d91e105e6c78800a3a8244b6b0534eb11391e944",
     "1320c43343a6a03dfbb2907e2e75ab8a7a9b2ea26a3334948f1f4f5247f49749",
     "561a04b102f64a756c87dc38cc061dd8d7f36dd7e98b4d54a46f85a69e2f5cfc",
     "3da2abc0bea85bb60ea3524e47d13320966c78ab2505cdfe36297c216d87efc7",
@@ -4000,13 +3996,13 @@
     "f618773d4815591dfe38ea07fc1b91475380ed054554975cf40bafe52e349ed4",
     "ed4e7c2ba02bbc4c89bea91d7b2e78517c0256930d3e0d106be5a3fcce188570",
     "1b755422c62da34e3b63cb89a3c5a7c4567d5fd31d75b4d9ac2baafce976d3d4",
-    "ea139812158e07ddebee96968592cf2384db6beed037397c073ea7765edb2abb"
+    "ea139812158e07ddebee96968592cf2384db6beed037397c073ea7765edb2abb",
+    "17e55e8f68b7cc0dc339d1aa230b86bd98c4d413307d10a9fb68a4aad317de30",
+    "7eaa431c8b91ace1823e8282de4e0020a603af38fa69b03ceb7cad7c2e6cb2de",
+    "9a2eed7d9ce64d274c7c4499a427f0057530958fff691f743f8790e355ffd1cb",
+    "5035cf6ad2627a534e79e2c5086048013f5ee04da42757c2b514af2635707d9f"
   ],
   "title_hashes": [
-    "af43557728a45b547b11e69cb48d64b67fbda63a4cf18c0291653f5a48097952",
-    "39f2421dc34ec146ab50cc6c215326949d79487986d09f10d77d48e5a1e886e8",
-    "324954c3c8635746fc3db6f18b826f625baaed235a5f319cf371b37469564a35",
-    "6359adbc5dc08a55016692817e6e1619069dff9e67138fca692287a554a49921",
     "a4eb6648424f060a9ab277fb4089a1cb0037d4570116c8feae66b097a1ddb94a",
     "a5ffc493577b8ba920aa5194a81534d574cabc14c3fa66a470aa935fa31f31a6",
     "6caa589eeefc381b8df9020c088f8ddbef55b0ed2fefb6a18ecefd67dcfcea2f",
@@ -8002,16 +7998,13 @@
     "c724865ba5ce200c8dad86f5cd9a40272356de1dc1160198d9f542403555e8ca",
     "b16578fd951d5e701c8c8a5c68943083299071a3e104a1f51ac7e14e73b3804f",
     "eead169c37c4f42c1ccc330784a4a68a4f639a32a46a55b6ea742c054bd26ca0",
-    "fe93272cd4b0180145d1ed67a0790f3ae723874ca6e41317e05d0a58f3b59580"
+    "fe93272cd4b0180145d1ed67a0790f3ae723874ca6e41317e05d0a58f3b59580",
+    "57d684cc8434f4b266b8afc61921f0437d82646a9c764ece02b6118874a4f774",
+    "aa77ffbda939be5e6bfb3648f5761f1496e49e6e6a429f7a643dde50e4fa474c",
+    "4bc9de9a6c736cfeb662579084fc87c765e120aa02dcad4f98d63e0809ae2b75",
+    "210f84a4599b560fc7ea795ef8439aabb943dcc2fd3ec8633944720a65035a19"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple wins document order against OpenAI, but must narrow its searches",
-      "title_ko": "애플, 오픈AI 상대 문서 제출 명령 승소…검색 범위는 축소해야",
-      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
-      "ts": 1798486807
-    },
     {
       "source": "MarketFeed",
       "title_en": "WSJ CITES US OFFICIAL, SHIP TRACKING DATA",
@@ -15004,6 +14997,13 @@
       "title_ko": "국채 옵션 활동이 20bp 수익률 하락에 대한 베팅으로 가열됨 - 보고서",
       "url": "https://seekingalpha.com/news/4687315-treasury-options-activity-heats-up-on-bets-for-20-bp-yield-drop---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1798569419
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Waltz Says Trump Won’t Let Cuba Be a Threat",
+      "title_ko": "왈츠 \"트럼프, 쿠바의 위협 용납하지 않을 것\"",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-29/waltz-says-trump-won-t-let-cuba-be-a-threat-video",
+      "ts": 1798569571
     }
   ]
 }
