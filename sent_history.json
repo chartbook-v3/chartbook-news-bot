@@ -1,14 +1,6 @@
 {
-  "updated_at": 1798535960,
+  "updated_at": 1798536120,
   "id_hashes": [
-    "7bb90f90555fd3b1fd09540a3995cc6be1212c0ec58028f1b62774cca187b73e",
-    "665900bcc1fe41b95e5e19d5e631b1e3ba327b78c46052a86f6c883da59937b1",
-    "2d92d8068ba08f0c5f1a11927e1b5e7cd973a1b37f74142f2bcf7e834c6ee247",
-    "38d008c336e20c4f103bf180a7d42bdc84a2b318c48603a436ab464c87c794dd",
-    "0adc9c405ab06f11b990d916e0d848b94b0eb17f8ca8a87b9077ef45c568e97b",
-    "4671efa29562e352ba9490f1e9a39644ab45cfff316c125c5b2563ccfe20ffb5",
-    "cf0034a0373d1f67ca91d65b98051880b966167160c653181818fd2f535036db",
-    "3881128fc2dd61c60ca0b0b455f32d1ffabd4af326ff51d2e98d2748a9c26860",
     "b1e9a94cd7104f496d81dbe5988b2b7b401d2c786464e3e4a2ed85188159e749",
     "bcfef8c3983cf5d6fd36e06450081e742ad13db8e464bcdd9331c278271e02e8",
     "143e13a7dea6ba8685b15be8e70e844472cce96db17c759100d57a9545cbb6e1",
@@ -4000,15 +3992,17 @@
     "3642620531931cbafdf03eb6f3a705b5452d40b2332efbdffda5a45cb84942ca",
     "847dc6c918f2c631a4602e3543037503f6097e2642b59ca3b786d0b582b82cf0",
     "8a9fd6591000660fe7df3f8ef7d6c9e9af17a003c13e917cfe8185a2a27f5a54",
-    "5532e6a8c638e41a4cd2fb839cf51bcb6036821e0f7ffc33b979b5443a73dbc1"
+    "5532e6a8c638e41a4cd2fb839cf51bcb6036821e0f7ffc33b979b5443a73dbc1",
+    "425c4d727a272abab71f055aa1663bd896b264030aff38d89a7751bb47b9c1b3",
+    "58ded2c129c68e59739ac36dc37f166e2e0de51847674ef3265885e4e42c11f5",
+    "7b2f7cad2d71fd88b80325db4a706f88466afd37c2f46345cf25125c4a8ddb49",
+    "15492d839a602170b6ee9febfe76a53b84f0c2872f1f4374bc058f71eabb31b6",
+    "3b4dcbcbee98badbd354e0a7e1ac45970b94f95926f3af37f50101f707aecc2e",
+    "48fd1f26216a8ba27c5d74da64f9f747773018d3ffed8f51625c3c210f4464fb",
+    "213b108c53489a7883f391d2b5a0667d8a5636aac97720bcceb821e7364defb2",
+    "00ecd315752de3cfd576edf88c6e52c9a2e22a4f2cad09cb570f230866461c14"
   ],
   "title_hashes": [
-    "f2ae912f5d9caaf0106df02f06b5a1f27d153f9af819c3b414f29f0ba1e3d7c5",
-    "edcbe96e36854aa4074806002eb43f51b5441fc007502bed85ebbc748176e689",
-    "8e76a5361069346cb95fdebbdeb254eb6c29520904557ca8b3d97b2a1bad5f9b",
-    "7c89a80e4e368443ea512db83039c31d44d7bf82c5dd4e974c6ed2722d0cbbdf",
-    "0cf5df99fbc9c3c5493ce2f8b0e01edfcefa53c13bcb05d57e120c5af5a68042",
-    "055dd36ad511065127211442760fda6f27a33c066428661af2884fcd7fc257af",
     "ad34e11556fa9c67603e2ab420e295d6aebf0cd137052aac1a8f2930214ac4ef",
     "c959914fccf56e99786e08222798ed070406412476fd65ebc93da12226ac7e51",
     "c29333cf2c33ac7edc00417efacf98973bb58385d839e8a58cefc8eee1312901",
@@ -8002,23 +7996,15 @@
     "c81097495a82e760d4896bfd5ce31415e1b6c251b6c86fae997ec1678e274f59",
     "cde9c81cf2f4e954795e92b195f6c93f78b9d867d92707023942b30192d3d482",
     "9672aa1bd029d71e39ab83b1fa6c07866ec9259a2c446c102fdd2e0e153235d6",
-    "323300969d92ea2eea4dd4eb548e45b0ad5010ca3fc23d78f799c84b318129ad"
+    "323300969d92ea2eea4dd4eb548e45b0ad5010ca3fc23d78f799c84b318129ad",
+    "0a00ca0da520964f5c3bc7249d9253c830a0724ecbf7c8945c42c98fe5c05124",
+    "b9331290459ff561151773842f73740d96d77c25519c873294820aa0ba9d9aff",
+    "61edf725107b4095b53f1f575c0740210f17efe9af8e50b4e0cf16f2239cc955",
+    "0733717a9caa5ebd8d5f0d7ab4b2a16ce5bd048083e19468387befacc9b7bb19",
+    "b69cbd7bbc98be258429ca7255450aed5b6bb63c77df904eebe48518cf25dabe",
+    "765317f00dfb063ff5d6d08c9c027b01139f98aa5caeedfa200f2c616cf9952a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Researchers Say They Tricked Amazon's AI Health Assistant Into Revealing How Patient Data Is Handled and",
-      "title_ko": "연구진, 아마존 AI 헬스 어시스턴트의 환자 데이터 처리 방식 유출 취약점 발견",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64444978/amazon-ai-health-assistant-security-flaws-patient-data-rein-security-researchers",
-      "ts": 1798456330
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
-      "title_ko": "쿠바 파업 및 AI 칩 규제 여파에 신흥국 증시 하락",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
-      "ts": 1798456360
-    },
     {
       "source": "조선비즈",
       "title_en": "트럼프, 쿠바 공격 과정에 ‘의회 패스’ 논란… 美 여야 모두 문제제기",
@@ -15004,6 +14990,20 @@
       "title_ko": "한화에어로스페이스, HLV 상단 메탄엔진 확보 위한 페리지와 MOU 체결",
       "url": "https://www.issuetoday.co.kr/news/article.html?no=62733",
       "ts": 1798535959
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Nasdaq Futures Follow Asia, Europe Higher",
+      "title_ko": "나스닥 선물, 아시아·유럽 증시 따라 상승세",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-follow-asia-europe-higher-72318904?mod=rss_markets_main",
+      "ts": 1798536057
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KREMLIN SAYS IT BELIEVES ALL ISSUES SHOULD BE SETTLED THROUGH DIALOGUE",
+      "title_ko": "크렘린 \"모든 현안, 대화를 통해 해결해야\"",
+      "url": "https://t.me/marketfeed/1102694",
+      "ts": 1798536119
     }
   ]
 }
