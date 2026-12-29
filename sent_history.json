@@ -1,20 +1,6 @@
 {
-  "updated_at": 1798538472,
+  "updated_at": 1798538626,
   "id_hashes": [
-    "cc4ea8d992827788b28ee99c777d12207fef0f87fbf1d55348c59dc526a996c7",
-    "806d3a3246b665d494741c1dd376b5b7bb0b5f72bbfb7f3513b35719389b5803",
-    "965af0c8e6c92977f919d6d77159bcad283c1128920f4e4a82c57616bce7f750",
-    "395338b6eb333056532793dc94c78ef9786372eb6f0f7462a4640e5e29499ae9",
-    "02d39d34e1044f2b6d1ed833cb556501a18262948d075db80f19986e74c74b9d",
-    "f6c701ae75b011dae780c0249e5d5102bb10b42ad912e5a108cd23c6f16f896f",
-    "854c1af626817b074b65eb4a3afcc3237356a0a09d6fe4a7a5af6d00470e4099",
-    "575c749723726476d237e1dfed8f69e9babcf6b9b29f6ae76988ac0076db2426",
-    "2de737f1d348ae6c27b8b06d4f1433f4dedb02767d41427c5f6a28e2f64ebd34",
-    "11f34748673429c13ea6e128ebc2b91ebf9e815a489acf178130bdcbfba6705b",
-    "9e6ec098b42e344a29905305a60c1ab5e47c4ec2d0fd7230accc3bc036c97bbc",
-    "ffb0a8c794ac204d0969382c4d183ec11b66534bd11b1b8a9c3b3b08d1d7fa7b",
-    "e2e82808b452de94ba8b3054ea95eb695a6cfc791d92e408059f3413108ddd75",
-    "1429ab6043fe8fccb5576305fdc2bc618580da43174abc34a014091bf4d25486",
     "c0275864b58138100f64b1661e611c8ede9ecad188418a4e508bf2e600db8777",
     "10da29343aed991626563cacc50767b440db2479ce664954497c910fe965f7af",
     "bcdb4b1e0a2e13b231335a184c0ae33362c21f072ed216617eb447707f01c455",
@@ -4000,21 +3986,23 @@
     "9212ebc503efa38c5e0f7f000a7f416453d10d89a7d6c4835980bdb23c9acf11",
     "4524fb10f3685a5278623305c40130ef8993a303ee122845628fc382253c26f5",
     "b01fc76bc298da4e634703e64718c81d4accdbbabe37c8da425c39f1ec99cd61",
-    "e94c38e85960e22004164556d158ae453ed9894d8846b01b18b1ba2d112cc8b6"
+    "e94c38e85960e22004164556d158ae453ed9894d8846b01b18b1ba2d112cc8b6",
+    "45a5c197e47bbeb319ee5e8c72eb16ce579fabc0a62094f1a8590e43cb4d46d3",
+    "91f709adad3651f8341c8be03af66cd3c697d43a6faabe8bd1151de00e1c291b",
+    "9c20c28e2c012fa949509800f09e40ead578902110c437d9b8793969dc897a05",
+    "1f5400d7a9bac5f5afdd5f5f1d216beeb696e1cd9cde6080dbb0dc692ab023f2",
+    "f7f5b5f2a598b251e17f2eed7ec11a5b7a0a117517e07ced99fc70733d257f53",
+    "aaedb1fe16b66986228bde189aa2a905ddbd48f29163cd64d1c6d85d3e489820",
+    "046a226e694644ff96f6d4b3610ac1f6a535843709c6143694042129ea20e66c",
+    "87e5abfbda66182a4393b9b5359bd71c1eb0f77b2dbdfdaa1977788657654946",
+    "b2914bd2c3cbb7340bb93890116a7acef61a89694e6eed004322c8e491858b54",
+    "39a790e489e347071a4e676416df641c990ff9a55a2284e39aec82b40e57f9aa",
+    "c84689146ca0b37bbfe6c4d0a621763fc7f820d60e480d8bb97191131bae6c39",
+    "883ef4a9c3160f23248491ebd160d93949f2848e2d1a22f376327114129417e7",
+    "5513eda55a0cb28241cd56c5b4aa84e012782d824d0bb9523648638a0207546c",
+    "e6743d64315501dc79e6930f35cbb47d6896d74263013f466875d97ed61b9c5c"
   ],
   "title_hashes": [
-    "03c0c15c1dbfdaa4364e03a5b2ce35dfe8a943b74a4067931b68e989c88ef4aa",
-    "143533e14a06bbfcce1d89dd8c60d26bcd71022b98dabb9c1cf4a9f627bf7c19",
-    "c17e39402d6b1cbeef1120383a1869ef070f0f0a9459e82c01cac9829a4fc440",
-    "e1ccb6a5002717b6751a0f62f1a90ebb2b1bb172e1c0679c7349c5e3bfc55297",
-    "12c61f008cee608a9fd64a5826589394bf7e69413ae088282cf99540739b5a86",
-    "3f4e34d2ce602e06af6397746f260c5c5174b7bc053ef8a75c1be43f4dfb9666",
-    "a8c64efb2d0ef759fdb446ad13115281e275a4a701bbad1607d6c667ecac7df1",
-    "47f70555c108754eb699539be1ef4d11afe515ed0d634e2ab929d8702d939368",
-    "d36428cfc5f69aef4fbe35349a50eee9c2071de980dea80e1689d5c61f1deb98",
-    "895b3a7d9215fdc40869538a07212aaf4a8910f7e5b20a5d155637356f00080a",
-    "0fa60946edadb15cf2f819a1658f8a6edbd36ca97d2899bf3351937baa98345f",
-    "78044e8766653cedc9e9866ed9a904653d48608d2c0d1c52fb9615e699026061",
     "9a0e6477fe0794024b82b13571ed4e696aef4f0959ecfbf041750bee63c0230e",
     "b712eb4e62a5166e7ee1e11668a32436fece7fdc376b78f8edae2f078fe6375d",
     "72c2cff47e93c5ad5dc82fa49010eda99185befc1b23f23f4ecd013d3ade309a",
@@ -8002,23 +7990,21 @@
     "4f38fa52c8b970865f0721b38e8f4176a5ee5a088a62b307ef2f3a641bfdddba",
     "c48edafe9c7b5e184ffabbce2ef96b578dbcdb6d50ab33945c9ac99b0f6b00c4",
     "a9516572c98fc4f87f6305cee51f28568ec46329bb873e59e8211556be002f4c",
-    "b1653cf2f096b934e371fa89d470e499aa8134209c0eccc8c6787570e8c9c836"
+    "b1653cf2f096b934e371fa89d470e499aa8134209c0eccc8c6787570e8c9c836",
+    "2fdf535fa00b2c44fde00e40079346274dc25ecbd83b80238367b604f9b7d5f7",
+    "11c96fd09c70c1bf1dac371dfd7548e777d755e2316dc0b72a125379ebddca4f",
+    "23cf58ec96406f69dc2a54c414f7435d6f1af40e596bcdb4f8e0c799d0e75110",
+    "e38298bfb06d8242ebec41288a621caade6f9c10d2bf19d8416e4037a4f588e1",
+    "de4ddb53051fc460a1366d26dfe17bf8910c1447a32ce8f587c3cd2c70752faf",
+    "fbc2554e0085753468ce7177eb82f41d02fcc9edc080f9b7c33bbc5966f48f62",
+    "190c25816a49a4ceda629d63ee6ad5a714a5bc5e0c6109ec5db080a40187216e",
+    "0f7bd94ba5550c77aeefa0acedd87071ee8a184acfbe1bba1f3a97393e5374cb",
+    "af7660c962c80d6b5a4f9a88631ae21ffcec40ff181245e32283a51be8408931",
+    "b5154947f3dd00df184c4b81525d0f841a83e6ee1453d0134af1d0d80f8348fc",
+    "1adfd910bdaaa8f0d8bea4b69381db67c337890df663c4a6ffa6798f91247f9b",
+    "f1ffbc06caf31e32264f50f0663cb707b8bb39af49f59d271e8f18ef427d4038"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "行云科技：拟以2亿元至3亿元回购股份，价格不超过31.89元/股，用于维护公司价值及股东权益，回购股份将全部用于出售。",
-      "title_ko": "행운과기, 2억-3억 위안 규모 자사주 매입 결정…주당 매입가 최대 31.89위안",
-      "url": "https://wallstreetcn.com/livenews/3221835",
-      "ts": 1798459064
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "🌅 Market News Digest: [Dec 27-28, 2026 EST]",
-      "title_ko": "[12월 27-28일] 글로벌 증시 주요 뉴스 요약",
-      "url": "https://t.me/marketfeed/1102350",
-      "ts": 1798459310
-    },
     {
       "source": "MarketFeed",
       "title_en": "GERMANY'S KLINGBEIL: THERE MUST BE NO FURTHER MILITARY ESCALATION",
@@ -15004,6 +14990,20 @@
       "title_ko": "앤스로픽, 美 장전 1.2% 상승…클라우드·광통신주 오름세",
       "url": "https://www.tokenpost.kr/news/briefing/461801",
       "ts": 1798538471
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Wells Fargo Gears Up For Q4 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate",
+      "title_ko": "웰스파고 4분기 실적 발표 임박, 월가 전문가들의 최근 전망치 수정 내용 주목",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64470818/wells-fargo-gears-up-for-q4-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts-2",
+      "ts": 1798538502
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "马斯克旗下Grok突发“重大故障”，持续5小时13分钟",
+      "title_ko": "일론 머스크의 그록(Grok), 5시간 13분간 '중대 장애' 발생",
+      "url": "https://wallstreetcn.com/livenews/3222488",
+      "ts": 1798538505
     }
   ]
 }
