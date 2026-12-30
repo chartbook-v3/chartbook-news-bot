@@ -1,20 +1,6 @@
 {
-  "updated_at": 1798600902,
+  "updated_at": 1798601058,
   "id_hashes": [
-    "2aae4a55a2591b5573376eca8aed6cc9d3b7852af14ce0ff1e3b8fc91d078c5a",
-    "9aa5313d11cdeba38fe46ad50d85661fe3ee4a3ea7d9e56d39e428227960d6ce",
-    "d4c0f9ef2f524ac20b73f89415cd87d1451e5cc6e579cb9e442fbe33cfcd8eed",
-    "d629e23541591f01fbd1beae312aa1868f6f51ed37b7e9b1dfc88d6583bfb78d",
-    "00c30cf4982cad9d453595abbb2fefee2ccf3a3bcf179a29ba21fa8f383788c8",
-    "42af579b015da8899dfbd6f142dcc119a56be326032981c6e2b59faae45c5eaf",
-    "e041b1c7e74129eefe29f31859ad0302bd5a501d89d6e160524a9e765be6d8f3",
-    "0c7e70e2171b7ac27482680cbb5b21bea6e4e1c9c286fb21c999cebbfc1aabf2",
-    "047e57b05a85a14c00a2b325e0a62aa9bd4e1b3d3cd79166f99f710ae3323c24",
-    "c5301a87116ac1d571155ea80cc1c18cefd0903ba09d7af29ebb20be043d6cab",
-    "4860a0b7d111dcf8893737961af0a6d8008c1a8c53cc3b8a6dc3ec6276d0ce60",
-    "8c88f67649196dbae4c6777a8fe946803b7fe1bf7032d31f3ff00c8caf4b86fa",
-    "b3287c1341c0862087c62ed5bb388bc5347b3e8fcda43179ed16a321e6d27fad",
-    "c6b88741931f8152321efc8e5450cf3bee7fa9267bfa531d54d87ef6da97cb47",
     "2c36900c2788d233b68d10e4ba9659593b3a7cbf636601cd861ef9a6d85922a4",
     "4399ee164288ea65c7234ea38895df6ef8c0480e4e036ba815e22174e9e0b6e9",
     "998febfd112c58fc64d919489cedd388982768c4e887c3e5c1e1985992ed31de",
@@ -4000,21 +3986,23 @@
     "9db75a4045d229e5f913449608fdd95cb0b5659bc20cf47086b8ffd43305fe45",
     "ca8f440ee312477c142e3ea41c2ea350e9d8d860417c6444ebad3bebf4b5b1fe",
     "5c0a47e990eaab4b25b00345f9c0b48c4101a7d8f2352074bf383bfb7a04f001",
-    "4c2512ed8cd91afb0339d906f4b7caa2da97bf98c373bf69440cd41e8325bf99"
+    "4c2512ed8cd91afb0339d906f4b7caa2da97bf98c373bf69440cd41e8325bf99",
+    "c25aac9ef46a8c2372825158e09573d7e59eb79a22087c9097eb3a9df820492d",
+    "8b70f3d552c56a6c6d900cdc583d6964df28804b760777a7db219ab9fc2a672a",
+    "5820c6846d0392ad9d175f3d4772a43ca12a36a5325f5cbae3786a4ef7b4eebd",
+    "3cc8a622f047614b0ac4d6ad4c05a670cad5ed3b90ff77a58dff8ed05536da3a",
+    "5d0a5c8888524d234b61eca062b1ba3e06610db9c1ce7f6390e845b98835c571",
+    "2e46c059ea00d92a764ce875a87d04a743b9c48d3497e2530bef8096a2c57da9",
+    "10ae886bbbc5b314365cc3e5883dbcb0a9794035b5f40c18f5951ad4a9106e35",
+    "c46cf8e662fd78756202ffef36ad67e24a42ffebcd9417def72c615f58e19d8f",
+    "b70d5c824534938ea08089b1981b34733dc286e30d593ccc952bfc21355e459d",
+    "611ad122288d3dec81563883f2ea442de2750527f01127b25e735e9568eaca46",
+    "78fe95f35ae368be8ebd0e45634fb70e7e423c217a372f3853cb5f82b13d25b3",
+    "d157ba542353e7dd4f518887d819c967ae10140c7a8f6650459508e031eef3ee",
+    "699c58fbac5202b559f5f607ad64941511f546f4a541e2b3ddcf5fd94b7146b2",
+    "9f336b91e0950c44b5c2ac9d5e34252703124ba42e5d1a5207aa4f4a34c4e9e2"
   ],
   "title_hashes": [
-    "8eff2f654ee8c074dfce4dea626e3fdf66c5ac13e6a7e9031d2f0fdda57bfda8",
-    "819426951d7154bea8ef5ae232032847a7d3b1af50857152db5081d08f414348",
-    "fb47d99342b4c75e380cf544688b5b18a610c43c7f4455805d529d8b72ad8deb",
-    "66af1b58f253c80b8050db63355f41e3cdfcbf97e3b4a4a6632be4333b945f48",
-    "2cb5e7f6694d2a2de5fdb1705123d43a4580f505f80f7d23c9932e8cd2b89933",
-    "82deb5b146516ebd6aa450711ce02c915e83422c1a95ec2bde07ad9478c9dd92",
-    "35ca1cccb3315ad71327dc8792b302435e2ef9a2011acef9d204915fc9867a05",
-    "0cea5cbc1d15b54cbcd279107978ecbeb697e7581caad863a0b744b4b56b38b7",
-    "715792caa97133ced6a1f6d05a700354bdc451ad9a8c3bbd21ac1fb306bc6b99",
-    "b5fda8322e869f2c8602cd479dbdb1d42a905c045c42a725c7981b5f79e55331",
-    "847efc4301b17fe2cf67737ef7e6e53368c247acfe4c55eb9b8a0029cdb4d567",
-    "cd3a73849a76009188ccdd78d5461687126448e1d183ced07e51cdf3e06fa91e",
     "87caea80f6f7af9acf62451d9a2d2be8cd3f92c7bb1159e00345403df26a5c23",
     "ac3d668a59be248b3c082b8034e1162b1d65251badcc27711c13ebc94a999cd6",
     "e8fab02d0987ac9cecdae11fe51d4005f9763400c89f794c8a9ac9da926cca51",
@@ -8002,30 +7990,21 @@
     "a87275c5b43598c14ec561bd4efaad3030cbaf9bfa2fa061e320f6ff402bbb52",
     "6d8801fb01cc803b41fb9392894b8a9628fba7a989ec4c86cc27f079a97a8fce",
     "80725784ff51aef77fbde48caa72787be9c11a3467c294f697ff1d7aeb261aef",
-    "8b642d059eec3e6740f5cdd25e27bc692766b74c4e3cb61518c400780a368e5d"
+    "8b642d059eec3e6740f5cdd25e27bc692766b74c4e3cb61518c400780a368e5d",
+    "dcaa3b683979857c9ef033d4c459b5aa1641938577472daf1eb64341500e8fe2",
+    "18c4828d768a09045269576073c8da53143f8f200cd3cfc9b1f6b9abe8460f53",
+    "e3dbd3a5e652bf7eaa2e622ef6122e793d8c94f704e879d53b89f70059580d86",
+    "de4a4148789978b2231360e6541f180179d3f3e65f47bda6c9fd44587a57e12e",
+    "ea4172e5a396640f9ab2f2677ed87420f44150951344da90cd6160ac9358b7ba",
+    "53f6a6f46de53615381e6c43987321e28239df7fce22f059a54144ae48f387e8",
+    "3455c07a7653f5c86f04e99cc345bcbb9611f233582e96378f55b31a191b4152",
+    "bd9bd75ec3f457b096bcbf08ebe3f88a5bb5eeab4cd38c1416df1c33cb84b0f8",
+    "e6594a438e10e01f2d039ae0303cf6754b8ed74be07cbca3dae175772dc0f41b",
+    "12cec25425a3737f9e15dc9b7bc730db516728396a5bfea392da269f3b5a4c33",
+    "5ef737404a6b0437c6f53e780d1701a6d21bcefc44f4bcba0cf6e65c7d8b1726",
+    "8ca6bfef1642bf31b58424d6f54620d2ee3e50aefa7267b926256d408f1e98d6"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-      "title_ko": "그칠 줄 모르는 엔저…日정부, 올해 환율 개입에 221조원 투입",
-      "url": "https://www.yna.co.kr/view/AKR20261229087700073",
-      "ts": 1798512878
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump’s Cuba Strike Tests Bloc Forged by Carney, Lula, Sheinbaum",
-      "title_ko": "트럼프의 쿠바 공격 테스트 Bloc Forged by Carney, Lula, Sheinbaum",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum",
-      "ts": 1798512939
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "BMO Equal Weight Banks Index ETF (CAD Units) Earnings & Forecasts",
-      "title_ko": "BMO 동일 가중치 은행 지수 ETF(CAD 단위) 수익 및 예측",
-      "url": "https://www.benzinga.com/quote/BMMPF/earnings-forecasts",
-      "ts": 1798513095
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "创业板指、科创50均涨超1%，沪指涨0.13%，深成指涨0.69%，网络安全、量子科技、算力硬件、半导体芯片等方向领涨，沪深京三市上涨个股近3500只。",
@@ -15004,6 +14983,27 @@
       "title_ko": "사업체 종사자 2078만명…고용 증가에도 이직자 더 크게 늘어",
       "url": "https://www.electimes.com/news/articleView.html?idxno=376804",
       "ts": 1798600741
+    },
+    {
+      "source": "한국경제",
+      "title_en": "[속보] 공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
+      "title_ko": "[속보] 공정위, 네이버·두나무 합병 불허…시장 독과점 우려",
+      "url": "https://www.hankyung.com/article/2026123008857",
+      "ts": 1798600929
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "삼성바이오로직스 임단협 가결…1년 갈등 마침표",
+      "title_ko": "삼성바이오로직스 임단협 가결…1년 갈등 마침표",
+      "url": "https://www.news1.kr/bio/pharmaceutical-bio/6403016",
+      "ts": 1798600931
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SOUTH KOREA'S PRESIDENTIAL OFFICE VOWS TO KEEP PURSUING DIPLOMACY TOWARD EARLY US-NORTH KOREA TALKS",
+      "title_ko": "대통령실 \"조기 북미 대화 위한 외교적 노력 지속할 것\"",
+      "url": "https://t.me/marketfeed/1102870",
+      "ts": 1798600993
     }
   ]
 }
