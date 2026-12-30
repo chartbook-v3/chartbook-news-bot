@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798654536,
+  "updated_at": 1798654692,
   "id_hashes": [
-    "9d3c6a95fd833264e4a2a439fb41319699bfa848acb332b6f98e55cce7873bcc",
-    "c6ec30c755b4a40d3336751456727f6d33ab2e3739f7d55fc5bd1ca68a722505",
-    "1e6bdb5f0aff477e75b60e62c5836a43825c12b399e96d14c55da2ae34731cf8",
-    "cc9497ba9828e239c90f8e7dc012c20a7ac426e0b304b76f9841f1e4a8388dd2",
     "80cfb70c8fc0658ffc39f479b32402143417475f804e726610ee46d57f151767",
     "836cf1987f29f8bcc63102988440c28a83e88dfab02ca0bfb2059c746cf26f75",
     "3d4041e812b11dff8714ff3c129b96a032e14bdf28172c059ec298feea97ac67",
@@ -4000,14 +3996,13 @@
     "42b4abdfc4e34898c2565aac6da5752c2b192688d871f523dc3fb99ac022455e",
     "79fd23be23077702583621c562c109b55fd4a272a9e2bdac6c7a3fd5b25062f9",
     "6c3a758b2df15847335e7b454d9275acaa8c689298638ac2065249ebf23839b5",
-    "a3ceb2ca82d70fe9d7aea94b480a7f66a643c492e3f2f9603693f1b05d45a1bc"
+    "a3ceb2ca82d70fe9d7aea94b480a7f66a643c492e3f2f9603693f1b05d45a1bc",
+    "5d94c20d45e705af58ad26e5d92e9e957946f5500118002e66433f085a5e04ff",
+    "dd825876533dc66f85d7d8a62ec1f9402e7eed7bb7db9818ae7c4848f4ef9811",
+    "419493bfef772811a68f79c62fbfa8fd4ee42f2dc6944152260653a25279c574",
+    "6f001b57db0a27fd047e8780fb5f87f6b0e2f661b60a4e8c79ff2632248bef61"
   ],
   "title_hashes": [
-    "da6f74d88777c73f0350e7f6e1c22065466f86e670c84ae8f7fad70827e277bd",
-    "b33250b213f0b6aec7f8ffa1d98933f2a40316532f6b493a95e897480e946340",
-    "e77d605a3d1d4dee98596ec1156616b3ba627e590ebee031e41fcb915a100226",
-    "b60094b38a3db6490b07c7c35ddf6f4e63979b54e348104c0f4cf35b34e34fa4",
-    "3455771d908e067d2577b568838af148122208ed9698b0e7486372daad5c67bf",
     "649fa90de32d813b9f71d61e1c8a69d4f307c4b2c2e135f040dcb9844ee69159",
     "497684d34ada39f9ea0d7a399acd832b188d5648447faa52b13340185ac0fe5e",
     "494483cbf7e340b10b920ae2b64520af0c6357d72b30f97d837ffb9503768a12",
@@ -8002,16 +7997,14 @@
     "8d2a5d9fb43298d0d7536a798f8bac73048061a38ef69828560100b087b58a69",
     "3776443f6840414b37277fbf6dbe8740340a547dd26cb8d2c2a6fc46830528a0",
     "24be34eb3931911d5a8398abf5e96fe3b8156caa32fe5a7b3316614aee930b5f",
-    "7710b564f7a6d215789dffa9228fa053cfaa73c747167256f3e014604ddb1097"
+    "7710b564f7a6d215789dffa9228fa053cfaa73c747167256f3e014604ddb1097",
+    "c39960ee9a47fb350d0ba9430a6f41c65003a0d1d25e354ac2b286bd2af0b2be",
+    "31986f4b5a8e0815e6a51391c90eb46a4dd477f8487b11c8a67de65f67d0a704",
+    "838bd5f4ce466bb1a334b3680b9b500e7f15332040f4ba9b8ee967091b712afd",
+    "934ccc5384c4c4db24ae1d320049f7f152396b13b98ea78db84408a6bcf2551c",
+    "e297ed848f1b7069c0cbee50a98d99c26ea142ef24e12e9a97286e679e5622f2"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump Finds Uneven Support for Cuba Strike Among His Own Allies",
-      "title_ko": "트럼프, 동맹국들 사이에서 쿠바 공습에 대한 지지가 고르지 못하다고 판단",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-29/trump-finds-uneven-support-for-cuba-strike-among-his-own-allies",
-      "ts": 1798576996
-    },
     {
       "source": "뉴스1",
       "title_en": "美공습에 입 연 젤렌스키 \"쿠바 옹호자들, 우크라도 외면 말아야\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "드림파인더스홈즈, 인수 자회사 비저홈즈 매출 감소·적자 전환 부담에 약세",
       "url": "https://stock.mk.co.kr/news/view/1225995",
       "ts": 1798654535
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "马斯克：我短暂地切断SpaceX和特斯拉对Anthropic（AI大模型）的使用。",
+      "title_ko": "머스크 \"스페이스X·테슬라의 앤스로픽 AI 사용 일시 중단\"",
+      "url": "https://wallstreetcn.com/livenews/3223741",
+      "ts": 1798654629
     }
   ]
 }
