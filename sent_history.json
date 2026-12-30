@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798658536,
+  "updated_at": 1798658693,
   "id_hashes": [
-    "57702f80b42bc23348f126fa9a06579a998dd078bd8e853ec190d99ca4709abd",
-    "33814533c343618fc4ba0d8432990cc05ee2d986922be992c68e299a1e173ed4",
-    "62d9866fb0616d17b62867fb71a2262a061d9658c2f75f13084eaff45e243afe",
-    "66add4cfcfab91e246ccae0550372c74e47eb2aa4254bc30f2d79116f5f9bf38",
-    "2b15af7d82e69cda9f53559b7cfd1e81ca6bbe25e87e45b55a04f5ca16c33c07",
     "f813b91491ca22f71d4e95fe68973e87cdefaa373b53904e7b1b8c34e327f216",
     "8808f9dc642ee562a91cd892b877ad61bcb8b6b18abd99b98c0a4789e2d5dac3",
     "873a507013995626cc76a538694b3035170526dbb173db1a3ba214e39054634b",
@@ -4000,13 +3995,14 @@
     "23e46c30a64f73718c246f6c82bfe58877028b45b9578c750dc8fe414b00352e",
     "988c0f0b55fcdf9a846d19fc377b0f11878a2335dc01db54dc3514ab31cb5c99",
     "4f885c8475eb75e02f7754c182ab6d563c2f5e3187bf01d8526f6848bdd53617",
-    "a08e9e6fc23f5bdab0fdba229a768a7b1042596a67c0415c9057067e31a9453b"
+    "a08e9e6fc23f5bdab0fdba229a768a7b1042596a67c0415c9057067e31a9453b",
+    "f6633592451c73bb59f585157d5c5f016a0ed20c3763156c5a6bbd9bed74ba2b",
+    "11e9bc7e67698d1fd9261652e27328fea557276445879fc227388dc3eb3e50ea",
+    "ba5009bf725c46248c4282863ae4178dcb63439f9ef0ba23b65adb0554a5e6de",
+    "fa3817a15c0756213f44f0918bd30e219f9be76c0d75b67e45511ecbfb5cfd95",
+    "2c31897a5bfac83d40e12eb8697bc51e437a2f1b7ec5af920aec8df4ce8d8415"
   ],
   "title_hashes": [
-    "efd5a378b6460da17c185d09d07659c8dee1e402f77088e58a3c952b361746e8",
-    "abc86afd7160b0a5743029051f267f8a1b288a08e401a44533ab5b89dd56dee1",
-    "75a207e10bd8cc8c2ce133c1daaf5a754d9505ec0b5d8bf75f96d9452e90c2af",
-    "07a7cb151fb9d0ccee46f45b690ea42d8b27ac7a568108bd0acd5e5067e515ad",
     "8d659d62c0f56c2fba724c8832f98a981fbb100123c2304ed738e8759d4f64b5",
     "311d193211db2ea900ea8d9980d6f129755b3a701c7ce0381baa40e0f0300248",
     "9974ee2f5de924fca634825f2d8d002dce9efd6e37260f37169ee37e5ddc3a59",
@@ -8002,23 +7998,13 @@
     "8cdf58912ed4e4312d7f6bfd67c4252447c15c2a023c6360c1c5b0f3a6c59204",
     "20c831d66a65c22863c4bdebb92d5ba0d842615946b20468cd0fa6c988089fbd",
     "9116901729e18abd444c0c5a1c985209ae99419ab2ce1e0ff18ec029a5eec94f",
-    "94e6ae9601c1218eaa0f905cc217fe25cecb51ea9720ec9b62e18bc18d19b1d0"
+    "94e6ae9601c1218eaa0f905cc217fe25cecb51ea9720ec9b62e18bc18d19b1d0",
+    "67818c0cdf49161d3d9b79ec55c888cf99e71d421fe960fffebe91e7365036cf",
+    "2ddcd9c495e7712c05957f0d5c8f7e6b3b1330e9a696871fb44e866189d2705e",
+    "bb7067c9816aad78ec5799cc281a2b8a9c776582bb9c86087283c256d3a64aaa",
+    "ecad591693b39ba04cb7c7a88493ebc8aea4ae95207ba71a4ebc133c0928e208"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "🌆 Market News Digest: [Dec 29, 2026 EST]",
-      "title_ko": "🌆 마켓 뉴스 다이제스트: [2026년 12월 29일 EST]",
-      "url": "https://t.me/marketfeed/1102825",
-      "ts": 1798579869
-    },
-    {
-      "source": "WSJ",
-      "title_en": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-      "title_ko": "미 증시, 국채 금리 상승 및 거래량 감소 속 하락",
-      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
-      "ts": 1798580019
-    },
     {
       "source": "전자신문",
       "title_en": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
@@ -15004,6 +14990,20 @@
       "title_ko": "연준 12월 의사록 공개에 다우·S&P500·나스닥 급락",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
       "ts": 1798658412
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Mexico Pushes to Revive Cuba Oil Shipments Despite Trump Threat",
+      "title_ko": "멕시코, 트럼프 경고에도 쿠바행 원유 선적 재개 추진",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/mexico-pushes-to-revive-cuba-oil-shipments-despite-trump-threat",
+      "ts": 1798658630
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "美연준 거의 전원 \"금리 더 올려야\"…일부는 '빅스텝'도 거론",
+      "title_ko": "美연준 거의 전원 \"금리 더 올려야\"…일부는 '빅스텝'도 거론",
+      "url": "https://www.news1.kr/world/usa-canada/6403815",
+      "ts": 1798658692
     }
   ]
 }
