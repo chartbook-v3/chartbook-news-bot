@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798656932,
+  "updated_at": 1798657087,
   "id_hashes": [
-    "cc92bd306453cb54cbf839880620ab36fe18d5ad2e1e4b32997d87241077b59d",
-    "c38549b97e984278606f7fbac89d7d9e3c8ba46802827a48c8819395994e5410",
-    "45f77e24e69e65fb0d204630d7bf996c6805e00da0aa78e152e15efb854af211",
-    "c7a1c4b9edccb34cc078a104be2eb59942eeea2316016a982263b982ccace405",
     "25e3bdb5f26b64334d59f79df15a378816011c78bf32e86fe3e45545fc926f23",
     "a178135f34d05ef62aef9e9651827022ad87d8bf389824102ae56952b17cc198",
     "6a68fc712aca639b850fbf237dcf683fc35897afdb505db3aa540bde71546f77",
@@ -4000,14 +3996,13 @@
     "a836c075a8acab957699dc65290603e0962fcc8a5fd3cec8cde98b7294e58e58",
     "9c475e563a221349bbf7721be2947634d94fe558bb2a0a7c778a106e3546e9f0",
     "ab2e5b48d16395dc50008d88c3fd5b6ebe4d100db413dca313381ecd45cf7c14",
-    "7f52c331b2d53e1b0a3a53a82bdbc0e06e173f405bc4b4078e8def81b1c8bfcf"
+    "7f52c331b2d53e1b0a3a53a82bdbc0e06e173f405bc4b4078e8def81b1c8bfcf",
+    "6a58d06f3c76e74f2d58bc1aea113a80e8ce19e9db656afe2d7bbdede4c6ee06",
+    "9bb45dace20f32ea6ee9e4b1c07512692f67188e975df12850fc5fc39b303ba8",
+    "d31de4c70d0f40c57d1088095abdb30329ff860fd8368831bc3b426d5c9220d8",
+    "dfb6958a7d64a959c311aef8e090a23bbe93fd7b7de00ca73656e117e5f92591"
   ],
   "title_hashes": [
-    "8b65cd7f5e05d26721db198d67f78236b7863efe7b6adff144669d681168e45e",
-    "0892a4f13e7cc5b75885f19b022ac214611e4dfe63cb59a8c2d59ff193e1cc6b",
-    "e45942ab32dbe6e42db0f9267a024f8437fddc1ef25949d2d2cc7965570ae45b",
-    "187d0d2cde0697c8aa7c87a127f470c0f842564d43a0eb402f11a087b0b71cc0",
-    "32caac1bbb06b45efbed7ac40dcf2a06c512ee3b859d48180b26c541650455ce",
     "7c27bc6650fa6bc4dd9334f561072159696591fd25f16679f9165331acc7a17d",
     "8701a20e24a7e092955738df33cd0a22031b5ee217315dc77fdf50aca283bc4b",
     "d190c121a8929448dcad14ca26a0b2b8d36268ae0b016db36d39cd6f968b5088",
@@ -8002,16 +7997,14 @@
     "0825049a2f189a6ecb46c940d3b61972e0fd5765a2c528262bbc3797541aa11a",
     "50ccc380c0926a9a457cf8b4d99e4f223fb0a8ad8d5ecb2e3244e3c7c2c06fa3",
     "3128dd6b9b3bb3969de157682735985a0b4ad57127ead99499d9dc375842fe02",
-    "44eb0d491eb00b18d21ce33704de3cf02c1a6ea8111c93a255e182236644359a"
+    "44eb0d491eb00b18d21ce33704de3cf02c1a6ea8111c93a255e182236644359a",
+    "44663b9d4e13bf6d4e468c86d93c141486996aefdd604a6cff0dcd9f62b99e67",
+    "a6c0b797111f0b4b8b5eb8252aa8bce5ad7bc4775713447a8d54119b2a83a4ef",
+    "a865673cd4ee30bd255513d4afb3c7e91d36416b2305a2590ef2bd4f7fba9bfb",
+    "e3efd25a5231cdd4d37383e84e25d60e7f540bacbbf8cf390f664842ee1b0460",
+    "771b669ea0efc63ec5b94c16f4ce93cd496b7fa21a9f14c2f9d0274cce82c689"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[속보] 뉴욕증시 이틀째 하락…국채금리 상승·구글 해킹에 나스닥 0.62%↓",
-      "title_ko": "[속보] 뉴욕증시 이틀째 하락…국채금리 상승·구글 해킹에 나스닥 0.62%↓",
-      "url": "https://www.news1.kr/world/international-economy/6402380",
-      "ts": 1798578515
-    },
     {
       "source": "뉴스1",
       "title_en": "[단독] 금호타이어 괴롭힘 확인에 징계 착수…노동부 \"필요하면 직권조사\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "퀄리스(Qualys), 구글 보안 침해 보도 속 사이버 보안주 강세에 6% 급등",
       "url": "https://seekingalpha.com/news/4687702-qualys-adds-6-percent-amid-cybersecurity-stock-rally-after-reported-google-breach?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1798656761
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Why Is CoreWeave Stock Falling on Wednesday?",
+      "title_ko": "코어위브(CoreWeave), 수요일 주가 하락 배경은?",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64514592/why-is-coreweave-stock-falling-on-wednesday-2",
+      "ts": 1798657086
     }
   ]
 }
