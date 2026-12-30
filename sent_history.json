@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798665688,
+  "updated_at": 1798665838,
   "id_hashes": [
-    "b86c8a197dea1e23ca1c8e486b8883b2190a95bf6224de07142ffe6eb917034d",
-    "2b159ee22d945707ab1d92ae2f419cdeae18aa3bb9ae2c69945537f07e1df10c",
-    "a6f6fa3d8523ce2b872e08f6003ed323622bc1b51e750ae7cb6c0a92b3dd68f8",
     "39ccc368318b60ec7b4c76c8148f7a42ebdf9297d28da045af705ee473413116",
     "52a1664107e4d88e959411755bc5610112f293764d47082b92b1d2ea4ad38443",
     "26a9aa27b6d393d8cc26f884e39bc059ea88a361b7e5fc6b47fa6bf4070b6989",
@@ -4000,13 +3997,12 @@
     "13a7b4778f1fb7a4b407b731248796720a332ed39b1857f146da90051fc47e46",
     "619690bc8a3c3f4cc67f3553ad540c7f73f63fea53b8e59cc340a7f9e2fe729f",
     "dce98536895974cf722524529afeac2141b29f95d06cfb8047a564df7261b026",
-    "fe62bedad39822d54f73910f5dd89e2a3ba90742830c5086be499b1af9ad8bca"
+    "fe62bedad39822d54f73910f5dd89e2a3ba90742830c5086be499b1af9ad8bca",
+    "1e043202873d51431e788c185697bf30242ef67bc65fb76ae95afd5e7a376d23",
+    "4dfab227d4a8c0977d96a499ca3eefa89e52fa7efe33511415523a17fb2b5c88",
+    "b3fe75efa09e41226100671e9e97e3a260d09c32c21f35d6090ec5bed20d55ae"
   ],
   "title_hashes": [
-    "2b26260b82bf661099188c05fbdd32b41932ed3479a6e6db7a7459e4c7372fe7",
-    "617d6ff379e53b500abc5d38caf194e01d2754a936df3ed62144b593232090f8",
-    "051ffd2c5710d07915d92ab20521225ff6f7842736c7046a1f60f93b1251bd96",
-    "a8c1418a260926187c2e3d1122ae0138cad1fcbb5a524b11a47caa108c3e3696",
     "be1c9a3b6e48825362e1f913b298febaab4026cb330e636ec1f98cae8e1e19b4",
     "bdccdad5989f554f9954db8d2e7687043f1be230dd212582ceb94b408405f9b2",
     "c9400aae3056ceb2f964d3d7e5932f76a4354f47f59dc700c123e3c960cdbc77",
@@ -8002,16 +7998,13 @@
     "341868d94442b96af8ae56ad142d410612fea4bf3f7dbb986ef8d945fe688b26",
     "d8b0636f8d702a26c236119ec86cbe6924510c3dfb92ab7b45091ea00a4f6328",
     "19e896f9c214ad0932d2ff823451b302d5ee47d0d8301d5a45db2f3644da6b68",
-    "ee2a09f923bde3cdee800b6aa52a1e2bb06821d7d994345f641d0cbcf0a9ea3e"
+    "ee2a09f923bde3cdee800b6aa52a1e2bb06821d7d994345f641d0cbcf0a9ea3e",
+    "5b85d99e77510611131cc155583fc26a05a64bba5c99bea29fd9fb938113ad9e",
+    "e6b10ef26fa821a8caa4f87718522f735044a014b980bd1a8320f11121b4e8a5",
+    "8a6174335a432889824dd507bc2768aad836c67ef6f1de76c9ed23dd83aeb189",
+    "18517b602f4dd7c2b5e67ea6ae02daeabcd8b57d860471e62fae7ba0ddff7283"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-      "title_ko": "[오늘의 증권가 콜] 삼성전자 29%↓, SK하이닉스 37%↓…목표주가 줄하향",
-      "url": "https://www.hankyung.com/article/202612309814i",
-      "ts": 1798586326
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "CES 시즌 오는데...\"돈 몰리는 로봇주 따로 있다\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "뉴욕증시, 기술주 약세 및 연준의 추가 금리 인상 시사에 하락 마감",
       "url": "https://t.me/marketfeed/1103101",
       "ts": 1798665687
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Options Cried Wolf On Earnings All Year. Then They Missed Intel.",
+      "title_ko": "올해 실적 시즌 내내 '양치기 소년'이었던 옵션 시장, 인텔 실적은 예측 실패",
+      "url": "https://www.benzinga.com/opinion/26/12/64520199/options-cried-wolf-on-earnings-all-year-then-they-missed-intel",
+      "ts": 1798665711
     }
   ]
 }
