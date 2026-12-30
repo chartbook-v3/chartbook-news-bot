@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798625281,
+  "updated_at": 1798625448,
   "id_hashes": [
-    "b7d6db871eca3f1cd40513b701308d25e39c5a34ca9134b545fbfd8c7742a86d",
-    "82abe276d2eb132b6e3ca21ac90d46fc905784447f811166ae7a193d1a7dfb0e",
-    "539c2c511f39dfc18f8586bc82f98c45151d79c34a717e0ee62875e4186d82b1",
-    "f926bff1e1747f777724586559f8d7738853bda5fc23db7973fe1f8f71f897b6",
-    "7e47c2c82c39241c2f9965d25613d336eb68dedf5d3e88f705cb98f410297ada",
     "937c9513239732a79a6a956dd80f6f18af793dbc347a70e473b222b1d8af0119",
     "dc52e47ebe866c1b6baf0e6abc2bfe595877abc170cf9c9f2289bf965f32e444",
     "1a8c4068ce7da1125a0465e288f930290e5b93afb4595be34d37c2369ea5109f",
@@ -4000,14 +3995,14 @@
     "bb3fc6f08ee54fcc4e6b120f6402e5f19892c035d36a358c4f9dfda62d1225a0",
     "1393f48e28590f46c00fe893cabe180f9d18388125de1fc4e683f388d9950d05",
     "03489dd21d0e8f11d837f39dd8adc143bf14a25893faf78090871dbe9202b9c9",
-    "b0effbb38e898c8d81e2a1e950080ac3dc06b976a2bc552996524ae1c4b051c1"
+    "b0effbb38e898c8d81e2a1e950080ac3dc06b976a2bc552996524ae1c4b051c1",
+    "43f97033f13f6b1cc050403ba27503361f19551849ed54873671735fa6334c3d",
+    "c8aed1e563f8ec26fff25b7659ee78e5ac0bed4b644b6f753a44f2b7118d490b",
+    "79250d08e73615b582ea26084def4e951589aa84587d0154314db8618603cb9f",
+    "e67bb6e3f9d39f965f6f8bf3f35b2a19d667bd394752f27c34b2a96496d6998f",
+    "36f977a058b8b6fdc1f9fabc7d4a4c2bc74ab1181120b228fc3e57753109f93d"
   ],
   "title_hashes": [
-    "56535a6b65abb2072ac40676c1522211ebdcfc3b64c9f4748228c7aec93b9022",
-    "4ca7550041434bff6a8fa195642b2e3d5389bc005f600b57eab236cb20d7e736",
-    "06d43db22dfaa84023d9af3d6586f0d7bfd02f96f814a80ba63ea5cd8683e1f1",
-    "f0e504bda9a2fcf56848eb13f0905f7a4c34c138ecfccf00d303bc0ec29522d6",
-    "5b24550d022fec7a258814576db3ba708a501752706fd077b07420dbe485a569",
     "c2c8d6431b8b62fbeb7f68364cd06ed9441f025e720aa3ad36b8fc7678130707",
     "b3f51b04cf0791d962b580d24170b86e4abcb885d53f8c61a882d1246c5ef50d",
     "67839e1cbd1ce2bd1ed8b7b653dcfc983a1e018517c4778118df8c56feb74af0",
@@ -8002,23 +7997,14 @@
     "d6edc0a71f6968754bd622bd2ec3c3335c78100b210c45dcd7c2abfc3dfe307f",
     "2e86c887c5e399ee6d4da0d0de654c4689485507ea7568e4251a26ec44462af8",
     "f5ff9f3b07890c716c0465c830636b1a8854347780b3eeffc4cb1613e78a1467",
-    "b3686c67cce32f2b4b768081e1d83f6d216ff5d11a6c761b038c2620aeaeae95"
+    "b3686c67cce32f2b4b768081e1d83f6d216ff5d11a6c761b038c2620aeaeae95",
+    "6055da21a8ae587c1fe6560b91f660aa82fe5fa0afaac7af0bc0d4b3449b28be",
+    "bf114cded5c5e4e2124c02abe7ca12915b12819c63cb8235a0934e501f9ea9c6",
+    "e1874e4c3337baa1cfd0e2ea3ca57ac3a0e1de478c1a2e0c5badfc0e2efda3bb",
+    "158b15823d3c850a92c6c8ab9e2558356d6c66df9a338b2f7a7051ecb48b8e9e",
+    "86053951dd56d7e796406488e640d7c579739cf9606ca5877b6e611c0e5356a5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FT",
-      "title_en": "US takes record share of private capital fundraising despite Trump turbulence",
-      "title_ko": "미국, 트럼프 리스크 속 사모펀드 자금 조달 점유율 역대 최고치 기록",
-      "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
-      "ts": 1798543999
-    },
-    {
-      "source": "Tom's Hardware",
-      "title_en": "Open-source Linux project nearly triples battery life on M4 Max MacBook Pro — Aurora Silicon hits 32.7 hours of desktop use and doubles macOS screen-idle time",
-      "title_ko": "오픈소스 리눅스 프로젝트, M4 Max 맥북 프로 배터리 수명 3배 연장… 오로라 실리콘 32.7시간 구동 및 macOS 대비 대기시간 2배 확보",
-      "url": "https://www.tomshardware.com/software/linux/open-source-linux-on-mac-project-claims-1-5-2-8x-battery-life-improvement-on-m4-max-macs-aurora-silicon-linux-found-the-biggest-gains-from-dropping-gpu-wakes-by-99-8-percent",
-      "ts": 1798544133
-    },
     {
       "source": "MarketFeed",
       "title_en": "CIVIL SERVICE NUMBERS HIT 21-YEAR HIGH DESPITE LABOUR’S VOW OF CUTS",
@@ -15004,6 +14990,20 @@
       "title_ko": "뉴욕 증시 선물 혼조세, 데스 크로스 발생 속 PANW·POLA·DCGO 주목",
       "url": "https://www.benzinga.com/markets/equities/26/12/64497806/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-flashing-death-cross-panw-pola-dcgo-in-focus",
       "ts": 1798625163
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Kim Jong Un Slams Cuba Strikes, Stays Open to Trump",
+      "title_ko": "김정은, 쿠바 파병 비난…트럼프와 대화 가능성 열어둬",
+      "url": "https://www.benzinga.com/news/politics/26/12/64497843/kim-jong-un-us-cuba-strikes-trump",
+      "ts": 1798625443
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "【中国诚通：坚定看好中国资本市场发展前景，已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元】中国诚通坚定看好中国资本市场发展前景，已累计使用股票回购增持再贷款资金增持上市公司股票超600亿元。后续，中国诚通将...",
+      "title_ko": "중국성통 \"중국 증시 전망 밝다\"…자사주 매입·증액 대출로 600억 위안 이상 매수 완료",
+      "url": "https://wallstreetcn.com/livenews/3223379",
+      "ts": 1798625447
     }
   ]
 }
