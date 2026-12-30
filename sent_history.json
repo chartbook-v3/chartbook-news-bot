@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798647653,
+  "updated_at": 1798647809,
   "id_hashes": [
-    "92907dc0731fcd4c6ca393ba1204d46cff0fea19e52bfdc40669581affbfe2ad",
-    "b6716c6d429479ba1b10c152b17156ce93a62f99d3ff349f6253997c42176c91",
-    "0306bc28a62b278bee8fe7f1cc3c2d35678030c49bb30f0868bfc476054b8f39",
     "580f91b20458584c0f77bb5438be2c4b995c28dba8c675c1019a2f45635e3341",
     "ea72bcf1b4832318679a59bcbb60cb78c99ecde9ab349d2f066636cd8f3cb370",
     "537bc4012770f6c0fc4359b3abe7705fcbd5dbcdcde7ec6b4680a82aa3403baf",
@@ -4000,12 +3997,12 @@
     "0b2259439f50ef648d4a81a3b4a3bd9e071a752f7d27032124fd421ede971af4",
     "fdf8e3e602c27922f61a732c52543ef5f14fff8aa70cb87112188a172c8e03ef",
     "0adfc88b9eabdea5018f0814f3c7a9435fd826b27fa0928cd5f613d8b112aab4",
-    "7acc091258a1a9f24060cd1e35c3c8372ebd1fdf9da80985d6a0e1514474e030"
+    "7acc091258a1a9f24060cd1e35c3c8372ebd1fdf9da80985d6a0e1514474e030",
+    "f8af1c74599dc73a505f3d9b21fb1ad0c264901e899e411943d9296d7f2d7ad1",
+    "e6bd342daaa4837a1468de1b4bf33d8671573ce57c9e451783d1827b45551e05",
+    "49b3fcc7a3593dcbd3cb375661a82a5079ab6c01dffed63f93beba076ba731f1"
   ],
   "title_hashes": [
-    "fd1c599107be06909b3f35eb25cd2c5abbad27ccd8e5f79333ef5c242ddef1ee",
-    "423175a58c0afba6aaced2585990ce73eba67a14bd706c52faacf1873543c101",
-    "cb16f5bc5f4c6801222af483e5699acd88ba77f394768eaf20aa7eaf046b6f00",
     "f1f61f267d666e2805a8ebb88124a7be890506bc0c05ec3ee8760de0db657728",
     "16e5be8d0928dfa105f39ff3bf90e7ecdc4e99c04a9497ee3ca268ab57076214",
     "31fce965b17a2611755362b6d6b7098b80f362be247764b1efb5ba4d258fff8b",
@@ -8002,16 +7999,12 @@
     "fdb96eeb88c9f8b1148a3f2940e589f6020b3699c937bfcee11c5090db168ca0",
     "8fc53f0fc9ab9501a7f1a0318d9f2c3e6f5145e88dcd03b9e3f71423dbdfa6eb",
     "e41279f60eea4d61fbc44c026025a57f6a47bb52ce551cf07ef40128e1acfc9c",
-    "2d64994df53e3534c470072912a7d7ea5e387ec22ed248c0fc40854c8e7524e5"
+    "2d64994df53e3534c470072912a7d7ea5e387ec22ed248c0fc40854c8e7524e5",
+    "780d8e8e885fcca1e57f679e04ca4c8e84905a80480e59bb1f8d225e883079f6",
+    "3299af7ebb5112392512dc26edf8b7749a13c76c88723a4c12d635b2ee855105",
+    "62036b66e9636a61c8b0459ef1baf24abc53f2927be5958d83820f06dcad0f47"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "$ZN $TLT - TRADERS PLACE $9.4 MILLION BET ON U.S. TREASURY RALLY",
-      "title_ko": "$ZN·$TLT, 미 국채 랠리에 940만 달러 베팅 유입",
-      "url": "https://t.me/marketfeed/1102797",
-      "ts": 1798567114
-    },
     {
       "source": "FT",
       "title_en": "Trump’s reckless trifecta of wars of choice",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 공격 회피 위해 걸프 해역 원유 환적 네트워크 대거 이동",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
       "ts": 1798647528
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Intel Stock Heads for Worst Quarter Since 1974 - Intel (NASDAQ:INTC)",
+      "title_ko": "인텔(INTC), 1974년 이후 최악의 분기 기록 전망",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64508163/intel-stock-worst-quarter-since-1974",
+      "ts": 1798647808
     }
   ]
 }
