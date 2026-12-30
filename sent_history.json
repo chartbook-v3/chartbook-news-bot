@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798661691,
+  "updated_at": 1798661852,
   "id_hashes": [
-    "f0443ef9ee0e9fbcc086e6f1aa58c9a57473c222991f07c18b63fd1009ef7b3b",
-    "9239dd34dd90cae181e200a4fdfeabb192b25fe3c65ae23314ea63ddf7eef016",
-    "60e1d6a0d86afe8f0a1d50f1a8ed6832a03ab3c036fc6cfe0fd2b0376f339daf",
-    "e0e82d5d84bc30446a92ba106f97300a68c530e9a0d9e5769d17b22616611d08",
     "0d6dd7807fb95fbdaba0890fe2aa92447d9ec1f760602f5929521fc85edd4e38",
     "5a82c5e933a072dc81e03e6b31c7723fba70163d1c80e0e4729863fba99b982b",
     "072d69e33b89976ee58bfe9716eacebbd96d0edb7dd1e0771a6b041ce19a5197",
@@ -4000,12 +3996,13 @@
     "31e35e9d323a618dee22f6a01e1e70603e08c53825f03008820474bea2e8992f",
     "21b641e469ff58af3014d09563c355ead91748f5c32470bec82f5dc8d70b912f",
     "496400d2c4dad1096fa3e1dfde051cebe52b020b0cbf12580d04fbeb30423cb1",
-    "316a7b26b21a60b2dbaefe02a134021f52b17221d1213d620a5b7b925f8a0d9c"
+    "316a7b26b21a60b2dbaefe02a134021f52b17221d1213d620a5b7b925f8a0d9c",
+    "cdd5b931536d851cc80dc3aa57f5631eb2d71beede5556ca0c4756c6963b9320",
+    "14e6ebb9a7189255995a892089a8b75d6a049d8f60836727a4337b8fff63c88f",
+    "1895f3b8cb40c6badce30df68b13de94369820d83a0557828a37a1a440f56549",
+    "291482fb09344ad643b9acc89247bb19784921ea28d130c69a5624282046a2b2"
   ],
   "title_hashes": [
-    "5ceb99ba568e7d62a8128d082c10c53138d0f0f0c6fe5bfcb7023ba9f6d57a57",
-    "4953bb2de088f63b0669721c9990d64eea7248524dbb280068b6aa6395b0c8c8",
-    "07a5bd3c5bf3c7b593a188e660cafd326de879d1dd90241682fb0f8cf6d2b7ed",
     "8b509c813b294b608ed21ce600300a3df1e14f4ef2949ae74c77e5073628fa30",
     "12f04f0b34416585783187f52ffd673fb39938403d9d402234341311d38eaaff",
     "f82ddede135c0c068bcec41fe0a646eabdf05db48372c766b9523a5d4fc0ab10",
@@ -8002,16 +7999,12 @@
     "24bf5ab3df2304372f0e499dcde0c9820a1df83b3dddd954ec12fc408ed90ff6",
     "b6cddf44da156660f26c7d5698d5e7132973bf8b7f5dd1d4cd1dc2d7bc590ae7",
     "a4a7e93964a7d035234c08e756f976156368e6578033c7530536cd2839e4055d",
-    "3966a88dcf60a78a5cd22b9fa44a7c53b09c878c80ddb93c4283c90590579760"
+    "3966a88dcf60a78a5cd22b9fa44a7c53b09c878c80ddb93c4283c90590579760",
+    "fc689cf684c910faa63e58330d0268b35605738423e179ff3fd440baa0531b8b",
+    "6a873cec6fecda679ea708045b28fdcbbf26ac6e34ed57749fabc8dcb7f76149",
+    "446ef12ec1fb953ee834692036d0d400ec39701cfb6f6268617d349b5f38c9b8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CBC뉴스",
-      "title_en": "티엠씨 6% 가까운 상승률…광통신주 대부분 올랐지만 RFHIC는 2%대 후퇴",
-      "title_ko": "티엠씨 6% 가까운 상승률…광통신주 대부분 올랐지만 RFHIC는 2%대 후퇴",
-      "url": "http://www.cbci.co.kr/news/articleView.html?idxno=639957",
-      "ts": 1798580845
-    },
     {
       "source": "MarketFeed",
       "title_en": "US API CRUDE STOCKS ROSE 8.5M BARRELS, VERSUS A 2.1M DRAW FORECAST AND A 2.484M BUILD PREVIOUSLY.",
@@ -15004,6 +14997,13 @@
       "title_ko": "[2026 결산-⑪방산] 수출 수주 '반토막'…한화-KAI 인수 논란·LIG 비리 의혹",
       "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100644",
       "ts": 1798661690
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Cogent Biosciences Stock Sinks After FDA Delays Drug Decision. Why One Analyst Remains Bullish.",
+      "title_ko": "코젠트 바이오사이언스, FDA 약물 승인 지연에 급락…일부 애널리스트는 여전히 '매수' 유지",
+      "url": "https://www.barrons.com/articles/cogent-biosciences-stock-fda-drug-132ad14d",
+      "ts": 1798661849
     }
   ]
 }
