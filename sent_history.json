@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798647500,
+  "updated_at": 1798647653,
   "id_hashes": [
-    "0a4d8dc2bfdd7fd0a0e3bd03d525e8f62b8fd40ccea75be37c5745653bd25336",
-    "84b60ba0ff4b9062d835d4926720eb7a35dd897c55e6641a1873d4a43c9d08a6",
-    "a1341caaa353a40d4068438f7653c8506f4efef43d9295f37ff36532735525fa",
-    "e8e145215967050271adac6550d12f65ec7589fe08ede1ac2253674e64fc4076",
     "92907dc0731fcd4c6ca393ba1204d46cff0fea19e52bfdc40669581affbfe2ad",
     "b6716c6d429479ba1b10c152b17156ce93a62f99d3ff349f6253997c42176c91",
     "0306bc28a62b278bee8fe7f1cc3c2d35678030c49bb30f0868bfc476054b8f39",
@@ -4000,12 +3996,13 @@
     "04fc43e85713c47291550f062aec62483ae6fbbd2edbef4876e1d7c5df73e20c",
     "55b80a0241b53750d6e0597ffde74bc0f98309f9a680c23d2c63cd316a473630",
     "9845ccfdc798253b35ce39605f8df8fb5f2906312c98900cda914c266fbf6a89",
-    "4b454b9c6180e6b9c8b66630737096c2be0a8b4b33c6351eb16036f2ea165708"
+    "4b454b9c6180e6b9c8b66630737096c2be0a8b4b33c6351eb16036f2ea165708",
+    "0b2259439f50ef648d4a81a3b4a3bd9e071a752f7d27032124fd421ede971af4",
+    "fdf8e3e602c27922f61a732c52543ef5f14fff8aa70cb87112188a172c8e03ef",
+    "0adfc88b9eabdea5018f0814f3c7a9435fd826b27fa0928cd5f613d8b112aab4",
+    "7acc091258a1a9f24060cd1e35c3c8372ebd1fdf9da80985d6a0e1514474e030"
   ],
   "title_hashes": [
-    "c01ff51dccac08843da958f9acb8e92dfe08fb15887ca07fbc4d4e5cd35c5618",
-    "bdc9acb5a2f79cdd19d12fea689afb9a21f4600fa234cf06e2a5ef18780c34b2",
-    "423769f882ac807b919b046902e58a91ddbf3dcbafa911b0322bbe5654c3c6e0",
     "fd1c599107be06909b3f35eb25cd2c5abbad27ccd8e5f79333ef5c242ddef1ee",
     "423175a58c0afba6aaced2585990ce73eba67a14bd706c52faacf1873543c101",
     "cb16f5bc5f4c6801222af483e5699acd88ba77f394768eaf20aa7eaf046b6f00",
@@ -8002,16 +7999,12 @@
     "19f919acca93e2ee7ef4e1f21344ed8dcd5a412487c369e6875cc5376521c2cf",
     "d1ea947ee82f6cdb1e790e51121e4eec8d5cbaf38e04e6273c9804ace9ce1063",
     "72346f4ace5639e3681682f9b0df4831e3907bec94abd2f475f7939931ae3b70",
-    "fdb96eeb88c9f8b1148a3f2940e589f6020b3699c937bfcee11c5090db168ca0"
+    "fdb96eeb88c9f8b1148a3f2940e589f6020b3699c937bfcee11c5090db168ca0",
+    "8fc53f0fc9ab9501a7f1a0318d9f2c3e6f5145e88dcd03b9e3f71423dbdfa6eb",
+    "e41279f60eea4d61fbc44c026025a57f6a47bb52ce551cf07ef40128e1acfc9c",
+    "2d64994df53e3534c470072912a7d7ea5e387ec22ed248c0fc40854c8e7524e5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Alphabet Slips on Gemini Hack, Cyber Stocks Rally: Stock Market Today",
-      "title_ko": "알파벳, 제미나이 해킹 논란에 하락… 사이버 보안주 급등",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64485821/stock-market-today-alphabet-gemini-hack-cybersecurity-up",
-      "ts": 1798567025
-    },
     {
       "source": "MarketFeed",
       "title_en": "$ZN $TLT - TRADERS PLACE $9.4 MILLION BET ON U.S. TREASURY RALLY",
@@ -15004,6 +14997,13 @@
       "title_ko": "2027년 전망: 구글, 인스팅트 인수할 것",
       "url": "https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct",
       "ts": 1798647499
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+      "title_ko": "이란 공격 회피 위해 걸프 해역 원유 환적 네트워크 대거 이동",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks",
+      "ts": 1798647528
     }
   ]
 }
