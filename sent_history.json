@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798601524,
+  "updated_at": 1798601688,
   "id_hashes": [
-    "38d4647b926b95363ce2b0838af8c5bb66b39b5a6aedcceccb21ebae7ec72216",
-    "5d8fa757a7e1e3c6df3fc96fc51831e0aff4180f56d197875b5b6096c8421c32",
-    "3702c9087cd0967e6fd87a2bd32d4ecc5a5313b17775571098b2c956aa5d77fc",
-    "923cedf715e403e3288a862e81dd91f749c186eae608cbff8a871b129e0c526f",
-    "58266419b84c940196ed77d355b0da79aaf7f39a3584919ce6952b4afd97443a",
-    "269c4c8de20d36c51d0f4a720d15a164d09171e3831a38d6da645ba0fdaeb104",
-    "1e1f61275e2ae948aee9a574f28e0ada6745ee11f56c51f7be032c290932c24b",
     "34b2d1091efc9bf5577cbe1464641a3fb86ae9980e5e25198307db5efbfd4aab",
     "67f4bf9ee324897432787e4ed5812056c785133d96d12e7f05f319c4182d8192",
     "bed017777257d2640427d403738faca5e3eb5f7542ed7a0acbff6edf2af00af7",
@@ -4000,15 +3993,16 @@
     "6fecaf87c83c76066ef2d340635bfff9b032b195ce4053e3e9355a189deb5171",
     "7159c89cbf8429c28a65373b7f0337575a1591ad92045418620cf53bdab94591",
     "66239550d40bb3406b138bcf7532281cd23c2fb51b7d8fcada78eb1cf552b658",
-    "5cb23c7ab7534c5bf35da96c187172dc1fadafed362de86c2edfa6725d5e67cc"
+    "5cb23c7ab7534c5bf35da96c187172dc1fadafed362de86c2edfa6725d5e67cc",
+    "d35ab4f37fe952299b88852328699e13d6468ee40f789952e7358e2029d4a1df",
+    "920ec4457fae79eff8bd8d1672bc9bf1b018778fe6491296fcd829e43e5827e4",
+    "c7d6740de0d9ee4b97feb91ec750971a0e2db48b997b4e2f5846194981980fa4",
+    "960f17bb101a28b674c5770b810a24aede62909a041109d0665d28341b7c7462",
+    "8c55ebc405079289961fa90b9ae816098163b3bf4752d5b07e81d44dacbc2070",
+    "7394956ce071cfce256ea92b4e86ae35b32894d3e5c204b0aeeacf3d2dbb6ccb",
+    "63fd8b6cbf10e15dffd27142b48eb4e4e597016f62fc9b4e8f5c060a17be6667"
   ],
   "title_hashes": [
-    "6a8d308e86735ddb1671c9c8907ab3d2884d1635f25517a50ba8991d2238196d",
-    "2ba50fbfbc201d323a00f77cdf480551d395e1dc05050fdc8560797a3af96bbe",
-    "087dda750352213cf19a15727b62193acc73636c11dedec7653361b014336d74",
-    "60ec00cb85e2428b51913c0e3540c489407facf219a3084eb17186eb6a58c692",
-    "08a2d3a570956404c5de84313e0937fdae6daeaa57caa62d41de5b5a4cb601cb",
-    "8e34fc954f1f4e587788f74893349545a951606210d27d0fb5b431b96150de72",
     "5ad4c5e7a129db4154e745d86eb35d85d7db897140e2f6c8ccc6db84c748282f",
     "6dfd04f1b05a8b2a2b41862563d3c38d8316acb451ba98217c9354e724e12397",
     "469e674a935da6bf647b472b756e4443c868367cd255aecf56e44c9d9042531d",
@@ -8002,30 +7996,15 @@
     "a13cbee44eaacee2a44ddd6c52660c8a93728a0ea1544e2e040a19f5953cd68d",
     "eab7bdef3d146f03792a3b19e1ac450fcc9a5bdd621f6e8ba5aaffb884f05cb9",
     "e95e8568563d535c7935ca9ad810ab5da28006c16f689ab1cf704472a1f712c6",
-    "75b8c0e415206c30387a51adc950ee0dd139d706f2fdfc1a7389342cf23878e4"
+    "75b8c0e415206c30387a51adc950ee0dd139d706f2fdfc1a7389342cf23878e4",
+    "602aa63fdafcf9fb009287e5a9dcf885ee72564d94deaa67091796bbb5e6453d",
+    "d8d99f48e2c509e6722a209dcb4cd0941b4c7ed15e987a662b84d171ab0e03e5",
+    "400c36e93e3e3d6750145aefb3c79961df6a7d557b3fce74201579b9dc7dbefb",
+    "78a3df25986b92e4f12bf14e05aa305be927fa604dc0fa222e4979af1315b709",
+    "2f1f1775615093765e23f1498a2577344a65ead365c29e68ac935cb0a19ed525",
+    "2b3f8308b215cd10380bf83db317e6b905923c37d39585ec8d8be9b69d5870ab"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "내년 3월부터 보험사 상급종합병원 진단 의료자문 제한된다",
-      "title_ko": "내년 3월부터 보험사 상급종합병원 진단 의료자문 제한된다",
-      "url": "https://www.yna.co.kr/view/AKR20261229068100002",
-      "ts": 1798513407
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "[신년사] 최진식 중견련 회장 \"반도체 너머 지속 성장 토대 총력\"",
-      "title_ko": "[신년사] 최진식 중견련 회장 \"반도체 너머 지속 성장 토대 총력\"",
-      "url": "https://www.yna.co.kr/view/AKR20261228156000003",
-      "ts": 1798513410
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "China's answer to HBM shortage—chip that stacks its own memory",
-      "title_ko": "HBM 부족에 대한 중국의 해답 - 자체 메모리를 쌓는 칩",
-      "url": "https://www.digitimes.com/news/a20261229VL204/tsinghua-unigroup-hbm-bandwidth-manufacturing-ai-chip.html?chid=10",
-      "ts": 1798513498
-    },
     {
       "source": "DigiTimes",
       "title_en": "Samsung takes on Sony with new 200MP image sensor",
@@ -15004,6 +14983,27 @@
       "title_ko": "Claude Desktop 개인정보 보호 반발로 Anthropic의 안전 홍보 테스트",
       "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "ts": 1798601304
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "UKMTO SAYS RECEIVED REPORT OF INCIDENT IN SAUDI ARABIA'S JAZAN REFINERY",
+      "title_ko": "UKMTO는 사우디아라비아의 JAZAN 정유소에서 발생한 사고 보고서를 받았다고 밝혀",
+      "url": "https://t.me/marketfeed/1102871",
+      "ts": 1798601682
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "UKMTO SAYS VERIFIED SOURCE REPORTS TANKER HAS BEEN STRUCK BY UNKNOWN PROJECTILE",
+      "title_ko": "UKMTO는 확인된 소스 보고서에 따르면 유조선이 알려지지 않은 발사체에 의해 공격당했다고 밝혀",
+      "url": "https://t.me/marketfeed/1102872",
+      "ts": 1798601685
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "UKMTO SAYS CREW REPORTED SAFE AND NO ENVIRONMENTAL IMPACT HAS BEEN IDENTIFIED",
+      "title_ko": "UKMTO는 승무원이 안전하다고 보고했으며 환경에 미치는 영향은 확인되지 않았다고 말합니다",
+      "url": "https://t.me/marketfeed/1102873",
+      "ts": 1798601687
     }
   ]
 }
