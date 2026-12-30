@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798644289,
+  "updated_at": 1798644440,
   "id_hashes": [
-    "7493a92cb90e91b2d7e126e4fa18b6518a9443ecd4c6d6bbde4179edc4eb723d",
-    "91f78e52b92ea5aeab7b20b0739f4ea2875101a7a163621a42dc128a7a09aa4a",
-    "e17a73de31ce07ebfdbeee99354750c755c1151adca9fc19d09300feb4c417d2",
-    "0392820d6a170583e056881d9fc60269919bcf10fe671ab1faad3f8ad12e45a1",
-    "2f30c08f71bc716fe1c7ace1a7d9c4475e1ae315be934446775fa949228782f7",
     "e40ed998f9053967dc12d9b7ebb5934f7f6d4cf927ebbf4473d4e382b12f24ad",
     "96520ea79a96c2216e33dbe33b00560426ffbc8246c38cc7eb3216c5f1df795f",
     "80a9a6ae27e7f9633768473a62fb1c0661c32957ebc9028dd1edcde34ad85672",
@@ -4000,14 +3995,14 @@
     "633296c1733d73512a826a563daba774117f97db7ab8cb722230a697ac81c648",
     "d7e625f09c38df20eaedc720cf966a48d1b3d7edd6a7976df50090e501e9a874",
     "478807f2b13b8f22bdf9d6cdf6661a7670290d2702b382511d5f34700f362d84",
-    "567903896121fae6b8d282887efc13658b30926083dd25bd2b43c343c52a3c3b"
+    "567903896121fae6b8d282887efc13658b30926083dd25bd2b43c343c52a3c3b",
+    "031190dc0f3d1b31ea358fafc154a7877ec772cfa5dc2d15009c3f80e3e7f9ca",
+    "774a0b809c61a3ebced219eae1b1e7e033654bd07e0f41e8611dc033c4e6122a",
+    "481cfe116188a7e0160959e33ec1d68d207f6d364d387c758a8de03fa82e1029",
+    "0a70fd760c1784c1d11a3a4209cb6d86c0087d569f1e0586a8b7c5b4ab0269b2",
+    "059eedac8f73d0625e510cb1bda96630d448a0d62c2cb6723a7cae81d1c6174b"
   ],
   "title_hashes": [
-    "d923b399d4514ff0d166f9b85c82d10c42315a29935226ff772e82c4fdf192eb",
-    "a6cd28fe72b19494786fb6c3eaa1674e1501c66e64c477e4d3b6e5ffbecddeaa",
-    "4c78c28c418e0b82640b11ca1eeefde2e5134c2c02223d1ca2a06c2fee842fbe",
-    "0f0f36233e1f45018d1f8b9d0d665c0d5368079c864ebadb6ab507856282273c",
-    "168c16da4778b926b37e54777c6aebfb2bfa7ae8fcd1f30e8705d0526883ffe0",
     "9bd2812ed7e24790650da349a2890d691b6325cbc441ab6f9004af5f43d2ab68",
     "7d6b23b434b62a4751405b2cbc9dd7de724bf6e3e91a858ec0a6e337056bc496",
     "43160d6bcff412771d5ea381d4b21d482c9b43d6b21eccc683352d71ce38c9ed",
@@ -8002,16 +7997,14 @@
     "b07cb7e343c5ac0bd1acee1ab8601a70725f96ff67e2e967710eb4ac0d62e367",
     "a22734e2a236b8cd9590ee63b86b989a3a26ea8b766e1f71aaeef5a2f7d14da4",
     "e84da23bc2452fab50a62784198be1c0308dacb031c37306fc127d408ce1e401",
-    "aa192a355697058a831f65894892deee99f843d72127a1e55285779274a03141"
+    "aa192a355697058a831f65894892deee99f843d72127a1e55285779274a03141",
+    "041d11a0fbec4ac12fc729d28b4e49db0d831e417cde1782c3f68ae531776c42",
+    "a89cea57d12b0835f3be76e8a60431919f7a5563b97f3b229da8bd3ad67c366d",
+    "150162516908c8174321ce3b5e667a333708eeacd54c240b881250eb98267fbd",
+    "597e9fc3c0cb5521da16d81b2c2ce02a1b955e817ab771a36c0a412a74a54d05",
+    "f9f2f9bd28232b8a308073b65da5b482fbfe891b445e5bb5ba7a464b153b9c6d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "What Is Going on With CoreWeave Stock on Tuesday?",
-      "title_ko": "코어위브(CoreWeave) 주가 급등 배경은?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64482656/what-is-going-on-with-coreweave-stock-on-tuesday-2",
-      "ts": 1798563145
-    },
     {
       "source": "Bloomberg",
       "title_en": "China, Russia Question US Justification for Cuba Strike at UN",
@@ -15004,6 +14997,13 @@
       "title_ko": "iOS 27.4, 향후 iPhone 모델의 버튼 변경에 대한 힌트",
       "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
       "ts": 1798644287
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: BRICS NEW DEVELOPMENT BANK PLANS TO BUILD A BLOCKCHAIN-BASED FINANCING PLATFORM.",
+      "title_ko": "브릭스(BRICS) 신개발은행, 블록체인 기반 금융 플랫폼 구축 계획",
+      "url": "https://t.me/marketfeed/1103004",
+      "ts": 1798644380
     }
   ]
 }
