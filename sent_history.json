@@ -1,19 +1,6 @@
 {
-  "updated_at": 1798668431,
+  "updated_at": 1798668607,
   "id_hashes": [
-    "8b306ea13b1e0568aae9cfda48dd1f2625e6f52828cdd1e1e431df8dca26bd15",
-    "7e9ba9c37fb4f5ce80b8e321042acecc4e9f5e6a6172f2e2fca4818a774a9b62",
-    "000df649381ba257f5d8709fcf2126fe3610044d88c51fee271d7b24e79a4330",
-    "f96fda3c7b4e3e234514631fc719e481d7d42863ba7695718e173b50ab3806ad",
-    "e771ac09438cdf77e62209deb5c0fc3c5479bce917900679edd38298f6f2b036",
-    "ff6cb082cf92a975cc8e4c83296efd2794d3a6030acccc912f6c1febf5605855",
-    "c4cec0f03e1faea1426c7057bdb8dfe93e8f60aadd72bc33c8fefe32f0df727e",
-    "782d59e14ee89ae52b1b09a2288f5ab0a02d5610493c5f453d1e46b29e43bf1a",
-    "78b1a515bea1bd65ae7ebf45fc6f3caeb224dd938c01015b08d49ad2d453c7b5",
-    "1590085ff992e5e8d7246da07efbc0dd4b544df5817d49d7b7b321fa162a9149",
-    "5a5a38d4db119239f7877fd1c7e664271665d05bee8d3fd30621bdac809b1efd",
-    "6a85c63c40231900283da797e191f929768af4a1d0d39c74ece5d67fd483b2e7",
-    "b10e3fb56119c267313aed500578860458912fe818e37cbaa0e8a9f24d079f00",
     "d994b31af2b30b7a054ae5a573c8bcda97cb20cfe39748e7418b4dd43f9ca76f",
     "0d6ed629e7fef1ac682bc47a4608981ea2afaa8d5fb429aedd36e022b1e62640",
     "93652fc78d716fb2fe95873ac0ac5fedf7984f3b9913b6b1a7cced81adf90abb",
@@ -4000,22 +3987,22 @@
     "b453cdebecf67116c83ce0c4fe2c4dee1e613e0f9fc4ac631120bce687a286f4",
     "b847d72aa8f4baa31b9c0c111fcc1546732630271437362263b57b44c7a8dabc",
     "fa4722d45022f47816be3de17c7020252915365b1150a3be79ebe67abf27a5f7",
-    "7a952eb96fa53a3ea9710cac2da38bb9713d6d58fb4dd9f94b7faef57b5c328e"
+    "7a952eb96fa53a3ea9710cac2da38bb9713d6d58fb4dd9f94b7faef57b5c328e",
+    "b17bab6fd54fbaa1b68ea1967489d4d549609d4edccdcbad6fc3b1d13efd45a4",
+    "ef02f9fb36f2dd54cbc6f9de9d4ab14678aa88aa3d458003ff158faf3c0abbde",
+    "ea6e706989578ca16171604182d27be5d366c61d108173feb63e86c479b53773",
+    "0e5891095da491a51bc1c5b73eb38e9f6b6ccf0278d087d8add4200cf4cf2a11",
+    "ad05cb45f4c75f57a0cd38956058e49ad238e3939442ff8696552f02ead9d4d3",
+    "b3097a4869bb578389fb33ee3c19e559ed779df0dff8710759050991de546a90",
+    "b7dcd65d810dd783ec19445b1327b9e79687e629862e1972fee0cf489c4c88e1",
+    "fe24864d32aba2d6b05e60a01c3cf8e28a9fd72be8485b7771eb857f4be7012f",
+    "b12b0a9cba86efc0ac25efa0b28f364554ba57c541c23c4e2e33ad01c0f178e1",
+    "ab06255792a8fb671a2ee8dd468dffca815a845d64e1bed01fbd2a8422aba82f",
+    "33691152624d1e539af80feb9ffe734c5ac20e0ea7102e9fceab4913d7244d53",
+    "04bef6c29acc3a321b743f4775c227922ff5aa0b6dbf239d20f6f93a044ed89f",
+    "4f5123c3d5e23fcfc2cc2c0aaca84fec59eaa23718e42224814a385810985eef"
   ],
   "title_hashes": [
-    "b54ef9d18e332f8fe0ccd2615a51f2373b651bb7db5eafef51ccd03139f4aa2c",
-    "fd97de276178abd48a483e395797672e1dedc55c96bf64a8fa6edefbe2af4bac",
-    "b390f0b6208a8e3e9f73a9cda0c8c5287c7df595dbb82324439151e0af8ddf1d",
-    "a780484460d9eecc4e1c1df6f3abfe55632a0d58cbaa419d8ee06748fe503fef",
-    "3b4cbbd87bfc5673bcff162af222bb78bf71b8938bce5a19d9325926d03f7b9c",
-    "e0c53f69e4f0d8013c20ff53f0ff4a40201a462b62f5aec9ec5429256b9b7668",
-    "3368853677d7621533ed9601c0b265460374dd5ee5a2bc4b45e36b9d4a53c1c9",
-    "7500d5912dab1a1d42bb481010d19264364db9d3f01dcead42f413d4e85fc8fa",
-    "c84898e05b10a865b36ae6c5f7685965838495e06571d1811fa6402eda5447a5",
-    "85cc2888f1f55fb6c786fbc2dc54fa6f608790fd2afe0aefef5193771e70b7e9",
-    "48de02488496f73626b395f6138f24605618c16a4ede4067d78ef4ad67544a7a",
-    "5756a90a489651d2b9d5abed6574db357c9dd2dfc372ff8621fb26906ae1de54",
-    "4111baa833683db40ac0755c1c16cdbec6b59528600bf5e0c00a16c750d48b6a",
     "ac8a5a0972ab880bf9f62b5b474720d10a54354944bb70bd3fa4440c21752b88",
     "21c260ad915b8de44c803e06c90b71b28d423448f7d4af5abdc3b8b4dc514f37",
     "433e69e03dac69b7435e00fea1129716fb997060ab4e9d95c08172bf37c7a58b",
@@ -8002,30 +7989,22 @@
     "e8fbe23d5b5612477be00c4f406b046e05f22744fec24db6146abcca2d4514ae",
     "2cb6066d2cdf637e8883130269aabbbf7349b3becb607901370e13662546ebb3",
     "9ff35d874a6c7376ef2484e4b44615873a7f5fef5bbea14d597d153bdcfa7d8d",
-    "b198b741038b64f566a6281bf32a3ac98652c49730bbe2623a89bb8a3f9e6a8b"
+    "b198b741038b64f566a6281bf32a3ac98652c49730bbe2623a89bb8a3f9e6a8b",
+    "c5bf15f1b622023e64332bbcd72ca0289e43c16d094b42ff7f0094277d43701d",
+    "e70ff04839bbb3da3f775c04bec68c2ee190b8fed7ee32be91eba82125cb96ad",
+    "60488ef6035563b9c2fd18360e811ac26ef31f054d045e336e6acf90571759d8",
+    "e5b15c988352010d923a900a33042edc3e31dc9216ab6c7cb7616f5fd11f14b8",
+    "611e055de938da786a8e3f3f4d34e0d00f3895b89ccce6c648b293ed29e6f760",
+    "64eb9520ad42121e8a821d4f99af9601dd60d1d92407b6be094c3acc0d9a0887",
+    "d144d00b74731e3f0bbaba8cfa1d46be1608eb5601cba4819654c92a4d7d6455",
+    "49fdbe00d46f4160d0da56fb042432df84414ae7e03f17b7d53760baea60b0d9",
+    "dd03d7eabaf3cd425304b91fd887253639993caae628fd64a52b64de507a7fe5",
+    "09bf362eef410564e035b3346c6521653081402fe981e5ce5b9acb1a992343c7",
+    "ea22ebdf6040d52e487c4144597d635dfe2f8757bb2a4bd03bca70e0d2a7d3bb",
+    "448677d08e369dacab07c16fc8599e5da7385ad0c3cca53ac3318eadeaa0f349",
+    "24658d64f9c3bf11a858fbfcf24a278da6d151e4d2567bcbff92381d47bdf026"
   ],
   "recent_sent_articles": [
-    {
-      "source": "서울경제",
-      "title_en": "SK하이닉스 영업익 100조 전망에도 목표가 300만→190만 원 [이런국장 저런주식]",
-      "title_ko": "SK하이닉스 영업익 100조 전망에도 목표가 300만→190만 원 [이런국장 저런주식]",
-      "url": "https://www.sedaily.com/article/20132414",
-      "ts": 1798587942
-    },
-    {
-      "source": "딜사이트",
-      "title_en": "[제약바이오 CEO 연임 기상도] 이재준 일동제약 대표, 첫 연임 열쇠는 '먹는 비만약' 기술수출",
-      "title_ko": "[제약바이오 CEO 연임 기상도] 이재준 일동제약 대표, 첫 연임 열쇠는 '먹는 비만약' 기술수출",
-      "url": "https://dealsite.co.kr/articles/175408",
-      "ts": 1798588105
-    },
-    {
-      "source": "딜사이트",
-      "title_en": "[보험 규제 손질] 준비금 부담 더는 생보 빅3…배당 여력은 '온도차'",
-      "title_ko": "[보험 규제 손질] 준비금 부담 더는 생보 빅3…배당 여력은 '온도차'",
-      "url": "https://dealsite.co.kr/articles/175477",
-      "ts": 1798588108
-    },
     {
       "source": "전자신문",
       "title_en": "뇌 본뜬 뉴로모픽 반도체용 인공 시냅스 개발",
@@ -15004,6 +14983,27 @@
       "title_ko": "퍼스트 디지털, 기업 결합 추진 위한 F-4 등록 서류 초안 비공개 제출 착수",
       "url": "https://www.streetinsider.com/Globe+Newswire/First+Digital+and+First+Digital+Acquisition+Corp+Announce+Confidential+Submission+of+Draft+Registration+Statement+on+Form+F-4+in+Connection+with+Proposed+Business+Combination/27528339.html",
       "ts": 1798668429
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Cardiol Therapeutics receives Nasdaq bid price deficiency notice",
+      "title_ko": "카디올 테라퓨틱스, 나스닥 최저 입찰가 미달 통보 수령",
+      "url": "https://seekingalpha.com/news/4687721-cardiol-therapeutics-receives-nasdaq-bid-price-deficiency-notice?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798668474
+    },
+    {
+      "source": "딜사이트",
+      "title_en": "[新회계제도 시대 개막] 해 넘기는 센텀시티점 매각, 롯데쇼핑 영업손익에 직행",
+      "title_ko": "[新회계제도 시대 개막] 해 넘기는 센텀시티점 매각, 롯데쇼핑 영업손익에 직행",
+      "url": "https://dealsite.co.kr/articles/175417",
+      "ts": 1798668602
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "S&P revises Lancaster City school district, Ohio outlook to negative",
+      "title_ko": "S&P, 오하이오주 랭커스터 시 교육구 신용등급 전망 '부정적'으로 하향",
+      "url": "https://www.financialjuice.com/News/9912181/SP-revises-Lancaster-City-school-district-Ohio-outlook-to-negative.aspx?xy=rss",
+      "ts": 1798668606
     }
   ]
 }
