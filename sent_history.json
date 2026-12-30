@@ -1,19 +1,6 @@
 {
-  "updated_at": 1798630429,
+  "updated_at": 1798630605,
   "id_hashes": [
-    "50b39c4bd97134c3cc737512f503720bc4136c502862483db4b244445a24ed3f",
-    "8a37f89a83e50e0e1d301294e6ff504625da32ba83db4f3335b47d2298910ccb",
-    "c7dbf299aeaca093cd70337a97827683a5fe65dff1974598b7a3f62e9b734ed7",
-    "deeee07fbb72b4bdbcecb700b7ae102d2fcbb0dce16377625eab18d4ad0f80a3",
-    "12cf6a3d87589563759c5c072b62398285b866eb4e09c9d377f2238183a85b55",
-    "dedee9dbf45316543e5e01eeea41f56e16f2ffa0af0ecc544239c467ee316365",
-    "5583645131358d3ea930cfde900bbfa52c35cde6362f6bd7f481643c003ac535",
-    "c8e7e24dea2d681ae6da7086b23969d3b1ac2ffa426cda3297c8fffc405b6995",
-    "d0c90bbbbd8710b064307da2f18afbe84f63c3abd33ebdb3e503ddf55e45a148",
-    "f4a90af23d448555f82d4113c557090cff849cf12a3b89854c6837c5b8914de3",
-    "fc932b1b514f04f43a63615780bb33a420bb085f939054985495363082dc1063",
-    "9a55c5bdb3d42eb7d6cde677d02181c3807155177885a32822dfe6dbbf8b0e65",
-    "f560ad32bb8ab1f90eadaed76d56c1e483dc4282027a2a870a97b86ae3313cb7",
     "3013564236ca85e50c818a20549574093886051158fe182fac5b56919e5018f9",
     "ef35ebbf7677cfe93890d9fa5d651dda812f706ca95397b1222ab0f248414ecf",
     "43377654a85fd012e90f9cc84e640526d37d0b8778abc93fcf9d8f30ed289eab",
@@ -4000,22 +3987,22 @@
     "bb44c236f81f7880be3d90497cfdfc34d1839c99d63f8369303d61b8473ed254",
     "a05f8518ba2af7f1d45ef8e65cdeb4fc6cd5c3bc5abcdd8304cc1c4c013d4a05",
     "14a6351140cf8585ed4b599779308df82cb6b52e41d8f9f44d6f54609d98f92a",
-    "8e2c989b2b1885712df6031f783957df4f52d41428503fc3370c1e72b9b1bb25"
+    "8e2c989b2b1885712df6031f783957df4f52d41428503fc3370c1e72b9b1bb25",
+    "d18c444d06047e3148b19d0d4b312771f58397ab62bfc1c874a4380aa6ba39b4",
+    "caf246ffdb73629818cc127423fa9482de9335f7f098d9f711a5e58bb78dca56",
+    "8eebb6233ef569ca704fb35f069799555e9022245251a7a68a5d8bad466e6744",
+    "b90f7c34d00c8deb84c34c3c31171d3a559ae23f296b71f3d1278a3d721561a7",
+    "119002c1a526c031380c6ba08d23d0efe270c71d393026227b310db075bf6f69",
+    "361ac1a9bdd6522206f03ccd2348700e7029c4250be72bde5857c0702b60e272",
+    "0e44da90b4456418a36a53d79297fb1ed4ed225c9192981ab791fed42a4c8a1c",
+    "6c49245bbdf8d596e027ddaa0fd4d16fd3a1741b912e521af0a54dc9df223451",
+    "cfd864555db37e51c5d2973265ebfaff9a8d3f688fddb8cf6aae27c9c1f06641",
+    "5128bc4c8dcdef4fdfcd71bd35dc9ca84d5adc82675ba0304c7266887d1a4769",
+    "db052fdd7c5b1f0338df0384c8a1414dc6b6a4b1c224c12ac419ed11439fa7f1",
+    "2813e489bd621e81d62ebf50143fa3a6504ceea62da4b4a399ba6b8f0536284c",
+    "a32ead0da243ad40a09f4bdefe91d91d2593d5cc9b88afa133e9ca1d4e33fe64"
   ],
   "title_hashes": [
-    "2a7d7454a19106ab84441cc0a5b34075718426448dcd72c2a645ac87422575ef",
-    "0258bab89eb5c040c6d645c51e9391aba83259860edbb157c542823fc8df3d4b",
-    "025fbbb2933a215438c9cf976f491fea8bfec6b23fdb683ebb937d5d3509f129",
-    "993fac6b6190b5f9784806f2b6edc001fe387285c6bdbb2d07ef42c182b49dd0",
-    "bf3da5b7f749cf297a5e6c118d6b20ced11b54bb1c2b6f2b615b58cb8e381b52",
-    "d4453f1f2e33fd06eb452e4c3dfc4d11cace16b806cb30fa3fc6b7c881ae111c",
-    "6012f2ab57a3fc4e0741d5426b50ace8d0249399d3787e54cb7e1d9de8430f0f",
-    "9a81738917a0fbb58c048ce30444dbf068781297c3ad54a7cc3546807982e7fc",
-    "ab78e20bbe65c940c3aecfc6b16161e73202d681c4c5f3a76cba2b9d4e200547",
-    "58a1a4755ea382f1309f6e602e29d47801e12cdd2948c9052596566a3f497c3f",
-    "b68d3741874ffa98cc92bf71741e1cca8e4e67b009abe57f486606268bead44b",
-    "072ba266527cb7766f74b0373f73d013704a9490231a1f8ac2a41f7fd39580fc",
-    "74babe502d9cfb2b50d4691ab1b6ee7f4d34631daf4410bdc644d62870e93e62",
     "b638d16ec89686b1280253a4e67fb221e9bf1c7c3b73699722939d6f56838343",
     "f1c8f7e2f1e308503fc3838525b5517a8b5c24ed1e6b93127ac71c0da2948b54",
     "65b0f0e5422ac97e481b872a54c692d254b51fe18aa93ea16ccd0abd70068ced",
@@ -8002,30 +7989,22 @@
     "fd43b55fb7208900d27c72a1667d0e07f9ca67d426797a4e9e8abcfa29f86632",
     "6b6f994c5d0b113386e2ad2e9f0a0395f90231de0f6e44e9fe5c7ab6513e8f6f",
     "cef7159c8af843dd5d21f44aaf9171d7e984cb445af57ef1fb591eeb95fb86a8",
-    "1ca5cf112a55a6c60e39177d615fd5c1350d52d719a12f222989303b9cf52a21"
+    "1ca5cf112a55a6c60e39177d615fd5c1350d52d719a12f222989303b9cf52a21",
+    "db33f7a61780ff3e1f0176dcea5d1de9c6bbc9ffc16cc77a817ae3650531fe7b",
+    "bc229102cadd979c9544ec1eb595b923a726a539950a2328f9e93f049a9639a2",
+    "a968b725875c7fe197c369a9af25184ce20161789dbd6fc58798fd0d1b2e8882",
+    "e2bd8be861a52809db8c897c34d96b299ba0d866e64315f31e9a240578af51f3",
+    "3f685eb4db4235ad8cbd07b2bb3f24dce19ba182297b57f8a54503e0224a3d63",
+    "b1ef1ea6c6935147feef762e419a71b5687eb98012147bc6d0ea1e7bec54e8cb",
+    "08f5bcd1badb5ac8742837995e07e352491e78bc80bdffb926f31156dc025a29",
+    "ebac78d10f2b0b046b2b3e1b17536b3292261c9c7b89ca66439f610c23f2e047",
+    "8e069f38c6c8a5146f62b990bbe33893a450e9975a758db4e83074e3cdd7bc86",
+    "c696a1da0ef9d32853612baec7a03778001a249b27dd96d17b8be73e6bef49c1",
+    "6641645cb4e34f22e3732cdc30cd996c93ebdfd0f11b75142f14521b41708f29",
+    "550c79d03af9ca4bb7674c449d260f4174534c6ea38f6a4b2b65d31acf321a6f",
+    "bcd0260e75fd6d7e6cf9f71634064c0a4ccf9247a4b755db6a0a6ca421d453d3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHILE SAYS THERE HAVE BEEN NO NEW SPILLS AT ANGLO COPPER MINE",
-      "title_ko": "칠레 당국 \"앵글로 아메리칸 구리 광산, 추가 유출 사고 없어\"",
-      "url": "https://t.me/marketfeed/1102724",
-      "ts": 1798548291
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "波兰总理称已确认此前在该国坠落的无人机为俄罗斯制造",
-      "title_ko": "폴란드 총리 \"자국 내 추락한 드론, 러시아산 확인\"",
-      "url": "https://wallstreetcn.com/livenews/3222643",
-      "ts": 1798548295
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CHILE DISTINGUISHES BETWEEN NEW SPILLS AND ONGOING SEEPAGE",
-      "title_ko": "칠레, 신규 유출과 기존 누출 사고 구분해 대응 착수",
-      "url": "https://t.me/marketfeed/1102725",
-      "ts": 1798548548
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "TCL中环：子公司拟82亿元投建合肥大硅片项目并设31亿元合资公司",
@@ -15004,6 +14983,27 @@
       "title_ko": "월가, 수조 달러 규모 신규 채권 발행 홍수 재직면",
       "url": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
       "ts": 1798630371
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Russian drivers face the price of Ukraine drone strikes",
+      "title_ko": "러시아, 우크라이나 드론 공격 여파로 유가 급등 직면",
+      "url": "https://www.reuters.com/business/energy/russian-drivers-face-price-ukraine-drone-strikes-2026-12-30/",
+      "ts": 1798630477
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "From SanDisk’s 192% Surge to SK Hynix’s 30% Slump: The Winners and Losers of 2026's AI Chip Boom",
+      "title_ko": "샌디스크 192% 급등 vs SK하이닉스 30% 급락: 2026년 AI 반도체 붐 승자와 패자 명암",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64498678/ai-memory-semiconductorb-2026",
+      "ts": 1798630480
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Micron Stock: SK Hynix’s ASML Deal Isn’t Memory Chip Maker’s Only Problem",
+      "title_ko": "마이크론, SK하이닉스의 ASML 장비 확보 외에도 악재 산적",
+      "url": "https://www.barrons.com/articles/micron-stock-sk-hynix-asml-chips-7608b374",
+      "ts": 1798630483
     }
   ]
 }
