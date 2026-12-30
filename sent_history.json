@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798629941,
+  "updated_at": 1798630099,
   "id_hashes": [
-    "31483ab7db5d2077775a6fded7a73bc45d4b2eb0ff068a72db5472b3e9df9f21",
-    "463cb094acf147cf2d42d7794a06e0196a3b67c5ff694dc973ebe1c8a6687420",
     "b5b76e4b261efcb93fd926c21ae11a89a5a559ee87e2cd561e2725762d8e3182",
     "a8a97ff00c7c0bd0b9ada46af4dfa200b198a9a75f074ea391bf46322918072a",
     "ec658130430ff10e0990ca37565bcc9037d3676a7ce63f70c0b8f84123a0665b",
@@ -4000,11 +3998,11 @@
     "f31c200efdb5aecceabe543ef0dc6bf9cbc3c10f1965c4976533e537ffcd3543",
     "5e3b029149b836624ef0fcdf96ff956342485ce8f2ecc407e071ab7ccc533b8d",
     "7e4fe56294edfb30a388e699e1d6155a1b10292fddffb0e3fffac33ed0805b15",
-    "8dea58b0baca0adec2a25140e1019b877a2486fc1aae6df6ae5a5c639cf9b74e"
+    "8dea58b0baca0adec2a25140e1019b877a2486fc1aae6df6ae5a5c639cf9b74e",
+    "dd157f0445f8e7ef49f564880349dd6ef8d4879c218b21d2a4134289143e0ec9",
+    "c51066b142aa6477f98ea3eff29f39da79cb9f1686001aa137698b51e3d5be44"
   ],
   "title_hashes": [
-    "b9016fffc900116f2e5c3881a76e72a5a8065aa9ec410119c479d39eeca1e255",
-    "1fd5e8f534ba1cf2d9c134e93ac5324a96ef7d53171867be0c7fa716e41378df",
     "99671814bcccd46e6c2f91fd3ced2d3969fa4f02208862b24d7d645dcd8202c9",
     "eb8d49c22394a9d248b31c02850ab5671b010a6a3a5e3d3a12fea47ea70e2f7f",
     "c338ac8f94dfb1860dd4b77a96fdb1669dc02e6b913fa4606edaa0d490cfdd23",
@@ -8002,16 +8000,11 @@
     "87dec127afa4fed307692ba12e6f85dd04c559e8394dad698220068434313aaa",
     "a9c43325f25a4d886254157965fbee7339a57768b6e2d02c91cc70c50c92461a",
     "ae5dd8c8c1372eb8e5891ec78695d1a936860d3b7fc68025ff5fcb5758f6f072",
-    "1fc08166a37228361e84773bec63769d517c6a9dbaf5875efd6b1f28fbfda385"
+    "1fc08166a37228361e84773bec63769d517c6a9dbaf5875efd6b1f28fbfda385",
+    "e54be82567aef374e4ea0956f327bb97a5e8f01713b62bf505953d2822cf3cca",
+    "4ca4b6c1d9acefff35b500c26bdfc2a667555f5570b7995d4f37260edd420974"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "Google adds Gemini guardrails to protect cryptography.",
-      "title_ko": "구글, 암호화 보호 위한 '제미나이' 가드레일 도입",
-      "url": "https://www.theverge.com/tech/1063177/google-adds-gemini-guardrails-to-protect-cryptography",
-      "ts": 1798548019
-    },
     {
       "source": "Benzinga",
       "title_en": "Trump Signs Veterans Bill Ending Pension Cuts for Combat-Injured as Anna Paulina Luna Says, ‘They Should",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 \"쿠바 드론·조선소 정밀타격\"…美 F-35 스텔스 전투기로 쾅! 쾅!",
       "url": "https://www.news1.kr/videos/25708",
       "ts": 1798629814
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "UKRAINE SEES NO TIMELINE FOR BLACK SEA REOPENING: MINISTER",
+      "title_ko": "우크라이나 장관 \"흑해 항로 재개 시점 불투명\"",
+      "url": "https://t.me/marketfeed/1102945",
+      "ts": 1798630038
     }
   ]
 }
