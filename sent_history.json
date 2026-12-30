@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798637686,
+  "updated_at": 1798637839,
   "id_hashes": [
-    "3af3cb17486574440f7a1972c19b686819f95a30996ace56200de9e162d694f5",
-    "2297e27880146e21fda417488b509e96581577f4352b0ef5c62e1933a457879b",
-    "52e045b4407dce1b829489e0bfefe34252672f9e1e5a45cd629b48725f936eb1",
-    "6512477a9fb2870f80cfc150fa97a62235b0741ab097c3f760e6fea6e2159033",
     "3b9afadd2aa4fea77523aa91c15415d773244cf541bd668b7e472fed3940adb7",
     "28a2feb4bc75871b99a0cf0638f9f264091b02b18afcf4ccd33fd68be6f3e620",
     "06a41118f1600ab4952796ff8dccfa433dff475440a5be9e9b85c09ec6bba1fd",
@@ -4000,12 +3996,13 @@
     "31a20017db762673731cc61dcb721e9a0b9c139f2329bb2c966ba7a849b94707",
     "970359d7ec41ca732d3678cba93ff3a0741be3423e7bdc2f0d74640078d3a3e5",
     "b59acf9c72f781174c97ad8a5ebd0fe1e3cae94eba38432a9fcaea4a85f958c3",
-    "c527c76ac154b6ee137d1a6ab68860ed055e0a53d59d035af91268fc92c352e2"
+    "c527c76ac154b6ee137d1a6ab68860ed055e0a53d59d035af91268fc92c352e2",
+    "9fb29d42886a1ab5a39d8e5831d68a4a857cabe1d2c941ff54cde8477fd389b9",
+    "42627297f86d1ad57cb4542f417361f2b32f801c789b32bb2ed3561d18f67c11",
+    "510ad50223d9454ee78716e456ccb4719ab008bdcb623f4b3ab52baab0641a32",
+    "8117808f19d720c989600340ac13f1c8db421acb2e1359dd7f4560d29437352e"
   ],
   "title_hashes": [
-    "116855a8a3e5bde3b9d8b59730918ce076d1bbf7085ef98206c79137df82dd28",
-    "f31261c1f3330c18d6808e9c17c9f92b230e7c2d5f9d25d13d8b8ccc1911a3b1",
-    "1d8040b26cd95182d1eff65150008051a7bd22b2f25bda292c820019f328dce4",
     "f687063baf7e7b512655bd284fc932b9adf4e5488a4931318eed573b60d532ba",
     "e8f0ed2084d36dea18d00b7c9e9e2a764fdf5995540b79fcef051e776d961be5",
     "254333e754cc33d2b267b5ae5df38cfa2084605f4fc19374d4867078314241b2",
@@ -8002,23 +7999,12 @@
     "4cd30fbc8c41e11af4e59aa00e8b769422d84504cf5d3721a0249bfd53b59f20",
     "66b50a1adf94517ae436956ef67cc81f6a4430dac73ab5c34d254913b0e505e6",
     "2b671c59d84fe5ed66adca2020aeee2336d73807fe7bb57eefd4f31e7b503670",
-    "8ea5680338867cd6ac32e6ac7f05067fa63e4a6dad0662af0652741b38fd8f84"
+    "8ea5680338867cd6ac32e6ac7f05067fa63e4a6dad0662af0652741b38fd8f84",
+    "34b1d85b3a5e86679a4f3f07e4a2fbc38debc2f3472fdf25ff685b6e1da22f33",
+    "436d2c5d74d00145a53504546e4a0bef2c0e33f47b5c4b13fbd5bf61ce71b877",
+    "138f065eec2cba60aaab518ef6f0bde690cb369a2ac29b715259319aaf3429c0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump’s Next Steps in Question Following Cuban Airstrikes",
-      "title_ko": "쿠바 공습 이후 트럼프 차기 행보 불확실성 증대",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-next-steps-in-question-after-cuban-airstrikes-video",
-      "ts": 1798555981
-    },
-    {
-      "source": "로봇신문",
-      "title_en": "中 '청소 로봇' 국가 표준 발표...\"성능 평가 기준 통일\"",
-      "title_ko": "中 '청소 로봇' 국가 표준 발표...\"성능 평가 기준 통일\"",
-      "url": "https://www.irobotnews.com/news/articleView.html?idxno=50339",
-      "ts": 1798556046
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "普京与古巴国家主席通话，就“美国违反国际法准则的行为”表明原则立场",
@@ -15004,6 +14990,20 @@
       "title_ko": "S&P 500 데스크로스 발생에 \"상당히 약세\" 경고…라이언 데트릭 \"1년 뒤 74% 확률로 상승\"",
       "url": "https://www.benzinga.com/markets/market-summary/26/12/64500337/sp-500-death-cross-sounds-quite-bearish-says-ryan-detrick-but-index-was-higher-a-year-later-74-of-the-time-with-a-10-5-median-gain",
       "ts": 1798637685
+    },
+    {
+      "source": "지이코노미",
+      "title_en": "공영민 고흥군수, ‘교통·우주산업’으로 미래 열고 군민 살림 챙겨",
+      "title_ko": "공영민 고흥군수, ‘교통·우주산업’으로 미래 열고 군민 살림 챙겨",
+      "url": "https://www.geconomy.co.kr/mobile/article.html?no=327273",
+      "ts": 1798637775
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RUSSIA FINAL 3Q CURRENT ACCOUNT SURPLUS $8.149B",
+      "title_ko": "러시아 3분기 경상수지 흑자 81.49억 달러 기록",
+      "url": "https://t.me/marketfeed/1102973",
+      "ts": 1798637780
     }
   ]
 }
