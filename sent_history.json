@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798625909,
+  "updated_at": 1798626064,
   "id_hashes": [
-    "6fa35af18669e922b0f1910c76e91ad507bc9bcc86bc3b8ad092c219a0f36e1e",
-    "bea5bf9f1b551233b539cdc5e13c4f4d38a87c06f0256a80c14e5946e16913ef",
-    "23bdb327403d0cdac84726ffd027d8932e60083d19f85103884029af3b04ba12",
     "e2572a1af91cac04e1ac042216922aa9c766fdf5738dc55e6ebdd0139e6dc7f9",
     "ff6ac71332674fdb146e7a83de38e4e030bc46a234fe1d84cdf25d77e79615bf",
     "dea9fb646aaeec10fbe8bde499087c2d4d1df8bd2e5f2c414fb95a2fb2a815df",
@@ -4000,13 +3997,12 @@
     "b5753d30a3edc3026a5f563f7d6b5b11d4a5f492a889e757e4982a925eaa783b",
     "7bc419c4d525af5f7992ea0d69c4210dec5d116159aa6dfc6d6ce704be8e6a51",
     "b5d0d5594ca143ea1aad6f5802b85a1f9223ba697865e00a5601b96b1b2dcb2d",
-    "f24e5c24595ab33018c8b5ebf8db519f8c2bd02dd70864b7547f6fa993cc44aa"
+    "f24e5c24595ab33018c8b5ebf8db519f8c2bd02dd70864b7547f6fa993cc44aa",
+    "d8c8e6493cb34bed420f46f0f066d679d8731281527a328882a4f2214d65186a",
+    "906eef8d723b1689d4f8bd8387f0d68641d4faacece7395e3da4b64a3f5514c6",
+    "6fc5572836d07f978bd6fb2dad4d0a0758905060fc277ecef05afcca8c0ef373"
   ],
   "title_hashes": [
-    "6fd438f839680fd432f5320f5fb4e962309de8a35d7ace29c4f93c610add1b51",
-    "3059f9bbe468a7dc04d6fce482684695b2807bbe01bdc60e8631d917ee3972bb",
-    "d2bb688bc34fdd169abb5a8817450a0f69606d65c8fa6267cdb3f720ba106d91",
-    "a8e17e5508108af6fce83be73b415e71c00842e8a70b0676d9dbbb7744a0b1b6",
     "80b6f1d9bfe7c7dce7e7afe517fca5de55cc21206b86e79b7f45a3322d83d814",
     "365728e12ddb3ba7294d4ad10949492ea08e70310c6ab596090c982deca61502",
     "4c26ff243f0338f3b025d6f4524d2d82f69ac2f84b0c0ac0f00f69a42645f2b1",
@@ -8002,16 +7998,13 @@
     "5463765e6e3de20372b33223d2fb2f0d7963569596c19fd3eb537adf40984352",
     "5f75fb208a1afcf310e5b6048a68a3fd7d0f0480baf7c17f02777efbe266395c",
     "a89c58f0ed1c53f45d1c0e89c8f0f41ffa6ce583b0d40b60973e0d283b766fb9",
-    "81846e5abb1a6a078e1edef588a14087d0987bdcb934af64963e3a258c64e003"
+    "81846e5abb1a6a078e1edef588a14087d0987bdcb934af64963e3a258c64e003",
+    "9673816c8399f073761b250978874ada665675cca0706c688c75df976cffff93",
+    "f8be3bef09ec2f605aa42eaa2165b98dddcf013eeaf5bc55d97726fb0239a0a2",
+    "45349f10d4f2d75d7525bf20af7d7c83ce63e941ad7042c87ba13a79857b1788",
+    "1a5ff4921f54251ba3faf2ef961724f5a2d857bdbe4e0746df60b0baf1b0e680"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Trump’s Strike on Cuba Raises Alarm in Ukraine Over Waning US Support as Kyiv Official Warns Attack Will",
-      "title_ko": "트럼프의 쿠바 타격에 우크라이나 내 미 지원 축소 우려 확산…키이우 당국 \"공격 영향 불가피\" 경고",
-      "url": "https://www.benzinga.com/news/politics/26/12/64472128/trumps-strike-on-cuba-raises-alarm-in-ukraine-over-waning-us-support-as-kyiv-official-warns-attack-will-only-embolden-putin-report",
-      "ts": 1798544820
-    },
     {
       "source": "Barron's",
       "title_en": "At Least Two Buildings Destroyed At US-hit Havana Port: Satellite Analysis",
@@ -15004,6 +14997,13 @@
       "title_ko": "매치 시스템즈, 암호화폐 공격 조기 탐지 및 탈취 자금 동결 지원 '레이더 & 리크 모니터' 출시",
       "url": "https://www.benzinga.com/content/64497881/match-systems-launches-radar-leak-monitor-detect-crypto-attacks-early-and-help-freeze-stolen-funds",
       "ts": 1798625908
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$GOOGL - GOOGLE GEMINI CODE THEFT RAISES FEARS OF MAJOR AI SECURITY BREACH",
+      "title_ko": "구글 제미나이 코드 도난 발생, AI 보안 침해 우려 확산",
+      "url": "https://t.me/marketfeed/1102929",
+      "ts": 1798625935
     }
   ]
 }
