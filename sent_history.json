@@ -1,26 +1,6 @@
 {
-  "updated_at": 1798641188,
+  "updated_at": 1798641340,
   "id_hashes": [
-    "3d488224c46159e431e90b7fb97a2991f54460f06dfa024190dcc5905cdf2ac9",
-    "45eada4ce97e61805313d8acebe2c063b8fa98ff7768c31d376962d8f6807c8b",
-    "79fc0612dd2ed5188826190ba4045cb988404ceee4a516e6d516c5b02fc58863",
-    "a140fdb854a2f05b370613fc3143470b31aecc5bea6b55e5ce36f91b854e9aca",
-    "0ce17f0645382e6a6dc95b455f525e8e9176018cb0c3ff1e5be482949dc57fdc",
-    "3749c3acef17a50fb248b94e8d9a9153c0db763028ec3b049628164cf90573ef",
-    "cd084cbfe34432f7b79bdb318767fc44eec4b0d72758c05dded3d9c41141f04c",
-    "31283b3af0bc37f09890e005a05518781cf61bdac0ec0ba94477065e80cee6fe",
-    "5241b2e47a085640b95356ff1aea88148f8baa0ec8035b61289ed43e19c87c65",
-    "52b77416f8ac62347f1530e7465e42b7bff9a424e7b9d54eb82fa82f256ff906",
-    "65949b0835db41d24d91a10364324a6db32676c219fdabc891917b38c98d52ea",
-    "70962b182a934a61036f5d9e67b53ac329e5b63405d50b1e8bcb212991bde962",
-    "54a7eb3983402eac72461f07df28c265bc9305beaa47266adc7d48d8f5e05251",
-    "eff2174ce60f918a09ebe1d1d674ac0a2c50d8711730c69f0892526d991f6e49",
-    "84aa4b519967ff6b526e8fbc4cfd3760eed278fc7a4b8db530243cfcccb28f2c",
-    "a2bf1148026e4ff7b950dae0cdd14967e56a7f810f6276a1455f51a40e838dd6",
-    "4e362883038f6b2f3d21dc25e21a1f609be7490df7834cc9e2e7022ae327c25f",
-    "e24b901e233638a8dd1301e784e569021cf22c8d21b57f1c2e7a063b0850ca90",
-    "301f9383587dfe1ff192e8825bcac3b10abd36f7cef1ea60b6e9700bd98ca639",
-    "fa21e4013c1e97784daa5fd2cc41423a7d97bf12d901dc1e601a4d1a44017cca",
     "a6faef0e65efee77b5a4b1b462cb4633507c6010a9cfab57af6decb6c41d3a95",
     "da4365837b23b250986acc1c4e95ab899ebb6eda62c484d506cc93788f674721",
     "20b5592caab84cb95bf8c6fb22508c0f44812c4db848bfcc4400dd1200ae392d",
@@ -4000,19 +3980,29 @@
     "bbd79159e3e80966ea310fd8343eb092c8b307fb73b94ab4ebb5b62dedabfd1a",
     "720020b41c6e97292d8dff569ef9e4295d6f36d2c90b7ab3ed2dec9d1487886b",
     "2c10639b903905cfc7346a211a285593499a58ca626b56717c715a6f0bf0e063",
-    "b0f921d8902092b8e7b023acf1f73d2e1be73e26eb9ed216ce42e28c4ae67110"
+    "b0f921d8902092b8e7b023acf1f73d2e1be73e26eb9ed216ce42e28c4ae67110",
+    "8636fad214a22e782e327d78245eac41061bc2398e4651ed6cdae3652a86b29d",
+    "749fa53352d11a085e9be0886951df8f74640da4d3c9f356643a51d0ac6cc300",
+    "c13379be3ad6b6274b979efa422f37286770a5ada4b0c6d50f2245aca991feba",
+    "29133fd9c22eb2b70fdfeb1bbed2dd00628941ab65e71ec5cc42f3667cc4e3e5",
+    "42d4e8451b7d4c3c3ee4f9c547904ff5ac06ce42c7ac2069d34009e27ceb6570",
+    "b14ee097c1053befdfc3f0632e127e784dc42b751530f77b9c176fe36265496c",
+    "9096dbb5df41a220fdaaf6ef88dc179a636c56d48f64f4a5bd921254fc79ad67",
+    "a810b298e0fb631f8d636ac6791a0e51b3cb1dfad8a90a29234d1c9dd2f0185b",
+    "8b7271aad49a2fe86da78eace96413cad3622922fe5a150dc1f2aeb673eb73c0",
+    "1c5d53fbfa5295f0574f4045038317058bd6834644af18fa4d59dc735e218e5c",
+    "51a1af96b8daca59a492af882183ee0d0d17e79970c02cb1f8e70c7bef5b3475",
+    "ec179c6e59b6bfb5d44954029d90a0214e90360dc801a1ef77196812dac89308",
+    "93a9d9b641a46eb6dbea401be2f95ab47f7b33cefbf6530f68cd489d842f9ea7",
+    "7c3c215aa968454056d3755f6b138f440b4574fd4b26cadfe1e81a20b1a1ea29",
+    "ff90d4094e57e1baa35618bd6aeddad426b00588f861322a779e9395446b4db1",
+    "2ee16e88d14044c5d87140c332b6e44abfb4e35a828b0614acccd5e5266c2ea0",
+    "e4e0c088a7d85ac1bbf2bceff269d620ed60cf63ec0feafbd255952b935bb4be",
+    "986cedbdff17946dfe0cb7753225bead64f76b8c20859a442ded6db94db2534c",
+    "3942fed0eb956b220b3bc8f31945c3e0190e3942d43adbfc7753f880836f2ae6",
+    "b746825645581ec50414415a2174970c5f3b7a6ea1e70c96a264b3dee105100c"
   ],
   "title_hashes": [
-    "b42ff5e6f807b102ce38ac44817c3b0fe70d5039070fc950f02d41589df5753a",
-    "1b017ab4f8aa25866e6a196950c4c4a9197b33502f1673cfe6580d572ba6f9c0",
-    "b0298f079da67e6751db4a76c1d6e11b3920e6658f1649849969d03f9603be89",
-    "15596ecac405fa129b7166c6324d5bdda53b2357d0d0cc15a29041ca1d9d5680",
-    "cb4906966e13861fb23bc5512953f8834c0695cf8a0f2995068092e6295bf7c7",
-    "0a3bb555f8262deb9bb82f118350090eb5a50698f13465d290b0b453e6e93497",
-    "7abb3c4fd8a248d7d83eb45f548503d3a8f7203d4e50c5d22db60c48d9a95f84",
-    "9aa53e1eb2a950022f6dde5197f5ec6139a77b7c728353542660deeae4bc228b",
-    "a8b946dc6f0f99ce501140116b32978b99e860d75d8a809672d2926adfee1106",
-    "3798aed018975640d3f08455c612394f2dd4033cf0fca01151c1747cdcb83a67",
     "85f0bc25b9c18081d2d33e88b515f6f33a0e39c4ab3628acf0ccdc06e8455f3d",
     "520adb1f83656ce61e9979eaf716e62abbb6fd7507aa0d53fc2db0c0eaba7aa3",
     "dbcd435397b46257cb8d87be80eebd2182114cc10a051956b5852ad03d3f2f87",
@@ -8002,23 +7992,19 @@
     "209c98eca5799f01b7e9dbb76dbbe9c0fa9e4c9531d8ac31cfecc30e521a3828",
     "97a9d59961b6d5a1a4dbec6fff2ec4cf1fcddc41c4bdc76a0063fcce8727e726",
     "4a3427f7afd7e789133647d91a5fe7c66d79b32f9701022f841c99e495b0180b",
-    "d9d9cbcb4cfb6e5d1320458678663a52d05b73d436a32cc7c904088290e37402"
+    "d9d9cbcb4cfb6e5d1320458678663a52d05b73d436a32cc7c904088290e37402",
+    "1ede5e143f6f32ef32f98b72e6f0d46d19529533982ffd4e526f9c2bdd89969f",
+    "862ee53bff6a9d114de147204b40cac564b43a9ec11c7bfdbf440acaad8d0848",
+    "f61cb1e95ae3ecbeb325c31581bc10a5d2ddeeaf2be40eff5827b915eb2d41ef",
+    "b96f45985c27e271cf6f140cbc43b9bcffb00d927cbe82ed7e971c0218247095",
+    "90377903e9beab40353e4903f242c1c0bbf9afc305b7660ad78d55c0bcc0a428",
+    "9e32c1dfc7bfadd8657c6f939bdfcb1330cd68c98a49055cb186782e635da6dd",
+    "249e574ebbf16247350dd003d30af0ebb21a35655b318bd3e400c9ea2646d6de",
+    "01f5b9c78be762b051c61a6644e93714bfbca432d0fc128b73ccaf20bd1a8937",
+    "668e642a89d621c823f15821c76940433cfbbbc30777231ef10290d09e23e521",
+    "9cee19c6e2fa6d9bd233b504ce7f76cf66ee4367bdb2ec663c228b75da368f9a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Why a Rare January Fed Rate Hike Seems Likely",
-      "title_ko": "1월 연준 금리 인상 가능성 부상",
-      "url": "https://www.barrons.com/articles/federal-reserve-interest-rate-hike-january-43e55430",
-      "ts": 1798559651
-    },
-    {
-      "source": "FinancialJuice",
-      "title_en": "Trump is still weighing combat ops in Iran in the next few weeks - Axios.",
-      "title_ko": "트럼프, 향후 수주 내 이란 군사 작전 가능성 검토 중 - 악시오스",
-      "url": "https://www.financialjuice.com/News/9910648/Trump-is-still-weighing-combat-ops-in-Iran-in-the-next-few-weeks---Axios.aspx?xy=rss",
-      "ts": 1798559710
-    },
     {
       "source": "9to5Mac",
       "title_en": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
@@ -15004,6 +14990,20 @@
       "title_ko": "다우지수, 장 초반 18.27포인트(0.04%) 하락한 50,437.67 기록",
       "url": "https://t.me/marketfeed/1102988",
       "ts": 1798641187
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
+      "title_ko": "S&P와 나스닥은 칩과 사이버보안 주식이 반등하면서 상승세를 기록",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
+      "ts": 1798641284
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "全球航空业ETF涨超1.1%，在美股盘初领跑行业ETF，生物科技指数ETF、全球科技股指数ETF、科技行业ETF、半导体ETF、网络股指数ETF至少涨0.3%，能源业ETF回撤0.5%。",
+      "title_ko": "글로벌 항공 ETF 1.1%대 급등하며 미 증시 개장 초 상승세 주도, 바이오·기술·반도체·인터넷 ETF 0.3% 이상 상승, 에너지 ETF 0.5% 하락",
+      "url": "https://wallstreetcn.com/livenews/3223677",
+      "ts": 1798641290
     }
   ]
 }
