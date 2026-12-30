@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798666170,
+  "updated_at": 1798666327,
   "id_hashes": [
-    "ed00044ed5dc13893c0c0e52d84f8842667e504ed9571bf4342925bc04d1d9a6",
-    "eeebbab20714c81361dbde3e14056e242c9b5926d6d66fff01ac39392de4f71e",
-    "7592bce86d6f6ddc78e11cd0a82daa352da272bd1ecdd32a15802982816f5833",
-    "ddf32e102ac8319510fc21f78fa62add7ba5e9fa3fa403b49ec13957196c01cf",
     "5db602dcd16a4147727411ea30ea2db331403017c77368c96ab3a6c06a5bd50d",
     "abbfae7e5b35c3404c0825e010b0419715c4d743ae232a64e3de9dfda22315db",
     "01e37baef6974a2d2ca9f58172907e6386b6acbb0eafbd09f6fc56899ea25474",
@@ -4000,14 +3996,13 @@
     "a10e2503f81adc7bb415496b30a1a156dd755aeaaf2ba06d3b2096f1aec282f6",
     "a91551eeeb65c3229bdddf996e54da73caecf84358f824d9be995b1b0d3cea17",
     "6c7026cfcba7fb3712efd44edd6bcdd831bda9e3367bb4f54cf3d94bbed7b50a",
-    "b4a9a484b5d6881868cf9cb6358dc3e2831308acfa325125373f87689f3828b1"
+    "b4a9a484b5d6881868cf9cb6358dc3e2831308acfa325125373f87689f3828b1",
+    "e8573d4cfe26f07d8e75432a3bae5e0955014359b6c163edd7f9e4e597e93c19",
+    "a3aa7a8bf3b93296e7d1e3f8951e21be67139a37fe2a2316bd104b20d9fbeceb",
+    "cdc1280aaedb2115e8dd635f55af37326d648c513cf8819adda1ccb955a05bda",
+    "02b2e5f9e57f05d5cb1df1acd80f32230456961b030e63ee41a35b29c22dee1c"
   ],
   "title_hashes": [
-    "b6b319d3ac31f132efe201bd3ffb3a19919a9f21170296c652a17ffac64e1d53",
-    "45ae893217ddff0881964b3b9201ce85631dbc1e8d79d82c2f754f3436d94496",
-    "c32d093d9d9f78437be8091a5eadded81633978386f3d69f544f38c625a9a1c2",
-    "d5450488aaa51221b58ff2bfc6b9913208918109293bc3b573801a3110d7959e",
-    "0ceec710f4fac035f7a2e33f965e83c6de7a798a7ae6a41889682691d5a06ac1",
     "5bec830c26f1eaf1042443e8a7c1c725f95d09ec4cb3c0898859a2a57de5611f",
     "39bdeb4dff324e97bdb4440cb0a9b146cc2f65f45633fd970d5e45c5b29aaa4c",
     "a6a5dd6ed1d72661b23426dcac2a028be17daf77ba2bcae7e88baef5c33628b8",
@@ -8002,16 +7997,14 @@
     "787c6c47cbd0e65649280cfa8cb73601a2f533ecd403f1a4a98c97dca31f9aa4",
     "3bd4efe23fa15fed909c4c41f04e18f94f77008a65d8d007ab71ff71aada386b",
     "b793de779bd36a4ac4b4081c4e39bc7a291ed2c3611f204e83b5c8a3cf1201d6",
-    "4c0cb19a7aebe892814b7f4dabebc4d9003b1f758d8b8eb8a286d2b5437af330"
+    "4c0cb19a7aebe892814b7f4dabebc4d9003b1f758d8b8eb8a286d2b5437af330",
+    "2b8b5fd62d680a2bf2c7f2d3ae26dfcf090d59e626ab43a474a1839e6f5eb9d2",
+    "4736fafe6d2a228ad379c736730a47a8fbe1807cbc75ec035e8a2992714d45c7",
+    "0f15f31e12cdcf360a14a78ba8dd00ec4604331ce2bf16ecb0acfcbade07fd7a",
+    "7d2861ac083896e0170a0c21d959d4cf75e686278b906c36d5616b7322593285",
+    "84fd780bc900d81323c953dd4e6a9bc733d9d844f46447413cbbf43fcfb10ea0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전자신문",
-      "title_en": "GIST-獨항공우주연구소, 차세대 배터리 '리튬-황 전지' 짧은 수명 개선할 길 찾았다",
-      "title_ko": "GIST-獨항공우주연구소, 차세대 배터리 '리튬-황 전지' 짧은 수명 개선할 길 찾았다",
-      "url": "https://www.etnews.com/20261230000043",
-      "ts": 1798586646
-    },
     {
       "source": "뉴스1",
       "title_en": "폐장일 프리마켓 '찬바람'…마이크론 급락에 삼전·SK하닉 2%대↓",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 법무부, 텍사스·미시시피주 사형 집행 절차 가속화 착수",
       "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-doj-fast-tracks-death-penalty-in-texas-mississippi",
       "ts": 1798666105
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "[ Z ]: BITCOIN DEVELOPERS REACH CONSENSUS ON NEW OUTPUT TYPES FOR BITCOIN, REMOVING THE KEY HURDLE FOR BITCOIN IMPLEMENTING ITS POST QUANTUM UPGRADE: X",
+      "title_ko": "비트코인 개발자, 양자 내성 업그레이드 핵심 걸림돌 제거…새 출력 유형 합의 도달",
+      "url": "https://t.me/marketfeed/1103105",
+      "ts": 1798666326
     }
   ]
 }
