@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798658381,
+  "updated_at": 1798658536,
   "id_hashes": [
-    "27bd850cdf6aa01593f5ac999ddac7d12131957f72390e40d1eab7c90ddfa352",
-    "029e24eaaf76c2e67d2554eb5ef8982b67becdd1e6f14847137cc2dd21305138",
-    "b230131477d993470d94a24f7ffc9591db2832484b72719edb4700ea7f0501a1",
-    "930af7c3126f7f2c73fa4c382b724d790c032c7237a46318f53dae24a1d48f82",
     "57702f80b42bc23348f126fa9a06579a998dd078bd8e853ec190d99ca4709abd",
     "33814533c343618fc4ba0d8432990cc05ee2d986922be992c68e299a1e173ed4",
     "62d9866fb0616d17b62867fb71a2262a061d9658c2f75f13084eaff45e243afe",
@@ -4000,11 +3996,13 @@
     "31abfcdb55856dad49294bde06879012ff4e501c98bdee1df3780a210829e03e",
     "92c037829c3ed042500002b41ace2a878013fd297f398f3772e38aafdfe9e598",
     "aa38d12a80ed49ee437b8cbfc8234f5668c2d04515968e13846fd95519d27355",
-    "979139d120725eb668b78189e49915c5046a5c881ff2e7281a62aa6ce77ada34"
+    "979139d120725eb668b78189e49915c5046a5c881ff2e7281a62aa6ce77ada34",
+    "23e46c30a64f73718c246f6c82bfe58877028b45b9578c750dc8fe414b00352e",
+    "988c0f0b55fcdf9a846d19fc377b0f11878a2335dc01db54dc3514ab31cb5c99",
+    "4f885c8475eb75e02f7754c182ab6d563c2f5e3187bf01d8526f6848bdd53617",
+    "a08e9e6fc23f5bdab0fdba229a768a7b1042596a67c0415c9057067e31a9453b"
   ],
   "title_hashes": [
-    "703beea772d5acf7d1ee069098adb9652a3df582beebc119ffb9e9a0bcdbdc8e",
-    "e6de48b76bb27020031eac8fcaacc124ea90cef84b0f357090a70c44392bb159",
     "efd5a378b6460da17c185d09d07659c8dee1e402f77088e58a3c952b361746e8",
     "abc86afd7160b0a5743029051f267f8a1b288a08e401a44533ab5b89dd56dee1",
     "75a207e10bd8cc8c2ce133c1daaf5a754d9505ec0b5d8bf75f96d9452e90c2af",
@@ -8002,16 +8000,11 @@
     "6375af46e75a4de7b6d66bb500aefa7c70b966a3fdeb2d46a5601b50fc84a190",
     "4b9c67d677955b52913d4a8ac139a0aec981372228c2b39624928e1f2e7391c8",
     "8cdf58912ed4e4312d7f6bfd67c4252447c15c2a023c6360c1c5b0f3a6c59204",
-    "20c831d66a65c22863c4bdebb92d5ba0d842615946b20468cd0fa6c988089fbd"
+    "20c831d66a65c22863c4bdebb92d5ba0d842615946b20468cd0fa6c988089fbd",
+    "9116901729e18abd444c0c5a1c985209ae99419ab2ce1e0ff18ec029a5eec94f",
+    "94e6ae9601c1218eaa0f905cc217fe25cecb51ea9720ec9b62e18bc18d19b1d0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "췌장암 생존 17.5%의 벽…국내 신약 개발, 치료 성과로 이어질까",
-      "title_ko": "췌장암 생존 17.5%의 벽…국내 신약 개발, 치료 성과로 이어질까",
-      "url": "https://www.news1.kr/bio/welfare-medical/6401937",
-      "ts": 1798579646
-    },
     {
       "source": "MarketFeed",
       "title_en": "🌆 Market News Digest: [Dec 29, 2026 EST]",
@@ -15004,6 +14997,13 @@
       "title_ko": "WTI 원유, 장중 3.0% 급락해 배럴당 76.56달러 기록",
       "url": "https://wallstreetcn.com/livenews/3223757",
       "ts": 1798658320
+    },
+    {
+      "source": "MarketWatch",
+      "title_en": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
+      "title_ko": "연준 12월 의사록 공개에 다우·S&P500·나스닥 급락",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&mod=mw_rss_bulletins",
+      "ts": 1798658412
     }
   ]
 }
