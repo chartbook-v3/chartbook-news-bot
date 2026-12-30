@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798623499,
+  "updated_at": 1798623664,
   "id_hashes": [
-    "1c3b4c240007ad4c7405dc378ae41ba345c95d1069db75778594a16fddc911da",
-    "695b1a628bf14174fc76b4bee7292ca2a809878f5669b34c5951be5c17187daf",
-    "e26bbf998eb6f1ba41903bc18a8d9a2919ee46baf8d608d290b64bec315a31a8",
-    "25322c3f39f68a7d8d8d27e7eb333bdac06b325a963380c9ab3064fb72cde4ae",
-    "f5e0bcccb4d564a12042b99c6c2b965c8a5bc7e8a9f87d4eb6174503dc4bea9c",
     "97de63442e069a6b644e34fb2b2b98683d336be8fb6dcbaabd4715c5e1f65099",
     "142dc1fe83d06faceb9a81cce64e80413f2007acf30e6a7b5d4ce7fc0efbd533",
     "008ead8827acfdfe80ea68503e6e44f457a0aea7b950a0fd8b332b027232efe2",
@@ -4000,14 +3995,14 @@
     "4cd0a0357cd13273f6ab164cdc901bcec36d31ae0fd1007f0e814e4c3fbbff43",
     "55412f16b1abab0b75eefc99df8dbca985780c7a3cd01ddc95f289b13bc77d60",
     "53a67ceded46372c80d364f0b214974fc6af664e15ae964f5be8d85cdb54d7ce",
-    "8bb004ef3f344cf9da31775a9666e69f2c16f903bcc6f80b06d222f4119a5bdd"
+    "8bb004ef3f344cf9da31775a9666e69f2c16f903bcc6f80b06d222f4119a5bdd",
+    "f029c1cf349692c37ea97529721497b6408c5962589221fac6a9e32840380ca4",
+    "98338455cde10a19f944f7ca4d8efe5b26076cddb85b1117f9074b80a66679c1",
+    "eb6c27828af0e14b8c14c843d5c355c38ec5d07f76fdcd558cd65b1b40c8efbe",
+    "d8cd35f5e6b8d0a1de3bccc53fda412c6efac3bc5299dc326cc38a1b54c81732",
+    "cf2bd999d7b768ea6f196304026e1be70ad0c895a58d618dabd90afb5c3a0503"
   ],
   "title_hashes": [
-    "025b69d74b1b8f35265f47e1befd8459201d90ac08b78fdd97944915d111e636",
-    "94783fc4f4a3e97bab4261cc68ff90deaaf5a04642618c6a98bf6a8a4698e338",
-    "15201ea1ed328a435d0ce5c4b82bc06d40dbd19a11c8538ad11521819fb1f6f0",
-    "61f63343329868ee5f56616ce7cb20a4c702e3a16711223aba89d5ff58df1b1f",
-    "70a1c1302522a3d500cbb8b2504ce19d8f7bb802b8f94e213c29570da8fb8169",
     "3b5a32d6b2bc6140327689fcc8b58e72d85928edee76de732a806742e10d6856",
     "0518d3c8f897ce50b053a00d6000901e1e41e7c7da5a07b26ef666760f732826",
     "2c28e86775130bbd5d4525655b1859b02bd8e646975ba5ca2e127a5a22b6f8a8",
@@ -8002,16 +7997,14 @@
     "e545c213be94df63e51daa8126d719eee935c75c1093df410c836f2db43fd135",
     "63a1ab3c27af62207c7fc73eac1d86525415941336ba2a2db02935bc250e282e",
     "dd278a91bde7a4bb436a611ff5e42550785d88f0f47c125d94d5842e011cabfc",
-    "4e669e3c17c009cdb2e9c27f3fdfa8ae802be8aa9140b797a2ba6fabf2f4ce38"
+    "4e669e3c17c009cdb2e9c27f3fdfa8ae802be8aa9140b797a2ba6fabf2f4ce38",
+    "bce6f9e69100e6b86dfc1c2a3b4fdafb2bf926ebd124d78ae96e11f4220c8802",
+    "393b646f3106f195f6fb94bf124ab27fdf0351e1152aa52cfe869a040d7577e8",
+    "715061189df1dca16ea231da279fe9f65839520739d1e3499a456737038d1347",
+    "cf6a82b449bf49223c8c592446a2e9808f5e328b531f70c0417577cfff9bd08c",
+    "89dc508850e6b3ae041fb12aa3d2b899fa9e36a37da85168ad9c960560f74ff0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA STATE PLANNER: TO USE ULTRA-LONG SPECIAL TREASURY BONDS TO FUND 2027 EQUIPMENT UPGRADES AND TRADE-IN PROGRAMME - STATEMENT",
-      "title_ko": "중국 국가발전개혁위원회: 2027년 설비 교체 및 이구환신 지원 위해 초장기 특별국채 발행 착수",
-      "url": "https://t.me/marketfeed/1102702",
-      "ts": 1798541423
-    },
     {
       "source": "Benzinga",
       "title_en": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
@@ -15004,6 +14997,13 @@
       "title_ko": "다 트럼프 때문 … 변압기 '특수' vs 배터리소재 '비상'",
       "url": "https://m.mk.co.kr/amp/12246316",
       "ts": 1798623498
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
+      "title_ko": "러시아 1월 서부 항구 원유 수출, 12월 대비 10% 감소 전망",
+      "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
+      "ts": 1798623663
     }
   ]
 }
