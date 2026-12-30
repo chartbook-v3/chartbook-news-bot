@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798633336,
+  "updated_at": 1798633492,
   "id_hashes": [
-    "849d2e4a2efb28fef9ba0d642c822bce11a4ec55641020932c703c1c76a13376",
-    "fdda8dcecf1389f7859ff96d0555dfa4c84beaa4f2089387bfca134e184f4662",
-    "92608d1d0f09a6b92aee4b7400c1c634997e00ab1ad34591814cc8bb27691d53",
-    "4a408ef481a588c88013a5704f079df96b383ad0699ee7919baec56a560ba526",
-    "bd65bca06483a19c8dc7849bb152111a3447453201aae8f60500bcf979ab3d09",
-    "d50b0acd11e1121ec729fc787540f12684b940ac6a43fcf40972452dd47900c9",
-    "7dea3cc592f39ebd38f6521c21c76179f128c206ade46c3b8aa23b369b164c3e",
     "3c40feca6dbdc58d1bf2617fbaa920f60468e3f8a177f55b3da8b4aa5c975510",
     "39635a4f6b898d6558db785836f942ee8a39e8e3fa818ea807abf0dc5ec577ab",
     "bba9256e6bf846643b214bf86492457366a30230cf35428f28da5216d9ea9fad",
@@ -4000,15 +3993,16 @@
     "5224852b5b7348d6ea8d63e1379ef7cde5d62ba83d394b56476cd9645e634cd5",
     "68697e330adbe06206581bc8a3abb806aac560e0434dba1947e9067bb2aaca11",
     "eeeac5cb6513827f071f9d1e40931d085e911f3a60071e5552d0be703d85b3c0",
-    "10b3ff37474910292a13123743ecb792be57314a208e40ca65df798f379cd5b9"
+    "10b3ff37474910292a13123743ecb792be57314a208e40ca65df798f379cd5b9",
+    "159c27c6e97b282e64f5e52fec1c44e8be865837f7b259a3bb938d35009691b4",
+    "c9f41e94f2b3b0f5000b19093d2c4c0f19f259de27d645ab18a31bb77b1d87f7",
+    "71271b8a45d7df3aa33a2653fee8ec9c8bd0644dcc9a9ec07ccf58a1535bbaa4",
+    "f7f0891cc5350acfb02289bcfd95ff977b5e3cb789149bb43892ceb639c0d842",
+    "9d5cf2bbd7b380ab071fa47443a04b5373c30fdd1ca0c46d047d93bd250774e9",
+    "12b4ee214dc8a9276855a23926521b866ddd8dbad37c2d8da28619bf20a7adf3",
+    "9cbf41f9c5012d31eed9a5490b74217bff19e7056dc37e5dd9109352a9f69b87"
   ],
   "title_hashes": [
-    "28c473e5f71e463f739ae71c0219fed8ef09c83a427b94a4444f0adec55bbbe5",
-    "cae8829615f9adc87e505e5139ca624c4e2ebabf07ee47b5b5ac19699ef604b3",
-    "8fd052a4571fe91e32c6bc5f3774b6fa586c70e3181cff6b4f66631735fceb8f",
-    "7f11229fed4ee3ab550be7003a1c463e0d60eaee3fbc4443f57dfb04d2656dd3",
-    "71bf1090872224ae935d5c122921dbdc5c79301b9fdb7280deaaf7f9e837ad0c",
-    "ee8e93e0daefec4473b565711fbbb41c57c0af17fc22006534e579d25ac3f006",
     "903d0699348779d2af60a0816518eb6434030aa2de62048488dd9ef612c87a94",
     "a10c6aec2ab41c106d2f88879b3f30c661d291f26f2c84e0cda61a0e7fda9281",
     "5467a4e560f915ed1f769438eda984341acfbbb9a5da396bd6c36b4807c6f9e1",
@@ -8002,16 +7996,15 @@
     "e40cb6330b3cb0ce253ffa516a63a55e87eb3ede061ab05e74a56208de5a76aa",
     "c0c1fa193c29291ab8d9d433054d765e93324e6201c7d4181d6cc84c4bbb3f6d",
     "830a6f1ec775277715616783eb81f71f3a48d4b1f5f2620ee149574ef68c5254",
-    "43ce720ef059ed036474eefbfd6434dad8f586d61ca0048bb8b2b762fd5269a7"
+    "43ce720ef059ed036474eefbfd6434dad8f586d61ca0048bb8b2b762fd5269a7",
+    "668e6cc76ca94f1ea1b0c5faaa42ce2d59a69fdfbc3209d3408fd4f03502a468",
+    "4a703160cbe84d27ee7ad869f215e355502c95ed251e0e8d1d5beb8175b861fb",
+    "073cd969fc9235776475c59bd8d169e9c4de9aaf9200ae92109895c605b816a5",
+    "28f2a8665a20281610a26d3452186de12cf4f5145b703093ab58e22203a7603a",
+    "fb92d9daa0b30c94ffe1c2e5aff78ee003263ddf445a281484c6c94c634f6150",
+    "b6b4ec74f045166a2cfd3c5901ab557e88fbbe0f2967a3f7164e430240f9aa81"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "第二次撤单！鸿星科技撤回创业板IPO申请",
-      "title_ko": "홍성테크놀로지, 창업판 IPO 신청 철회…두 번째 철회 사례",
-      "url": "https://wallstreetcn.com/livenews/3222676",
-      "ts": 1798552156
-    },
     {
       "source": "The Verge",
       "title_en": "Samsung’s first humanoid robot could stand 5 feet 9 inches tall and weigh 165 pounds.",
@@ -15004,6 +14997,13 @@
       "title_ko": "쿠바, 글로벌 공급망 핵심인 니켈·코발트 전략적 매장량 보유 확인",
       "url": "https://t.me/marketfeed/1102957",
       "ts": 1798633335
+    },
+    {
+      "source": "이데일리",
+      "title_en": "[美특징주]“합병 기대 꺾였지만 펀더멘털 견조”…테슬라, 개장 전 소폭 반등",
+      "title_ko": "[美특징주]“합병 기대 꺾였지만 펀더멘털 견조”…테슬라, 개장 전 소폭 반등",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=05618646645683768&mediaCodeNo=257",
+      "ts": 1798633490
     }
   ]
 }
