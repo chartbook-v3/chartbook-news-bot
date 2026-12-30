@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798658052,
+  "updated_at": 1798658206,
   "id_hashes": [
-    "538aa2fdc1871d0cd169de2016faaba085545dca17cb63f006550124eddcdf5d",
-    "99b0ebceef7796c00c97a873053966acd93a17f112f4472668847192378663e5",
-    "d1e5ef3f63e3b0a716099a3cf01aba6ede6a811aa1011f0e75379f84bb25c210",
-    "187ffd266df58d9fe9a85309fb115da53f938223a07b69bd1994b2ce097d6a82",
     "7785cae68e0602119cbb1ca9a0797093b427dd9f17f22cd1389128d063822be7",
     "6604185955a381c069fd161296a6c01a65166c57630793eb5fccea9e2c196762",
     "d7f24f258dbb51abaa551e52958af34220845b67c5aa30c758800677c6911d69",
@@ -4000,13 +3996,13 @@
     "0d8a634ba312805c76b1d538d5f098847bb0de52745add10e5fc8bffa90be133",
     "7444703926a7bd3b691b77c3a6274189b3c4e66b241d8a043224acab67fa2c0e",
     "cb125e1125f2da8560553563420ad73394a8369f23d76b5bf2e4c67fc4276758",
-    "9c1970edef8ef0ba73571320b7fa675bf763b5826d1cc4346c291541a26d67ac"
+    "9c1970edef8ef0ba73571320b7fa675bf763b5826d1cc4346c291541a26d67ac",
+    "42317d8c1afdf9524da576be09022db8176cc1ed7e56b04635ae33b026208630",
+    "7d4177fbf66b87eba69bc76583ba3b90e73db1f2668969faf8a4f246432ca3de",
+    "dd15f6d534fb790c335613a864efb0e973b46451a8f32458ec7cbc7177294f17",
+    "2c14f7e3168ad361c92d169758ec56141f400ae568333fe84102e12a402e06be"
   ],
   "title_hashes": [
-    "0b89d2ec0525c887098ecbcdba28bd4d29cf85a1e55ed57df7eff05e92d590ef",
-    "2faef9d27ddfa645196060fdbec89957725a23eb1b7bff1ecb9030321b6f7e7a",
-    "55a9c0f73c230c0f8b21565a195eba54e27fa75966cdf2d8f339b59a0f08eb56",
-    "9cb578d311947c9588b12c97e98268291f52a7fcddb323e83482c188275c6015",
     "86b9158ca14a4cae08ed79ba7c56d4ad72b4cd409c2c6701d027906f378303c0",
     "f78a33e003bb26681be62eb89a6a46439d4c2c53be18d77f59b5baa7b01c36e6",
     "a8c764868fc1cbc52d722ba865acf1ab571ad8dee68bdb2e1e05dd5da26b1f28",
@@ -8002,16 +7998,13 @@
     "b4162360f15075e8f267570481baeef309a76397fcaf120406639cbf8d5f5c81",
     "426a28943015da358d5b23182ec48eb71591e0810f7588443d2d0cdcafb1e0ae",
     "53e48f591b3a7ceaedccd64fdd33e5b4a1d8f6d22080b024949c314a7221c1b1",
-    "e9c3307085d03d8b6ac19f9225b1142818f88a953772207ff1e4c4c0c2650282"
+    "e9c3307085d03d8b6ac19f9225b1142818f88a953772207ff1e4c4c0c2650282",
+    "d1ae91e6dc7de133bef20586228ccefb4d9139be83dd1bd2b9a559c3f9ac67cc",
+    "3f5365096242d68c66544798fbe2270f9ace81286e427b0e5d917806206197a6",
+    "e7b5745661027da7f8e3f88ee34932f066fb64e6a86e5e09edffd641c6c777bd",
+    "ae876ebba7f0b4db5ae0f89d9336d27bcb4b4ec180eb495d46747939a791961b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Seoul Economic Daily",
-      "title_en": "China Weighs Rare Earths, Robots, Law to Counter U.S. Chip Act",
-      "title_ko": "중국, 미 반도체법 대응 위해 희토류·로봇 관련 법안 검토 착수",
-      "url": "https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act",
-      "ts": 1798579615
-    },
     {
       "source": "이데일리",
       "title_en": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 FF EAI 로보틱스, 캘리포니아 공장서 로봇 시범 생산 시작",
       "url": "https://www.irobotnews.com/news/articleView.html?idxno=50363",
       "ts": 1798658051
+    },
+    {
+      "source": "CNBC",
+      "title_en": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "title_ko": "연준 관계자들은 앞으로 더 많은 금리 인상이 있을 것으로 보고 있으며, 일부는 더 큰 움직임이 있을 것으로 예상하고 있어",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "ts": 1798658145
     }
   ]
 }
