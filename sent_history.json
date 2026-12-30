@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798629110,
+  "updated_at": 1798629264,
   "id_hashes": [
-    "f1d971d372dedf557933d8376a9517b5898e36fd8be214867de1c615a95d9026",
-    "8c0072ece581a7b0a02e6ea241e3bc648491babfb1c541a265db8493ec9c281d",
-    "2f27a6652e4bc88d1713ef8865272117a28b7822b6d116d7f688ca8ae8c89896",
-    "ee0477bf4d71f1da4833df32c8850130c91adc44465e1860f573015729706d67",
-    "2142bfb63c64160799b9f1d63d3462ab7ee02da61579639c2c329a0291bae1b2",
-    "27a3be662521ed87c6bc2973273906571b8a7b2d0ffb46d4b93433adb2832ef7",
     "e21ab77575e2686d0b904894192e60c6c92b05c5370496df3345dbef0ee97b40",
     "7a684814ad346a679f375f43e675b85c90dc0f9fc4c6f57d54e8cd0e8fb901dd",
     "840853d8edf0ecd8af801af30fcbe4f5fe875d352e9895d3f632dd940683b2a0",
@@ -4000,16 +3994,15 @@
     "d7989d5c46adcbfb97127ae4e750797cfa0689fb0964effa1510d2091cc9718a",
     "bfbbb6a42f45e42f964a48a2a12592e1075563681676300a84a64a868fb12274",
     "217adefb5ca00aa4bafa0aa0f168343c91712d6c06779837cd79ca0d2a23756b",
-    "59338b228c04c8e9c2a85c21facffbfed4d691d37c6beabe0bc712d1cdc4bc5a"
+    "59338b228c04c8e9c2a85c21facffbfed4d691d37c6beabe0bc712d1cdc4bc5a",
+    "5493d8ac89e56a26794a98d362b68c56bd2e4819f3abc65f42f4e6b405cb733d",
+    "d55e1f7c1186da953cf135029a2f6dd4de0ce963f42f9de6db6e0b6b80ef3dd9",
+    "7fbebadb14a578161964ae2f013d2933aebcc8d3bddd06ea5e801d12934ced4a",
+    "f292562057935a7c225004ca571cbe1e5a44c0a6df98476a9d6a56758d5be773",
+    "9dd5d27feb344252e758a2b535dbd61e496315d5a940dc43b69af077498ee9c2",
+    "bd931445622301483a86869b0526c992c940216629bd8a50bb831c46b9d59f31"
   ],
   "title_hashes": [
-    "5f6065a9a7bbb7d3e0b08616ad8d757258b29e2325c9b3296d201be9f52e7bff",
-    "111e678e27b33c3253d76d2cc1e1e40c2f2c48229c9d7dcac78959cd02cda610",
-    "e6e64805a55fa3688c5ad14ba5f30de69c599b697300db67517366160d745148",
-    "6bc3cc5a757fffe5c1e8ef78b0f8fbf68ed41eff3dd915781a9e78b95c779eb9",
-    "063ad2ee0ad08781dcbf1c34ed355f54bcb0495f4c8a745143a2886701d49f93",
-    "61a0dd71a4631e832c10c6f77eb0653c8f28abed5f5a88e27f8163439eb7a386",
-    "d520cf5c2e05f8565b722a5e2bf696b28648d695295520b0218e45395e62151b",
     "69f821e87148a7dda143d5928b7499356d2a1af4d5694fdd3cacea5b7c36544d",
     "dfe493a39cad71a3f8f46dc9209b0c03762ce54be1189914c6715dd5d3d5fafc",
     "2c554b893878755d2cf49b63b15789058e0aacf1ffceef98fe06618162dfcf04",
@@ -8002,16 +7995,16 @@
     "f80e99a183c3f89149ed7b77e3a5f72e8620390d2c2ce6880e8fc778064b6384",
     "67e2fd236e33e2038c4d6177e0d29145afd5ff4b9356fdb5bb1ffa823ed3a62d",
     "4381f00ff8c97fe5338f4ce021a26d66fd5ae7f809dfb02cd1f893a676d2b625",
-    "67d12882c95cfc2d00dbed3a099716f8fc27c8d07c53904437723069a20d90c2"
+    "67d12882c95cfc2d00dbed3a099716f8fc27c8d07c53904437723069a20d90c2",
+    "11576600b35daf4efe968c5b9e00b30e753d9e9c8beb3cf084c70c478715b98b",
+    "18b2b858d2307286474ba2156f1261ae18420c1d790a198373a65bae0de76a6a",
+    "f64ca46f7daad51942222033eb3030342a0106cab5badd49ab57dcc7e30f3736",
+    "f03ec60efccffcce5f18f838af5c3c87d2cd31034a42f6e27afe6f2427b6549e",
+    "7d402905037b62a77be0d9bcf073dc896c095af4374bcb61fcbcdc26dfc38bd5",
+    "886d8c6ae107c268bbb6b8e496dee9db478346aa8fe659737aa0b41974189463",
+    "642e52bab6eb2715ec84bd8689b1f7281197a88915a153ecac77ab384e3a4166"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "AMD, Intel, Sandisk, SpaceX, IonQ, Flex, and More Stocks That Explain Today’s Market",
-      "title_ko": "오늘 시장 움직임을 주도하는 주요 종목: AMD, 인텔, 샌디스크, 스페이스X, 아이온큐, 플렉스 등",
-      "url": "https://www.barrons.com/articles/stock-movers-a05656a2",
-      "ts": 1798547554
-    },
     {
       "source": "Barron's",
       "title_en": "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead",
@@ -15004,6 +14997,13 @@
       "title_ko": "HD현대중공업, 노사 간 산업 전환 협약 체결",
       "url": "https://www.thelec.kr/news/articleView.html?idxno=67633",
       "ts": 1798628984
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Fed minutes to detail debate over inflation, longer-term economic changes",
+      "title_ko": "연준 의사록 공개 예정, 인플레이션 및 장기 경제 변화 논의 담길 듯",
+      "url": "https://www.reuters.com/business/fed-minutes-detail-debate-over-inflation-longer-term-economic-changes-2026-12-30/",
+      "ts": 1798629201
     }
   ]
 }
