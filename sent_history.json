@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798640869,
+  "updated_at": 1798641029,
   "id_hashes": [
-    "a6dd74bf2811eb6bf81afd9824d0ed82f173e0d68a2237743c05f68a94f03605",
-    "ac5d8087ccdd2194baafdefbca59b610fba0ad46ef051c6a7eec7fe82b966978",
-    "a4f8fa543013f74ee3a00ecb87dffbbd7a610093236e8ce975e0b80c8add9027",
-    "353089350bced1d0eb5e9f304e3204ba4babd63ffd1491140cee1c8d92624aa8",
-    "cdbe7796f872581389fcc8a3ae697a3ba6bda4ced607efd20726cc8b666e9df8",
-    "3368fb722ffb3d891571634b9e8603ea514d7118ffe998a9e83885be5b126b7b",
     "c88b8869cb811603c568a481f9e85e316c905d1666b3f074430a7fed07a7c68a",
     "94629817bae919691eae771704e11cc4f14487f4f975edd3139effdef40db67d",
     "7fa2013f1469069a7373e64e8052c4ae89c68acdaec6167432fd8a8c68acde93",
@@ -4000,14 +3994,15 @@
     "0170f7b3e7592655a130b5876e6b2b554e5fd5bff247fe5d65a72e48b8dc8ea4",
     "a2d5ff90f9d6bf0eb85ac04db487b7e659378af13cb4453bbfd7d6445d5621a3",
     "f128ad31e0504cd592b7fbd4b818f29d700194dff48b0342f7d922a40bc48ba6",
-    "3441f0bebf223e222092bbcdba22e7ab41dc922f337dbfe48880ae41e4a8eaed"
+    "3441f0bebf223e222092bbcdba22e7ab41dc922f337dbfe48880ae41e4a8eaed",
+    "724e8cd2c9b8b683234afdebd953860df165ae712e2f0b59b4c33801b4dc4ced",
+    "b791682f6a3d459ebf4069c53d27e50acd798ad66df5722d23b71ee14f7eaf67",
+    "6603c14ce66a07349b34ab18e5ab7ce7beee44e44c56d51c58cac55423c3b1b5",
+    "a3546fbe2de882ad0c2257111b9cb7d17d5746574e0833ba2611981159f292fb",
+    "c9761e25f029e5fe7bb60395806cbf4ea7431bec4b9a6464c48fd87275252198",
+    "45d5b4edde06ead3565ad472551fcbe0a6c1adfa2260b1d3b0cbc249f39e23d1"
   ],
   "title_hashes": [
-    "d574ec9f7dd12291f68a33e235c938a07e86fde9f84de938852fe4bed55b36a6",
-    "8aeed8b0aec09818a19b179970e1334de9f8df8b1717714de38db99247d9882c",
-    "f0b68b5cc9adcc5cd96772f6427916ebf3823caadee5561b97d3bd5b345662fa",
-    "ed90357dee0f3afd7663c2155b0e54cbd8374be2e5f00fbc367adbeeb6ae6ccc",
-    "ee6711da61d92cd6fa1644038a5a85a9ac333233a83daf02f7418950fb095b87",
     "b500dc55426359b073b807308e8001a7d5dc2297d51d79c2c89a5146cd304b32",
     "10a090a91f204822ed68b0043b068616de7ca67b034383a3914e4b6eceb01144",
     "a00f7d523818d00d73b71d1488d0fbb35ab412eb0010fd5733c4fea0c2f9613c",
@@ -8002,16 +7997,14 @@
     "796c19363ddb5b84c418e8d88b641ff58cb13678df99ecfa166266b7c3097b95",
     "075eb8b19fb4056b6e57af39931ac2a9ac86159e122041ebf971a254e220c9ea",
     "8b3cd13e21e064867f9dab09357473e864aa81083ab314876c60827960fa5cbb",
-    "008576542c756de3ae9945d37637d5f996bbea4537635c8b4d9fad065ba06bac"
+    "008576542c756de3ae9945d37637d5f996bbea4537635c8b4d9fad065ba06bac",
+    "ce08a0f27cea35692cf352d874357a244088e4dc66a6784846c7f4fac9b6d2a0",
+    "8ef5e5862e3c6b52cef5d4976282410e4fc5671ef9895949d1a9b316ffbe747a",
+    "7e2896990dbdfdab36bd93751fce1367013bc2be225f7ea95495fd42bb2f2bec",
+    "cb975b90811ae2b976b61f819724ed146c38f993d34322b4957d33e92e88e433",
+    "4ecf4ad4449ad7412ab551c3df703a9031146880aab84660e13f477c5ed27c1e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "VANCE TO MEET ISRAELI NATIONAL SECURITY ADVISER TUES: AXIOS",
-      "title_ko": "밴스, 화요일 이스라엘 국가안보보좌관과 회동 예정 (악시오스)",
-      "url": "https://t.me/marketfeed/1102773",
-      "ts": 1798559553
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: ZCASH $ZEC TO BECOME FULLY QUANTUM-RESISTANT BY THE END OF JANUARY.",
@@ -15004,6 +14997,13 @@
       "title_ko": "솔라나 6대 대출 플랫폼 내 세이브·마진파이 점유율, 2023년 말 79.5%에서 2026년 12월 28일 3.7%로 급락",
       "url": "https://t.me/marketfeed/1102987",
       "ts": 1798640868
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "ICE Joins Race With Kalshi to Create Futures Tied to US Jobs, Inflation Data",
+      "title_ko": "ICE, 칼시와 함께 미국 고용·물가 데이터 연동 선물 시장 진출 경쟁 합류",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/ice-joins-race-with-kalshi-to-create-futures-tied-to-us-jobs-inflation-data",
+      "ts": 1798640962
     }
   ]
 }
