@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798666639,
+  "updated_at": 1798666797,
   "id_hashes": [
-    "f372e86a77d77951c201c1e28fe1d5c1a987ab7d3dda38eafd360456465d77b3",
-    "94ec75316f24d63aa36a993a48c1935b695ea0762b6fc6aeca658e74fb8a74fe",
     "96056c34bf05930ed6af1e933579078a509aa18011981291f921c365da1d14d4",
     "92c1d1e0c9774d42bc399627efea14294e3603ce23c2a0a97c1fcf61e7ed0a47",
     "b2bd0e457f0e948927749157314f0528ce7f7c86ac05fe029feb1e8542cc2e54",
@@ -4000,11 +3998,11 @@
     "e3d44c726fa43900d28939b9505e1390cb6b81536b6fa1d15d7d730c36467b08",
     "c651588d7dd50947da524ed21a6187c01bc2cef1fa619ffda162353b590a7539",
     "348c976cb0fcb46c1da39b29d3092705a991b6d33621dcc341b5c8dd40d54bb8",
-    "a3cb31289139f73a97e387511e3756a1b9adb2484b88361e2b7c767897e5f5b1"
+    "a3cb31289139f73a97e387511e3756a1b9adb2484b88361e2b7c767897e5f5b1",
+    "d7b896b5722e43109c2a73e12441a8d0c602206eccf7db3f4956c6f788de5e5e",
+    "f31474b39233a3441b677a0b56e994cfa6246583cad7a57f2c7baee749c14f51"
   ],
   "title_hashes": [
-    "db586b6c41bca775d9ad78e6af7c9a5aff698048ea073c6f0f8cae27346392a2",
-    "94d051f680926d17e0281be3446fcbe5e3b8b59dcb168b7b597918ab55cf7cf6",
     "98d48204db3d2f7645d144e867e59690ea1908afdbb30f6c1516cbd2832083a0",
     "1ca1065368501a3634ad5b5c0257fd883cecd66e387756c225e061bc960816ee",
     "da0acb297250c776d28f8bf28217d08ac980cf2a22fd0fb171ae5eab8fd5b2de",
@@ -8002,16 +8000,11 @@
     "4faf1e1aaebddc5fe48528c336ed3c9402de21bb88667bd9cfed08fb812a316d",
     "3c3048ebbd59de85cc96d50bc7d3e696a095b6bcd22eca3e7b24e2530fd01049",
     "743f268051175fbebc73f44b17322501dc8b4950dfacf906dac567bc23728d53",
-    "3fca5370e3dbf5b358cc949aacf3c3c98e0ec84d090dd1c28449008264e754da"
+    "3fca5370e3dbf5b358cc949aacf3c3c98e0ec84d090dd1c28449008264e754da",
+    "1a7b1e3df017ffd275385965d1bae03adbbb2e977f1dcb6c9b8fb9f7fc9712d7",
+    "0584aebae73283a3ec6da1c29ee3b478080894fd9fe4285784a7ffe80df7bb0e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "The Verge",
-      "title_en": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "title_ko": "트럼프의 쿠바 타격, 주요 에너지 수송로 위협 고조",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "ts": 1798586809
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "에이피알, 4·4분기 영업익 2252억원 전망…목표가 45만원",
@@ -15004,6 +14997,13 @@
       "title_ko": "NIP 그룹, 2026년 상반기 GAAP 기준 EPS -$0.09·매출 4,491만 달러 기록",
       "url": "https://seekingalpha.com/news/4687717-nip-group-1h-2026-gaap-eps-of-0_09-revenue-of-44_91m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
       "ts": 1798666512
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "GERMAN POWER FOR DECEMBER 31 SETTLES AT €84.40/MWH, UK POWER AT £90.50/MWH AND FRENCH POWER AT €73.20/MWH, EPEX AUCTION SHOWS.",
+      "title_ko": "EPEX 경매 결과, 12월 31일 인도분 전력 가격 독일 €84.40/MWh, 영국 £90.50/MWh, 프랑스 €73.20/MWh 기록",
+      "url": "https://t.me/marketfeed/1103106",
+      "ts": 1798666731
     }
   ]
 }
