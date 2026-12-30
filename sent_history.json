@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798634753,
+  "updated_at": 1798634909,
   "id_hashes": [
-    "4bb7ae6d8fa1c6acb5cf1344864638c8b046b887ba1416ae8d08e83ad5c6e6c5",
-    "d22fbc3b56c6326f8581cb49ada91627eb9367d7c7fee9853393d3b3096e4dad",
-    "23808bb618b338cce9674150703bbd1049092cc9e3de0a2f4dd5259238d11385",
-    "09b2299440a0ebcd92383fca9abe0a1885ed49273a70ad67eee3eee487c5847c",
-    "7090a80d3b3c0a2073302013a08d13f55dbfac6811bddb0682b8cde3f64b4527",
     "911e83ba0b3915a0c1217a3334ff60f6a01cb2f2c46a2e3bb368dd46cd4a8cc5",
     "70f8d5d5ef868229171120ee36bbb627443eb7788aff559962d61b44e699e58b",
     "bb0507edfeced4de84101a4ac6d7426e7ed29e4d2216ed578d532ee444bb5456",
@@ -4000,14 +3995,14 @@
     "6bdbabc2ad9964f4d414a3a755a56d64251e756933df302a8c70aaff262e0901",
     "a9bc68dcec7a9b44f007da56128ba82833cc68c125720bdb02d828d150a0c0fc",
     "48584d7f22fb13c6e0f5de77fdc9ce7362ef6427cb257bf74d3043c9ca5ef680",
-    "a06828ad1128c913f23c3ab3fd0d001a9a0d0f90267cdb12184a3a114014199f"
+    "a06828ad1128c913f23c3ab3fd0d001a9a0d0f90267cdb12184a3a114014199f",
+    "c0300e913aa0801e92f26a18b0b9e30dc2eb694567a0b77e09c36641884aa118",
+    "0ca4b11793b6f7751d0136a66648c6ac83c41e43814dbec6d4765926e3e8b1b8",
+    "22cbe61ed82e10501dfc39d4ee25e44ac8dd02ed3de699feb2e402460661e45f",
+    "837466629b6892f55d5e5deb62507df491534847a4a9a8e6b245f874bc2d62be",
+    "bdf6900dafc07aff2f9334a5e63934587fd381c6084af759cdb636b4354c8e06"
   ],
   "title_hashes": [
-    "46926c2a698122fa0e36bf6275beda86a9292472ae7beebd7c0d70fe00347dee",
-    "d9ca0940df36ce5e480ebe8897390aa63945a7232b9d6b246d4facfc170ecb8c",
-    "27d012edb5048d8ea3e27ec85a1b808b5b9f7ecd87d0ea069f86873ede480b06",
-    "a4c74bcdd0c13f02a8dc30ffe19e23ca703a901f8d4a2d1efa54fad2d2c86085",
-    "d40d63713526711964220b22c91eb8ad32d691bc4054ca0b4d94d46bb765c7de",
     "7ff8676bd1d111f27029d22e7812a984bd55e0a24d21f7b43c004825fda8f457",
     "e40eeff81381b3bf7d347076a0d86c2fd423e215fd256786def6947ebe39aa6b",
     "1c8309e157ea527614f02d4e9934dbe2b1df129c2920e23ec38b3c9ba04fc072",
@@ -8002,16 +7997,14 @@
     "68e39546b9599fc773aa4f32a7c007b4bde2158ea25ad2f13b57c36750db023f",
     "85e3ab4719d13c1130fa913cd452b8dc8484f8053869abbca4b2d4ff45abb8e5",
     "4b8b13c3d5ec10a29c58f2ed3847a430b324dd3a340b1baedacf93bf20aeaa21",
-    "abb379f41b625caa1d544160ffd4449fc2b8bcecf0ef2bef204e06abe1f8dae2"
+    "abb379f41b625caa1d544160ffd4449fc2b8bcecf0ef2bef204e06abe1f8dae2",
+    "800c9dcf65a41db2212a75fe914eac89329c319f5c2156e9116166c57b1be2de",
+    "0b783e1fd14df760cf59018e97358e2196cbbdc71b3947f5ff1f1b3688b74fc1",
+    "2802808f5efc42ae7e3297ef78fb1d4fa0d98f4bea137b4c5c27a40487c249ed",
+    "dca44bc1ae70330b8f3c6e8729f2daca30b671299c5d40e8ee4cf83fc502f68f",
+    "ece4bccdac002448c48d29b42634c4c89509146371c9608d51df8bbc87a11ad9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Google: Unauthorized exfiltration from a testing environment. Security teams saw cyber intrusion Dec. 24th and 25th $GOOGL",
-      "title_ko": "구글, 테스트 환경서 데이터 무단 유출 확인…12월 24-25일 사이 사이버 침입 발생 $GOOGL",
-      "url": "https://www.financialjuice.com/News/9910519/Google-Unauthorized-exfiltration-from-a-testing-environment-Security-teams-saw-cyber-intrusion-Dec-24th-and-25th-GOOGL.aspx?xy=rss",
-      "ts": 1798553721
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "谷歌：没有迹象表明攻击者访问了其他模型。",
@@ -15004,6 +14997,13 @@
       "title_ko": "테슬라 상하이 기가팩토리 연간 생산량 사상 첫 100만 대 돌파",
       "url": "https://wallstreetcn.com/livenews/3223608",
       "ts": 1798634752
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Google expects AI chip production to match Nvidia's volume next year: report",
+      "title_ko": "구글, 내년 AI 칩 생산량 엔비디아 수준 확대 전망",
+      "url": "https://seekingalpha.com/news/4687526-google-expects-ai-chip-production-to-match-nvidias-volume-next-year-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798634908
     }
   ]
 }
