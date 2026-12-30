@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798638177,
+  "updated_at": 1798638327,
   "id_hashes": [
-    "d0e6c44c8d2a4fb62ec2ea0aa2670123ff2b6d8b49d29c50dbac963344a8865c",
-    "92d2b9cc8f4957843265075e9185833a394cb82e03cbec0054aab43aa8814aa1",
-    "398fb73c2375ae7dedd0396a8e90823ea03d3fce1939d538c33b474dd55e1775",
-    "cd39aba971485f43a3a4d526b608bf1ee000dc6823eddb323cef5c27bef64660",
     "a37ccc017087e02ac4a37bb66e2c84ccbbf989d99503080cf21f9227e7e22906",
     "b3727199439a26f76274308490f53462b72b24b16b72dcb7e648d6c903c9fa94",
     "dcf56c88c14c64088ada2e2c5f8ae5c2bcd0ecef284d55ee53f62178f3801160",
@@ -4000,15 +3996,13 @@
     "d66955bc542620c2419fee5a083bdd00885a356cb19ad410cb0e8a1c7c4c8bcf",
     "eb409701f6a1b8d868fb049e181d89e5eb3dcd5aece39aca89d390e246fa6fce",
     "3743fbb61f59869a66cee80e8e3f772638b21ffc75b09794770badee056f81ad",
-    "01ffceda6380c3eed219e97ae0c411a8b0a825845951273e7b3dd0f86962e948"
+    "01ffceda6380c3eed219e97ae0c411a8b0a825845951273e7b3dd0f86962e948",
+    "ce56605324aca523834b0182b999aa1f9ad5a582d9331c2bd48ed20f61b6027c",
+    "50ee79a03caad4d831d64551f313154b04195d992b0ab6fbd190082cbfb6c4b9",
+    "cc8dd6703ae0cfa12d442a55bbd5c70c598c43fbb88f4014a076e29a80f400f5",
+    "ab6ddc3484aca98b72c2a12b48e63c6c87620ec0a56402f27895a2e057fe5d79"
   ],
   "title_hashes": [
-    "ee804b326c27faed45908c541d02afcfc55fdf97ec2c3a224c0b87f28f25c207",
-    "3d69d5664e5b4a0e17c5125e91b2afe7d2022c47feed4aea754c157921d86d9a",
-    "038c8d684b91e1848f54fee06685092987ee5dd463e235077f46469eaf734208",
-    "18e86e3d3acb7a306ef6593533cad080e510f296b4a7d0b4d1f3d850219cf5d1",
-    "01ca2bb90ae58c4bd9a7a8283d7064d941dca5839c502e969f3b189dbb3f4024",
-    "ac3e8a968d9a5cb93333053b6079bf89006371ca1891a8e01665b4a5266c2a46",
     "b9aeb642367a33ad94bf69c2bdba58ab51fd657a5cf002a16a37ff4ebcaeed27",
     "d3671c7e71d6e70fbeff3bdaa1452fae3bdaf35c5e5b0a594f4ec2162557268c",
     "e5701df46cb93580af53b52f45b99b9668ed6e7c1bd444e8f12ff0a86b55c4a2",
@@ -8002,16 +7996,15 @@
     "f35548f8e7b34e9e4f661305752c957e98b1349ba9e8140c4d37153cc5b5132c",
     "67f7add0e68c9f7349d618ff61df21b47aa83fe152604d0112fea7cc3efe2625",
     "4e3a97cddedc0008d7f002b5e3e80e7ac467ecefbc45375f25ea2d1d734ee304",
-    "6a1ba8c7bfd023e1e4ca639f8c52ef716111066ce27c3164f7c746e8a508fb29"
+    "6a1ba8c7bfd023e1e4ca639f8c52ef716111066ce27c3164f7c746e8a508fb29",
+    "69b8297922671041bc1cc45e890963da384785fc221417503fda7dd2c3c027cf",
+    "3beefa7163e4ac2f5c23652dc084300b26d6e3acf82b5d6edf9c1f2069d72c3e",
+    "3fe95a4f06371320d64b3fdbf6bfd48c2d926ddf09663922446967528c17c700",
+    "6e4b88cf618ab44bfe4f6ea5c1eb25eea33a38cfdc0f9bdee0a3ff0339e15d64",
+    "a633fc71f98fcba62e5208273134be71e32352b9ad11a27f30ffe2f55b843f77",
+    "daf995dd3c2e4dcb30d2a8e9f557338a739b448aa9f2bb81d488999edafbac08"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "title_ko": "머스크(Musk), 알트만(Altman), 주커버그(Zuckerberg) 등이 의회에서 AI에 관해 증언할 예정이다. 안전",
-      "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "ts": 1798556566
-    },
     {
       "source": "MarketFeed",
       "title_en": "MEXICO INTERNATIONAL RESERVES $256.34B IN DEC. 24 WEEK",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아 공격으로 우크라이나 경유 가스관 운송 일시 중단 - 운영사",
       "url": "https://www.financialjuice.com/News/9911723/Russian-strike-temporarily-halts-gas-flows-via-Ukraine---Operator.aspx?xy=rss",
       "ts": 1798638053
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Applied Materials, KLA Corp may benefit as 3D-stacked DRAM usage rises: Wedbush",
+      "title_ko": "웨드부시 \"3D 적층형 DRAM 수요 증가에 어플라이드 머티어리얼즈·KLA 수혜 전망\"",
+      "url": "https://seekingalpha.com/news/4687560-applied-materials-kla-corp-may-benefit-as-3d-stacked-dram-usage-rises-wedbush?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798638205
     }
   ]
 }
