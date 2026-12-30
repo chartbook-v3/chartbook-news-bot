@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798651665,
+  "updated_at": 1798651824,
   "id_hashes": [
-    "1a39f96f502231189d68663402b7ace3cb8c9a7e103cc02ae06653366020cab7",
-    "064e25866440d8cfa98d216c1fe312cf9d74d35e3d49f141b0426ad5617275b3",
-    "2fc7dd5af40d6c9338ac6aa379d2185e51809ee7caa399555e93808c3703444e",
-    "740f878ec7381dc4d27bcdbba6c4a8f919ec31517c658a07fd890af04c13763c",
     "13bf77efea287f9ad9ce694add813b8da184ee5b15171d3728853a6ac5e3a5b9",
     "86d62e133442a002e763f54a93b00ea3936a83425015bd0eea1dbfcc5ae19699",
     "91bb619109ad4ceba2917a8adf8f1e4cfb7e9fd8e6068918f8e1ec9372d4647c",
@@ -4000,13 +3996,13 @@
     "983d1cd7204ff87a5bcbe42642da52415db99d89523739c9c9cbc3da432bc5f3",
     "ae33547fc2740a229652926a9e7f86f91da0a1976695c6c5af19740b75227514",
     "d9e31f4433cca44ae4b3b3ee9a2fcf417a857e5d4de52d425b0b92718e0de8f7",
-    "26e7e3aa02316ce5669096ee661f28cd38a3f77374ccab6624856547647a2fb8"
+    "26e7e3aa02316ce5669096ee661f28cd38a3f77374ccab6624856547647a2fb8",
+    "76785ef89e3568080ed1921557ed824a508d74546ad274a30945be6a6e4226ac",
+    "143ac3b6148c6d9990170975eeda2c76ddc423df93a5d99b0ecd243a96edf03b",
+    "b832ebbcbdd38e0bb7f204c347143ef94fd0f96951de405831fa607dcd6a9bfe",
+    "32c0741c6cf9377a65472f4002c1071fcabc592ee27d6eab02c3a37f7b9091a9"
   ],
   "title_hashes": [
-    "17edcec7a96e6c65c94818406003eca7ea5fd1f50d14c45a3383bf18f40743e7",
-    "6360c9a21c466d64e97814c95e724f64de07893d88eab196ec50f1101173494a",
-    "2c5d95d5989bbde59e70f42ef0c6baabc9306c5cd3a6c860d881d327015848f0",
-    "aec456392edf9c3fa0e8715d7d69c3c84a3949440d35e6a36129f652df4d0468",
     "0e86d046e40d61fbc2f5f1f66323d4fb37697e8a7d3a29295a8e390b65e94642",
     "ebec0acffe16dd1393a54d5675c623fd97164e2438cae2e3fd097137e0b94b95",
     "5b267e03af9cccdd8151d686a3fc0566ecfee0fd377ed7873f0cff9bda87455d",
@@ -8002,16 +7998,13 @@
     "8a54504eff2ecb85232e93f56850ae1390f74ced5290f40eb4ae218132108d4d",
     "6756b46c358eb9fe95a79357d1786934e9357e0a659d534763ceb85dbb8483a7",
     "7cf8cb73035730a9d077379082d65defab355ef78fb06509ef0978dead038979",
-    "ca1df293a097e0eb0224f983b7f66df07d82925e2410f0b56edc279007ee791a"
+    "ca1df293a097e0eb0224f983b7f66df07d82925e2410f0b56edc279007ee791a",
+    "45c4ffb0c360ea57df38abb5c6a3a5edc3ce2b156237d6b25b59aadd5060fb34",
+    "2254990f18b852d1ea53e319ec8547283f56fe7fde9919d329ed7ef1317062cc",
+    "39193a6770f28bcf4cacb3ce18ffd478ecad23560613dfa6f80aa366a1422d7e",
+    "d220a603c0147410c0ef2dfa46c4272ff0103a2c203f1e555be098c2f123cfeb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketWatch",
-      "title_en": "Dow and S&P 500 on track for their first ‘death crosses’ since April 2025",
-      "title_ko": "다우·S&P 500, 2025년 4월 이후 첫 '데스 크로스' 발생 임박",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&mod=mw_rss_bulletins",
-      "ts": 1798574491
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM — new high-end Chinese GPU promises to do it all for gaming and local AI",
@@ -15004,6 +14997,13 @@
       "title_ko": "팔로알토 네트웍스, 투자의견 하향에도 사상 최고가 경신…GE 버노바 대형 수주 성공",
       "url": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
       "ts": 1798651664
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Apple stock leads Mag 7 this year, but $345 level stands in the way",
+      "title_ko": "애플, 올해 매그니피센트 7 상승세 주도…주가 345달러 저항선 주목",
+      "url": "https://seekingalpha.com/news/4687644-apple-stock-leads-mag-7-this-year-but-345-level-stands-in-the-way?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798651754
     }
   ]
 }
