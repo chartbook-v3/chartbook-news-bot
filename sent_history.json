@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798627196,
+  "updated_at": 1798627353,
   "id_hashes": [
-    "91f88f5e3ad62ded146c4b11b24440b66e50753cf4cb71689c854707d3b9c259",
-    "bcb8004204a80a705801b28d1124c3376533773d1f37eeeba989d9bda6f4c45a",
-    "13c97e6a7647adc10e502145a9f298a8a71b5de564e14b93f18d87a32f059a85",
-    "cbf8b26ed550088f90724f9f6b5741cbe98fb3be5b4294edba4b7bfb4722fd6b",
-    "d5343d8172b1b017975bfb7ca0e51f041eb366e5c15c8da3ba0c0d122e1409a5",
     "410c40c281f463ed6ef786baba7f067a52a25920eaff96934e0a82bb352a5aaf",
     "e261ec97e8d6cd592f87657280f9880591d2b2f6737889eaf507f7705f824aa7",
     "ee502a7264fe59bddb7315f42e7bf59905a09949c70dcc249acc4bd28083475a",
@@ -4000,14 +3995,14 @@
     "e7a2d67a3888d52dd469a10dc037770957457d1986772bff24c92feb035f4474",
     "fe348e0c9827838c1e6c4792b9c3edc5b07a91c3e5faf88418ac5ec108edd597",
     "3d8f030160a5d1bcb24acd00d31e0fa102a7a716d40f42313b349c56f77f8fcf",
-    "8db8384097f2ca33494309e2aae7dec50b8a92e82c24606600cea7c51c634d1d"
+    "8db8384097f2ca33494309e2aae7dec50b8a92e82c24606600cea7c51c634d1d",
+    "e0974d57072d7006facd249b131409d77c4f21268278c61a55a6eaddeede112c",
+    "bfbb3893584b9b3a0de60d11a2d912c34a9d491d29b4a9ae4629b682c5df70e2",
+    "3f298c86d9bc457b36402419615d5649f149d026dd6a673b93b84e5f28338951",
+    "8688aa4e52cdb41889e3653e6beaecc4078dbc83782f2d0722d94a9b5771c187",
+    "5e46074813580efdd85a23a58ee8ec46ebdcd2efde57a207866496f81a16eb21"
   ],
   "title_hashes": [
-    "259bb351a87c3f9a3ecacf5179e2a4644a63ccfddc0e175c9f45bba5ff086dd1",
-    "71ebe10a99fd5a8fd3c1e04c91ec298797044948e6f6b807a28743268fc642c3",
-    "8115ed445cfae2dbf88bb01e2652192ece59264fb4560470794e571567f61b29",
-    "ac77124b498c6c43a56d8528d7bab8543098163669cd9ab2f34aab821620f186",
-    "ae6f412072a84c5541931814fdfff2a003fcb58185ffa3c8c1366da00524d5af",
     "49eb7153cdb8fc9f9c20f5bf28b84774bf3d25c053b59a8bafc99fdaac1888ac",
     "92ffd53d0996f20c1d18fddec75c8bdb20f54317e8fd6de7e93a2e1b368991fc",
     "13568e9b9dad853b7f2ad64b97cc86adb58ffb3dafa7ae4b25fded3a360c32ec",
@@ -8002,23 +7997,14 @@
     "d10a3fedc9226f0bd646df9b65030b92852dde4984bbdf7aa0355be376e1b54f",
     "690b6d44614ae7a826f12a2fae313bc0af7c600c81f4f202f83ffc13b16dcaf5",
     "f46d4e827c44d2ff24927a3efb48a9e1e62115748d20ebe94cafb2bd63f320e9",
-    "312595177ffd60ce9dbb60fdba6cbaab668689919cdfc9b7f4ed4e395c1a2f11"
+    "312595177ffd60ce9dbb60fdba6cbaab668689919cdfc9b7f4ed4e395c1a2f11",
+    "15198da5e4a31bd38b8db0c2ebadaa7a57a80b78b7f71655feeda501e383750a",
+    "ee95daca4c5173435590563b92b2edddb6aa3163cf0e75333bc9e1e972ae38c0",
+    "7d31c00c7781d99c0750ef3240f9a238c5e20b22f4925c462229974f1b9aa8d3",
+    "dee6fa6e76cdf3cf8e26b9c9c990b53eb24625e08373a72160ec0933562cd21b",
+    "552e2947bdc6b07cb1b17ee8ae75cc2b86a51352912fc0e9eaf64648cefaae0b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Mobix Labs guides fiscal Q1 revenue up 10%-12% on defense demand",
-      "title_ko": "모빅스랩스, 방산 수요 증가에 1분기 매출 10%-12% 성장 전망",
-      "url": "https://www.streetinsider.com/Corporate+News/Mobix+Labs+guides+fiscal+Q1+revenue+up+10%25-12%25+on+defense+demand/27520420.html",
-      "ts": 1798545749
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Nvidia Faces Continuing Pressure From Skeptical Lawmakers, Leery Investors",
-      "title_ko": "엔비디아, 회의적인 의회와 경계하는 투자자들로부터 지속적인 압박 직면",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-29/nvidia-faces-continuing-pressure-from-skeptical-lawmakers-leery-investors",
-      "ts": 1798545842
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "South Korea emerges as a new route for RTX 5090 smuggling into China, triples prices to $12,000 — GPUs reportedly surface with Korean-market warranty stickers",
@@ -15004,6 +14990,20 @@
       "title_ko": "영국 해사무역기구(UKMTO), 소말리아 두르두라 연안서 사건 발생 보고 접수",
       "url": "https://t.me/marketfeed/1102934",
       "ts": 1798627042
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump and Taiwan: How US Policy Is Shifting",
+      "title_ko": "트럼프와 대만: 미국 대외 정책 변화 기류 포착",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-and-taiwan-how-us-policy-is-shifting",
+      "ts": 1798627286
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "How Trump Is Sowing Doubt About US Support for Taiwan",
+      "title_ko": "트럼프, 대만 지원 회의론 확산 시사",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-and-taiwan-how-us-policy-is-shifting",
+      "ts": 1798627352
     }
   ]
 }
