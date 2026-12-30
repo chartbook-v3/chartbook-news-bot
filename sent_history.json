@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798630275,
+  "updated_at": 1798630429,
   "id_hashes": [
-    "a8e6fe5155ba99bb7fcc9a2b1f0e424666f6937aa8d851e027e7ef7b8347d880",
-    "26175a6a381ad1d49fa2e43e491d1a4e41417ccc4618e0e5e22b3db24e14f7c0",
-    "8db6df9c92fe03f442f5fa6655837a9a66faa4c06a3c29c5409c49ddfa171bda",
     "50b39c4bd97134c3cc737512f503720bc4136c502862483db4b244445a24ed3f",
     "8a37f89a83e50e0e1d301294e6ff504625da32ba83db4f3335b47d2298910ccb",
     "c7dbf299aeaca093cd70337a97827683a5fe65dff1974598b7a3f62e9b734ed7",
@@ -4000,13 +3997,12 @@
     "c193638c43a4293aab4fe5869c6c3d9df3211552625ca5a752d4e24fc1092cf9",
     "c2dd6195af938216175a78f3c978b78676bca775d1c800557cfbbdf744b3f444",
     "a49b7fb721d8288449d97c0773b67a8debe93a61a97f465de0eceed3efd5ce66",
-    "bb44c236f81f7880be3d90497cfdfc34d1839c99d63f8369303d61b8473ed254"
+    "bb44c236f81f7880be3d90497cfdfc34d1839c99d63f8369303d61b8473ed254",
+    "a05f8518ba2af7f1d45ef8e65cdeb4fc6cd5c3bc5abcdd8304cc1c4c013d4a05",
+    "14a6351140cf8585ed4b599779308df82cb6b52e41d8f9f44d6f54609d98f92a",
+    "8e2c989b2b1885712df6031f783957df4f52d41428503fc3370c1e72b9b1bb25"
   ],
   "title_hashes": [
-    "d0a04e928992cb7b767d21a048209903e4ac91d49bd89c632034847a777091b9",
-    "43bddc607dd6969d4137bb71b4203d5dbfb8f5bd980c8dd2cbd3ee75cf612858",
-    "e2a50e974027b9511e60db42e20e7679025d62f872ad6d6f15487f0de9755ce2",
-    "feb8f92237a75372f71d6a008822b07c5b5e8c51dc33c68f416824001912432a",
     "2a7d7454a19106ab84441cc0a5b34075718426448dcd72c2a645ac87422575ef",
     "0258bab89eb5c040c6d645c51e9391aba83259860edbb157c542823fc8df3d4b",
     "025fbbb2933a215438c9cf976f491fea8bfec6b23fdb683ebb937d5d3509f129",
@@ -8002,16 +7998,13 @@
     "313f7088f717b89f4f5b79fc15e86197f9c59331de6a0bb4d460f0eec8e0ba49",
     "e3885aca55ef73fd4e72353e0b2fef92b9ff5bfcddd6dbeaf13af925d162ad63",
     "7139759108d5f6c15b64d908cc16a027e0a61652804cb9ffe7b5e94396489887",
-    "20577af3668d8312a60bba1fc78deb80c8b1a35d1007a633bd73377b688fa992"
+    "20577af3668d8312a60bba1fc78deb80c8b1a35d1007a633bd73377b688fa992",
+    "fd43b55fb7208900d27c72a1667d0e07f9ca67d426797a4e9e8abcfa29f86632",
+    "6b6f994c5d0b113386e2ad2e9f0a0395f90231de0f6e44e9fe5c7ab6513e8f6f",
+    "cef7159c8af843dd5d21f44aaf9171d7e984cb445af57ef1fb591eeb95fb86a8",
+    "1ca5cf112a55a6c60e39177d615fd5c1350d52d719a12f222989303b9cf52a21"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketWatch",
-      "title_en": "OpenAI is the headliner as Wall Street anticipates a new wave of IPOs in 2027",
-      "title_ko": "월가, 2027년 IPO 시장 재개 기대감 속 오픈AI 상장 주목",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&mod=mw_rss_bulletins",
-      "ts": 1798548288
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHILE SAYS THERE HAVE BEEN NO NEW SPILLS AT ANGLO COPPER MINE",
@@ -15004,6 +14997,13 @@
       "title_ko": "스콧 베센트, 자선단체 기부금 사용처 공개 강화 및 사기·탈세 경고",
       "url": "https://www.benzinga.com/news/politics/26/12/64498604/scott-bessent-irs-push-charities-to-reveal-more-on-how-donated-money-is-used-warns-against-fraud-and-illegal-extremist-activity",
       "ts": 1798630217
+    },
+    {
+      "source": "WSJ",
+      "title_en": "The Wall Street Again Faces Trillions of Dollars in New Issues",
+      "title_ko": "월가, 수조 달러 규모 신규 채권 발행 홍수 재직면",
+      "url": "https://www.wsj.com/finance/investing/the-wall-street-again-faces-trillions-of-dollars-in-new-issues-61a7bce6?mod=rss_markets_main",
+      "ts": 1798630371
     }
   ]
 }
