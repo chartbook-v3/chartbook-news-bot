@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798650218,
+  "updated_at": 1798650373,
   "id_hashes": [
-    "2859be7f5ba35ecd238bfae9653bfbdd0d3ba9c06e4831a8071f67c81213769c",
-    "3344757f32e1fce9d140b8435839411839e9bc2e2518241fb70b21f5eb17b942",
-    "46c695203ca9319fb94d948d974424adb255223e000db1d4d14bf06a060545f4",
-    "681855b11c48acde450db5bf0c3273a6256ae20844c7fa9a17bb7949f68c2980",
-    "1cb167a89998d0d0cbe639b1df219f58901518834ec0f16fa9c1fa877d5ad749",
     "ee424bcaa6d41b043907b4ee125366047665cf7d0482725a47ee74dc893e53cf",
     "c49cfe4d8a8c32a0f2ef32a063783348986ef12a4dc3413db8a23a6f56c89c04",
     "8b561606b7088a828566ee607a7985177116f4592fe1f232ae620f5f869282e5",
@@ -4000,14 +3995,14 @@
     "274c93ea8e5362ee57c4b43cba647cb9321618ebaee86c47e6e163af12463716",
     "dd37f97425fdce8ef3f065f490c99b679a3b662bd5e439ee3a35db290ae7abab",
     "9d601dd803d8c7482382921836c88c264c17b9a1073cc688c486bae96fe201a2",
-    "ae8daa9ab77f12a91955eaf2d6c21cd3049742d29c4f19ab106c22a552f2f2f3"
+    "ae8daa9ab77f12a91955eaf2d6c21cd3049742d29c4f19ab106c22a552f2f2f3",
+    "65c11625a95ad9cecf831b11ad7ff07d08ec6259e479333a6f0e55552bece089",
+    "58b25adfae75cf1f234320329c5c728b7864a6bca06a28c95b442e2c78440ec3",
+    "7f16adc3b7c91e11755a71d8ef42cf16a389c73800389c01ecd9a92cb487e492",
+    "2d5eb43c783eb9e59fb5358ad7b3659865aead70e133f497b8587e6f44a67d78",
+    "ecaead23f25cb89538a854c9209b72b4db69b5e4140a8f37a25a23395b5edf85"
   ],
   "title_hashes": [
-    "32ff534244bac899dc7f78f0e55b1933ff08a0e6ad4ad68c1ed2073143a49f43",
-    "a233908087d1a2078018a4529b4147ad59d8be229578e90373f028ea19de4e85",
-    "2e129b4a2f085c235ab2967a223c00f598ad2f120d995f11fff5df2ba5f41917",
-    "35d22954645c9f8c5e1583de55fb08f1d65c01a8ca13fb45d797f1248d91d746",
-    "a89a200ab2b2a839ca562bbea49065836dfe028ff20f7d9c49ae5f731f7b8096",
     "7ff8a5f92a32e4ec8fc2216e28a1333007eed4ec0f8b8c9bef36fcd2310a0862",
     "cc5bc5ef7c26ce43b0ea5b8f2a0563f87dd5371915c6655db1cd93671f80ff0e",
     "be56000145a64ef485301bb64d145a998caa2322daeea2f7ac5f8fc32fc48f60",
@@ -8002,16 +7997,14 @@
     "ea05b5754d198b6cb0621ebc494845b97eb42794cf743cb454974e0d7ec0c287",
     "e2aef882a55b9e209c2995f3ee31dbc187838ce9c3b92c8544a7827d296f5e7a",
     "0854f64ef5c786cd49f46bbc34301bc825b4c17f99a5ab003b218caad47f4135",
-    "62553844d10ed821c9b3fa10636319bcdb993d01bb79203a6f6a9ecb1e072699"
+    "62553844d10ed821c9b3fa10636319bcdb993d01bb79203a6f6a9ecb1e072699",
+    "3a40da8ebe351de5425972ccbbba5b1aa109333c68f0af2204e922361f1fac9b",
+    "c1db35183e660e0be1c681222d9003b56ba09be8731752301c0e5e44d1f1c430",
+    "295f29dbaa765ce860dc6d039285d52e4c9fa22c08edfea72370964767f91acf",
+    "ac2ab34da4f69ac1ebf8755c3e028bafcc39f0ccaed83af8e48726424c9cb49b",
+    "d48c4caec26ceb20bc6e8d0caf51d5d2261b3a4d588642135d7360ff3eec19fb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%",
-      "title_ko": "NYMEX WTI 원유 선물, 배럴당 78.93달러 마감… 96센트(1.20%) 하락",
-      "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
-      "ts": 1798572713
-    },
     {
       "source": "Benzinga",
       "title_en": "Okta Stock Jumps Amid Google's Cyber Intrusion Disclosure",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국 인텔은 쿠바 정권이 여전히 깊숙히 자리잡고 있다고 평가합니다 - CNN",
       "url": "https://www.financialjuice.com/News/9911924/US-Intel-assesses-that-the-Cuban-regime-remains-deeply-entrenched---CNN.aspx?xy=rss",
       "ts": 1798650217
+    },
+    {
+      "source": "Barron's",
+      "title_en": "Warren Buffett’s Legacy: Wealth Management Pros Remember the Oracle of Omaha",
+      "title_ko": "워런 버핏의 유산: 자산관리 전문가들이 회고하는 '오마하의 현인'",
+      "url": "https://www.barrons.com/advisor/articles/warren-buffetts-legacy-wealth-management-pros-remember-the-oracle-of-omaha-68cbb216",
+      "ts": 1798650372
     }
   ]
 }
