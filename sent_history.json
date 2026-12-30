@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798669435,
+  "updated_at": 1798669596,
   "id_hashes": [
-    "c41dd3aa92cdb22304538f46402a2d9509e512f930f136d69afb8a7c96c49e24",
-    "36f8e625520b4888546ef9bfec3ba4122125ad027784711f752e455a4c1136d9",
-    "4c4d85a64d2f272392de9228629693398be0697324632ba89163dd0abe194a2e",
-    "7c57759b04cb05088a848baf5104bf8dc3cb463b38f4262bb3f53818d3be4107",
-    "a2e6a4b572656af04b4044799d3d40a324e62729688dc9bb8540c7c459815c74",
-    "2298bec0b94e46a6108205ad01b4a0bb07c66c6ffa86d92bdb9ad4613b5ce570",
-    "046df377e3eaba2de794245ec0e7337bd690d8c6ab63deb8860cf6c3b002561c",
     "c1cbe559236cf4384ed3bd3cdd16e4eb13b8dd86518ba2f203222552b3c4f608",
     "2cbcd4dc50c5bd5234ddb874081ce55ab0034f08e64400e7b11fbffe91075636",
     "a2536ca8aa639013d677646ed39ae279e864cf783217303d8d59790c1129acf3",
@@ -4000,15 +3993,16 @@
     "ba99eff319d249e84310ea6cfafa21a5923a45fac7b7ee94afc658c3f671d060",
     "8572a7fd7cafe4622b987362d7a8fc02295c400ef9a82646391a55366ded581c",
     "9d0e6aeca7e1f618b6e2c52a93d95292f644d64ba9db30045048b0a5e79e6cb6",
-    "6f29925a431e20e149767cf08ce2c6dd3b9d619dbd7f865e61b86f4da13ec1d8"
+    "6f29925a431e20e149767cf08ce2c6dd3b9d619dbd7f865e61b86f4da13ec1d8",
+    "d1125542eb476fe0a6ad8d48c7b472c5f610e1e2c0476523e78ec0c8b5c45a59",
+    "fb308e863630422037f687354584fa1a64f946061fefc3a439ce479214680ad5",
+    "96ffddb1b813c748c4401fe803e3a50c491ba585b9a52ac1ca9311a96ddafedf",
+    "5ee8a21492c12225b202b3c298cdcda1f44e540dccffed142137d563cb1f3cd2",
+    "771768c4a84302ca2c1ff0c3e29430c9ff522419ac2e52ef4c10066fc075ea43",
+    "26d0cf150e6661aa3e494cca63fe490725c2d02e031a9cbdf34c08d749ae9ad2",
+    "fe86f9afd7d4a121efb0f3dce8f87a72c27d73115bbc9c1a064c6e1ffec00ecb"
   ],
   "title_hashes": [
-    "6a5705632f33971a90fac10c8f5996b5f801564afbfaaee8cad9cf00e47cd4a1",
-    "b6f53a18d672273bbc4b7195a194a429b8e2650bc7dbfb1d0a951401b3efe6c6",
-    "da7e63a5a82c3cbb6b59116cadc67b3322b198b890157d95fafa1f29978e6d27",
-    "b1c63992b807bb4e5d5946b8f3de4d72389741d2a123507edae52f6cf7895a3f",
-    "fed39cda6f19089711bbb7341b3373b086cd29ee989c1f30747fa9c95e07b536",
-    "44357b58e571b6bf97760c370208bacacf87476a7d1b407bdd7e77bbbf93703c",
     "af06a2a0e02c11585fc2af2b58f0cd147f57852b1fb0e5a7bcc9d867b03c5fa0",
     "4c7ce2d88fa43789bb8b614a3e55071cf5b0dfe8f72866e5070d5edd7af9404d",
     "52797d4d4693be93f31a12adabaaf823b96849767d0f30bdd6efc70c633bb858",
@@ -8002,23 +7996,15 @@
     "b460d7a6ef640af9016327d47fb4387d24579e32892ebcec4f7a5250caf6a460",
     "44f4b03c8561b5ae739f329c40217c2516ef9d443625fcafad63f1f6247e7296",
     "689e44a5462a74d8f711cd9d56844c8587a054747e79cd6e8de8e37f17a0f877",
-    "8170fec44bd196dc0b78518dcf88f6f613b98aca8066fcf41683f31500a4b03f"
+    "8170fec44bd196dc0b78518dcf88f6f613b98aca8066fcf41683f31500a4b03f",
+    "586fcd48b0b5d4aabccd64ff35de43bafc74c1365b26f85cf6b7fc75014ec0a8",
+    "a8a5f323bba1c03144e81a282b3e046c6e3561bd0db0b98db7dc774e981b3abf",
+    "83a012b61650f99f02e540576a41197a86bf491583497bb074a41feebe892f01",
+    "d50c2a8f328c3c672f7012acc3ac4e138bf7c5f8870204cbd404e341f57fd675",
+    "8beb967b0da85a1c34ad7a4f483824ff7f1d53bfd6bce0b4e57e80add53d2c24",
+    "a687e884f781815d4b88c573bc8c958c1e10ef2bd1cb713592957b8dcbe08ab5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "네이버로직스, 딜리버스 인수…AI로 경로 짜고 도착시간 예측",
-      "title_ko": "네이버로직스, 딜리버스 인수…AI로 경로 짜고 도착시간 예측",
-      "url": "https://www.yna.co.kr/view/AKR20261229168300017",
-      "ts": 1798589074
-    },
-    {
-      "source": "DigiTimes",
-      "title_en": "Unimicron resumes full operations at Yangmei plant after fatal accident",
-      "title_ko": "유니마이크론, 사망 사고 발생했던 양메이 공장 정상 가동 재개",
-      "url": "https://www.digitimes.com/news/a20261230PD200/ic-substrate-inspection-labor-management-training.html",
-      "ts": 1798589105
-    },
     {
       "source": "DigiTimes",
       "title_en": "Figure puts 400 humanoid robots to work loading dishwashers to test fleet learning",
@@ -15004,6 +14990,20 @@
       "title_ko": "외국인 232조 팔고 떠난 韓 증시, 반도체 독주 끝나나...큰손 찍은 새 주도주는",
       "url": "https://www.fnnews.com/news/202612310717082132",
       "ts": 1798669434
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "可转债市场2027年将迎规模“大考”，高溢价率与信用成定价核心因素",
+      "title_ko": "전환사채 시장은 2027년에 높은 ​​프리미엄 금리와 신용이 핵심 가격 결정 요소가 되는 등 규모 면에서 '큰 시험'에 직면할 것입니다",
+      "url": "https://wallstreetcn.com/livenews/3223813",
+      "ts": 1798669465
+    },
+    {
+      "source": "매일경제",
+      "title_en": "서프 에어 모빌리티, 튜볼리 인수 계약..최대 3070만 달러 규모",
+      "title_ko": "서프 에어 모빌리티, 튜볼리 인수 계약..최대 3070만 달러 규모",
+      "url": "https://stock.mk.co.kr/news/view/1226059",
+      "ts": 1798669595
     }
   ]
 }
