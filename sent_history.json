@@ -1,29 +1,6 @@
 {
-  "updated_at": 1798725815,
+  "updated_at": 1798725968,
   "id_hashes": [
-    "be9c0f71de25742eb691b6f76f808f2ce7758a882b95b79ba3dfa0fee4310520",
-    "bdf6c2a8d09adc754f81736f90a955807759dc8e89ba821240d97d5d7b55631a",
-    "450ac411b90437acfbfbdea655b85b759a4e2f295c695227442fce107e9f2122",
-    "6367d295d9f1dcd515b6f89c5febf8f71a2456f432dd4ca54ed983939f1de151",
-    "01d722866658372a6e1993576b01a16f188097f84406a11c51b8178a99733d77",
-    "aba5428b57a2e0a1904b111bf2e2a0123d6fc5144ee0444bf4eb71ea00a9dfd2",
-    "42dd1b5d31e93be98c510329a41f70dc2ca281240ac8fb4eff60ffd90d684c1f",
-    "820d8fbb3d2432b586dc34c9c4a854fe99072986d752429dd3aed074ac57d456",
-    "f7853a7c698ad70cbee4cb8b8ebb7d3da573227b4f6d34179fdefc823e98eb16",
-    "4c698b4f4c7aa438365c1e0ca5414c0f3a017109a221baf5089cb38c3b00cef9",
-    "66b3394fbfa44d174a325830e278b3d70cecba74dcc45a67bb565ef47f6c8523",
-    "5f405c6f18397eeefcfc26ed16721f19a59157984ddae3940599ffd7f09ce093",
-    "444af9d4e6a21dd993273f2221fedbb3d5031cc10553bb7c1af172bc04415770",
-    "432b25b0594ce2c40483b7724bbabe1b4d1b7d562db0360eeb4ca89f1deb44ec",
-    "58abf264c50278843bd6bb8a21a7a62b74f7982ba5cc3cff25ab35fb391ed5e0",
-    "2df1baab778379db8acb10559852e0972a16243f84b302ac15f846b9d86c52aa",
-    "0d52aafb0ab0c4969a6562aeb715888b46c40b75547f766a1d69f12392ce1d36",
-    "16cbcd025c75adae153c5bbe39199e8be77f1d2423fad7ec9132b5e6e8959b83",
-    "cea262a939040daa09049a91f844eb7c51226f8f36fda65cf9778ab6c2d2b375",
-    "08fcbef1a295bda8da59347e9b7efbb0c29e17106fc799805baa03e6f8d717f6",
-    "02f62f1818ce87675d27dcd4e2e0725601a4e222970cb4c87634d2667b86d016",
-    "768e5ef69dc69d064a6fcc5b0caf7cb046f6d47c8674e62cf7ca8148dc08b740",
-    "d898c7943e244cb97406c41082f31088d7b40f24f95bc42a9b17be9f604bbe96",
     "644074897c5caf423655d38090b0601ceabcf7aa457cfd58b9d0a095311714eb",
     "ba6b2ad4cedd0d9059919f5d6eee7cb003690e3b8d1b54af1d6a4b56dfc136d9",
     "e0a1e9b250bc6263cd991ade7939b29314258a39fd229906244e60c534b0d387",
@@ -4000,18 +3977,32 @@
     "566c273a931d85a3f06e6bdbf1d0a167fa6f2c3baea6174ca3169d1b81d3bc90",
     "f908bf721d2ed50efc0ada317b604f5ded030d0d93513d111a78ec371ee4c210",
     "9e9a263fec40bc830c7993c4ebbde3c4d4791a9744391128ff9f06fefb993419",
-    "fdd00e39248ee641bbea7eb98e080e8bafa63167925b6561be53f6aa14949e97"
+    "fdd00e39248ee641bbea7eb98e080e8bafa63167925b6561be53f6aa14949e97",
+    "3fe63bb191a3d2cc19b0fa45d8d03d3288d5930c6de43d3fc3e1c571fb1feb0e",
+    "0c0bacf9922c0f726d55e07ac73c30638d213b382fefc125f88b7b04ddc477c7",
+    "867c8aa775ca3cbb037ba40db30836b216befc614d67cf64b828e40122514360",
+    "40ef72d512f168b001092e6dc298f9920f2105a6c4085fb24bd67bfae3a46698",
+    "a28942ac9a6d33dec3dcb4228e08f9fda81b52e15789e5b558b05f7fb4cbbaaa",
+    "e0278ee112cab726bc1e76bf061b14e96a85b225663797b5026d95428d647278",
+    "38470d42e93fa03747d2393fa41dff518c64eda9f15dfad79658c2c62a98ea3b",
+    "6043074a1608bb3c1234eca7c95ee076d204acf3428def45581c15e9149f131f",
+    "04a9f8940f58350e4a7dfa97e4a8009774d4bfeb8d07c096e4a677b731c39572",
+    "49624ca0288a2fa9a9d4f1f89427b5fddbd3fcce87f42a4611d7b796f4833cb2",
+    "1fbf24d61022551c9c2a0106df9cf02a5c9196deff8c3af4fcb67d771dd261e5",
+    "23542852fa55c4de729bdb5df70a70c8ae2c4fbc416cb29df82d28630a53605b",
+    "dc00a73bf6d30e53a3fc2ea7f207984261711e944d9f7831b65d1e655d72e1eb",
+    "7fcdeb9f14074e6388d04f32d323ffca3a1db3ac5b56cc685fc86b124b0ab099",
+    "7c8bf283f8e2d9714e7b2bfa79a58868096c13a20d56091276b6c13435049d4e",
+    "b99d3f3080d1eac65162d2ecc6ef6a9dfad8d06664002a294625624aec01cc7e",
+    "4d838d784c061d622bda0b6b60bae98319ce818d40fad80201c8f65e897d2bac",
+    "1be135d39ca732495cebf06c8f7b65dfd5a680e58621ee7a8684df509bfc8ec2",
+    "f886a5b9c2e4d9b0c98e201dd05343529bee779fea3e13f88d151f003facdbca",
+    "168e35e5240753d55404bf6305bc847d9bd0e1e81a02e4fecc26eaf2887163d9",
+    "19fe05f3821e75b9a9b850923c1fd40b14fcd059a9a2f3a9aecfe1455b23b9c3",
+    "3f1b16a8bea68eabd500a03b4a3d7a5b16ca3558c780d3cdcb9b056ed411112b",
+    "b71c13ec585de139238c5ebb1be45b19d026a847eb6c916d6bb3fa334b6b18d6"
   ],
   "title_hashes": [
-    "a2315a601458f6629654ea0aafaafa139e65b4ca69e7515500f00a1c60bea88f",
-    "d777912be40e722e04c4a0f4dbfd513eb0fe59eb2dcc023469ffa534aa8b0721",
-    "6ecef5270dbc121eb8416a6e91ab062a4239ddf62fcafa1cec938022cea3c18a",
-    "b4c8aea1bd0646253e65a00faf9fc0128446cbde03a7b4b1f5dd681ccb293847",
-    "9375849271a9c859d19b3e6056df7de8a7507762c46c2a0b1b75f96359a4b0b0",
-    "1bd0e0ba2544ead866049687f3d8348309eb037088cb0ca29ffef776cfba9259",
-    "26312dcab1a89d118ad0924faa082fe2d6df5559411d71cf694ff596c14dee43",
-    "f2ed795adb68fd75a11a550d70ad0b83dac839475c11cf67692dbfe2c182ebc3",
-    "93d320978474aa69c52c7f5db03f3905e3db6fc6359851e93602bb2047837bd9",
     "5c979979528a51a5eda49f874d55a0117a9e90e68e23a9b940bb10fc512da925",
     "f2f85c5a19a7ebdccc453a20511d5ccfabaa994fdf5eb39e3e953bcdcd8f338a",
     "a4f37b14a62f01dcd038afa22660556c3dda5820b290987a1b7431341116568e",
@@ -8002,23 +7993,18 @@
     "889f98810a19ce39edceb67616bb8dc13be9f96f25a019904f3a98989804be98",
     "3e66fbf8de498cd0527921175d4303fcc4101535f155142fd85af6bf93312639",
     "614b198ac1d0a6c8fbad08fc0c1ab3630693f31f2f306f4a4c142481d17653c0",
-    "845ec47b68d1d333c58d8a534704789c881980b3884a7ceb874a11fae00adbc9"
+    "845ec47b68d1d333c58d8a534704789c881980b3884a7ceb874a11fae00adbc9",
+    "d12277d17764eced9c982c863d40bf139eaf9a5f6d51306082af85986fdf3f0c",
+    "9b7f1c9e79f4e40bb7a6911b8683ef94a4f61700fb6af4b776a0f7fdc5c6c844",
+    "74615157ebee62f491c61cecc3d11d9f5f4fc835edd531633a09324c863b9328",
+    "994e94032fb28d4705ed74bdf59717fcfec65b66969575c389b4b85d7aea99e0",
+    "2ca93314081d64a994e624012b42307562b217f967d441ae5b207f98ba3d253c",
+    "489b21793fd6d3fba4ae57f86a050e5fa9e19ea0a8a4a840b04e419a7816d7cc",
+    "b7c9ddffaf7e96a4fcb9cf2e24e92a4d8409fb4186841f02ef3e75945c30d9cc",
+    "b4123a8dc9ec963ca760947f0859774f6c200fd5a5d06bea30293aea77ec1028",
+    "2c7d357b0c43e40704e2f8d46684d933e54f6290ea57fb87aa2a820ed1af2e92"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "OSTERREICHISCHE PST S/ADR by Osterreichische Post AG Earnings & Forecasts",
-      "title_ko": "오스트리아 포스트(Osterreichische Post AG), 실적 및 향후 전망 발표",
-      "url": "https://www.benzinga.com/quote/OSTIY/earnings-forecasts",
-      "ts": 1798632149
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "Sharon AI signs $920M GPU contract as it replaces BIS-terminated deals",
-      "title_ko": "샤론 AI, BIS 계약 해지분 대체하며 9억 2,000만 달러 규모 GPU 공급 계약 체결",
-      "url": "https://www.streetinsider.com/Corporate+News/Sharon+AI+signs+%24920M+GPU+contract+as+it+replaces+BIS-terminated+deals/27525135.html",
-      "ts": 1798632214
-    },
     {
       "source": "FT",
       "title_en": "Germany blames Russia for foiled arson attack on key defence supplier",
@@ -15004,6 +14990,20 @@
       "title_ko": "나스닥, 클리어원-코티젠트 합병 법인 상장 승인",
       "url": "https://www.streetinsider.com/Business+Wire/Nasdaq+Approves+Listing+of+Combined+ClearOne%E2%80%93Cortigent+Company/27529477.html",
       "ts": 1798725813
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain — telemetry included hardware details, timestamps, and chat URLs with zero exemptions for enterprise customers",
+      "title_ko": "클로드 데스크톱, 서드파티 추적기 'Sift'에 채팅 제목 등 개인정보 무단 전송…기업 고객도 예외 없어",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "ts": 1798725838
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDI-LED COALITION: YEMEN'S HOUTHIS HAVE BEGUN DEPLOYING DRIFTING NAVAL MINES IN SOUTHERN RED SEA",
+      "title_ko": "사우디 연합군 \"예멘 후티 반군, 홍해 남부에 부유식 기뢰 배치 착수\"",
+      "url": "https://t.me/marketfeed/1103280",
+      "ts": 1798725903
     }
   ]
 }
