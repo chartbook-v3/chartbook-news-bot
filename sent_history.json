@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798721006,
+  "updated_at": 1798721158,
   "id_hashes": [
-    "251475e20ac6b840e3f22734a80fc49fc49e05d2744c7bc8dee069715497a522",
-    "27f4a8c5095e522fee31b7b542e419abde3ae5599797d3067138b28b3970c2e8",
-    "ad0edec5e8354f6d4ca169e8877fc0570489636ea0b77d63db3bf703ba8cdefa",
-    "52b60cf62c3adba4fe9e668136b7e66bccc1ef1099609a6a33788d59fe4326bd",
-    "09eabbc4f2a29430990c3c1eed18dd96f4d89d76757d382b6df954d56da92753",
     "00eae42794772cf3488c681f850f7456ad9c22ce9fa1b31b2df3989c61ce9c85",
     "8bec8bc671a88e4544779421817493fd83c1fe6960d5144e4c5b8f47a87cd823",
     "de255734dd08987aa1a4569619e7b4172b3da359e8356b33ace0b591ef08a50c",
@@ -4000,14 +3995,14 @@
     "cb4f722d3bef7961602173ce0f70f3554aadf5255145e353ef5c02fff4d8751c",
     "652c6edc60b8dfa36140ef7a91dec320e41f4377cd6a54be28a5dee89279168b",
     "a5838b88792b46713918b2cd92c30c82d4b63c43d5e5626c90e30ea6cfc9ccd1",
-    "cae29fcc53e323139745c7c50a4f8c91eb63ef7f20e1332f7250b25c4f9014c1"
+    "cae29fcc53e323139745c7c50a4f8c91eb63ef7f20e1332f7250b25c4f9014c1",
+    "be1b619084ec4fb762bd8db0fc356883dbccfd287e7a0965f54f6d4fe470a750",
+    "26430ec7abab14f4145aad8bec4e4779995122f55f461d5814df882f0cd6db38",
+    "43beab82964795e320a518af76f47d43296f8c0b69d7913f9e316df1210eb9a6",
+    "333cb63590faa5489d72bc8fac311cce8b18cbe2d21bff82d6ddaad4a8336db6",
+    "8c5c686108e127cca004f7119c9da9ff06cf18f33f347c4afa60c41a849f52e0"
   ],
   "title_hashes": [
-    "e8d28865f94f6d857cf4150547d3d4e16b98b3fa70684c343fea9157f23934b0",
-    "4043d9ff70b69bc1d226e62b17a5b1d2431b3168ba5502b1bfa7122afafbc9d1",
-    "ccdb214dcb02c1143619cfc233b6d7cdff102d3031c14034b76e9e13daeed8f4",
-    "5a5fcd77437e7391dc0041d35c8aa935ed60d4f44075963d9013d9617eee994a",
-    "e775fe5f276b42861ab1f463b9e060e7197c3c72a72158159fd79a2d3b74a762",
     "201ed6a51cada38d33d98ec06501c46b7f62b6b7a939cc4204a9f8a511bf64e2",
     "995abccc88607130e5d2cdd8fb4e6df11e46f5d5e1fea3a5321c5f3299b747ae",
     "4ba0c50e7b26c74c6f87ac6c4850e1527e707b48d450f2a0b95b07f0633d0fab",
@@ -8002,16 +7997,14 @@
     "235327a017b2f34ac73da65a12a6004cd54febb594c3fd89208aa067b432cee1",
     "7ba8b6c04a6571d836f77c0591b9ab6dc8281849a835241e1d6804f9ac62b200",
     "3d09524768b06c1243c6be6ec0e52bc65539a4ca8023d79850aba2d6779fb072",
-    "6ecec53e76b5c867e7b18eafa703c5abb3467e6a56a0e7432a8950792fa5df6b"
+    "6ecec53e76b5c867e7b18eafa703c5abb3467e6a56a0e7432a8950792fa5df6b",
+    "210c79b0e75347d8689d16a50688e43f055a35666a094707ab2e8df84820a144",
+    "2bbee8a90ead9da9db3327b747bdd8722dfb1340aa8a234504ad659bfe37f2c6",
+    "3dda14bda4fe9e2133e86d1e7f1a2ae09ad4c5e9f9de17a81a4999a18caaef50",
+    "ba01a2b2c2e6ecca5c3cf60d1a1810fc39a86da6d6a2f7d9a197b7dabe0e48f6",
+    "1d3fd50eecd4641c930d6027e03c8dca45284cef524078e0302f0bbc08bd2716"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디일렉",
-      "title_en": "HD현대중공업, 노사 간 산업 전환 협약 체결",
-      "title_ko": "HD현대중공업, 노사 간 산업 전환 협약 체결",
-      "url": "https://www.thelec.kr/news/articleView.html?idxno=67633",
-      "ts": 1798628984
-    },
     {
       "source": "Reuters",
       "title_en": "Fed minutes to detail debate over inflation, longer-term economic changes",
@@ -15004,6 +14997,13 @@
       "title_ko": "러시아-우크라이나, 벨라루스서 신규 포로 교환 완료",
       "url": "https://wallstreetcn.com/livenews/3224383",
       "ts": 1798721005
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TURKEY TO ALLOW DUTY-FREE IMPORTS OF SOME UKRAINIAN FARM GOODS",
+      "title_ko": "튀르키예, 일부 우크라이나산 농산물 무관세 수입 허용",
+      "url": "https://t.me/marketfeed/1103270",
+      "ts": 1798721094
     }
   ]
 }
