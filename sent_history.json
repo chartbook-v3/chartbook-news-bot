@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798685527,
+  "updated_at": 1798685692,
   "id_hashes": [
-    "c6c465897db2acc8d875176527667c45a30173b0d2d920f34a979db28896539a",
-    "e13f8baf5f4e6bb81c3aa83606038a0b9a8f1d92866d282bd3bddc7eb39ce937",
-    "dd80a8c0c1c020729ba9468de3a210a6173b116423701d4edd47bae75bf74f95",
-    "fb15eb26f6db4b92660bd5b17d40f91b4f53484216891cdbbaf5592e163de0fe",
-    "7d1f94e11e81ad16543f5d183bea530deaafecd2e157451c267a673569975b5f",
-    "51dcb83ece470be04e0854eec01a5b55b8df4213aa37fe31110dfb589c465810",
     "c711160dc71c193e0152980c3fe9597013d6c29eb30fc65f8ef83ba871fbb56a",
     "547357a45aac2dd465effbe02aef236aa896b9435f7459fe4ab2f2b12b5e622d",
     "9e4f0a29bb1b1988a668900d54c12758f21234f816c42680e476159e77dbb98e",
@@ -4000,16 +3994,15 @@
     "2e5929c853a5c0031c8f4d280fb9a4e2023bef76f5df726f48abb5a031333343",
     "d36bd3b11708c388a26f6e4670e81803e761594f79349ab1b115f243d35c0e22",
     "9716c0b865d5258bbeade0bce39f1c9f7b17196620f56ddba5124e3f0f70c412",
-    "c2dc1a4e835ba881b25e2297c0b3ec5c7bde7b29dff8ea58de26f2201ac82448"
+    "c2dc1a4e835ba881b25e2297c0b3ec5c7bde7b29dff8ea58de26f2201ac82448",
+    "8d3614895e8dbac24a26077f532411443c1123507af1225ebc6ac8a4d5c26017",
+    "3cd54a8f2119754ad6751af1261fcddd5cb0cc33f2d74ca57aadba61979a6450",
+    "eeab569214e51f98a16dcecbf17d556328ed5c19d24247735722bc8de46ed1f8",
+    "3445d4cba849be7b1047289c718bbc0132971b3898fdc0abca3f784a6c6b66ba",
+    "d108109c84409d401cd72ecd3e2bb45f6f57c4db73087b59c282e1c9bf42f735",
+    "1d2bf1b0a664036dd37d8a811b8d5573fca0ab8e4db51cc80212a1945eccb365"
   ],
   "title_hashes": [
-    "7d87202879b7048bd9195a912ffa644f98a6cf4930a76951c99c9272276270f9",
-    "1acea0164f088cabccb68d6a9632241403cf5fa377e69a0a8f9393998d7744c7",
-    "6ab1a58c916f4d760dbd58423a991d96d01887dafbe4ff1728fa1e1c16038438",
-    "d43898000e3252ca25ed441b6499085e1f853f7bf5b5f4c903c20e8a196c36b3",
-    "6333ccf57ed73081cc0afaeefdc65a8a8aa39a95a4eb028c07838f8bb3b71c9a",
-    "680c352b9f5f3d3dd6554c5aef036025ab5d113dbc95c5b828b7cf117f2f18ba",
-    "ee4175f5f972b0568a38f498f689c4fb8ad4e2b5e9b70e4933d03fb5b5e627c2",
     "daa39650afccffc4bf25643c8e9eebe263b31f8f0ce9353092d6e274141bdd2a",
     "d64f866128fd966380d0e09163048e3c47b5bc599957e23e34fc088c796c7b1c",
     "4ec5a0d98af76cf67c4e5d35d293cd9000549915b7cce07bbfca0d9d2c9a18bf",
@@ -8002,30 +7995,16 @@
     "e2759b9f1bb6358454e9d3bd5f2326a4df9f6f9f1e9eacfed39ded53e460f710",
     "1946b4345278aa3398e225eb45443d370996cb0aba0fe87f4ca2f2c1cf1640a4",
     "92d2fddc650a994485e1aa6392bb3a76be949e255e5be8b74fcef8f03fe545d1",
-    "48fa6d9edc0cf052403149f3dbe52f633cb539f10b629786ab3a875c2a616813"
+    "48fa6d9edc0cf052403149f3dbe52f633cb539f10b629786ab3a875c2a616813",
+    "b6b5dcdf097acbc2190585a0c28fbd71333e3e0e8e857993c55127a1c2043197",
+    "bc92ff0ca74014e2e7581e700c1602eedb349c78275080306a6f368cdbaa1ba7",
+    "836e04f52d0baa48eab7a803bcdb2859f2ac5b6b0d22d110d5d907acb25ab289",
+    "d310802a8d6713f7f77c8417bd57f7e57e6c009f519086000389667e94cf533d",
+    "a27555a327af8efa90c567639178bb91893916d549560f2ebf48e74d73c7fbbd",
+    "5cd46f2b8ceff5e7e929c25b06e95572c82e2d4fed82453aef9139dcb7bb7ba3",
+    "b9548b1e113690c2f3f45b7ab11816b48f3b39af8f5f0844f1775c739d767a93"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Congo's cobalt export curbs drive battery makers to rethink material strategies",
-      "title_ko": "콩고의 코발트 수출 억제로 인해 배터리 제조업체는 재료 전략을 재고하게 되었습니다",
-      "url": "https://www.digitimes.com/news/a20261229PD220/cobalt-congo-revenue-2026-price.html",
-      "ts": 1798599922
-    },
-    {
-      "source": "StreetInsider",
-      "title_en": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-      "title_ko": "한국은 네이버의 110억 달러 규모 암호화폐 거래소 인수를 막았다",
-      "url": "https://www.streetinsider.com/Reuters/South+Korea+blocks+Navers+%2411+billion+takeover+of+crypto+exchange+operator/27524593.html",
-      "ts": 1798599925
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "고액·상습체불 사업주 27명 이름·상호 공개…신용제재 44명",
-      "title_ko": "고액·상습체불 사업주 27명 이름·상호 공개…신용제재 44명",
-      "url": "https://www.yna.co.kr/view/AKR20261230078400530",
-      "ts": 1798600018
-    },
     {
       "source": "연합뉴스",
       "title_en": "경찰청, 치안산업육성 125억원 펀드 결성…로봇기업 등 투자",
@@ -15004,6 +14983,27 @@
       "title_ko": "中 12월 제조업 PMI 49.5…중소기업 약세 속 '경기 위축' 유지",
       "url": "https://www.yna.co.kr/view/AKR20261231077300083",
       "ts": 1798685526
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "中国财政部: 调整对原产于加拿大的部分进口商品加征关税措施。\n\n继续不加征对原产于加拿大的油渣饼等的25%关税。\n\n继续不加征对产于加拿大的油渣饼、豌豆加征的100%关税。",
+      "title_ko": "중국 재정부, 캐나다산 유박·완두콩 등 일부 수입품에 대한 25% 및 100% 추가 관세 부과 유예 조치 지속",
+      "url": "https://wallstreetcn.com/livenews/3223895",
+      "ts": 1798685628
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야",
+      "title_ko": "\"제조AX, 아직 60점 수준\"…매출·이익·경쟁력으로 증명해야",
+      "url": "https://zdnet.co.kr/view/?no=20261231114024",
+      "ts": 1798685686
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "평가위원 명단 유출 의혹 여전한데…시도·새올 수주전 주목",
+      "title_ko": "평가위원 명단 유출 의혹 여전한데…시도·새올 수주전 주목",
+      "url": "https://zdnet.co.kr/view/?no=20261231115201",
+      "ts": 1798685691
     }
   ]
 }
