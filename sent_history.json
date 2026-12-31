@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798712878,
+  "updated_at": 1798713029,
   "id_hashes": [
-    "75d5bd0a454c4874231d8b0345bc015541b0bc77e2c9df77a5af2a770efbecd2",
-    "decb4e8115a8383a5cf4956fb6c4f2613dade8f4dc75085aa3beeded51d40039",
-    "734d438a68825b525d2530474d6f07d6c037cfee3a70abb498dc8ed8306858bc",
-    "9cd26fb0cd0e8d9926eb3033f57ba538d709903625e6ca95b8f863023c3983f6",
     "0ce49bb090d77e1e26c9ed75820b9eedd965faf486ea0d5a0d26de1efa0f31f7",
     "57b48aa9d3b3e4afd4edf69ff6ea4d3ff126de282faa6e38494e7fdef68bbe81",
     "5d0e42469342c236302783f2787c46b3ac805bdf5c4e2286185ef22d70fc5519",
@@ -4000,13 +3996,13 @@
     "d116853ac7d33c968d0d4117caa23b76743969610f4ee686fb0082ca58f76e78",
     "f9d7dad67b7a1d703d5a8b7283ee79a4e90bfbd15132d9382a0deda99a571eed",
     "02b8b8d8cedb73d4e2ec264e43816263ef5d4991084f50c1155aa71834760afa",
-    "86e225cfbdc6fe635e2529d690f3d20bc7808b0802882f65a82b8804ed735b04"
+    "86e225cfbdc6fe635e2529d690f3d20bc7808b0802882f65a82b8804ed735b04",
+    "36b6f463547df92d7b32a218a8fb7e28b073d103cf5d00f81160852432c626cf",
+    "b72b4772a0ba92494c325a20ee70c52c19f26757c69a0c51e53a34dc34e6aad2",
+    "31928cf0bafbde147f3e05e8f22cd6385a6eb792625b7ddd186355082185a95f",
+    "0a11008c98a03276ea671d4bca2abc5b42713a1a274ed32c67c8cb8ce14af714"
   ],
   "title_hashes": [
-    "feda6f3e22224a66e1e844195fcdb382adffe4214f081845cdd9b9bddf44f834",
-    "ea235e924db9d0a4a88589a7ae3a9e2248f953279c4dfef5998d313972b8af50",
-    "4ff8958217d5a76bb61c8f56e1a66faa68e376a6fcea1c06a2f15d07495f945c",
-    "b435c107e708552b6a238b70e5585a26aac1b4de1a4c34c0c56fffbed5a8c92b",
     "1cad9d04f8c238ee4fc39bd76f9334fb33a3a3969e7b2b741c04dde9ea1bd8b4",
     "a18431128ac5b4526ecb422084d44f3c309522e07193155dcea728a38d0debfc",
     "cb289d6bf20d9661cd23a26f814743cb6cee81aeee833018f8f89a2dbb772432",
@@ -8002,23 +7998,13 @@
     "360cbafed2b32fcd33498e0a91509caa9989f23dba37a10ef4bf33b5d89d9e23",
     "064395a55583557a8986615dd489ecd6e89bcb9e8d537f674551d9c9782975d3",
     "21a537531273fb8d99304e752258a31b9a1c979b7bfd48201ba9dd44de09dedc",
-    "4cd48350c2e6f228479cd61cf7691be86da2862e1e5f8d3f5d3f363217f2d76d"
+    "4cd48350c2e6f228479cd61cf7691be86da2862e1e5f8d3f5d3f363217f2d76d",
+    "f7fe19207182ba9badae825974cb8791d6ab413a4a4f9655f43326ea50850105",
+    "467686131f6b10fd15ae634b64a3f543898bdbd60faf1cd80bc1632484a5f7b8",
+    "7f26259ef5feca05f5fe047006b7ed022e40178c32d5dde71dc1f891b4cf780a",
+    "d7822f2063c31363915a3b35456a7e7c79171fd26be01a03193091bda55e8a0d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "디지털데일리",
-      "title_en": "삼성바이오·셀트리온 거점에 바이오과기원 추진…이훈기 의원 법안 발의",
-      "title_ko": "삼성바이오·셀트리온 거점에 바이오과기원 추진…이훈기 의원 법안 발의",
-      "url": "https://m.ddaily.co.kr/page/view/2026123018214263926",
-      "ts": 1798622857
-    },
-    {
-      "source": "딜사이트",
-      "title_en": "[위메이드 M&A] 경영권 매각, 끝내 해 넘긴다…새 이사진 뽑고도 또 미뤄져",
-      "title_ko": "[위메이드 M&A] 경영권 매각, 끝내 해 넘긴다…새 이사진 뽑고도 또 미뤄져",
-      "url": "https://dealsite.co.kr/articles/175606",
-      "ts": 1798623013
-    },
     {
       "source": "매일경제",
       "title_en": "퀀텀이모션, 플루리록 인수 후속 절차 마무리에 주목받으며 강세",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프 구리관세 확정에 뉴욕구리 18% 폭등…세계 공급난 비상",
       "url": "https://www.hankyung.com/article/202612314231i",
       "ts": 1798712751
+    },
+    {
+      "source": "WSJ",
+      "title_en": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
+      "title_ko": "오늘의 증권 시장: 트럼프 효과에 유가·구리 가격 급등세",
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
+      "ts": 1798712903
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+      "title_ko": "미 10년물 국채 금리, 25년 만에 처음으로 5% 상회하며 연말 마감 전망",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/us-10-year-treasury-yields-set-to-end-year-above-5-for-first-time-in-25-years",
+      "ts": 1798712965
     }
   ]
 }
