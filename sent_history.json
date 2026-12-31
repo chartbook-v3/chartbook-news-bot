@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798760961,
+  "updated_at": 1798761135,
   "id_hashes": [
-    "1319ae86b8d7559e652c19237fb9d863a7fe5e6a9559d1faefa197f64b6db929",
-    "7b2868bace5670e3ff3d87639dc17155adbeefd81e2976e1a58d0b232672ae59",
-    "dc292910b8a9da5cfe03d6cdf23e151587ad25672b303e46b631c8415f235753",
-    "0e50d8acba23eb3adc6c7c503c2dd419f313ea672aebd92d784b6db95cdbe621",
-    "124371912be983578bc91802c788e254e881fada74add99649f88ba78f10dff9",
     "b731d31781f2204f63380dd6fd034f24c3454404ec08af17137522ebb42d5911",
     "6dfb43a36977aa7b762414d6708e9c52c50d9c4c07f9c73813ae00441d7e6814",
     "344ca78b978b3190c988c0b2e0bd74ef7be5e0a6a014bb932428577ed1b87835",
@@ -4000,14 +3995,14 @@
     "6cba3f3ceb6e7b2382d4a0b1c865af26abc351c6d5502f05c3332e0c442b6e08",
     "79ab2d5479c59223e58e6ed487bfc27a283bcd7394aa03386aab45579efe37a3",
     "3ce3f4e8df933f559fd987391ce2728e6e9831d55847a244db35414c6af91de2",
-    "330b712b00ca34b49841d37f4f70838e407661e39fd243e4346d79f2e76cef33"
+    "330b712b00ca34b49841d37f4f70838e407661e39fd243e4346d79f2e76cef33",
+    "ba14b29152f993cadbe9055536a3bcc7036d5b386edee127d26c0dadf121dcd9",
+    "9005a76dea59b63612007614088ea4b473b7ba56061a860a537510351ba2c9c8",
+    "370014e48ca26db77aa4b657fb82eb773c2f070df18c4efc74803e57344e8191",
+    "7cdbbe305960b1d75845621375fd3e177303c3ec0b5500391e899b69e418c225",
+    "e723ad9e5d84de1311d364aaa779c189eb88d2ecf52cd5ec8df33700af78d3e3"
   ],
   "title_hashes": [
-    "c0b3b5ca083b09254051fef75b46ef6e1a110b39e207acf52b970fbd6a9140ff",
-    "a7adeff6cc6af9c0757a84a89496aa3844efbb7fc87baffd0a255f040f8064bf",
-    "2bdecb9fa7bfe0603c53c6f046e24a8ddd399ef70e449b3d647805efb683d472",
-    "f864be30747d19897d0281e6ee3433484b386309de4d7ddae05d778fe9e2bb98",
-    "1a5f187c3e1aa0274ccc7cbca40805c8fc6dc8dca71e421cb1847789d4606fee",
     "669aac0605a13c68099ea1fcd2601a7e458c64392b89da53fe0c9a25dccde10d",
     "4197ea73247190a5fffec4cc9a7f0fb2196913012fe095bf3c06fa930074b282",
     "5b25e7f90c9086918b09ea4a346207d45e604546dcd67a7b216a6fa027418b11",
@@ -8002,16 +7997,14 @@
     "be6a1eaf9a4242df38e7fe142b199f90d6a1fe8c01540eadaa2317f564d0f49a",
     "9e71fb4315376d9710d0384ca0b3b5a9a42ce50cbc716cbe2661ddd19100d76c",
     "20fb5126ffe4493e60de586f875e41e38ddd5bd9a948a2327cd21beaf55564cc",
-    "68c041cc3a79cfc7054840e41f716d07249ef15c415abc8e5339a64b3f001586"
+    "68c041cc3a79cfc7054840e41f716d07249ef15c415abc8e5339a64b3f001586",
+    "bb2720f0ec7fa3991bc0b26bc770b20a574c2dba9782c13a469bd174204b8695",
+    "26e9f9293281be079885ba97238a5c0bc97854243dfebfdaa443c73753350c66",
+    "46c585c17623391e1011b9b2cdb6e84adf46200b734a4718800424527e5245dc",
+    "ff13ce20ff23549a8d0c20bff1a73833f2a87413bdb9f8904aa5d5a1b02833ba",
+    "1f833d1f564c8f20b23f1115e37718274761c60987ec034388e8377d3b4b0899"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Oura Removes Pricing, Size from IPO Filing",
-      "title_ko": "Oura, IPO 신청에서 가격 및 규모 제거",
-      "url": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=rss_markets_main",
-      "ts": 1798656147
-    },
     {
       "source": "로봇신문",
       "title_en": "中 충칭 병원, 휴머노이드 로봇으로 항암치료제 시술 모니터링",
@@ -15004,6 +14997,13 @@
       "title_ko": "[신년사] 황병직 영주시장 \"방위산업 육성·청년 일자리 창출\"",
       "url": "https://www.news1.kr/local/daegu-gyeongbuk/6405150",
       "ts": 1798760387
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "DIRECTOR OF NI CLAYTON SAID THE SIGNATORIES ALSO SET UP INTERNAL ASSURANCE TEAMS AND INDEPENDENT BOARD-LEVEL COMMITTEES TO MONITOR INTERNAL CONTROLS.",
+      "title_ko": "NI 클레이튼 이사 \"서명 기관들, 내부 통제 감시 위한 내부 보증팀 및 독립 이사회 위원회 구성\"",
+      "url": "https://t.me/marketfeed/1103425",
+      "ts": 1798761071
     }
   ]
 }
