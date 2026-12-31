@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798746773,
+  "updated_at": 1798746919,
   "id_hashes": [
-    "9716c0b865d5258bbeade0bce39f1c9f7b17196620f56ddba5124e3f0f70c412",
-    "c2dc1a4e835ba881b25e2297c0b3ec5c7bde7b29dff8ea58de26f2201ac82448",
-    "8d3614895e8dbac24a26077f532411443c1123507af1225ebc6ac8a4d5c26017",
     "3cd54a8f2119754ad6751af1261fcddd5cb0cc33f2d74ca57aadba61979a6450",
     "eeab569214e51f98a16dcecbf17d556328ed5c19d24247735722bc8de46ed1f8",
     "3445d4cba849be7b1047289c718bbc0132971b3898fdc0abca3f784a6c6b66ba",
@@ -4000,12 +3997,12 @@
     "d082895144ec5a4ea7dec064d7c39e40f58cbbbbb3515eeedc03f05598148191",
     "455daf179f5966952045a0fd2313832346253f64cd29597a10e2721831106b64",
     "0895cf0b16c4f5bbd4b92c862bc2e8ab829176491db69c59f308a2300c7ed459",
-    "b1803e5ba5e1abfd6c209572315db345ea5bda43c39a0f327804ea1d20e5f169"
+    "b1803e5ba5e1abfd6c209572315db345ea5bda43c39a0f327804ea1d20e5f169",
+    "0a3af82960cebef7861923f847cbac9a63dff6b7380c14afc5e89e0801a05497",
+    "f3bfa8b1919dce9e793ead1c21c79664fd501d9128f24ab166917309f11a6fe1",
+    "8bc80f6bb7d2ab2748e75a4e190b21e9ab78335993f3a44b00bfb21674b0ae23"
   ],
   "title_hashes": [
-    "0cb82aeb8239623c86dcf2b569e341bebc893b7bb743f523e5c4f0e8b4e62cbf",
-    "5492ca38b51acb73a494ac3bdcc45a02878fa4ec65c1f4ac78bb68318a0446b2",
-    "9d57a6b0e37fcd9953428fe3d842587a90a1ede79940407147ecf1e8b058e1b4",
     "a839530eab5451cc531b3f6ae0be9be23884006912591483699fa8c6050a2559",
     "fc6e7ff66605c8ed54ce6a3b3ab415329d86e2a68edb326b4eaec1a1862d6f4b",
     "8b11ffd878f6652fcaab695fb0e3f1cff7aeca587d503413bcd459c6743bfcea",
@@ -8002,16 +7999,12 @@
     "531565372d7f89d45e0d4bded5978881d66a1619e6957f9f05970775220821ea",
     "5a5ab9d4781a97a8b2818b6c5a2aa4e62359048603939f6b39a96a6645102b47",
     "5e19bdd66dc1863833053301a5a9a967b7a66cb97be8152315d3dd8ca1514355",
-    "3b8b1a5f429e9580c779709665bd81a9d1a5acff1e155898c6f2d2ccf5ffb082"
+    "3b8b1a5f429e9580c779709665bd81a9d1a5acff1e155898c6f2d2ccf5ffb082",
+    "b8a9eb0adfcbd2ee90ba3ea8f71dede98501d212367fd0db02722de61e12d971",
+    "6c17552092c4159c8c86230abee64467ee5347bc5ae0e62953ad3cb2bdd2398e",
+    "b4c5d756b0193f8d9635ae162ee5e8fab6f075345f854f467264642472663c1e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US CRUDE OIL INVENTORIES ROSE 4.96 MLN BARRELS, EIA SAYS",
-      "title_ko": "미국 주간 원유 재고 496만 배럴 증가 (EIA)",
-      "url": "https://t.me/marketfeed/1103008",
-      "ts": 1798644857
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 FCC, 두 번째 우주 데이터센터 위성군 구축 승인",
       "url": "https://www.theinformation.com/briefings/fcc-gives-approval-second-space-data-center-constellation",
       "ts": 1798746772
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "FDA drug approvals hit a record in 2026 despite internal turmoil",
+      "title_ko": "FDA, 내부 혼란에도 2026년 신약 승인 건수 역대 최다 기록",
+      "url": "https://seekingalpha.com/news/4687868-fda-drug-approvals-hit-record-in-2026-despite-turmoil?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798746855
     }
   ]
 }
