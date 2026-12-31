@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798746126,
+  "updated_at": 1798746278,
   "id_hashes": [
-    "32db0a18f4bb2166493dd395fdb4626357a3c36e35b22a4fd6dc94b7d87439e9",
-    "84486d14c447b504787fa7e5261f178e516cf44df8650c79582881a9b54f963b",
-    "2b841e6a4aaa993e2d07a6c15bfb25fd243df767f0140b86224ea5e3aae8268c",
-    "2b42b0edde89cb729ec1bc0c8d2d4792ee52095adc2970c66828e3d02543d747",
     "02d46146d960d883a9d0ffc1b1f029d1dabd50a3f864d1865fe5f397ccaba733",
     "83a733bad26fa510879c120862bf3d392a7b7d73c0967cc9667e7ba7d302d796",
     "eece7a1c802882488eb83bc697f7571532aaa314ee9eab9294fe746389090208",
@@ -4000,12 +3996,13 @@
     "5e6b8fc8bfbf549f9ee021c25ef528e4fc043e45dc26272bcacaece2f77a28fb",
     "aefdb3f716f65497071efeb752208e18ef0aef75eeb574ef86cc9a34e19252b8",
     "fb7a0100350b67b9205dda91838b903efd0e794a2f7c1764b067b6a7dbe4a973",
-    "e613c1ec91bd005ee50bc373359f6d984b6c533cfc6f8e217e41b4e84a70e5ab"
+    "e613c1ec91bd005ee50bc373359f6d984b6c533cfc6f8e217e41b4e84a70e5ab",
+    "953b4ab6672bc4ac770e084b9a26058df17c75c5d839468b06462c949841ece8",
+    "26cc45cd7a00f7013c55a516b700cc9ec1121f347ca05a8b8a95c1f23ca42703",
+    "fb39c5991d1a0aa4b32ea4099bac8f695efdf5ca2c5e2565029e4064e00c62db",
+    "1996443cbeb58f2b7abf1da7a5286cbadb10959bd610de800e921e8d14311919"
   ],
   "title_hashes": [
-    "54c779ac2bf94217c7caa2d8072b052f00f0b1c9c217c868e0839bdbf6dc419a",
-    "3893e755238d9e503a9f7caf34c486187f3e46b3d8b25b64a0b5dfd54ab5b832",
-    "830324487202291dfee41762ce19a1fe4f37469607de8a34e921b2ed79da17aa",
     "6b541eb9d5facd892a86d35c357ae1a1999094ce2903f2cca6b6c864bb59986d",
     "92c88debe0bbc3bb0c6d1361a162691f9c71ed2b170fe6c6c85fb6adb680b2b9",
     "0c5f6b0bd5038bd83212e3b789e0348c4f8b0dfcea3992508e1ac498423b8298",
@@ -8002,16 +7999,12 @@
     "0b38a102f4a0b089f806e1ee2067205bb97ea5335924dbfb43d9b344203fd647",
     "146df3aea1169939ee1b33bea61a0149df62efcb78485c07cd862d7ec4eaeed5",
     "2060f6dfa62dda9214f5730d25c333e59d68c93a622460ac82e1307197fe2c3c",
-    "35bc69182a323336225f5a992541cfce5270b5141eca80e8c4e69562801278ab"
+    "35bc69182a323336225f5a992541cfce5270b5141eca80e8c4e69562801278ab",
+    "1005d370b12ef35976c231f1d3603c6004d26f836fe88f63234ccd427868f6a8",
+    "fd222721eb0633d475535f161d99c8e75d3446ab2f3b35465d1b604597b5a35b",
+    "f38c5214adb67f7003cd9b99db0fdf557ea0d0ad5004a74689772054d7133972"
   ],
   "recent_sent_articles": [
-    {
-      "source": "NYT",
-      "title_en": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-      "title_ko": "일론 머스크, 앤스로픽 AI 모델 무단 도용 정황 포착",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "ts": 1798644537
-    },
     {
       "source": "FinancialJuice",
       "title_en": "EIA Crude Oil Inventories Actual 4.96M (Forecast 0.5M, Previous 0.828M)",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 지목한 쿠바 미사일 대체 어디에…\"美 정보당국도 확인 못 해\"",
       "url": "https://www.news1.kr/world/latin-america/6405124",
       "ts": 1798746125
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
+      "title_ko": "브렌트유 선물, 2026년 약 48% 급등…2021년 이후 최대 상승폭",
+      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
+      "ts": 1798746214
     }
   ]
 }
