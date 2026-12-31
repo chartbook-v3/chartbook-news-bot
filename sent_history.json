@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798731249,
+  "updated_at": 1798731409,
   "id_hashes": [
-    "e6496b05e900ee7b44834d60fed9cde6b22f5d46935601dd12e434c31d778834",
-    "aa0842981a7d7092490e654681d10a82be1f33d37b08a5845d47ed1acf944edd",
-    "32049207926e39711b776f325532aacc1059035edbaf12a0b323b6820156a112",
-    "84e752aa2187508445a5546796ab6106416c79de6203b8d67fefd5379dcf7580",
-    "1122b68aab56a30789829a5d57294611c939aa36034cfd856fc892457b3324c5",
     "5133a1707dcca17177b8d048328a1421bbdb48664cf29ba41c5fe05e3cbbc711",
     "de1f946b385581764b6f99402ff46116ef8750709ffa6ebe815fd23dc254e1df",
     "970d87211eedc8836296073bf13f0cd2ce7ccd70437349f1bc02db248efec80d",
@@ -4000,12 +3995,14 @@
     "49e2b53555990bd99a77fc9d37119ef412e06d005ab18846c28840c1486d9dc4",
     "fc86e6ddf1ae5ff4dc3ac1dd834e86f717d9aa71ba8db3a1f73f7db9a9d5227e",
     "261e30ff9b8729c9f00209ea92089f107e6259649c31841fb9bf4d54ded6d162",
-    "292880c45a5645be4678acf7288e4ed07d0ad128f3dc41712e6806bc0e32d261"
+    "292880c45a5645be4678acf7288e4ed07d0ad128f3dc41712e6806bc0e32d261",
+    "d2b87559f2902bc2c90df741590a186a2de834aa130a8e0485d060940795c68c",
+    "28322d3c5c5dd0d348e503a773dd48d6d8dc60396ec4d0c9d794704cee34e8d6",
+    "54c9d3dd61b72240d1bd34de4e0541c4012925d6a8f62d496905333bac365cd2",
+    "cef39af91f6f312542b5d5ea9255b6ae35d00bc6dec007c41ab0b665c0905fec",
+    "d3872e7a3d0490c97d64e03019df77213ae954291f524b5ac3b76e6d81c23d6f"
   ],
   "title_hashes": [
-    "37578f198930e6d818a53223b9375ff29ca78bf5fc1f775bd82a8f476f12e9b8",
-    "008cb1ce945025c68fafb1c0137f657ea5025e37bb31fc29e5a6173957bc536f",
-    "67d0556744e06c420011394e57500918daf32c26fb6149c3235c497f1a5f84b8",
     "24f6d068583f0fe39d3cf227a312c87fd7e66ab43aad803fc4eb00102d90e157",
     "7ff02c357d14435ec92c962552a68bec99ccb465f3cef33c95786a3a118ecf36",
     "530d818211d532e1c486f7237de0dbc1ac77a61408f4e9ce72e44b7a39530b19",
@@ -8002,23 +7999,12 @@
     "4fa0b6ab2bbe556f8ea849d3981cc762d842d0d789d99583bc07ccca5727dd0c",
     "5194d53b7935fa7b9149f457de976e72bbb47887eb12eebbc171d1232209f195",
     "fdcfc3360fa3bd81caca6da5d1dc0f8c6e868ffcda8de151f78d1de8c8fbc173",
-    "c203e4409d830cb81722c3e40374fc34d0dbbe220b00e06bdef85be3c1f2df58"
+    "c203e4409d830cb81722c3e40374fc34d0dbbe220b00e06bdef85be3c1f2df58",
+    "eb028e624600d00de1cc23462290a9db6a97638c42bb28e6997ab8d7a7f3a4ed",
+    "f507e6ad9de4cc9f4d132dda90c6557b8b60e8016ac130aa43f52cdc00c350ca",
+    "9425cb7cbba020339e95d58c8a5b4a11f3231a776f6d6995e0dc3d36b6dbda58"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "XPeng Takes Different Approach From Tesla, CEO Sees Humanoid Robots Surpassing Its EVs in Profitability W",
-      "title_ko": "샤오핑 CEO \"휴머노이드 로봇, 자사 전기차 수익성 추월할 것\"…테슬라와 차별화 전략",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64500202/xpeng-takes-different-approach-from-tesla-ceo-sees-humanoid-robots-surpassing-its-evs-in-profitability-within-4-years",
-      "ts": 1798636912
-    },
-    {
-      "source": "이데일리",
-      "title_en": "[개장전특징주]오라클, 애플, 크라우드스트라이크 外",
-      "title_ko": "[개장전특징주]오라클, 애플, 크라우드스트라이크 外",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=05890886645683768&mediaCodeNo=257",
-      "ts": 1798636939
-    },
     {
       "source": "Barron's",
       "title_en": "Oracle Is Taking On Billions More in Debt, This Time for OpenAI Chips",
@@ -15004,6 +14990,20 @@
       "title_ko": "미국, 이",
       "url": "https://t.me/marketfeed/1103319",
       "ts": 1798731076
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "iPhone 3G Goes From Potential E-Waste Into A Fully Functional Web Server; Modder Uses 30-Pin Connector To Deliver A Proper Working Site",
+      "title_ko": "아이폰 3G, 웹 서버로 완벽 변신…30핀 커넥터 활용해 사이트 구동 성공",
+      "url": "https://wccftech.com/iphone-3g-2009-turned-into-web-server-reddit/",
+      "ts": 1798731406
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "U.S. STOCKS EXTEND FALL, NASDAQ DOWN 1.00%",
+      "title_ko": "미 증시 하락세 지속, 나스닥 1.00% 하락",
+      "url": "https://t.me/marketfeed/1103321",
+      "ts": 1798731408
     }
   ]
 }
