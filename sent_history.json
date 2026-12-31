@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798742703,
+  "updated_at": 1798742853,
   "id_hashes": [
-    "bb778303c96db0ff80c450389e4bce993749fedf3c37a7e37cbe6655497822c4",
-    "c84d67ba67ff555a2a47e12e2fd35997a8856f1410d0b8658440b91aa22d910c",
-    "d12639fb268ef3faa65b488c56320233e7b0c7879b0836197368c62e3793e5f3",
-    "648419676dec7ce52d948b94a4d11ece92c571dff81f3c462c900233549d3e3c",
-    "481b8028266060aaffa1884e4e3051144e91df0237cf8703f27b65edbbe28b77",
     "a074a7ae33b9c1d461582fde7911fe69a72d2c0e0b3bdb5a7141694b1045dd97",
     "ba4f4c0ed0b6fca9c0a4cd3e3c0ef6ce765c16aa3c9ed9de80fc7b50ddfa1d96",
     "fc094c7979c7c0ec94abbba20c1c913af3b054a35250ac17f09eff2fbb494652",
@@ -4000,13 +3995,14 @@
     "d49d7b5df3ac9d4f74c66e9c95a1f001afc255ce0205ca8ea0e65e5bb4cb45b0",
     "463594361de297e48479ea334eccd40324483ed7a73c202e3dbf9fcbfb38d9a0",
     "117d08c391a6a7baf4de0b4bf89474345d53a6b488c34977db6b43f24caec702",
-    "a315ea81a7e754a9b4c5ed7cecfe3a7ca75cfc87d6cf5e77a407b8346c962a6a"
+    "a315ea81a7e754a9b4c5ed7cecfe3a7ca75cfc87d6cf5e77a407b8346c962a6a",
+    "58d8f2ca219757f085863b57abe27bc0eab54d3f8fe4b6c2a0782f4c56270a02",
+    "4540dcb1ee11ebf474204bb8850cf29bd245aa64a9ba36b044299df95eed5f3b",
+    "47ded9a59ef2548982589461dc751048b4a5bf36cc4aba6a576e759e6fa8668c",
+    "142e36587e7d175fe89441369d756358ffc0def5330a148d7a45e919be6a7eb1",
+    "ef182affa36ae71ff35c7edefd49a452e29a3f0b8347fb7e18232ff904ae6305"
   ],
   "title_hashes": [
-    "09be834fd8bb3cd708121d246af978a66528b8c95895c3c88b16d1d71eb93b48",
-    "fba23d5fbc3f042a399ede2440e47ad70651dbe748709b94ed4146749e5700b4",
-    "37eff18b5d2a3408a53c23e29562a9c82a96a94dee7ba93ca9fea0d5d4e48c76",
-    "e797155de74eaf2bf8272e2af5b9268ef76ebc3e7865fe4a85e45e135b491b28",
     "07fdae08e8ad0a3065a71500d1548bb92da5ca2b5d6d44de3947d388029e78fc",
     "ede36d0b9054188cea5a10704323cbe426990465f1326a16627d0cd5258dc3b2",
     "8fe65bf00dabdc858bd8911400d218c8b1fb9c488914da235ff2966382cc5b03",
@@ -8002,23 +7998,13 @@
     "1ffe07ad1553107b812cc7f1084ad59a18c6e90bf18c8c8f5c56f61da32bb414",
     "1ddbc64998d920ef4f25b4d4b9c27878db3a4169fad075ec6c2e2c46ddb9437d",
     "96a926d4e0b6c33d9aaa27d10814b387cf345f8ddfc18c89f84c506bad8059ff",
-    "8b5d870cf19e39cd9d5404df55b7eb2532872613722da0846900abb78e41cff3"
+    "8b5d870cf19e39cd9d5404df55b7eb2532872613722da0846900abb78e41cff3",
+    "f9ac6b08eaaf298a59b18a5788eaeb0470ec6ae2d5ab9254603f31f9ff4830b6",
+    "43d8c49802b089f3222d441d8e2e163751b58258416f4bc5f72b94980e9ced2f",
+    "0c4204b821f8e2f5436e50594b4823266298c329eb5a62aba0e869a181879a8b",
+    "f8de994835bb0a282eb98dcc759a813748606f62b8ba1d77d2fdbf518e208f96"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "PALANTIR TECHNOLOGIES SHARES HIT RECORD HIGH; LAST UP 3.1%",
-      "title_ko": "팔란티어 테크놀로지스, 사상 최고가 경신… 3.1% 상승 중",
-      "url": "https://t.me/marketfeed/1102995",
-      "ts": 1798642913
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "乌克兰农业部长Taras Vysotskyi：预计今年粮食收成将达到6200万-6400万吨。\n\n预计小麦产量2600万吨，玉米3000万吨。",
-      "title_ko": "우크라이나 농업부, 올해 곡물 수확량 6,200만-6,400만 톤 전망…밀 2,600만 톤·옥수수 3,000만 톤 예상",
-      "url": "https://wallstreetcn.com/livenews/3223687",
-      "ts": 1798642919
-    },
     {
       "source": "Reuters",
       "title_en": "Explainer: What we know about the hack that hit Google's AI models",
@@ -15004,6 +14990,20 @@
       "title_ko": "트럼프가 폭격 위협한 이란 '곡",
       "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-s-pickaxe-mountain-the-iranian-complex-trump-threatens-to-bomb",
       "ts": 1798742640
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Why Is Trump Threatening Iran’s Pickaxe Mountain Site?",
+      "title_ko": "트럼프, 이란 '픽액스 마운틴' 시설 타격 위협 배경은?",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-s-pickaxe-mountain-the-iranian-complex-trump-threatens-to-bomb",
+      "ts": 1798742725
+    },
+    {
+      "source": "FinancialJuice",
+      "title_en": "Trump: Cuban drones aren't dangerous if known to us - NBC",
+      "title_ko": "트럼프 \"쿠바 드론, 우리에게 인지된 상태라면 위험하지 않아\" - NBC",
+      "url": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss",
+      "ts": 1798742789
     }
   ]
 }
