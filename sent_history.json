@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798741306,
+  "updated_at": 1798741457,
   "id_hashes": [
-    "be5c9d55b1192c583a50f26cbccfdac76a6790effc5ab62192b49ae3e37f5adf",
-    "8d293ffac66b7c23081cf5ef756eb4d533a8de5f697e501a05a294f92d169d4e",
-    "db7bf0913e8a5ede4bbf50482908cdac669e5a40914fb69760a2717a5b545d07",
-    "fd899f780f71eed527a576b5eba65d6f8b8bf4043a5ff8dc3b87aff557bd9bb1",
-    "7b41677e97d27df675f9c0eaf2febe467a66fcc67492d214b4848665aec47581",
     "4764127a0cec669ef183dc33fedbd74e599d8aee35878f75303ad65f2f66cbba",
     "6db422269524485e8aae4b9e600160e5a7264fb91f4f65e75cea7eeb76eb000c",
     "b9a29dd46ed03ef2c9393b1abdf024cd951726828ad0f372c62f279780dc6c40",
@@ -4000,15 +3995,14 @@
     "c128500a6cf47ca53286572bd783faa48f5ee3cd47c15bce05caeb802ac4d64a",
     "9ae186321ca09e6227167c92641d04d207f77090494d8c3d7040b281ce159b2e",
     "22ebbd0408f21e6caaa6c026c248302bdbd29d7e35c9834815be85cfbf3a8b6d",
-    "d1633864061017ec755573b041040684b7cc45740681c674826a3251d1b6969f"
+    "d1633864061017ec755573b041040684b7cc45740681c674826a3251d1b6969f",
+    "9b167559d50e1b684d64555def8e266ed0ccdc1b8f3be65fe6420cd0660b990c",
+    "ec85e34f3672ae87d8fbd12d83a740fbcdc5db207629d948ee792dd6439c9283",
+    "fe3f3b4cf27ce748d065922531e286d50419db68c2617e0a455ebd61b4d51d73",
+    "41b3fa28147c1b8853fe29111fc6ab0c46c9bfcbd1fd08cab2598df71722134b",
+    "d4a90982c507e51b56ff0d2a1fa4e7ad188230d126b4f6cdd12db899a1a5a948"
   ],
   "title_hashes": [
-    "1677f89415c89ef4ef6687207be51f4af28ad46505a7a02aef13390af75be324",
-    "1f6e92b066ce10009dfe90b6a8e2cac1ea1f18b5d819fd811d015cb32cd56a34",
-    "4b877902f0c6b73bcd4e9e233f00958afb7c0f73e2df31d3348dbd9198218ece",
-    "6839222bbe8be391eefb7a5e45b0f5f7c0f52a519c71f852a5db8f4d35032e4e",
-    "b8e16503dfad95c224cca8c5caf4245017647cfcba04acde7f49f2de8ebff0e2",
-    "6706190b1bd85c55e6d5269992bcc0aeb42212fb28eb6b5ef4ec4fbe82f3ca61",
     "d90fc930c81b4cb42179747176eb225ac677342e831bef429b980dd0e4702dce",
     "b494ca5c037cb4bd5742d379e7c8879599fae254dfbed3d8abb817fad4e7408d",
     "19fee32098b8decedb7887d46cdaa18bbdc098aeb224b90768ac08d55a285aca",
@@ -8002,16 +7996,15 @@
     "f49ad6085c10f1ba7c5cd6f826b16658a13dfe11148405b404257ecfa699b112",
     "e9859c8d6c74eddb1071856dcceb0c4b31d7416c76d2d2cade211490fe73be36",
     "4818ddc09c60474e852a96176654e020416ba4ef4a95bd0db4b84465c0523b79",
-    "2205075bdd3e6ad3cb613171ae890dcd1bac8156079e3fecef71cde359d78f1e"
+    "2205075bdd3e6ad3cb613171ae890dcd1bac8156079e3fecef71cde359d78f1e",
+    "e651808f3aa7907da4fb2bf23a04e606edba1c1fbc48a5edcd72c4bb8dc488c6",
+    "91e45f663d2cf85556354edfcb1fd689e446ebb785f2119c12931f1858ce9482",
+    "736068f638c576c3474e91acd3071ff1c521b08cf428e07de5af9be70cb9c23e",
+    "4ef6d60c0d7fdf6dab7a0e121f84d1eb2f487e66407ee35536ba0a6ba4e749d8",
+    "d100a485340375a7cfb6bcf1bb534d139f2a3b0338e32e7c23ae5b7cf3479b8d",
+    "4159fa866f966f50d371c34b4c075acacdf9aa41da913b1c9df417d2304c5b62"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "US DEC. MNI CHICAGO REPORT BUSINESS INDEX AT 53.9; EST 56.0",
-      "title_ko": "미국 12월 MNI 시카고 보고서 비즈니스 지수는 53.9입니다. EST 56.0",
-      "url": "https://t.me/marketfeed/1102992",
-      "ts": 1798642091
-    },
     {
       "source": "MarketFeed",
       "title_en": "FRANCE WARNS OF UNPRECEDENTED AI-POWERED CYBERATTACKS",
@@ -15004,6 +14997,13 @@
       "title_ko": "나토, 러시아 우주 핵무기 배치 시나리오에 대비...러시아는 부인",
       "url": "https://www.g-enews.com/article/World/2027/01/20270101031444307620990b2dc5_1",
       "ts": 1798741245
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Trump weighs fresh Iran campaign after security meeting; no decision yet",
+      "title_ko": "트럼프, 안보 회의 후 대이란 강경책 검토…최종 결정은 유보",
+      "url": "https://seekingalpha.com/news/4687863-trump-weighs-fresh-iran-campaign-after-security-meeting-no-decision-yet?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798741392
     }
   ]
 }
