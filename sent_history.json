@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798740195,
+  "updated_at": 1798740350,
   "id_hashes": [
-    "78522800ab70bf6df2b85875de60c1d9967022520979fe93536c6c9555d9c036",
-    "321fee2e8b50fd6aaca54667d1d34eeb2ff013b0198c8229fc4b01400f3a1a81",
-    "471d06ea61956b6780ce651d7b68895b882278cefdc6702db46b0e2ab71073a4",
-    "5dbbd41a3a53e3235528bedc299b4f560fffcd8384a50cfade6feae24614dcab",
     "3896b2ed14c18180939cf99e9a109af164e48ed081520a339d4ac5c0862d89ed",
     "903712f16f8192aca4b8dc17fdf59212abf9e55f18dee95debac9c3d92dc5f76",
     "ae14cc97b0d90b24717ae15010063bf39f5d5af1650dba1736b92e66ec152458",
@@ -4000,16 +3996,13 @@
     "b3db702cc3daf984360b4a67d430480f50bb0497d8406ea60f2bfb80416eda5f",
     "c2e7328d48fba17da1a96234a409bf3ce68c0a250ffe439ae572cb866470b3d4",
     "a9d6b11b857a8483d24103a681f78f439b86a02dfc81cf5c299ed1ccb37a6fd9",
-    "d94e1a32aefae0dce7e9898219dc7ca527e1414d44d8958b7c4cf14c7a1bc10e"
+    "d94e1a32aefae0dce7e9898219dc7ca527e1414d44d8958b7c4cf14c7a1bc10e",
+    "4eee8a913953e2fac8b82a436081b8e9d830f80b0c237259874b9b48067c0e53",
+    "a7626d749cb05d2ce8c65f80584d6dbe855bd767dd3e5876f12669cb5f894d55",
+    "b4cea32f2f9dddadac5b26aa09f29fa707f3803a93a0e533dca395a98f1ad9cd",
+    "2fd51186b66c87ca387943dd04a1ae08b9ec703915561f0179e41bc6a2ac73ba"
   ],
   "title_hashes": [
-    "1b339d1528d4cb836106250c73af388433d87b567eb54edee894154ab6210e91",
-    "295f1632f64c70cccaa7c2c0e32aaad3c2c492401555d8f7200d16ba27e5587d",
-    "90fe1c973a591e6c55f9f5f146fa120ac47d10d12076934c4e2f4decae0c575a",
-    "55fe44635e0497352c8435d25143952c2fcb38ec202ad8e1fe2ab909226aeaad",
-    "b1bbae6db40930fb999128d00ded6a73ad594cb5c8037c22289eaa98956cc07e",
-    "f5ce9f4610e9bb5548e1eb24eff3dc2668249287d1b6283af10b85bf849f432a",
-    "0110bbc29291ebea7e8154b49e84915a060af900f510734994e0470a09756ef8",
     "fc2d4a69506489406b960163149e877189b4e344483e9d4bf195a161712294f8",
     "8bf9f67466cc7b2d42f547e1a98b5d92b9784520af624403b679c16431b84493",
     "35cbac53c0749ee6f6799c8da5ed0ddcef11af80b04d7ce4da83647b99f3a7f5",
@@ -8002,16 +7995,16 @@
     "e81e75cf9dd25a0ea47d8c11f29d831f553fe80793aaed4cfd943dde78ef0503",
     "fa9613b354b46075c6790850a5209aa343c552479a71580701e9444cc57009ba",
     "693d14a91c57472cb266a7945240693191d358f9da0889b18bc0678046a27569",
-    "c62720ed42cf3c47f9e23b5fb030509edd929fb5fac362a03f49305d3e3b466f"
+    "c62720ed42cf3c47f9e23b5fb030509edd929fb5fac362a03f49305d3e3b466f",
+    "cc6a6c4bbbd48b9005fee311f7603a92818077ec271d7d23a4a7888d8b6b2c2f",
+    "b3252e0607daf0c796a57f324f26ce0e8e3664b6dc4eaf5048da9c139661d47d",
+    "853a24351cb70cbbbc89c646d010de705c4f92342fb256ec6de7be4e29fbb131",
+    "7b5f9b5cecb1998975978847b343090734a0b31e7d03147a5b6d633232c7970b",
+    "744447f9aac6085ff26b70844087253169f626e48a0aafb49b0a3ea013683bdc",
+    "af7e9862d3263edf8d1d0ca4dbc6e24c57553d85fbdb18b84841915868998f8a",
+    "bc1b5c762358126843523a65d8610ef2d8ba5a63eb4ae6eabe3217618ea21a6b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "MOO IMBALANCE: S&P 500: -10 MLN",
-      "title_ko": "S&P 500 개장 전 불균형 물량: -1,000만 달러",
-      "url": "https://t.me/marketfeed/1102990",
-      "ts": 1798641616
-    },
     {
       "source": "Benzinga",
       "title_en": "Wall Street's Next AI Bet May Not Be Chips: 4 Data Center ETFs to Watch - NVIDIA (NASDAQ:NVDA)",
@@ -15004,6 +14997,13 @@
       "title_ko": "OpenAI, GPT-Ada 로보틱스 평가에 'RoboColiseum II' 도입",
       "url": "https://www.streetinsider.com/PRNewswire/RoboColiseum+II+Featured+in+OpenAIs+Robotics+Evaluation+of+GPT-Ada/27530414.html",
       "ts": 1798740194
+    },
+    {
+      "source": "글로벌이코노믹",
+      "title_en": "[초점] 美 연준, 금리 올리면서 단기국채 다시 사는 이유",
+      "title_ko": "[초점] 美 연준, 금리 올리면서 단기국채 다시 사는 이유",
+      "url": "https://www.g-enews.com/article/World/2027/01/2027010100345785999a1f309431_1",
+      "ts": 1798740222
     }
   ]
 }
