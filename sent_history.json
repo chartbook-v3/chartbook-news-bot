@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798721463,
+  "updated_at": 1798721617,
   "id_hashes": [
-    "d2e2043e206083fba754311bed834e817b0508df85026a1a1e6060cca5474fae",
-    "77576fa3fbe10a4e7cac592c9bb8c79164992360fb3841c275e64d9da14128ea",
-    "a0b76f0af83642419e6c7b143495b322d3148ae08f95cdcdef11410166dbada6",
-    "6364f3f98d4a5b44a6a9f73edb1f2291bc8e2b48d0e114b2408119a43b5d7bc6",
     "8aad13c289ca22d4db857ff7242cff5b985edd88b8df30ae54ded53a9804d757",
     "2a0ac0ac452043c3044204ddc209c52c15fba5db3ed83ef00d789cf25cdaa4af",
     "a1ce6f238ed790c1b3cd0113a0330a80e9a12cc30f6786c2139a8a5a73c64772",
@@ -4000,14 +3996,13 @@
     "568bad04d0206b1fc037850b52143f2529f577d36183eb741dc473520c2d05e6",
     "3e5c18b18fb36bffc3f14dda659408e6c8710642bb1fce3e0dfe8004bf0bada4",
     "4d390f80a4a1cfecb53179985f209e9c28bb40b3712c340d7375d8a957ea806b",
-    "58a25d407d34de3ba3f2f8b386425d151b3e921b18a9f0709b17930addabc73c"
+    "58a25d407d34de3ba3f2f8b386425d151b3e921b18a9f0709b17930addabc73c",
+    "7e4e74b526f0594b26bd9faaa09e33cce25183dff9627477e359157e05568805",
+    "dc67f9f31e4498893dea8c7b376485c3eda79c034bc4fbee635ea03684f5dfcb",
+    "42049b407e00e4197028ebf4e19dbc3f0cc00c64d389c8b78a75e2b8248df65a",
+    "37eeb6bef1ccf93068564bca0fb03a74cc3b35ec2b938cbbe9d10ca9e9aec51a"
   ],
   "title_hashes": [
-    "2245870aa68f7b307ec0c5836bfb787a7537bbbf9bb1a8d231ae6f2973e13711",
-    "917e554300b6d0073f9e5e7463baf62df665e80f6042168062ce4c41009d6e41",
-    "eb6493c336ddbeeba01f91af27d77a5a25df33c21546340743053fbf579dc381",
-    "d477ede60b526c93fd40cc9aeb4d339b046d7e5d662466181a43fcce0c7d346d",
-    "5fa69c137f091f5518b296668d42b4fcdf64b5da7841a34b96ef688b4b55c64f",
     "9c7dd587aa233e66cc3ef87decd960334f4ee62905d9d43b3c03acdf332fe095",
     "8359315d5a4bdaf65dc3e0f300cd11a4cb49b20eb7b14884577ad067d9d62277",
     "394f73dfd89ae2e6ed3a19b1acbd01e4ad1815121f0f23847fc6c3f7b517f71a",
@@ -8002,16 +7997,14 @@
     "4af40c0fc8fe88dcf130657107821c54fac4846ebac8dad344209c0a95a809ff",
     "b02626cd5c8c635c1d55e89aea78c2f24d291779cc2d0252c3d941b74627dd5f",
     "a2a167d875beb8b214037aace6a7a1603184b088dce75e5d5f322379657dab7d",
-    "f8a924d490feaf2b5bd6cce64fb2363f3a8dce91ed5fd2d4a97b5fa0f4e4bdda"
+    "f8a924d490feaf2b5bd6cce64fb2363f3a8dce91ed5fd2d4a97b5fa0f4e4bdda",
+    "77b7d8d4788a6d91bc9d35d4224115c780721eb19388e9cfee80ac473ccf57e5",
+    "8de8e7adc8084260cae447ebc2d01fbc9104f37a2978f96eeaf519c4e67ba9aa",
+    "86e49586e2a920b7f979ba9931fadb1359c9043a2c9431be20db1281aa2e52b9",
+    "5dbda27cba545b7af15902ddfb8b9fa025c1db2168f362393993a4b1235daca8",
+    "e0edef633d806b57b81d3279bda0a3a274a7bf8041ca8055d1b1de6cd5327e01"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Fed minutes, AI financing and cyberattacks - what’s moving markets",
-      "title_ko": "연준 의사록·AI 자금 조달·사이버 공격, 시장 주요 변수 부상",
-      "url": "https://www.streetinsider.com/Investing/Fed+minutes%2C+AI+financing+and+cyberattacks+-+what%E2%80%99s+moving+markets/27525020.html",
-      "ts": 1798629496
-    },
     {
       "source": "StreetInsider",
       "title_en": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
@@ -15004,6 +14997,13 @@
       "title_ko": "테슬라, 모델 Y 판매 의존도 심화",
       "url": "https://t.me/marketfeed/1103271",
       "ts": 1798721310
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Cloud CEO Calls Kalshi's Nvidia GPU Hedging 'Pure Gambling' - NVIDIA (NASDAQ:NVDA)",
+      "title_ko": "클라우드 CEO, 칼시(Kalshi)의 엔비디아 GPU 헤징 상품 '순수 도박'이라 비판",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64525572/kalshi-nvidia-gpu-hedging-gambling",
+      "ts": 1798721616
     }
   ]
 }
