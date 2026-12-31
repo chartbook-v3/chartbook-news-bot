@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798734440,
+  "updated_at": 1798734591,
   "id_hashes": [
-    "a23f445566d2e1c5eb56bb2a7531ad19f107b9c30d8d04f921c66d3996ba4474",
-    "b017d8535166c7e8d664e31eef5cf54c22fbde31c475bed87ed95e10ca6ce2c7",
-    "45395371eba6d3734193b2d166d639ec21bc2c277e648c5c1e547594fe21cdc3",
-    "df7656e07e5c1d7a4bd7716197527376a4243cc68280dc653bd1c4390e947886",
-    "3bb2bd3b23551d6cd300a290d28b48a8dd3c7d330c4e35c2f1b3e6209bac4bb2",
-    "e27472933cfbcc7b07f9bb50bd4325177a9e712ce671feff697ba011f4e8408b",
     "3d603e1740a00ab995746b76d717ffa110ac445a940edf66ee1ecaa4d60ba325",
     "22c0059c4e30fecc71784e97dda157a0fce60e203ec012d4b2f4df50124d5dee",
     "d5ce51bcda22bf8cf5e737390fd3dc488b1e3a928dc465b6f30fb0ae1ee75464",
@@ -4000,13 +3994,15 @@
     "a0a7f0d738b4d986efed4845529e00773469e787e33959791ce7332d7f02ca76",
     "aaa2e7b4949b3fc51cd364a82c2aed4d27cfbe82b2d172c7097f714b0b9882e5",
     "68176216c2068be476a5a1e18a5e07103923d1f006dc0ff7371d337e1759fbc4",
-    "41621b67b6e08c16717afa629fade56c2b2856500418c28e1103f3f18e4e7431"
+    "41621b67b6e08c16717afa629fade56c2b2856500418c28e1103f3f18e4e7431",
+    "54b9c2a60a60666766e2acdfbdbe589eea3da143a01910c11379d8903335b172",
+    "65b1e0b629305767789143020d07a1f1852b42e730291ebc7ea5a15a57b6d92b",
+    "ab0f6499018cf802378b485a41256ceb448dac5a23d2939926549100a3534ef7",
+    "5b47fec5d060295eefef3f622164a8995f2aafd25b75d4577ab8025004bee2ef",
+    "aabcd0c67be612d26874b77cb99d0c5ce7971ae8984833ad28333c0c9a0dd93a",
+    "5612f838dda7599ac8404630127f619e09fb6661a473a52079efc8b873304324"
   ],
   "title_hashes": [
-    "6d763e57d717d4d9bfb3d6dcdc8ca0c24fbe7efbf5ecdee63ec9dfc8ea5b35b0",
-    "71f131a378aa3c7f786a82844c0fa9c71d96948814f96e6f4518f56d7d6602d4",
-    "cb961e05e4e3112200e6a9dd9633ee2f4c8597e287a1017832fab802de4ecb01",
-    "039476fad9045bedfea17edd2438bd93e79d33b642cd0d9994fe0d8a68e35063",
     "1f156bfb4d2f40e16200a788d333cc62926cef6a4eda74d2e7453a86b48ba9b6",
     "6018e54b6e65e4d8ddd67d797c948cb4069b8718324f32f375e56035fb694a2c",
     "37ebc305ccedd537e27f383e243b3f989fa1f6400fc16beef5089218c580a7c2",
@@ -8002,16 +7998,13 @@
     "846e0c54da176ecbab6f274ede8849db5f2b77eedaabad382fd356f653cb0625",
     "6f340268d9012fa234a3e0a455e1a7cb00e0a6361dad0161c1379d38fb94f7d3",
     "463a0380214891548d1fc880f0b476e3a062d9ee6a009e5a95bf94bb5d6314fb",
-    "ee0e8cfd8e975c90c1547fce399fb6108fe0b3e1328f94f0bfeec12a1515623c"
+    "ee0e8cfd8e975c90c1547fce399fb6108fe0b3e1328f94f0bfeec12a1515623c",
+    "031dcbd53b91575a4254ddd67a4dbb0f812bd5509c839f822a9ccefcb7867c35",
+    "0d8e7b609b2663d506d38d8a516fd70e1a84c663452c1cbc4f905c19da3f57a0",
+    "005e5dac2c1bc859f927deccd1dcc5330393eb59eec330356a5b6bcd8bb3889e",
+    "fd997f7b521ae80827904694529eb29e4de5c42ab751a6d241ee1ff57474d3ec"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Effective Fed Funds Rate 4.14% Dec. 29 vs 4.14% Dec. 28",
-      "title_ko": "미 실효연방기금금리(EFFR) 12월 29일 4.14% 기록, 전일(4.14%)과 동일한 수준 유지",
-      "url": "https://www.financialjuice.com/News/9911729/Effective-Fed-Funds-Rate-414-Dec-29-vs-414-Dec-28.aspx?xy=rss",
-      "ts": 1798639208
-    },
     {
       "source": "Bloomberg",
       "title_en": "Trump Administration Faces Mounting Criticism on Cuba",
@@ -15004,6 +14997,13 @@
       "title_ko": "미 민주당, 규칙 패키지에 중국 특별위원회 재승인 포함 안 하기로 - 펀치볼",
       "url": "https://t.me/marketfeed/1103333",
       "ts": 1798734437
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "美联储年末通过常备回购工具注资205亿美元，融资市场运行平稳",
+      "title_ko": "연준, 연말 상설 레포 기구(SRF) 통해 205억 달러 유동성 공급… 자금시장 안정세",
+      "url": "https://wallstreetcn.com/livenews/3224459",
+      "ts": 1798734529
     }
   ]
 }
