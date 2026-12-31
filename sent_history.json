@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798757544,
+  "updated_at": 1798757693,
   "id_hashes": [
-    "11ae0742055c3068d199374ddd01ad44fb8f4961be78d68af7017fbc6f69d685",
-    "29c6aed814681d43502ab25a40af587842dc1131eac1713fe35aa1404ec2c8bc",
-    "e211239d50bb826bb223efb5b95938db8f3ccdf1286a5b359f645d5ed5c08a95",
-    "ac0c921a736bd9ae1532ee3311a046f233011d162c7cdcb43afbe36284596779",
     "a14e70f569a18dc820c9186d2bc789d80e812a71a12909a973c8f205b7e876a5",
     "61273c88bf7a573fdf4ca778cf54077261514077c7c0a646faff2791f3248acd",
     "3b3f1651c35164fc44ceef822d91f2986225e2194251d1482361efa00992e909",
@@ -4000,13 +3996,13 @@
     "1373a3d3d7f7213c3bd8633ce815bf7efbdb8f754f67698f340102c338324808",
     "8466d546bb0d0e726b4262dc7e229b9c346fec06fbf22ad844f3b501e50a9744",
     "8f41daebd0729da562f181df91e492318e74a4cbd16f9d9274b511bfc0a1b191",
-    "6fb6e275c9a1c8bcdb53265cfc3d962818f8283c2839aa77b69c8827a78e52d5"
+    "6fb6e275c9a1c8bcdb53265cfc3d962818f8283c2839aa77b69c8827a78e52d5",
+    "9cd904a23c618dbac08bcc917b924ff3af7d6eed13f2bd5220de56be2ccf1173",
+    "f33e069a13eb31405ab499c8bcae075e246cb1b75b110477b013fa856c74cb61",
+    "81fd9f4a0f6c05f2c8b71326d76112114fd838a7d7bb8c0050bd1bbfb3c157b5",
+    "1104bcb242d67e8389e36345a9069018dcde76172af1fd43f63ed9fb574ac0b7"
   ],
   "title_hashes": [
-    "97354244e45d83621f26a03d9f865902ff274f3dc0af9a51ccb3c7f2b131dbb0",
-    "08102dfc30ff0ac3395f09c543eed27e1a212ac6d22c2ea17040dfa00a24e4b0",
-    "637f458715bd0652d9ad0df374021186d766d3443bb8ebac96838cb05b54ee50",
-    "5c9609527e46beed5f7ba93fdad037071f4f9fa002976310eefa1376ad5ba8e2",
     "c8f40347af56b06d53b18bf88263b4def6afdf48c29cc1602945fd037c133a0d",
     "b5c1145bb820abc7850e97c3d7ecabd2d5d606fb380621e64fbed7d6fb26edaa",
     "91612eb3686bd9b91bdaa562065fbfdc1825ddbee6a57667317f9ddd21c5c7fe",
@@ -8002,16 +7998,13 @@
     "978ef7f1fe8c8dd8f9312010d7b59df758f17035e27569240491f41f3e602489",
     "71e5fd7029f9c82115031003baa362df1733c844173d9f7c5cc8a2e25a6b6099",
     "f783bbbc7136b71e605a83005d64d96d7210a3d57855f9d069457079a60670b6",
-    "cca9b600707bc3f825ce71ebe6aa10b6029bfcf3c012088d9892ca7f31619df6"
+    "cca9b600707bc3f825ce71ebe6aa10b6029bfcf3c012088d9892ca7f31619df6",
+    "64c17a6363274ddf886326cb10110ebd5d15940aa01645d7edc6cbcea59df89c",
+    "c56d5605088119da80ce3ebc6bd4cce02baeb575386c803ade15991fccc76444",
+    "bdf04a7c629286ec71ffba6541e33603bde612c5d20d2396923291a184df7d7f",
+    "d41481984b1de5782f2c28af7b01ed02e6a089d6fd8ebebd0710200f1719b2a4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "CrowdStrike, Cyber Stocks Rally as Hacks Spread: Stock Market Today - CrowdStrike Holdings (NASDAQ:CRWD)",
-      "title_ko": "CrowdStrike, 해킹 확산으로 사이버 주식 반등: 오늘의 주식 시장 - CrowdStrike Holdings(NASDAQ:CRWD)",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64512392/stock-market-today-cyber-stocks-add-61-billion-dow-falls",
-      "ts": 1798653722
-    },
     {
       "source": "MarketFeed",
       "title_en": "US GAS RIG COUNT UNCHANGED AT 127 AND OIL RIG COUNT AT 477; TOTAL RIG COUNT AT 614, BAKER HUGHES SAYS.",
@@ -15004,6 +14997,13 @@
       "title_ko": "[오늘장특징주]M7, 데이터도그, 앤스로픽 外",
       "url": "https://www.edaily.co.kr/News/Read?newsId=01889286648593456&mediaCodeNo=257",
       "ts": 1798757543
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "2026年，标普500指数的所有成分股中，莫德纳累计上涨764.7%，Okta、戴尔科技、闪迪至少涨182.06%，派拓网络、Fortinet、美光科技、Bloom能源至少涨135.82%表现第八，AMD涨117.59%...",
+      "title_ko": "2026년 S&P500 구성 종목 수익률: 모더나 764.7% 급등, 옥타·델·샌디스크 182.06%↑, 팔로알토·포티넷·마이크론·블룸에너지 135.82%↑, AMD 117.59% 상승",
+      "url": "https://wallstreetcn.com/livenews/3224549",
+      "ts": 1798757631
     }
   ]
 }
