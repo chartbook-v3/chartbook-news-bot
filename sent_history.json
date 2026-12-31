@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798743157,
+  "updated_at": 1798743309,
   "id_hashes": [
-    "fcb7ee599736079f05158d72404d7ffb76d9b5fa84ca66bbec75c9e76d1e9a18",
-    "e3d8b1cc8d7d41cc928b8bafe6bde8ce51583b1a5a1e3a88952bb902177561d0",
-    "b30a246fafd86aac82692a7ee52d2a104eb39fd1580bf585f520bdff70c7ff30",
     "59e3d8e09da273aa4a1ecdae97ca649981a2e1ec06cf4ecb0e5930459ff43a3c",
     "ea88836daeabd2d82ced6ccd63923381408688918d3437013060e4155685a316",
     "70a6da6bdabc4cbd8d1f53ee9b6e7d5cd585408ad281e269f8db4baeeac03736",
@@ -4000,11 +3997,12 @@
     "560793e509d6e565c36f34e1ff4786ab3bd1912957aa0bdd351bcc0bb4aeba1c",
     "6173b97b7ba6778f0e3c1eebce28044187183889024eba0c7b2143fb14ecff02",
     "cdaf4c378255a8855c512bd97de9e981cf2b577e0767bcd7db2088d74a56ad7d",
-    "79d7489a56cb92288cc0531e4b7d40a484d5f6acb5059c7845cd667e20445a53"
+    "79d7489a56cb92288cc0531e4b7d40a484d5f6acb5059c7845cd667e20445a53",
+    "300fa6f942622aa13688c69c2607a872913d1d343bd2694403e777a6ab3a531a",
+    "10e5feea314b139ea1a9cd7e82554055153fb57e446b061bf1c509a2a22196b6",
+    "c3b8f7874e1531f1978e4ea77e71f4e77310d737f023d250549f3ebc06c8b33a"
   ],
   "title_hashes": [
-    "f3c416516b0721e11de254d86bff9e83e7d9d070f9a99d276f7c77fd2f9f88a2",
-    "99b6811398c52cca3522d99270d6ef586d927c777b9308f391393951e833c2e9",
     "198468b45c7a9731023eb02680685f1fac49a5a190c7fab9ac138321c5e82914",
     "a08b2934ff4531a46b86e4802a5343c80328627188794c12b1a47f3ed5606b2d",
     "8f269139181ede9ce410a978f7685bc1984096a0d0e5af5b49016fb71f735b35",
@@ -8002,16 +8000,11 @@
     "db1908d625b49b71bbb743ce7b54469272c2fc5c20d774f18c1216d81f2bbd33",
     "092857b0aeecc8f0810d174747807e6d49e5498a55f21fd944dc9a47140194c6",
     "ae3963523b2eb67e118f8240b9766daece3cbc3d89f1458d4b0444f593d3bf53",
-    "aa9447c3e6a711859d8fe29708edde236ab89e3bd9474a3e202daabc8454a90b"
+    "aa9447c3e6a711859d8fe29708edde236ab89e3bd9474a3e202daabc8454a90b",
+    "ee077a1ecfe7d219a3a1beac3af7241cc9d0820b332132f3c0c2c5254e6152a8",
+    "b40f72bb672056c09d57fd3b0e86cc8196cdfcf7265e75f802cf80cdc292c854"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "Explainer: What we know about the hack that hit Google's AI models",
-      "title_ko": "구글 AI 모델 해킹 사태, 현재까지 파악된 핵심 내용 정리",
-      "url": "https://www.reuters.com/business/what-we-know-about-hack-that-hit-googles-ai-models-2026-12-30/",
-      "ts": 1798643028
-    },
     {
       "source": "9to5Mac",
       "title_en": "New iPhone 20 Pro leak signals an unexpected size change",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프 \"쿠바 드론, 우리에게 인지된 상태라면 위험하지 않아\" - NBC",
       "url": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss",
       "ts": 1798742789
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TRUMP SIGNED THE CONNECTED VEHICLE SECURITY ACT, BANNING THE IMPORT, SALE AND MANUFACTURE OF VEHICLES LINKED TO CHINA, RUSSIA, IRAN AND NORTH KOREA, ALONG WITH CERTAIN RELATED SOFTWARE AND HARDWARE, FOR AT LEAST 15 YEARS; THE MOVE PROTECTS US AUTOMAKERS FROM GROWING CHINESE EV COMPETITION.",
+      "title_ko": "트럼프, '커넥티드 차량 보안법' 서명…중·러·이란·북한산 차량 및 부품 수입·판매 15년간 금지",
+      "url": "https://t.me/marketfeed/1103364",
+      "ts": 1798743308
     }
   ]
 }
