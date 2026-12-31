@@ -1,14 +1,6 @@
 {
-  "updated_at": 1798707046,
+  "updated_at": 1798707215,
   "id_hashes": [
-    "6a50b2b12602b3dd61522af33105698e79b79e3f155529099040084bb2c6ded8",
-    "c37de391f53bc92e2caf41fe0c175a2dafde5f6ffae5038ef152116dc5956757",
-    "3555e0625cdb69e98d244cecb55845c99c6f98784cdd019986605277fb0aa203",
-    "6dee3926b8ebe6ac197b615186dd76a8b8807ac73e36841914067d22886f1686",
-    "818af9d3d756741fca47db005a9573958b50931fb9d0d85918b0a716ac7d7d42",
-    "d8cb12cafd022e25b6950c1b0de6225c43b960a72e3d74947940f63f10ad5ac0",
-    "06c418546c7438dca7600b713fbdf327f8fdd12f81c3e2f811ebd3fac33c4539",
-    "73af3d65f104ea5365472cb0402000fe6a06e47fbc475b29d2f5c7abf8f60788",
     "7d48e4de3b5b620e585fb939aef3d5938756df2db838dfac7b83eaf71678b998",
     "15454b7aea1ce007b0d42eba1672757e61dd3461141b8b64ebca626143cfc0fc",
     "f08df3569c7b0321e8cc2f69f97091b9c3d6cd257e6cf18cfc74100a9a0f5202",
@@ -4000,14 +3992,17 @@
     "5d98dda669e90f830ceca4842a4b29e95f57e5ce0ec8271a10e62af9283edc32",
     "f916a56b71fd233deeef2baf3e3db56c8e786fe30cf451b6f1706b7fae2d387f",
     "ee03c54a1e1e6b3fd0640c829fc589bc05e1acb1efdb08ec8b89a4236b738c0d",
-    "a4f9fe105784b6c2970524338bb59e4e410e297e37828c3ebcf909bb0ff4c28d"
+    "a4f9fe105784b6c2970524338bb59e4e410e297e37828c3ebcf909bb0ff4c28d",
+    "21bbd0cffcfdec98f4f49a1f5f8e846dca23f8c5038f4f74bc5062dfe6a5066e",
+    "77520c447a40ed0700332c9a9861c8ad589fdee6e31579419b404d5281a493d4",
+    "bf955185330e2f5b133daa35eed79b452d6641d2a923fbb46a5fcbfb3c80eaad",
+    "da20ab32cacf9f67886791bcfe82d4d99d8450801f075cfe54bf67cf23de9c3b",
+    "27d99cdf9bc7c20d29847f2ed235166f03d445708d67e502e07226aa7922da00",
+    "08873c5a48a3b3bc9e7c3a43ff89ed2f4a914c041f180d0d144029bbc6e157ef",
+    "e9c67ba41dc131c4f01886a3a1639289ce0948852ea28b74cc28a4f60f4a3f65",
+    "591eb1760d30cd2ff73d2833c57d7bac5e1d0af2ca7b9079b657884468f8fb6d"
   ],
   "title_hashes": [
-    "123852b1359b69419b7c889e6d15db316534651ca44bee4facd8df539d26d8fc",
-    "a7527e6575280b0eb85e6f60eb64741c0318a515b6b729876d350f77280f337d",
-    "d7756a11921bf2efc3c6e26d72c970d9b91c71c2d0a33f0f0125861a8b83a978",
-    "2a909de2b6431a3ef8062a76c0a9c6923f89abe9494febe5801dd6a96b2a2393",
-    "250151995450e1e14e93ba62331cc539ac1097a7b997df9abb6a6af84a1d55a0",
     "428b07ac1ba8ef027459ad1543b662088573bbb0e229667349e6c11038132def",
     "5066e39cc6e43f97e884ba5162c306584f38e446773ff788dd4e8e62b92f3ff2",
     "ea05b5754d198b6cb0621ebc494845b97eb42794cf743cb454974e0d7ec0c287",
@@ -8002,16 +7997,14 @@
     "bb8147292227814e0eec79c4bb002a42d018a0183f6cedc5db2a77a89f03340d",
     "b8fa30fa8eb9900d21b0c242bb3ce0a3adcff85f3fab490a396536cca6e96ee1",
     "81ec39c7c579ff8e586372acc43d691fb0d463af6aacd2e74859b2a7e75e18d7",
-    "7c49a3e9e9eb93e2cb675d72f46ee5d773210329661b84b63dc9aa049b833e9b"
+    "7c49a3e9e9eb93e2cb675d72f46ee5d773210329661b84b63dc9aa049b833e9b",
+    "8838a3b7886338cb37801e0352b8108b0d323ad968ba797f1340dc5ffcbbc58e",
+    "da387f7ddc6a95fe0b492e996a6f619eba6fd8f765df1c874fea60289ed9dc96",
+    "24c8bdcffbaa0e211d22dc8b06e2dbf77cd6657f2c6b45312917cd1a140128f2",
+    "22b24ed1dfcf67e509585d91178a6d1e0e4b13165536e3f65fbff1984c0f0074",
+    "f4e873e20d8190998a660592a8f765517cf1d3ed4b4778d7248f461877a4ac54"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "OpenAI Investor Vinod Khosla Sounds Alarm on AI in Healthcare, Wants FDA Safety Checks Before Wider Adopt",
-      "title_ko": "비노드 코슬라, 의료 AI 도입 전 FDA 안전성 검증 의무화 촉구",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64497312/openai-investor-vinod-khosla-calls-strict-safety-checks-ai-healthcare",
-      "ts": 1798619797
-    },
     {
       "source": "StreetInsider",
       "title_en": "Indonesia says it does not re-export Nvidia chips",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 금융선물거래소, 2027년 1월 1일부터 주가지수·국채 선물 결제 및 옵션 행사 수수료 50% 인하 (고빈도 매매 제외)",
       "url": "https://wallstreetcn.com/livenews/3224080",
       "ts": 1798707045
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
+      "title_ko": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
+      "url": "https://zdnet.co.kr/view/?no=20261231175124",
+      "ts": 1798707214
     }
   ]
 }
