@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798727857,
+  "updated_at": 1798728010,
   "id_hashes": [
-    "bc3a842a4d8dbdd2bfcec5dbb52cef33c4b3a57d61ee10ccae91331088aa98f8",
-    "c66bc6ad41b857b3f80f39bd3159b5487ed1b5707313d4645f55bc4ea0d45b87",
     "62af7ce7ee8a6036296ede4e037ea5764585ca826cdb2c42d4c00f3367cec902",
     "6145a2b24fb5144b021d864059c2c79fcfa9bccde23bf3d6fbb3e890596627de",
     "fa90171db765d0f5978fe1a75707faaa2fbeda6b704063a5ce868b4158af303e",
@@ -4000,11 +3998,11 @@
     "cd8b7cf7afde71a5701038288b57d9a835f839123f836a1c8c82263976306f67",
     "5e685202e485f69cc56315635a491eb121b2de3b65cafcd2373fe08248911e86",
     "73877307ccd58ed79182f0bb609c93539d345f52ba8b6806153c10591c9a2baa",
-    "a98b1b543c1b82fe337fdfcfbf7851907a2a2780eb1e6af65d7c66993c0de386"
+    "a98b1b543c1b82fe337fdfcfbf7851907a2a2780eb1e6af65d7c66993c0de386",
+    "6a8cf46ce9dde60508fd999148406a6e807a0b94d3bf867b29bfbfd7254378fd",
+    "e870dd8cfb470291caebd628435459c2d1931d7d1dbae6e6d0b578453956ac4b"
   ],
   "title_hashes": [
-    "763810d97c31db8aa1fe190f7c566c6fc7fbf57d32dd848488d7463b381f821f",
-    "039a7dbf03319959c49ee99db351e8dee1c9f8b2b435b36c16854caa086de949",
     "a5d4f9959370582cd532c524bc90229a4ed86b211e2a0f116de2d114f8f287b7",
     "9074caa86eb627c0077b3a5a5e2f19e5fafedcd4feed563abc0ffb3075003354",
     "5a695f70aca596d77de049d5e18525faa104b560a0c1f1c1867fb6c22c51bba0",
@@ -8002,23 +8000,11 @@
     "8c71d0fd9b2546e23eea522e697720767b96090b85b9a595994a400b20a3a723",
     "5ad5e913520456612eed4c87d76837c3c8587a1993d50d5b9e95b4dee426a7a9",
     "fbfd837eb5b89c672d264d9993a224dec259be3ad29bf467a898d27396f56222",
-    "46aaefb1efb96c6461d1658cefc2433ed9340b4c570f276fb08bdb5012ba84bb"
+    "46aaefb1efb96c6461d1658cefc2433ed9340b4c570f276fb08bdb5012ba84bb",
+    "d475634bc7358b121e8c66d88f2a29c6658aabb0d3840942408481dad7346c87",
+    "77d307daa12b659b75180ca21fb3a63884ec5f6b590a4d3f5121d43ec3e95c3c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "UnitedHealth Gears Up For Q4 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate",
-      "title_ko": "유나이티드헬스 4분기 실적 발표 임박, 월가 전문가들의 최근 전망치 변화 주목",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/64499189/unitedhealth-gears-up-for-q4-print-here-are-the-recent-forecast-changes-from-wall-streets-most-accurate-analysts",
-      "ts": 1798632692
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Indian Banks’ Bad Loan Outlook Improves as RBI Sees Resilience",
-      "title_ko": "인도 중앙은행(RBI), 인도 은행권 부실채권 전망 개선 및 회복력 확인",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/indian-banks-bad-loan-outlook-improves-as-rbi-sees-resilience?srnd=phx-finance",
-      "ts": 1798632784
-    },
     {
       "source": "MarketFeed",
       "title_en": "NASDAQ 100 FUTURES GAIN TO HIT SESSION HIGH OF 0.5%",
@@ -15004,6 +14990,20 @@
       "title_ko": "마이크론 테크놀로지, 엔비디아·브로드컴 대비 경쟁력 분석",
       "url": "https://www.benzinga.com/news/26/12/64526980/how-micron-tech-stacks-up-against-nvidia-and-broadcom",
       "ts": 1798727708
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "全球航空业ETF跌2.5%，在美股盘初领跌行业ETF，区域银行ETF、银行业ETF、半导体ETF、科技行业ETF、网络股指数ETF至多跌超0.9%，能源业ETF涨0.5%。\n\n标普工业板块跌超0.9%，可选消费、科技板块...",
+      "title_ko": "글로벌 항공 ETF 2.5% 급락하며 미 증시 개장 초 하락세 주도, 지역은행·은행·반도체·기술·인터넷 ETF 최대 0.9% 이상 하락, 에너지 ETF 0.5% 상승, S&P 산업재 섹터 0.9% 이상 하락 및 경기소비재·기술 섹터 약세",
+      "url": "https://wallstreetcn.com/livenews/3224422",
+      "ts": 1798727947
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Freeport, Copper Miners Surge on Trump Copper Tariff - Freeport-McMoRan (NYSE:FCX)",
+      "title_ko": "트럼프 구리 관세 부과 예고에 프리포트-맥모란 등 구리주 급등",
+      "url": "https://www.benzinga.com/markets/commodities/26/12/64527088/freeport-copper-miners-trump-tariff-winners-losers",
+      "ts": 1798728009
     }
   ]
 }
