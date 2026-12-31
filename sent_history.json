@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798719631,
+  "updated_at": 1798719782,
   "id_hashes": [
-    "de9d764d6771f34fb9f556fcb665bb39fa9ed94a85b7dd441126988dec538e25",
-    "ec42ce1b5ea8bbcc21350a4c2be531ad7cd8696ceaddee872ed70e2cff0b79bb",
-    "91d627ba64ee4ec2e569a99857f526dbc1ca4278901036244f00487944d95237",
     "679d02da09469f63f5c2009d6489ca7984e787d77e2f9c3e7ef7e73d4aa7a07c",
     "3c7dfc210b66d03651b44bbdef85e1fbd1c9c7b7e0050236310b542a1830840f",
     "17a7163fdf25bbd9f3d1f1caeebeb85e8aa151e346c1b6c3b555f34a726090b3",
@@ -4000,12 +3997,12 @@
     "c246ba95dc2b086ff2811b2aabc92ad2921bd213847f39e100c07535e5f7b25e",
     "24300798bf72501dafc2e66fb24be4d6463bf7d4325779d027d3cfeeb818f023",
     "74aaa96739b81c87d91f149bc2b381341316c7072aa3e10321d5710c252ca1aa",
-    "b19d21572c66311da7810757fc42e7888b1ac99c5a4290f9bc90ae3f5e2cfdb1"
+    "b19d21572c66311da7810757fc42e7888b1ac99c5a4290f9bc90ae3f5e2cfdb1",
+    "f3d4c976e9b0cdd8ff1f095af4af646fa510389a9ee8d1e801df0b0fa8bcead7",
+    "b50718c4eb0db21fbfe3401ce2a9d846e838f2a091e4d59e17243d25b8c71d39",
+    "c03c5589d731ce79fae26643a9e15b4e7516b0badb3f134b1de4f01f28c06957"
   ],
   "title_hashes": [
-    "e8fbe23d5b5612477be00c4f406b046e05f22744fec24db6146abcca2d4514ae",
-    "2cb6066d2cdf637e8883130269aabbbf7349b3becb607901370e13662546ebb3",
-    "9ff35d874a6c7376ef2484e4b44615873a7f5fef5bbea14d597d153bdcfa7d8d",
     "b198b741038b64f566a6281bf32a3ac98652c49730bbe2623a89bb8a3f9e6a8b",
     "c5bf15f1b622023e64332bbcd72ca0289e43c16d094b42ff7f0094277d43701d",
     "e70ff04839bbb3da3f775c04bec68c2ee190b8fed7ee32be91eba82125cb96ad",
@@ -8002,16 +7999,12 @@
     "57b963b5d971a234c1849ee47a19220fe92d6d6bee7fd2459294bb44e3ea0660",
     "863bfa6ef6973f219c588e362811646a04fac005827938bed021f32bd6cf82b4",
     "aecfa9c42d38eb5fad5da59938219da78e82c321fdab9da46fe2eaeb16d19fb7",
-    "704430679b5561983c845aca776a33d9ee3e2c8463230e2b69b3a482286b3923"
+    "704430679b5561983c845aca776a33d9ee3e2c8463230e2b69b3a482286b3923",
+    "180c97323218769518b764030506b93ab41d47c0443611e2a74f8a8c83336bcb",
+    "48803cda70266e39d8b91ef3c77796a6506a40dd8f4b63e622de5779c519a0d2",
+    "424a117dd0e8d636cbc090b3730cd2d271573b7d5ee0e61b390999241e0204a5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Reuters",
-      "title_en": "German prosecutors intensify probe into suspected Russia-led arson plot",
-      "title_ko": "독일 검찰, 러시아 연루 의심 방화 음모 수사 강화",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
-      "ts": 1798628475
-    },
     {
       "source": "StreetInsider",
       "title_en": "Musk's Tesla set to end delivery slump as Europe gains offset China, US declines",
@@ -15004,6 +14997,13 @@
       "title_ko": "캘리포니아, 엘니뇨 폭풍 영향에 주민 대피 및 주요 고속도로·관광지 폐쇄 착수",
       "url": "https://t.me/marketfeed/1103265",
       "ts": 1798719629
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
+      "title_ko": "소프트웨어 엔지니어, GPT-6.3 Astra와 Gemini Neon 활용해 닌텐도 스위치 2 독 체크 우회…1,907바이트 패치로 Baseus USB-C 허브를 4K 60Hz HDR 독으로 전환",
+      "url": "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+      "ts": 1798719780
     }
   ]
 }
