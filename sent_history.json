@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798735530,
+  "updated_at": 1798735717,
   "id_hashes": [
-    "3899d7f6d4d1a0cf65e9e3b9a84d7dd2033b17bcce3db498bbeba4cf6c232037",
     "b2389534663dcfb95ad97149270291a46c69907c0e645f33f300df6a74d15344",
     "a349ae3c1f0be3c35a32d1c379f7b46b891129d32f0c663e097c2c9333d853e6",
     "6266d0f1a5cef8f88d23c4fc35749a0c48094b1932c84dcec2f94cc5920e472b",
@@ -4000,10 +3999,10 @@
     "2d2f4b46522741edd757ceb28d3964da21efff42afc185ec3e1661ec47c4a1a2",
     "dbb16d844f87550779e87215c24d9d9efa46b8e7d5d0cd791fe82db26a998683",
     "9821649700d29c3987440c8a2f6e6dbcb1650a9ef302d64e2dc498d97fa7456c",
-    "c5c6b581546c9138b6f0f3cf6b06de880e59214759052199267faa815f2da211"
+    "c5c6b581546c9138b6f0f3cf6b06de880e59214759052199267faa815f2da211",
+    "958200ead27b8c57900e98e5009a600e15dc4b4b62d2a5722066ab0a59d24d7a"
   ],
   "title_hashes": [
-    "0f85f9f22d76d703ef2af744257f81ae2e2fcdbd631a44ad20a53a27555d92e6",
     "6a305832d8ac55ea5e519b583ad8810d0c057ed3b292eb308f7e195b0e64fe2c",
     "94eed1264eddd8bf10888dae2aa48f52dee0d53d4d21a957c2155871a0d6c033",
     "16f0b614a144229974b28a3b57763e7cb754b0a21c00cfd58058abf246d8c94b",
@@ -8002,16 +8001,10 @@
     "d2b98f9dadc6fd34ce19f95682c74240698db39c35908cf46741f45aa990d88f",
     "ee0eec92d8be07f2b479a64468e0a86de86dd520b0a6ca68ae6738636330e188",
     "093fa429cb0137db6801713fb3b4ab0898bad8012629c08f40857deb9c4d98e7",
-    "df5c6b4605fddf43388e6894bf6d6aa4fe44e93addc138a707d6df4986a58b86"
+    "df5c6b4605fddf43388e6894bf6d6aa4fe44e93addc138a707d6df4986a58b86",
+    "4857a9d39e62332a1764ce6698f7e4306e52dccf8d74977631947781e57eff8c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "LiveOne (Nasdaq: LVO) Reschedules Investor Livestream from LCD Soundsystem Event at Belly Up Aspen to December 31",
-      "title_ko": "라이브원(LVO), 벨리 업 애스펀 LCD 사운드시스템 공연 투자자 라이브 스트리밍 12월 31일로 일정 변경",
-      "url": "https://www.streetinsider.com/ACCESS+Newswire/LiveOne+%28Nasdaq%3A+LVO%29+Reschedules+Investor+Livestream+from+LCD+Soundsystem+Event+at+Belly+Up+Aspen+to+December+31/27525600.html",
-      "ts": 1798639432
-    },
     {
       "source": "StreetInsider",
       "title_en": "ClearOne and Vivani Medical Extend Merger Agreement for Cortigent",
@@ -15004,6 +14997,13 @@
       "title_ko": "앱러빈, 4분기 S&P 500 상승률 1위…추가 상승 기대감 확산",
       "url": "https://www.barrons.com/articles/applovin-stock-sp500-fourth-quarter-performance-30bb7d18",
       "ts": 1798735529
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: 🇫🇷 FRANCE SHUTS DOWN ONLINE PASSPORT, ID CARD AND DRIVER'S LICENSE SERVICES FOLLOWING CYBERATTACK.",
+      "title_ko": "프랑스, 사이버 공격 여파로 온라인 여권·신분증·운전면허 서비스 중단",
+      "url": "https://t.me/marketfeed/1103338",
+      "ts": 1798735716
     }
   ]
 }
