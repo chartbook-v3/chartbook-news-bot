@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798749993,
+  "updated_at": 1798750146,
   "id_hashes": [
-    "8ad2e53877e833646483a45a97bf77f1b4220ae52ff57bb5d5c97f945d71cef4",
-    "0e0641930bff5e395baf7a08dce8f45135d01e55dae1c3a62eb731050408f315",
-    "926eef14cac195f65c0ae0c911e4262ba16ba67f0aab320c536a3a4461477c61",
-    "614b4f53e1dfac7b1808c67b7e4752ead01568bb93219a0b974124ce90a1a4b5",
-    "178057e94aafa7e8116cd855df7cb4702efa38fc3f8e8182972759b04c326e61",
-    "ac1bda8933ab841d75284bc72fc6d6945072b8b998b838227202db76fd648ec2",
-    "11f4cd531a36f8c896b2cb856b22ef809c96dd9b24d79301c35f9ed03657113e",
     "1731f3e1ba9d1298fff78c0b4f682b4dba416b894840a913e3abb57d3e87c625",
     "2354729a1ba519b3edadfb921c14970d681b1fd86bb5e525d53ca4551f55b0d3",
     "b3e9437d6210244367fdb224626e6920d8c39a2ec0eda505ba81376295019610",
@@ -4000,16 +3993,16 @@
     "22e51d49805e30db0e4add2cc0ae193a220f2cc74497463f23ceeedcd1f3c550",
     "02ae46dac77147d75f2268629f99a379ca87dc7fa70abc1233775c7eeb2e154d",
     "be511d9c9876c94c8e44a3e8f3e31a20e01633ae6d0f14d0a11de9ebb90bc438",
-    "77aa4ca92a647feb4ed5335988746bd8c6c992a243298b2f1d911289a19b0f4b"
+    "77aa4ca92a647feb4ed5335988746bd8c6c992a243298b2f1d911289a19b0f4b",
+    "633a88fdb7cb4691c3015b7f21b84d1ff0adc244f691ce8560ff498b8f8cf721",
+    "eb1bc0209f7472e446ec0526f4b47f2698617cf27cfccdc5802fd1b122e8a3e2",
+    "d3bcd7942ef4380196fdca5940ba883d6df260b7707348d648928cb57bab1a95",
+    "5457ed2c323da96fbd9148b8bdc50141743d79788ca03598f9e7276b3d5d1619",
+    "217b5bc6e72a8c80fe99bbbad29cba0f9d5eb7e5b8e3d214152a102cfe8d7eb4",
+    "d644eddd79dc0efe3aa14120b590d23aaa860a73f810bbfc5d362fd7ff13a5b9",
+    "36d21f5748b03c7bc4ad5fb09beb72400d8314555460ec4cce460a331e5984a4"
   ],
   "title_hashes": [
-    "cbe90c8b999cf047aa9a7bfcae220a47babc03b2a73fcc9bd5f5734dfd95aab2",
-    "758162438cb26fdd25d0eeea25c71f54d1f680ead92a5080c2c2dc8666316de8",
-    "c69880574538c84f85dcf72cfd74b8fe60237da6d45b9f8148617d1c11b01373",
-    "6b35cac2cbf184ebd48828ca60a45b9516d0b546fa8f0e3d4326303edd3ea2dc",
-    "bcca01f47fa8db7b558ae829d1d8a79a834d332d617c285533dcec08291997db",
-    "e10816c3afee655ed3dba973d6d6841253399e2a97e7d513a10f68b5a3a2c03d",
-    "2d9d98de5467e120b176bfbf507d5c8a4e95b75e369739b581a6ccf1bb140f37",
     "94efc89435a0f1728e07219f7dcec3f999f91e26b6b169bed45211303b3476e4",
     "56bff82ca9f5fb5bcb595fdb28e2498b8b9b45879069c148843b4ca1bda6cffa",
     "6fe233fe29c26e491b07d61fd1ea197c24d5eddfc0194d39d25d898de70314ab",
@@ -8002,30 +7995,16 @@
     "9d85c9017c35b3e853b8f6d36647cb118ec4c14f169b03cac5a69ff579d4648f",
     "62f2a961537f1a85cbedc0b660a6f9211fd984f928dda311e2b983c3d074f4cb",
     "2c6d04e13704b68eae344443ac9871155da7aee4f9e5109d3e30559779e83563",
-    "9572c3da859daa38f64d42caba4535bd4de5e14cf6d7b877b8528d8c991a31ae"
+    "9572c3da859daa38f64d42caba4535bd4de5e14cf6d7b877b8528d8c991a31ae",
+    "b784bd782aabcbd362dfa3b66e08141d8e96b6722acf9926399911fa168a787e",
+    "a23eb9183d135af48816a653d5833272fd398c37321bd398dfb0760e528c52b9",
+    "efdef202ac9d6190b45bf48706446fe851c2b2f3606f634f535deffd74fb5c7e",
+    "7314779ba8c766742e15bcb22a5a1e6b611b38ae98811d94afc22d9d40064271",
+    "cd72e639e955f381aa13ab8373276ea1a2d3d61bec35e8e45054b2dc7f576d47",
+    "3ae870cb3cb1f380f88d4885b36c653b777986acb3b7b15fc6c683f7a3f2ec6f",
+    "5d2f73801270004f4631db1f236216df761f403af6d961f20747468a8db044b4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "DOJ PROBING FORMER WILMERHALE LAWYER'S CHINA INTEL TIES: NYT",
-      "title_ko": "DOJ, 전 WILMERHALE 변호사의 중국 정보 조사 중: NYT",
-      "url": "https://t.me/marketfeed/1103019",
-      "ts": 1798646365
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "DOJ PROBING HOW LAWYER TARGETED US DIPLOMATS IN BEIJING: NYT",
-      "title_ko": "미 법무부, 베이징 주재 미 외교관 겨냥한 변호사 행적 조사 착수 (NYT)",
-      "url": "https://t.me/marketfeed/1103020",
-      "ts": 1798646369
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Palo Alto, Anthropic, and NRG All Rise",
-      "title_ko": "팔로알토·앤스로픽·NRG 일제히 상승",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-30/palo-alto-anthropic-and-nrg-all-rise-video",
-      "ts": 1798646685
-    },
     {
       "source": "Barron's",
       "title_en": "How Anthropic’s Earnings Could Be an Issue for Amazon Stock",
@@ -15004,6 +14983,27 @@
       "title_ko": "트럼프 관세에 美 구리선물, 한때 18% 급등…방심하다 '허 찔려'",
       "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452160",
       "ts": 1798749251
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDI-LED COALITION SAYS IT INTERCEPTED AND DESTROYED A HOUTHI CRUISE MISSILE AND DRONE TARGETING RIYADH, AS WELL AS ANOTHER DRONE HEADED TOWARD WESTERN SAUDI ARABIA.",
+      "title_ko": "사우디 주도 연합군, 리야드 겨냥 후티 반군 순항미사일·드론 요격 및 서부 사우디행 드론 추가 격추",
+      "url": "https://t.me/marketfeed/1103393",
+      "ts": 1798750079
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAN DENIES CLAIMS THAT IT SUPPLIED CUBA WITH DRONES OR OFFENSIVE WEAPONS, CALLING THEM A LIE.",
+      "title_ko": "이란, 쿠바에 드론 및 공격용 무기 제공설 부인… \"명백한 거짓\"",
+      "url": "https://t.me/marketfeed/1103394",
+      "ts": 1798750082
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
+      "title_ko": "게리 겐슬러 SEC 위원장, 트럼프의 AI 무역 압박에 '우려' 표명",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
+      "ts": 1798750144
     }
   ]
 }
