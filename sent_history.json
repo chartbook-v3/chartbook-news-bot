@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798759728,
+  "updated_at": 1798759880,
   "id_hashes": [
-    "a8a0bf5026ee6d1ec8e96d81be99f2a159b2bb5472870c7b8bdb02f7b45e8c14",
-    "398e7aac25f594da543c8231e18dccc4d06baff640f9d32d086834a52741b01b",
-    "8a4561c99a2685a7ae050f9742c0c1379aa1643d0d29551d24a98edade805a98",
     "598a768346795e015349c1b9fce09a697c681f354e10ccdf1ff1d9e3beabf1b6",
     "2253040c2845b493c74118302011fce2a728307e9a8688fbfc2f151560d1c78d",
     "eee15a1b47ff71049a10891e004985faab97ee6f423e6116ac4b50bafc26784b",
@@ -4000,11 +3997,12 @@
     "51103f5641058dbe4b169117a40c3e0c1b1dbdca06f386fc1325d6ad8ef764d4",
     "2f813aadd0afeeff9f49c615ab0142b0c3dc19706f15e8a638e00ea29eb0ac0e",
     "f3fdd586fcb150a3bbd64edae69e25b812904e22f9ad9495f7462a811fccdd5a",
-    "e4275eca0f06e3a2bfa6313cc3dae11d2718b491ef0051ed34230472cbd49a4c"
+    "e4275eca0f06e3a2bfa6313cc3dae11d2718b491ef0051ed34230472cbd49a4c",
+    "aa5e1322cb8a92ca2acb9ffd2556138c74ddf97b3c6eaab54d88969d102fab20",
+    "7f2f41100f39c81cef87e9e890cc13c616458d86c1f0d407d70075fb4e2a56da",
+    "ece4e35e89d43d5497c85d8d7a3e2ba1e915eb672fe57a3a64a4eee2c673896a"
   ],
   "title_hashes": [
-    "d85d3b4d4d9298944425a8aaefac759d94cde68580c51480b30b1b914bd92e71",
-    "c168e3f2e52d49c6c207cb26c549cbd05bb1b90fdad1684d4a5b92436524d937",
     "8526bcd3fc810d0e2e2f8a4819825513f292a5469718c4a60438b3ba1fe37736",
     "14e703058abe2e1b5c972113897eee7e5c96ee891d6bd705123692704a4c9dc2",
     "b195a5b9b9b7f13142f668863d6b4650f4877c59db4818bf1e333e4cd7564147",
@@ -8002,16 +8000,11 @@
     "53e5ad5b282a729a6b3b578806fdd61d5946882343b8c674814c6e32db782d58",
     "bb2393c5e040dea4e9c9d5f2b03fec93c58e498ff916acdcd0530201a723871d",
     "2faee4ab38ea6b730231be1f522771756d25ad324d284a812cac7d6ddf23e86d",
-    "cdbab26ccbdbc4734b8782a7eac9e218d3feb5ef6d2832c95c5fa7629ba70522"
+    "cdbab26ccbdbc4734b8782a7eac9e218d3feb5ef6d2832c95c5fa7629ba70522",
+    "3e9de0a491a24732518576f449404875581972b9b05f37dc184a3d8bfd6ac19a",
+    "fc00c5a2446499c6594da57db2d1e8ed8c5845c46b6d9a38349798711e13fa62"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "【报道：Anthropic遭遇类似谷歌AI的网络攻击，但黑客并未得逞】据媒体报道，Anthropic检测并挫败了 针对其系统的入侵企图，这些企图与谷歌周二披露的事件类似。Anthropic 目前没有迹象表明有任何数据被窃...",
-      "title_ko": "앤스로픽, 구글과 유사한 AI 해킹 시도 포착…데이터 유출 없어",
-      "url": "https://wallstreetcn.com/livenews/3223745",
-      "ts": 1798655693
-    },
     {
       "source": "Bloomberg",
       "title_en": "Aclara Delays Rare Earth Production in Chile, US Pending Funding",
@@ -15004,6 +14997,13 @@
       "title_ko": "전기가 남아돌자 배터리를 붙였다…악스포가 보여준 유럽 태양광의 새 공식",
       "url": "https://www.g-enews.com/article/World/2027/01/2027010107295822538c1ed9d56c_1",
       "ts": 1798759300
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Trump Directs Use of Cold War Law to Probe Cuba-Linked Groups",
+      "title_ko": "트럼프, 냉전 시대 법 동원해 쿠바 연계 단체 조사 착수",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-cold-war-law-probe-cuba-democratic-socialists-america-dsa-communist-control-act",
+      "ts": 1798759817
     }
   ]
 }
