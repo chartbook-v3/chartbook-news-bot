@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798702142,
+  "updated_at": 1798702301,
   "id_hashes": [
-    "c84bf8bc225bbdbeae14a7b33d3f2986bdf1008cd7bd126928f0c52576aed322",
-    "00a51863a24139d29a5c2750d5827ee64de639570ff8fe7ceeba1b5e6ac9465c",
-    "e8ecafc36891b0f5e8f7da39e9b74ce8f97c2629b96a87cb61d54a50a262512b",
-    "4039425adb94771bff92e2a9d7eda76cd2b3cb915c670adb347d2264e4f7edd1",
-    "81fa1a631be1aad91464dd6c45e78e01c3b06254a8a5c83f006244b695326c2b",
-    "e0a558d49b56f7ac9afc460654c1e559faba9683d7cdee9fa9590c6b96620b6d",
     "49526d318659706af6f6702bfe7e42499b36a75402b8534b9691e0b6e09acae7",
     "23b16048ec08257920d54cb45bdd64e429bb7575e3502b2f527a06db5a1cd257",
     "844694a00abd7f4fd09c57ae75f067c880990cdb703c4b376a864f64fa41c158",
@@ -4000,14 +3994,15 @@
     "d15a8c211105474fad6acec9a69c6e2fe4a1dec0207ac113b7356d6a5796b5ba",
     "87c72f82396d97bc5d059e83879973c901434b3b770ad042ad20460275720462",
     "30e99fef4d1f7d313b5f891f2b8f9b8e31feb36ea6f5015ea0b95f96036d564f",
-    "d036a5d54242248d24be5e97b4969a5c2fa1dfb1b06a33f9af5789d888ff3629"
+    "d036a5d54242248d24be5e97b4969a5c2fa1dfb1b06a33f9af5789d888ff3629",
+    "9e54a599a3538de56e3356a80e3bce831f1faffbd0509775f779d1cf62e1025a",
+    "9cdefd66f0a2463535a52a9291b07e78e3334255aa381d56aa0b72f232aea145",
+    "0bc61620e365328d217f31f6fef008339a55bea2833294c9fa4716e5717750f4",
+    "eb30871bf56db436c1377e6102eb3a8aae44e1ee8ba64f5308047492e5eafb36",
+    "a0aefa81cc4ce4bd2f935b96df19d0417d943303bd5203da559d376e2fc4102f",
+    "d29c492c770ad8045f808caaec3e464951f4b3d6370fff3962c8999c82098ba5"
   ],
   "title_hashes": [
-    "36737a0474c8a7aa0db22e6d407a46d40e2b4d5f2690f7488cfef2e40b996866",
-    "49ed7397b3771866dff94c96c013919c07409d77561f7d9f618b9216cc347bae",
-    "e9749a81f09810014945cded602bb8d1a0279b4fd6e5c337d78806fee015b16b",
-    "e5252f4c31c1833a0d3a04b4e9d4e711b0f12fe8ccda439000b76059548b416f",
-    "6d5475d8d2c147658f49d131294f8dc1ed4b723d10066b7ff4f5c5f4f3ad9adc",
     "373d64500222f5902305f85527671c8ae2b7f736c8432692a4280736cd7342f3",
     "14b7c976b6046e3861c3cd0fca8bcdaa1cf0b32cbbcef2a4099a631ada238248",
     "302a368634b60c50174cd177af0c5b89b0032bfe601a6041dfa8c2d8fa14c747",
@@ -8002,16 +7997,14 @@
     "9a3e41d14342d0522d0f13f2bbd78ce3af8111927141b9898f95518dd73a2614",
     "741ef306ca5fa1ad04674186c6d97a768e0f79a4423e58085ff616f5e6cc1893",
     "13a47ec0340951017947513c8ac241e9c3be381373b733e2d5c1b8c7e1259b34",
-    "b3fb915aa5d8fe0abdfd27719ecb9dd9fbb3a56dd94edb7e03bba16cdcaa8a3c"
+    "b3fb915aa5d8fe0abdfd27719ecb9dd9fbb3a56dd94edb7e03bba16cdcaa8a3c",
+    "40af093a1699dbf8438781c7a0732a77dba782b93f4ea6f6fec1db541f2b948d",
+    "87373b85ba80fccb96aeedb9bf53def8c49cdfef9479dbc7c593ace5215285b6",
+    "98e4b78740923c13b31eec2bb1cbdde9e9d113d326efc9f11dbe125b50b225a9",
+    "38cba8cd2a2783f40286556b07d7c4118720ca16c1139f42dc0c8882d108e580",
+    "13677c46186ea3ae332c99d5671428ad88cfc3d29c76eceb67e1c19820f74054"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "강준현·조상호, 한국은행 등 공공기관 27곳 세종 이전 힘 모은다",
-      "title_ko": "강준현·조상호, 한국은행 등 공공기관 27곳 세종 이전 힘 모은다",
-      "url": "https://www.news1.kr/local/sejong-chungbuk/6403408",
-      "ts": 1798616160
-    },
     {
       "source": "Nikkei Asia",
       "title_en": "China's role in Russia-inflicted chaos in Europe: 4 things to know",
@@ -15004,6 +14997,13 @@
       "title_ko": "정부, 첨단 GPU 3072장 지원 공모…중견기업까지 대상 확대",
       "url": "https://www.news1.kr/it-science/general-science/6404789",
       "ts": 1798702140
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "러·우크라, 48시간 '새해 휴전' 돌입…가톨릭 성탄절 이어 두 번째(종합)",
+      "title_ko": "러·우크라, 48시간 '새해 휴전' 돌입…가톨릭 성탄절 이어 두 번째(종합)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIMmJ3ZDkzaDR4THBuQW1Ba296dFJlX0xsejEycC1qQ3EybDFYWEk4Y2liY29VRlRLRzBXUDVWVmhBQkJMNlptLTFPWXFWaVU3OU4w?oc=5",
+      "ts": 1798702300
     }
   ]
 }
