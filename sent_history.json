@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798688033,
+  "updated_at": 1798688191,
   "id_hashes": [
-    "4aac4a18c23a29a668e7885eaad6ea5e328800018489d7e723de620a9cb06ec4",
-    "2dbad32c5525c4e154b621e1745ed38952174a3f65f9088e295e87545e89923c",
-    "926eb3d5f63f02d114d7130474342b6ba02250ad5275e99615c7e0ba253574ad",
-    "b3ca76383f0928d24488e179c5887fd368348acf8a997015734323cfaf4670fd",
-    "2ee90e020e39063d51ab1a7ada31823d53e8745d3ff3d209157be4b7f9061237",
     "19e1152ffe8de28f2bdb2dcd80a240e80d6a54e4de91046ad6a554d1ddb1174c",
     "c4db61887b5f397bf498fd601786032b1765ca52156b04f1c7edfd3ddfcf7810",
     "34a1542c40f1fee08b8e1485c2eefabf8573e56d41be9ffa1013712030484cca",
@@ -4000,12 +3995,14 @@
     "4e6d42684b81482b3971e44d048f943990a2e000de3b9bb1099265472b695300",
     "3e8ff1c070b7e162975fa45e672e90b8be0fca345ed8bf9bc62c63a9e505cc0e",
     "cca91b5104a84ca6a28163c1dfa801cf7b63b8d204de6880d5d19e1b95b9257c",
-    "abb1b9af06f3c9256c8aab0d88dbb7c94cefbc48e1adfa81009e1872d9f12dd9"
+    "abb1b9af06f3c9256c8aab0d88dbb7c94cefbc48e1adfa81009e1872d9f12dd9",
+    "241b733baaffc4684eb6e23ba57b79dc16b320a475ebe02c4587e57adb7d8c92",
+    "601fbe0dadccd93dacfefd59d901fda15cf5e423ef709672cabf678c61445d6e",
+    "124defde54f89500e2cc8c780e96db0257bf1431afcc13c7417119faee414bfe",
+    "020d77318578ff55bf15834291d39d26b4368ad94f25d9c0a8a8d13982919141",
+    "45a89b66f74ce7e69e9370d0b4575850084a0c4797b063d671f310677bf58708"
   ],
   "title_hashes": [
-    "87b8c9387fd3db6b9a1998afd7d9b53230892f35a72b97efa798a721800c4ab3",
-    "15aa4f8bc977426b2a3e21411438ef045b08638e02ed095fa5fafd7f46ce17b6",
-    "741723649dc8cd2935a32024ee1c2629d342639339d61c980d72abea03b32d4c",
     "31300d829e3eea7c200c37e68808f0dfeca7323f2735ee1434713528b567fd23",
     "28721b67178e2d71692d7bb533705e1301e19fc2b5fbf86e1c5fa1988f9f9748",
     "1a20190e0126abfe620b393b1e64be3bec04c9fc8f196b2c25293432a3814db8",
@@ -8002,16 +7999,12 @@
     "d4184036c89a48fde7b77606624819656c5d9ba152631ce5d8b3726ac254d35c",
     "ced619dbb0186464b54e785ce21eceeabdf4953a24da2497ddd70d1b203b787c",
     "6f9b1eb8414ba38a9f82b5a2bfe61c2ffa249f9928a55aef7f7e8f3adfd5c2c0",
-    "1f4574b75db2cee93efb53c7453352a33f132d458e098a54f43eb19506119010"
+    "1f4574b75db2cee93efb53c7453352a33f132d458e098a54f43eb19506119010",
+    "327264a86d8016edb1b1defc00f6598427f7536ad177ec8c13c5c5e819d644ce",
+    "aa91615e7d11fee79dcb12ed3ecf587a95052b25f434d05ab63671ae36a7f300",
+    "d55b7ffb3982a6b328ddbe0dd2d28dd931e8286070ab8b8e79ec5bae32cf82f7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "SK On puts EV battery expansion on hold as energy storage reshapes investment priorities",
-      "title_ko": "SK온, 에너지저장장치 투자 우선순위 재조정으로 전기차 배터리 증설 보류",
-      "url": "https://www.digitimes.com/news/a20261229VL215/investment-expansion-ev-battery-2026-manufacturing.html?chid=10",
-      "ts": 1798603606
-    },
     {
       "source": "DigiTimes",
       "title_en": "LPKF plans glass substrate hub in South Korea as AI demand grows",
@@ -15004,6 +14997,13 @@
       "title_ko": "Hackers Are Coming for AI’s Crown Jewels: Anthropic Reportedly Foils Attacks as Google Suffers Gemini Cod",
       "url": "https://www.benzinga.com/markets/tech/26/12/64522407/anthropic-hacking-ai-cybersecurity",
       "ts": 1798687971
+    },
+    {
+      "source": "에너지신문",
+      "title_en": "컴퓨터 주변기기 상장기업 2026년 12월 브랜드평판...우리로, 앱코, 빅솔론 順",
+      "title_ko": "컴퓨터 주변기기 상장기업 2026년 12월 브랜드평판...우리로, 앱코, 빅솔론 順",
+      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=231061",
+      "ts": 1798688189
     }
   ]
 }
