@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798742552,
+  "updated_at": 1798742703,
   "id_hashes": [
-    "78ae6d1ad330eb228326ba2941ab054dc8a703071d4f1004434ac3ce9c7e66eb",
-    "0327be598bcebb2870e24309c6a1b2ac154b39e1ac4dc0a7e3cfa8ecde9c7f32",
-    "6f117929f94599fde6da5fd70d6168b1b552419213280727aea62debcf9b5dd5",
     "bb778303c96db0ff80c450389e4bce993749fedf3c37a7e37cbe6655497822c4",
     "c84d67ba67ff555a2a47e12e2fd35997a8856f1410d0b8658440b91aa22d910c",
     "d12639fb268ef3faa65b488c56320233e7b0c7879b0836197368c62e3793e5f3",
@@ -4000,12 +3997,12 @@
     "552edd840f45e45d45861dff91f5b33c5e24d7c71b699306dcad3d9bf3ad9c7b",
     "a4fc2b387771ea77c3d4fa42caaa06e0a0400f41a43bf395b7c295a7e3830206",
     "8f218cd09dc030ce441e5f4394bbed6a4ee5e7a8292b6eb9b19a7edfb5841a24",
-    "d49d7b5df3ac9d4f74c66e9c95a1f001afc255ce0205ca8ea0e65e5bb4cb45b0"
+    "d49d7b5df3ac9d4f74c66e9c95a1f001afc255ce0205ca8ea0e65e5bb4cb45b0",
+    "463594361de297e48479ea334eccd40324483ed7a73c202e3dbf9fcbfb38d9a0",
+    "117d08c391a6a7baf4de0b4bf89474345d53a6b488c34977db6b43f24caec702",
+    "a315ea81a7e754a9b4c5ed7cecfe3a7ca75cfc87d6cf5e77a407b8346c962a6a"
   ],
   "title_hashes": [
-    "3780b71108164690b80572d98bb8702426a67703346862eb8cd27a3fa7424852",
-    "1254034bf13b19a66eeb5e389c728bb1b27f37c259571bdd476827abb71d587d",
-    "55b8421cfba67ab4be6b503c555004faa55ac59e60328142c51ed21abf244045",
     "09be834fd8bb3cd708121d246af978a66528b8c95895c3c88b16d1d71eb93b48",
     "fba23d5fbc3f042a399ede2440e47ad70651dbe748709b94ed4146749e5700b4",
     "37eff18b5d2a3408a53c23e29562a9c82a96a94dee7ba93ca9fea0d5d4e48c76",
@@ -8002,16 +7999,12 @@
     "2083b9c6a5c08ddb80039008132470b4835da52e9cffffe23d321d6b12b12625",
     "6351ec5dd6041d1ab8e20a6c32b08b762da97fcd3b827343b3b064697fbb6074",
     "cfa2562667d46b4d676a67dcbdb1b89f943b6f8fc2b6347ad072528b56ba6195",
-    "1ffe07ad1553107b812cc7f1084ad59a18c6e90bf18c8c8f5c56f61da32bb414"
+    "1ffe07ad1553107b812cc7f1084ad59a18c6e90bf18c8c8f5c56f61da32bb414",
+    "1ddbc64998d920ef4f25b4d4b9c27878db3a4169fad075ec6c2e2c46ddb9437d",
+    "96a926d4e0b6c33d9aaa27d10814b387cf345f8ddfc18c89f84c506bad8059ff",
+    "8b5d870cf19e39cd9d5404df55b7eb2532872613722da0846900abb78e41cff3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "BioStem Technologies (BSEM) Stock Price Target 2026 & Analyst Forecast",
-      "title_ko": "바이오스템 테크놀로지스(BSEM), 2026년 목표주가 및 애널리스트 전망 발표",
-      "url": "https://www.benzinga.com/quote/bsem/analyst-ratings",
-      "ts": 1798642799
-    },
     {
       "source": "MarketFeed",
       "title_en": "PALANTIR TECHNOLOGIES SHARES HIT RECORD HIGH; LAST UP 3.1%",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 이란 공습 재개설에 \"아직 결정 안 했다\"…국제유가 6.7% 급등",
       "url": "https://www.news1.kr/world/usa-canada/6405121",
       "ts": 1798742269
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "What’s Pickaxe Mountain, the Iranian Complex Trump Threatens to Bomb?",
+      "title_ko": "트럼프가 폭격 위협한 이란 '곡",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/what-s-pickaxe-mountain-the-iranian-complex-trump-threatens-to-bomb",
+      "ts": 1798742640
     }
   ]
 }
