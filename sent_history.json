@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798710701,
+  "updated_at": 1798710862,
   "id_hashes": [
-    "8381288b5ad8038015e1e5c318be26db488dd6205dce51b6d48cbf054b255c16",
-    "f42474d8317b476e438416b482e84047793cbe6effc8ae4f0b05beea1bf38455",
-    "ec2f1f71ba849072a6e0c4bb0b97f1da09fbe03e54ba071e8a25038988519d23",
-    "8d530700893650ab4f9e72ca84013cda941a10aad43626f0b8d8b5036d5d60d6",
     "b1d75e0d93fe4cf1c0af10f64aeaab8de4a2cc0acf5e4571f36520cffa58b872",
     "7d4209752b13e8c8b74da08ef99ddfc55f1676bda4aeb007b4f860cb0713957f",
     "91e19758de6a90eaf0b017026f64629cfb591dd02c6e6d1cedb675980f016d3c",
@@ -4000,14 +3996,13 @@
     "9b8a62e5136b8ee8262347012e13884f6e87dc0060122be0e1639b09f6fa54b2",
     "c411fb296f233b2ce760e662a7323ce1156ef57af44aafa3647071631ecba992",
     "1faf83ff667cff9ac5233a4a73c99b2d734ab2255ff1c8c6c939a876fc0ea02c",
-    "188342e547a65651bcf04707ab127604a03d1fe4885a84f592f282f84ea3edae"
+    "188342e547a65651bcf04707ab127604a03d1fe4885a84f592f282f84ea3edae",
+    "3de023ea77790bacb268bf784ee6e1131f31f58d75991fe26156b87562da6801",
+    "206e859fa388ffec07f62d7ba1d454d3627e32c3b84e413753ab91e1ad3de1b5",
+    "6d07c17f7226af018952b7dee5f5492f5b41439e30cafee072cbd6636c3106ad",
+    "458cdc80f73206a39b73bd82654d67d1589c33746a4b5c2435eee77ceb75bddf"
   ],
   "title_hashes": [
-    "9fd4a23dbe27ac727e2c6f42ee6896d765edb56d75d6021a2b08536b38273ca7",
-    "66cd2d45a1851580c40f0aab699e868b9e12959d25fcdee4bc0f9ea135a96559",
-    "589795bf53de57d52458fbb2ad87bc90ead38433a57cbb2e0fa26ca9980caab2",
-    "92d261ea144fd2eec3f2f0467e8b61aca104a8f46839b2f2be70bc0356763981",
-    "0740e52c4192914a5fe34a59efa32c9dbad942d7a2bcb4486ec4de2684e2a635",
     "235c8274ccec9332a98a21e2418b45c685a50d700f9c91e7fd456dffb4b05584",
     "7e86deaa22253cfa6d046f929aef0ffb83f88b8acc86ea7f86a1e0b31b20ad99",
     "b1a69ffd039bf20ed30d764f020ca07a97881c712503c04d02c63c09d6191b88",
@@ -8002,16 +7997,14 @@
     "0244c8cf1f61c8da616f9fbc9982460186571e332b4f465c2def0385f0c39e57",
     "469cce254201501ee1987033d9144d04ef1c086bfd75db971657a48985dd94a9",
     "cc15fa116ae31ad32f905646e3fd12e8a6d93bb90fde80bc6adeaaa68fb0996f",
-    "998df6a0711377f92e457e33aa308efae314efb8f435b45080a726ac180afd70"
+    "998df6a0711377f92e457e33aa308efae314efb8f435b45080a726ac180afd70",
+    "a62ee5017266948c592839a68c33f99864265bafce2c1f019b60c0e8afb80f0c",
+    "379981529d8302ea059b4ef814fd0f78cda35f60cd171bdde8004816b10dd16c",
+    "671dc3acd976f5fa0ee5ed9dab8bc3d12002f85ebf8f16d875ff7953a2470bce",
+    "38d472745af7a4ab75f1f8044fc07901bfd59c5eb05ad5d3ed6d29152e74f494",
+    "a5f1b57875c98316283366d833c71525fca00dc14c97ff69dfdb29391fae3be8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "LME ALUMINUM STOCKS DROP BY 1,350 TONS TO 221,975 TONS",
-      "title_ko": "LME 알루미늄 재고 1,350톤 감소한 221,975톤 기록",
-      "url": "https://t.me/marketfeed/1102917",
-      "ts": 1798621744
-    },
     {
       "source": "MarketFeed",
       "title_en": "LME COPPER INVENTORY FALLS 225 TONS TO 350,525 TONS",
@@ -15004,6 +14997,13 @@
       "title_ko": "코스피, 금리·유가·AI 속도 조절론 부담 속 보합권 등락(종합)",
       "url": "https://stock.mk.co.kr/news/view/1159217",
       "ts": 1798710577
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Biggest stock movers Thursday: CAI, VEEA, and copper tariff lifts FCX, HBM",
+      "title_ko": "목요일 주요 특징주: CAI·VEEA 급등, 구리 관세 부과에 FCX·HBM 동반 상승",
+      "url": "https://seekingalpha.com/news/4687744-biggest-stock-movers-thursday-cai-veea-and-copper-tariff-lifts-fcx-hbm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798710860
     }
   ]
 }
