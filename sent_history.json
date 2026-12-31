@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798702937,
+  "updated_at": 1798703090,
   "id_hashes": [
-    "62c60cbbc75edab7b965b0bc3efc7eeea6d29fb979fda57a5a9877800311122d",
-    "5a4da765b144e73eb68fb85b0b1cdf38ebc74a6040ff0df2f47815e7d092060c",
-    "dfa8f00ce30a851cec87e139d21daf848e47c28185865c8baa99e4c2fbbbe0cf",
     "5ba62d14bbb687c6572501758c8922bffc7219514abdd005cee08b3f85f18f16",
     "11295fcbcdc9eb853ba5e34b8b7c6e8f17b90ba9b5c881e22bcbf1ca96e24247",
     "90b636466f46db529684dc41816d199ec0048288d0d0b3b8ec18dbdd49062ac7",
@@ -4000,12 +3997,12 @@
     "1fde5fe2947d20f400ca5373925b3ff123a7e13ef44407355a33af09bb607e63",
     "00167cfc314eadc1f657b3a9c736f3e8a1f67b9f2d481ea2541f0c97ccb42dfa",
     "c91c15afe5a7130118995074641c3cd166506b5233bcec1ca527c8a61dff24ab",
-    "c5e7571adef0e64fa00126cb7dd84576b0e5736b3e6c55442433bc302b30a037"
+    "c5e7571adef0e64fa00126cb7dd84576b0e5736b3e6c55442433bc302b30a037",
+    "ecc87fdff6a12fc131283f11d52133a24b41ab2a8ed63c45c2a13937d83c2e76",
+    "d3241eba9bcda4d771c61345ddb6a9e236e3b83cd7cb922c1f7530ccd62f5357",
+    "c6ad2550a3328ef7628b9a0564f210d281adbf5c757ecb70b9cd310c2667abd7"
   ],
   "title_hashes": [
-    "02e640078dc8563227c8575ab16f7012ad7c12b578fc661044dd13fa847f39a0",
-    "d9554de60eeff1b3e8f2ea4924495edac16701a4dfe94ffd97b20944ed2ebc33",
-    "4fe09aefed2c716112071fb8ef6987fa1174ee17cd3dc808dbd1c16305ffcfbf",
     "3226e800c396618811ffd092287e0554f9905440db97d1e8d1d79fc1ce79f970",
     "b81df00c7ec6a19e349e19852f75a48ca04764373e77e726ec4531cbf34dc6ba",
     "23c4a845f39cfd615731a25946433bf69bc7e876f085089b518507fa18c1517b",
@@ -8002,16 +7999,12 @@
     "c9aa84cab67241ad92353d4843d7bf4682f7b110131153e8a50fe59e6c1dae64",
     "e689ac9a860317955beeddb6ece85015e478de4c0fd04cdef358a270c07d0ddd",
     "b22678c6c7f222937988832dd47d3d64036f919db074ac2c3767d957a9972c7f",
-    "e4ba23822f018e17429a90ea06977abb09de57f91da03b1db27a3e5a8daf4d38"
+    "e4ba23822f018e17429a90ea06977abb09de57f91da03b1db27a3e5a8daf4d38",
+    "261f2984bdbedc5fb590fb024a44e443d98017213425d64337b7e1caec06ad3c",
+    "92016a68df9a2a4460214700cd4b6dd4b99bd091fd023e648835e06e9ab52a17",
+    "67976f00ae7638a864462ec498625297ce300af365b4ef76ec17e443c1106ecc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "TrendForce",
-      "title_en": "Huawei Echoes SMIC’s Warning, Flags Prolonged Tightness in Advanced Chipmaking, Equipment and Materials",
-      "title_ko": "화웨이, SMIC의 경고를 반영하고 첨단 칩 제조, 장비 및 재료 분야에서 장기간의 긴축을 선언",
-      "url": "https://www.trendforce.com/news/2026/12/30/news-huawei-echoes-smics-warning-flags-prolonged-tightness-in-advanced-chipmaking-processes-equipment-and-materials/",
-      "ts": 1798616646
-    },
     {
       "source": "조선비즈",
       "title_en": "[MM] 5년 투자한 베트남 법인, 흑자 돌아서자 손해 보고 모회사에 넘긴 코스닥사",
@@ -15004,6 +14997,13 @@
       "title_ko": "미국이 새로운 관세를 부과한 후 구리 가격 상승",
       "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main",
       "ts": 1798702810
+    },
+    {
+      "source": "YTN 사이언스",
+      "title_en": "[사이다] 누리호 5차 성공부터 AI 기본법까지…2026년 빛낸 과학뉴스는?",
+      "title_ko": "[사이다] 누리호 5차 성공부터 AI 기본법까지…2026년 빛낸 과학뉴스는?",
+      "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612311605349564",
+      "ts": 1798703088
     }
   ]
 }
