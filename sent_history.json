@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798828396,
+  "updated_at": 1798828576,
   "id_hashes": [
-    "b7714afe82a63d02cf6555ad55c6f0c41ba04907aad1bfadbe2fe61ba90d8794",
-    "cb9226afc18a3f13561c3e67217a324c91bb58f5938ea41cae5831c1c8e795c6",
-    "489d7b70fb06cd983dead488089246f77ddc9e48b146e15037bdef49099b6407",
-    "054a182b228bd89b8163fbd81a19e4a16126cfda83857906f1327c97e0c8c879",
-    "cf4c89c3661f50f2d9a499b5cce2d738e61175985326888b53bbebff4de93270",
     "4814270fe01fd5ada09c20f7445d9d7ace30019526429b14ac180b327479fa50",
     "b701bdae3534b40c12fc80521880d15a36220c25ca18ff37a50b99c15d3c65b3",
     "7e3ef770806bffb585efd4753d8d1fc84505309e360c1bedfdb6cb5115521ad5",
@@ -4000,14 +3995,14 @@
     "466c1629ce5bd7e17e7a468dfee0e04504f7ba377819747a5e727ce423ef2600",
     "899fb222f8303aaada1e7c0b031980e9b1d7c761e2fcd183ac041efd80753734",
     "9e757bd0dfc0f3481a9f2fe20bf0988a292591096a69f0414109273629dc56c1",
-    "eda2fab60f23b77da35ffb71d6fee24c6f935f019ef85bba67d7477d80c68ea6"
+    "eda2fab60f23b77da35ffb71d6fee24c6f935f019ef85bba67d7477d80c68ea6",
+    "0d39a4c514d4c21ff97c6e954052f5c5665f200a7a1413065fe05eab46e981e9",
+    "21200a09667d5f15aefba7ed4434530d9740c0b7a0beed3a035ead033cf4aaf6",
+    "17d93c403941ceca1f55d9a0a4b9a238500471bf47d183b355730723341fcc83",
+    "ad8b918bd39f4f4be3b679ef1eb80b04eca1d302895fa5b31243ce83ee3fdd37",
+    "07d5529bf4b426ab32fe9191d51b3b54420935623b3cbb8ac6ef9074d3be6995"
   ],
   "title_hashes": [
-    "2dff2a9fcb565688eced3d51b15085edd2b24622d2af45c05c4978d90e512445",
-    "79efac107c1925cdbbf4c778e21b2ce1e2528f41c021f0d49b9f96a583965470",
-    "770f13383df441def86e0ee2db4eb43afeaecec64548762bfb097b6a84ddd1f9",
-    "8cd17dc634f99508ce6bceb02974dd03446978d98a77e549d6be5b407a31011e",
-    "8e449a4346e9a3b220351e7936bf5b55688a190753e876abb134dc2585b1bbbf",
     "3ad1e9f2e379bf3ce0762c06da32e97f78815aa0f71d42c51a50cbd2aa593b6c",
     "3c1368df67d1e99a38b1ef7645962369039c8a422b28d2e6f883f7afce74d838",
     "df683ef2e5ca6c9d1b0c45bb050fe95331b0421f882f6f0c91af14d5c6801ace",
@@ -8002,16 +7997,14 @@
     "9e7ce1fd9a6cd158216bb3265e2237b9a8ae3c10f993a333aa1d5c24bf1784a0",
     "87445a891100c4421a8cca602fa595fb7af1f250a75b370a3d8d23cd1367b793",
     "b1999adaa2a72ab70e60582bbdb9de81af470f5206c57908cfde8aa796538368",
-    "56d17fde858be0210ba2aaf55ca665abedbddc8d4fd112396165a8d2cb147c08"
+    "56d17fde858be0210ba2aaf55ca665abedbddc8d4fd112396165a8d2cb147c08",
+    "39efa377eb831c4d9e1e5575de8e7e1a84dd8af066113996b4d8026635f77b4d",
+    "4fd2d13861aa1f9e87a84d012c7a0aaad94d58a6833a99dc2fca57f789edadd4",
+    "c2a47b50975e5e6612e526454c914dc6a5915c4442d2def2df7375be094a6fe3",
+    "9b27bd48c24c329e386a7a44744daa8188c7af44d24c3549fecb6bbe793ae40a",
+    "d5bd87c55fd7a6adba4e9c2ed667ffd18af726b8bf041c0436a7a6eae72aa184"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Hawkish Fed, Haven Demand Lift Dollar Into Year-End",
-      "title_ko": "연준 매파 기조 및 안전자산 선호 심리에 달러화 연말 강세",
-      "url": "https://www.wsj.com/finance/currencies/hawkish-fed-haven-demand-lift-dollar-into-year-end-7179ac78?mod=rss_markets_main",
-      "ts": 1798685203
-    },
     {
       "source": "뉴스1",
       "title_en": "한화오션, 거제 중앙초·중 앞 98m 통학로 개선…'옐로카펫' 조성",
@@ -15004,6 +14997,13 @@
       "title_ko": "베트남 비엣텔, 자국 설계 첫 헬기 VT-H1 비행 성공...방산 자립 첫발",
       "url": "https://www.g-enews.com/article/World/2027/01/20270102032405561220990b2dc5_1",
       "ts": 1798828222
+    },
+    {
+      "source": "Wccftech",
+      "title_en": "Four NVIDIA GPUs From 2017 Run DeepSeek V4.1 Flash At Up To 284 Tokens Per Second Without CUDA, Support 10.5 Million-Token Context",
+      "title_ko": "2017년형 엔비디아 GPU 4대, CUDA 없이 딥시크 V4.1 플래시 초당 284토큰 및 1,050만 토큰 컨텍스트 지원",
+      "url": "https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+      "ts": 1798828574
     }
   ]
 }
