@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798788519,
+  "updated_at": 1798788666,
   "id_hashes": [
-    "9f6fb4f222f1dc5b171056c53d04a20a4629cfd30c56fe16db1eaa010f2c2dc9",
-    "f9bdb14af23857433948370b408e75c8f60c22a1ac5960030b106928a700a9a7",
-    "792f8089be4d43f13cd76c865c644bad4058dd2ac15fc4640e43aae119a5d318",
     "79fd34b514750a504f98bc35f5bc40fab907b42e005e1050a20536f032bfd439",
     "a77e4261a79eebaf8b7ba3c0aec4da5006588f155edb060521f06f0f3effb666",
     "edeb418f94dbd84b0bb73e5c7f016f9a981c693d6afa086e5d22a3c3916314fd",
@@ -4000,12 +3997,12 @@
     "be158d2a67ab5b997ad12e34f478f5c5d82ceea9f2e4ecb1a4adaabba11b0e25",
     "2d16025287a57daf804de7634f1078fa0d99eee717b067b84f9cd05acea9d22a",
     "8542ce45193412af0994907ea6e10913069c2eb670379c95bfd5a0f75a45c2c1",
-    "fb1cb81ae419cdcb99300ecb2c7fa300c44601003915c204f3204e93d9201c11"
+    "fb1cb81ae419cdcb99300ecb2c7fa300c44601003915c204f3204e93d9201c11",
+    "2f1c11e7d8c457e1865b4eb80eeb6f0f6104e0a1c3e1c711f5a7ec3dc08f1d81",
+    "dda8e926901cfc5a36305cbc45893e058f6a7b75412c3b75a23b07ae4ee2a21f",
+    "37903cd10569525578ba1ff7d12da0f141511a0a0cbc2c1ca0dda9bfe5690dc3"
   ],
   "title_hashes": [
-    "7f7c631d8de9c8f64420768eb889143f96f48ca922d4c094b4f2646ede5149ee",
-    "1ffaf310d3f92e98f000930407c4810e4326e02c390c221363d7ffdaf6760e81",
-    "187627a462af3ab8b7b17939827b412dd9c2b1819e92b0e420f48003a356b3d3",
     "1ec02bfd2f0c405e94bc139f299d0c8acfe9654a233651ff3436623201633252",
     "8f597e8083411e66c9f9d0d69c25d0817c048d394eb227cae123c01979ab7c37",
     "34804387fc52c070604c5436fa4df2d0176943d1033b5f503e2f6d15cf208e20",
@@ -8002,16 +7999,12 @@
     "5bcba64a56eb47d3d82038701f138a25d6c189b26457fe1e92a065db3644fa91",
     "3f00af583ada1a9f60271496fe0adbe2ec8863a1c2e8d4bbfa0b65167c8ade31",
     "71832bb7c6cef79a29cbde35baec51bee370498b8a343703868aa8bb24c1eb0f",
-    "cc64469cbaab2467aec4b4eca53de5987b98a3e3825deac9662e5aec478916f0"
+    "cc64469cbaab2467aec4b4eca53de5987b98a3e3825deac9662e5aec478916f0",
+    "6d8dfd0635a78eb1184d73f6e68751e520631f433cba22fcdee5f6b3b79111b7",
+    "55c01f0b659a15497d9c0963c584492f241e2891b483ffac3d36781f1518f980",
+    "e5baa1ffc44f6cd096b3a73dd30647ddf1a125c0a29fa864fd4b0e73976d3869"
   ],
   "recent_sent_articles": [
-    {
-      "source": "딜사이트",
-      "title_en": "[新회계제도 시대 개막] 해 넘기는 센텀시티점 매각, 롯데쇼핑 영업손익에 직행",
-      "title_ko": "[新회계제도 시대 개막] 해 넘기는 센텀시티점 매각, 롯데쇼핑 영업손익에 직행",
-      "url": "https://dealsite.co.kr/articles/175417",
-      "ts": 1798668602
-    },
     {
       "source": "FinancialJuice",
       "title_en": "S&P revises Lancaster City school district, Ohio outlook to negative",
@@ -15004,6 +14997,13 @@
       "title_ko": "[마감분석] 한화시스템 공급계약 공시 속 2.27% 오른 8만1100원 마감",
       "url": "https://news.jkn.co.kr/post/1219586",
       "ts": 1798788205
+    },
+    {
+      "source": "디일렉",
+      "title_en": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수",
+      "title_ko": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수",
+      "url": "https://www.thelec.kr/news/articleView.html?idxno=67652",
+      "ts": 1798788540
     }
   ]
 }
