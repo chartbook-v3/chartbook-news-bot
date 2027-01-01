@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798767424,
+  "updated_at": 1798767585,
   "id_hashes": [
-    "0fb53803655d4bbf2bba084ab379dba0a873a4a288358712e556287824cfaf22",
-    "61a33afa73c2c7eca33021bc88b5be6f11bb924cc9718ba1620d01b26ad60bec",
-    "0941607ae29d23f2412b3571b4c42da94f956eb531afa0460f3496ad45ca0841",
-    "dc7197e0e821531cf6e1936d8b1d9baff1552750641ed30a4e544055868d5769",
     "fb2e4552153f6657beda502aab90efe6510befaed5ae946f127ef1a3b858398e",
     "3e59892a65a3b62ce5ee398326c16450161d03b20cf7e7519fc90afa5c1a7aa9",
     "9feaabaf5a28bf845d36159d60196b5d7e769fb462b141d23be8616332ecfcdc",
@@ -4000,12 +3996,13 @@
     "c8f0a5419276ce67ccccf88cc6fa8bef00d6bb0b2caaab5444b0440b9329467a",
     "b7a81248a6c8f671998f5720892e65afc6c86619495cd2a817eef1d0a2fd0775",
     "9f5fdb762ae711c5dd6355a031d08c7ec510b2c21633ec4fb8cd25f0c431e31f",
-    "86cf4ec68cf9cdccb35f2634e6d36ee7558b44dfba5b14f710100e1f1fc1d56c"
+    "86cf4ec68cf9cdccb35f2634e6d36ee7558b44dfba5b14f710100e1f1fc1d56c",
+    "5517d8d8dcb7326089f927d3770fc423d52427c2cf6bc7979c2f6309527d9b39",
+    "f06b7aacce89ff3782d67c81c060367986186bb6d637d51394396b395eecda9a",
+    "5479576ef81cf7506a2b44c47efcfefb874cfd8c1a5c2b74646b3f447186ab49",
+    "2c7e97f2b512bff9ddd2cba7bfb48b1f94f3d24c667f223797851cbb65451765"
   ],
   "title_hashes": [
-    "8f3a8650df09b53dd19e9497a526a7e66a55ef9cacb89af84358c256ea567057",
-    "4e4ba99dc8cd43b97efad63ca7f1c41e90c13182ca8c649662393fe5fd1c94a7",
-    "47e270a9401fcae4f7a4eaa1d8469d64d8f9a76d41b0844ebb07dcc0393dab53",
     "814ffdeccac9d0daac22c3b6aa8be70c50352e555018b0093f95f0a1faf32d87",
     "87c24e145fc8bdcb33ef5ab3bd456cfb8c384a0eec856fff03379bd20e5f9dbb",
     "5a69c6895d043fbf1f398c269b7a31280af4dfb345ff2d2096c84d57bf0863cf",
@@ -8002,16 +7999,12 @@
     "973c12ded19dc5c679e97f373ecd30df4c247ed5986376f589285ef4b7797eef",
     "d12409b9b4ad6f161470c06f7322b5020824129cd16aef17dc6ae4128a20c358",
     "f687063baf7e7b512655bd284fc932b9adf4e5488a4931318eed573b60d532ba",
-    "de77b124769aed2452c3a156a4ebc62580aa2df767714100150a4a42f4967594"
+    "de77b124769aed2452c3a156a4ebc62580aa2df767714100150a4a42f4967594",
+    "4745c14bc2cdb81fba701c61974639ff6414c2c062889bfb0cc26c752d67b518",
+    "071b468bb641e5262b54dcc7f8883de9099bd4036304d9e0b7f94267ad4937e8",
+    "6e60d4f9cb91c4d68d1f6f0cd180e95b416697994d89ae53edbbecee4dcb20d7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
-      "title_ko": "팔란티어, 방산·사이버보안주 강세 속 역대 최고가 경신",
-      "url": "https://www.benzinga.com/markets/equities/26/12/64516222/palantir-touches-record-high-as-defense-and-cybersecurity-stocks-defy-market-sell-off",
-      "ts": 1798659642
-    },
     {
       "source": "MarketWatch",
       "title_en": "Fed officials backed future rate hikes after inflation fight ‘stalled’: minutes",
@@ -15004,6 +14997,13 @@
       "title_ko": "포스 모터스, 12월 총 판매량 3,866대 기록…전년 대비 26.8% 급증",
       "url": "https://t.me/marketfeed/1103438",
       "ts": 1798767296
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "금융위, 사이버보안 수준 '바닥'…매년 한 단계씩 추락",
+      "title_ko": "금융위, 사이버보안 수준 '바닥'…매년 한 단계씩 추락",
+      "url": "https://zdnet.co.kr/view/?no=20270101103638",
+      "ts": 1798767582
     }
   ]
 }
