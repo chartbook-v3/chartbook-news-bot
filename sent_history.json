@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798808599,
+  "updated_at": 1798808771,
   "id_hashes": [
-    "78478825b7036e35441ac122998f4e10b32722a1468cf43a8dde6e1a57bdb250",
-    "1f5974f9d48de927c8446bf690a7426fc4bbeb8b7a92a87adbe5c274157afe44",
-    "c78ef0dc7673c47878dc88824076ec5f5cdf3117e2cf44dd5bd99a1b1bcf6b0d",
-    "ac8f2b6d7eedb50328d11c8f97d3b3ccc116b6d5d16578640ac9932cbe5e97f3",
-    "4eb1c8e2044cbc0c181217dfdc1807b1cb61367d3572ba51df4c204d3ca11297",
     "fd3cd313827b140b0d56c2de45e9b139201fb393769afdb88410e5703ac6e030",
     "7177d498a5e1d16591a1dae5358458331d5ca9841e7059f832ddd518585671a4",
     "0430f4fcf77f5b65721558700d00d153471cb8fa181bb6899bb0b0822cb66f57",
@@ -4000,14 +3995,14 @@
     "55586c3956c05ea95f48ef635272ca4bbb522d6f6fb3ee05e4dae64714389c69",
     "e4910717c12a1a5b1c7bd15abc8820c67f8ba508013a47a24962ecf4b60e808f",
     "1a0d72d953e38e1f4cb02e1af8a98c3d45a8481484c418dd9010cd052e8d2e21",
-    "f62fe29682d424ecc9fd65a752c7e8f5c3114bf5b0a0c6ec6a4ddd11d12beec4"
+    "f62fe29682d424ecc9fd65a752c7e8f5c3114bf5b0a0c6ec6a4ddd11d12beec4",
+    "76095136153af28581b8d5466b58e9db377ee65755394cfec6e4942887378023",
+    "b8b42dbbb09616ebd63738b8f804315bc98ca57f05c2f3981f1a11ecbd6b9401",
+    "a8b2dadb3114fa356c1d4015b26b905e81d4039387cafd056e7adcf022cf0be2",
+    "78c56dc91c7bc7fb875eef33bc1c655ead2f11c28a8a25103fdfcf4314a3eb56",
+    "a61216e51e880405dec18f0b611e4642fafc5dc52ed99ffd9a7e331fb1df8a4a"
   ],
   "title_hashes": [
-    "be69ae4742330072f1a0926aacf1187738c5e7b89a0299849cff7fde6b349750",
-    "0956ba57017ebc2ebcb724e6f8040e702da79e0bc2ad05964f69e7e9a1b0af90",
-    "6e0cd5436308928b1b8abcbc5a9105207b21e2722244df8922eb567463acce45",
-    "465e2a76c24a9584e61bb74e0f22fd367c72278fc41e0601af30a7c923c3ecb5",
-    "f4a786979aad6e5d5137d56145bf641c15d119d08260d9aa1323b836b01e0691",
     "fd2387774558b1fd6342506702d0640f225335b24d8df15077965b4713df3b49",
     "b3ee6a2fc959d7c58e9cb68cd70ffac2166861d35ee05535ee8e83da4e1ff061",
     "71f305be70a08895c5f5d8d54edc1700ac2988801f08137ea464e9629550ded2",
@@ -8002,16 +7997,14 @@
     "ceb695d75cb99fca2cbd0f1957cfdf90e2ff3965e77672fc748d13174b1d8adc",
     "d465c498f9c95e23ac96b74600e8e012c58cf147c448a5b7f0dce9caef12c1ea",
     "a636da75a858b7dca68e2c3355d925ce3732d73712666f51baa0d36947b3c7e9",
-    "b19d813ddc5a8859858876b4c3cac88c324fb0cc4e69ea5c84f62cc1257082ab"
+    "b19d813ddc5a8859858876b4c3cac88c324fb0cc4e69ea5c84f62cc1257082ab",
+    "34e7b69767b54e2c376d7a36e27f7e8c2ac4197f19da9c49a035306edb6dd200",
+    "0cfae3ed3f4cf615401830da61296ca53cf12ff20c1d89f4477a90280e3b5366",
+    "22b933c8838569e51c57720f6014f596259882d74e7f347d26ee09bb324f0598",
+    "dbec52511f263882219de89997cbb3ef324c13cbb7f06000d001a41249ac3210",
+    "caf6bc88205af42f69710ebccf16d6964354f6def6d1bfcb5f3988cd9cde585d"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
-      "title_ko": "금값, 연준 의사록 공개에 따른 금리 인상 기대감 고조로 하락",
-      "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main",
-      "ts": 1798675852
-    },
     {
       "source": "뉴스1",
       "title_en": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프의 쿠바 집착, 폭격 이전 호텔 사업부터 시작됐다",
       "url": "https://www.bloomberg.com/news/features/2027-01-01/trump-s-cuba-fascination-started-with-hotels-long-before-bombing",
       "ts": 1798808534
+    },
+    {
+      "source": "Tom's Hardware",
+      "title_en": "Enthusiast mods $310 auction-junk RTX 2080 Ti to have more VRAM than an RTX 5080 and as many CUDA cores as an RTX 5060 Ti — 22GB GPU still games like an RTX 5060, outguns RTX 5080 memory for larger AI models",
+      "title_ko": "310달러짜리 RTX 2080 Ti 개조 성공, VRAM 22GB로 RTX 5080 상회 및 RTX 5060 Ti급 쿠다 코어 확보",
+      "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
+      "ts": 1798808770
     }
   ]
 }
