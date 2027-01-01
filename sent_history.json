@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798773790,
+  "updated_at": 1798773940,
   "id_hashes": [
-    "0d0d7b75abd89b389687d5a3ae748e62d7515edaae6962967a0e6e7db4dfc2a0",
-    "dd2b64081fed98d26ab2529a7a5463bd946566e46fd5b714acaf2e0d327b0175",
-    "ed521acbae6adf9a492702d957ce131bd532d49fb47c034994a95b1b1f40e11e",
-    "62aad432443e6c653c9970f904e4c5fb612c1e0a55c7ed8aa847d1823a417128",
     "fa1648d3191f5e565d33ffb3383ee6a84c608ef446e15dd7b1f1433f5951ee58",
     "aed5f6e1b73d57d45a2bc5e6eaf7615dcd8177bf3a7c8f7cf9ca5fcd7205f8da",
     "0051b648c0cb737bd1a14b628f8ad3471be762a5e035fdf0c11b89540de4184c",
@@ -4000,13 +3996,13 @@
     "226416b6c3e01f85d7966bce7b7dc3d435c29fb1d9230177acade04e6828f483",
     "4d1daad483cdea7519ea34339ed006773b80acc9e5a8e43512a52a11f8bc0ce7",
     "108d11fe47d5e4949fc6cee9d3ed2fb8dd18ca51ceaeb4e1155299a4b2436691",
-    "0430c05407836ab1a4c8319dda7fe4d49fdec71fd28f5b47e88736a9908aa855"
+    "0430c05407836ab1a4c8319dda7fe4d49fdec71fd28f5b47e88736a9908aa855",
+    "6544ed0f2faeeab24178fd98e83d30783074cf76481c93e2d11e2dad8a688536",
+    "f899432bd984182ae24a959af13e09d2e044558967ec2fdb041b94a26cda1f4c",
+    "5ce9a188921014bee7368ba743113a2889e5d332efa2340a0cf397e694a9e24e",
+    "6ae53e6ae2dfc695f688c6141b552555164fdd5fea2d6c423745ed838f2af87b"
   ],
   "title_hashes": [
-    "af586c709c1ebf3540c7d244de39a0f0a9827a14e1e205ad633079a89fa798d1",
-    "98ec6153fd5d7a89715f8ead7c81c7416a6d966c2f635134f1272b88941dda6a",
-    "63e75ae0e9fd28e1733a61c9519ba182dbf36247ff6be90bde1d8021d77d8e8a",
-    "6ac008dbc271e1d8943c60b83b23d748109e330ecfb2ff4087f0da1b638dd025",
     "2dd3c740ec63ab9b1a39197010e70c8c4f99f11b66bd24a135e8e5a62f1e454b",
     "810ffb8b611d0e367f91797d5f935666c7323b7f4f62b65ee51b4b99e7a5c8a6",
     "f265cfb20d1b8c3c98a19ee249fddae2c2bcb3b93a021c5307e0ac0b6f474294",
@@ -8002,16 +7998,13 @@
     "e04e1a800e28393097d946691567534c34932c0ecbd13168b121f31828a50ca9",
     "55eca969dc0baaf58e60a03a5efc471966c57b89398cc45fbde4b0bf6c8908b1",
     "ed4e16008b4451905ef350ee8d3fff8342a5820d262d0bdd30dc90c7cedc226b",
-    "fe49cefa4cb3a9ce043ea53f17e64e1d990498059dfdce6c08a2243c3870d56f"
+    "fe49cefa4cb3a9ce043ea53f17e64e1d990498059dfdce6c08a2243c3870d56f",
+    "71b093181a58bf9683b4000cf343af4d6bcabd79b4d22372fc82a6a2ad6b531b",
+    "66aa1b00d2fe3647efd726f2586cba7a9f182a1aace369c06e4fff015ae2adc5",
+    "69dbebda9f2371fd62b67c1a66d7dc6e2243958e758b338765a5e245f806a668",
+    "b016341e752300d6e39731c5d1ad260d280d0ad6a389a3c9673bc24850677d86"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "TRUMP SIGNS BILL EXTENDING US TERRORISM INSURANCE BACKSTOP, BLAW REPORTS.",
-      "title_ko": "트럼프, 미국 테러 보험 지원 연장 법안 서명 (블룸버그)",
-      "url": "https://t.me/marketfeed/1103090",
-      "ts": 1798663711
-    },
     {
       "source": "이데일리",
       "title_en": "[단독]\"자꾸 생각 나 번호도 지웠지만…늦둥이 딸, 꿈엔들 잊힐까\"",
@@ -15004,6 +14997,13 @@
       "title_ko": "앤스로픽, 개인정보 유출 사고 이후 데이터 관리 및 협력업체 관계 감사 착수",
       "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
       "ts": 1798773788
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "라이칭더 \"대만은 대만이고 중국은 중국\"…트럼프 발언 반박(종합)",
+      "title_ko": "라이칭더 \"대만은 대만이고 중국은 중국\"…트럼프 발언 반박(종합)",
+      "url": "https://www.news1.kr/world/northeast-asia/6405283",
+      "ts": 1798773939
     }
   ]
 }
