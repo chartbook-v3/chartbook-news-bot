@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798786202,
+  "updated_at": 1798786354,
   "id_hashes": [
-    "23414b50deefbffce3ae6d8394013e7aa26e484dedc5579f5142f5318eafac67",
-    "65483ed063f0b86497d6838d681dce7f8fb23b481ad18fb2beba536020fc2d42",
-    "c85f36ebe8d8ec22d97599cb24397be9cc80a78ba77f17f6e146af395e716e69",
     "2e3e8d1a1e62e5e9b04cbc81fc1e83eb00bb54a9e49392e378bd70d68a1607d6",
     "8f73eb262d0c504eb9df66190fe65128f8a847ce94cf086d2594b9d7884716ec",
     "271be0d9d61ed13182e158fde35a4d7c6fffb70e2167052c480a38b55ab89344",
@@ -4000,12 +3997,12 @@
     "5b314626aadd1e43520a1e3da9613e3b083c6de1c62d369de11ea16583fad4e3",
     "63d22fe23915c699c9e4c023fad6073296709e8b315e56ec274f47ac8fc7620e",
     "a0bd3f1841bdb497256eef18ef4ff2b892a515b8fb22893847d60515e9a74adb",
-    "586dba54001f620689069499db2d8e83bc57b5c9ca946cf26e0b269560a438c0"
+    "586dba54001f620689069499db2d8e83bc57b5c9ca946cf26e0b269560a438c0",
+    "e7c0668d337b358ab030fcaa170959f3e81f8be2f02f2170e854df74534daa3c",
+    "22967f4810e28a221f8c24427ac5e88c628b27c83371cb0c0a6f7358ccca3226",
+    "3510ef816d226f79344f0984b70e79726af05cde56a4bc13f0232fd8862fa872"
   ],
   "title_hashes": [
-    "186037be24677c27b80573bb7449e2a8dd84364bafd4976e730d8ee89cf2bcc7",
-    "f19c693ad273c123144c63665a1efca80ec0f83d7ba0b618346f52027e782f7f",
-    "bd23e50adaa74b8b98cc4389e9d40a0d0395544612a8fa668a77bf97f6c99f2a",
     "3100c63772daf8c5eafda69ce8c15dd428c92b95544e5d09f28045147c40b430",
     "5288572f52658dbf73c63e9f885f72d4b01edf48f43dafa8c33799d0162530b9",
     "000e670d792c1c7f9133893540344c525ffafaa01aeb6c11c3b01a9830a688cc",
@@ -8002,16 +7999,12 @@
     "674d948a267e0b6eee5dd2fb1e44710004c9889c66968104012e14cefb758fad",
     "5bb2f744686c127baf7a9e6f8b03744d628629c236dee3b377219319d036fe82",
     "255b7e41920b08a6ddaa640a64b2258006fb577d9a56fc144d19e63624f72920",
-    "6e00b650b2800260f52810dd383ffd44321c35ebf1348d498c8d3ee9db5b6099"
+    "6e00b650b2800260f52810dd383ffd44321c35ebf1348d498c8d3ee9db5b6099",
+    "de4fbf569bf8081da8857a563964cf91cb9cf115235b3211ea0a44e2e35f437c",
+    "2b4953b73bcaa9b82d05dfb8ac0402122338ebe711cdecf041bc00fe80abc41d",
+    "033d621156eacaa716e4fe09731a5c6f9a3fe78195f4c3351ab4dcd1d5de451a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "김정은, 푸틴에 새해 축전…\"가능한 모든 지원\" 약속",
-      "title_ko": "김정은, 푸틴에 새해 축전…\"가능한 모든 지원\" 약속",
-      "url": "https://www.news1.kr/nk/politics-diplomacy/6403827",
-      "ts": 1798668413
-    },
     {
       "source": "연합인포맥스",
       "title_en": "추가 금리 인상 예고한 12월 FOMC…'빅스텝' 불씨 살아남아(상보)",
@@ -15004,6 +14997,13 @@
       "title_ko": "\"하루 차이로 170만원 올랐다\"…새해부터 비싸진 테슬라 [프라이스&]",
       "url": "https://www.hankyung.com/article/202701015092i",
       "ts": 1798785746
+    },
+    {
+      "source": "전자신문",
+      "title_en": "하이브리드 Computer-Use 방식은 화면을 이해한 뒤 조작 후보를 선정하고 객체의 속성과 상태를 다시 검증한다. 이후 필요한 경우 재판단을 거쳐 검증된 RPA 도구로 실제 동작을 실행한다.",
+      "title_ko": "하이브리드 Computer-Use 방식은 화면을 이해한 뒤 조작 후보를 선정하고 객체의 속성과 상태를 다시 검증한다. 이후 필요한 경우 재판단을 거쳐 검증된 RPA 도구로 실제 동작을 실행한다.",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWlWcmswanZLc2NqN3FHVnJUdE9FVHNsazkwREdxQkJBakVmUEd4SVBMdmIwTzlOMDFiRVQ4QWZRdnVSZXVBdUQ3K3hZOGpPaGF5QWcvdXBRRXlOZzZhY3pIU3ZXN3dYNjF1UzByYnVkdU1LYVdqelZscVZiWkNGOEJ0M0VSelhzaGJGWnQwSTJEbVVwbzBBZzQvdHF4bjVRYllub1lTaDhmUXc1cHBUSFZsTEtYNTNySlRvSWJ4YVVwRW1XK2luOW1aL3NzQStlNGl0eGRmek94dFlxc3YxWXRJM1FaNzVwVUVMY09JMG1zZ3F2aXUzaFhQN2pOWTlEbzVFRnJrL29RNEpVMDN6bjNiM1ppY1M5eU9SQUhObnJ0TWpoQTY1M1M1algveEx5dVV1TWpaa1UvbjNCeHl4OXR0OHJEanFuaWNHL3NINHZYckFESTlXMDF1UURCTm9VYW9EL0ZpenA2ajJVM0tGNGc0MHF6Rkc5OHpudHgwYW95U3BsZ0ZuMEtoZVdRZk9WTDN6TzNvT3dFekdmRFZzQS81U0tnTW84bUw2U2x2THV6SnhxckpzWkZDVVMxampCS0RLay9oZzVUU2R1d0NBbHdOUkZxREJoWUMwV2w4dVlCV0RSeDJybTN3UjlYMWtxRVowWDhzeHRzYlJwWWliSkVBTG56dkc2OG14NXpxQnNGcFdxN3VYeXlCSTFDTWM3eWpHYkIvQ0J1V0hRZU9QSHZXOEordkpTY2ZNSTZmdWYrS1FOM08zS3VBQlhRM3cwMkloVThMQ1UwYW5kZ0NMZzU1dEJGd0pSZGd1M1pwcWdSSGhWZXlpL3UvYVRsZW9CbEdVV1grM0J2cDk2d2ozVUpvejF6MWZqSzlCM29FUmJtVk16TnZjQzJoVXRmTldBUUsrQWZ3SmJHQklHemwwNlJoMVlMdUtkUT09",
+      "ts": 1798786227
     }
   ]
 }
