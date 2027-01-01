@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798794129,
+  "updated_at": 1798794283,
   "id_hashes": [
-    "79467bdacb44d74fc62b55980fb38a1551e964706a7c96d4f4b3cc2f4ada1f8e",
-    "994105fb12be8fcb12854d6c72f75f7ce97bc7d8d32e784ddbe29240162f3e2a",
-    "4fa645454625cd7d6db89fbd3421f5545702abb15c9e3a2a08e3257f44372722",
-    "5282cb24415211d954e6c72d3f07c868743b40295eb7fce55c93273405c2e3cf",
-    "2720a9675101c3fb51d1bdc99b2636515bdedd4ab4eab655ae1d275271fda4f7",
     "f56cd7893424d0d97a89dfbe61967eff121340d7fc41132766f838089547db97",
     "717d49d81b127bf279e73237d1877833c53521292c49b42e01055de19b32019a",
     "19e8dfd3347360f996060b5e96f358ae23ee29bf15406d321a110113603607df",
@@ -4000,12 +3995,14 @@
     "56487de4c9c5b6a706c5631f8b0e109c1436f3402ed5088e468fe9d86f7ec7ed",
     "4be4c47c8f44c76d222a64a418b358cda54cc6d464b2ce60665103820e56a7a1",
     "4feaf0967d0575cd685708e6c52b30ba7d4591d67ce073923f095a3b39ef2f3b",
-    "234dea40f8113583375a8a2238c81a4ef6f100213fc515571b388d218cace952"
+    "234dea40f8113583375a8a2238c81a4ef6f100213fc515571b388d218cace952",
+    "24ace5112685f470665ed80f2d81fdb29cc2c9b2a11a0b635af8d00d983a1eac",
+    "817f01666f1903a272d39960b83356c56a3f44d2e5e1a5f7e21703fa1cf7a42c",
+    "a64d573d7cd23f6ede7d0a0d0c39e4aada370834445eb29808ff4628d8b326a1",
+    "4acae6f4ecea4148a18c8fc19f0a1754831e2768284395b6e0971ae4e805f3c5",
+    "d70f323383faca437e31674564ce458e4261dbc6da6d15b0341ead86a7ed8b8c"
   ],
   "title_hashes": [
-    "5125bcde7ea51c807948a16ca7c8961988f0e8e785b86e660afe3ae0e6de95fe",
-    "e3fc767a4f3567413878aeb770bdfa64fcd73d8745b3899821435ac5bb8eefdd",
-    "704c6d2c7dc35bc52aba9d8300f7afcb36b46e9747e79805ee0da80e285f5686",
     "55e5f2029bd508a934106c7d931cebd657d8f38e52a17d06ae1b62fd0f85b000",
     "b93abb49422a2943f0b8e4f0a4e5cf2229297703b2ccb64a2facee33b4311a18",
     "143d01c7a05c2dd8ef7a4d014086143c542794933d266ed2646737394bd8b4b4",
@@ -8002,16 +7999,12 @@
     "fe88f27c33ee50cd829fdb0d813ec0e8fa032c0087c1a2792c015afc9969ca2e",
     "ef148e7ab1b63c1caf744c142687bdb92505c8ede61baf4204fcd954b901381b",
     "2864a3491dac83cb1235fda69af1e990aa54c7444f13850354667b2c7f3efb68",
-    "5aa5d5b6cd8ef1bab3c05a59fc88cbe8e27ad33e7ad600110510b5dc7d5e85a3"
+    "5aa5d5b6cd8ef1bab3c05a59fc88cbe8e27ad33e7ad600110510b5dc7d5e85a3",
+    "5988bfb2478cbc3722bfbe4333a0fd3ce0dc2704128312a2b07a5cea66f5ef5f",
+    "2a17216e63960605e8aefa4f30ad50742a966169aec8fd5ac183c784bb364c8d",
+    "9f92d48e1bda2f0916e49a398fc6e20fd41c344c1386d2a5101f57016e0ec266"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "https://x.com/MarketNews_Feed",
-      "title_ko": "제공해주신 링크(MarketNews_Feed)는 특정 기사가 아닌 X(구 트위터)의 실시간 피드 페이지입니다. 실시간으로 업데이트되는 최신 헤드라인 중 하나를 예시로 들어 번역해 드립니다",
-      "url": "https://t.me/marketfeed/1103114",
-      "ts": 1798671750
-    },
     {
       "source": "머니투데이",
       "title_en": "[속보]12월 소비자물가 상승률 2.9%…연간으로 2.7%↑",
@@ -15004,6 +14997,13 @@
       "title_ko": "새해 첫날부터 비싸진 테슬라…모델3·Y 최대 170만원 인상",
       "url": "https://www.news1.kr/industry/auto-industry/6405414",
       "ts": 1798794002
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Dan Ives Says Data Center Capacity Will Drive Tech’s Biggest Battle in 2027 - Amazon.com (NASDAQ:AMZN)",
+      "title_ko": "댄 아이브스 \"2027년 기술 업계 최대 격전지는 데이터센터 용량 확보\" - 아마존(AMZN)",
+      "url": "https://www.benzinga.com/markets/tech/26/01/64547477/dan-ives-data-center-capacity-tech-battle-2027",
+      "ts": 1798794282
     }
   ]
 }
