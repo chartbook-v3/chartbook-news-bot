@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798780920,
+  "updated_at": 1798781090,
   "id_hashes": [
-    "7b2b1befa84225c6652fd8ed9ace3ab5600643226e2b0f19fac73b87ea04d5e4",
-    "cb095426ec2997d6145a94cc75dfd223687215c6d2841b335ed44b09742a1960",
-    "a9bd627dd6f31b99d42761e580e8ade3320cd00e3e3611c09dec5f7fdc275d26",
-    "c711c7db9a460792d81deed21b0e5f1f535ea5fe8c621106ad99891dfc23762d",
     "d3bd8e8c693b2c12a8e09cdf19534b925f8b27477db02dd5d919870231480329",
     "801e6eade5b87ad167e9e438cd194f925d6d53c2f998afab196f640ef63a1a84",
     "75002a15e97fafa74e61bee9ee0f25a392cd81a210e959c5960bfc9a08b64858",
@@ -4000,13 +3996,13 @@
     "7b52cdbfccfeabe5933ddd40c8bd697fe7d4ca2691c1b5f90a16c2dace392848",
     "1d5efaeb1ccf560b5bcc2913e6cb8840bb8b8d98b11b630d480d7b42880e23c6",
     "6c30d04f6ba98c65b7022c90daf93bfeed988cc9166321ec19c5236074ab0edc",
-    "2e1181c2d90bf354862c750b4c35733bc0435fe6300115939e8994121fdc9ce2"
+    "2e1181c2d90bf354862c750b4c35733bc0435fe6300115939e8994121fdc9ce2",
+    "0ebaf3b8f684d8c8059c7bb582c64d6162d8c4b31846d4e559871ef29833e17e",
+    "abd26d447f8d47301f1a0300ee0b6b1f1357e76e575406dcdfcbabf402596a18",
+    "71f8dc3fe60bfb61633ffb4f5300d9e0ec92c4ac793d8ba905ef85654c02bf94",
+    "b32a094d54d1e24c10900f8250a161e16b01f144c2b992d7953e82dd67350df2"
   ],
   "title_hashes": [
-    "b33cc5044001999dd58d8b6793cc00b1399d5cd9aa047a4e36304723b39931b0",
-    "316074838ae10d7c6d694f95d269f60e353dfe863973186b10df0388f1073104",
-    "c53611a31f2226e241d78b7c3884f66c776d7ec4833b783169faebf46dfd592f",
-    "a4031ec9c1f186a4c2d37173f8eea0641526a3488373de69abfe0e560decd8b6",
     "be9fc9c5fe83c428382e7bbae7e036c013ee0e7ed91e0d9cb11ac5996439f18d",
     "f9b384a1c988d4badab666a184bd740f6f7d7c1365e2606481a6b4fe8c82aa98",
     "b30f38dd20c9a4c6e8740b288b783c6d0ca6e143281272c7f9ae8e6c0482f67b",
@@ -8002,16 +7998,13 @@
     "995a43bf6d1f946bd4cf4b9ac952a08da6204b03b6306a5368ce561dae7de20a",
     "0962f60758d0261f38214d6b63d72af526e26fa0f4cda1dc3f2bb197bd24713e",
     "e92375be1ba6f99695ee67da5d46362346e2da56dd21639775e12536809bd0c7",
-    "2bb0a0b0b8265da0c62b3837df5820a0631eb857f953062a925e42521143df89"
+    "2bb0a0b0b8265da0c62b3837df5820a0631eb857f953062a925e42521143df89",
+    "c46cff13ae3d7f496f957f3ce2526788f217c92cd455057c70e036a3fca64381",
+    "885062f83457d427d096e3365b0f6ab5c85c0f2089a4fb663cf4db035aac5a01",
+    "eafbb2389634046d7aa4ffb214079d02077e1ce0ed6cc5f84f198fedd2d60d65",
+    "fa4223ab34ac3d8f0d478e5dcfaf6fd3be85bace8e6d9c7c9381361f6edc5ff5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "GLOBAL MARKETS FALL AS HAWKISH FED MINUTES RAISE RATE-HIKE CONCERNS",
-      "title_ko": "연준 의사록 매파적 해석에 금리 인상 우려 확산, 글로벌 증시 하락",
-      "url": "https://t.me/marketfeed/1103102",
-      "ts": 1798665885
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "特朗普否决针对标志性许可改革法案的两党修正方案",
@@ -15004,6 +14997,13 @@
       "title_ko": "스위스 금융권 실업률 역대 최고치 기록",
       "url": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
       "ts": 1798780624
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Macau Gaming Revenue Falls for Seventh Month, Capping Bad Year",
+      "title_ko": "마카오 카지노 매출 7개월 연속 감소, 부진한 한 해 마감",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/macau-gaming-revenue-falls-for-seventh-month-capping-bad-year",
+      "ts": 1798781089
     }
   ]
 }
