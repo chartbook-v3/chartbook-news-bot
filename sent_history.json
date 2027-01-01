@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798812639,
+  "updated_at": 1798812820,
   "id_hashes": [
-    "be1b619084ec4fb762bd8db0fc356883dbccfd287e7a0965f54f6d4fe470a750",
-    "26430ec7abab14f4145aad8bec4e4779995122f55f461d5814df882f0cd6db38",
     "43beab82964795e320a518af76f47d43296f8c0b69d7913f9e316df1210eb9a6",
     "333cb63590faa5489d72bc8fac311cce8b18cbe2d21bff82d6ddaad4a8336db6",
     "8c5c686108e127cca004f7119c9da9ff06cf18f33f347c4afa60c41a849f52e0",
@@ -4000,11 +3998,11 @@
     "03065f9570d621ccb0e4a85017a853ba3620f25b1c3554a86cea45bae335a95d",
     "027213da5fd17d3a149a2b1477ad2648c2ea936e16e5f4ac07a2ecbba8691300",
     "d209ed9ac34bf12b1ff06da994510fea83a48026378f9b9565250c815a1640b8",
-    "d927e9c20452b79c7442deb8dc2158d309549a087bf107d14b2bbe668fc2f36c"
+    "d927e9c20452b79c7442deb8dc2158d309549a087bf107d14b2bbe668fc2f36c",
+    "1c402e888f96e4dc3d3e84b4d0aac1536a6cd5e75b415ad8a3ced4368385c8a2",
+    "b179a3777cab83195f2da76a4f254a2ffab4a1ae1afcc7cdb150c7bd0dc74358"
   ],
   "title_hashes": [
-    "7cc0c41a986111559ca38e894c08160771d7bb0ad67785a368cc7e00e5881b28",
-    "949b82c42b0c1ff3171f6dcf33205c40922ad4bccd4cba1ec3362f842cca5719",
     "1f304d7f50a98831153df9b3afc4c0301c0d476de7e38f0721a47bade782855e",
     "139a2d33e2f941ac298348b0bfda3d7332603feb8ee06b4e3b43f862cb41042d",
     "ee700077f3b317bfadeca2ffbdfa3d346237ba659e11667354c4c215a2e3dd07",
@@ -8002,23 +8000,11 @@
     "91ca65c09438a76ce947e88a995394512f71748014a015f8d8a8ad3f8452b8c8",
     "bdf1b4d391b59dbd0aa3bbc6421c7312989550bb976b4c1989f46c85bbe10a58",
     "a4260c0fca5bc08c5b3ad08cf50db37d74e39cd74de960312b9dc91b0ee29f68",
-    "7dab35dfdc9ea0c01045e580a69b176409aa7d8e1af53fedce89d4306b279fe6"
+    "7dab35dfdc9ea0c01045e580a69b176409aa7d8e1af53fedce89d4306b279fe6",
+    "88629b65821c9dfbf049acba3b93047c7df0f192a1ab68ac6768feb661907e28",
+    "39e4daedc1f546025d1ea6133f49036a916c4e062d838fbdb402d824365b5cdc"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "Anthropic CEO Says Hack Prevented, Days After Google Code Stolen",
-      "title_ko": "앤스로픽 CEO \"구글 코드 유출 며칠 후 발생한 해킹 시도 차단\"",
-      "url": "https://www.barrons.com/news/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen-41798841",
-      "ts": 1798678091
-    },
-    {
-      "source": "뉴스1",
-      "title_en": "中企 매출 0.9% 늘 때 종사자 2.7% 감소…경영 실적도 양극화",
-      "title_ko": "中企 매출 0.9% 늘 때 종사자 2.7% 감소…경영 실적도 양극화",
-      "url": "https://www.news1.kr/industry/sb-founded/6403865",
-      "ts": 1798678093
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프, 쿠바 정권 축출 노리나 대체 인물 無…대안도 카스트로 일가",
@@ -15004,6 +14990,20 @@
       "title_ko": "정몽구 현대차 회장 \"러시아시장, 기회 다시 온다\"…현지공장 임직원 격려",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYUpBNytPMStLVCt4WGtiTi8vZ0JPUUllQ01nZGtjcFFwQmVqY0RvZFljMHJkUS9VWDVqUUxwU0Z4c2JmK1ltNDdOUzdwTTVNU085VEpsOGlwVUh6a0N2N1ErbXBkUWNyMXNXVmorUmJWZDk3RnErcjBkeGJhdDZheUNlbGtMYSt0a0ZpbDU0K3Rwa28xWXB1bDlFWjkvZ1lhWEZMaVQyUklhZmJCNHprVGNoVlVQVWFYTUNVdncwbE9GYVYrL2dEaEQ1Q3VjeFdCWEE2MDVWWEI4V1huUFMzTXpudVRLZXd0WERlVTFkK3h4Q2F1eEFLSnA1NGhWMDZGS2pPZFI0Yk9CVHZzbEJYWXFpUFhVVmwxTDE2ME1YcU0wcmp5UXBiSy9oUUh4TEFURSsrTGJreWs2bllHMDdCQ05zVjc0TndJMEc5UzVIQTVkNHZ1eWVRNFVuaHY5VEVoNVhhYUlRSjR0RUl4Y2tmZzFjUT09",
       "ts": 1798812513
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MORE THAN 20 US NAVY WARSHIPS ARE SUPPORTING MILITARY MISSIONS IN THE MIDDLE EAST, INCLUDING THE NAVAL BLOCKADE OF IRAN, US CENTRAL COMMAND (CENTCOM) SAID ON FRIDAY.",
+      "title_ko": "미 중부사령부 \"이란 해상 봉쇄 포함 미 해군 함정 20척 이상 중동 작전 지원 중\"",
+      "url": "https://t.me/marketfeed/1103493",
+      "ts": 1798812817
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CENTCOM SAID ITS FORCES REDIRECTED 323 COMMERCIAL VESSELS AND DISABLED 17 IN 2026.",
+      "title_ko": "미 중부사령부 \"2026년 상선 323척 항로 변경 및 17척 무력화\"",
+      "url": "https://t.me/marketfeed/1103494",
+      "ts": 1798812819
     }
   ]
 }
