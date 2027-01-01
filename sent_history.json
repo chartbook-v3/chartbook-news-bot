@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798796625,
+  "updated_at": 1798796779,
   "id_hashes": [
-    "79eb8b1babec9843aa53565cc6425ba334a74d96b27c3f946b9a78e33a801f08",
-    "73049208d0a531559146e87289303db2c47f8c8f691efb5e0195e95c0cbd7b84",
-    "f861626ffaf10febec2aa386f03df48f91f24fe72f83d86fdfafbfa889f87cff",
-    "b0791ad77247e32a7525f629a4c5f028f127b26e2854a49384fa3c826098bce6",
-    "dbc0676a80c0c005eb237d8cafd7af8209e8a12f3475e6d2605527025d2c1d27",
     "698cbc506dddd651397c6dfae6bb5dbfdf8b12a12e88c946b674b05ea6ba79e5",
     "0df0660b87a2730184531e15e60a5c07a9341a110f1d5ae95a085e71569bd5ba",
     "842313d295b5b5fc1d22b969bf5844e4f8b2815cfb82ccba26a577d37a4e0b3a",
@@ -4000,14 +3995,14 @@
     "e1d974e2e9d0a033d6481d041f91db9de79aded347e6856c714462b719050604",
     "4c495b0711984eb4a684cc514c659c784bc65a1bbc2fef1a4d950e909d48964e",
     "9ab0ed84fcd9fc7db0003746cfb800691fc16dfa317c431eb398f4374c30b656",
-    "97673ff4e935373d87c45010325c92071cd1c9ba3720f82c4faf35ea7b2c3ba6"
+    "97673ff4e935373d87c45010325c92071cd1c9ba3720f82c4faf35ea7b2c3ba6",
+    "e9b997c8db998a4a334200de1c355f0fbfa9656227166aac1f51b5768dde62c4",
+    "e81a48b993d84be490df6e2c08db64a58c6389cfb5bb144e73cf58e5358e93c2",
+    "d71d6feb4537ab74ff46a563aedbd0d6499ba91050110f87d355efe4bafba33f",
+    "c8b10234ab95df6e00fd6a9501b1c8766970e627b1ec0ad3a727eb712c1b3ef3",
+    "0fbafe2b440b91351f48e2d0a93caaf610b2c69957ca938473b1d50d4611c4e0"
   ],
   "title_hashes": [
-    "9f8ab748e66fbe1416c4c71fcc8494a962637aa668bdafe8fb0792789a5db9ed",
-    "fd5f0a0c401f386c4490683e3f876b571ff3eea54dbba27b7fdb2cb532c2339d",
-    "667e1a02e3ece7d393accd48c19525df8ade0534eff28f331df997e5ba314c17",
-    "bfb8adfb4343895602ec17bc6c0bc5a9cff04ddf17465f8a6708eb7959eb4efe",
-    "b79bc3d77586fa0052ed675f541405b8de5f9811443fdace249d2624200bc5f2",
     "4c37fcfda1583bc7c4361350821cb65806fc1f5b54dc2b2dc5da3cda342ade16",
     "cc201b183ee42d2039ab848a4b44bba6cb3cfcf73cfef093b72e2e4c7212aeff",
     "9ab69a74445b213a6573dae6ac8c8bb522f31fc26df7a13317ae28bc1108f224",
@@ -8002,16 +7997,14 @@
     "e62865a0e3739c87ae3a6ee566c9820afa09541a071894e70f9e33ca2b76ce38",
     "b26db195e4e5e5af508f5f12983d64b86427c7aaa7bf417fce468626f4b1dc76",
     "7ac310a2c19d6f2fba10a83fb6ff900919288d62cb2feb23ae3d35216df33b63",
-    "fe390c8e8616c9ab12e20cf6bc5d75fc7cc142a7ff68bf2771ca854a2e9e1c84"
+    "fe390c8e8616c9ab12e20cf6bc5d75fc7cc142a7ff68bf2771ca854a2e9e1c84",
+    "8ea839309b614db24f6f3633889808e932270a67db842df136131fd8fe5a8662",
+    "c64efff6b1cf25a52e7510d63a4aa4005ee4859213b22825c4344d8ba9fd676b",
+    "52cf40b693e8df922608117189b0ff1e5f553f2d6c3c882c020f4aadfb440fe7",
+    "323080efbff4019badfa42b0fc8a577f85204c9edc6c75e19043deae08032e21",
+    "6f7ec9a43f36b6860e01b43c42ade86ca2dec019cf154b94d36311e26f2e046b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[속보] 올해 연간 물가상승률 2.7%, 3년 만에 최고…12월은 2.9%↑",
-      "title_ko": "[속보] 올해 연간 물가상승률 2.7%, 3년 만에 최고…12월은 2.9%↑",
-      "url": "https://www.news1.kr/economy/trend/6403852",
-      "ts": 1798671976
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "阿根廷启动招标，为电网新增2.5吉瓦容量",
@@ -15004,6 +14997,13 @@
       "title_ko": "일론 머스크, 론 배런에게 워런 버핏 소개 요청… 이후 상황은?",
       "url": "https://www.benzinga.com/markets/tech/26/01/64547511/elon-musk-asked-ron-baron-to-introduce-him-to-warren-buffett-heres-what-happened-next",
       "ts": 1798796280
+    },
+    {
+      "source": "조선비즈",
+      "title_en": "테슬라, 보조금 전액 지급 대상 아닌 차종만 최대 170만원 인상",
+      "title_ko": "테슬라, 보조금 전액 지급 대상 아닌 차종만 최대 170만원 인상",
+      "url": "https://biz.chosun.com/industry/car/2027/01/01/N5P3R6NDP5BFPJJYJOWL6QWWSM/",
+      "ts": 1798796778
     }
   ]
 }
