@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798784240,
+  "updated_at": 1798784391,
   "id_hashes": [
-    "20fd3079d72424288e0e6bb529b7decdd7ac52adcef96bfaa7cc94a7654496aa",
-    "4bed506cc756d15a9a5e13ccf119ecfabffd9f321e490715a9197d4a5c0b8478",
-    "f80f9766b7770d30a8b69cfb51dd105d69a5802ff1f9b538ebfd95f550245a71",
-    "a57612158549340593f770aab75a6e4a0bd3f21d45701d296983b5665402a556",
-    "cc5259f06fa08269ca005cec15686bc83e29f216b93bcc8704bdd56f74a83f90",
     "0d3952863636276c099589ef731655deb7441b2f8bd419d4018390ed9e185230",
     "a0343a61622622dec4c350b9908d06011c999c6506b49f036387143602cb597a",
     "db1e27bb74181279bd6e1278a2f20eaed6fb78b2272e5909404cfaf4c67397dd",
@@ -4000,13 +3995,14 @@
     "3aa6fbe2f19cf4cf5f2984026d5679d35230aceb1eb39e945aa471e9cc41260a",
     "8d6121910ece09229bc13e4ea98d68449b6dcc658634869729b8a66eb8c3529b",
     "086be8dc943adf2595a8867b03633bf09c5e9eb4dea20d12834cf0b5e9e6bdff",
-    "edeec0cc91c21203eadc694693629e222f9f75054041ce526ac7098093321d69"
+    "edeec0cc91c21203eadc694693629e222f9f75054041ce526ac7098093321d69",
+    "fda374b3fa1e1c242d1aa5a6213892ac62cff6a2bb61e36bf32eeb5ab7798640",
+    "2083c7f90a84da97636eefa9fa6709eb871d4f0bcdce59ac019089b7a70aa2b2",
+    "d4303144df7aebfbbd6afb60e66c6594c301ea80de7d0c94d18632e15c9ff734",
+    "db8c1e670395d4cab92b19838df05ec1ebdf5161f7fe27753640240fb82c60ee",
+    "1164125569fb082fb927a1d4c903b943014c10d09236e2524edff7b4f8c0e0da"
   ],
   "title_hashes": [
-    "92016a68df9a2a4460214700cd4b6dd4b99bd091fd023e648835e06e9ab52a17",
-    "67976f00ae7638a864462ec498625297ce300af365b4ef76ec17e443c1106ecc",
-    "d5ef84ccaf2f5f862dfe6afc3ac2b0c162b2b6d6d5e5bebabba0eca54988da4a",
-    "b8666b371ac97f3affa4625d827e9f06ea56ba93e810f84665e559f9424a987d",
     "dd8750721f8ec5e29067643438e47d7a33de13dea94a47fc9da23db751818491",
     "ab9f12a38a88c39deb04afd34df97bf2228489437a7f6add767f48a1280d7e01",
     "e899b77260af13d85bf23ed08cd6e6d6d546f88ee4977ae7cc75e05469aaf214",
@@ -8002,16 +7998,13 @@
     "2de023de9bf34a6534494f73fa57ddafeac4691cc1b12ec22bbf8afccb480f13",
     "4e0cfef50161e1e7a7fe60ad135fde7d6f86a8cf3ed7551d1b333ae7c59a32b2",
     "e2936dfbc1b5eef9a0f3432b0f0dfd8bfedec0bb0d08f755c5ddef90b23c1261",
-    "8c3141ef1d0b515ea13608c420f9eb66b818af3616a5ebea55710f772591ecb6"
+    "8c3141ef1d0b515ea13608c420f9eb66b818af3616a5ebea55710f772591ecb6",
+    "7b819bd675debd441a454d0f0572ec642866d2b113011919b18ee7faffecf17d",
+    "9f654a75ddc24d90a5f3e185fa406dc72d2af63fb2a31f4c9e7d1bd7e8b7f23e",
+    "caf192d105ac6e7a9ef01f68546273d702160f70b42551e283b5278f3a00ec91",
+    "3f901ada63611ccdb32b1657d6ea913c800db3b93fec5630b44bb6c7f262a340"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CBC뉴스",
-      "title_en": "대한광통신 1%대 약세에도 RFHIC 1% 안팎 오름…광통신주 온도차",
-      "title_ko": "대한광통신 1%대 약세에도 RFHIC 1% 안팎 오름…광통신주 온도차",
-      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640259",
-      "ts": 1798667454
-    },
     {
       "source": "MarketFeed",
       "title_en": "BITCOIN DEVELOPERS PUBLISH WAYSTONE BIPS THAT KEEP OPTIONAL SECP256K1 WHILE ADDING STRONGER CRYPTOGRAPHY OPTIONS AMID RISING UNCERTAINTY ABOUT THE CURVE’S LONG-TERM SECURITY",
@@ -15004,6 +14997,13 @@
       "title_ko": "[단독]AI 회의론에도 K전력기기 수주 릴레이…노후망 교체·리쇼어링 업고 질주",
       "url": "https://www.hankyung.com/article/202701015017i",
       "ts": 1798783938
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "The Unforeseen Risks That Could Shake Wall Street in 2027",
+      "title_ko": "2027년 월스트리트 뒤흔들 잠재적 돌발 리스크 부상",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-01/the-unforeseen-risks-that-could-shake-wall-street-in-2027",
+      "ts": 1798784263
     }
   ]
 }
