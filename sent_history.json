@@ -1,7 +1,6 @@
 {
-  "updated_at": 1798765446,
+  "updated_at": 1798765602,
   "id_hashes": [
-    "e6c0237900332848f881c11f6d21b5076634a860f8ed6fdfd497a389a26d2c04",
     "cb235f8eae69598aa58458351e75e94425708c92f7fe0f0f8fb02e0bfeac7a79",
     "7eb8a75399a117336c7da3a0189af6a06fa4f6160bf27823aeb2474ce64328fe",
     "4048f90f998882d725caf991550c55086ff55ddd261d4f2dd5c0cc16585c053f",
@@ -4000,10 +3999,10 @@
     "a43ea25569ae2bf5ac7c75e9826956920a04d81b80b6d4fdd44c787ba17007ac",
     "df309fbd2e0806e43a7dd8fec5b122af0a86b9655084da9b2f48a0862471e436",
     "c6465bd13cb72aba9548f91a177b918d4969226b24858faae060d0511f270c70",
-    "d535dda217aae319d8b7e8ef421c2c73fba509393531ea9e2e3e4702fbec7f8a"
+    "d535dda217aae319d8b7e8ef421c2c73fba509393531ea9e2e3e4702fbec7f8a",
+    "f83a61dde1ccda7d7bcabef46d9bc3b529c037d8a98504453052ee61ae0692d1"
   ],
   "title_hashes": [
-    "5b2aa37986a024b9c9f56f7dafdaae62fa87da06ed298b1ccd3a5a5eb4434e1d",
     "0690d3348848fbd04821ef864df3aa9856c8f0d8cfe8d316dffbf6db9104c4db",
     "7cd0069d76b84c95ae61a0903370af65f6a717b4753afe1a29768e403d05b8ca",
     "b3ac6bd2eea721e9a16166f524d4731bb7ec2d3179f5e00ba682b71e6c35a5a3",
@@ -8002,16 +8001,10 @@
     "e4b9f44da9bda0b7e2ec84d0b5408687016b13710c0c4a99cf33448d3c9626ba",
     "100a21ce59526632932fde285a532dae2972b42b10a36f42a1b0593e5fb9b3e0",
     "ca519de079a10235377af87c7ed48dd0240816f54de1670db605f19e1a9b6154",
-    "9b336dd16712a448e5393762c988ad01b09e3fe408c9f4fda5e9e9d04214f2b2"
+    "9b336dd16712a448e5393762c988ad01b09e3fe408c9f4fda5e9e9d04214f2b2",
+    "c659e253215d030c27cc41575e200dab60a5f3b603069b177f57edb7e2d65374"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 FED OFFICIALS WARN CYBERATTACKS COULD THREATEN THE US ECONOMY.",
-      "title_ko": "미 연준 당국자들, 사이버 공격이 미국 경제 위협할 수 있다고 경고",
-      "url": "https://t.me/marketfeed/1103075",
-      "ts": 1798659430
-    },
     {
       "source": "CNBC",
       "title_en": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
@@ -15004,6 +14997,13 @@
       "title_ko": "머스크, 그록 5가 앤스로픽 모델을 '증류'했다는 의혹 부인",
       "url": "https://wallstreetcn.com/livenews/3224563",
       "ts": 1798765444
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "California Says Yes to Trump’s Federal School Choice Program",
+      "title_ko": "캘리포니아주, 트럼프 연방 학교 선택제 프로그램 도입 승인",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/california-trump-federal-school-choice-program-education-freedom-tax-credit",
+      "ts": 1798765601
     }
   ]
 }
