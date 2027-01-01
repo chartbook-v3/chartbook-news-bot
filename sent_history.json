@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798808771,
+  "updated_at": 1798808920,
   "id_hashes": [
-    "fd3cd313827b140b0d56c2de45e9b139201fb393769afdb88410e5703ac6e030",
-    "7177d498a5e1d16591a1dae5358458331d5ca9841e7059f832ddd518585671a4",
     "0430f4fcf77f5b65721558700d00d153471cb8fa181bb6899bb0b0822cb66f57",
     "c32d492e77fc45625d796399afe214e66cf97973a90af933b80dbd428c4c0551",
     "5c3d7fb4288b6ac7122f4ebc026c4c88f8fd980beb5f01fcf8025f37956bb221",
@@ -4000,11 +3998,11 @@
     "b8b42dbbb09616ebd63738b8f804315bc98ca57f05c2f3981f1a11ecbd6b9401",
     "a8b2dadb3114fa356c1d4015b26b905e81d4039387cafd056e7adcf022cf0be2",
     "78c56dc91c7bc7fb875eef33bc1c655ead2f11c28a8a25103fdfcf4314a3eb56",
-    "a61216e51e880405dec18f0b611e4642fafc5dc52ed99ffd9a7e331fb1df8a4a"
+    "a61216e51e880405dec18f0b611e4642fafc5dc52ed99ffd9a7e331fb1df8a4a",
+    "0b5f5b595f08b062f403faefe5cbb819e50e12aca3394c4b4e976db4d3cd969b",
+    "0930b79349a82c2845c1ee13d188df979c436782c0da6ec128510d09347cc915"
   ],
   "title_hashes": [
-    "fd2387774558b1fd6342506702d0640f225335b24d8df15077965b4713df3b49",
-    "b3ee6a2fc959d7c58e9cb68cd70ffac2166861d35ee05535ee8e83da4e1ff061",
     "71f305be70a08895c5f5d8d54edc1700ac2988801f08137ea464e9629550ded2",
     "4b47ccb3c359239d41564e7951b516b9d22de999cf4dbd525f11d72c52db25d5",
     "733988155ebabd68681fe899cbf08b0f293f331eae7a4fb19d330e9d44de0347",
@@ -8002,23 +8000,11 @@
     "0cfae3ed3f4cf615401830da61296ca53cf12ff20c1d89f4477a90280e3b5366",
     "22b933c8838569e51c57720f6014f596259882d74e7f347d26ee09bb324f0598",
     "dbec52511f263882219de89997cbb3ef324c13cbb7f06000d001a41249ac3210",
-    "caf6bc88205af42f69710ebccf16d6964354f6def6d1bfcb5f3988cd9cde585d"
+    "caf6bc88205af42f69710ebccf16d6964354f6def6d1bfcb5f3988cd9cde585d",
+    "c10d6de3b5e4b8bcc7c1bbe4e6e35b0db4751348ff60ea6a406e7061aa00d8c6",
+    "51be5d2b99a461d96f2b50c4248dbcc760511f9e92756db6c329f604ebf480bb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
-      "title_ko": "대신證 \"5200선 밑돈 코스피…새해 반도체 실적·CES가 첫 시험대\"",
-      "url": "https://www.news1.kr/finance/general-stock/6403954",
-      "ts": 1798676003
-    },
-    {
-      "source": "조선비즈",
-      "title_en": "이스타항공, 올해 736만명 태웠다… 역대 최대 매출 전망",
-      "title_ko": "이스타항공, 올해 736만명 태웠다… 역대 최대 매출 전망",
-      "url": "https://biz.chosun.com/industry/company/2026/12/31/4JUJ72AYBNBBLMMGT73XJHHWF4/",
-      "ts": 1798676036
-    },
     {
       "source": "MarketFeed",
       "title_en": "CHINA IS LIKELY TO BEGIN WITH LIMITED RETALIATION WHEN NEW US CHIP-EXPORT RESTRICTIONS TAKE EFFECT ON JAN. 2, KEEPING STRONGER MEASURES IN RESERVE AS IT ASSESSES WASHINGTON’S ENFORCEMENT; POSSIBLE RESPONSES INCLUDE ADJUSTING US AGRICULTURAL PURCHASES AND TIGHTENING EXPORTS OF CRITICAL MATERIALS.",
@@ -15004,6 +14990,20 @@
       "title_ko": "310달러짜리 RTX 2080 Ti 개조 성공, VRAM 22GB로 RTX 5080 상회 및 RTX 5060 Ti급 쿠다 코어 확보",
       "url": "https://www.tomshardware.com/pc-components/gpus/modded-rtx-2080-ti-gets-more-vram-than-an-rtx-5080-and-as-many-cuda-cores-as-an-rtx-5060-ti-22gb-gpu-still-games-like-an-rtx-5060-owner-says",
       "ts": 1798808770
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Sam Altman Says He'd Feel 'Very Uncomfortable' Locking Up Money for 10 Years Because of AI",
+      "title_ko": "샘 올트먼 \"AI 발전 속도 고려 시 10년 자금 묶어두는 것 매우 불편\"",
+      "url": "https://www.benzinga.com/markets/tech/26/01/64547849/sam-altman-says-hed-feel-very-uncomfortable-locking-up-money-for-10-years-because-of-ai",
+      "ts": 1798808794
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "EXCLUSIVE: Elon Musk’s Starlink Mobile Poses ‘Zero Risk’ to AT&T, Verizon and T-Mobile in 2027, Telecom A",
+      "title_ko": "단독: 일론 머스크의 스타링크 모바일, 2027년 AT&T·버라이즌·T모바일 위협 '제로' 전망",
+      "url": "https://www.benzinga.com/news/space/26/01/64547850/exclusive-elon-musks-starlink-mobile-poses-zero-risk-to-att-verizon-and-t-mobile-in-2027-telecom-analyst-says",
+      "ts": 1798808797
     }
   ]
 }
