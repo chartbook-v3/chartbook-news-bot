@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798762760,
+  "updated_at": 1798762908,
   "id_hashes": [
-    "abe4ff2a130dd4dd184293e59a3a7f51902041deecf637fd858bdf69a3fa3c1b",
-    "23a2dbb7dfbd23b7feee12591dbc2fcc0acfba2c28ecb5aa6a07615372674651",
-    "285254b8b69d90b36fb1ec1ebe6de186307557f639651c1d0da5387ff8afd05e",
-    "2b8519b9ead020ee11c91e9dbb3b19d6cbe2235397f74fe3397b4a9aa5433d80",
-    "c368cfa930a3eb9c006e35fccfcb4780fb2151a516d5e6736ca8d941d0a63939",
     "59f3f216b3a1d9030525b6494b39108294c99f5a72c9cc161c0a5766eb808e9b",
     "d0a8fb2f4eeaaa324f4661831cfc262380c3f6227538964fd2d3f62d1cc60b8d",
     "b53c14bd53adb38a3efdb1fe719c12c468bce068e35dbda380ccd2929f12a3a3",
@@ -4000,12 +3995,14 @@
     "ec137900b6138b1b119a7198d06ad72e98d2f40d66d4e9fc5e9a9038770476b4",
     "be9d4048fb41cceea5b7dd13475b5de99278487786b4adc8af1397c668eea278",
     "7dda20d4bb814285d5c8f6416001299a74092d415d928c7a0bb17a7d5c61c417",
-    "4d5f46a5b82944a5db0655816e86684b7a2a81cc78618367ab807887c0397ca5"
+    "4d5f46a5b82944a5db0655816e86684b7a2a81cc78618367ab807887c0397ca5",
+    "0bc786e5117cee5e300e0455bfdda786aecbb84c548d55b542c6aeba05e17a99",
+    "4a4564248aa6253e41bef15bc41c2a45a4e3ca32d8962d160fdc2c25621c8b8a",
+    "ac66d5bdff85d71ae6add40e609a54f1830a8cf5269edc16bc312e09ef165020",
+    "ad9d0c66ac21f4f4ca2dee8965c43d78d335016f0cf2bb900f9d27402f091cf4",
+    "99be76cdc99f4f30f17f540406ca8735cdacb55e3fbf6f9392a5cfefafb593d4"
   ],
   "title_hashes": [
-    "d9865ff07853d5d5b69d97f6e7ff85ee328c31cc4217f16d76a8e3d23ada9e98",
-    "13c78c3c7b4651cfec294962165d065e8dd30393108233e06ddba8b3acbc2c9e",
-    "e07ee8e4eac7580859f0a95974fedc0da9f72dbe71d785a2023d5256a2e0297e",
     "d288424c795d93dcb4ffdf2967403e9bdf068f8195a99825d516980b70b18000",
     "2f5f0a72fb9ee985151bbec43d4ca532f44f6fc03047b80ac3baed350c91467d",
     "791a64931aef7b30531097c7506de855a7c0d4779089b9af3bcbd014064e8122",
@@ -8002,16 +7999,12 @@
     "0bdd37cf62792ee1b3c42d4ae2f488fe29b3936b7f5a03f46d57da6d8032ab8c",
     "f34cb8f2d5bc11124ec70d1cd190f196c016ca82682cab760c7ff1d6b11971cc",
     "96bd12b2e38559c3acdbfd7a1d1d84594b172728756a50a06fdb0e2bfcc8da2a",
-    "f9d5126502554f68fcff21b0e3d74674e879545b6aebb6872782cce78f2ab593"
+    "f9d5126502554f68fcff21b0e3d74674e879545b6aebb6872782cce78f2ab593",
+    "661252b1c0031b707db1259bd49fe1ceb2f9bb53db44bfe9bce8a94f20a7340e",
+    "7f9bec4246df3fc3e71498969abd09342209d7d9bbda637fc552b1b955782187",
+    "eee9a4cd5743282dd17f5e0ce93128e73081485fbfb1e75fd9188e47aa073b81"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
-      "title_ko": "연준 의사록 \"최근 물가 압력, 전 산업 분야로 확산\"",
-      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx?xy=rss",
-      "ts": 1798657357
-    },
     {
       "source": "FinancialJuice",
       "title_en": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
@@ -15004,6 +14997,13 @@
       "title_ko": "[속보] 작년 무역수지 흑자 역대 최대 '4048억 달러'",
       "url": "https://www.news1.kr/economy/idustry-trade/6405182",
       "ts": 1798762759
+    },
+    {
+      "source": "매일경제",
+      "title_en": "트럼프, 캐나다 車 관세 35%로 올리기로…\"한국도 흑자국\" 거론(종합)",
+      "title_ko": "트럼프, 캐나다 車 관세 35%로 올리기로…\"한국도 흑자국\" 거론(종합)",
+      "url": "https://stock.mk.co.kr/news/view/1226553",
+      "ts": 1798762785
     }
   ]
 }
