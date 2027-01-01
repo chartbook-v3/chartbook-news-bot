@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798767273,
+  "updated_at": 1798767424,
   "id_hashes": [
-    "3e7beeee6f48174bed20490909dac9b5216bd59a8e5615b1715ff585be36ced0",
-    "893d8f5094fc6ed924014b09f89b8b541055b9a5d04f92e9710d53184b23e71f",
-    "c46f3852e2d94dc1358f09df5206c7c7524d3d128e7f21b649b320a0ed6b8d2d",
     "0fb53803655d4bbf2bba084ab379dba0a873a4a288358712e556287824cfaf22",
     "61a33afa73c2c7eca33021bc88b5be6f11bb924cc9718ba1620d01b26ad60bec",
     "0941607ae29d23f2412b3571b4c42da94f956eb531afa0460f3496ad45ca0841",
@@ -4000,12 +3997,12 @@
     "d8999a9b7ba9fd9fd4f323d37ded87089f3079af2a35525569091da364fe0583",
     "b945050e01fefc753b861422ee9d5004f5e2eef45e20b6fde8f0159b92da00d5",
     "351ffbb23b66d7ca7665227de9eaca6cea77e5f85f9ae29ee912ae3278ae5131",
-    "c8f0a5419276ce67ccccf88cc6fa8bef00d6bb0b2caaab5444b0440b9329467a"
+    "c8f0a5419276ce67ccccf88cc6fa8bef00d6bb0b2caaab5444b0440b9329467a",
+    "b7a81248a6c8f671998f5720892e65afc6c86619495cd2a817eef1d0a2fd0775",
+    "9f5fdb762ae711c5dd6355a031d08c7ec510b2c21633ec4fb8cd25f0c431e31f",
+    "86cf4ec68cf9cdccb35f2634e6d36ee7558b44dfba5b14f710100e1f1fc1d56c"
   ],
   "title_hashes": [
-    "343b6f58969a9afa0b6980ba46cc9572254dd3ce313ff97c59618049634c51fe",
-    "87df0a20c913ef99c5420d217061e8b4ad2969ec5f527268a050ac77ed5d9d98",
-    "b2d101e01f892ddb08c102c77e159a214eac6776079cb686a01fcd30fc2d7583",
     "8f3a8650df09b53dd19e9497a526a7e66a55ef9cacb89af84358c256ea567057",
     "4e4ba99dc8cd43b97efad63ca7f1c41e90c13182ca8c649662393fe5fd1c94a7",
     "47e270a9401fcae4f7a4eaa1d8469d64d8f9a76d41b0844ebb07dcc0393dab53",
@@ -8002,16 +7999,12 @@
     "5439c1d81747a5594b79ca240c8edb268a0b9570ee095f5698f8b46afe3c86bd",
     "6cbe4d8a8d0455647a4ca9ccb6f1ab8c65f40c46526d17eb23e5b8d84e4dfbd1",
     "fe665d3e993aff5d3078e13213770773a7d07a984b645b456af4acd96e87682a",
-    "973c12ded19dc5c679e97f373ecd30df4c247ed5986376f589285ef4b7797eef"
+    "973c12ded19dc5c679e97f373ecd30df4c247ed5986376f589285ef4b7797eef",
+    "d12409b9b4ad6f161470c06f7322b5020824129cd16aef17dc6ae4128a20c358",
+    "f687063baf7e7b512655bd284fc932b9adf4e5488a4931318eed573b60d532ba",
+    "de77b124769aed2452c3a156a4ebc62580aa2df767714100150a4a42f4967594"
   ],
   "recent_sent_articles": [
-    {
-      "source": "CNBC",
-      "title_en": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-      "title_ko": "일론 머스크, 스페이스X 주가 압박하는 뉴욕타임스 보도 정면 반박",
-      "url": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
-      "ts": 1798659576
-    },
     {
       "source": "Benzinga",
       "title_en": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
@@ -15004,6 +14997,13 @@
       "title_ko": "캘리포니아주, 트럼프 연방 학교 선택제 프로그램 도입 승인",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/california-trump-federal-school-choice-program-education-freedom-tax-credit",
       "ts": 1798765601
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "FORCE MOTORS REPORTS DECEMBER TOTAL SALES OF 3,866, UP 26.8%",
+      "title_ko": "포스 모터스, 12월 총 판매량 3,866대 기록…전년 대비 26.8% 급증",
+      "url": "https://t.me/marketfeed/1103438",
+      "ts": 1798767296
     }
   ]
 }
