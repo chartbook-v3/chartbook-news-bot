@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798799051,
+  "updated_at": 1798799199,
   "id_hashes": [
-    "8a36cd17d0e8e9b3ffc7406d7e7f77314130d09860435d6d8a5a2761879ad361",
-    "75b6ffc9355e8dd49d33afe4851b5eaa43906df5354545b4ea01a069f10b5ffd",
-    "6f4db59a4de75aa8bc009236ecfe0e2d0885b6c6c9ef757457c6f8d8837c7eec",
-    "d1dcb53a1c0543ba6f7785310a8df67aa546ee5ca68a8847d64e08035eeb1544",
-    "ea57e7a2b79612088ce8546ac46112302a668a828e7f1c5ef9981226aa27be2c",
     "69801521afe8f52976ffae5ad1e8c6084a44f3b6d87d3c7f805cb21e9c5db826",
     "f1bcc90cdd109335b44f208a3f98a86c302c9975b881d8b5d4589e04f538d18e",
     "5d1958d4f7669b682e6467d1a45d2c8cc044c77e343c85330aaeb2901df31b50",
@@ -4000,13 +3995,14 @@
     "9059d0ca1a767b789c70b2f685fec5a6a18614314e494965a183ee0d9a19a3b1",
     "a5209799f04853337d4ce7e96975e0718a85e6aea66e3fa24c68354ee19f480f",
     "f5e2b78540e1eff9c0f2fda7dbdd458c540c103fb6a9249882497486183c39b2",
-    "b7e1d037e7be07edfa8a36ed26f83ab9a8ea91fd2a0fb69030ca0ec5f810ab46"
+    "b7e1d037e7be07edfa8a36ed26f83ab9a8ea91fd2a0fb69030ca0ec5f810ab46",
+    "ff420e863413f2c6b79acc15a35f11df09d519a00be2c83cd40b0edd055c0ce9",
+    "55388d655999d3cc2a784b7276ddaa4446813fe84b0b63b4078b8f616ef5fb1d",
+    "ef38f97eda6b5163fbda7f6021224450a0b5cef85ffd770b59f344d4ef1f3b33",
+    "4cbb00840b58776e4eb504b9872cf6b70df36a638fe0741586995c53b5fbe6b1",
+    "04dda6e8df95f60d69d03cdad31602f54e16f0112a1ad9339e2633e409db5a43"
   ],
   "title_hashes": [
-    "73ece158d85fe785c4f76eee2f672ba0d8940708a5cfd51efbb6d89b1d40641d",
-    "c84f3a8b6466664b227b7b8fe83b1579aefbf3d4473578a9bce7cf1d41946a3b",
-    "8172f556ca872feab21923af2a1e6967dc19fb807c00e5795681b8ac2603e3ff",
-    "a371dcf8e69631ebec95466a136fe77b8bd789ca19abd8d79d69c96cd738aafd",
     "3f247b3b11938f55a118729bcd75b946ad5056c7da51f33e4b01d9248958494f",
     "2f8b0e459d3364784bcc580746cae28c9b119cad5ee31bd71bcf34f98663dd39",
     "743cdf6dbc5219d1973e37aaad7e8c5d2fd1b79ac4378c4d4d73a0bebc231e6f",
@@ -8002,16 +7998,13 @@
     "d52d4b47040853d3a8fbe46d04b9b634470516b3ec06db2c076cd95a2ab03289",
     "4bc505d478bd4f8984b1d034facb7460c10685a652e145d34b478b9d53ae4f52",
     "d15f12fd95b0f0d8acb7c0e28dfba8e489a4ec8dc59f20bcc286ad60c6744a45",
-    "747b824f1ac30491d3672b03b3b1500737b6746fc495b9c6ef7d14d90b0bd519"
+    "747b824f1ac30491d3672b03b3b1500737b6746fc495b9c6ef7d14d90b0bd519",
+    "be096a0950bf950ebdc16c3abc5612030b39d66996837d65cfdc881018905fe6",
+    "f0af1ed5c1e4ac841a162fa2ad82708909f149f62eea3ca2f5890d3f19e97e3a",
+    "cce02aa21ef26e0e30ff42ce75a1329eca0bb54011a22e7d78d5ec306b594ad4",
+    "9cdc60560e1bcce47b3a6a00a1bbe5bce784b93f1ac22d23273a663823f40c5c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "SK하이닉스 '달라진 위상'…2028년 그룹 심장 서린빌딩 입주",
-      "title_ko": "SK하이닉스 '달라진 위상'…2028년 그룹 심장 서린빌딩 입주",
-      "url": "https://www.news1.kr/industry/general-industry/6403892",
-      "ts": 1798674013
-    },
     {
       "source": "디일렉",
       "title_en": "[차이나 브리프] 中 배터리 기업도 증설 계획 줄줄이 수정, 규모보다 실익",
@@ -15004,6 +14997,13 @@
       "title_ko": "Plum Acquisition Corp III 워런트(31/03/2028) 실적 및 전망 발표",
       "url": "https://www.benzinga.com/quote/PLMWF/earnings-forecasts",
       "ts": 1798798625
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RBI KEEPS COUPON ON FRSB 2020 (T) UNCHANGED AT 8.05% FOR JANUARY-JUNE 2027, PAYABLE JULY 1, 2027",
+      "title_ko": "인도 중앙은행(RBI), 2027년 1월-6월 FRSB 2020 표면금리 8.05% 동결 (2027년 7월 1일 지급)",
+      "url": "https://t.me/marketfeed/1103465",
+      "ts": 1798799135
     }
   ]
 }
