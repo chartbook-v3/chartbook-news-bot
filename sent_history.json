@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798834874,
+  "updated_at": 1798835025,
   "id_hashes": [
-    "b8faf00d8a6723c2dfea79563271586f305af019f5a34430a3e2a81162b22917",
-    "d78f591e734fd2a0aa59e8e7f48c88ca1fd15a30263d5c39a5185b9f7f641df8",
-    "53df54f27579b721bba26fe4263eb64fc383b8aff65ef9bf1500770ce9de7142",
     "a0b7f61248e24943763ab41de615d85a7eef7dd2e092767e648b078fc731d5e9",
     "e1d9f0e74a85af2a80a1c1411ef128000e8fb857516c6c32f54bbcae463326a2",
     "3a3a28742829c878199cbef72c4514ae2802ba5fcfa43dbe0b5651ac19ec1186",
@@ -4000,11 +3997,12 @@
     "b45bf7ced57a9d78bfcbdb7bfbd42f803ac4ba6621f4e03ffaf9a07f2616627a",
     "fe69d16b57defde5eb1b5a95604200116c8486b10b5b8218c042d2c4591deb77",
     "21c1d9e180ccd40b9e5328c0d122f592e8d406d27419c86b9ea328e706d0b064",
-    "4423025a145830009e5fcf23c173b9ab49ee7b4a4b99b70bd9d9bc1954db153b"
+    "4423025a145830009e5fcf23c173b9ab49ee7b4a4b99b70bd9d9bc1954db153b",
+    "02401264779a242d7da0559ed2f8d886fa8ec7eec795ee53600cb7f90b6ad14b",
+    "821c68b77ad7f17d63d3504745723f7a37d3e6f7f674085c3b37793fe8e3a6e8",
+    "05882b9cfdb6d53ff74f640933fc7e01a148c1f709a87959e89a518a5b6acf0c"
   ],
   "title_hashes": [
-    "4119499a31aaee95362fffea57b4aea7ca2007da00ecb6063846c942ac283bea",
-    "bc96b38334e17e7ace2cbcae58b728e40b77e86d78848552f273769716b8f87d",
     "683952d6ad0d2e67c19c26caa6ac9f3d71ce3632dd15d81cdd0c4b23565f4bae",
     "badd55429f78440a81c358f2923c1f75ce916423cb5435eeeed9ccf38b3373a7",
     "45bd313a0dd601868b2609a1867abbf0bdaf2295ef4921c6101efa46db3a9437",
@@ -8002,16 +8000,11 @@
     "306a77a642e98d3f3276eb17ff3241e61d1dca76c77436dffe38402ebaf1fb44",
     "43f6d3b300c8b824785d336b617b039853c92fc583501167194fbf888e9378cf",
     "41769ba59d9d97d67dc1795c12949614c2413e9893cf1b2ed5c69fe50cd5ce4f",
-    "5439ae0665ad3acee991c363950f02646297be98189d8226fe4117b969fc9c20"
+    "5439ae0665ad3acee991c363950f02646297be98189d8226fe4117b969fc9c20",
+    "fc6f653781cbd90ea4f948293d9f6579b006f990a5e28f305695be5d3bede2f4",
+    "beddc20e9c03ae46ba28f6de0fc244eed75007fceed8dd6308343279360dac38"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "\"제발 살려 달라\"…유조선 기름피해·이상기후에 지친 제주도민의 새해 소망",
-      "title_ko": "\"제발 살려 달라\"…유조선 기름피해·이상기후에 지친 제주도민의 새해 소망",
-      "url": "https://www.news1.kr/local/jeju/6404297",
-      "ts": 1798686203
-    },
     {
       "source": "지디넷코리아",
       "title_en": "기아, 미국서 텔루라이드·쏘울 9만 2940대 리콜",
@@ -15004,6 +14997,13 @@
       "title_ko": "아마존, 레이밴 메타 웨이페어러 AI 스마트 글라스 25% 할인된 284달러에 판매…95달러 절감 효과 및 UHD 영상 촬영·8시간 배터리 지원",
       "url": "https://wccftech.com/ray-ban-meta-wayfarer-284-amazon-deal/",
       "ts": 1798834556
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Grayscale's 2027 Crypto Outlook: Bitcoin to $100,000 Is a Long Shot",
+      "title_ko": "그레이스케일 2027 암호화폐 전망: 비트코인 10만 달러 도달은 어려울 것",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/64548455/grayscales-2027-crypto-outlook-bitcoin-to-100000-is-a-long-shot",
+      "ts": 1798834899
     }
   ]
 }
