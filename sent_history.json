@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798792708,
+  "updated_at": 1798792861,
   "id_hashes": [
-    "6178ade250f57a568576b06f5c964f09b33f0013d41859123a44913805b8909c",
-    "7b19f4bd9c43781ca7ed76bcbe9c334e6dc915b479d29ff36d053e3dd59c5c6d",
-    "4c7eb79fcfa73f0aef97e8a874fecf10810e04ad36e0caf24c83174e96be7fa7",
-    "2368827c8a1dcaf48eff2c0c902f1c339de4be4379ed6b20fe50db8e7b5b4613",
     "2309c0ff924e23dca0ea3a13db800204ad7bc576cca33c81cd060f7b9d6a3489",
     "f3f37b9f8e93d8516052baf2c78b92e0aceff178a565d97a870a75fa887874e9",
     "41d3acdfcced0493dfd430661f570e8e8ef191eea653144b110ec0658d92b5d3",
@@ -4000,13 +3996,13 @@
     "2888e25d9f41cfbac8c3d8aba5af5d2e2471662e4a1ddfc5e5b7177e74a545af",
     "e069df5fe0c98df40313b752aa3c8c46b54f0ba1e03e22459fae5fbdf200e574",
     "636a6298b74d0a817baccd00521d8e19cebe14b83ccb50959b2f4e83c6884fac",
-    "ab1c6889f63e1e96d477e3954b3fe9e05c8f9f1c6557c2dd988d66ae496ca15a"
+    "ab1c6889f63e1e96d477e3954b3fe9e05c8f9f1c6557c2dd988d66ae496ca15a",
+    "95951e4e66e450d4236013a63c590a069e5f331b32e1207746154baf075af6bd",
+    "3d5a084c9d245aa64a6de2e47b20ee5e6d767992f91783da5baef3cd733940a9",
+    "18aafcff500e5d7df37687c4b7bd8eaa56faf78b6471d9393df666c68e700718",
+    "c234c3a0af1a212fc5cc4750107a9efff49aa194829807175abece8159cbb57a"
   ],
   "title_hashes": [
-    "84888129822e1c63b0acf5a5ae89c2829ed2b90007432b8b5fb3accb8281daaa",
-    "773fb7838ca1868d030d3cc025daecca9f3e8cd24a83380589375b9174254cbc",
-    "70dda623b6acfc48b0a38f25dbdddc402c3a07ee796756d0ab67255228e5c5b0",
-    "b88cb56a4b9d70ae4bd0af20e3378efc59420990f7fed9550054b79badae5e39",
     "25318dc3bb977504d97c148496f102acefff13ddcb9fcf8b36dbb57363551b5d",
     "507f3c35731bf3432e1f0702c6191eed9b9dda57bfb4d634f84b66b519d20ec7",
     "a4fa2ce92d920bfb1dd687ff4fce2814c0bf5efb7ddac52ba4e1c0cc5ed5771f",
@@ -8002,23 +7998,13 @@
     "178cdde970783663e6467d8304ca2ed058d07ab2da1062516e0f20889068b801",
     "6b32ab059a1fbc2c089af3021752598b983348193b6a509a0cf10005da0a3efa",
     "d477c88a52c5c68aa6a561e7449a875a41c8019696ebf5aff68c65011c2f01cd",
-    "b9cec927eed63b4ea198a472e61b7622135463ce6df455e491f80075c66bf301"
+    "b9cec927eed63b4ea198a472e61b7622135463ce6df455e491f80075c66bf301",
+    "3bcd50b841e69cb2d8c92982ca7f3b1be458dd5b7f42f94815f13e91100456d6",
+    "7e13b9dd906e29be1634bc1cfebcd3ace720c576ecbb2f14c5a04a4eef5df4d6",
+    "59d0c473aa399bfdb4a053c914803155d730091e6f9fe1daaf715c769ec941c4",
+    "29f9431c08de31f2fc34f72c73f8dca2508907478528cf9a8ce0c8524620260c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "외국인 232조 팔고 떠난 韓 증시, 반도체 독주 끝나나...큰손 찍은 새 주도주는",
-      "title_ko": "외국인 232조 팔고 떠난 韓 증시, 반도체 독주 끝나나...큰손 찍은 새 주도주는",
-      "url": "https://www.fnnews.com/news/202612310717082132",
-      "ts": 1798669434
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "可转债市场2027年将迎规模“大考”，高溢价率与信用成定价核心因素",
-      "title_ko": "전환사채 시장은 2027년에 높은 ​​프리미엄 금리와 신용이 핵심 가격 결정 요소가 되는 등 규모 면에서 '큰 시험'에 직면할 것입니다",
-      "url": "https://wallstreetcn.com/livenews/3223813",
-      "ts": 1798669465
-    },
     {
       "source": "매일경제",
       "title_en": "서프 에어 모빌리티, 튜볼리 인수 계약..최대 3070만 달러 규모",
@@ -15004,6 +14990,20 @@
       "title_ko": "데이비드 삭스, 앤스로픽 '클로드' 개인정보 논란에 \"오웰적 국가\" 강도 높게 비판",
       "url": "https://www.benzinga.com/markets/tech/26/01/64547449/orwellian-state-david-sacks-unleashes-on-anthropic-as-claude-privacy-controversy-deepens",
       "ts": 1798792433
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "RELAY PROTOCOL POTENTIALLY EXPLOITED FOR $10.9M ON EVM CHAINS: ZACHXBT",
+      "title_ko": "릴레이 프로토콜, EVM 체인서 1,090만 달러 규모 해킹 피해 발생 (zachxbt)",
+      "url": "https://t.me/marketfeed/1103462",
+      "ts": 1798792794
+    },
+    {
+      "source": "전자신문",
+      "title_en": "HLB제넥스, 3분기 누적 매출 347억…영업익 83%",
+      "title_ko": "HLB제넥스, 3분기 누적 매출 347억…영업익 83%",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTUl4UUNnaWpWa20wdk5BcVNtWjFEUWlWcmswanZLc2NqN3FHVnJUdE9FVHVjY1BzTDhzeDYrOXBzK1NoN3ZMM1NNUWI4YzBtNW1kRWJEK0NzTFhVZTRQQTJEVjNyZGtiaHRhb09xbUxmTDdIY2FjVU81RmVoSStoMlV2WXFpUm00S1oxSkFuTUNJY0NPMnI1ZTc2ZVNnTm5iQUt1OUlMR0QzTnNvVEcrVExyV3FUK2lCK25VMVlGMEtvcEt1dVVxL1hmVUhpeHhzQWxsS3pIdnAxOW5EQXl5bW9lTHd2T09DelhlbldIMnNxWDFsUmNMcUNQQVlobmFkd08rRG8vVkF3STZ6UTBmZjNvck0xeEQreGY1cDhRPT0",
+      "ts": 1798792860
     }
   ]
 }
