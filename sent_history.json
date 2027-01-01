@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798791282,
+  "updated_at": 1798791437,
   "id_hashes": [
-    "dcc47040659de537ab7de99b33aaccaca0e4589f835b31d991461ef3f1842053",
-    "2f0619eb496546acde3a2bcbab49c145566da285209706f6537e5bd2282ef0b5",
-    "1147fdccfbfd83a14748c09fcc5cdccca48b941da8a2eb7b1664a063a92f9f08",
-    "e6f811e35fd72c63b8e7afb0dd409efd4712c884b7701d274b717847c7ef8526",
-    "1a9639c07074034ee8e4d4127b7ff9cc5b9fd5f8ae2ce1a0adf3e04918c2e770",
-    "cf1fbc83cd1da9d9750b425dbb0b2f5cc11407a245c22ad85de37c1f1fac1997",
-    "d8582406f67dfc5fe3009d6d2e00e2728e510a198b8a585ead6aa8da64771922",
     "c8fa155b0413f0753dcff13acc47d5ff3dfe523e5aab4e1f6238d2d3dad29d58",
     "48d59da90628f7366ce4c83774fcf5456e4b3b4b25950b27de48a6b038491078",
     "ec48b8322ef02236ed2534ccd22141f3bd0985dab1449a1da19f4146a09b041d",
@@ -4000,16 +3993,16 @@
     "75b3f3886a4fbea61e93267feba2c291aba0357b833e38a7c28993c214f3b90d",
     "05282a8379af0448d839ea1f62afb3ec552dfcef11d1cdf51759d36c50a73501",
     "9cd46fd85ee6897a59bf6f59a97424f2e22ec002dd6f5e2642c10d4f26643ddd",
-    "0307a99fa7e3b6ced28982bf6ff60db3aa4ff50489d3acd8275e7356c3b6e907"
+    "0307a99fa7e3b6ced28982bf6ff60db3aa4ff50489d3acd8275e7356c3b6e907",
+    "d8ae32fee8cf17ec9bfe1ecb44dad9268692e64aff0f4578227ea27827d71618",
+    "4d642b1718ba0f128e6646956be253db9c206414232bd81c8d04f369ae93de6a",
+    "bbbd16016cecc2c78a9cf4e085aed6e978e482f3174b47ecf91f700c1114271e",
+    "8ef3a531f84a204f415be423813a1696e9b8a68a2f18e2f7d08026b2a2d9eb5b",
+    "4167402540e5ce9014e2c9cad97c92c97ed844a51ee18e85ff3b3a64bd503a37",
+    "d1ef151271b8c8567f81cff4c121080f6012395cb9b8802c8938f727e413877d",
+    "3915863a7cbfb1edb26d3119168bf0c75d10f1a1c1d70fa237f5cc685b84a1ae"
   ],
   "title_hashes": [
-    "15cae0f87091a756c7378bb339e115182ea59be82c76f26ce2279fc165cdd598",
-    "91dcc0dbab76ab6713d7c574b0a3bb33bf874951fee565dd880b0d58f91b7aae",
-    "587488333450c27b733e0e4bc5708556209427f89bb122be08f2a1d9726e9bd9",
-    "3889da36abb363468e56b1e0405454c6e807e4d6506f1ac21edeab70f4c2178e",
-    "92250dafca28fcdd988870139e642156515853d59abeadec862c61dfd73a460a",
-    "045f0327d2945e41ad0952d281d91efe714ec89571a3981a737a41978b556c09",
-    "7441ec7d01466f30e3f2b11fc3685f0f621f7f094dea789a3267c0484a8682ad",
     "27be0b0e87f3ebe5de9a37d7ff44e9346957b005715a98ed166c514fe0dbbc51",
     "b9f8d3427c30f641dacd4d90e3e0418f4b047273207ee992a697a4509c87d645",
     "1f160dbcbfd99bdbf05be0fbe79439f75601789bcd0d3539d70f6460e2af43dd",
@@ -8002,16 +7995,16 @@
     "b9e3b32507ca128b0e1fbc043c63d8008ebc5d8539c43eb99ad0f5008a74c6c9",
     "6ef74ef5c527122612f1476556a27e6461b4313b7a17401057ce4dda5f191720",
     "6532bdf9a35f25e045d95346de65a322d6a58a02a34d2fc65454befb83bffedd",
-    "3e2d856001b2e6f951250f7da40703210b4e00c8d046d1ffe0112f3f84b1d3da"
+    "3e2d856001b2e6f951250f7da40703210b4e00c8d046d1ffe0112f3f84b1d3da",
+    "97a13c67934d14e38e8c3f8e3fd386b7ef3be0ae21a2107cbd62e47d1611c63d",
+    "596f77851c540d919a4ab6135ab938e67ad82f4123182b6b984f53bf57aa2e6e",
+    "8797dfa7f755caf2452123c2bac1f6e590be407de6f0e897e50eba438efb72db",
+    "6bccf868db0b07f9fe933ecc5606424657c4d1625f9aed0b941627a00badedd0",
+    "5b95a4ce3b23c78665eb7c916e89fdeef9a201a0d0217d4d948d9efd0a749e14",
+    "7d59fa08940475c1ad4b908f840c51e6c6d998f6502931be2d06450236b80122",
+    "cde9287a96968dad13b84156c7b3429bcaf13818ccee1513da16cb6c1a06b9bf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "위키트리",
-      "title_en": "람다, 엔비디아 CPO 스위치 썼더니 규모 클수록 지연시간 10.1%까지 줄었다",
-      "title_ko": "람다, 엔비디아 CPO 스위치 썼더니 규모 클수록 지연시간 10.1%까지 줄었다",
-      "url": "https://www.wikitree.co.kr/articles/1187876",
-      "ts": 1798668949
-    },
     {
       "source": "Benzinga",
       "title_en": "8 Companies the New Democratic-Majority Congress Could Target - Apple (NASDAQ:AAPL), Alphabet (NASDAQ:GOO",
@@ -15004,6 +14997,13 @@
       "title_ko": "빌 게이츠 \"일론 머스크, 독자 노선 걷지만 제프 베이조스·마크 저커버그와는 좋은 관계\"",
       "url": "https://www.benzinga.com/news/26/01/64547436/bill-gates-elon-musk-jeff-bezos-mark-zuckerberg-friends",
       "ts": 1798791281
+    },
+    {
+      "source": "매일경제",
+      "title_en": "애플·메타 웃고 엔비디아·테슬라 울고",
+      "title_ko": "애플·메타 웃고 엔비디아·테슬라 울고",
+      "url": "https://stock.mk.co.kr/news/view/1226611",
+      "ts": 1798791436
     }
   ]
 }
