@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798781396,
+  "updated_at": 1798781555,
   "id_hashes": [
-    "200adadb5709488e11a24aa5f585e4d3f35dea47c452a6f86a16a3e8875e70f0",
-    "854e2d8a5a61072d1218ebdd05e56948e7ff621b73aade8216be9261d8ed8000",
-    "5a66c8b2beb081c0fe0f5b4218091567c05bee41c91985ae2a193837f9339633",
-    "9c63bd062819bf449c54f74aafd944ad1ebc2239af57fd91549250e50f832fe3",
-    "2737c25ff5eb3c46997ef84ced2e526962f4ccdd696bb6c0fb0ff018c46e5173",
     "4845cdb87bc8c6df47866d42a214afc0b39e07bf3f12d1accd1d41cad3b9a10d",
     "a1468b279e225c0c34869cab565bfa2f3e9a6ba6560f3ac096a32b6e39035831",
     "c8712c2c285d7441428817a7225d220af3e41a1cfe51956dd7d556b7a6c48986",
@@ -4000,14 +3995,14 @@
     "723f96176cf5c547c0fc8d29d24b92740bdc3c60347d4de87cd47db7cf51331f",
     "7c1a0b6e0cb06a24af57f580a563be2ad945fbfc1b6069414a323af67e6a09a4",
     "1e8dcc0131b7c10ee6c8e1757d69b660c4756df0186d60b762b1afdc671a1f71",
-    "9d619d27e6aea2d144730ad49ef4a6179397f94801743c53c08fa7dd30b31d85"
+    "9d619d27e6aea2d144730ad49ef4a6179397f94801743c53c08fa7dd30b31d85",
+    "6cc77ecfe2395e9f7b5c77fb23e0d78347a75e2b6a6f45bfda5156f57f51a475",
+    "5869069c17c061d093a3988caf57172eef339517745064b8867e14c742e7f1a3",
+    "f7e5dba19a6e4f5c2111ccc72869af05006edf4f33c8c4538ab464f0032a9240",
+    "3a75514ee8afd71e41642ae4c329a73ba05392ebecbdae24b19105b5cc2f3f2d",
+    "f9f3355e4a8f43f3f2bb8d516d26d3d2f7fe338ad5d86df1e65188f8bafcdc2a"
   ],
   "title_hashes": [
-    "7c1f5dc7402e9d6d89ba76a1cd8b93cb4f905a37696f6a8ab28334168461e73e",
-    "0568afbb2996acd8650b3a2995a13858a6a1001c22065ecb3344c2a746580ba7",
-    "5663091071ac504ffe35921510ae5ccde78bbd2c2313bc22708e0a318a366621",
-    "333bdc3eb44641375addc509e1ab791a862402d8de7648a46e1b6645b66eb024",
-    "8c842a65143cbdaf7672b6001ef8ef92785bc0a7f5504497e3be45a6123461f6",
     "20b3aeba8e3d11e692c8a67189e5fdcc4bfc77188ef48283dd59532311891e8b",
     "cd8973a32b6c71c3f66f5f42c6144153bc694147e35a806dcf1f532935aed675",
     "d8fa8b7363285a550e455a6f9929c5bf1c088347381dc4818c858ec1b6481ac4",
@@ -8002,23 +7997,14 @@
     "0566ddba5c4bbc5aa3643c68a3e7a8f4aee6a3f494a408d210dee69c48bce81b",
     "1e335ab3766f9a355a0bd35dfd57f2bd11a6dde94eaf8ef5a84e1508a240453d",
     "05aa78e73e46454386f94d243b5bb026a38dcf06ade064da5939f3cf95c5a51b",
-    "1af88ab26d3377787e7cd8f3246cc810b8a22b7c976811ff01dba0f6c7e5eb1d"
+    "1af88ab26d3377787e7cd8f3246cc810b8a22b7c976811ff01dba0f6c7e5eb1d",
+    "bcc34375f524c05b5072e0c7269b2c7ffc17e1914e22ec6dfb25fb5d5bcbca92",
+    "58986ea79853a42f8ca0ffcc7581d2c4c9fa21d7cf13e5f27c50abe71505d0ca",
+    "5dcaea05efdbfde41d8e669cb8a0202df413fdd1661673c9e784326487bc0228",
+    "c0e85068618da7937f323fd734608e2c29cbc86e4d187acf9f9aed58b56354cc",
+    "af92a7f2fc81406acc9ebdd39dfec3c1f46301e3ca61471b53336ea139818db0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓",
-      "title_ko": "[뉴욕증시] 연준 추가 인상 예고 속 사흘 내리 하락…엔비디아, 2.5%↓",
-      "url": "https://www.fnnews.com/news/202612310619177433",
-      "ts": 1798666014
-    },
-    {
-      "source": "Bloomberg",
-      "title_en": "Trump DOJ Fast-Tracks Death Penalty in Texas, Mississippi",
-      "title_ko": "트럼프 법무부, 텍사스·미시시피주 사형 집행 절차 가속화 착수",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/trump-doj-fast-tracks-death-penalty-in-texas-mississippi",
-      "ts": 1798666105
-    },
     {
       "source": "MarketFeed",
       "title_en": "[ Z ]: BITCOIN DEVELOPERS REACH CONSENSUS ON NEW OUTPUT TYPES FOR BITCOIN, REMOVING THE KEY HURDLE FOR BITCOIN IMPLEMENTING ITS POST QUANTUM UPGRADE: X",
@@ -15004,6 +14990,20 @@
       "title_ko": "이상일 시장 \"반도체·철도망 확충해 '용인 르네상스 시즌2' 열겠다\"",
       "url": "https://www.news1.kr/local/gyeonggi/6405324",
       "ts": 1798781243
+    },
+    {
+      "source": "전자신문",
+      "title_en": "KT는 애플 프리미엄 패드 교체 프로그램 KT 아이패드 슈퍼체인지와 고가 패드 파손 보험 패드 프리미엄 파손을 공식 출시했다.",
+      "title_ko": "KT는 애플 프리미엄 패드 교체 프로그램 KT 아이패드 슈퍼체인지와 고가 패드 파손 보험 패드 프리미엄 파손을 공식 출시했다.",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYUpBNytPMStLVCt4WGtiTi8vZ0JPUStvRHpraWpmMVlKN0VKb0djU0k1S3RncThOY1JFQ3g3Nld6S0wyQU9pZ1JaZEZBUTZqQnpicTB1NVNhK2dFcmttczRqblovMTRDMVJvNWVpZWRuL0x4TmtMazF5SHJzcEVMQi81SlJTV1NUaWlkNWFQb0JmUFozRWJZRGJMUytacWNlWFdaTmNZUlphOTNQMU1nZVpET1FpTFROeUJOSjZoUzlJRWk2UE5wakRTcDFqVzlMWUhnUm8rdnBZZXJlN0NxUmtWdmw3cjdFU0F4NmtZTzNLendjaGtYNXlCdUFkcmpRcURwajZtSVhNQmI5Zzkxc2xPcWM1SHZiemZkSE9jTjFIeHFockRJSzdHSVVxM0JoMmMweW54aHpyM1NRdWhwM25iTzN5TzhFcEZNenVzd25GR2srcXQ2blRXWmJxWWlFemFOSFluYUg1WTFDSzJsZy9xMmZEZ2lWM3hLK2tHNnhNU0FqNWc0ZUZSM29rSCtCSnRSM1puTi80SDJDbnZuNXozek9oZWFXaTJJNVlNT0d4T3N0aFpoL01INFQvS0EwdU5zcCtqdVlSMlRhcFVNdU44QTU2WTc1cmI0N1RZeDd5RkovZ3pZaFRQeU52ZTBtcG10eUlYalJ4MHZNTEVTZG9QbDBMZnhnPQ",
+      "ts": 1798781552
+    },
+    {
+      "source": "한국경제",
+      "title_en": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+      "title_ko": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+      "url": "https://www.hankyung.com/article/2027010150437",
+      "ts": 1798781554
     }
   ]
 }
