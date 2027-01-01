@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798777507,
+  "updated_at": 1798777665,
   "id_hashes": [
-    "5d0fa3963fb56162bc35bac8886f9fbfde5c356673ec8188f188de3d1e806b37",
-    "8260c97a788bb00fe4525f2ea525371f9d54b7c10c3caaabedee225dd6ad9c77",
-    "80b13af82efb70a9f1c0abb038374d6540add67df62cf71c28a39d4d250db071",
-    "84f6a99d9faba2cefe3ef5177913b4b818165d632db900626dce79ede21183d7",
     "2cf3129b3794e560f89114b3d93139a93bcc2e329beecdea33079a42509ed86b",
     "d241ed3ce613df44a2de0a7754587d46d41a62b3a20528a712735a7f3ad5bb4e",
     "149ad698559a571cb211f4e588bab5a8e6ab1ed9d6dcf8a9f1410e14624e68ec",
@@ -4000,13 +3996,13 @@
     "35d8ec7ce05d2deac9e9b4a097172cf3f774743d4dc997676df2c85c01df1b3f",
     "089b68273c7405ba09b1f860a01fed6c707b73a6bd9e0e9717a8b6d3de27fb5c",
     "1331e5f109863883ddd788721acba16e1a21b73fad13a71e2921794e6471171c",
-    "4b9d286e19f82203f00982fd7bdd5f7608493884294240cfcc84e1e487973f18"
+    "4b9d286e19f82203f00982fd7bdd5f7608493884294240cfcc84e1e487973f18",
+    "0b913061d1b569f2b415c95bd503b2a24a0579fffbb703ef5f76ad441aafb759",
+    "dbab2afe43385c91c301650117be2a0e15760fe84c25ad328a30dadb2619f2b6",
+    "1d63a1afcf4b514a3d2c4f3e6a7c9e5f9207e9f1be5e26446f9331f2a411ddd5",
+    "a4c8db8a3afea6ca657b7c56d09673c13dcaec42c120b2d1a8d1cf1e65dd551c"
   ],
   "title_hashes": [
-    "895b0cfa54c2d2ce3aaff4c0b49cc9db6222081dbae70d9e2d2d309598af76bd",
-    "49f2cd4e01ba536ffcac4aad33caeb024c4a882b4986ef7d993d495af99f7819",
-    "1166219dd51fe0902d5c179427be76a78007886b626c9dc576fd69b149510028",
-    "22f3e13ae520e8c69c25ca4bd637351c853aeea9be3767a3a1c797e84dac9022",
     "541f0ed4596daeade64c2ac19c9fb9c7f8bf52bf34d7b69a8b92844df699b6b6",
     "747394b289fc458ff5a4c6803de5fee0db65abaa9d4332aa63b5a5c465a2e989",
     "f0cb7ebdf297794831bf3189833f457a2f2e81629f5a5f7503d34cfad6a3cd51",
@@ -8002,16 +7998,13 @@
     "5b50218f8b097ee14ab625337761db4813084c5a970e9ec303c0583c70f8f376",
     "89f2b5cfc7cd6ecd0159aefcc47f7b059506178d8ac79dcf3e2d16fc680d93b8",
     "2cf4720d0a646dd407bbd6ec592fe5549c3080350e99ce7e25253ab3d584dd2d",
-    "9aa5cf33d4f3bf1e1a5d49b5037c29bc530ff38ffa1cb2269e504f83c4dc13ea"
+    "9aa5cf33d4f3bf1e1a5d49b5037c29bc530ff38ffa1cb2269e504f83c4dc13ea",
+    "38b4b84fb7afe3cca1d9974f7895c0b552e37e37997767cc4e82a0842e661796",
+    "de8314db2f1e0d455b1f3ecc50e985296ff604f9301316833de2602e4383a868",
+    "6cb38325838b0a06332a74fca566d0770916e33b927c617eb740444e87fbfeed",
+    "c87604cbdcf7355f8e90d73034afd0e546df2396ae177a3a3141bc8475920dea"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "CCC stockholders approve $7.75-per-share buyout by GTCR and Elliott",
-      "title_ko": "CCC 주주, GTCR·엘리엇의 주당 7.75달러 인수안 승인",
-      "url": "https://www.streetinsider.com/Corporate+News/CCC+stockholders+approve+%247.75-per-share+buyout+by+GTCR+and+Elliott/27527688.html",
-      "ts": 1798664777
-    },
     {
       "source": "딜사이트",
       "title_en": "[위메이드 M&A] 9200억 뽑는 박관호…미르 만든 개발자들은 고용불안",
@@ -15004,6 +14997,13 @@
       "title_ko": "대출 금리 오르는데 은행권 연말 보상 ‘잔치’...농협, 올해 추가 지급분까지 ‘600%+1000만원’",
       "url": "https://biz.chosun.com/stock/stock_general/2027/01/01/MY3WGMLCME2DKNJRMVRDIMLEMQ/",
       "ts": 1798777297
+    },
+    {
+      "source": "서울경제",
+      "title_en": "새해 금리·AI 불안 커지는데…‘이전 논란’에 발목 잡힌 경제",
+      "title_ko": "새해 금리·AI 불안 커지는데…‘이전 논란’에 발목 잡힌 경제",
+      "url": "https://www.sedaily.com/article/20133336",
+      "ts": 1798777664
     }
   ]
 }
