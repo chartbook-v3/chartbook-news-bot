@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798784692,
+  "updated_at": 1798784843,
   "id_hashes": [
-    "2a294395ed046f924d082bd0ecd39893752bd7ad52dd1024187a67131297b03c",
-    "fe0311774b565b8806d98ec0880685decbafb74d9176391345dda92b659bc949",
-    "1b90a8b02f62fbe0499353b9963f6c65a151b4756e6e0819b7eabbff941a59a3",
-    "8764d673384406b71a462b2145652375cc40e04e61007ce4c7560c19dc09e6f7",
-    "5c07612034b55d7aed676dbd3a49c400e7201583864f670f39b90c1f207f2c2a",
     "8403f4f3c43828252de7fe432b0421974283597534dbeb9c73c1317f95dc0ac6",
     "ddc4121a74e6f07fa1d579f085566a898a65079f3df3d29d6aaa1294577241d7",
     "b92a70af0f04a4f36439b33cae2420ec60c9052c40173ab1591de0dc4b165d06",
@@ -4000,14 +3995,14 @@
     "1164125569fb082fb927a1d4c903b943014c10d09236e2524edff7b4f8c0e0da",
     "fc6b931743519746c6d674c51c65308fadc7c3fceb60021e52b2189c6497afd8",
     "5931278a74456f5743aef282786d58de1fc52057f04ea8730edfaeb262dfb87c",
-    "67e4f376787f48b1ea85d3c6d8782bcb44271ad042d05b1a074e42f2397bcc75"
+    "67e4f376787f48b1ea85d3c6d8782bcb44271ad042d05b1a074e42f2397bcc75",
+    "678196e150a0577fb3df604e1343518dcc3feec2d207d0b2baaff83fb2e34db5",
+    "8efdf70751356feecf5cdea8443bc6ccf0e4ba5a446a29b6db4983f45de3c3ae",
+    "08dc122686056b013de19065f15023020ed76ae3315500b59a602e5bbbae1d91",
+    "8e1d22f13909b3f679bfa83536f12ff7f42cc415f63e6546249a383477f68663",
+    "799b2f000207c35ae86bf75048e50f3436b11667ba39aa854452b42e2bced98c"
   ],
   "title_hashes": [
-    "6ab0fc317361e153ce42a9cda28388ba38e77f900a55580bb4b38bff3c86321f",
-    "76545f0bf47134e74604dcd1578effe6c577208b9b97310de4ba592c64554bbc",
-    "e5211e3f0e48e4350ff932333bc557bc86d13d524452c7a18b0b54c5b10bb71c",
-    "92447f7cbd3d835f954acc823170e0e7ae016bf9b8587c3bc439b05b3063b63f",
-    "7b356278a6c3861de1886b5a5280bf2c2f8458e7db79cda6804033ffc29e504d",
     "1a0532b19d0b60424d27b82c50b835b78ca3cf7572b7f75bdd880f2465903d2f",
     "bcb9cdbd7259adaf623d362d63b421c7bc7a0282be58da361ce5accbcd149c03",
     "35b48cf1034f72afd907d7477b89bac3b445c5b90471fa21e40d0786790bc8e9",
@@ -8002,16 +7997,14 @@
     "3f901ada63611ccdb32b1657d6ea913c800db3b93fec5630b44bb6c7f262a340",
     "171f81df1f56b7a9db5afff6d3a49aa25c3007a210a96644dc08816c4286cc34",
     "00b22e7a47e93dc0b8d932ae7fc4ed6fc1e69a4ecf03b5d298785cd5f994ce4c",
-    "d33824280574167458059f3c64f4c491f0cee189e79402184912471c1da41cc4"
+    "d33824280574167458059f3c64f4c491f0cee189e79402184912471c1da41cc4",
+    "074c5a937457533a644eb2bc20b1f560c8c812e767813d3f0f456afc172cc01c",
+    "3a4471c0c49e1aa8715505a5cbab69de9ffa4ede961a029f9f5cbeada5d4276c",
+    "1f698535a93742a23301ab1536031476a5654e7a65fc0bb7f5cb53db3eda734f",
+    "59141bb85dbce254e07686a55c102e61da204a310cf906eea01b39662088b78d",
+    "0faf1c357e4cd515fb5482382b6eace7012e9cadbf622cf515c93c3a6bb3c29e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "BITCOIN DEVELOPERS PUBLISH WAYSTONE BIPS THAT KEEP OPTIONAL SECP256K1 WHILE ADDING STRONGER CRYPTOGRAPHY OPTIONS AMID RISING UNCERTAINTY ABOUT THE CURVE’S LONG-TERM SECURITY",
-      "title_ko": "비트코인 개발자, 보안 우려 속 SECP256K1 유지하며 강화된 암호화 옵션 추가하는 '웨이스톤(Waystone) BIP' 공개",
-      "url": "https://t.me/marketfeed/1103107",
-      "ts": 1798667543
-    },
     {
       "source": "StreetInsider",
       "title_en": "Form 425 Iron Horse Acquisition Filed by: Iron Horse Acquisition II Corp.",
@@ -15004,6 +14997,13 @@
       "title_ko": "2027년 월스트리트 뒤흔들 잠재적 돌발 리스크 부상",
       "url": "https://www.bloomberg.com/news/videos/2027-01-01/the-unforeseen-risks-that-could-shake-wall-street-in-2027",
       "ts": 1798784263
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "SpaceX Launches Grok 5 Beta With Strong Engineering Scores - SpaceX (NASDAQ:SPCX)",
+      "title_ko": "스페이스X, 엔지니어링 점수 대폭 개선한 '그록 5 베타' 출시",
+      "url": "https://www.benzinga.com/markets/tech/26/01/64547329/spacex-grok-5-beta-engineering-benchmarks-ai-competition",
+      "ts": 1798784841
     }
   ]
 }
