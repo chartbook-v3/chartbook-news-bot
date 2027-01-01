@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798846121,
+  "updated_at": 1798846273,
   "id_hashes": [
-    "ecb7b9c247eedbd4ec00fa74911a826b29b43c57196a155db898049a7cc5e0f0",
-    "dd56d695cea7a05de3174f673f14b49426928013a7d61d05e5f3551059699e95",
-    "19e0d7095d445b4d7cd611a8a78971099903348f92457908a99adbcb4150baff",
-    "81d43f2346858da1431d75856939c77f5e6849fbb97b631bc1e0ad5eb623b6b0",
-    "13e778f8b86aad10e5380a888667293485b2508b975b0ae82fc74a1115dd96a3",
     "cf7aae509e09920093719173837d08a452a8674cda4832ee90a790eec1a99d72",
     "a676b83e25f3e3574552b5ea46cf685944673535f83022eacc25633ff4c0e090",
     "4b58b4e1e066eb7121ead0a35a38ae93d8bfbe6ed64eb8efff9c1b8a7fe5e177",
@@ -4000,14 +3995,14 @@
     "bfd9eb13b59ab8323dcb828011b5c13e4ea955fbb19f9f10ff34dbe9c62826cd",
     "f98736b0018bbaa7a79d78f2fbaa67509b0d4cca3dad7075eafeb9b297f5b0cf",
     "466a32b285bbabdff73b38a3d69a0e31d6188abd96c93b599dd5268d55992929",
-    "53d2b5b4b9ef3d78810cd24d3b75c7d0a546e2410cf14a7b26c41b36abe82830"
+    "53d2b5b4b9ef3d78810cd24d3b75c7d0a546e2410cf14a7b26c41b36abe82830",
+    "15f903dc9d4a7cd5491a7555d4e0ac7a8f8371bc1ddfc8928b916ce95f4408f5",
+    "a6026fd71d92c54b19b52eb3752610d9de7e2d7737e2cb6e0c18c32aa476876c",
+    "63226cee181942bcdc4e526b44579f184ad2794a45a82cc249e179a0aaeb5730",
+    "f3a94c23ad75f208ef992abfa562de19f342d448aa7d1236fa96d91b3f49ef17",
+    "01fe2f4e141cc84c23828d92cdb5012b3c01ad4dd534a59a91a2747bf3454c74"
   ],
   "title_hashes": [
-    "40cfa2fc5adce6cb29c80ab3649ccb58dfd989c852b447cf0565399d55f92ef6",
-    "a948adc687065ec627318a3ac564385d2a0ba3c8b4ad468246b93bc1a25a19b8",
-    "c62620c3b31b625309bfb7a284983e9164a1b41e88c35168426998e1164f3119",
-    "b6746eac0b6a7627d3a30c8cd41d041d73e666f03eaba5d12d48c50d977cc04c",
-    "baed6c6839e402757a65dd76be59856c25e40caaf919c0909931a57d159c76c1",
     "4934ffcae0e3839936b148704ae3263882a04c9ad711f425f19b5a3c8ebe9352",
     "a194bcd706e265145b619123b8dd3a7c3027267436dc2a0e72d3bef7e5cb001b",
     "8405ee89810684e39fad40bdda3c574244f5dda6ea3a487b314bdc7572a9f66a",
@@ -8002,16 +7997,14 @@
     "07cd205f0a56e16132f72584d1b2d9d181fe6ec047dab31b4163cd673e313137",
     "a80c865efb8d383b99d10b16910c8f5fc988a5940e2d62e5368a8a83b8bfb251",
     "c4a5f6bd1f32f0f42a1c49ffeaff62143acc25d49efb0e0c26f5d69051d89f04",
-    "7e99cf6dd3f9a974916a1576f9df9ca395c87723954eab2614576207d3234350"
+    "7e99cf6dd3f9a974916a1576f9df9ca395c87723954eab2614576207d3234350",
+    "8afd5a60fbe26fcd9d32070b1e6e1955f916e36c7705b2ff12f34f9d76548fa1",
+    "d2da693172d1f2738457a830e4afbb8ecb886277834d4163b8b7635263b12d04",
+    "ccdeb4a9b72a295365abbcedf6bdc4378195f2da43fa52e9801271e6ff6189dd",
+    "d23f37c7762ff4bfe354672354f85065ae33c561b0d5679b45e480b47dd3a1ef",
+    "7644d8aa1f58e43fda1114fcbde84ca15e18cecbee2cf9fefbc50d7e6da88ecf"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "트럼프, 내년 1월부터 정제 구리 관세 15%…뉴욕 구리값 18% 폭등",
-      "title_ko": "트럼프, 내년 1월부터 정제 구리 관세 15%…뉴욕 구리값 18% 폭등",
-      "url": "https://www.news1.kr/world/international-economy/6404392",
-      "ts": 1798692510
-    },
     {
       "source": "뉴스1",
       "title_en": "트럼프, '중국산車 수입금지법' 서명…2042년까지 막고 연장도 가능",
@@ -15004,6 +14997,13 @@
       "title_ko": "트럼프, 이란 추가 타격 공식화…에너지 인프라 타격 경고",
       "url": "https://t.me/marketfeed/1103557",
       "ts": 1798846120
+    },
+    {
+      "source": "연합뉴스",
+      "title_en": "[속보] 트럼프 \"현대전 유례 찾기 힘든 규모로 이란 타격\"",
+      "title_ko": "[속보] 트럼프 \"현대전 유례 찾기 힘든 규모로 이란 타격\"",
+      "url": "https://www.yna.co.kr/view/AKR20270102016700071",
+      "ts": 1798846271
     }
   ]
 }
