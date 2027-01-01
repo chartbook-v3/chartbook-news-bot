@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798774849,
+  "updated_at": 1798775005,
   "id_hashes": [
-    "cebb2bc6dbf276ff772fb70f866614dc30b91c2c6cd11c75931365b3a18df542",
-    "040602a94221906d8de6ab07edd0f31a6d9a691c5c0fbc91605794add78bd6e0",
-    "a63f2943ea324a29c0ec9165cafda89d549bf6395279ea1754d0c1f902fffa4e",
     "6d1a585a307d1f051ef26d6be141ef58b2b4e91faf0916016b76a1f297dd9969",
     "47f998ae5c58721375eef794bb5389857f70ea492befbe33d6e1a764af19964b",
     "8e8e492491f1580b501621c2513f94e084f7839bcf351c8a37ece89d5b8672ee",
@@ -4000,12 +3997,12 @@
     "098f7270f34170a5c777b57311d3059852125e06bd2a5d186ad0a7ab85b1968d",
     "4ec9e88d3e6190cec65a4be4622894669cbbb57d43793f27ba0fd45469ab2353",
     "fa778dd335a731cc974ad4c92c073bd195b4be0e146e1225493b738890a741f1",
-    "2d15474bcb94a59aa9541a0da3c31a6175d7bbc0fb28fbfa5042f7a032ac288e"
+    "2d15474bcb94a59aa9541a0da3c31a6175d7bbc0fb28fbfa5042f7a032ac288e",
+    "b0cf56d869971be4a3bd756af4a902bb7a55e6ee0588128449141db0c3b048c6",
+    "d0cd7e1ada411a4446b9979b4cc3e1a02f6754bdac1647811386e0758fdb64cb",
+    "a92891b95145a19c69c7db6a2dde54cd6962ead6f0310a789e1964f7e7a27268"
   ],
   "title_hashes": [
-    "216026ec66975ae1b885595cb4af89e748989a74053974e06f136063f9928e32",
-    "8dd21eb1d99a833d7363cf142b90fb2acbddedaaf4d3ddac330cfca8f284b341",
-    "1855881edc158505b27764865b80bfc46d5a47946ba871171c1ead9dd4308cb9",
     "b5ae8eda6dea0937cbb92561d426d7f500201646eb1cb376a185b63caa48fdac",
     "bd6dc596a03bfc12164941019ce51606b5ec177eaf519f43e5bf5706d154ae2c",
     "bc76cbe4a4f9f2d276a6686b5acf64b0357342a79eceaaa830a41f00ad5e1b78",
@@ -8002,23 +7999,12 @@
     "6e5b1732135477f89c06a29b93586c94f0e879f0478f89ae97dc7ca67de1b71e",
     "e679d8fc5b51585ce0ce1d5e27fc5cffea1b697b5d61a3702d549cf362c94b12",
     "b60c1b0b84ad37e07607bcf2ee262a45d40ff318f8aa952f73e287e9b6bce14c",
-    "2f975412ee3cfe7801f25d5417e85316807f5152ccdaeae191f2d9203a633608"
+    "2f975412ee3cfe7801f25d5417e85316807f5152ccdaeae191f2d9203a633608",
+    "ef854623bfab838403fa2ff569dbe3620c60a4197270ed22c4a3ed32c810338c",
+    "827ccb1e8a0f655064a9405d30153ab29844a8e81276fd6326d82d7818fbce4f",
+    "2320c08de3d7cd8685ffe5d8bae5235ca76dc13dd08686d8d87f1fbf46710ae0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "이데일리",
-      "title_en": "[단독]\"자꾸 생각 나 번호도 지웠지만…늦둥이 딸, 꿈엔들 잊힐까\"",
-      "title_ko": "[단독]\"자꾸 생각 나 번호도 지웠지만…늦둥이 딸, 꿈엔들 잊힐까\"",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01495686645684096&mediaCodeNo=257",
-      "ts": 1798663773
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "微软AI主管：明年或现重大失控，2027医疗突破，类人型机器人的出货量将超过10万台",
-      "title_ko": "마이크로소프트 AI 책임자 \"내년 AI 통제 불능 가능성, 2027년 의료 혁신 및 휴머노이드 로봇 10만 대 출하 전망\"",
-      "url": "https://wallstreetcn.com/livenews/3223775",
-      "ts": 1798663883
-    },
     {
       "source": "뉴스1",
       "title_en": "美 국채금리 혼조…연준 물가 억제 의지에 2년물 2.1bp 하락",
@@ -15004,6 +14990,20 @@
       "title_ko": "라이칭더 \"대만은 대만이고 중국은 중국\"…트럼프 발언 반박(종합)",
       "url": "https://www.news1.kr/world/northeast-asia/6405283",
       "ts": 1798773939
+    },
+    {
+      "source": "전자신문",
+      "title_en": "왼쪽부터 오픈AI '닷츠', 피클, 메타 '뮤즈' 화면.",
+      "title_ko": "왼쪽부터 오픈AI '닷츠', 피클, 메타 '뮤즈' 화면.",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qnh3S1JudGRhbm1oNTBNcUVwMWxsRytTalZwaU1vM2J6Ty9RWDJESkZXZmFncjlsOXhwbmxnRmkrQ25yandGK1FDamE0Qk9LbkVWSUVhcnBzbTBvcGRHNGVKU3B1TE51N1NIRUdiRUtxSUZrUWYvOFdqZmRYa3hNMHV0VDhXcU9GZTBqZXNPVHZ5RUlOV3c3WVdKVmNocjNlb1hvVUd6U2RYcUpMRnRKbHBoWjVsQ0l2SU1idlRQVDFPTkJ1T2c2bU1ZV3dMT0NEdjVpK0FMSDcvK0d1UlRWeWJiRnQxandqUjNvbDlSemU4OW45alhBQUVwNnh1RUhlTERrR3FRN2ZRPT0",
+      "ts": 1798774875
+    },
+    {
+      "source": "지디넷코리아",
+      "title_en": "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자",
+      "title_ko": "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자",
+      "url": "https://zdnet.co.kr/view/?no=20270101124127",
+      "ts": 1798775004
     }
   ]
 }
