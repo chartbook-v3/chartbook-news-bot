@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798818251,
+  "updated_at": 1798818399,
   "id_hashes": [
-    "1c1de9398d7973bb34bbb69eda903f2d9ffb7ac2fda57ed0764e7c1facf78a6a",
-    "0b6bb6215dbe43de8a1ba59e067c8e5d652f4e6761a783ff4eb9dcf774ef73e0",
-    "d53267b3c0663efb7427e23e171dfdb1db8fcf90d1c40300a6bbfb8579cb0f7d",
-    "2dcb8f978920738ccffee7ed36683867bbfc09b2387ee8d1ccd523e29a8c973c",
-    "9fdc1999966a881a89bef26e2206289faa1cf833739092ce4b908b5e134e9fa2",
     "34346d05dc8690496484cac2101e0dc03677ce468cc14e8ae2b2356559b06982",
     "da347e3fd753c8ca82ac81bfa12c4b036d8d47ecc08684998181ca5063f0031e",
     "6086beca634e9bec78d48a90172b1632709b8d241f5b6667e2b34a4c7f2d370c",
@@ -4000,14 +3995,14 @@
     "1bad770db8779d4b35faa1a26d489fbf8c764687235625abc9f7eac5c23ead0c",
     "122753d509b2e5b64531ead9869924f286fe7935210718d0fa8311a50146ae57",
     "43e9fe832ed698e162eaac0b32049a57cacd3f2f9df55b89944dae663b55dbe8",
-    "5cec094d96a3f2124dcffb5574a745c478d9eb39f0b03d0f85fe729e39c2cd75"
+    "5cec094d96a3f2124dcffb5574a745c478d9eb39f0b03d0f85fe729e39c2cd75",
+    "70d135e41cd8ef4ab94b87567564a5e80726b2420c338bc2f633ed400f99c336",
+    "c6600dea72f92ba4b7dc6664ad52b9c41103e9ac601f85d5709b3db848762be8",
+    "2d9b81d84ca54634bc159b9a701084080eb92cbe3027457cb15be7b9cc9e6c9b",
+    "2a6d7ea99776e8f10729f95dcb75ccd3f784a63ec7c38095068c4140babc0edf",
+    "5c858be848858c2eebf909dba39ffa21f60ce86a5231d1858f68091914a7d885"
   ],
   "title_hashes": [
-    "96226e5c561a54a2745017c6b795f569d84e15a201fa7f55a4b0b860ee4a0f82",
-    "e255d77ec8c7c26438e28e15b8508d5b523f30619bb45d9cda0471ba3515e673",
-    "450e0225e21cef0cd062d679c281deaca4641b0471f188a4beaec193bcadaedf",
-    "a7dec770cd34552633b4144f8a7dd729affb4ef3e1e4b62a56302faae7346ab6",
-    "81a7415e5065a1e2a5ca8bb503e830664014560166ed723d2f60ae439def5fe8",
     "ecf26c41624d153e90e6f4144154519d482e2587274ec1071e61d8263d1b6535",
     "f192f9f303128b802814d01f07002b76503e8588fbe84c07d00e23f8d21bbd19",
     "febf6208d103f5e2f64228659bf58c67073396a8592b864853a028e4317fe218",
@@ -8002,16 +7997,14 @@
     "81f6c13f0a7cad485d3fdb960ed61929d83ed18f96dfbe07f1e528ee04753f9a",
     "64ddf445b4b3ab8bcdb341c8d168c16c12ffb8af768340048297671bdb754030",
     "871b30aea5dd3275c34c06f0b76a763e6110d39fff0046457c6c72f56966e52f",
-    "7e029900c8de9d09140a1747b848162a144c59d579a807d519ba2a501bfe6784"
+    "7e029900c8de9d09140a1747b848162a144c59d579a807d519ba2a501bfe6784",
+    "15bb3dd560b67a5c437c2fc0f6f56366bce3763c996e4ef085e8fcf5a3b79306",
+    "7050eda2fbcbdc789cb4c9976715648d4fad33303b40905c12cf1f42ff8f9ea6",
+    "e49500bf9566c1709bebec58e23cd8a45b385e0504ea77aa82d1d460f4f5fbc6",
+    "5b79fe001f710be008c320867f070676132c1e38c4561b85e08643e6b298d14c",
+    "6e7d7733a0937cb790fd9bd02181862443f05657ee0c7c319dba0e1177f4b575"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "人民币兑美元中间价报6.6988，上调10点；上一交易日中间价6.6998，上一交易日官方收盘价6.6626，上日夜盘报收6.6620。",
-      "title_ko": "미국 달러 대비 위안화 중앙 환율은 6.6988로 10포인트 증가했습니다. 전 거래일 중앙 패리티 환율은 6.6998, 전 거래일 공식 종가는 6.6626, 전일 밤 6.6620에 마감됐다",
-      "url": "https://wallstreetcn.com/livenews/3223848",
-      "ts": 1798680368
-    },
     {
       "source": "뉴스1",
       "title_en": "美하원, 1월5일 전쟁권한 결의안 상정…트럼프 쿠바 군사행동 제동",
@@ -15004,6 +14997,13 @@
       "title_ko": "애플 보안 위협 환경 분석 보고서(12월) 발표",
       "url": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/?extended-comments=1",
       "ts": 1798817958
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "US INTELLIGENCE DID NOT ASSESS IMMINENT THREAT FROM CUBA BEFORE STRIKES",
+      "title_ko": "미 정보당국 \"쿠바발 임박한 위협 없었다\" 판단",
+      "url": "https://t.me/marketfeed/1103512",
+      "ts": 1798818335
     }
   ]
 }
