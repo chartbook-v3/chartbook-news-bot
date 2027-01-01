@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798825408,
+  "updated_at": 1798825557,
   "id_hashes": [
-    "8f3087b8cafe1ebbb118563b1d153bd6db09e81e38143dc8c40e2faa82c9b34b",
-    "6cd5c4889851862c5abc92c63429cd4eca872e94db4de9847c9ca660ac50cecb",
-    "6ca2dac956cc833b5d2570b2649435162dadd86150e9870d82a63541034bbc5b",
-    "430b6af76de3887a4ae2b4909ee385bcf5b322997f77aae64328cecb46f82ce5",
-    "dbd2d28f3019a4302c39a0f2020781034a079a42f2ebac9561eed690fb792c10",
-    "437add3583af8eeb419a48a72af410c61e2af54e5630861d273cddd66f96a6f0",
-    "a6e34760a7c10fb8e4ae81b09097718b94365c0421e8e9ffc4a388019cda956a",
     "2a66e1be377f348c753ca0828e053ddf003859979ab0b2e73b9960153252ff12",
     "3fff4f0cb1fb1f25c1af1b76f0d27c3effc0cedde2fdff32869d5bf1f8277478",
     "c240e7837bea2d0c0c06bc9866308b087adbb6cc4138e327116405e1e0280caf",
@@ -4000,15 +3993,16 @@
     "ee8cae63824486870734ab9abc8dcfd20d6ca438e3323686f809e85d3437eb69",
     "97fa5626032d8bed20b4dafd7b3c831e4f21451d21a704b6e86d25382b519587",
     "5e3c7b10b856e30a3311622eea8663ed7b2c12021b4df6e02567205ec1996395",
-    "b515a863152b18b709cc05d9d82c75581cac863a400a9164122a93271800bf64"
+    "b515a863152b18b709cc05d9d82c75581cac863a400a9164122a93271800bf64",
+    "ec630254e974ae228a96a3e994de6d6d80f94d87649e02b0e0fdb30f0a73f520",
+    "7b92ed74aaa3644f2d71c6e01f646153193dd531a43708b7f2e3e8ce580d3b24",
+    "739b696d021825934c65b14d61270446e5cf9b5de75b07bca36bd9b1e670757d",
+    "7a0ea362ef27750d236822ff2427d4ee9f5afa9f2ba7cb3df88425aa732bad0f",
+    "cb96ac9ac03c0eb667c85d63a3c946abff8a94e7836d3b658e69dc7970555663",
+    "76a3209a6ef2313ef25de93268d0678f64a8d7256bb9a1052d4805a2347841d7",
+    "fe4eea423ae029f64939b24f3466ce47563b63131ae5311237fdcdbea4ae2368"
   ],
   "title_hashes": [
-    "2740d2e700357334e39b0b8a1cb121fbf3373f2baad4da53b20eae84b6d35650",
-    "d1949f15884d1035ad574258c59574b0f1f59f446256ff790aa1cd244bf81cc8",
-    "d20d165468ae1b9ae9f67ef8359ec9ab64a1a9ad45557f8d47558f4b513de840",
-    "0faa193f51f749e8b35436f666e9327d61dd9a80722fd6eeadc3de9dbf92abef",
-    "960cfc6475452f76cabba155167f7ff442a2bc3439e6765c68528477950e4b7c",
-    "30b324e77e778fe36df8f97b3829e5634b707a253d6745cff129b80c6cd03dc4",
     "36f97d99a6862766e7d7c2b92f21c167b43625b563aa9ee3fefc117a6f986183",
     "3a43b8a5fe7e93944252b9db69a718cf9ec009cdfb309383d5c03a6e2e389b43",
     "b32acf7a28fa225de0067577a9d63e4915eedb85069748819902d93f38e45111",
@@ -8002,30 +7996,15 @@
     "0b3553df8f416e3e79f3c5cd22a70240c15c02e0e91186f3a593df307ed90d91",
     "f007ee8ffd6beaaf05b54e8d199ff39e88af33bcca47da89dfd8dbfea38eff51",
     "a7109b1eef9d2f719db936dd7ad9dd9c86093990b3ee1ca2bdd1899120f4c4e8",
-    "a5547f52e24991b79b948fd8d585b19f599481534e42c7b1d9f9ab5fed16173c"
+    "a5547f52e24991b79b948fd8d585b19f599481534e42c7b1d9f9ab5fed16173c",
+    "61a521a319cb21693575337d2709a8d5d57222a54ee57a1fc63d4ac709f10301",
+    "1aa619d89cd4c374ac90b44be450cc40f916b0774b0df92aa213e98fd0a40c1a",
+    "209fb3bc37c99af13d041977c272bbb34fa2c836a83f1c98fbbd044beb737248",
+    "c05fcc483c3c88243034e27d2c11f12214167af50779b7b8873341d21c25dfd6",
+    "54ce5a55a6828fbdf0d254891f443c07bd1bf9da0295619d430fc7bdba31a194",
+    "20017f088f890d89417d01dfc405329054abb5cf33deb91a733d44dc956c1a77"
   ],
   "recent_sent_articles": [
-    {
-      "source": "DigiTimes",
-      "title_en": "Battery module makers face triple headwinds as China scraps export tax rebates",
-      "title_ko": "중국의 수출세 환급 폐지로 배터리 모듈 제조사들은 세 배의 역풍을 맞고 있다",
-      "url": "https://www.digitimes.com/news/a20261231PD215/price-electronics-cobalt-2026-demand.html?chid=10",
-      "ts": 1798682819
-    },
-    {
-      "source": "AI 매터스",
-      "title_en": "디링크, AI 데이터센터용 네트워크 장비 공개…800G 포트 32개",
-      "title_ko": "디링크, AI 데이터센터용 네트워크 장비 공개…800G 포트 32개",
-      "url": "https://aimatters.co.kr/news-report/70008/",
-      "ts": 1798682822
-    },
-    {
-      "source": "The Information",
-      "title_en": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI",
-      "title_ko": "NSA, AI에 가장 취약한 암호화 방식 긴급 전환 권고",
-      "url": "https://www.theinformation.com/briefings/nsa-advises-urgent-switch-encryption-methods-vulnerable-ai",
-      "ts": 1798682850
-    },
     {
       "source": "뉴스1",
       "title_en": "울산 북구, 일자리대책 종합계획 수립…2030년 고용률 65.5% 목표",
@@ -15004,6 +14983,27 @@
       "title_ko": "일론 머스크, 테슬라 미래를 로보택시와 옵티머스에 베팅…전기차 거인의 도박 성공할까",
       "url": "https://www.benzinga.com/markets/tech/26/01/64548194/elon-musk-is-betting-teslas-future-on-robotaxis-and-optimus-but-can-the-ev-giant-afford-to-take-its-foot-off-the-ev-accelerator-in-2027",
       "ts": 1798825110
+    },
+    {
+      "source": "전자신문",
+      "title_en": "현대차 노조, 새해 세번째 파업 돌입…임단협 추가 제시",
+      "title_ko": "현대차 노조, 새해 세번째 파업 돌입…임단협 추가 제시",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYUpBNytPMStLVCt4WGtiTi8vZ0JPUXJuZFBwVUVXUHFkVEU4TkQra1RsUU9sNDIwOHFSM3l5SGRMYlJ5cTJ2WkJ6M0VVMlc4Z3h6YmoybGg2eVlmSEZlek1vMkw0R0pnU2x4cFNYYlVjK1cyejZPQUdNd1FRajhxdm1hNEhtZHhJaVNoUEh6eUtSN1ZwM25vYkpiYVhiZkVMY3ljR1E4Zi83cm1ZbG51M0JCYmJYdEVGZjVHNXFTdGJsMll1Y0NCd2dONENjSmV0cTVOc3J3akpwSkVKRXZTMHJCeHhTTzVGc0ZSK0Rza2xOMDdlMVBtbGlaU01tM2RCcjRuKzdpeHhLU0RTeFhYS0NKQXdObTVHbTBzMkFzcW1MM0ZyRjloempYbTl6K1gvUFdRPT0",
+      "ts": 1798825431
+    },
+    {
+      "source": "9to5Mac",
+      "title_en": "Apple Watch tips for New Year’s Day 2027",
+      "title_ko": "애플워치, 2027년 새해맞이 활용 팁 공개",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
+      "ts": 1798825435
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "$NVDA $MSFT $GOOGL $META - JEFFRIES CALLS FOR PAUSE IN ADVANCED AI DEVELOPMENT",
+      "title_ko": "제프리스, 엔비디아·MS·구글·메타 등 AI 기업들에 첨단 AI 개발 일시 중단 촉구",
+      "url": "https://t.me/marketfeed/1103517",
+      "ts": 1798825493
     }
   ]
 }
