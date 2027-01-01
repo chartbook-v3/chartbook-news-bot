@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798794283,
+  "updated_at": 1798794434,
   "id_hashes": [
-    "f56cd7893424d0d97a89dfbe61967eff121340d7fc41132766f838089547db97",
-    "717d49d81b127bf279e73237d1877833c53521292c49b42e01055de19b32019a",
-    "19e8dfd3347360f996060b5e96f358ae23ee29bf15406d321a110113603607df",
-    "2178b919f49b37283b2639c4a926ee2ab2357a02162f15105afc709787608c01",
-    "c0feac2a61f66ebebcd89aad34cf1b0fe306090c83e9020d8e231a2b08f625d8",
     "8d51a70f7e85d089228694f67dfb33eee80e015c65ffa9246f0105865379aac0",
     "c83dc172b043bd02add40524227cc1004f31f7d1eea0fbb0e0a899b886beecd0",
     "2193c8933e9e844b9e289c00d4daad7e31683a894351df8aaf424cad7e58a556",
@@ -4000,13 +3995,14 @@
     "817f01666f1903a272d39960b83356c56a3f44d2e5e1a5f7e21703fa1cf7a42c",
     "a64d573d7cd23f6ede7d0a0d0c39e4aada370834445eb29808ff4628d8b326a1",
     "4acae6f4ecea4148a18c8fc19f0a1754831e2768284395b6e0971ae4e805f3c5",
-    "d70f323383faca437e31674564ce458e4261dbc6da6d15b0341ead86a7ed8b8c"
+    "d70f323383faca437e31674564ce458e4261dbc6da6d15b0341ead86a7ed8b8c",
+    "3f4e5907cd1550249a7051df4f063914ec19808368056e6d589bf29691685e33",
+    "e6efdead195837117379a9cbc3d4f555804bfaece79f94d9610c9b790917a900",
+    "b4a516cca1362b8208a525437d50111d351f048e315b74f9bc8f6f650910a6b3",
+    "ac5136788d3749aa8c3533ef1eeeadec0febea529b015edebf2e5529eb1375ba",
+    "ea4b2c851e3d5fc7c8ca09acf41b39abc60af51a2f5da6223995a66fbfb9dfc8"
   ],
   "title_hashes": [
-    "55e5f2029bd508a934106c7d931cebd657d8f38e52a17d06ae1b62fd0f85b000",
-    "b93abb49422a2943f0b8e4f0a4e5cf2229297703b2ccb64a2facee33b4311a18",
-    "143d01c7a05c2dd8ef7a4d014086143c542794933d266ed2646737394bd8b4b4",
-    "e7ff7d1fd15e5e54472883656448a42c9259175afe2b0c4f940589b3221a56af",
     "c25c659ab122543231a9f856d8db214d989a757f392af8db610e5fd7fc3e6880",
     "7346b39d4e7d95a8584b749e95e9119ae4efdd2a9a8e33bd1b61d68344026617",
     "6c074bcc5cbd8e8a559fe9fcd43fc4180b13a6797da2e31c6c0da2107b494075",
@@ -8002,16 +7998,13 @@
     "5aa5d5b6cd8ef1bab3c05a59fc88cbe8e27ad33e7ad600110510b5dc7d5e85a3",
     "5988bfb2478cbc3722bfbe4333a0fd3ce0dc2704128312a2b07a5cea66f5ef5f",
     "2a17216e63960605e8aefa4f30ad50742a966169aec8fd5ac183c784bb364c8d",
-    "9f92d48e1bda2f0916e49a398fc6e20fd41c344c1386d2a5101f57016e0ec266"
+    "9f92d48e1bda2f0916e49a398fc6e20fd41c344c1386d2a5101f57016e0ec266",
+    "52aaa97cbf1bcd604895d88f41c4f8c5bb3f9a9b08523b7472098a06207812ba",
+    "9e7f3c75e2c1ea418646e9b1beb80f3b2c67489e70857823c2edd13c44f30a14",
+    "ecdbeb879b810eaaa4b046e8736d57fe2ad499bf6f4a17108c7a043a75968fcd",
+    "79ca553af126998cd30781b6f1353182b3a51727138a73dd530d1dac42eb2344"
   ],
   "recent_sent_articles": [
-    {
-      "source": "머니투데이",
-      "title_en": "[속보]12월 소비자물가 상승률 2.9%…연간으로 2.7%↑",
-      "title_ko": "[속보]12월 소비자물가 상승률 2.9%…연간으로 2.7%↑",
-      "url": "https://www.mt.co.kr/economy/2026/12/31/2026123107100329912",
-      "ts": 1798671844
-    },
     {
       "source": "StreetInsider",
       "title_en": "BNCCORP and OppFi Mutually Terminate Acquisition Agreement",
@@ -15004,6 +14997,13 @@
       "title_ko": "댄 아이브스 \"2027년 기술 업계 최대 격전지는 데이터센터 용량 확보\" - 아마존(AMZN)",
       "url": "https://www.benzinga.com/markets/tech/26/01/64547477/dan-ives-data-center-capacity-tech-battle-2027",
       "ts": 1798794282
+    },
+    {
+      "source": "한국경제",
+      "title_en": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "title_ko": "새해부터 유가·구리값·금리 급등…트럼프發 인플레 공포 확산",
+      "url": "https://www.hankyung.com/article/2027010152391",
+      "ts": 1798794309
     }
   ]
 }
