@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798789437,
+  "updated_at": 1798789583,
   "id_hashes": [
-    "e1ed1a8b02fd5c53d68c10c3c2cd51e79b8a7a18ae5c0d21fc4eb49829413f46",
-    "1dcef0e1a3844eb1d99827a41c2beea774becf4af01f00e6df583b05b3d6a818",
-    "1640cb4bdfcc3fe04cbccfab8244a41beb9e38e7292f2a75a7c20c88ddbf9e86",
     "98299de02057d81b43fad80ac27682b1f89f3b1d9e8848375faaa8ed61f1583a",
     "23aaf2d7af08118e5ddd21f7d82fb95663558986a859c18bf84f6fbacadf77af",
     "9f5fcc6c04841009f519e92672f6d3ea122cb92f6721218c8a451938f6d7a3f2",
@@ -4000,12 +3997,12 @@
     "f31ed06f70e71bc95cdaa9f84be9fe74dfe43bea41bdd7aa2f8f1d839f1044da",
     "568d7cd2d2a7360e08c118df3ef569f33b4840f05cdd5df79f390128945b4eb6",
     "bc35f1120313e21550748f827d0c626f7d2395bca5ed229fd7c55781cd240770",
-    "a53c52986827d97fa69aacd1cfdb4dd0aff957c66f38e2a0b761e25374b42dcc"
+    "a53c52986827d97fa69aacd1cfdb4dd0aff957c66f38e2a0b761e25374b42dcc",
+    "c47ebddfdb8d49a38c878c421bd1169e72bb471d3e5f26448c81b264e8f61393",
+    "99357e60acc63e76ecf0f6cc90a5518fbb01444d2f3d9a96590397876c41893b",
+    "b84d741f1139a4dcfe9ff19f22ece9364aa30a63149c88e11a5dc9b520ad7b73"
   ],
   "title_hashes": [
-    "11e7ee4bf43ae903fdf916d218e51bb18214361cbbf8a7f486fdcc4532489e8f",
-    "ab362129e466d6c13fe556840f274495cb6193ee7cacb52ea57e951d2604a701",
-    "59b3df8f4928f3a6b74ef01f407d114c2485a05d8d07a5503d3649fe040f6e1e",
     "2dc8cfe543f800d84cbc3f7b998d3ba02379ab1fe4ecf39772937edc8bce24bd",
     "1b3a6ab43cc86f5c5c0636281a7a3a1e29056b2b647e247376a324fcb1284f2b",
     "e1ae1f68a6b76ae4eb3293c798270960311dd9bb70da5a81703264b22c865742",
@@ -8002,16 +7999,12 @@
     "66cf7e397637fb61651cb50980c2bbe138fe49ffa640bf0e57b912d83c3c18b1",
     "707315ba80533d13549efa8121b35e9394442d20a626b733a1d1e9875b373546",
     "8755f8329fd4c566981df42e1ddb7b7440b1473d67cb25e6c223c5f9846635a0",
-    "9936d4776128040b013bf57c15dea3359c0ab7786958ba101f0d49ca287d09c7"
+    "9936d4776128040b013bf57c15dea3359c0ab7786958ba101f0d49ca287d09c7",
+    "571489ac764fe1b92fc558e54e58d74a56231e8107b9da4c7fdbd2bda3d8d858",
+    "a7d4d061d4aaaca65a287618cd583fc38d7489fd8585bc041e93b275451c507f",
+    "cd351b9a7594ef93eea12fabbd24af88187ed9dc346ae2d36220b759d1c3d2d7"
   ],
   "recent_sent_articles": [
-    {
-      "source": "딜사이트",
-      "title_en": "11년째 '한시조직'…금융위 기업구조개선과, 존속기한 1년 더 연장",
-      "title_ko": "11년째 '한시조직'…금융위 기업구조개선과, 존속기한 1년 더 연장",
-      "url": "https://dealsite.co.kr/articles/175509",
-      "ts": 1798668635
-    },
     {
       "source": "뉴스1",
       "title_en": "SK온 서산공장 증설 또 연기…현대차·기아 전기차 생산 늘었는데 왜?",
@@ -15004,6 +14997,13 @@
       "title_ko": "트래비스 칼라닉, 과거 테슬라 대신 웨이모 지지했으나 최근 '사이버캡' 극찬",
       "url": "https://www.benzinga.com/markets/tech/26/01/64547418/its-beautiful-love-it-travis-kalanick-once-backed-waymo-over-tesla-now-hes-praising-cybercab-says-he-uses-it-almost-every-day",
       "ts": 1798788978
+    },
+    {
+      "source": "전자신문",
+      "title_en": "HBM 8개를 탑재한 삼성전자 패키징 반도체 '아이큐브8'. 삼성전자 영상 캡처",
+      "title_ko": "HBM 8개를 탑재한 삼성전자 패키징 반도체 '아이큐브8'. 삼성전자 영상 캡처",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWx4dVBjOHAwbzh6V3BUd0JQd2lMSW1tdTJrWWZiK21GeGx3cDFoSWw1b1JaTGd2MVplb01RQjRINmx6V3doNDMySU85bVNMWXlubS8xSjByYndhdXkwa1pHckovVXZadC8vK1NuTHJOZFJsVHZHVzdreU1rYWxUSS9FeEp3UHpva1J2ZDJSQWJGZDZ5T1lkZXM2RVVSV2JDQ3ZlWU9GNUN4eGk4Q3NhUlh2T1gxbGFaK1hlVFNpTkZrRm9ESDl6NEV1di9jYmFCcUZlYkZNOW1FRjRjVGRTL29peFlPUkExSDRXejZEb3NGcUFRTTIyME5SRTJwZkd3WXd0THc0UFVndDhzQ1M4UE9YdVFrenJLUGZpdG5PQ3BxbFQ2MVVBWDRNUVJTb2M5NjBHbnQxZlpuTS9qZzQ3SHV1V0V2K3JtL3pwNVZHQ0ZMdXRQVTU0a3ZTS1EyUDl4OWdBeXdiTDhjMXQ0MGM0b1pkTT0",
+      "ts": 1798789456
     }
   ]
 }
