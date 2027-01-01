@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798827274,
+  "updated_at": 1798827446,
   "id_hashes": [
-    "e5e492c799a0a94f737fe8fc436b185b9bf341072ba4613c7aebb870392de0fa",
-    "d92f9d50e618f66d0659df28b2a73ccc1308c69d1b854a744126fc554c10a8e3",
     "d1886b778631f3fab5d335b6099deaf425b878de6456c7ef43c2c4f49abe1584",
     "ac98762e485250e0ec1853c803348623f0b6cef69ef830bb2d06a71a6c778477",
     "aacda603b8defa80bb1cbda7c8c0fe3466a82d8de14568144ecaf3e6474dd442",
@@ -4000,11 +3998,11 @@
     "b77a95b2dd98fe8a667f26e6f21a24eb416d1c70bdb2d518d76a54251d0080e0",
     "abf965827e2ea6592a4861bbf83809747f033d829654220be1151a0254a66504",
     "474a889ff37a6bb36ac69475a287f6cc1062070ef47010234d6c174412d6bcc6",
-    "f2d599159e75060bb041ebd1f269ed94e8b913ccb588d864f58a83937732fed9"
+    "f2d599159e75060bb041ebd1f269ed94e8b913ccb588d864f58a83937732fed9",
+    "4b2700e9f6093c3f1579c89fd2ea827e624a0f453a0e5bcb5abb3800962b144c",
+    "4700ac64a012c7e179dcda1ed582ac87a98d9531b8b6e1bd335bbd82ca157afb"
   ],
   "title_hashes": [
-    "5aafc434547fef8c9b73d7d6992d0417f771e448a8eba5ddfca317b904314085",
-    "5c6522e6ac1004afb88ddcddabbbaf29a635ba2e2a5d28be37e269975a6070cc",
     "eed2e1cf66b2519cc9df22ce4dcb91d83741fd9348e906ddf0d1f06101371094",
     "f3992a94085dac187714e94500d87743f313988cb2dcfb4430d6f9abe4cd0560",
     "44c7a0634832f4627a3f3a535fe99a540cd1704f1929c3dcca7e931683721c3a",
@@ -8002,16 +8000,11 @@
     "98b41021bd1beb333cf98b2efc3752b010347ef459a2cdc940866eafe35583e8",
     "2b1c7019eba001ec8bfeab5ff84e68b6116a0ffb1d5d87ee1247f41c40189bb0",
     "97099edd2d20737ecb5868c5af93d7e7f0028eb500400888a4f800ee756cebbd",
-    "facf50d68832bc5c54a520bfc0f64d7dc3658b6ff059eb313ef0a80769bf6a98"
+    "facf50d68832bc5c54a520bfc0f64d7dc3658b6ff059eb313ef0a80769bf6a98",
+    "b73f0a2c047893c3fbd858b87d7f8e1b21776ade156cf22adf4e78364246fce7",
+    "ce70eca6db5ac81e5ad93d700e719f8f9ed500d6250acf44c416c2c3ed35f0a1"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "제약바이오 '1조 메가펀드' 조성 눈앞…임상 3상에 2000억",
-      "title_ko": "제약바이오 '1조 메가펀드' 조성 눈앞…임상 3상에 2000억",
-      "url": "https://www.news1.kr/bio/welfare-medical/6404276",
-      "ts": 1798684596
-    },
     {
       "source": "FinancialJuice",
       "title_en": "White House: Trump signs decree modifying copper imports into US",
@@ -15004,6 +14997,13 @@
       "title_ko": "우크라이나, 평화 회담지로 튀르키예 선호…흑해 안보 협력도 요청",
       "url": "https://www.g-enews.com/article/World/2027/01/20270102030934855020990b2dc5_1",
       "ts": 1798827273
+    },
+    {
+      "source": "FT",
+      "title_en": "Iran plans regional meeting as fears rise of new US military strikes",
+      "title_ko": "이란, 미국 추가 공습 우려 속 지역 회의 개최 계획",
+      "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+      "ts": 1798827445
     }
   ]
 }
