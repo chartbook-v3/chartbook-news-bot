@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798787258,
+  "updated_at": 1798787413,
   "id_hashes": [
-    "fbc0bacfcbb3165b5619eed21c02f20d61e6c13f9b7e273ae3c5e3e4700d95ed",
-    "d456b3fe58cb31073bed974c3b477c46af9927976daa1d74aa3e447d875d85a5",
-    "3bd4107a75309a07d0b64e3a6169f71bd8bb97a403351375e55353365b4389eb",
-    "ad88f99adceaeba831a31a85fbeef9a0e76c6324daf644ae7fbc41a0e63db184",
     "674825dae679e3fa9da954b7624203cde2d3b721c10bcec660caee356e0ef75e",
     "4ef3efa3a2d173d8928cd0f4b1e04c639a6dd7f5b68f3487cd60732997d34224",
     "e804b02dd4ed4fc5fa7842fe2539c2d52a012e6006e026d19fcb8926cfc52637",
@@ -4000,13 +3996,13 @@
     "a2c56915be8c59d95d1c501a667c34d3b093bfe08b9500664b89bf044c4bac85",
     "5289576977b630e23222ed35e31e321e35a29c088c5804f9d29bc09108847061",
     "a9d3d8d8b9f683a6220072485e4f066bf4c05251c7968ec848a10af03c063ca2",
-    "f47fc8291169f1243a3a4ac2b6dca2b3f68fe6ae80cb2df31aa8170737285364"
+    "f47fc8291169f1243a3a4ac2b6dca2b3f68fe6ae80cb2df31aa8170737285364",
+    "c225138c901d2f28497cf1156fcde66e6179b3a7dfc9f806fb9c4b89417df285",
+    "10af978ea465703a9acd9f44340af51d77bd00820f040b899a1511ccf5a766f3",
+    "8657ab0792f7f5d7e9e5c84d55f52a86cfc188224c77b3f3733064062735a495",
+    "e6d47696f22450c65714de73441d3a63b181d8042ce0492938312e81b2f5b26a"
   ],
   "title_hashes": [
-    "b2b2f408406bb85a274e4e3e800effe0268b0b822bf04d167ccb09262144b96d",
-    "13f335ab35e114461786e63903915655b461ffab09a99ee3131783679a30433c",
-    "7c239041bda6a8acb2cabd9d94a3535bc1b2ad3b5b5f618b7ff78e52e4c591d9",
-    "cec7352b92f90185a1aa40b797f35d9c21ce91e124497d9419062aa34af85713",
     "0d19222901e6d0923fafdc47f4ea75b9e1bfbcf6fa587920d6bc18240273ab62",
     "fcb80c0ea3a184b7242273e5974a4e97604a00e5fffaa111cf43cd5f0cca8d29",
     "3a3780adea28da668a5a0fe01d94b1fba0a2d1dc4b33d25034ea44e4bdcc5d53",
@@ -8002,16 +7998,13 @@
     "aa8abd97b563144648f4fa43214c56f55447170988da808f87983fe8403d1e23",
     "845dbc4b53e38202b1c4221c9faa614c8c2a987b7b4f7ad4cc51ecd7b6233357",
     "7175bb0b01fb746345668770e83aeaff0001cc93dda1511365a06b7aacb09364",
-    "af9b50e22e1ac73080bedea0a38bead292b92d580ec4b34bb9b73fc6231733f5"
+    "af9b50e22e1ac73080bedea0a38bead292b92d580ec4b34bb9b73fc6231733f5",
+    "0a8ef13ad3de4b2ac0f3ba359b53947e1e8ed78b76c852088e7178a926cef0bb",
+    "24068843b066d698757bceb8ac79a2e471426af7a305006ccb4bc6d8cd206a34",
+    "90eeb3f9c8888b3e088a4464696ffc11eacf8fbaa0f36ed056a528d636a0af2b",
+    "602bd200beab3b7cfe1af444753b1ee99f3a52a4a88f6d36d5439f1fe23032fb"
   ],
   "recent_sent_articles": [
-    {
-      "source": "전기신문",
-      "title_en": "문주현 단국대 교수, 제39대 한국원자력학회장 취임",
-      "title_ko": "문주현 단국대 교수, 제39대 한국원자력학회장 취임",
-      "url": "https://www.electimes.com/news/articleView.html?idxno=376814",
-      "ts": 1798668420
-    },
     {
       "source": "주간동아",
       "title_en": "글로벌 IB들이 꼽은 2027년 투자 승부처는 전력망·광통신·헬스케어",
@@ -15004,6 +14997,13 @@
       "title_ko": "댄 나일스, 2027년 최선호주로 애플·알파벳·아마존·메타 선정",
       "url": "https://www.benzinga.com/markets/equities/26/01/64547390/dan-niles-top-stock-picks-2027-aapl-googl-amzn-meta",
       "ts": 1798786979
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Taylor Devices GAAP EPS of $0.20, revenue of $9.44M",
+      "title_ko": "테일러 디바이스, GAAP 기준 EPS 0.20달러·매출 944만 달러 기록",
+      "url": "https://seekingalpha.com/news/4687888-taylor-devices-gaap-eps-of-0_20-revenue-of-9_44m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798787411
     }
   ]
 }
