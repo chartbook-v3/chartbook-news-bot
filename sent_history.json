@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798773632,
+  "updated_at": 1798773790,
   "id_hashes": [
-    "6d2f6820b0de9a2cf1f8e7ea825ced27b4894e9343d0be49b96a05bde8c1ef14",
-    "092f4d26e5fe1a192f3ace38b45bd433463265a46ba071c0f437e2c49eabe6b4",
-    "2347770f32a6368732414ec977bc355bf7420509d69ad8d306c17b0c193cd7df",
     "0d0d7b75abd89b389687d5a3ae748e62d7515edaae6962967a0e6e7db4dfc2a0",
     "dd2b64081fed98d26ab2529a7a5463bd946566e46fd5b714acaf2e0d327b0175",
     "ed521acbae6adf9a492702d957ce131bd532d49fb47c034994a95b1b1f40e11e",
@@ -4000,12 +3997,12 @@
     "f78717f4908c08f7e8c86551ece8c92c3ac64652c1d4631bc98bbee7f7e8169c",
     "6fd49485d1ba07bf80b105a5bf6aac5bfae6ece15c5d7d50b25762f56c478697",
     "002610043c5b6e1620948273572a5d4b2817f054a8aed7b911958ac62cd86be0",
-    "226416b6c3e01f85d7966bce7b7dc3d435c29fb1d9230177acade04e6828f483"
+    "226416b6c3e01f85d7966bce7b7dc3d435c29fb1d9230177acade04e6828f483",
+    "4d1daad483cdea7519ea34339ed006773b80acc9e5a8e43512a52a11f8bc0ce7",
+    "108d11fe47d5e4949fc6cee9d3ed2fb8dd18ca51ceaeb4e1155299a4b2436691",
+    "0430c05407836ab1a4c8319dda7fe4d49fdec71fd28f5b47e88736a9908aa855"
   ],
   "title_hashes": [
-    "a3e1c76dbd08d6f0894127a810e86ddc7ff4e22f3a82f8a925ec21c4ef627fd5",
-    "5e6d36bd40b95f07293e385c87366174f420c2365bc612ddd407046b48aa0ca8",
-    "4350a08e39c5146dfc678741a97f9f74019c21e3ae0563ee3b9017320dc59402",
     "af586c709c1ebf3540c7d244de39a0f0a9827a14e1e205ad633079a89fa798d1",
     "98ec6153fd5d7a89715f8ead7c81c7416a6d966c2f635134f1272b88941dda6a",
     "63e75ae0e9fd28e1733a61c9519ba182dbf36247ff6be90bde1d8021d77d8e8a",
@@ -8002,16 +7999,12 @@
     "3da6b0e33580e9cb3520249e3b016d7b73366b86f5f441d0836fe3968f9ccece",
     "1e02d2693138ee3fd95cf1793a867c03437c6cba63ca5a8f28e17245b4fe958d",
     "1d1b2560fcf2c1086cf60bdd4a9abd89de7c6f30d093c8c6e908622123745ab8",
-    "e04e1a800e28393097d946691567534c34932c0ecbd13168b121f31828a50ca9"
+    "e04e1a800e28393097d946691567534c34932c0ecbd13168b121f31828a50ca9",
+    "55eca969dc0baaf58e60a03a5efc471966c57b89398cc45fbde4b0bf6c8908b1",
+    "ed4e16008b4451905ef350ee8d3fff8342a5820d262d0bdd30dc90c7cedc226b",
+    "fe49cefa4cb3a9ce043ea53f17e64e1d990498059dfdce6c08a2243c3870d56f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
-      "title_ko": "Fed, 12월 실제 '빅스텝' 검토…물가 2% 복귀 전망 1년 늦춰[Fed 워치]",
-      "url": "https://www.hankyung.com/article/202612312374i",
-      "ts": 1798663708
-    },
     {
       "source": "MarketFeed",
       "title_en": "TRUMP SIGNS BILL EXTENDING US TERRORISM INSURANCE BACKSTOP, BLAW REPORTS.",
@@ -15004,6 +14997,13 @@
       "title_ko": "인도 중앙은행 총재 \"금리 인상, 인도 경제 성장 영향 제한적\"",
       "url": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
       "ts": 1798773479
+    },
+    {
+      "source": "Reuters",
+      "title_en": "Anthropic to audit data practices, vendor ties after privacy incidents",
+      "title_ko": "앤스로픽, 개인정보 유출 사고 이후 데이터 관리 및 협력업체 관계 감사 착수",
+      "url": "https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/",
+      "ts": 1798773788
     }
   ]
 }
