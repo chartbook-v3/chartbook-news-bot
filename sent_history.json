@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798822670,
+  "updated_at": 1798822822,
   "id_hashes": [
-    "045e09f6f20df1cd5302c27b121bca5cd95331f2b7f46ca0c20edaeecad55d41",
-    "83ea3590f41b13b9613d14672d025381f623876992f2d7cb6e4519828dd7b0e2",
-    "0c87707c72cdcf18f2f14548cbf9b96f3055d4696e2c1d333e3e123460c872a8",
     "2f855682cd3a93f838f71ec0261e692fc6b1c9ab5aef59f5a4fe045740e9ba7d",
     "982210b539899aec90400f3e0d6827a9cd288a45fe8a82070ef960c816098239",
     "fe7b7a036e319a99bcde529a8e4d831e81ceb400ac573f6250ad0252bdde7ce2",
@@ -4000,12 +3997,12 @@
     "f774b3fad204ee82d0d8511f04e31c51eb285c9f0d7c86dc7ad55755b761426d",
     "5c62a16956b46dbfa57d1fec43e506dd7eadba44fba12596d4f7c32bb2e62312",
     "af8e9816cc9ef21f2852ed37ccf82ff6572e8606441c6815a9c6fd4861131a0d",
-    "6ce009f6ee7da4c863f677f3df7915e96d629fc832d35121d5afb88f5917fd94"
+    "6ce009f6ee7da4c863f677f3df7915e96d629fc832d35121d5afb88f5917fd94",
+    "f1195e7a00a4f80823a40bf925ddfbc8ca31761491dd1d3c1c68cf0e5057f1d1",
+    "ad156c39fda64d3d19ec6a5f7df855c1e5362cc152d3211fa4400259754eec83",
+    "afed000bd5172d33cb3526185c853fa6439d6f43d9e0febe0ffcb7996a983283"
   ],
   "title_hashes": [
-    "3d44c2c3e42c49793404974537077a5afcace82b240052ffa378be772348dcef",
-    "c3b59ebccf72fcca033c4df4bb71d6d23719feef99072ae8b354af5a7198e623",
-    "cfe3d46bac4aa47d5abd302dcba5b093703fba25e8f0b88a43cd2beef1678e5d",
     "2d1d9dc5cf81bc3a90542e810850c4089eb86c130b8dcb473af3a60859a39ef9",
     "24553b12c3aad49f877c27068f6e75e564078edc7c2fb79a53e0b6b7f8d50cb8",
     "d0b2f94ba19e8c9e6a609e729f26755332af57c883ef93a066777624c38801fd",
@@ -8002,16 +7999,12 @@
     "33c351771b67885d3ca23416af73fcfad7d4c21a4661d87ea8b9e4307af1104e",
     "1dfd096368ce49f1286edbd33612de480406d8f7a5c618fec9fef18929481ae3",
     "9917706f1bbcb81ce9ce71e6217e7d7cf48a41f4a74031434c1202f2ec4b2a69",
-    "f8deafbc33196fcfa5be7fb21e0cf35b62d4efd1c1c110c248212cff281402d9"
+    "f8deafbc33196fcfa5be7fb21e0cf35b62d4efd1c1c110c248212cff281402d9",
+    "9043c5d8002fd4ad4cd52014dcb2aff05291945519c66fd6a27ce9a0f5021163",
+    "b44adb19afa9a2ddd3aa18f7b43e0b82940004afc5c6ae9737dc2c339448c262",
+    "55f896be9730eb21b502a199c5eafae570cdf2951addc61d0dffbc5ec66bc177"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "NRG, 텍사스서 데이터센터 전용 전력공급 계약",
-      "title_ko": "NRG, 텍사스서 데이터센터 전용 전력공급 계약",
-      "url": "https://www.yna.co.kr/view/AKR20261231056900009",
-      "ts": 1798681736
-    },
     {
       "source": "Seoul Economic Daily",
       "title_en": "Treasury Battle Splits Fates of NH NongHyup, Kwangju Bank",
@@ -15004,6 +14997,13 @@
       "title_ko": "🇨🇳 중국, 위안화 통화 바스켓 내 달러 비중 축소",
       "url": "https://t.me/marketfeed/1103515",
       "ts": 1798822310
+    },
+    {
+      "source": "The Verge",
+      "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "title_ko": "앤스로픽, 제3자에 채팅 및 위치 데이터 ‘비의도적’ 전송 확인",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "ts": 1798822821
     }
   ]
 }
