@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798800414,
+  "updated_at": 1798800566,
   "id_hashes": [
-    "94107b817fd7076e5f6ce8f70233c38d84aaa117bf13c299cc2fefc9da2514b8",
-    "ba60a8a8e8d37acb5ebad6c8b76527c302aabcd14198226a5e93dbf60e59a26f",
-    "b6003c5d15a589b3487eaf895600ecae373ee9bd192d44f53894de7193e10aa9",
-    "1ea48bd9e302c9fc026c948c359665801088528540a1d5a746339c1a679b689f",
     "02d9b194fc4d363638ec60d876596405bd06221cb74715f64df43d252ad45f82",
     "95a872d4f2a57fb939c379320fd82edaaf0cd2c7cbb5ede7021d2ac33af52944",
     "faac7cf225b85c9cbdced0eba948e4a9f00a6d353b667c0291f762a551085fb1",
@@ -4000,13 +3996,13 @@
     "abba6df4d05ce7dd1ce349d00e0b4c98e671459ad3cba0aa255b0986bf9e9401",
     "fea99338e5cb26c6bec6a608060479b04bd12750decfeb9afb127042ddf93783",
     "108012427e57d9ef392ed812077c89ab2507ddbaca855f5dd150979af6e29158",
-    "da6d4c279fddf9daf08dfb1c3bba8de94a802f70e7a4afa53f68ecdb17788c71"
+    "da6d4c279fddf9daf08dfb1c3bba8de94a802f70e7a4afa53f68ecdb17788c71",
+    "175b7400ceef6389b31802961581dc61c0ecb09f2d21dd364b1195b4202b8dc6",
+    "045d3361595ffdd6d84f257f9324faa917da02a24ed122eaaf7cd72b167443b2",
+    "ede52769b474f85f6307a282315e470516356f4021a9ecccbe33edffc4a79fcf",
+    "0d55bd20ce38bcaaee79e57c254dc05e5342832cbd8ac63629cf32fbfcbb62c3"
   ],
   "title_hashes": [
-    "985313cd34df492ee4200229e8683dbeb9a13dfc4e2493cc1bf959fe3021fd81",
-    "82d7adacb57a4671827ca69d4ba0939c37b7fd92840c900828de1f66321bfb4b",
-    "34bcbf47d3207ae9bf57dba814d0f1e1985758294612b84545e65a631480bf3a",
-    "d00902501a1f1e17449afd18b6449ac494605cdf277591379c348954184a06e6",
     "e37c77978a047d46c43043a49efbad6c604f0411eb631e8e6ab7faf633577212",
     "06ac5951720e86de292d6be57d9a6a5b72a196ba1aa29cd03401eb1840f36254",
     "07400f03dc20f194d554c8d5f5a79e18c15ca3f39322c3c168495aedc50e498f",
@@ -8002,16 +7998,13 @@
     "148d562c1c0dd3def86155a0cbb177e8e085165cbb47747d82efdfe922f95bde",
     "9aa7c46263005e96c701a721a47841e2e8f65cc78e14b3212d3edc7a81b8ba17",
     "6647fc51ff39486ea7be9979dff884595618602fb0c3217f3d199783d25ed58b",
-    "52e7b27f9f7a541ec3273387abfecc5e009e4918c9a09354f1b93cc9e8701ddb"
+    "52e7b27f9f7a541ec3273387abfecc5e009e4918c9a09354f1b93cc9e8701ddb",
+    "2f7f3170d086059f3b8688536b125570f9d82a6367576a455914ce31f50add5c",
+    "f24e18a50745569bb440413cc87ff434155b5759ab6845dd36aeaa87d6f72980",
+    "9a502de92d26c54a7b5e5d5cb71187013cc436c618c655c0b8b01847e2ad6161",
+    "7c70ac827c6ca37a1144686276ada4a287ed2b7cb40afa0ea8e6a36ed4efcf75"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "[오늘의 증권가 콜] 올해 마지막날 목표주가 올린 종목들은?",
-      "title_ko": "[오늘의 증권가 콜] 올해 마지막날 목표주가 올린 종목들은?",
-      "url": "https://www.hankyung.com/article/202612312591i",
-      "ts": 1798674867
-    },
     {
       "source": "DigiTimes",
       "title_en": "AI fuels a US$109 billion foundry boom, yet TSMC's grip on the industry only tightens",
@@ -15004,6 +14997,13 @@
       "title_ko": "해노버 하우스, 실적 및 향후 전망 발표",
       "url": "https://www.benzinga.com/quote/HHSE/earnings-forecasts",
       "ts": 1798800117
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "MWRFS Earnings & Forecasts",
+      "title_ko": "MWRFS 실적 및 가이던스 발표",
+      "url": "https://www.benzinga.com/quote/MWRFS/earnings-forecasts",
+      "ts": 1798800564
     }
   ]
 }
