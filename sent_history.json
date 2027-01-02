@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798866518,
+  "updated_at": 1798866709,
   "id_hashes": [
-    "b6abfc199b0ac8eee07e33815886b888265fc447a9e09c77055828de707554c5",
-    "ba5021dcbe8a7861f147c2a0bc921f41ec683771412c6d85c0f24cf4254e4d5b",
-    "d42262c128b57e4ee1f58dc5c572e307bf60c3c1f67519a63d86bec41e5950ce",
-    "d745d26bda0f8a2e0693bf7926657fd9d27a8e321a5a4723f73abcf90485f12d",
     "06907e533ee2f54d2af36d45c6f4c2f807937e350855d38b114c3e5d2b6763ba",
     "7f1cdfddaf4335ca0474f4128ab0373669e2782317d8bfd306307f65ee20e361",
     "bd6606999f9975c14afe71ac34e30c06a00c4979854ccce71728371bfa3d667f",
@@ -4000,13 +3996,13 @@
     "cb8451a4664d0e4f91936f81e9c1ccd646cd029064628278c0d77d7188b694bb",
     "6dd55b458865cda96a4feaca04677367b958982ececc84927a86603603b0259f",
     "f097cdd790f11903906694ea87e58e35dd2b5d7309abbb8c09e859f6551b215e",
-    "793a051a786323fd5b46b25e45645e03a4f1076cfff96230cb9f685a7fa95d40"
+    "793a051a786323fd5b46b25e45645e03a4f1076cfff96230cb9f685a7fa95d40",
+    "041d154f69ed3008802819c8d432946899f799a553e3bcccf0bcb7218a180861",
+    "34ae647e506e9b8f60299bba0aee8165a12c165b849735885151809e1b323a03",
+    "09c40e4387cc4574a0be5fd33f9e76bd0f3ec26c39964ad97eaa0b95a0c43e4a",
+    "b2056796e2d0ebcf12e117e18377342e565cd2f1c6e9457ffcd1f125a61b27a8"
   ],
   "title_hashes": [
-    "e2c9c0360851166dd1cb5f82f2ae5af9580d67fd50dc18869987010fca78cc19",
-    "718ed2688535febc26bf2bbb38014c2ba0b344d58b3e8ea823d16b66765cb1ab",
-    "547d1101c6b7c98695bfae309fea8206a88eef088c33aa8b46f0e1d6cf868a4a",
-    "5daa8b809b1c974a017c04e791e532aebdeb6caf3f1a500fca260b46cd68af52",
     "2ede740956ee4bfb83b72ce0d96202c0e9aa348fde4027366c026951c702bef7",
     "6e8704899f060ca01a8ff3889148305471f3b9be567046e83a1521dd27e667c2",
     "ad7d96785c3b06439ec3740fe8cd64d9093d0a35af210082e8791234af8689b6",
@@ -8002,23 +7998,13 @@
     "004d600290fd89ab41d1a16271ad9a18a82871f1c622193a25468bc42ed9d1bc",
     "824e0fce7fc7ec0f44ff49b487244a25cb67645476a9bb6f986395aa39e77363",
     "d79d1d5948bd46a8b77f92064eb458ccaf316fa68111d2acf572e4c0bce758bb",
-    "8b27798d2dd89714efc089401fa6b0f36412da922a65d061d7613a060b8d8d7e"
+    "8b27798d2dd89714efc089401fa6b0f36412da922a65d061d7613a060b8d8d7e",
+    "684155f6c6de8297c7c302c5366870126a1115c546d39d32e4085c061da8c083",
+    "b80963e75d1bb57a4fbfdf38754f4cb48bb84c39c4bdb5ef931aaa7c209546ec",
+    "06fdcd1c4ccf3fd80c5206fbf1a8f86879738050cd75fd7710b0b90d09d11c3c",
+    "43ed3e427d219492864e1860cd7af2fa6c7ad6ea81863beffb01def75b1cc2ca"
   ],
   "recent_sent_articles": [
-    {
-      "source": "파이낸셜뉴스",
-      "title_en": "코인 혹한기… 반등 열쇠는 '금리·기관·반감기'",
-      "title_ko": "코인 혹한기… 반등 열쇠는 '금리·기관·반감기'",
-      "url": "https://www.fnnews.com/news/202612311730278705",
-      "ts": 1798706132
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "美媒称特朗普召集国家安全团队讨论伊朗问题",
-      "title_ko": "美 언론 \"트럼프, 국가안보팀 소집해 이란 문제 논의\"",
-      "url": "https://wallstreetcn.com/livenews/3224067",
-      "ts": 1798706197
-    },
     {
       "source": "한국경제",
       "title_en": "인간 외로움 파고든 AI로봇…돌봄 구원자일까, 관계 단절자일까",
@@ -15004,6 +14990,20 @@
       "title_ko": "[뉴스줌인]기아·아모레퍼시픽·두산에너빌리티…탄소 줄이고 매출 늘렸다",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qng2TVJRNlVNYktMTHA1bGRSUjZ6UndGdzQwZGEwZDR5SldodyswdGZsTjMwbGhkdVE5eDd1NCtmazd5MzVpMjFwTnRQTnNaUjJJKzdFVC9kdUx3RFJiT2xRWU8wR0FFd3BkOGZZZjhGR2QzcEdySWVjWGZud2lWNlRCRC9qTklaY09WS1AzYVc3RXMySXVVcFBibFhMeWVRbzl5Yi9rRENhdTlkVGlXUzZHMzRLSHpScmlEVlVTSWp6Uk9Nd0VpSFdSWUtvQ1A4bi9kUFRTaDEvYndBRmZkRzdHbWE0YVk5UEpWYnViL2JJUDZHU21QMmk1d3ZJWG1oWm9scGdhaUk1OXJMaGR2Y0d3ODVHd1JzYVZZVkZ1QXMxT0M3R1hHWU9XRmM2WUhnSDZOWDBCN1VoRkNYSDNReFd0SUhHL0pLS3UwbWk3aFJDM1hiV1NqOCtERSs4QWpndGU0K0I2cWVpdUM1eW1GSGo2dw",
       "ts": 1798866517
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ'S PMF SAYS 10 PEOPLE KILLED IN ATTACKS ON ITS SITES",
+      "title_ko": "이라크 친이란 민병대(PMF), 기지 피격으로 10명 사망 확인",
+      "url": "https://t.me/marketfeed/1103768",
+      "ts": 1798866705
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAN'S SUPREME NATIONAL SECURITY COUNCIL SECRETARY REZAEI: WE WILL DELIVER SUCH A BLOW TO THE ENEMY THAT IT WILL BE UNLIKE ANYTHING IT HAS EVER SEEN IN HISTORY - IRANIAN MEDIA",
+      "title_ko": "이란 국가안보회의 사무총장 \"역사상 전례 없는 수준의 타격 가할 것\"",
+      "url": "https://t.me/marketfeed/1103769",
+      "ts": 1798866708
     }
   ]
 }
