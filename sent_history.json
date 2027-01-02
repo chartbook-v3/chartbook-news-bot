@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798896396,
+  "updated_at": 1798896564,
   "id_hashes": [
-    "947f39f1882574e24521805fb56b5c2d3e5a0b16a9d3945df9c00bae90ccebed",
-    "ac02235d97bf1773961ba5a34c1b29b3ef1f0098a3a76980bb3d966a5e3fddb6",
-    "e0cb881fa5bc7e2f9744beca5e98adf99f9d34108e528aa428b11859e630ab2e",
-    "25a5b205992c814d4972adb33f8cedbd59d7f84c9e3db1fb8e4f9ef68bae0b54",
-    "94ca09ea59e87acd7c5c02ec79c6da59a62fd4923866579eeff973ae66f89994",
-    "72e6982f5bdba216449fc33c74764b4851d75dbca0b948bac7770ba5148ea530",
     "0f81d45309d1eabdfc54774c4b333b50a690e0da4abc38b4bdae722bd26380c5",
     "86bc357ccc669f00043fbf227cd817ea8e2a86978404be48974106f7044f7c58",
     "9d052ca17b1cabe38fad15e13e73f69a2d6325558000698aefb9d7f9d930c130",
@@ -4000,12 +3994,15 @@
     "eac92e12025a5e0b17cd5d443176606fe10a00984056af3a44280bc13cbefed3",
     "73d1c5a76bc43707ceddc49ed4264f3a14ae1b97a06f0b901d5a63e24ccf16c9",
     "4136134be85bf9c0aa1e4a2dc6560780d6b3aec44d68907033665c8ab8e8cb84",
-    "44591573f54f8d9d418dfb36d96d7651a559d3912514502905aa0c7b18de5500"
+    "44591573f54f8d9d418dfb36d96d7651a559d3912514502905aa0c7b18de5500",
+    "c153583fbd2d69004fe0c96cca1c092982a2fc0230865ce1cc3dbf74a70e8ccf",
+    "a7fdd192dd81a7baff6b34aa6d7f85571fbc9cb70f34fd66e96d37465754b184",
+    "26e03b111cc2567d4007c8da5083c98c0f49051ecf0fa904489cac7dfaeb3a7f",
+    "1603c823de586d38962bf6a6a78cda39188a85fdd591698dd1af312b99935372",
+    "1dcd5d10cbad529990f2fabd374687a8183d6c1dd0d9125fc25001b2997e7e1a",
+    "3b7bd29dd0259cd1e10106e1cfd8bcc85155ab760af47a32aeec7ce545b0b49c"
   ],
   "title_hashes": [
-    "335e7d1c9ea3ee9064a609b106bb5131ec72630872ef1e0f017b9b31b35c7ccc",
-    "120a3ace12ae2b7c88ac01abad24887d48f1c20acec832afc3dbb1aff13391dd",
-    "b57186df35034d16c83ef2a0d95b84d0bbf9e3703194c74ec8bb042796b50bbc",
     "94d1f3cc15221cfaa4f95ea8378abca3d78d3240e5d1fcbc7b44f4a54f51247a",
     "129b7a72eeecbfc6996f66a21a15cffc60c9ad544d4cc54a17b7512639f022bd",
     "1aa87af1007770046e020699b78a768c98da52165ff718e076b4255e54e9d1d1",
@@ -8002,16 +7999,12 @@
     "c81097495a82e760d4896bfd5ce31415e1b6c251b6c86fae997ec1678e274f59",
     "a1fbfa77ababf7c8e8180fa679beb71a4b2e1e98f180d98e52fb8ed8a7715503",
     "bcc56c7390c612fc6c442373b03d05761bb26b834e1a40339b4cae701a5c896e",
-    "034624e135e82971fd5732b7c4eb46c4668cebe06672dd543653de6e76181758"
+    "034624e135e82971fd5732b7c4eb46c4668cebe06672dd543653de6e76181758",
+    "78b65b6248a98dc4237aa5866621ef40c1cdf7e49944bef94a0b232b01519fd9",
+    "b9aa1eeb36ffd832431e34aa7da9452df2eecd01418e6c717c2d74f27d1c06e8",
+    "6a7eac039695408d368b0c33ca9cf75a87da13d1db34a741cdc3ce928b495426"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Barron's",
-      "title_en": "AppLovin Stock Leads the S&P 500 in the Fourth Quarter. Why It Could Keep Rising.",
-      "title_ko": "앱러빈, 4분기 S&P 500 상승률 1위…추가 상승 기대감 확산",
-      "url": "https://www.barrons.com/articles/applovin-stock-sp500-fourth-quarter-performance-30bb7d18",
-      "ts": 1798735529
-    },
     {
       "source": "MarketFeed",
       "title_en": "JUST IN: 🇫🇷 FRANCE SHUTS DOWN ONLINE PASSPORT, ID CARD AND DRIVER'S LICENSE SERVICES FOLLOWING CYBERATTACK.",
@@ -15004,6 +14997,13 @@
       "title_ko": "루마니아 국방부 \"프랑스 미스트랄 시스템으로 영공 침범 드론 격추\"",
       "url": "https://t.me/marketfeed/1104151",
       "ts": 1798896393
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "TURKISH FOREIGN MINISTRY: CALLS ON THE UNITED STATES, ISRAEL AND IRAN TO SWIFTLY DECLARE A CEASEFIRE AND RETURN TO PEACE TALKS",
+      "title_ko": "튀르키예 외무부, 미국·이스라엘·이란에 즉각적인 휴전 및 평화 협상 복귀 촉구",
+      "url": "https://t.me/marketfeed/1104155",
+      "ts": 1798896500
     }
   ]
 }
