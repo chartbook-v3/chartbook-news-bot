@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798877130,
+  "updated_at": 1798877281,
   "id_hashes": [
-    "0e8788de9e34a55b0dbe4173e3972f32364dfbb231081bbaa949e5ecb973610b",
-    "c3cd42dc49c8dd7a6deb178d303a08715d66e50d08874db4ea86b5b3e072f139",
-    "6c4a000b657ee6731af4be1cb229158216af65212bddc88dbb898bd21ddaa139",
-    "c41caad4a2612c680a27f2b39fb867b7ace3b3a7ec733eb628e192ae25954e63",
-    "098f7270f34170a5c777b57311d3059852125e06bd2a5d186ad0a7ab85b1968d",
-    "4ec9e88d3e6190cec65a4be4622894669cbbb57d43793f27ba0fd45469ab2353",
     "fa778dd335a731cc974ad4c92c073bd195b4be0e146e1225493b738890a741f1",
     "2d15474bcb94a59aa9541a0da3c31a6175d7bbc0fb28fbfa5042f7a032ac288e",
     "b0cf56d869971be4a3bd756af4a902bb7a55e6ee0588128449141db0c3b048c6",
@@ -4000,14 +3994,15 @@
     "30742e2a5f8563a9ec3151da387482a251cbca2e8b43e607edb30c46c9bf335d",
     "05c0eb89c0f78489b01ed747d94e6b49fd87eda631f12b49f9bcbe5a54d42cce",
     "502824b0e8781f3127aedbcfe37557ef7016b16886d9731d048d5cddb2743c4b",
-    "0f4957533de9e23c4e5f473db12663440db24c6db089c0a790163ac25989ac6e"
+    "0f4957533de9e23c4e5f473db12663440db24c6db089c0a790163ac25989ac6e",
+    "6c67b3ba6901e766bb89a0ef18a17da1f6aee33c825ef21c89c73c188407b258",
+    "67855cf23c07f100e7376bcbd2bc80ecbf65734632fcb915652f7ea1a57a97ef",
+    "776bf05d4cc08d36cae71fe3c3d3d82fe0d371a2e2716b12a6d10e9227fca62d",
+    "afddbc4c9bcb955a557078a14bda36c370ddbba3548e0409db04b336081885e7",
+    "f55a93b704569ac75f777794b8efb3189fb2d6b09fb5c238129ef5355b838953",
+    "0bc856218483ecee13146b8354b4285d32b4a92ed41da6f2406fdd7c468b6cc0"
   ],
   "title_hashes": [
-    "87bfa96c31f67256c83a20bdb5936618541812a4e2f02d22b8ea97b288872704",
-    "1c69db6f39addcb5c5068310b27c0b9867339cc6384d20f7e40a1da1350cb3c9",
-    "3a5a01fc192abc2f23bbf1b711a3e3d7ab5762d2bf194fc5ddbcdc58f8202a8b",
-    "d985d7092ed1ca5adb3d13672522911175b648007646da39dde6389cdf397e94",
-    "dc10d4f3af8e58ae5a709c3d4c0475486618c1d24136594384bdc7efc66a4452",
     "44a2e9675b73085f21bf6e9f8ef95c128bd4702329aedb507db32dc4a4c87527",
     "15cbe754a6dec940f7be8e793406b1285f712d589cde860018094c801968fe7f",
     "b07a77086779f828173f0270b27b45314aefbbc30f5dc38db11988f43756539a",
@@ -8002,16 +7997,14 @@
     "1716821ff8bcf5f099db8447f2a7f5678df3a22c0dc8362d4e9755d3e2ccd331",
     "06cc583f2336dd43370a6aa8538397ace8bfcf5742826ce8defcb90e86ccc28a",
     "2c229580d52451d7516cd878b169925128e97c23209bb2f79b138e338b2767bd",
-    "41008c3f9e53786ccac3e88d2448dda460d7d42985b2985296bbe9cf29a6f7c4"
+    "41008c3f9e53786ccac3e88d2448dda460d7d42985b2985296bbe9cf29a6f7c4",
+    "fd81f5513cafba959dda41d9d4f9b08013a1eb8718c711ae390a5629014a0cd0",
+    "5948de13718b42a578e34d33120ec0fa83752f97adb79198e3209b26009fff0d",
+    "6e08c7da601ec068f2a27b86c2cdb4058de98b382c1fbbca679516a73c52ced6",
+    "3367f414b3aaf48e3740a6ff5e56936d63c6b87d39595ad1361927ac63591f6b",
+    "8da4d83dd141774b1e4aad01eb2f012204b8720ee2ef624aadfda1c5b27af8a5"
   ],
   "recent_sent_articles": [
-    {
-      "source": "WSJ",
-      "title_en": "Stock Market Today: Trump Drives Markets With Oil and Copper Jump",
-      "title_ko": "오늘의 증권 시장: 트럼프 효과에 유가·구리 가격 급등세",
-      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026?mod=rss_markets_main",
-      "ts": 1798712903
-    },
     {
       "source": "Bloomberg",
       "title_en": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
@@ -15004,6 +14997,13 @@
       "title_ko": "지난해 전북 물가 2.9% 상승…전년보다 오름폭 0.7%p 커져",
       "url": "https://www.news1.kr/local/jeonbuk/6405688",
       "ts": 1798876977
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAQ SAYS ERBIL AIRPORT WAS TARGETED, INA REPORTS",
+      "title_ko": "이라크 국영 통신사, 아르빌 공항 피격 보도",
+      "url": "https://t.me/marketfeed/1103887",
+      "ts": 1798877279
     }
   ]
 }
