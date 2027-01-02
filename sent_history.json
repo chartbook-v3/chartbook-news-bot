@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798882172,
+  "updated_at": 1798882322,
   "id_hashes": [
-    "27d44e1b538d8bb8c33aec9cff7f24a4bf4d48a7c06544ffa94bf93ee6163bd0",
-    "2e4c34bb500865d1c42d98fc79a048a6b88998712da9b921cc1ad00b1229a3ce",
-    "cc41d085b1500d34d1480605bae1e611651b33790b1fd28c8c6b629b5b675a81",
     "97174e3082b754243fb3439620542ac7d3b1e11ee3f2b4fe5e9a4bb172e1017f",
     "979fdd1b1f3fd82a8449de94d31fdb4f608f7fba1f2ba8522c3f67fbc093ebff",
     "7b52cdbfccfeabe5933ddd40c8bd697fe7d4ca2691c1b5f90a16c2dace392848",
@@ -4000,11 +3997,12 @@
     "0fb1a9586dd345229e8146e07ef211efb6cbf60e48b2563b37b63e738f8568d6",
     "70d1523b8c9c0a203bd92c47ec695c98b8fca9bf46d014d9f2572a2fde25e56e",
     "0df8e2f074ff4b08c84a01d9fa7974d509fffb646b77e1fc0d725b08a0a3c7e1",
-    "fd81c7507c4568f9f9467aa2ae4c2c69f90f8af943365d4da113b57a32ea9994"
+    "fd81c7507c4568f9f9467aa2ae4c2c69f90f8af943365d4da113b57a32ea9994",
+    "d4a396cca0d13ede871f08e2f811a75a3ae97bd609d63a829a66a716159c38d2",
+    "683b05c015500fc448b8ebdb05f4deb38ba57ea26ed17abc3356012bbf3174eb",
+    "6b778629b74c0e09ea80c3cf55ad0941f44a2be9aee421a7f4b3d4c9637bf60b"
   ],
   "title_hashes": [
-    "69dbebda9f2371fd62b67c1a66d7dc6e2243958e758b338765a5e245f806a668",
-    "b016341e752300d6e39731c5d1ad260d280d0ad6a389a3c9673bc24850677d86",
     "b7bd32bc1c36720c9f1bd1f056b7bba898f587b958ee13cab49389e228eef2b0",
     "aca9bac2abaafae68ff5c02551e74c971cbc1ae907e94fb7f8dc8bcb15b2fb5b",
     "8c47c940e559a2a5a2ce5e60e0d54db6636876cf975d090a5b62760558ba22e2",
@@ -8002,16 +8000,11 @@
     "71f8f693f294ae307d5a99ea7ffac13ece11763978287ed6ecd365ef354ded44",
     "7b351e9fa7a7de7108a38dee360e92a17a14b87a4e097d37263a5ed404eb4ef3",
     "f603c95e55a6abe5e324215ead83c5df994e2e9353487a5025e898181488937f",
-    "5370ac19d54d61e79180f0007f166fd14c0f65b8dd9bcfcee3721c83f20883f7"
+    "5370ac19d54d61e79180f0007f166fd14c0f65b8dd9bcfcee3721c83f20883f7",
+    "5ea2a709f8a5fb14ec7d5ce1855acadf7374567e5258b22e1b468cd538dc0bdc",
+    "d5fa36df2ab005ee97f26923b14dadd1697acba6e57d3c21077412261e865365"
   ],
   "recent_sent_articles": [
-    {
-      "source": "StreetInsider",
-      "title_en": "Form 425 Siddhi Acquisition Corp Filed by: Siddhi Acquisition Corp (Cayman Islands)",
-      "title_ko": "Siddhi Acquisition Corp, Form 425 서류 제출",
-      "url": "https://www.streetinsider.com/SEC+Filings/Form+425+Siddhi+Acquisition+Corp+Filed+by%3A+Siddhi+Acquisition+Corp+%28Cayman+Islands%29/27529192.html",
-      "ts": 1798716062
-    },
     {
       "source": "Barron's",
       "title_en": "Micron Stock Set for Longest Losing Streak Since 2015. The Buyback Buzz Is Long Gone.",
@@ -15004,6 +14997,13 @@
       "title_ko": "이라크 쿠르드 전력부 \"UAE 다나 가스, 이스라엘-이란 전쟁 재개 여파로 생산 중단\"",
       "url": "https://t.me/marketfeed/1103943",
       "ts": 1798881811
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ASSASSINATIONS WILL ONLY STRENGTHEN RESOLVE OF IRANIAN PEOPLE AND ARMED FORCES, SAYS IRAN'S TOP SECURITY CHIEF MOHSEN REZAEI",
+      "title_ko": "이란 최고 안보 책임자 모센 레자에이 \"암살, 이란 국민과 군의 결의만 강화할 뿐\"",
+      "url": "https://t.me/marketfeed/1103946",
+      "ts": 1798882258
     }
   ]
 }
