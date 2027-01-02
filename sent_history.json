@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798869290,
+  "updated_at": 1798869437,
   "id_hashes": [
-    "9b832b18ab8889e9aef6ae8eaecdd20789df3abcdab73144cced77ee1a33e189",
-    "53520071d0cb629602edcb5108e415771270c6cb7847762b8ee7b47ba7590afe",
-    "16677aaeebec8ecb411f45a40502ff70c9322a2ecc5d4116b9ddefb7cb66ef72",
     "34d746e62a5b8fbd369ca873ad7336b1f5ea1a102accb3e337d8f82febebdcb7",
     "510f6ddcf84e97b84e29da580cf414c00d96740f1a101b967c5381041c408972",
     "c8966922e6097df35d1c214cfc7cf07a59df7b87a92f14fd00dd41eeb38e8726",
@@ -4000,13 +3997,12 @@
     "7a4f5823e26ac6b4c70520f24a28d2cd6a87620bd8f8adb8d56c3a9a5d3acc15",
     "23ed2fbd4cc6316233f97e50fe8b4e8ec988cbfe1795c7d52d5e54b66a0cb6fa",
     "b0aeec53b87a3ee6af83c3d7256d1ccb556166e75a3a825a55a746b21ca768ad",
-    "04ce620160fad1f24c657511c2aec32eb5346dc63669e0b95f7ca40baee4bf93"
+    "04ce620160fad1f24c657511c2aec32eb5346dc63669e0b95f7ca40baee4bf93",
+    "f735d4b585f2b5023bf51223a3b0986dc5dce926c3e13c5ade6781edb54cb7a3",
+    "e823d14366658b9bca01865b90375be3c1ef2fe3344f1d26f63813b185eef1fc",
+    "a00da5ffbc415492df7c281c29a33751bf05b2cb839326aa71995d9f79be0b9f"
   ],
   "title_hashes": [
-    "2af999e7980193a5d2e77252385ec26c4915dec1236b6d388a164c2ea9ee5220",
-    "4c51fd59ab308c34a8e1935bd94fbe1937046e4ad5419c76bc3089609dd33c3e",
-    "9e671eed70e2748022e7ca808fa91e42d11002454ac8d4c50a4e175b032163ba",
-    "60dd9f67543bb8f254ca98c1cf5ba98d41d9e9285f9e0e6e739391fb82810670",
     "0bec2abe391eb53081f4612df6a20831163d035ecb24761f6233088bcdd43bf4",
     "a53a4b839f2d803c81ca83e0dcf6f03b23b9574a8116e118b703403643134920",
     "0429fb937a74dd15609dd65e4c57cea8455f476cef4a979de8f3bea3f6328520",
@@ -8002,16 +7998,13 @@
     "c2b1177176c4b1f72b80bc932e885755424938b72e53f15e26d3485df5f9e88c",
     "162fff34a9a1cdcd1939d93f9d16e1309dddd4221f6feb4958f4f863fe44d2d9",
     "4f7b7bbd83b23828d69c3f2c20627b965bcaf1be7d5ec4fdb837cf7541864555",
-    "5c1611e34db19a2ec3946cb6fed7519050a1d77c10b41df7dff4a12a9539e730"
+    "5c1611e34db19a2ec3946cb6fed7519050a1d77c10b41df7dff4a12a9539e730",
+    "66ddf80c17b4f6a73f2f2689e3b46537060faade0c41e4b13f8130571c9503d9",
+    "d085d6f722330fb1ff28ecaf290203c54826b94384e3d114450edb0dbe073743",
+    "6cb28de2c9cdd7a12816630e15bb3c3f88464bbbcbcca259a97a92a867fb6ef6",
+    "2e552ce919d39367404a9a88235a3e2f57a61bad536111a49c1254dcabf0088f"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
-      "title_ko": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
-      "url": "https://zdnet.co.kr/view/?no=20261231175124",
-      "ts": 1798707214
-    },
     {
       "source": "MarketFeed",
       "title_en": "S&P 500 AND NASDAQ 100 FUTURES EXTEND DECLINES TO 0.5%",
@@ -15004,6 +14997,13 @@
       "title_ko": "영국항공, 런던-중동 일부 노선 운항 취소 (PA 보도)",
       "url": "https://t.me/marketfeed/1103790",
       "ts": 1798869289
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "US, Israel Reignite Iran Conflict: What We Know So Far (Video)",
+      "title_ko": "미국·이스라엘, 이란과 갈등 재점화…현재까지 상황 정리",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+      "ts": 1798869311
     }
   ]
 }
