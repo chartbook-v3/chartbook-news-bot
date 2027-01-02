@@ -1,12 +1,6 @@
 {
-  "updated_at": 1798871413,
+  "updated_at": 1798871567,
   "id_hashes": [
-    "beb2054f1b14390f7febfc9d415d22b48de82aa00f5394775a3bf88e76147166",
-    "6fda5a4c678e9cc284018286cbc504c6e090ee4d2658e6e2657b43bdf9748b7d",
-    "8554c89c42444b77c3f9f9b9aefd2de9027e2c21a6e068caa77849d1d22a5755",
-    "9b93851bd069495531bcd8c905cec41ca76604098ec6ed98e03548b189bb026d",
-    "94552494def98ea0aac5dba1e2f1c86a28d43cde2c4bd0ce8cc2a43f8ce28122",
-    "deee4d078a944fdda0a6dcf655386339f0fbb0aef6b58efe2e88ee4579216aa0",
     "e7a627b066867a3cbb5da09f088e3db1040712b051b60d4f7c5a50fb46aa5d46",
     "73362bfac8d6311e56e3d3f9a41999e654dfc33822f009681e319944ac6e8243",
     "871f8e1f10235ddec16e27d9921d98e7ed8c7a247593a6d5836999da052763c6",
@@ -4000,14 +3994,15 @@
     "5fe5e29251c6878d21316e98446d6d167bbcfc39b004694017fa6e707c61b413",
     "c124eb86b5c1345548696e5c6501d9243551311a8a92b556a49fce8cb26d70ac",
     "3de3cba5af16bc38c66a8e14cae1a8c0b5458ff7bcb209a301b9a109365cfc5b",
-    "d6a864d7a49961ce07ec8e0c835c585fda4e3f64716b6c6836f2a6f0ac3ec1eb"
+    "d6a864d7a49961ce07ec8e0c835c585fda4e3f64716b6c6836f2a6f0ac3ec1eb",
+    "95a480c3a1d8ae07631289cd2910ab0f4b37ab7a237ed698da172bc1a0394322",
+    "dcd68430df0273ec2786fee486494c6c341b4d7d4faca8158c09fc135d68e117",
+    "b5eb3cd6fe4d84e236ec69195d75e6bc24f2a0414921ad76e674e58a0b53da13",
+    "da3bfcd4c67869dd05af80603b52de6b97af6139a2af99f3b3576c035b250c8c",
+    "d31570924a12d2be69eb7818d26c55a16de8de6c0d01c01a3f33ef234c6c408f",
+    "2d19c7189887449b209e678b2e7256e6902b3643957b0e0cd49d02762e5167b2"
   ],
   "title_hashes": [
-    "1e1439d1dc4dd78c56986ca9037004c4045b05cc21fa29530736d94d7e20c394",
-    "305d6b3551962f7156fcb5ec16b231628d74c0c7e0d3f4d22ae34a1aba273a76",
-    "f0b32b65b99944be9d25dc71defb5301ff51a45cd447ce06b22aa86bd044c974",
-    "69d9301b6263fc1773f3e97a758563796bcdfe5021dc5fa1ef4d58c2d3b717e9",
-    "4ca877ba721255db189c9ae74cee840ec07b1225e8d667947732c3bdfa54870f",
     "05dfb6583f3f6755c541cfd2adadf657f45e9a9b8b73156b5732ee0ac0679321",
     "70b8a82c0a016d8b652fed49a8643834a4ca9ce6a90e7ba518798a226598cbd6",
     "b2aacdc301422f041f092d6ab6a66de3c06c03cba760b854bd76e94e5901e330",
@@ -8002,16 +7997,14 @@
     "969156212371ad854749b27bbea50b9b14d8a576c5ce064234af8a90ac83909a",
     "108a092017dc59ffcef8f63592432f1f5b2532af8052161e3d255f8f1439a22d",
     "4a276b0c0dc0a79330e2f597e055ab3f58e6513b3c8abb03a2f04e2b484c85f0",
-    "843dab96d5f93c87e32567553475281056f39242c7ecae96f0182f1a4e46fdff"
+    "843dab96d5f93c87e32567553475281056f39242c7ecae96f0182f1a4e46fdff",
+    "66bdcab38032fbe85bb9b42f6adccc1d153f85467f793218dc234e5e2d7e3213",
+    "3af53ff02eb570fcf7b73c5777bd731a41c14852ea2652fa181d190e0bfa2c8f",
+    "cb9f3279ee4be300fe29c027b92ed341d3688f2034763e500fbde0fa89128bc6",
+    "e417e21598a502ab04e8d3bcefeece52d5b94621a03dc3c6d0d411929cb64fb9",
+    "f5c1c0797f8303bed4e85d0762f1fc11760983b5d53d750d8a7fe28eb45ca228"
   ],
   "recent_sent_articles": [
-    {
-      "source": "서울경제",
-      "title_en": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도",
-      "title_ko": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도",
-      "url": "https://www.sedaily.com/article/20133253",
-      "ts": 1798709422
-    },
     {
       "source": "Bloomberg",
       "title_en": "Israel Convenes Security Cabinet Amid Risk of Fresh Iran Strikes",
@@ -15004,6 +14997,13 @@
       "title_ko": "美 이란 재공습에 정부 긴급 경제점검회의…유가·물가 대응",
       "url": "https://www.news1.kr/economy/trend/6405661",
       "ts": 1798871408
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDIA HALTS FLIGHTS TO AND FROM KUWAIT, ABU DHABI AND DOHA, AND ALSO SUSPENDS SERVICE TO AND FROM BAHRAIN",
+      "title_ko": "사우디아라비아 항공, 쿠웨이트·아부다비·도하·바레인 노선 운항 중단",
+      "url": "https://t.me/marketfeed/1103826",
+      "ts": 1798871566
     }
   ]
 }
