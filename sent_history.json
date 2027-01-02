@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798880495,
+  "updated_at": 1798880670,
   "id_hashes": [
-    "85fc3d268c01c498155e8c8b7050eed5d95218c5b87c3034f12f4b916820a256",
-    "030e8b981869f46786f3300ff67270c94888739ca53128e032f804acfa53c16f",
-    "977cfd2cb2aea3619730115afd6d9a8263570deafa006500f1d029a9bafe10cd",
-    "238fcb3c1f2caaa6d0eef2d1e3b995b6d88256c858a040f83758f7e58c881a59",
-    "01ffae8731ea30d515e8faf1e2fd5220e96f4256e690d6d268852fe3bcffa226",
     "edf2e1aa72b7775beec7ec93504f0e514e4613b28d1e3472e511e3cdd0b2646b",
     "3c9cbc8067a34ca2bcb23158f2feaaa92c218ea5b5b87405149ce0a5cb5f8362",
     "0833d5b35c077b769b509c67d831863cf3c04cce7ff4841ff0ed5792451a1b75",
@@ -4000,14 +3995,14 @@
     "2606bb1b200d443864e7bfa23ec90aaea5dd7666ee91cc75e051db6ee4237a76",
     "108638f49d5e3d69272cd97d9b5a44e81a3c9df3fadb2a5dd4296bc97a1d427d",
     "069cae297a96e9b59916ff89f401dfed3d9a39d495d6997f777b89701beba360",
-    "c0b4e3cc7aef579316edaad51dc0b303e39d55e9f68ba9bd498e0088cd967ca7"
+    "c0b4e3cc7aef579316edaad51dc0b303e39d55e9f68ba9bd498e0088cd967ca7",
+    "f5909f6ce4a688fbf268fc1fc2479fe27720df9f22fbe53ae5bcf5e7e8db08c0",
+    "aedb883fe973ad45ba4ae2c06d42e072aeaf138e62958c24dbb57fd41053404c",
+    "fbde6885d98a9cf923fd3d89260f4a61b04fe220964cd023ded0c959f7b998d1",
+    "9d0b308efc6dc76a8bbbeb6b7b4e0bdc5b960f7c9f5a98c06ab048a843b40a65",
+    "65cd51e0766f9c320b02650f7a1556c02a750a37127a043d8acc0e5fde208975"
   ],
   "title_hashes": [
-    "67c57568b6e8b3bcfe551189cfb2952eadc1652c5b3b68db8dfbc76f84a6495b",
-    "f4ba09e19d291263685772d06af3d78e7db374bc4e043bd8b08299a15d50f89d",
-    "26049d4d06e73a5830d120fb951429e4000fd125751e29f3edcf44214cfab75b",
-    "1c460963e3d0a6cf49fc7132128dda7a9d72e2487766406b48661a6a6ad5babb",
-    "2c892a1850e39bdca3ec64d4c287597afc8057e49606bc0ff4bc0dc99b2fcf5b",
     "6d2eb8385efb0e1d1175e08c0414ef253b4951a324552bc8fce4cfc2d32e50e0",
     "7bdbdef1d48819ced4098a793f7732eada3354751c2f16f827b65f1c18b1e6f8",
     "3217f978bf08d8c0f68536bc3bce75184829b81b56b73fd37be0461bf3df1fa4",
@@ -8002,16 +7997,14 @@
     "089152f65fcde1cdc0d19b8b54e5e5ce730aec11f65a219a64b57803e8020383",
     "eee6b9d03c46a0494f6971b581ffb1bae8d6eabbcb3e82647621ff061707a423",
     "1819f17a78e423af512193f70345ae4847f57214b71918c57101f3abde8686ca",
-    "5ef330e428287b81c9e727ce311f82c7d46b0fed58a2a9ea09f9d6cf669c9dcb"
+    "5ef330e428287b81c9e727ce311f82c7d46b0fed58a2a9ea09f9d6cf669c9dcb",
+    "a7bc53c7fd304272f74f3606a7ee8ec6846aebdf7e6c5b7bbada68c04a503df5",
+    "f55b6bfba87de26d6733618982a3f0208da00e1e7085669e8154e67abcfa0913",
+    "28dae2a7dd547aa93cfce66924ea944ca6c3b63385f8b1d84c294ae0553a396c",
+    "fffd067b17adb7f9f402a336be2ec847dbb8d285edb6d2a27ab06f2650e248a1",
+    "110691ae18acd2742a09865ff5190819f97a5462f1a29ac18cb2fa577e3a3db0"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "XI SAYS SUMMIT WITH TRUMP, PUTIN POSITIVE FOR GLOBAL STABILITY",
-      "title_ko": "시진핑 \"트럼프·푸틴과의 정상회담, 글로벌 안정에 긍정적\"",
-      "url": "https://t.me/marketfeed/1103250",
-      "ts": 1798715546
-    },
     {
       "source": "Seeking Alpha",
       "title_en": "AM Markets Need to Know: Fed minutes, copper tariffs, and more",
@@ -15004,6 +14997,13 @@
       "title_ko": "카타르 내무부 \"보안 위협 요소 완전히 제거\"",
       "url": "https://t.me/marketfeed/1103929",
       "ts": 1798880432
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ISRAEL TO RATION GAS SUPPLY TO KEEP ESSENTIAL SERVICES RUNNING",
+      "title_ko": "이스라엘, 필수 서비스 유지를 위해 가스 공급 배급제 착수",
+      "url": "https://t.me/marketfeed/1103930",
+      "ts": 1798880668
     }
   ]
 }
