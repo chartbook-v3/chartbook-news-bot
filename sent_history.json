@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798884783,
+  "updated_at": 1798884957,
   "id_hashes": [
-    "c45db22d4e85ae76dfe0b7226a3479323137b7cd141e377c24d207c12d75cf56",
-    "524fb6bbceb8ba4f905887ff3ad32cbb569bd712d092aa2e1548d2994025af7f",
-    "85f1c2bb3266385a0696057616727e706c00db56301fa4386c806824c913d87f",
-    "06b2f8efd916b8bc6d0e228cc31f3b8a437a04db1bd26e8e3fa0587c5799e0fd",
-    "dafc2af5e822bb4e70f671475b2e63a30014a5d2198d9c1989177a1284697e0f",
     "c732ea44a745d5bc3db0368494a59c05bc00941d4f710d12e652858388867c16",
     "84acddc37f42fbbd9bee43c6421a7da6cacc1597ce275f74a5d8858044f3bd87",
     "25aa0c5e6b44e244b27c232ebe4033fed2c2e38d7427a533773d4bad86b0dbf4",
@@ -4000,13 +3995,14 @@
     "983c29c4d548caecb60699cd1b1422a471049fafd7cff5d0243a25532e9a32d6",
     "197fc91ecb982ac4c8f56d4cc1d5b0dc6d664e265e6ad27939523a38047723d1",
     "a80b0133f51eb51fc5ba0a32080d1b97bd92355abb642f5e727fb49e0940d5cc",
-    "f94a6a9d9ff02221c615327aeb159c666117bd592a5ee0fec1768db7b67d49d2"
+    "f94a6a9d9ff02221c615327aeb159c666117bd592a5ee0fec1768db7b67d49d2",
+    "dbb1d2afa0bfdd03c76d5604a0e51eeec5fa09f110f390c4cb1140ce4bbeb1c9",
+    "2daac24c83f7013c128ee3b0bb2f335ee746067362ef71825a254e87d368f589",
+    "4ab190fca238821b73d719919a4819fb4900a62efd9d452e753124dc7c07a9e6",
+    "c4b160c425b0ddd0b8af34474917a58c537fd4e42e1e1bf34ccff14111dc22d3",
+    "1282edd02e0cc1907b65517876d7a113419eca169503d0cf23b903d0872a0199"
   ],
   "title_hashes": [
-    "2ac6f3ea615e0d8d9b15394eeacbb849f51e78bfd6bc3fa37416e8bac728e0da",
-    "7ba09ac55154c5618adea14af03acaa0471c3be587c94faa2687cbd365a44b65",
-    "b88c5aacf1e4e836117f0948672f4518f10521a1f788f9760c5d13b7b598268b",
-    "9ec4cc6607051b6677cb59093065d17cfe985a3311d8553bd7bb326b38be5a2a",
     "ca6f515131d8ebceae0638d7913766153dd8eaf31c2b3552cfe873f13c88eb22",
     "06c7312ac6465fa17b4115066b276a66d76306e0b5c5137f4d58811f54f60859",
     "524256a4854d6116527c6d0399bcaabc3ed3dc250f0a351a0d4d7aeb9f3ec453",
@@ -8002,23 +7998,13 @@
     "eeed570506fb3f93cca9db3838ca53c737aa3ddfc1948da2039f578ff728b453",
     "ef28b8019040a018b73eb75ffa96d3dd11e3201407db137f7e1c0714b0c0c035",
     "135e879ede641b471594cecab986f22e47c425c0f1111f8a93c3569fb56cbede",
-    "87e5ed523c55af256cde8608d5106221c411feb14c4c80bc9f09c3b8c42a6091"
+    "87e5ed523c55af256cde8608d5106221c411feb14c4c80bc9f09c3b8c42a6091",
+    "d809d46ea08eab330d5b58d6246890db1ac045138389dc9bc7199430df2e5b5b",
+    "9662c9812cc812010e076f2457dd625fd6db80320fcfdb53967f7caf5649e8a8",
+    "e0d13b21a79c7cefc036a3fd62c73ec7939faed0a27039998c045eecc8606608",
+    "868a72df2650a286c9b32e3754d965130d9800dc36479cc6562b21c86007c6f8"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "中国金茂：收购西安葆茂70%股权",
-      "title_ko": "중국금무, 시안바오마오 지분 70% 인수 착수",
-      "url": "https://wallstreetcn.com/livenews/3224369",
-      "ts": 1798719352
-    },
-    {
-      "source": "MarketFeed",
-      "title_en": "CALIFORNIA HAS INITIATED EVACUATIONS AND SHUT DOWN HIGHWAYS AND FAMOUS TOURIST SITES DUE TO EL NIÑO-RELATED STORMS AFFECTING THE AREA.",
-      "title_ko": "캘리포니아, 엘니뇨 폭풍 영향에 주민 대피 및 주요 고속도로·관광지 폐쇄 착수",
-      "url": "https://t.me/marketfeed/1103265",
-      "ts": 1798719629
-    },
     {
       "source": "Tom's Hardware",
       "title_en": "Software engineer cracks Nintendo Switch 2 dock check with GPT-6.3 Astra and Gemini Neon — 1,907-byte patch turns Baseus USB-C hub into a 4K 60Hz HDR dock",
@@ -15004,6 +14990,20 @@
       "title_ko": "스페이스X, 미국 425억 달러 통신 지원사업에 제동…스타링크 경쟁력 부각",
       "url": "https://www.jemin.com/news/articleView.html?idxno=856926",
       "ts": 1798884781
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "PAKISTAN INTERNATIONAL AIRLINES TEMPORARILY HALTS FLIGHTS TO UAE, DAMMAM AND RIYADH",
+      "title_ko": "파키스탄 국제항공, UAE·담맘·리야드행 항공편 일시 중단",
+      "url": "https://t.me/marketfeed/1103975",
+      "ts": 1798884825
+    },
+    {
+      "source": "뉴스1",
+      "title_en": "중동 확전·유조선 접안 금지에…정부 \"필요한 모든 조치 신속 시행\"(종합)",
+      "title_ko": "중동 확전·유조선 접안 금지에…정부 \"필요한 모든 조치 신속 시행\"(종합)",
+      "url": "https://www.news1.kr/economy/trend/6405735",
+      "ts": 1798884955
     }
   ]
 }
