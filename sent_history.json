@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798895548,
+  "updated_at": 1798895732,
   "id_hashes": [
-    "21e3f09e3067eb1a8fc9f609bef283f29d4ce9d6318a2dc34d49ec533e80de29",
-    "7647de69d1300de8e97d0b9e5161456b187f3cb9b784910b5b8525d597f3f262",
-    "0019a5aaeb81a90a9b4cfb140f95a498816546416f3af322b3d514ac27adb5a3",
-    "7d18e401119075ae4dfeea68b7351485919f69c8e085a276598af8e13c86ef92",
     "a2e4d971f60e8f80211537903cd0b5af9351ec148d973e43b688e35372fda830",
     "09c9214907490e26e262a2adb532f3f23941ac9513847b43d7d269b04cfea718",
     "abba6df4d05ce7dd1ce349d00e0b4c98e671459ad3cba0aa255b0986bf9e9401",
@@ -4000,13 +3996,13 @@
     "097b253dd74fcb3c09c814847bc3d17cde417e539f535669077c0bec066cb76d",
     "7ef1d88a02517eb8cd436cec02dd5cf6e6be16cb6d1f4e40edecdc1640c39a5c",
     "45704c63e63fc3a7ff5c821a0e3d712790a62d224bc29815aca67e625aa56fe2",
-    "c63f07f89f0aca62264629202cec5fffa977dcfb1e869074dcc730ffcfbaf50f"
+    "c63f07f89f0aca62264629202cec5fffa977dcfb1e869074dcc730ffcfbaf50f",
+    "6b1ab7732283c80bfee6874e6469970e5e0a5e4b9e4d654d6cc726625b95b712",
+    "dc6729511c5e6c228371d34fd051800624f88d398afa03579f0881986ccbe32e",
+    "94eeff5b2d8bd9cb59c35664dda78158aeff8aea1923b498c6075fcf06754321",
+    "33e8a85e191dc3fc8a22644417ee407e9359571d335db0460cdd1d565ef7d650"
   ],
   "title_hashes": [
-    "a2d0157083faa581911f6f6050512deb08d84304016adbc88940ecfb63caecf2",
-    "3e5b1c2d72b5792db206a65c5f22d5925035abfab1e69777b1bf50ee98e20c16",
-    "ce02cee9dbcb381d75ba5ed600b7908998492a83710d1f6e59e23be90a33faf0",
-    "ea60d310877bf87f94a1a4af3095b30399ef51bf7049908bd3a2825737850226",
     "d08f93f772d07c3a4ccb2a7de78312a18fad24877c589fcd1cd78df1c962b95e",
     "0ddf46586ce943f6056288aca9a7ef4f146a95454fb9034ffcffbf9ec291da19",
     "e62865a0e3739c87ae3a6ee566c9820afa09541a071894e70f9e33ca2b76ce38",
@@ -8002,23 +7998,13 @@
     "481db6b596e247961c71e6d50a66e90ce36359da6eee1a58ea0b564d712f1db5",
     "29a75fbac4d7ad9ccaaae6316dd8db6337f0239db705e92b0cc5d7dfd2e88577",
     "75c54ec3bafff989f0aef50b00afdf12f6578e8090191379653715417761ea30",
-    "f3e3149421c2dd4dded691f8e690dd0217ec9600f0850e69db6e2c0919182262"
+    "f3e3149421c2dd4dded691f8e690dd0217ec9600f0850e69db6e2c0919182262",
+    "d094b5acb2dd49b6357ff7a3019bb72c28492cb6b0a6184d9579b7ddc69e01b4",
+    "4719de40681b9dc7ce44a5cc7c24ffb2f3fb3662e72fc2de542fb4232d02b554",
+    "3ec0d804dacdf1c351a9a44fda050706deb1a01e417955e72fb729b787347a28",
+    "b083f6fb2b0f03543b13e7576fdeaa36e1a1955cf4eecd1586c29cca7792037a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "9to5Mac",
-      "title_en": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "title_ko": "애플, iOS 27서 고용량 iCloud+ 요금제 이용자 대상 신규 혜택 도입 예정",
-      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/?extended-comments=1",
-      "ts": 1798733654
-    },
-    {
-      "source": "9to5Mac",
-      "title_en": "Apple Card is moving to Chase soon, here’s what we know",
-      "title_ko": "애플카드, 조만간 체이스(Chase)로 파트너십 이전 예정",
-      "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
-      "ts": 1798733658
-    },
     {
       "source": "9to5Mac",
       "title_en": "AAPL: Apple defined, key history, primary product lineup",
@@ -15004,6 +14990,20 @@
       "title_ko": "사진 왼쪽부터 배석태 한국AI로봇산업협회 상근부회장, 김선기 한국산업기술시험원 원장",
       "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTXNiTjJ6UlVWUEQ5WU11ZFdiUnI5Qi9GcW9rNUVTaHNMUk5oWCtlOWVNd1BpMGp0cnoyWFY0OFFRN0loS0JCczhIR2s0QXU3Y2xoNTB6KzVGZDVjK2hKNkdMS0ZNalppL3NzbkRub1Z4T3YrandJS21oR1l5cXFpOTVCY1plMFZyMXJlV0x2L0pTMGllVlA1SFRNYW9uYW42a3NGZmZzRTZYVFRTWHNtb3p0NVB3alhydGNZTDVubHp5ODhtWlhvcVMrWDFTM1dNdVlyTUZKSFRsWjNNUytzN1ljampRUHNSaFFzWXA0dElrVll4cE53WndjNk1YSUJ2YjhKUjdFUk5YYnYzUFY2SmpzV2VSWUNUUSs2VU1GMi9udzlXb1E0VURkZTlvR1NKQ0t3cHQvanYzSEl3d2VxenYyWHVtWFc4M21aK0RMNDY3dDNPNmcvd0hJVlNrTWh2eFFsdUUyWmdoYmZlZVFpdXBRc2YwNjViVzc5V3dHV0hCU1U4UEx4Nkt0OGJpT01vUUthMTNFaEZvMFNaT1IvSVJobTdVajYzU3FMTGpsR2Z0aG89",
       "ts": 1798895423
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Iran’s Leadership Proves Resilient Amid US Strikes",
+      "title_ko": "이란 지도부, 미군 공습 속 건재함 과시",
+      "url": "https://www.bloomberg.com/news/videos/2027-01-02/iran-s-leadership-proves-resilient-amid-us-strikes-video",
+      "ts": 1798895669
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "伊朗方面称，油轮必须在1小时内离开码头。\n\n伊朗伊斯兰革命卫队称安全距离为20海里。（法尔斯通讯社）",
+      "title_ko": "이란 혁명수비대 \"유조선 1시간 내 출항하라…안전거리 20해리 유지\"",
+      "url": "https://wallstreetcn.com/livenews/3224953",
+      "ts": 1798895672
     }
   ]
 }
