@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798874091,
+  "updated_at": 1798874241,
   "id_hashes": [
-    "19075fc0ad8fd8f71df2606b7c0dada078caadfd7869da3c9a0fa08e1dff4c08",
-    "abcb4ffa6e413a8d62060bcd2043beb34e3b8cb9ae8c50b87eeae0418ba14022",
     "359560c77edfbabde8181310f486739f4865c1d5d757142def568cff6d867e06",
     "cc07198080f8acca27d644f28903ebe70db3e8b22c41418843e7cb9166eb867a",
     "f9869ce00affce21aab93ab98cfbe2fa63dfb55c1d49ff2840ff4786e089ef1d",
@@ -4000,11 +3998,11 @@
     "5a27ce621fb295d5cc191e75e33b645de0618e8c11c5d2624e6a0ee38b798b88",
     "e530d2851a4ac1a49d71e14d75b0311b386c46a8d76249961747b4e753595e34",
     "e534693c3b736734438e178a66c8e7854e02badfeb7c8da1980e40ba1544c0ff",
-    "bb9fbff79d7ee0030a3c312acf4f4ab2154d3d2ca55b32ebf1c56724f0cd6efb"
+    "bb9fbff79d7ee0030a3c312acf4f4ab2154d3d2ca55b32ebf1c56724f0cd6efb",
+    "2fa464719d23faa6e2b064a05111e09f7cc0b203057990ef3e34f8d4e8d40596",
+    "8705fdbab7fc34e919eeff5294cbc0f581b96386ea574246e49bb4bf996361b9"
   ],
   "title_hashes": [
-    "3508a6a8e4021e51792178d49e593e754eb1ce4cd0ea81366db60683ef434e0a",
-    "347e69b026b5df4ffbf680357785894588ec0aa22f2e06d714015426db5e253c",
     "80855fc98aa8811c048170f428b5ff76d1b812b89284b81445ab2fe7c1afb58d",
     "ed2a8d5ce99292ff682d61add940ec8c68272894955e8de74c2d7b74584ca5a0",
     "619df7389cf1fcd5bf42b1110ccaf9a12323d8e5e9f5ea836db27f04b3c4c27d",
@@ -8002,16 +8000,11 @@
     "a2493d0fd5d22b997d7fbea788eebf14634f849776200418950a1cb641ae8b3b",
     "a216cc8af040f99ee49bf89e2606fe1c5edd4dad2ca2321ce9aa3a40c4bf47e9",
     "beeb2c77f0de571a1131ba9c6aafd7d39c442fc418da50dd69117cce6958ddad",
-    "79ae16178efaee2b9d3408c40815eb1be212e2badbb27848666454e454a4ae4c"
+    "79ae16178efaee2b9d3408c40815eb1be212e2badbb27848666454e454a4ae4c",
+    "2518c7e17025323f25813ebc7a22fd845d18198c16f3aa1e64a15c3408ee6b91",
+    "a0242cf69b8224b343c9eddcdf3d06dd7ed3114c7a01afd8f040eba547b82768"
   ],
   "recent_sent_articles": [
-    {
-      "source": "뉴스1",
-      "title_en": "[단독] 용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
-      "title_ko": "[단독] 용인 SK하이닉스 공사 현장서 방화셔터 박스 추락…40대 머리 부상",
-      "url": "https://www.news1.kr/local/gyeonggi/6404998",
-      "ts": 1798711183
-    },
     {
       "source": "Benzinga",
       "title_en": "Rand Paul Warns Trump's New Health Care Law 'Misdiagnoses' the Problem and Won't Lower Medical Prices: 'W",
@@ -15004,6 +14997,13 @@
       "title_ko": "KAI, KF-21 양산 첫해 공군에 8대 인도…연간 목표 달성",
       "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519970",
       "ts": 1798874090
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ATTACKS ON IRAN'S MASHHAD EARLY SATURDAY KILL 6, INJURE 68, MEHR REPORTS",
+      "title_ko": "메흐르 통신: 이란 마슈하드 공격으로 6명 사망·68명 부상",
+      "url": "https://t.me/marketfeed/1103854",
+      "ts": 1798874240
     }
   ]
 }
