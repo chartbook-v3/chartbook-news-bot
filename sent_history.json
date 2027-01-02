@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798894280,
+  "updated_at": 1798894430,
   "id_hashes": [
-    "5c7520705844599f3fe02f61f54bd5e964950ce557b1c7f6e1b2d932d778c0bb",
-    "b795c60384b58aff703565b941754e5b5dbc2f495271cadbd9daf585aea8ea80",
-    "8f3e453d3425ffc4bb6c016873a489bf6ce661bb774021540deea9e84378edeb",
-    "c786f2be74b44a8b220d1e979fc69e1ff85900d02b7a6680c3eaab7a519bf135",
-    "d1a2eb8cb685fa4356db6becd24bd86db2623e1773d30884cb3c727becd5eb29",
-    "caf2556455b0cab3be58cf63f13270af96a248f48e4df780911aeb52c3071abf",
-    "3e44b0ef14e5dfe63fb61e78ba4645e32d6474d902274abbcda092868d2c34a6",
     "0b4036ec2c632568dd7e7925d14041a6e172caec26fbd6e8909f061cb1ca0b10",
     "05ef4cfe75741d9194a0b6090334d52e9be2cf8e1306a672c26d3acba69e2212",
     "f28ca6d0e56a29252af9a19e51922407f64ae7a1806e8e76f5a6d929598c3fe1",
@@ -4000,13 +3993,16 @@
     "bc8b01e4abb1dc7b5662e9021bab9e5e6eda26464aae0a31d4e231e7d24b166b",
     "25a6676dd0cb87d90bb5be7b8d346e27eb375e6988fc5530afe4b7d67a51ff5e",
     "9fea1ced15830d56f506a14f39ad101d9173e525de484c6a815d2e0478f815bb",
-    "09f532eda8e1afd11dcd25d7f169c7c4802c03da1f44a74039a7ea41d5100675"
+    "09f532eda8e1afd11dcd25d7f169c7c4802c03da1f44a74039a7ea41d5100675",
+    "1666e7933d35db2dfe1e3a0acef0eaf1252435cfd2c5aa092b665c96ffd70f37",
+    "b4c62eb68a1815d83b23f150d3cc489d235c889030d4faa92e899a6aac6f601b",
+    "4d5e2ec0071b6e18b7de48bc5a5af5bb94578af5063baf246ba6b070b2a1b535",
+    "034c87af09fccad8c198cf6cbf8961266bf5a105c094f25e5c943ef91ee84f1f",
+    "b72e9972d563d9f0a9265d750afa375fafd8f776484fe87e3e65e3405a76cafc",
+    "1ff1bebd1923fd081923258427cf7aec8ab2b114207baf1b213611d684789176",
+    "5c61320d351e6305f9ad427ee532d7c9468ee69b34145e48bb380ecacf4d1f4b"
   ],
   "title_hashes": [
-    "369948a2118b499a0e502e8e5626a82359506b35eec76f0655ce5f91b2ea5013",
-    "6ef71d29fd5ced2db9175a1990181cb56e458201e5187c384d08589d4103b6b5",
-    "cf2ff2fb2eea93df5fa473f61c55ac77f240e1c1ac995dfb609869eec6b56db0",
-    "9f5f7b2fb2849789af843b0d5c8f3125257de936de5092914e6575c6da80e580",
     "ca84813542979d4b4e3566d21a6b258e7aa36ecaabfc36d08f9820646be7d3d9",
     "dcb9ec1117bcc9211e1aacc504fcbebaba16320e2909b86cd7890803eb8aa6a7",
     "f45d9dc00671bd7f330956a0799ed70275e507c987973b0e285f36025bba7ad7",
@@ -8002,16 +7998,13 @@
     "582b568d65c4e2354605cf1f92668edffa6d367d2f374f79c5c11cf421d7ed48",
     "219c7a24e5d91dff76ba32dfbe89dfc9512999eb8a082d81f5e3b016f1fa069e",
     "1f4630e771f9244c3eafe11576db26ec7e055f3c2cb5bdfd753901c7aa97010b",
-    "fe9e09287a9aafeca5a4f8aa58c58bf9f4127913e42b49ab05bde49df576fa8b"
+    "fe9e09287a9aafeca5a4f8aa58c58bf9f4127913e42b49ab05bde49df576fa8b",
+    "75071e67b6615bdf3eab4f0b180ec2e67497a6e3bea31f96b04230c146b8775b",
+    "f392f4605700ed9f935638465d3f252769d6912a58d95b2a83abe6556b4db56e",
+    "f8f53765b7083037359219a02e0f526ca2d591fa7fe745bd1e16677215d325ed",
+    "1b9c6438ca04528b13b9e10f012e78574ff8f557374938b7e209449ccebc8007"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Palantir Stock Pulls Back From Record High Despite Cybersecurity Rally",
-      "title_ko": "팔란티어, 사이버 보안주 강세에도 사상 최고가서 하락 전환",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64531845/palantir-stock-pulls-back-from-record-high-despite-cybersecurity-rally",
-      "ts": 1798732696
-    },
     {
       "source": "MarketFeed",
       "title_en": "US TREASURY 2-YEAR YIELD RISES TO 4.96%, HIGHEST SINCE MAY 2024",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란-이라크 샬람체 상업 국경 검문소 피격 - 메흐르 통신",
       "url": "https://t.me/marketfeed/1104122",
       "ts": 1798894279
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "KUWAIT SHIFTS TO ONLINE CLASSES AND POSTPONES EXAMS UNTIL JANUARY 6, EDUCATION MINISTRY SAYS.",
+      "title_ko": "쿠웨이트 교육부, 온라인 수업 전환 및 시험 1월 6일까지 연기",
+      "url": "https://t.me/marketfeed/1104127",
+      "ts": 1798894429
     }
   ]
 }
