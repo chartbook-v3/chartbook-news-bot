@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798858900,
+  "updated_at": 1798859077,
   "id_hashes": [
-    "7839ba6fc7e6adc202d773d16f76ac77598be71e9f191496a6aa3522cd165a89",
-    "293398e3d076b66ed5571e70298fb83c3a7183c7c6714fa2847c407da86bc6bf",
     "98023d3e81e123cd5bc6ad198a1385c5c1599223cb203ebe0983001da5a6da56",
     "015f72e598586c0cf6f8cc263ebdad4f2b3e15ae044c725555e4b9c77bb27b5b",
     "743f1a72725e21a86e61ef123a95ecef4ebbd74baf5a038fcf71fe96e36c984f",
@@ -4000,11 +3998,11 @@
     "4c0f7ba66a082249688ccb2768f1aa98162bbdd57ca2d7670588e9ba507ddb42",
     "09c708e1f5104d908f9b910c0dcc68fd16bc052b74bf8500cde46fd294c5355b",
     "dc3af1afeb7f09e8504355e571d55709ca3f1340031bcaeb9b21f68c8ef0e99b",
-    "ed1b084c89f4e1fcc2aaa96da35c958c6909935309f8f1253c4258da4fb9864a"
+    "ed1b084c89f4e1fcc2aaa96da35c958c6909935309f8f1253c4258da4fb9864a",
+    "106e4d5caa59cc39662c39c73a6fecc5ede0cb0329695bcd8f616233521dc3a4",
+    "e457940bb1b9f12ae40f4f9229a8400e2d20e23bb6448e9c7591036f20a9b619"
   ],
   "title_hashes": [
-    "c31bb8ac851fafa5944fad45a2f40daa1be8f1dcdfe643a3287eef3230897a2d",
-    "1d75ca61ec710c0702352718792e6bdf5e3a83468beb7a28497bd6285bc7a7c8",
     "cadbdbee7b248e28cee08cafa1db21426e4d7d34cd89c385a829b4cb8b2112a3",
     "1954d3169764074c025b50e5de28852d7a6e263c9f0e621b6e46d918611c53e1",
     "75fab64e12fa97f85bf516695582ba3046d4c8e25738fda87309f8c077288d90",
@@ -8002,16 +8000,11 @@
     "b0373e7b359ade79dfd0ee07074d1cade505002290088e44bc8ca4c9d0705b17",
     "23f8a55a1159778a03bf9ef878dab296973336e6533f85bff6835e84afa60f4e",
     "e78adff2002298073c83d003ce7a5c6af808df53a39b85655c83f27a6d9922ff",
-    "e0843ef4d18c1097af5ee29792e43db7e4b758831b7793793283e3226778f5a3"
+    "e0843ef4d18c1097af5ee29792e43db7e4b758831b7793793283e3226778f5a3",
+    "151c164be53450d940b88b793b1d3513d38b70d0f88a850d62e169871e40834e",
+    "cb5c4f88351a663b55937153334e66ab34123e459f4b77f008b401f6d42241f3"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "SAUDI ARAMCO LOWERS LPG EXPORT PRICES FOR JANUARY",
-      "title_ko": "사우디 아람코, 1월 LPG 수출 가격 인하",
-      "url": "https://t.me/marketfeed/1103201",
-      "ts": 1798702718
-    },
     {
       "source": "WSJ",
       "title_en": "Copper Jumps After U.S. Imposes New Tariff",
@@ -15004,6 +14997,13 @@
       "title_ko": "테헤란 및 남부 아바즈서 연쇄 폭발음 보고",
       "url": "https://t.me/marketfeed/1103689",
       "ts": 1798858899
+    },
+    {
+      "source": "StreetInsider",
+      "title_en": "Saudi Arabia says it intercepts five missiles launched from Iran, reserves right to respond",
+      "title_ko": "사우디, 이란 발사 미사일 5기 요격… \"보복 권리 행사할 것\"",
+      "url": "https://www.streetinsider.com/Reuters/Saudi+Arabia+says+it+intercepts+five+missiles+launched+from+Iran%2C+reserves+right+to+respond/27532047.html",
+      "ts": 1798859076
     }
   ]
 }
