@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798876529,
+  "updated_at": 1798876680,
   "id_hashes": [
-    "4501acfe72b17e5e97fffde1963ad068a4620d44c38c1ebd8f58deb2bcf5c406",
-    "6442380a40d365ddaa2035c7b956a11f78dfe9a3704f0009b0b0730eb812379a",
-    "97d72cce8ea75439146e4e8b0f7efbbbc023f6a6886e4a03e6b8c8493749df5a",
-    "cc08dac19d0a7217bdd952000be91c2e6d76b035eaf434ce862c92bbb9c02212",
     "80e67db206ee1b034bec442ad61ba0afc974ee99b9fed43972ca733f04214945",
     "9ea4dd1edb88afc5d7d818fd2036f2062029707f556201b28e1874d2607b7bd8",
     "b5502a79cb3db49bdedbc0b68f8f6ef094f1174c8628f5c0af32c55e3e1cf12d",
@@ -4000,14 +3996,13 @@
     "7de501c4cb3326d1cc352be0713af5835ef0f2cbe1612b1880d9fb1cbd575d1f",
     "53cdcc03f90549df6b69278f912470d4a3cb7bb23b4f9df295745c54d66f0c9f",
     "7d25bcde326cd00f969e98d6940f332e0a5bcdf91159358ca410a432557fd940",
-    "3483f1ba2e797f68b8b38ae3c6f195002c2628bd619538de2bce6f68b91ae3f3"
+    "3483f1ba2e797f68b8b38ae3c6f195002c2628bd619538de2bce6f68b91ae3f3",
+    "62e5904ee9c6f6be2304cfe971981b106cb6f6ebcdb87bb638ffec042871e04d",
+    "1b8d3a43cf04cbc37ea3bdb6743be4e87c87f54f121e639576db91a9f60a2994",
+    "7d21000683e3a368bfe0e58118af83fadaf42f736b925c3c4a427903b67b559d",
+    "f12283f3bd45ff347abbd5ba28333393314adf4f7e390fb7fb301b706d2457d5"
   ],
   "title_hashes": [
-    "3215f57eb0f10f548fd8b57c1cae1a577961c22c345159d4a74185c2887bb77f",
-    "0b7ca4d4b8f282503d5931b195aac779f349f7921c102b073193dad2b95e44d0",
-    "a6a78496a95fa331da5505b826b47abefbd424ffbed7bb865ababd827de48a6e",
-    "29c56adebde429019cce648bf9fc916ecbfa36388499b2dafb8d61ed898b9c61",
-    "5b6a28b1faba9db6c33dd7b7e2be5716a270a24bdf24ed25feb52902e43504a6",
     "347c36ac2828d3bae74b2a0aa741c4263e4ec3fb43aec6242fad773b7556f105",
     "b81691218c355e595e24b4316e7ceee3c227db7a21bc863b6ae1b9e360d93a46",
     "d53509f75fec654f9850494eb7b414eb501e15bb802bf038d4832c29bafdc0f7",
@@ -8002,16 +7997,14 @@
     "e847f853e2f105b5c130e98717025e724c777e7842ce7fc59cb53309b4ca0b44",
     "a7f2babf748c07fe7f2e4e2a4c7f6bfe26324429e4b3a0978482dfb8284717e5",
     "ccdb852551cac5d84085dcd4dc1aee1de9a51e7e7bf706117b053b828cd53600",
-    "cc4bab318585692c120f63a74a91cfff147c6d1cbd0e54c8bb6e95c72f6a8338"
+    "cc4bab318585692c120f63a74a91cfff147c6d1cbd0e54c8bb6e95c72f6a8338",
+    "7c171c512001e890b1a521f42477aec13ba082e53c6574156f85a240d93f8d4c",
+    "c7338c86b0e2ecbd359e24347735d3b6b44e0e2f83fcb0ab3433ed3c66bc0a3d",
+    "814a5c6195204d4e13f04dab3875cd2505d7a25cf7664821363a15cfba85601f",
+    "4187e3a370dbc72a0ca13f0d3ae5621f5868357225dd5d9359a22262d57b8c8a",
+    "e8330e465eb580a775d00a3b0f1d318a159d2fdb99d9e2ca98b10e6ca597c2ab"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Wallstreetcn",
-      "title_en": "东莞银行撤回IPO申请，原拟募资84亿元",
-      "title_ko": "둥관은행, IPO 신청 철회…당초 84억 위안 조달 계획 무산",
-      "url": "https://wallstreetcn.com/livenews/3224225",
-      "ts": 1798712200
-    },
     {
       "source": "Benzinga",
       "title_en": "D.R. Horton Likely To Report Lower Q1 Earnings; These Most Accurate Analysts Revise Forecasts Ahead Of Ea",
@@ -15004,6 +14997,13 @@
       "title_ko": "IAEA \"이란 원자력청, 외부 방사선 수치 증가 보고된 바 없어\"",
       "url": "https://t.me/marketfeed/1103871",
       "ts": 1798876007
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+      "title_ko": "미국, 이란 갈등 재점화에 호르무즈 해협 통행 지원 중단",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+      "ts": 1798876678
     }
   ]
 }
