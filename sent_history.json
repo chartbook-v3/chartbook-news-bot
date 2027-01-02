@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798871105,
+  "updated_at": 1798871257,
   "id_hashes": [
-    "9a9c9af58f1287337b4b446ef7c87e4511e2323e60df16eb315b6b5d98777e7e",
-    "d0824aaa24eeed0e967e15c027ed9475d16ce65da2ddd32129bee31595a641d2",
-    "2ae3a8e9e0e80b1d846a87dd6b4c2c810b30997201d7b73aeca72e2e5dacd0bb",
     "15357a08ff5a3507f41c3d92c2f7241a75992e493e0e822d067a940547404bba",
     "258158eaff3abc696dfece9e43d34f3463cb491a6e4742a6063ab2e23fccd83c",
     "c80c66fbdd2e37075d7b85661611cfa1cf24b904c8667764d023dd731aac7f0d",
@@ -4000,12 +3997,12 @@
     "20f1cdcf4e9e055e09d23b807c16bb8d25d7ccf80cd027f15d3e5d546ccfda39",
     "e4bc82fd06df23449567eed40f5e5492087a44431ad9c2cc23c49420588ec865",
     "9198e29cc4681edb4b9df236b2dee4ceba8a59329706016b72e0026ac5a1de73",
-    "8b50230f62961b328b1003f30ac6b414c71e2a0e295263b82958133e1c06d3fd"
+    "8b50230f62961b328b1003f30ac6b414c71e2a0e295263b82958133e1c06d3fd",
+    "cfdd3878bf9418c6c71b47b1a7f73f3cfd7fa4abbfba8f8affda0466e88099b7",
+    "8b0d5ff5b60f93b07cccb79b5311210cc002e19eca3ad0b428725dbe78a4db58",
+    "226edd8fb9abacd2733ba6f2dc65d2d860365e7cbe785071eb4b6aef3d00439c"
   ],
   "title_hashes": [
-    "a57ca503b246fa695e9b4660e43d9283521d500e38c0e0cc03828d749a781b14",
-    "2f0e077a7a6fa2cd94b17f3a5903ebfa5ee1d84d6d101f6703dcb4958b957d1c",
-    "5a2fbb878e542a737202680b60bb9a72a95629914be43ec2f1e6889e9ae78976",
     "22e7bd8efc7df601ceb2335b5e14d6446582c97f3416b869380d1c63485abee2",
     "983c8e978cd35a302995607610de82f266d855a2b1524c3879894543da1fced3",
     "fcc799457a250093d0632094473c6a29e2de8ef79fc883a0d9ad86828c73041e",
@@ -8002,16 +7999,12 @@
     "68162bb7c45e5e39ec1b5bf8f35231326a6ae464143ec8232db949d758f5c060",
     "0060b841a69da01cccae028762225451d5a1c6f1455542b977f992b0ae02df15",
     "5813bba3e13d44f26ebae9a44db9e024df8b2c499d976983c61e2783cded05a6",
-    "f75d72fa0eebe83facee8d130842e44455d4a283fe19aea48d4faf94a8da6c38"
+    "f75d72fa0eebe83facee8d130842e44455d4a283fe19aea48d4faf94a8da6c38",
+    "354fd376971552448e6abe6678a8ab30b4748e4d35e7022fd091b668a4a308b2",
+    "184569ceb4de5d14377d123428a531662b94ef9fa3b2a97f61b27450ccad320c",
+    "71e8277d533c133fd748538fdc72f701ebb77604ed3764fde9be5fce86eb1ef9"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Bloomberg",
-      "title_en": "Zambia Inflation Quickens on Weaker Kwacha, Return of Fuel VAT",
-      "title_ko": "잠비아 인플레이션, 콰차화 약세 및 연료 부가세 부활로 가속화",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-31/zambia-inflation-quickens-on-weaker-kwacha-return-of-fuel-vat",
-      "ts": 1798709208
-    },
     {
       "source": "Bloomberg",
       "title_en": "Swiss Economy Minister Pushes Back Against Trump Trade Criticism",
@@ -15004,6 +14997,13 @@
       "title_ko": "클레이튼·래트클리프 \"미 대통령·내각·의원·군 관계자 '생활 패턴' 추적 포함\"",
       "url": "https://t.me/marketfeed/1103822",
       "ts": 1798871043
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "MESSAGE FROM IRAN'S PRESIDENT PEZESHKIAN TO BE RELEASED SHORTLY - STATE MEDIA",
+      "title_ko": "이란 국영 매체 \"페제시키안 대통령 메시지 곧 발표 예정\"",
+      "url": "https://t.me/marketfeed/1103824",
+      "ts": 1798871255
     }
   ]
 }
