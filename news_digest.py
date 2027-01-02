@@ -104,6 +104,7 @@ load_local_env()
 
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "@Chartbooknews").strip()
+PIN_MESSAGE_ENV = os.getenv("PIN_MESSAGE", "true").strip().lower() in ("1", "true", "yes")
 
 _REDACT_PATTERNS = (
     (re.compile(r"bot\d+:[A-Za-z0-9_-]+"), "bot[REDACTED]"),
@@ -559,16 +560,16 @@ def render_brief(
     return msg, total_selected
 
 
-def send_telegram_html(msg: str, dry_run: bool = False) -> bool:
+def send_telegram_html(msg: str, dry_run: bool = False) -> tuple[bool, int | None]:
     if dry_run:
         print("=" * 60)
         print(msg)
         print("=" * 60)
-        return True
+        return True, None
 
     if not TELEGRAM_BOT_TOKEN:
         print("[ERROR] TELEGRAM_BOT_TOKEN is not set.")
-        return False
+        return False, None
 
     api_url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
     payload = {
@@ -582,18 +583,51 @@ def send_telegram_html(msg: str, dry_run: bool = False) -> bool:
         try:
             r = requests.post(api_url, data=payload, verify=False, timeout=(5, 12))
             if r.status_code == 200:
-                print(f"[SENT] Telegram message delivered to {TELEGRAM_CHAT_ID}")
-                return True
+                msg_id = None
+                try:
+                    msg_id = r.json().get("result", {}).get("message_id")
+                except Exception:
+                    msg_id = None
+                print(f"[SENT] Telegram message delivered to {TELEGRAM_CHAT_ID} (message_id={msg_id})")
+                return True, msg_id
             if r.status_code == 429:
                 wait_s = r.json().get("parameters", {}).get("retry_after", 5)
                 time.sleep(wait_s + 1)
                 continue
             print(f"[ERROR] Telegram HTTP {r.status_code}: {redact_secrets(r.text[:200])}")
-            return False
+            return False, None
         except Exception as e:
             print(f"[WARN] Telegram exception ({attempt + 1}/3): {redact_secrets(e)}")
             time.sleep(2)
-    return False
+    return False, None
+
+
+def pin_telegram_message(chat_id: str, message_id: int) -> tuple[bool, str]:
+    """발송된 브리핑 메시지를 채널 상단에 무음 고정합니다."""
+    if not TELEGRAM_BOT_TOKEN:
+        return False, "TELEGRAM_BOT_TOKEN is not set"
+    api_url = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/pinChatMessage"
+    payload = {
+        "chat_id": chat_id,
+        "message_id": message_id,
+        "disable_notification": True,
+    }
+    for attempt in range(3):
+        try:
+            r = requests.post(api_url, data=payload, verify=False, timeout=(5, 12))
+            if r.status_code == 200 and r.json().get("ok"):
+                return True, "OK"
+            if r.status_code == 429:
+                wait_s = r.json().get("parameters", {}).get("retry_after", 5)
+                time.sleep(wait_s + 1)
+                continue
+            return False, f"HTTP {r.status_code}: {redact_secrets(r.text[:200])}"
+        except Exception as e:
+            if attempt < 2:
+                time.sleep(2)
+                continue
+            return False, redact_secrets(e)
+    return False, "pinChatMessage retries exhausted"
 
 
 def _is_current_slot_already_handled() -> bool:
@@ -653,6 +687,7 @@ def main() -> None:
     parser.add_argument("--exact-slot", action="store_true", help="3시간 정시 슬롯 표기(예: 16:00~19:00 KST)")
     parser.add_argument("--skip-if-slot-sent", action="store_true", help="동일 3시간 정시 슬롯 기발송 시 중복 발송 생략")
     parser.add_argument("--dry-run", action="store_true", help="텔레그램 미발송, 콘솔 출력만 수행")
+    parser.add_argument("--no-pin", action="store_true", help="발송 후 채널 상단 고정 생략")
     args = parser.parse_args()
 
     if args.skip_if_slot_sent and _is_current_slot_already_handled():
@@ -680,8 +715,15 @@ def main() -> None:
         print("[WARN] Rendered brief had 0 valid items; skipping send.")
         sys.exit(1)
 
-    ok = send_telegram_html(msg, dry_run=args.dry_run)
-    print(f"[BRIEF] sent={ok}, selected={selected_cnt}, length={len(msg)}")
+    ok, msg_id = send_telegram_html(msg, dry_run=args.dry_run)
+    pin_ok = False
+    if ok and not args.dry_run and not args.no_pin and PIN_MESSAGE_ENV and msg_id:
+        pin_ok, pin_detail = pin_telegram_message(TELEGRAM_CHAT_ID, msg_id)
+        if pin_ok:
+            print(f"[PIN OK] chat={TELEGRAM_CHAT_ID} message_id={msg_id}")
+        else:
+            print(f"[PIN WARN] chat={TELEGRAM_CHAT_ID} message_id={msg_id} detail={pin_detail}")
+    print(f"[BRIEF] sent={ok}, pinned={pin_ok}, message_id={msg_id}, selected={selected_cnt}, length={len(msg)}")
     if not ok:
         sys.exit(1)
 
