@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798857027,
+  "updated_at": 1798857176,
   "id_hashes": [
-    "11273c88fc8e9800326857da4b098b313f4e740d683049b4ab69a70a5c8f4582",
-    "7223202213bf56a3fc5c82b9908257189e0fb11c55e8257234f850304b70c03c",
-    "9fa547af0983439bc581a03ec2f8e1a3983447db0e20b87f7de6db7c56ac989c",
     "eb5e85a6a7072161d407d2a7870d5b04b8e270b78487758a8c20f64f8cfd4b69",
     "1373a3d3d7f7213c3bd8633ce815bf7efbdb8f754f67698f340102c338324808",
     "8466d546bb0d0e726b4262dc7e229b9c346fec06fbf22ad844f3b501e50a9744",
@@ -4000,12 +3997,12 @@
     "19a0bc7ec94618784b9c0b8ffa76b4a20790c440fb9c7a860d5b901021398de5",
     "7cd362cdc80dc43068d9d728be3c9312a4fd5fa04b7cb590827b85cf9a6aa0a7",
     "46f6437846b3fa4023ccb3b7b9793e6a022660d0186e9fa1af2ddd85dd73fa8c",
-    "f27ff06123725d14e6728fe18d6e43d72164a48946133d3e2f3d5c159c6ae02d"
+    "f27ff06123725d14e6728fe18d6e43d72164a48946133d3e2f3d5c159c6ae02d",
+    "84cf044b187056206f6a6978d071432799c9ce05f3f98ad5999eace999c90319",
+    "f57e9f5c39438c4e2ce2e5703a28ab7cef3b8571ed00ce3dbbb451064049f8c5",
+    "43d183f1088fa0c8073e203d1dbf85fcaa0064e9eecf0c8e73c51c0a675bea8a"
   ],
   "title_hashes": [
-    "19c7aca15a8f4b7c9599b608a6f6c234e025bf25f97ca4058ec6c10bea538d20",
-    "51443297d84968b0cb890958532b10fd5155e7c7dc456d01fb39832e9451d875",
-    "488672fdbb43a9f51e1fb2e89679bf6a7aee74d05b5ce32206fc6714a44ddfb3",
     "81150b1169cd72f9a3ba2d5bda92d2639fa68639add5355799aa937c3d7a7018",
     "00875face730d1a3bfbf3c7d380874bf2f5d2f63c647643993b837e33a4250db",
     "98d379ddfd0074d556cf8934db0b14f3740dc558d4a1155a9354c5fafcbae8f2",
@@ -8002,16 +7999,12 @@
     "c6a3019e779706c2d43a843bb2da6776e59062d3fda27a94aa175a38ef17127b",
     "f8522a7d2c086718c6e057b4a334f18dbfff7a12d226c5ddd82437e8ecbd4d5a",
     "753b2d59c06d09bede0cb4553a4a90beef6a7836bd0bdf8ee6a1affb40d77374",
-    "d89916e5fe0d44757f9b210ff74654b18698d2984c0a78f7fb2feb3042fd7262"
+    "d89916e5fe0d44757f9b210ff74654b18698d2984c0a78f7fb2feb3042fd7262",
+    "a59fb366e0647277fc2f65ad5ecdbfd5847431a66e84cf7db74f2b7437fba70d",
+    "ac3284428edc3e434f9f94f0afd6ad002bac6a243f641d96c39bf05367f42ecb",
+    "da1741335bcd033ae78559db64d6a49f47e08840fecdb713277b2ca743d1a080"
   ],
   "recent_sent_articles": [
-    {
-      "source": "연합뉴스",
-      "title_en": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-      "title_ko": "마지막날 원/달러 환율 1,325.9원…올해 상고하저 '출렁'",
-      "url": "https://www.yna.co.kr/view/AKR20261231126600002",
-      "ts": 1798701360
-    },
     {
       "source": "한국경제",
       "title_en": "외국인들, 올해 마지막주에 2차전지 종목 대거 매수…삼성SDI '픽'",
@@ -15004,6 +14997,13 @@
       "title_ko": "미군, 작전 개시 1시간 만에 이란 혁명수비대 사용 섬에 GBU-43 투하",
       "url": "https://t.me/marketfeed/1103668",
       "ts": 1798857026
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "特朗普称尚无法确认伊朗最高领袖及革命卫队负责人是否死亡",
+      "title_ko": "트럼프 \"이란 최고지도자 및 혁명수비대장 생사 확인 불가\"",
+      "url": "https://wallstreetcn.com/livenews/3224771",
+      "ts": 1798857113
     }
   ]
 }
