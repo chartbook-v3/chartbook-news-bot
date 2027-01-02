@@ -1,11 +1,6 @@
 {
-  "updated_at": 1798897181,
+  "updated_at": 1798897375,
   "id_hashes": [
-    "7db16c19fa9c4e71727537213ec6b2804c68e46983e1c44f06710b99e7bc6747",
-    "355d659e3ff93e742cecca192d2861418a42986abca8418ce52d22f8ba76ef14",
-    "507253a62cf35bfd5a3e5b58a60d6382d80b41c1d31ccbe4963cf58ea7cc3eb5",
-    "6c30aad97e8db83f09e08ff4e0aaed747be431f18c0a05c9bd9186823bb415a0",
-    "8b3562b0b6d682a4670c3f4f24008f8b3c463c49f2d717b4d697d6b5a324493d",
     "73bd670afa1ef0d1330210d4f78eca2af531733e1b18866f377f37f7605e693f",
     "2a4ad8c0e557844e86e56f3f5a3bd92957a7c577d7a3fd5c5705afbe7d05ae82",
     "a0f9e967ae5fc7e0e10a68a10f9f016161e6e2c5c25bd1f5b869877f7b3f3998",
@@ -4000,13 +3995,14 @@
     "0fb825ce35046dba7b2130ce2fc5bf8e198277231797f46ec34c4d0509999d46",
     "59c6e125a6e24363bd4c9d54878dc5a3043ff7edf314a86129ef9700b9ef4b01",
     "21a87348f398690ca89aae14ff8db486823cad3b6877330b0df6d87fca360266",
-    "4e1c9f24a6c7cdd04c5a9bd1f9a7975905ea07b9247dc4824af9ec39f459a31e"
+    "4e1c9f24a6c7cdd04c5a9bd1f9a7975905ea07b9247dc4824af9ec39f459a31e",
+    "7ccbc953c9423f0f9aad6858626a7a12698af4bc9412d13019e895fbb98e7abc",
+    "a920c94874bd0d34e3a56df112c6e61783cd206194416e01b7e4de746249737a",
+    "56aa1c53b507fcd01234d1ad96bd6f760f0efae11677753a0f6e97b8b6bf5c39",
+    "d939c79fe503b1ffb8fda3bd0d867a39eb2b22494a2c287487cb39822df49fae",
+    "44ed12f74c509181938477aded8aa2e40997d1f6a0cf07ea030e49e09d21a3dd"
   ],
   "title_hashes": [
-    "32d0bbc3d9b35fc20e2f57fbd4a42a121b754b00b37dde43a7f7fd1a85f6d80a",
-    "78c37f234ce43e4fbcced89e60251213f20bde9d5c19dd9d2f95cd36041b3bc5",
-    "702aabc240d6b34b93463721ff3961b664015af176232b98c5864ca17a614a7a",
-    "be8d0706689cf446273ec05f544d63f806596fd5180d3d632eb5f514bee65a73",
     "8c32f3bf1099931288a41ee4ae81af8e49ced4b14a134b7fb12a702ee9bd49b5",
     "6e8ba291edae3fd6782f87ced48c7fb3ed9ed023fa6c0eb6b4279fa158fd399d",
     "ddbbb1bd5cdf55f46bd964a53f6abb3e817f1ba3b04e3417db1c96716a046135",
@@ -8002,23 +7998,13 @@
     "2c35332a3d2ea13438214e0bf13848ae9863b858a96dbe58a1fb0ca552925781",
     "1739c6057524a697bdad8243149bf150602cd5e476b6fe637a8b9fea7395deb7",
     "a7ab95064a022a28b282b58eac6ec2497e437297e4856fc049975293e6cc4fbb",
-    "f230cd629a7d0f3b15b829176f506da89d086b64355cac93e671188d84e7cb4f"
+    "f230cd629a7d0f3b15b829176f506da89d086b64355cac93e671188d84e7cb4f",
+    "0ae37cd54b8f0d544bd6f561d2fbd61c528c192803e39dd9ef0035e1c625f025",
+    "5bd954a090d7fe5a21d1ffe0d99c31d975cf47c2dc86ac5524d234b924464d05",
+    "777fc75f971f1df283aa02cd11f1b60361838a94c5e456a232b23c772a857c16",
+    "72e58d3b218c538a5ac3d9c92870ec61a9af91e9021c8893cd2af4dac128e0db"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "SpaceX Stock Slips Below Its First-Day Opening Price: What's Going On?",
-      "title_ko": "스페이스X 주가, 상장 첫날 시초가 밑으로 하락…배경은?",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64535577/spacex-stock-slips-below-its-first-day-opening-price-whats-going-on",
-      "ts": 1798737438
-    },
-    {
-      "source": "Wallstreetcn",
-      "title_en": "特朗普政府阻止美国明尼苏达州起诉石油巨头的努力失败",
-      "title_ko": "트럼프 행정부, 미네소타주의 석유 대기업 제소 저지 시도 실패",
-      "url": "https://wallstreetcn.com/livenews/3224468",
-      "ts": 1798737613
-    },
     {
       "source": "Bloomberg",
       "title_en": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
@@ -15004,6 +14990,20 @@
       "title_ko": "미군, 이란에 투하한 '모든 폭탄의 어머니' MOAB의 정체는?",
       "url": "https://www.streetinsider.com/Reuters/Factbox-What+is+the+MOAB%2C+the+mother+of+all+bombs+the+US+dropped+on+Iran/27532093.html",
       "ts": 1798897180
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SIRENS SOUND IN JORDAN - STATE TV",
+      "title_ko": "요르단 전역에 공습 사이렌 울려 - 국영 TV",
+      "url": "https://t.me/marketfeed/1104169",
+      "ts": 1798897371
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "ISRAEL SAYS NO IMMEDIATE CHEMICAL THREAT FROM IRAN",
+      "title_ko": "이스라엘 \"이란발 즉각적인 화학무기 위협 없어\"",
+      "url": "https://t.me/marketfeed/1104170",
+      "ts": 1798897374
     }
   ]
 }
