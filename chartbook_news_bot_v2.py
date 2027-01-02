@@ -1540,8 +1540,8 @@ def _translate_with_gemini(text: str, is_x_vip: bool = False) -> str | None:
         return None
 
     models = [
-        "gemini-flash-lite-latest",
         "gemini-3.1-flash-lite",
+        "gemini-3.5-flash-lite",
         "gemini-3-flash-preview",
     ]
     if is_x_vip:
@@ -1573,7 +1573,7 @@ def _translate_with_gemini(text: str, is_x_vip: bool = False) -> str | None:
         "generationConfig": {
             "temperature": 0.2,
             "maxOutputTokens": 300,
-            "thinkingConfig": {"thinkingBudget": 0},
+            "thinkingConfig": {"thinkingLevel": "minimal"},
         },
     }
     payload_fallback = {
@@ -1592,7 +1592,7 @@ def _translate_with_gemini(text: str, is_x_vip: bool = False) -> str | None:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
             gem_headers = {"x-goog-api-key": api_key}
             resp = requests.post(url, headers=gem_headers, json=payload_fast, verify=False, timeout=(3, 6))
-            if resp.status_code == 400 and "thinking" in resp.text.lower():
+            if resp.status_code == 400:
                 resp = requests.post(url, headers=gem_headers, json=payload_fallback, verify=False, timeout=(3, 6))
 
             if resp.status_code == 200:
