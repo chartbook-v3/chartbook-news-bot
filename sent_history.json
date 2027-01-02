@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798897983,
+  "updated_at": 1798898131,
   "id_hashes": [
-    "afe7a35e7bcfbda87f5ebb79a26d2ca3ecaa7058876825470ba7f042390b2db7",
-    "0f1f8993c1ba6dd918e859d2b8c22fc10e6d5c6496ec2e3941cf127e77168f39",
-    "5771117d795541bdccc81ae3c4588f5f8995cf5015082d47eb0073e8378c61dd",
     "6a51ece22221e114757408a8a73fe07be39df26c15dfe3484beb905791bac9af",
     "a35b21d17d7d85096f657d422d3fb4312c83dc88cf25e788f90c1a1502795123",
     "a322312147d37c920409e1034c6c816513905e8a7893f0ca36ee63733c576685",
@@ -4000,12 +3997,12 @@
     "2349293f4d7e7e5867e41c38d2fec89bed8a491adc05ee8efa60bd301f19e8b5",
     "c7dba9dd87a7b29ccea0ad72aa753e876f106eaa71e16d144fcadff7f2a453a4",
     "2b1e7ccc4e0509ec25b27dfe0a44c6d13036c835561124709f2cf9a2170fb622",
-    "aac48b3a5a3953660c6c9eb9b302cede87752aeb5aa181c7385cbbbb54c352d0"
+    "aac48b3a5a3953660c6c9eb9b302cede87752aeb5aa181c7385cbbbb54c352d0",
+    "9dee79daca0c49824d0161e71aee8de974a2c11ff04791e91449cac1c923c835",
+    "8d6ef01104b32f45c95176ed6296f6fc39bda4c66610c5a52a2f9ff0ab23ff66",
+    "e57bc5ca1583457d89368f0fc0978ae789b1c44ba44e1ef40159dbc353a9c44c"
   ],
   "title_hashes": [
-    "fc6563ee810fff59eed60cb463d32619da7a162a49b6e0360bcaaea858ed9933",
-    "20edade752e87493b2c153393d7e2bc10d8e306025b3aa5bb34b863ebb9901c7",
-    "f6eb54800fd6c02bdf390f24cdd4bfe7b9924c5a52bc17d3624fa989552de061",
     "dc6bf0b628a9c438808d0c2c2070bc65d2c62e85420b400084f458fbf44b7e59",
     "dc5a0fe4a1bd0e10e093019f07d995930c0cc4c2c307d74c7efb93489b5f4be5",
     "643d99ec137bfa50ea708890a92a370445e0c01c607f1e9f341e699e53bf88c1",
@@ -8002,16 +7999,12 @@
     "8bb86da52a3f0d67e23bf65d289143017c2bdb447544e98f8daa72accfc1ce0b",
     "00d3a2c25d8ae2dfc1a514856b96380bf37cad8d584016897fc735b47545d56a",
     "ef455e80bf92abb32ed603b28f27741f5d2f73335b9a764481364ce206dbcfcf",
-    "149e61058552585e04eaf5ebe63cf44f51d0543c5e72957514b7ba334025b1b2"
+    "149e61058552585e04eaf5ebe63cf44f51d0543c5e72957514b7ba334025b1b2",
+    "526ccc50a916f46d14876828fb4db40ededa2077d5fe428d08015d2945e87765",
+    "4fbb003f55159326dc2791dc25b027222a17db09af87452cb78e600c9a60d687",
+    "b6c264cb36a1d49b079334c92516e0d3b473da96491cbc7f0cc02b951a59d94c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "JUST IN: 🇺🇸 VIRGINIA DECLARES A STATE OF EMERGENCY AS CYBERATTACKS HIT GOVERNMENT AGENCIES ACROSS THE STATE.",
-      "title_ko": "미 버지니아주, 정부 기관 대상 사이버 공격 발생에 비상사태 선포",
-      "url": "https://t.me/marketfeed/1103351",
-      "ts": 1798739646
-    },
     {
       "source": "FT",
       "title_en": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
@@ -15004,6 +14997,13 @@
       "title_ko": "주예루살렘 미국 대사관, 긴장 고조에 따라 전 직원 대피소 대기 지시",
       "url": "https://t.me/marketfeed/1104187",
       "ts": 1798897981
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "JUST IN: ETHEREUM OFFERS UP TO $5,000,000 TO BREAK ITS POST-QUANTUM CRYPTOGRAPHY DEFENSES.",
+      "title_ko": "이더리움, 포스트 양자 암호 방어 체계 해킹 시 최대 500만 달러 포상금 지급 결정",
+      "url": "https://t.me/marketfeed/1104189",
+      "ts": 1798898068
     }
   ]
 }
