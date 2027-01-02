@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798858106,
+  "updated_at": 1798858259,
   "id_hashes": [
-    "f381712abdc856841d0526a0d17bef7e39e161accdc213d44a4adfec07720f38",
-    "0e195de1bb7e0063670ec5a3a1eb75efa8b9ad636cfad0b3bb09d91c220170ed",
     "d6c66151f7a5b997a94269121003b1ce1cffc43b1ab750bfb3278bcb022cf1f2",
     "09f8f76ff04cf2a0be2a6e9f411b075a9f8bee1b1cddf9f0f67ffd2fd50d291f",
     "bcd310a46a6ff1d5dac681aa95e05b38facce38872181839b0b2ea02497c5994",
@@ -4000,11 +3998,11 @@
     "fc9266ecbe15e7d0f3dc33244d01d60f1939762db72cf7516a80e0f3da14cce9",
     "416d5d6e54467847b58e736e34aad63fc54d460bfe52bf903603214f8eaf33ce",
     "d2ffbe079565e2709c36afd6a918af287d3507383ea51f9bb38768b4b23d2f04",
-    "fc16735d0e55e31aaceca81f72263c0f7fc4cfacf635a6998b680ed4c609c63e"
+    "fc16735d0e55e31aaceca81f72263c0f7fc4cfacf635a6998b680ed4c609c63e",
+    "9e2b2ffc27dd2e405f8ab84061eec0f8de27a8c9356bc8dc8c7e45ee95100e3c",
+    "95a8b5f3f9ebea2567dea45d68608475e48ac1b01d0b48ce34a13bf284da657f"
   ],
   "title_hashes": [
-    "90cf273609e989acdc67da8b64049787e98d191ecabf2bd9f138f7fd3dd2b8b5",
-    "a3a00a56b6281e51c366120e6265a3094355c4327e6b1aacebe1cbe9dc47cbf4",
     "bf5ddb47f38b071b553df6451819cc764fb7fea4a92fa1465603627b39fd07e6",
     "cf1ee5a043cbcb67858bbffa2039c4249de0544c949e02938d4e3e7f53a07a11",
     "8111a961213f53ebda6acfb1013c714933b59a31f32d064217e2d83ada20f871",
@@ -8002,16 +8000,11 @@
     "12283c374fee51949b93f21ae40820efb94ae71a6eed5f4df12d703184fa8b9d",
     "bd7fa77ffd3a33ac959ced9c259054c5790ef773a3c212fe3ccaac8ce0736df4",
     "25cc501bad42756d423d570aef44ab5855fc9809e1874d88cddf46ba300b49f6",
-    "5f837c8ba81d58719f3cf4f28ac64eab0646d165d4fb43117b790ab12bba9302"
+    "5f837c8ba81d58719f3cf4f28ac64eab0646d165d4fb43117b790ab12bba9302",
+    "74ed0a48c33df675dc763558980f7872c05db9f6ae013d41e81633c0c7ce123c",
+    "6a88f1f125ad229b4637441cf2c46296e629be3ad9ce10241215db1903650e85"
   ],
   "recent_sent_articles": [
-    {
-      "source": "지디넷코리아",
-      "title_en": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
-      "title_ko": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
-      "url": "https://zdnet.co.kr/view/?no=20261231161758",
-      "ts": 1798701682
-    },
     {
       "source": "뉴스1",
       "title_en": "정부, 첨단 GPU 3072장 지원 공모…중견기업까지 대상 확대",
@@ -15004,6 +14997,13 @@
       "title_ko": "카타르, 대중 대상 보안 위협 경고 발령",
       "url": "https://t.me/marketfeed/1103675",
       "ts": 1798857803
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "QATAR DEFENCE MINISTRY: CURRENTLY INTERCEPTING HOSTILE AIR ATTACKS",
+      "title_ko": "카타르 국방부 \"현재 적대적 공중 공격 요격 중\"",
+      "url": "https://t.me/marketfeed/1103677",
+      "ts": 1798858257
     }
   ]
 }
