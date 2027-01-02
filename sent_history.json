@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798862007,
+  "updated_at": 1798862155,
   "id_hashes": [
-    "d27aa13a00f8e18c5b4d8e30df33c68d040d5a22a7eb16f6808032f2746de574",
-    "bfdee64a16b9fd5cada4c120fb0167b03fcbac9cf27f7fd9fd9f59d331f73958",
-    "1ec7d9d8b653a382d6e201823cec90d25c6379b9d1c3225b05a85ba2f7afe568",
-    "a20bf8cdbbb6d07e80cd50aa02331da7ca8191869a2d3d7e7433221c78f3b6ca",
     "988b0dffa5ea114a3009a2a06c93ab903db116c8178bd9e0d289d417ffb5c787",
     "81e9cbda2dce2741dbca50e6f63801e33c0ae8eb2e1df21c071f8a25982b2e61",
     "60a2be32465805bfdf679263db4c7a8fe90e80e64ab67bea00ea73810b9eb53c",
@@ -4000,12 +3996,13 @@
     "d25bd57c86c0b9abeec43e655655ceb61c2928bdd77b1b990230693a5a7e4770",
     "b034dae9c2101a0ed76a2081b06f03bf4cd16f8b9d92a205726bb9a610c035ad",
     "f80591716021f94cfaaeffad2e0a1cbfaf464860cd72f0d3d8e1b212259008cd",
-    "19fa9d1db089d4f8539f87642cb7c7357a66a686b5b9531663034da3241dd7e2"
+    "19fa9d1db089d4f8539f87642cb7c7357a66a686b5b9531663034da3241dd7e2",
+    "c51c2d980f24657f913a58b2ef93fd7c5fce64aed4f3126a348a3c0b83baa90e",
+    "becba160d0545a51ff25a62e4c62836eaa389b209b965bdc6ba681908506117f",
+    "fe28a33b7a60f0a8c14caa5ec6591e38202ef2f9df26083ec6c4edce95c0d111",
+    "478a87f9bf6c04a666d5ac27b40cfce099d22dbf195584788c77c0059c0adc91"
   ],
   "title_hashes": [
-    "40333f0b4013c34ccbaf2ee6aaa2da59b25de08872227c66ee6bd73f7e158b98",
-    "a06902318cd20337724680097b9172f0e71d1e17c3106c3dde1f79c68282f8aa",
-    "7473b2616810fa6b34b9fce5651dd74a0206ecbf0d6f25e463bc49dd2a07d06f",
     "72136d220e3d715949708f2c7ed031a38c5527289199a61e34a9b989c85c7892",
     "0bbe82cadc256edb46e58a83a589ed276275e05fa5a31d9d20d948393f94f60e",
     "59b2a8a817d90d878826bde7074324c3496303dfd60bcc91e5c3eb4bfc1965ce",
@@ -8002,16 +7999,12 @@
     "6e0e5738c9a81bcdb666ba2e327a3c18d71e5c77bbe0339d70f1336ca7b3f3eb",
     "6b8308d52be63cbe517e74c075af726e6b432f9e0a655c1ce61582787f67582e",
     "2fa83f218de52c059b8637ada3c8f247f56c4209a334516c345a7720d16ed723",
-    "137e193b7905f3960c5e94c0290e10869623136bb715c8ed3adc50ea151ef5bc"
+    "137e193b7905f3960c5e94c0290e10869623136bb715c8ed3adc50ea151ef5bc",
+    "2ac77f3fa1c6c74c9fb9b00116d650170a647fdf6649a46fa384dd36df853168",
+    "4c4c87022d3278726926351b9324d0aba7bd0eff28ad37c7d8bf12d327c65163",
+    "59cf654da2ede1325aa70edaaaa26563410fc946d65874bd396fac87824d116e"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "FRANCE'S CAC 40 FALLS 0.45%, SPAIN'S IBEX DROPS 0.46%",
-      "title_ko": "프랑스 CAC 40 지수 0.45% 하락, 스페인 IBEX 지수 0.46% 하락",
-      "url": "https://t.me/marketfeed/1103208",
-      "ts": 1798704382
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRAN'S FOREIGN MINISTER SAYS TEHRAN SEES NO SERIOUSNESS FROM THE US SIDE ON TALKS",
@@ -15004,6 +14997,13 @@
       "title_ko": "카타르항공 \"중동 지역 상황 예의주시 중, 관계 당국과 긴밀히 협력\"",
       "url": "https://t.me/marketfeed/1103737",
       "ts": 1798861944
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "江苏：2027年对个人消费者报废个人名下乘用车、皮卡车并购置新能源乘用车、新能源皮卡车，按车价12%给予补助",
+      "title_ko": "중국 장쑤성, 2027년까지 개인 승용차·픽업트럭 폐차 후 친환경차 구매 시 차량 가격의 12% 보조금 지급",
+      "url": "https://wallstreetcn.com/livenews/3224796",
+      "ts": 1798862091
     }
   ]
 }
