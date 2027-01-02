@@ -388,10 +388,10 @@ def generate_dynamic_brief(articles: list[dict], hours: float = 3.0) -> dict | N
 """
 
     models = [
-        "gemini-3.6-flash",
         "gemini-3.5-flash-lite",
-        "gemini-3.1-flash-lite",
         "gemini-3-flash-preview",
+        "gemini-3.1-flash-lite",
+        "gemini-3.6-flash",
     ]
     payload_fast = {
         "contents": [{"parts": [{"text": prompt}]}],
