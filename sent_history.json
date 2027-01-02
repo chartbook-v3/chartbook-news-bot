@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798875770,
+  "updated_at": 1798875919,
   "id_hashes": [
-    "dc659b0bb07b08a4615e95fcfed5a8e880421f1348167d6e362c9708e7dc25b5",
-    "dd7acbaf38d4b378f81c42086b61af3d3a2479b03dbc4da654cac5588b11ace4",
-    "a82318a5bb4327f929686b81f6248197be98befa5d05226fe35967bbda3c0fab",
     "512f1aa1692522741887e2368b725776fa0e1814594f4302ad0661e5b686a531",
     "46108030c1b0fd3e2ffec7198f116737cb1a152afe3013d732313c61d2d01cb9",
     "5f1fce08b436e2add47f8039e8898802c3cbf366c80c653ec907962874f8521a",
@@ -4000,12 +3997,12 @@
     "9f5bb30c2faa316e3f6ed9c92335cdd100a7e9982ee87125efafcc7221f340d2",
     "bcfec0d541b8226e52d32014f4f697ec4ee3207fcda8ac1f8b88d7e73de7de25",
     "c530983f4bd4ebdf4648cb2c33abdda91fac0717daf87abc2fc4ee703ad9f583",
-    "726a421e78cde672ca667a57b0b7a9c32e76516919f11a4ad78b787d792288b7"
+    "726a421e78cde672ca667a57b0b7a9c32e76516919f11a4ad78b787d792288b7",
+    "02708f743fad6e499c755c184a75eaba21ba2193f213970ea41083d90fb0d4ac",
+    "980d2c2858e85358fa9ffec0cd5725b84071ecbfd06a81fd3539e98aa9de191f",
+    "1f1b66880ee11692fbe418c0aa1896c3a5488c89561d4ea64a5311fb39f0887d"
   ],
   "title_hashes": [
-    "7bac16d9d8de57e21e59a4d6f8ab3a862a4f2dd2bb2bbabab95c8064092904f4",
-    "8be25aab7dc0a3cb393c126fe17cc17c29623f0e5f4053818251e036d0aeffc1",
-    "0016253e5d06fe58b14c8d13c4c056cd2238823283888a8945ba333f83c8c928",
     "f79f687c97fe465e6c14152868d88891b73488e5554a79354bb476e178e80883",
     "3f255af066cabee206da2ab9ec4f11a53f599701a1c1419b0f9d25ac1decb145",
     "07e5aeeddca83d824616b3b539214fdf9cd8d40e2c08c77930330ca3a470c361",
@@ -8002,16 +7999,12 @@
     "d217f520c4ac7d5750112e4de63a3d9e8026e51fd69ed3128f7358a8b02b6557",
     "2491c0a5b5fa404f236d4eee47fb30d196cfc3994112b5d4c02e1593b14d417a",
     "8f277eca7c5c9a293b45777b30386625cdf8c3ee3f96ce6bd380b6f1e75534d3",
-    "ce4239fa693b89825f3fec06c53fc67ddc71b9066a4928a6a3bc2ea29c31d0a3"
+    "ce4239fa693b89825f3fec06c53fc67ddc71b9066a4928a6a3bc2ea29c31d0a3",
+    "fad71ddd5eefe895e9c3d740909e93fc56d55ea3722132c38322b2489bb64add",
+    "578fd07f6b034abe3b35215e6508f33c7913baf88acb284cdf92e63c9d1b1b28",
+    "9de9b231e9a77652c775cc569faf4afd2e046bdb260deaa7cd5c2fa92ebf4c0a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
-      "title_ko": "트럼프 이란 다시 때리나…유가 5% 폭등, 금리인상 공포",
-      "url": "https://www.hankyung.com/article/202612314221i",
-      "ts": 1798711955
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "2026年人民币对美元即期汇率升值超4.5%，中间价升值超4.6%",
@@ -15004,6 +14997,13 @@
       "title_ko": "배당락 딛고 코스피 5238 마감, 신재생·2차전지 급등",
       "url": "https://story.pay.naver.com/content/4343_39_C9",
       "ts": 1798875598
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "IRAN CIVIL AVIATION ORGANIZATION EXTENDS CLOSURE OF ITS AIRSPACE UNTIL NOON SUNDAY DUE TO THE CONTINUING ATTACKS AND TO ENSURE FLIGHT SAFETY - IRANIAN MEDIA",
+      "title_ko": "이란 민간항공기구, 공습 지속 및 비행 안전 위해 영공 폐쇄 일요일 정오까지 연장",
+      "url": "https://t.me/marketfeed/1103868",
+      "ts": 1798875855
     }
   ]
 }
