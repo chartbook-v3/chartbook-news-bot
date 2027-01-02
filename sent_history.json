@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798867625,
+  "updated_at": 1798867777,
   "id_hashes": [
-    "f78cb328cbbc20abac8b691700cbe4d1ba3f05b05402c1d8596a55830c786aa5",
-    "10ddce83ba386fb8e709d30b9afc907fa08802a4407f49f3a0b4374c1402989f",
-    "0a771db81a28a5ff1b6fafc300129c8be5af9925d9499e512bf12ac76ce0a92b",
-    "b5eefb8fac03258ea62f52fdf98e226b6622b8e995bbc2866b496d75fe3b31b9",
-    "a0d6a93007a70302b3553e8437670de8a821b85245dd2c25e1a55351b2d121ab",
-    "6b653a179e0e120e167c5aaca5d76311f0d20da863c5ea1a37778f65649063d3",
-    "7aeeb9be27980d029f81742724aa778819b0797368a2040c7f3605fdd658fc84",
     "8c3ebb08bb400e910886b8ff81ef00aa783f6c21b0fc5905574a06ea6db740cf",
     "a287390ebb8091e5db8cc0f1c0b2cb28e17d78e04f7bc90ec62908c3933141e9",
     "d9ca34f19bc297693300d776c2adc8cf9f5827a91f94faa11eb00758c1e764db",
@@ -4000,16 +3993,16 @@
     "5cc3403e3b02157edc421608429678e767500657d5ef400c0b404f3f313be999",
     "698725c49c9c1c313453667ed7d941a22f810c971b27d82323830b56db98ec6f",
     "a117799983807ce637d96491fc0400ac8e04d2bffc5d5edd04c0c895b90ec936",
-    "95662712bb6205dd0823e65e9557e741578a02008c4312063024a03fe443b778"
+    "95662712bb6205dd0823e65e9557e741578a02008c4312063024a03fe443b778",
+    "375720ef6afa806e9dab2296c0c1fbdfb75066cd964da86f1f82ecd631e83653",
+    "749e8920cc191bd3c7a060b1d23a075c4535066d99035a78143df5c66cc9644b",
+    "c0cc9567678a453c09cee0be9b16ebde8329f402d3192a83c3c86bb12ee319c8",
+    "c325b6b2bf9d378580b840219a3fd25b0103bf315f3cbc1a19eba2171d32585d",
+    "d26ecdac6241dbe707ca9494020a7f7b7da8a0be4022d2f460abf30b704b8812",
+    "9dfc33004064701d4e108edad34324692dec49b8fe930373c35a0aea452c9574",
+    "3229b9642dec538cf0b7b5bacb7cff54bca286f9d150e083fac66a64457026e3"
   ],
   "title_hashes": [
-    "475f1182365451cb5fb557adf87f22d76dba8ac817df6b85f8ac0ae31ff02d03",
-    "6d6cefbdf7ebee0523f37c13ee04a470cb1f61d582071bc3b7b21b5628a1ae2d",
-    "73702069c431d880aff292ad21ac29f3dcad0da81de39a4770a0b02f1780b5b1",
-    "3eb822fe6d69ea8eb1d44f3dce3d6f04da0b693957341608c18a1cb9279fdd1d",
-    "8a008d80cd43ad7656b38b3f2cb7b930ea26bf4e7fca19a01cb39dfda937e987",
-    "0e058d8f135cd39a54bf9e1c8d135020802d8b95a05b3457d6e5f471976ab882",
-    "42d508712a63f5d83adf3b8b79330cc61349a56b1238168e7d7c3a41d106d670",
     "a85327f63dc6894fad252ca9c451afb26a4eda0de245611d89e8a908d8218011",
     "5b0d18820826f8e669d7a6a15a9691fbee805dca554e1020679247579c7ea132",
     "ab178accb91c3f3c17c7aec12b895dad49d30d76ef70199a462416852414fb6f",
@@ -8002,30 +7995,16 @@
     "f24352578f08de22c8e73668d186d61e218d06bc0b110061925dac4c6ec76b8d",
     "4fb92c7edc90cbb54def9fe166a0b20c5f6be66c07e6ad9df02cc711c6184f5a",
     "954085106f63a6896041a3aa407303eee14184d04f3be26a83e73fe4acae54d6",
-    "da3cb07f21360af6c1a675395283bcd756c32033768ecc2e68e7a5ff9d6dc51c"
+    "da3cb07f21360af6c1a675395283bcd756c32033768ecc2e68e7a5ff9d6dc51c",
+    "9c4cc05a8b01170a28fb8baa05841b7a5213650237a6c45d2b127b762ce75df7",
+    "7b4fa9477bbdc8c3730b99b5ee0e49a7bb1552d871b8a3d087e6c14e5beaa73b",
+    "2aef65c732e5e52a640cab946718e1b3984acde54df69280a9a6e21033b218ac",
+    "cabd4f04108ba6eda0179d9bf0b866b2e4f0e0dbf80efa316583603780c2a197",
+    "030cf6b6fafde90b8810bdd2b8a2f2870d8603a187f24e04a4248eb6a9bcb26a",
+    "8672091fffcc566d67e51ab0662cc476ffd2284196a1f2e06341797f6deb21cc",
+    "d7497a362778b93a5785a45de2f647e5f0fa7891b3237e74d1ceafd1197425c4"
   ],
   "recent_sent_articles": [
-    {
-      "source": "Benzinga",
-      "title_en": "Nvidia Open Weight Model Can Rival Frontier Labs, Says Daniel Newman - NVIDIA (NASDAQ:NVDA)",
-      "title_ko": "다니엘 뉴먼 \"엔비디아 오픈 웨이트 모델, 프론티어 랩스 모델과 경쟁 가능\"",
-      "url": "https://www.benzinga.com/markets/tech/26/12/64523576/nvidia-open-weight-model-can-rival-frontier-labs-daniel-newman",
-      "ts": 1798706881
-    },
-    {
-      "source": "Benzinga",
-      "title_en": "Chris Van Hollen Warns Trump's Medicaid Cuts Set a 'Ticking Time Bomb' for Americans' Healthcare About to",
-      "title_ko": "크리스 밴 홀런 의원 \"트럼프의 메디케이드 삭감, 미국인 의료 체계의 '시한폭탄' 될 것\"",
-      "url": "https://www.benzinga.com/news/health-care/26/12/64523587/chris-van-hollen-warns-trumps-medicaid-cuts-set-a-ticking-time-bomb-for-americans-healthcare-about-to-go-off-in-january-pushes-for-medicare-for-all",
-      "ts": 1798706884
-    },
-    {
-      "source": "연합뉴스",
-      "title_en": "구글, 오늘부터 국내 앱 '아웃링크' 결제 허용…수수료도 개편",
-      "title_ko": "구글, 오늘부터 국내 앱 '아웃링크' 결제 허용…수수료도 개편",
-      "url": "https://www.yna.co.kr/view/AKR20261231146100017",
-      "ts": 1798706909
-    },
     {
       "source": "파이낸셜뉴스",
       "title_en": "SK하이닉스 여주 AI스터디랩에 1100명 참여",
@@ -15004,6 +14983,27 @@
       "title_ko": "[단독] “3년만 버티면 보험금 나온다더니”…병력 숨긴 부부의 4천만원 소송 [어쩌다 세상이]",
       "url": "https://www.mk.co.kr/news/economy/12247986",
       "ts": 1798867624
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "🔴 ⚠️ BREAKING: IRAN'S ARMY: LAUNCHED DRONE ATTACK ON RADARS AND FACILITIES AT AL MINHAD AIR BASE IN UAE - STATE MEDIA",
+      "title_ko": "이란군, UAE 알 민하드 공군기지 내 레이더 및 시설물 대상 드론 공격 개시 (국영 매체)",
+      "url": "https://t.me/marketfeed/1103784",
+      "ts": 1798867648
+    },
+    {
+      "source": "Wallstreetcn",
+      "title_en": "英国海上贸易行动办公室发布霍尔木兹海峡航行安全警告",
+      "title_ko": "영국 해상무역기구, 호르무즈 해협 항행 안전 경보 발령",
+      "url": "https://wallstreetcn.com/livenews/3224820",
+      "ts": 1798867712
+    },
+    {
+      "source": "전자신문",
+      "title_en": "테슬라 차량이 TAD로 독일 베를린 시내를 주행하고 있다. [자료:테슬라 유럽 X]",
+      "title_ko": "테슬라 차량이 TAD로 독일 베를린 시내를 주행하고 있다. [자료:테슬라 유럽 X]",
+      "url": "https://www.etnews.com/tools/image_popup.html?v=bjQ5VkNYY2dLZTZMZFBUbmNzandvWmpGcjBTK1pHYm1CUVRXR0pTMldlYVZkdE5JeGJVUFVVNURJN04rbmhKTWx4dVBjOHAwbzh6V3BUd0JQd2lMSXV4aXl5WU54Q2c2Y1puNDV2ZEJRdHF2V3RuNTllaU9YYmt4OUhmcE80TysxWVhZMzBXU1A2OU8rczVuMnFFVUFmQ1JxeTM4UzRyNFJ5dGcxUE1pbFlMdDFwWGYybGUzUlk2dTM1VVlNdHJVRFBkTjZpeWVIWkFsanZxdkU2ZUlRZzdUVjFpM1dERDZLamlTUFhuMFRRK0hvd1RHMS9BUEFoaFRXMlE1ckFmcU5yVHhjUU5XUVN6RzBaU2pxOHU3SVBCMTlHbXZScW0yS3BIM2d6L0xKYUF4YWF5ODQrd1VneG1ocG54d2tVck9DZ09NVG5jR1FIaXlGL2tMZ1FGOGVtU0ZHbUo1bHp4Rm5NdkV6TnlDVytOaG03WEpDQVl3cFg3NTJQNmVVckNhb2xDTDhtdmV5K3lnNU9nOWhyMUF3RHZHZkx4elFHcndGdUxhcEsyL2t6TlBPVzYyMFFYMEZaS0lVZ0ZQVng4QQ",
+      "ts": 1798867776
     }
   ]
 }
