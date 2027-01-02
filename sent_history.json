@@ -1,13 +1,6 @@
 {
-  "updated_at": 1798860776,
+  "updated_at": 1798860923,
   "id_hashes": [
-    "15c63a1fcc7d43ac484e3d20571a8dda3429e33f5afe1f4a424804cd79995392",
-    "ae50e7ec769172eef73d72e34d0a6ddd9335885ffaa51c547583c056eceb784a",
-    "173ae4a334504ddeae41a8a3b6c4223e3218596f14fb9fea815f7b299581e775",
-    "6cba3f3ceb6e7b2382d4a0b1c865af26abc351c6d5502f05c3332e0c442b6e08",
-    "79ab2d5479c59223e58e6ed487bfc27a283bcd7394aa03386aab45579efe37a3",
-    "3ce3f4e8df933f559fd987391ce2728e6e9831d55847a244db35414c6af91de2",
-    "330b712b00ca34b49841d37f4f70838e407661e39fd243e4346d79f2e76cef33",
     "ba14b29152f993cadbe9055536a3bcc7036d5b386edee127d26c0dadf121dcd9",
     "9005a76dea59b63612007614088ea4b473b7ba56061a860a537510351ba2c9c8",
     "370014e48ca26db77aa4b657fb82eb773c2f070df18c4efc74803e57344e8191",
@@ -4000,15 +3993,16 @@
     "02eaeff1e75b17c8d9d50acca7882568c4b700c6e98c5a6628480a12a49eb6d8",
     "91665360d35e4087a2d54917fd618d35676e4c74a95bb009068839a499d4c545",
     "543948da30011ec310981a5ff62432fdd6bab6249a7704c7a300da93f24afaf9",
-    "2f7efb7f5d19f2a0b8f2265bda9a4ae07ef64781116f6022471fc94826dd51b6"
+    "2f7efb7f5d19f2a0b8f2265bda9a4ae07ef64781116f6022471fc94826dd51b6",
+    "39885e7afbe2d15c65b5de92f3e28235c87014ea2d20b07789024a6cca2d576b",
+    "e0219bbcdfb30ef961a3340b9a57659d1de7bf3ead919727fe5da0db29e11aa0",
+    "a6dc1d96743f1d5ff3ba25f6886dd83807e7cd6049bf33873ac96254ce43cb20",
+    "22cda0b1347472c94da4a146730444a874e1e9728b947fe16aef5c6738563106",
+    "5bb4024e8fdba54f725382f898ad68d3d40544d72d21f0de210c463667bb35fc",
+    "6e7f89c1a81f19651957847603aec43e878daab82affe864d9c11a204f0a17ac",
+    "e20473f0093485b0f95ec414f497f1ad01361aa292d97cf59451e1c2f2d4cb02"
   ],
   "title_hashes": [
-    "c73d607da193b70b2a2d5fce988e863fb31518dfcdfd8633454d5a5627c9e972",
-    "146ab5c8cb01e78a85d6cf6d7107534b6b4589079922eaa51b0a9c88279251e1",
-    "f7a4aabb7d0d3fbe6cb4e37baf4a3a4734042b8a577c906febd8d6f5430f6632",
-    "1c2e2eb5dfd3bc8748e0b9af20999b608cfb49fd3bbb10e49de7f26ccf8f88d2",
-    "ef68053bed7b76e70f6e21b7e2ef27241cec159b2baf9b0070586752a97bf07a",
-    "2b720264b7f04833cbc8804c0ef151684fc25b6f9ae613d09e58c88d56c294fa",
     "fd608888bbe87c80faf091e6e0f95674a2bf6ee04dfbaed7a74914cc3b3a5fee",
     "5ad7418df16e194d945b7d1f87d6c53a9a148f8cc06700cda3c87dcf7823f4a4",
     "3be57284b5fa8ea33f7cf2ef35c3e1442322c306feea5a6266a6739f1a74829b",
@@ -8002,16 +7996,15 @@
     "881a582d7e7e0ef14bdf97b4647f6aa71b97674c865b84577e42b094452c7424",
     "e605c6b729fb86a62f6aef138d19eec57e6f87424e65be3077aaa18685127833",
     "a18d22cc687d54c1ebd996c52a3c01745e4b58e10ee148bf60f8facb85f6f0f3",
-    "15939fcd6cbf42c6ae4dfb97e9114f9bfe6f7145e18aa540e5af277ec2153751"
+    "15939fcd6cbf42c6ae4dfb97e9114f9bfe6f7145e18aa540e5af277ec2153751",
+    "f631ebcb41761a60928b7c05ab68c231a9d94d993d5b1e158ee34f46ff4341ac",
+    "12000e400c0a4835e8357ac013161fb8a2c8f52d297a6f846cefcb5b83ed386a",
+    "ebc6625092942e497af9c8e9df2d3223a7f11acf1bdd9b4b0a2189d2bbe16665",
+    "5df39b60ccebf853890212877888a49f75995366cf872a576a32f47f3b7b19e6",
+    "b7212f23740f7f86fc069a069bb0244645f9b9dc3aee8130e6d31e4ecd3caaa9",
+    "b97d7c2a8ac36624b62ddce3a449e3c4a0a087526a7dcd94c67ee57e37ac7927"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "IRAN'S FOREIGN MINISTER SAYS THE COUNTRY'S ARMED FORCES ARE LOADED AND LOCKED TO CONFRONT ANY NEW AGGRESSION",
-      "title_ko": "이란 외무장관 \"이란군, 새로운 침략에 대응할 만반의 태세 갖춰\"",
-      "url": "https://t.me/marketfeed/1103204",
-      "ts": 1798704082
-    },
     {
       "source": "MarketFeed",
       "title_en": "IRAN'S FOREIGN MINISTER WARNS ANY NEW US ATTACK ON IRAN WOULD THREATEN THE ENTIRE REGION",
@@ -15004,6 +14997,13 @@
       "title_ko": "시진핑 \"반부패 투쟁에 마침표 없다\"…새해 기강 다잡기",
       "url": "https://www.news1.kr/world/northeast-asia/6405598",
       "ts": 1798860774
+    },
+    {
+      "source": "Seeking Alpha",
+      "title_en": "Value beats growth by 27.8 percentage points in 2026, marking biggest gap since 2000",
+      "title_ko": "2026년 가치주, 성장주 대비 27.8%p 초과 수익…2000년 이후 최대 격차",
+      "url": "https://seekingalpha.com/news/4687972-value-beats-growth-by-278-percentage-points-in-2026-marking-biggest-gap-since-2000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "ts": 1798860860
     }
   ]
 }
