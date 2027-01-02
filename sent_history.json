@@ -1,8 +1,6 @@
 {
-  "updated_at": 1798872211,
+  "updated_at": 1798872399,
   "id_hashes": [
-    "fbae550bcafcd5dbe5d878b1f2b9d222fb275ce9ba2a71f2d5d2ef062fe463ba",
-    "8a6da9ec269b72546b765a6352534102b822a89c9fb15e81136fa2f758e6c512",
     "73c9fb4ab602b39e8f9ff84241f520a13cdcac95f1ae88882a0566a5c31c3cf2",
     "b07f216d8ed4b44b79c9145f0d542f2033617b2b95b68b530ac2b8f70d3b1995",
     "cb3fa512c427cff11feabb7f6786d162a4af93b3b891e171beef32a8c6be1cdc",
@@ -4000,11 +3998,11 @@
     "cb1745c050960b63ac2c95c0f2d8d23c5e313ef3f7e796088bdeed3168d19066",
     "b306ecf22f86641084bc834f25bb94ebaa20fbfd9eef3e94c7e765c0b5f0c77e",
     "d9998b958867000750cdc907fe58ebd2ad261effba94a37230ab292b6388ad67",
-    "c48e917676e9cc74465770409ecd54c12356c0246785f1803ba0d82131102c2e"
+    "c48e917676e9cc74465770409ecd54c12356c0246785f1803ba0d82131102c2e",
+    "1c056c8e2c6c4cbadd445f39c951bc7aa299a384bd5a6c87108532653f7c0a67",
+    "4c8c2c69d2815a6983e6335560a7f2ab678476bced989c199fcf38b58415763d"
   ],
   "title_hashes": [
-    "6a245e8ac73158f35417382d365941ed20d40eb1b1944e2e7e76b2e741b8b313",
-    "8ad0d96fa1444edaf08a728b8893e0627f3ad0fa34fd2c31240adc6a26f99382",
     "dfb80ef6e66372f58e6007b98cc791a167f3a535bc0ac2c47de100f89bf95a63",
     "473f53b05e7751d25b888d7ac577351c8062beda9c1011a494586d09303a0261",
     "d0c6e688dd96ccfad80220222f7018e26e9f99bde724ffeccbd2208a9f0525e7",
@@ -8002,16 +8000,11 @@
     "4f1dc6d9de163bfa79d6eca56ede26fd23af38e6d4adfb9d829746a3b5e1bc60",
     "e6647b188f7e38ea5805d190754f1ab92967c6d36628cdcf07d82952359f6977",
     "4357e958313974fe0dd48d60d6cb1c70324e9c2c7b7ef57ef6feb385fa5b26ff",
-    "2615dec4b233834448262a1af642aa17483ac3ffa074c1c7dc5310cf65d716b4"
+    "2615dec4b233834448262a1af642aa17483ac3ffa074c1c7dc5310cf65d716b4",
+    "bf84af5d7fa8fa0fb70f6bc92857d90e8671098437cd74afe66bec8a77b34b99",
+    "7872e511cbc098fc06d0384e34b282088f501593fe4f446a380fb69ac3a2104b"
   ],
   "recent_sent_articles": [
-    {
-      "source": "FinancialJuice",
-      "title_en": "ECB Interest Rate Probabilities",
-      "title_ko": "ECB 금리 인하 확률 전망",
-      "url": "https://www.financialjuice.com/News/9912750/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
-      "ts": 1798709704
-    },
     {
       "source": "MarketFeed",
       "title_en": "FOREIGN MINISTERS OF QATAR AND OMAN TALK OVER DIPLOMATIC EFFORTS TO EASE REGIONAL TENSIONS",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란 혁명수비대 산하 하탐 알-안비야 본부 \"미국과 이스라엘, 이란 재공격으로 스스로 몰락 자초\"",
       "url": "https://t.me/marketfeed/1103835",
       "ts": 1798872149
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "SAUDI ARABIA WARNS OF POTENTIAL DANGER IN ABQAIQ",
+      "title_ko": "사우디, 아브카이크 시설 잠재적 위험 경고",
+      "url": "https://t.me/marketfeed/1103837",
+      "ts": 1798872398
     }
   ]
 }
