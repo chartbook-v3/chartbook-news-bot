@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798893350,
+  "updated_at": 1798893505,
   "id_hashes": [
-    "75c3b9a94abed0e84978d38a2fcb2b38a43b9855f440bb36bf01c6ca7aa947a1",
-    "eb415309ddf1339ad62fab81fa5bf568649dfe2af5aded5d6b9c3f2af74e8919",
-    "ed6550b398525c6ac5f6bfe9706624db55f2c2f2a3267ab9d896d8b537f26d6e",
     "31cb88e229239a255fa16564db0a418919807609e2033da615ac8954d9a4124c",
     "dce2a4c8d22058c7e5b2bcca1682e0c80cc40485d3cf733f81030134cf50b540",
     "a3aa1da74e31649b1837a43829223d0121a04595dea13e919425abd86af76c48",
@@ -4000,12 +3997,12 @@
     "b7db8811d23d4ebb89c37d36c2c9bb794dd3f140d597424a7746796b30fdd0e2",
     "b91c59c9f6aa93e83cbdff47ebfa0187d8f6d04b7718f7334c8a5c500b4fa2f7",
     "3a04394dbd46c127d0bb859b5b7cf8099caf0ef28af2c36e4431a098b061261e",
-    "9408efc4bbac92dc15aa8a44447d5580c778bd8dd2698fbbc85a9864c974490e"
+    "9408efc4bbac92dc15aa8a44447d5580c778bd8dd2698fbbc85a9864c974490e",
+    "ad2c5614e51c348e79d506bf28ea0a3d691c8290a28a8dd5806e753d0bb1826b",
+    "2ba26f5e434e668895f09a8abcb37a30045e5b560a566bfad801e1f71092a54f",
+    "d38d6e7cc99a3b23d4c333013b5e261fd4d0ec94688f28e7a94a87c307c166ee"
   ],
   "title_hashes": [
-    "27c199c6cdb2ceb7499b143a2c6816c4e5111f7dba72f63c4204f320683ae06c",
-    "05cb0e3eca9529d598bb9560077f4ca1dbdf761c342bbe05b302b94ecfb11178",
-    "36505b83e84cbd1490229fdc445405980cdbaea51b34a7f62e9e257adf396eae",
     "fe9dcaee765d8bf6d451f61c7331573ea059c62bacdd48222b5111c21a1136ba",
     "e1ee43764896a300758a2c8835bcdf82623524e5feedb78b8528268ff219edea",
     "a2f0bafd2054ef112861c949e3ec33aebb5bcc7ec516d2788eb883b6a66cbddf",
@@ -8002,16 +7999,12 @@
     "cbe00e1099c6f4573be8f11c2e567a6e326388c7eaa1700fa2adcf7bb90432c0",
     "dc82b7f0d71c4888c54660bb02d2e8e19458176e093cb644b6adec2e0e842f92",
     "3350c24447f36e4af5d491f138da3b926eb9a71fa05968b97addce49f3706283",
-    "5e0af65f53babf9216e515353c610899a586a7a811fe1fc7889fd39bc191ef5f"
+    "5e0af65f53babf9216e515353c610899a586a7a811fe1fc7889fd39bc191ef5f",
+    "5240b96adce76ffb4a8637de59d1d9611e6c347290a88aff3943490796e03f60",
+    "45afb7e7d1e302d3927f0088c17c56002069e18803f6b576a9371b36cd9628ea",
+    "88a038ec3f37006de386dc52ed2be575d3fc298c7bc536bc467c945d74cf3204"
   ],
   "recent_sent_articles": [
-    {
-      "source": "EE Times",
-      "title_en": "SoC and Semiconductor News",
-      "title_ko": "SoC 및 반도체 업계 주요 뉴스",
-      "url": "https://www.eetimes.com/designline/soc-designline/page/4751/",
-      "ts": 1798731890
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "俄罗斯天然气公司Gazprom对亚美尼亚的天然气供应量在12月29日创（单日）历史新高，这是本月第三次刷新历史纪录。",
@@ -15004,6 +14997,13 @@
       "title_ko": "이란, 역내 정유 및 석유화학 시설 타격 경고",
       "url": "https://t.me/marketfeed/1104115",
       "ts": 1798893222
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "OIL PRICES EXPECTED TO SURGE TOWARDS $100 PER BARREL AFTER US-ISRAEL ATTACKS ON IRAN",
+      "title_ko": "국제유가, 미·이스라엘의 이란 공격 여파로 배럴당 100달러 돌파 전망",
+      "url": "https://t.me/marketfeed/1104116",
+      "ts": 1798893504
     }
   ]
 }
