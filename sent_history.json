@@ -1,10 +1,6 @@
 {
-  "updated_at": 1798894590,
+  "updated_at": 1798894744,
   "id_hashes": [
-    "41b4359645e2efa30d0f83e8c35b1aa7ae8d423dbacaff60f6218bfadb5e1912",
-    "0e01c50a26db3f68adfbc1576eec4bd963c238474f9de6f294d17ef64c1f6c84",
-    "0cafcfefac50f19392e8c0386aea591af7d0c3f35ee7b5c1b49be1108447a55a",
-    "28c9153b10006c138adf9fdae86c229db1a8951e97a4f5430ea7211b6e911262",
     "23494ca5956adee2bb0c4f9b081e14a46ebee3217e5ca309dc8250decebbecbd",
     "c8aca4ec1d44d7043220776b409e67f174b042343f11acd12d177cb8e863df0e",
     "ad810d9821b8413177d2bd95564fb9d50f35b8b63c7b9e842ee23bfbd7fc2150",
@@ -4000,12 +3996,13 @@
     "2c93be28836aa2d69eb72336ceb47c6210585412b412b8422681bcb51ded2d0b",
     "12714959573d5e315192e4f2195d3d6f563b6cb7e16a0ad1c7b697feb27401b8",
     "d9767abebdec5e275e39a3ed2b0379edb4a61d7fa5b30dd613aea133defc928c",
-    "9ff4370bc2a0db5b79a9bc0421511b831854565a8cbf8c48b6738f44313b9b63"
+    "9ff4370bc2a0db5b79a9bc0421511b831854565a8cbf8c48b6738f44313b9b63",
+    "3dcad0d86baceb5020ae401cc6bd35682f3e43264eb6e8814e7b8d04a63b4d45",
+    "8c37d62527827d4de058613a00121c35fa6ad282187177b049a5a930ab18826f",
+    "2f73953278f2e638d9c12dc3d9410d4826ed822dcde44a11b55b086f80c3f681",
+    "4ef16a58ed97195d12ba1d5c91248eac66cb64c5ba3eb78b954a4b8356310c1e"
   ],
   "title_hashes": [
-    "7c5955b7e30fbdfd24974d6659235cd9e0fb1fa3ea8d287d8c944e78bb58c0bc",
-    "784fa3a6e3b4e3137d7af63138a754c80028376d9aae5bb63338119412109716",
-    "cb020e48de013d6bbe517321add1e0c1fdf7700cfe98b23ff028cd27b85810a6",
     "c859085dd73394181c2858882c06a50838915adf05c7efe3344b9522d3eefbc5",
     "3f7ffc3632e3ace7ba0f3f785e7ffea3d336f2f72df21dbc36584899a1f2dc51",
     "b8c6815db6601088c7b36364162ff872515c133c60905306a4d56b7bf4f1c2dd",
@@ -8002,23 +7999,12 @@
     "ccf4c78db099e1879944908ba36ff0af50b11786654419175084b6f30d25aad6",
     "2a29f567193aa46efcc90a440ba7f496213d6931e22cf6b36814f52886392c98",
     "b9b99fd6f90d47cec360004d5145f919f15b2ac31723f90a79371bcd11e4f647",
-    "6608bd1d14fb8ccc535e46ec062dd3a3c456c3a61399eb6883721911208049a0"
+    "6608bd1d14fb8ccc535e46ec062dd3a3c456c3a61399eb6883721911208049a0",
+    "ca6a8971ebbedcac68f898bfb1f5d47c24ccffb248391e633d717eddc0d9cb78",
+    "6a73d9ff0e7a313f92682a7b4f8fcd3d0a95c34adb27226baf0e712497e9d673",
+    "45f3773fe88bd5eec40d990c74c5daa25bbbf18b04b5a5216429e8e294f2dc9c"
   ],
   "recent_sent_articles": [
-    {
-      "source": "한국경제",
-      "title_en": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신영의 개장전 요것만]",
-      "title_ko": "트럼프의 연말 기습에 인플레 비상…팔란티어, 2배 성장할 사업은?[박신영의 개장전 요것만]",
-      "url": "https://www.hankyung.com/article/202701014475i",
-      "ts": 1798733056
-    },
-    {
-      "source": "Seeking Alpha",
-      "title_en": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment",
-      "title_ko": "앤스로픽, 스페이스X 논란 지속 및 아모데이 CEO 발언 여파에 하락",
-      "url": "https://seekingalpha.com/news/4687849-anthropic-slides-as-spacex-controversy-lingers-amodeis-comments-weigh-on-sentiment?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "ts": 1798733208
-    },
     {
       "source": "연합인포맥스",
       "title_en": "미 국채가 급락…이란 불안·구리 관세에 인플레 우려 재점화",
@@ -15004,6 +14990,20 @@
       "title_ko": "IAEA \"자포리자 원전, 올해 첫 외부 전력 공급 중단\"",
       "url": "https://wallstreetcn.com/livenews/3224950",
       "ts": 1798894588
+    },
+    {
+      "source": "Bloomberg",
+      "title_en": "Iran Retaliates Across Gulf After New Wave of US-Israel Attacks",
+      "title_ko": "이란, 미국·이스라엘 추가 공격에 걸프만 전역서 보복 개시",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-retaliates-across-gulf-after-new-wave-of-us-israel-attacks",
+      "ts": 1798894739
+    },
+    {
+      "source": "Benzinga",
+      "title_en": "Benzinga Bulls and Bears: Eli Lilly, Palantir, Oracle",
+      "title_ko": "벤징가 선정 이번 주의 상승·하락 종목: 일라이릴리, 팔란티어, 오라클",
+      "url": "https://www.benzinga.com/markets/market-summary/26/01/64549184/benzinga-bulls-and-bears-eli-lilly-palantir-oracle",
+      "ts": 1798894742
     }
   ]
 }
