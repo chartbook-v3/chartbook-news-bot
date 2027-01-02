@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798862155,
+  "updated_at": 1798862303,
   "id_hashes": [
-    "988b0dffa5ea114a3009a2a06c93ab903db116c8178bd9e0d289d417ffb5c787",
-    "81e9cbda2dce2741dbca50e6f63801e33c0ae8eb2e1df21c071f8a25982b2e61",
-    "60a2be32465805bfdf679263db4c7a8fe90e80e64ab67bea00ea73810b9eb53c",
     "f8c7ecd34202c8876be254e3afe1d01be7094b7d9250011ed7562ad76ca769a6",
     "a1c659d2edaf3c19237949dcbfe75bb6576765955b79399d6e4324553a10ed70",
     "63297f710c8b350040fc268d8404a7c2f0996f96383bcc39a39545c01124b8db",
@@ -4000,12 +3997,12 @@
     "c51c2d980f24657f913a58b2ef93fd7c5fce64aed4f3126a348a3c0b83baa90e",
     "becba160d0545a51ff25a62e4c62836eaa389b209b965bdc6ba681908506117f",
     "fe28a33b7a60f0a8c14caa5ec6591e38202ef2f9df26083ec6c4edce95c0d111",
-    "478a87f9bf6c04a666d5ac27b40cfce099d22dbf195584788c77c0059c0adc91"
+    "478a87f9bf6c04a666d5ac27b40cfce099d22dbf195584788c77c0059c0adc91",
+    "4fba63308f8d7ab0304e61d090c312d6e355d56227f0286bebd7ee90326efd26",
+    "81936b2a6f3ce30e3031c5f2460f9599a9ce477cef16d814e6a77c427ed82586",
+    "f224a08faf012ea2b55efc7d3dbb9591441ae8e9ad35a4128e2d7749e50f935b"
   ],
   "title_hashes": [
-    "72136d220e3d715949708f2c7ed031a38c5527289199a61e34a9b989c85c7892",
-    "0bbe82cadc256edb46e58a83a589ed276275e05fa5a31d9d20d948393f94f60e",
-    "59b2a8a817d90d878826bde7074324c3496303dfd60bcc91e5c3eb4bfc1965ce",
     "c1086dd6eac88b2328d37d1828c089e4e2280f590cb16e3a6d462c6e796455a3",
     "2772bcc164d82ec887c9d9bb732960d3185fb4604184b833d4d6d5735ede68d5",
     "59343514b7b7b7d976f7ae2fe19176613e246af1510ec982ff6b60f136c8f76b",
@@ -8002,16 +7999,12 @@
     "137e193b7905f3960c5e94c0290e10869623136bb715c8ed3adc50ea151ef5bc",
     "2ac77f3fa1c6c74c9fb9b00116d650170a647fdf6649a46fa384dd36df853168",
     "4c4c87022d3278726926351b9324d0aba7bd0eff28ad37c7d8bf12d327c65163",
-    "59cf654da2ede1325aa70edaaaa26563410fc946d65874bd396fac87824d116e"
+    "59cf654da2ede1325aa70edaaaa26563410fc946d65874bd396fac87824d116e",
+    "579c4bde8ee128204e8cda31d3469e2470bee7f3ce896ccf965d2863bbb63a34",
+    "0dd62d58a2e803f0f1146e97432fab5784336bd9b867e143f55c224e1caa6d8f",
+    "84986146e55b31e9ef2ec55fdf9250b80efd01663598503e1059a06b7b75754a"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "IRAN'S FOREIGN MINISTER SAYS TEHRAN SEES NO SERIOUSNESS FROM THE US SIDE ON TALKS",
-      "title_ko": "이란 외무장관 \"미국 측, 핵협상에 진지한 태도 보이지 않아\"",
-      "url": "https://t.me/marketfeed/1103210",
-      "ts": 1798704430
-    },
     {
       "source": "Wallstreetcn",
       "title_en": "上海证券交易所公开募集不动产投资信托基金（REITs）规则适用指引第8号——基金合并（试行）",
@@ -15004,6 +14997,13 @@
       "title_ko": "중국 장쑤성, 2027년까지 개인 승용차·픽업트럭 폐차 후 친환경차 구매 시 차량 가격의 12% 보조금 지급",
       "url": "https://wallstreetcn.com/livenews/3224796",
       "ts": 1798862091
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "THREE PEOPLE KILLED IN ATTACKS ON IRAN'S CITY OF TABRIZ, IRNA REPORTS",
+      "title_ko": "이란 타브리즈 공격으로 3명 사망, IRNA 보도",
+      "url": "https://t.me/marketfeed/1103738",
+      "ts": 1798862238
     }
   ]
 }
