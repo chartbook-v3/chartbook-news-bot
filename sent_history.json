@@ -1,9 +1,6 @@
 {
-  "updated_at": 1798883533,
+  "updated_at": 1798883687,
   "id_hashes": [
-    "e153052136a2d67e95867de1eb2ecd3f4b42d0b3b0c5fcd4282d59276138d69a",
-    "59a768d6d1a695d82604b9c5eeb02fdf206c6f82066be3757e457a5230aea55b",
-    "dfc9fbfdaf731bc1229a0e866d80d0387e16fde1079357ecf4a93a6fca425864",
     "58b3874bd3fd87dcd48df806df24c25d58497015108dcd21e90f30406a4375f7",
     "34345c5daacf4b02cae19238b91429c313ebb5265fbb4f891ba8b88a76d86e6e",
     "20af3770067d7de24130215683dde60144c2d42882105fdcf541cb8e2a152299",
@@ -4000,12 +3997,12 @@
     "84bcb6e26177276f01b63ea1c217cac5be2c6cac86d5eb50ea5ed036a00a3426",
     "450c5cd662961ea0ae625c77f2ad2de258340bb0a1a82063109e232641cfa54a",
     "229f5cecefa55987ebbbbaa0ca7f7659635e8b84c984749d59c99308d24ae6e2",
-    "7311174ebf8a766628f516289585fd92cabcfa66dd942369e5b9f31b11e6f40f"
+    "7311174ebf8a766628f516289585fd92cabcfa66dd942369e5b9f31b11e6f40f",
+    "97796176011b1dc69ad278498babe7ee4c0c0b1c086133f7e4abff4131bad5ca",
+    "d85d3e3a7321e9d250d36268a377b3a24d4e81adb2b4e91643093ccf0be73582",
+    "22066000bdd48168d4d58112668b0aec2be6f825724455acd2157f2ad8132228"
   ],
   "title_hashes": [
-    "c18477edc8580f893de2cf3e3ce020748c99624426cae34b10c1507e52d4430a",
-    "c523c2eed6ae7033a509c71f13a5637780d7147ab2eb24ce765dc132a9f2aaf9",
-    "c0565e87b0ca049841c509119edcfe8179b7e9a347cc193017087abdf4553c42",
     "9bf06bf9786fcaa8b952ead3787c8cd49524900450a043acebda36bd67295de9",
     "62277b77c0e6d142f46e8521d38627786e33619d2586c97de1d579cdc3a9ca7f",
     "ceb0da77155e54a58ad34efe6ae3a271328e5c2a47c693340d70f1de853be935",
@@ -8002,16 +7999,12 @@
     "c2379ba2b56595f305e0a81390d175ae11c3393e26b9fd894a5c32d980f68d06",
     "b84fc66b4c2d1979b89004a022d1ccb8f593ac9c18b0104c388276207385a25f",
     "0f2ce9af5ab09820bfde24e973fb16a2144d63fda3ca76f84b676713882e3577",
-    "a723cd9f2c6175f65c2984962f136d652783cced50df681718f90b0bba786444"
+    "a723cd9f2c6175f65c2984962f136d652783cced50df681718f90b0bba786444",
+    "c8e632001dd397336ffa9e1165e9b09b8384719b5cce5fa2c651c9115de4bc70",
+    "3cfb825cbf89c742ea227dd589389d984a93d9c16c479bd71bcb1553b747f8ae",
+    "78dd18cbb0c39177a136406816efeefd2ac3606e4a003d0727edc46149790992"
   ],
   "recent_sent_articles": [
-    {
-      "source": "MarketFeed",
-      "title_en": "CHINA STATE COUNCIL REVIEWS SOCIAL INSURANCE FOR GIG WORKERS",
-      "title_ko": "중국 국무원, 플랫폼 노동자 사회보험 적용 방안 검토 착수",
-      "url": "https://t.me/marketfeed/1103256",
-      "ts": 1798717457
-    },
     {
       "source": "StreetInsider",
       "title_en": "Hyperscale Data's Alliance Cloud Services Announces Existing Neocloud Customer Has Completed First Installation of NVIDIA B300 Servers at Michigan Data Center",
@@ -15004,6 +14997,13 @@
       "title_ko": "아부다비, 낙하물로 인한 인도 국적자 1명 부상 발생 밝혀",
       "url": "https://t.me/marketfeed/1103960",
       "ts": 1798883406
+    },
+    {
+      "source": "MarketFeed",
+      "title_en": "CRUDE OIL LOADING SUSPENDED AT PLATFORM NEAR IRAQ'S BASRA OIL PORT AFTER TWO DRONES EXPLODED ABOVE IT - TWO OIL SOURCES",
+      "title_ko": "이라크 바스라 인근 원유 플랫폼, 드론 2대 폭발로 원유 선적 중단",
+      "url": "https://t.me/marketfeed/1103963",
+      "ts": 1798883686
     }
   ]
 }
